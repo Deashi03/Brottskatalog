@@ -6,7 +6,7 @@ const html=read('index.html'),sw=read('service-worker.js');
 const scripts=[...html.matchAll(/<script\s+src="([^"]+)"/g)].map(m=>m[1]);
 const inline=[...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].map(m=>m[1]);
 assert.ok(scripts.includes('./utland-22.js')&&sw.includes('./utland-22.js'));
-assert.ok(html.includes("window.BK_RELEASE = '2.3';")&&sw.includes("'brottskatalog-v230-20261216'"));
+assert.ok(html.includes("window.BK_RELEASE = '2.3.1';")&&sw.includes("'brottskatalog-v231-20261216'"));
 assert.ok(html.indexOf('id="sec-fu18"')<html.indexOf('id="sec-utland22"')&&html.indexOf('id="sec-utland22"')<html.indexOf("accordion('preskription'"),'ordning: FU-ledning, utomlands, preskription');
 const ctx=vm.createContext({window:{},console:{log:()=>{},warn:()=>{},error:()=>{}}});
 for(const i of [1,2,3])vm.runInContext(inline[i],ctx);

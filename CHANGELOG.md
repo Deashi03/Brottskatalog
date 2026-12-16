@@ -1,5 +1,16 @@
 # Ändringslogg – Brottskatalog
 
+## 2.3.1 – 2026-12-16
+
+### Ung misstänkt: fler frågor och snävare svar
+- Verktyget ställer nu fyra till sex frågor i stället för två eller tre, och checklistan tar bara med det som gäller i läget:
+  - **Läget just nu:** gripen, medtagen eller hämtad till förhör, eller på fri fot. Gripen ger anmälan till åklagare, arrest och anhållande. Medtagen ger tidsgränsen för förhör och överlämnandet till en vuxen.
+  - **Ska förhör hållas nu?** Reglerna för själva förhöret visas bara då.
+  - **15–17 år: har den unge erkänt?** Uppmaningen att rätta till skadan och frågan om medling visas bara då.
+  - **Under 15 år: har socialnämnden begärt utredning?** Frågas bara när brottet inte är så allvarligt att en utredning ska inledas automatiskt.
+  - **Under 15 år: behöver tvångsmedel användas?** Avsnittet om tvångsmedel visas bara då.
+- **Under 14 år tas gripande inte upp.** Frågan gäller i stället om barnet är medtaget eller hämtat till förhör, och checklistan nämner inte gripande.
+
 ## 2.3 – 2026-12-16
 
 ### Ny meny: Ung misstänkt (under 18 år)
