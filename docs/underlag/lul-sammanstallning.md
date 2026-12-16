@@ -186,7 +186,7 @@ Vem som får verkställa en kroppsbesiktning: bara läkare, legitimerad sjukskö
 | 2030-10-01 | Reglerna om hemliga tvångsmedel mot barn under 15 år (LuL 36 f–36 j §§) upphör. |
 | 2031-09-10 | Straffmyndighet från 14 år för de allvarligaste brotten (BrB 1:6 andra stycket, LuL 1 a, 38 e och 38 f §§) upphör. |
 
-## 9. Går det att bygga som en funktion?
+## 9. Förslaget till funktion (byggd i version 2.3)
 
 Ja. Reglerna passar samma modell som FU-ledning och Brott begånget utomlands: några frågor om ärendet leder till en konkret lista. Skillnaden är att svaret inte är ett besked utan en **checklista** med två delar, *Ska göras* och *Får göras*, där varje rad har lagrum och går att trycka på för lagtext.
 
@@ -225,3 +225,23 @@ Ja. Reglerna passar samma modell som FU-ledning och Brott begånget utomlands: n
 - Polismyndighetens interna riktlinjer och Åklagarmyndighetens riktlinjer för ungdomsärenden. De styr mycket av det praktiska arbetet men ingår inte i underlaget.
 - Bedömningsfrågor som "särskilda skäl" och "synnerliga skäl". Verktyget kan ange kravet men inte avgöra om det är uppfyllt.
 - Socialtjänstens egna skyldigheter och påföljdsreglerna för unga. De ligger utanför polisens arbete.
+
+## 10. Det riktlinjerna lägger till (tillagt 2026-12-16)
+
+Efter sammanställningen ovan har Åklagarmyndighetens riktlinjer lästs: RåR 2006:3 (konsoliderad, senast ändrad 2026-09-10), RäV 2022:19 (uppdaterad september 2026), RäV 2026:8 och RåRS 2026:1. De riktar sig till åklagare men styr polisens arbete på följande punkter, som är inlagda i verktyget under **Mer**:
+
+| Ämne | Vad riktlinjerna säger | Källa |
+|---|---|---|
+| Försvarare vid förhör | Första förhöret och alla förhör i sak hålls med försvarare. En frihetsberövad utan försvarare får bara delges misstanken; inga frågor i sak. | RåR 2006:3 avsnitt 4.6–4.7 |
+| När försvarare inte behövs | Uttömmande lista: bland annat ringa stöld, olovlig körning och ringa narkotikabrott för eget bruk. | RåR 2006:3 avsnitt 4.5 |
+| Gripande | Anmäls till åklagare så snart som möjligt och före förhöret. | RåR 2006:3 avsnitt 3.4 |
+| Arrest | Polisen bedömer själv om det är absolut nödvändigt. | RåR 2006:3 avsnitt 3.4 |
+| Anhållande | Absolut hinder om straffet väntas stanna vid böter. Nedre gräns en månads fängelse efter ungdomsreduktion, två och en halv månad för 14-åringar. | RåR 2006:3 kapitel 3 |
+| Under 15 år: ledning | Polisen leder utredningar om brott av enkel beskaffenhet. Parallell förundersökning leds av samma person. | RäV 2022:19 avsnitt 5.1.2 |
+| Under 15 år: juridiskt biträde | Polisen kan inte ansöka; en begäran ska vidarebefordras till rätten. | RäV 2022:19 avsnitt 6 |
+| Under 15 år: arrest | Barnet får aldrig sättas i arrest, inte heller den som är medtagen eller hämtad. | RäV 2022:19 avsnitt 5.1.6 |
+| Under 15 år: drogtest | Bör tas regelmässigt vid skälig misstanke om bruk. Polisen ansvarar för underrättelserna efteråt. | RäV 2022:19 avsnitt 10.8.2 |
+| Protokoll till socialnämnden | Begränsas till det nämnden behöver när utredningen avslutas utan bevistalan. | RåRS 2026:1 |
+| 14 år | Rubriceringen styr. Sänks den under fyraårsgränsen läggs förundersökningen ned och en utredning enligt 31 § LuL inleds. | RäV 2026:8 avsnitt 3.1 |
+
+Polismyndighetens egna interna riktlinjer ingår fortfarande inte.
