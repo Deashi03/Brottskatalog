@@ -1,5 +1,21 @@
 # Ändringslogg – Brottskatalog
 
+## 2.3 – 2026-12-16
+
+### Ny meny: Ung misstänkt (under 18 år)
+- Menyn ligger under Brott begånget utomlands. Två eller tre frågor ger en checklista över vad polisen ska göra, får göra och inte får göra när den misstänkte är ung.
+- **Frågorna:** hur gammal den unge var vid brottet, och om den unge är gripen eller medtagen till förhör. För 14-åringar frågas också om brottet begicks den 10 september 2026 eller senare.
+- **Brottet styr resten.** Brottskortet avgör om brottet kan ge fängelse och om minimistraffet är fängelse i ett eller fyra år. Det styr bland annat om socialnämnden ska underrättas, om en utredning mot ett barn under 15 år ska inledas och om en 14-åring kan dömas.
+- **Checklistan** är indelad i avsnitt: ledning och tempo, underrättelser, förhör och försvarare, frihetsberövande, tvångsmedel och avslut. Varje rad är märkt SKA, FÅR, FÅR INTE eller GRÄNS och har lagrum som går att öppna.
+- **15–17 år:** underrättelse till vårdnadshavare och socialnämnd, försvarare vid förhör, sexveckorsfristen, arrest bara om det är absolut nödvändigt, kvarhållande i högst sex timmar för överlämnande till en vuxen.
+- **Under 15 år:** när en utredning ska eller får inledas, tretimmarsgränsen för förhör, förbudet mot arrest och förvar, vilka tvångsmedel som får användas och vad som ska skickas till socialnämnden.
+- **14 år:** kan dömas för brott med minimistraff på fängelse i fyra år eller mer. Då gäller reglerna för den som har fyllt 15 år.
+- Under **Mer** på raderna finns det som Åklagarmyndighetens riktlinjer lägger till, till exempel att en frihetsberövad ung person inte får höras i sak utan försvarare, vilka brott som normalt inte kräver försvarare och när åklagaren avstår från att anhålla.
+
+### Underlag
+- Checklistan bygger på lagen om unga lagöverträdare, förundersökningskungörelsen och rättegångsbalken samt Riksåklagarens riktlinjer RåR 2006:3, de rättsliga vägledningarna RäV 2022:19 och RäV 2026:8 och ställningstagandet RåRS 2026:1.
+- Sammanställningen finns i `docs/underlag/lul-sammanstallning.md`.
+
 ## 2.2.1 – 2026-11-15
 
 ### Brott begånget utomlands är omgjort från grunden

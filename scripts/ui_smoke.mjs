@@ -23,7 +23,7 @@ try{
   // 1.9.1: listan får aldrig bli bredare än skärmen, även med långa lagrum på de nya korten.
   await page.waitForSelector('.crime-card');
   assert.equal(await page.evaluate(()=>{const l=document.querySelector('.crime-list');return l.scrollWidth<=l.clientWidth+1&&[...document.querySelectorAll('.crime-card')].every(c=>c.getBoundingClientRect().right<=innerWidth);}),true,'Hela kortlistan ryms i iPhone-bredd');
-  assert.equal((await page.locator('.bk03-brand span').innerText()).trim(),'2.2.1','Search header must display current release 2.2.1');
+  assert.equal((await page.locator('.bk03-brand span').innerText()).trim(),'2.3','Search header must display current release 2.3');
   assert.equal(await page.evaluate(()=>window.BK_DATA.crimes.length),1557,'The V1.5 full database must be loaded');
 
   const custodyAudit=await page.evaluate(()=>{
@@ -336,8 +336,18 @@ try{
   assert.equal(await page.locator('.ut22.fu18-result').getAttribute('data-ut22-order'),'nej','Brott i Sverige kräver inget åtalsförordnande');
   assert.ok((await page.locator('.ut22.fu18-result').innerText()).includes('Brottet räknas som begånget i Sverige'));
   await page.locator('.sheet-close').click();
+  // 2.3: menyn Ung misstänkt ligger under Brott begånget utomlands och ger en checklista.
+  assert.ok(await page.locator('#sec-lul23').evaluate(el=>el.previousElementSibling?.id==='sec-utland22'),'Ung misstänkt ligger under Brott begånget utomlands');
+  await page.locator('#sec-lul23 button').click();
+  assert.ok((await page.locator('.lul23 .fu18-q').innerText()).includes('Hur gammal var den unge'),'Första frågan gäller åldern');
+  await page.locator('.lul23 [data-value="15"]').click();await page.locator('.lul23 [data-lul23="yes"]').click();
+  assert.equal(await page.locator('.lul23.fu18-result').getAttribute('data-lul23-regime'),'vuxen');
+  const lulText=await page.locator('.lul23.fu18-result').innerText();
+  for(const t of ['Underrätta vårdnadshavaren omedelbart','Underrätta socialnämnden genast','absolut nödvändigt','FÅR INTE'])assert.ok(lulText.includes(t),'Checklistan innehåller: '+t);
+  assert.ok(await page.locator('.lul23 .lul23-src[data-online22="1964-167||5"]').count(),'Lagrummen går att öppna');
+  await page.locator('.sheet-close').click();
   // 2.0: Preskription ligger under FU-ledning och Närliggande brott under Preskription.
-  assert.ok(await page.locator('#sec-preskription').evaluate(el=>el.previousElementSibling?.id==='sec-utland22'&&el.nextElementSibling?.id==='sec-narliggande'),'Preskription och Närliggande brott ligger i rätt ordning');
+  assert.ok(await page.locator('#sec-preskription').evaluate(el=>el.previousElementSibling?.id==='sec-lul23'&&el.nextElementSibling?.id==='sec-narliggande'),'Preskription och Närliggande brott ligger i rätt ordning');
   await page.locator('#sec-preskription > summary').click();
   assert.ok((await page.locator('.presk20-main').innerText()).includes('15 år'),'Grov misshandel preskriberas efter femton år');
   await page.locator('[data-presk20="crime"]').fill('2000-01-01');
@@ -559,7 +569,7 @@ try{
   assert.ok(fraudPanel.includes('grov oaktsamhet'),'Alternative fault form for the company alternative is shown');
   await page.goto(url+'#mer',{waitUntil:'networkidle'});
   const settings=await page.locator('body').innerText();
-  assert.ok(settings.includes('Version 2.2.1 · publicerad 2026-11-15'),'Published version must be visible in settings');
+  assert.ok(settings.includes('Version 2.3 · publicerad 2026-12-16'),'Published version must be visible in settings');
   assert.ok(settings.includes('Grunddata:'),'Source dataset age must be shown in settings');
   assert.ok(settings.includes('LAGKONTROLL'),'Source checker in settings');
   assert.deepEqual(errors,[],'No JS page errors');

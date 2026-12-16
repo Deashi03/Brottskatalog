@@ -62,6 +62,8 @@ jobs:
         run: node scripts/v20_test.mjs
       - name: Verify 2.2 statute cross-references and offences committed abroad
         run: node scripts/v22_test.mjs
+      - name: Verify 2.3 checklist for young suspects
+        run: node scripts/v23_test.mjs
 
   deploy:
     name: Deploy verified site
