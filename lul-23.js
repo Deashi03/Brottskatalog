@@ -1,6 +1,6 @@
-/* Brottskatalog 2.3 – ung misstänkt: polisens skyldigheter och möjligheter enligt LuL.
+/* Brottskatalog 2.3.1 – ung misstänkt: polisens skyldigheter och möjligheter enligt LuL.
  *
- * Två eller tre frågor (ålder, för 14-åringar brottsdatum, frihetsberövad) ger en checklista i avsnitt.
+ * Fyra till sex frågor (ålder, läget just nu, förhör, och beroende på ålder erkännande, socialnämndens begäran och tvångsmedel) ger en checklista i avsnitt.
  * Varje rad är märkt SKA, FÅR, FÅR INTE eller TID och har lagrum. Det brottskortet avgör frågas inte:
  * om brottet kan ge fängelse och om minimistraffet är fängelse i ett eller fyra år.
  *
@@ -54,8 +54,19 @@ const Q={
   info:{t:['Frågan avgör om brottet ska utredas i en förundersökning eller i en utredning enligt 31 § LuL.',
     'Straffbarhet från 14 år gäller bara brott som har begåtts från den 10 september 2026. Äldre brott, och utredningar som redan pågick då, följer reglerna för barn under 15 år.',
     'Regeln är tidsbegränsad och gäller till den 10 september 2031.'],src:'BrB 1:6 andra stycket, LuL 38 e §, '+RAV14+' kap. 7'}},
- held:{text:'Är den unge gripen, eller medtagen eller hämtad till förhör?',hint:'Svara ja om den unge inte är fri att gå.',
-  info:{t:['Frågan avgör om checklistan ska ta med det som gäller vid frihetsberövande: underrättelser, tidsgränser, arrest och överlämnande till en vuxen.'],src:'LuL 5, 6, 6 a, 14 och 35 §§, RB 23:9'}}
+ status:{text:'Är den unge gripen eller tagen till förhör?',hint:'Välj det som gäller just nu.',
+  options:[['gripen','Gripen'],['forhor','Medtagen eller hämtad till förhör'],['fri','Nej, på fri fot']],
+  info:{t:['Frågan avgör vilka regler om frihetsberövande som tas med.','Gripen: underrättelser om frihetsberövandet, anmälan till åklagare, arrest och anhållande.','Medtagen eller hämtad: hur länge den unge måste stanna och hur överlämnandet till en vuxen går till.'],src:'LuL 5, 6, 6 a, 14 och 35 §§, RB 23:9'}},
+ taken:{text:'Är barnet medtaget eller hämtat till förhör?',hint:'Svara ja om barnet inte är fritt att gå.',
+  info:{t:['Frågan avgör om checklistan ska ta med hur länge barnet måste stanna och hur överlämnandet till en vuxen går till.','Ett barn under 15 år får aldrig sättas i arrest.'],src:'RB 23:9, LuL 14 och 35 §§'}},
+ interview:{text:'Ska förhör hållas med den unge nu?',hint:'Svara ja om du ska hålla eller förbereda ett förhör.',
+  info:{t:['Frågan avgör om checklistan ska ta med reglerna för själva förhöret: vilka som ska vara med, vad den unge ska informeras om och när försvarare krävs.'],src:'LuL 5, 7, 24, 32 och 34 §§, FUK 12 och 15–18 §§'}},
+ confessed:{text:'Har den unge erkänt, eller är det uppenbart att han eller hon har begått brottet?',
+  info:{t:['Frågan avgör om du får uppmana den unge att rätta till skadan och om medling kan bli aktuell.','Båda förutsätter att den unge har erkänt. För uppmaningen räcker det också att det är uppenbart att den unge har begått brottet.'],src:'LuL 13 §, medlingslagen 5 §'}},
+ socReq:{text:'Har socialnämnden begärt att brottet ska utredas?',hint:'Brottet är inte så allvarligt att en utredning ska inledas automatiskt.',
+  info:{t:['Frågan avgör om en utredning får inledas och vad du får göra innan dess.','För lindrigare brott inleds en utredning mot ett barn under 15 år i första hand när socialnämnden begär det, för att nämnden ska kunna bedöma barnets behov av insatser.','Innan socialnämnden har begärt utredning får du normalt bara hålla förhör med barnet.'],src:'LuL 31 § andra stycket och 34 § tredje stycket'}},
+ force:{text:'Behöver du använda tvångsmedel mot barnet?',hint:'Till exempel beslag, husrannsakan, kroppsvisitation eller provtagning.',
+  info:{t:['Frågan avgör om checklistan ska ta med vilka tvångsmedel som får användas mot ett barn under 15 år, och på vilka villkor.'],src:'LuL 35 a–36 m §§'}}
 };
 
 /* regime(a, k) → 'vuxen' (reglerna för den som fyllt 15 år) eller 'barn' (utredning enligt 31 § LuL). */
@@ -68,7 +79,7 @@ function regime(a,k){
 /* ---------- Checklistan ---------- */
 /* Varje rad: [typ, text, källor, mer] där typ är ska | far | inte | tid. */
 function youthList(a,k){
- const is14=a.age==='14',held=a.held===true,S=[];
+ const is14=a.age==='14',gripen=a.status==='gripen',taken=a.status==='forhor',held=gripen,talk=a.interview===true,conf=a.confessed===true,S=[];
  const intro=is14?'14-åringen kan dömas för det här brottet. Reglerna för den som har fyllt 15 år gäller, och brottet utreds i en förundersökning.'
   :'Den unge kan dömas för brottet. Det utreds i en förundersökning med de särskilda reglerna i LuL.';
  if(is14)S.push({h:'14 år: det här är särskilt',items:[
@@ -92,7 +103,7 @@ function youthList(a,k){
     ['Försvarare ska ändå begäras om den unge eller vårdnadshavaren vill det, om utredningen är ovanligt komplicerad, om skadeståndet väntas överstiga ett halvt prisbasbelopp eller om den unge har psykisk ohälsa eller en funktionsnedsättning.','Avstår den unge från försvarare ska det dokumenteras i utredningen.']]
   :['ska','Håll det första förhöret, och alla förhör i sak, med försvararen närvarande.',[L(24),T(RAR+' 4.6')],
     ['Försvararen får delta per telefon eller video om den unge och försvararen tycker att det är lämpligt.','Uppstår behovet av försvarare under ett förhör, till exempel för att rubriceringen skärps, ska förhöret avbrytas.']];
- S.push({h:'Förhör och försvarare',items:[
+ const forhor=[
   ['ska','Anmäl behovet av offentlig försvarare.'+(held?' En frihetsberövad ung person behöver alltid försvarare.':k.over6m&&!k.noDefender?' Brottet har mer än sex månaders fängelse i straffskalan. Då behövs alltid försvarare.':''),[L(24),T(RAR+' 4.4')],
    ['Det räcker att den unge eller vårdnadshavaren begär försvarare. Fråga vårdnadshavaren först om önskemål, sedan den unge.']],
   defender,
@@ -101,30 +112,35 @@ function youthList(a,k){
   ...(k.prison?[['ska','Se till att socialtjänsten är med vid förhöret.',[L(7)],['Gäller inte om det finns särskilda skäl mot det eller om det är till men för utredningen.']]]:[]),
   ['ska','Informera den unge om den fortsatta handläggningen, vilka myndigheter som deltar och rätten att få en vårdnadshavare underrättad och kallad.',[FUK(12)]],
   ['ska','Planera och håll förhöret så att den unge inte tar skada. Det ska inte väcka uppseende och inte hållas fler gånger än nödvändigt.',[FUK(17),FUK(18)],['Förhöret bör hållas av någon med särskild kompetens för förhör med unga.']],
-  ...(k.prison?[['ska','Begär yttrande från socialnämnden senast när misstanken delges, om den unge har erkänt eller är skäligen misstänkt.',[L(11),L(12)],['Ange inom vilken tid yttrandet ska lämnas.']]]:[])]});
- if(held)S.push({h:'Frihetsberövande',items:[
+  ...(k.prison?[['ska','Begär yttrande från socialnämnden senast när misstanken delges, om den unge har erkänt eller är skäligen misstänkt.',[L(11),L(12)],['Ange inom vilken tid yttrandet ska lämnas.']]]:[])];
+ S.push(talk?{h:'Förhör och försvarare',items:forhor}:{h:'Inför förhör',items:forhor.filter(i=>/^Anmäl behovet|^Begär yttrande/.test(i[1]))});
+ if(gripen)S.push({h:'Gripen',items:[
   ['ska','Anmäl gripandet till åklagaren så snart som möjligt, och innan förhöret hålls.',[T(RAR+' 3.4')],
    ['Åklagaren häver gripandet direkt om fortsatt frihetsberövande är uteslutet, till exempel vid en enstaka butiksstöld när den unge är identifierad.']],
   ['inte','Sätt inte den unge i arrest om det inte är absolut nödvändigt.',[L('6 a'),T(RAR+' 3.4')],['Det är polisen som bedömer om det är absolut nödvändigt. Åklagaren ger inga anvisningar om det.']],
-  ['tid','Den unge är skyldig att stanna för förhör i högst sex timmar, och ytterligare sex timmar om det är av synnerlig vikt.',[RB(23,9)]],
-  ['far','Håll kvar den unge i högst sex timmar för att lämna över honom eller henne till föräldrar, socialtjänsten eller en annan lämplig vuxen.',[L(14)],
-   ['Den unge ska vara skäligen misstänkt. Tiden räknas från åklagarens beslut att inte anhålla, från att förhöret avslutades eller från frigivningen.','Förvar under tiden är tillåtet bara om det är nödvändigt för ordning eller säkerhet.']],
+  ['far','Beslutar åklagaren att inte anhålla får du hålla kvar den unge i högst sex timmar för att lämna över honom eller henne till föräldrar, socialtjänsten eller en annan lämplig vuxen.',[L(14)],
+   ['Den unge ska fortfarande vara skäligen misstänkt. Tiden räknas från åklagarens beslut.','Förvar under tiden är tillåtet bara om det är nödvändigt för ordning eller säkerhet.']],
   ['tid','Anhållande och häktning kräver synnerliga skäl.'+(is14?' En 14-åring anhålls bara i absoluta undantagsfall.':''),[L(23),T(RAR+' kap. 3')],
    ['Åklagaren anhåller inte om straffet väntas stanna vid böter. Det gäller ofta vid enstaka stöld.',
     is14?'För en 14-åring krävs att straffet efter ungdomsreduktion väntas överstiga två och en halv månads fängelse.':'Det krävs att straffet efter ungdomsreduktion väntas överstiga en månads fängelse.',
     'Vid vålds- och sexualbrott kan synnerliga skäl finnas, men normalt inte vid tillgreppsbrott.','Att frihetsberövandet väntas bli kort räknas inte som skäl.']],
   ['ska','Hjälp åklagaren att kontakta socialtjänsten om den unge anhålls. Kontakterna ska dokumenteras.',[T(RAR+' 3.2')],['Kan socialtjänsten ordna betryggande övervakning ska anhållandet hävas.']]]});
+ if(taken)S.push({h:'Medtagen eller hämtad till förhör',items:[
+  ['tid','Den unge är skyldig att stanna för förhör i högst sex timmar, och ytterligare sex timmar om det är av synnerlig vikt.',[RB(23,9)]],
+  ['inte','Sätt inte den unge i arrest om det inte är absolut nödvändigt.',[L('6 a'),T(RAR+' 3.4')],['Det är polisen som bedömer om det är absolut nödvändigt.']],
+  ['far','Håll kvar den unge i högst sex timmar efter förhöret för att lämna över honom eller henne till föräldrar, socialtjänsten eller en annan lämplig vuxen.',[L(14)],
+   ['Den unge ska vara skäligen misstänkt. Förvar under tiden är tillåtet bara om det är nödvändigt för ordning eller säkerhet.']]]});
  const far=[];
- if(!is14)far.push(['far','Uppmana den unge att rätta till eller begränsa skadan, om han eller hon har erkänt eller det är uppenbart att han eller hon har begått brottet.',[L(13)],
+ if(!is14&&conf)far.push(['far','Uppmana den unge att rätta till eller begränsa skadan, om han eller hon har erkänt eller det är uppenbart att han eller hon har begått brottet.',[L(13)],
   ['Det ska vara lämpligt. Målsägandens samtycke ska inhämtas om det inte är uppenbart obehövligt.','Åklagaren väger in den unges vilja att gottgöra när frågan om straffvarning avgörs.']]);
- far.push(['far','Fråga den unge om han eller hon vill delta i medling. Det förutsätter att den unge har erkänt.',[L(6),T('Medlingslagen 5 §')]]);
+ if(conf)far.push(['far','Fråga den unge om han eller hon vill delta i medling. Svaret ska framgå av underrättelsen till socialnämnden.',[L(6),T('Medlingslagen 5 §')]]);
  far.push(['far','Ta hand om en ung person som anträffas i en miljö som innebär överhängande och allvarlig risk för hälsa eller utveckling, och lämna över honom eller henne till föräldrar eller socialnämnden.',[T('Polislagen 12 §')]]);
  S.push({h:'Det här får du också göra',items:far});
  return {regime:'vuxen',intro,sections:S};
 }
 
 function childList(a,k){
- const u12=a.age==='u12',held=a.held===true,is14=a.age==='14',S=[];
+ const u12=a.age==='u12',is14=a.age==='14',gripen=a.status==='gripen',held=a.status==='gripen'||a.status==='forhor',talk=a.interview===true,S=[];
  const intro=(is14?(k.min4?'Brottet begicks före den 10 september 2026. Då gäller reglerna för barn under 15 år. '
    :'En 14-åring kan bara dömas för brott med minimistraff på fängelse i fyra år eller mer. Det här brottet når inte dit. ')
   :'')+'Barnet kan inte dömas för brottet. Det blir ingen förundersökning, men brottet kan utredas enligt 31 § LuL.';
@@ -132,13 +148,15 @@ function childList(a,k){
  if(k.min1)start.push(['ska','En utredning ska inledas. Brottet har minimistraff på fängelse i ett år eller mer.',[L(31),T(RAV+' 3.2')],
   ['Bara särskilda skäl kan tala emot, till exempel att omständigheterna redan är klarlagda eller att barnet är mycket ungt. Ju yngre barnet är, desto större är utrymmet att avstå.']]);
  else{
-  start.push(['far','En utredning får inledas om socialnämnden begär det för att kunna bedöma barnets behov av insatser.',[L(31),T(RAV+' 3.3')],
-   ['Socialnämnden ska själv kontakta polisen och uttryckligen begära utredning.']]);
-  start.push(['far','En utredning får också inledas för att klarlägga om någon som kan dömas har deltagit, för att leta efter stöldgods, eller om det annars är påkallat av allmänna eller enskilda intressen.',[L(31),T(RAV+' 3.6')],
-   ['Exempel på allmänna eller enskilda intressen: angrepp på polis eller räddningstjänst, bombhot mot en skola, seriebrott, omfattande stölder eller skadegörelse i ett område, sexualbrott och grovt olaga hot.','Brott som bara kan ge böter faller i princip utanför.']]);
+  if(a.socReq===true)start.push(['far','Socialnämnden har begärt utredning. Då får en utredning inledas.',[L(31),T(RAV+' 3.3')],
+   ['Socialnämnden ska själv ha kontaktat polisen och uttryckligen begärt utredning.']]);
+  else{
+   start.push(['inte','Socialnämnden har inte begärt utredning. Tills dess får du bara hålla förhör med barnet. Andra åtgärder kräver särskilda skäl.',[L(34),T(RAV+' 3.3.3')],
+    ['När socialnämnden inte går att nå, till exempel på natten, får förhör med barnet hållas ändå.']]);
+   start.push(['far','En utredning får ändå inledas för att klarlägga om någon som kan dömas har deltagit, för att leta efter stöldgods, eller om det annars är påkallat av allmänna eller enskilda intressen.',[L(31),T(RAV+' 3.6')],
+    ['Exempel på allmänna eller enskilda intressen: angrepp på polis eller räddningstjänst, bombhot mot en skola, seriebrott, omfattande stölder eller skadegörelse i ett område, sexualbrott och grovt olaga hot.','Brott som bara kan ge böter faller i princip utanför.']]);
+  }
   if(u12)start.push(['inte','Barnet är under 12 år. Då får en utredning inledas bara om det finns synnerliga skäl.',[L(31),T(RAV+' 3.7')],['Synnerliga skäl kan finnas vid omfattande upprepad brottslighet.']]);
-  start.push(['inte','Innan socialnämnden har begärt utredning får du bara hålla förhör med barnet. Andra åtgärder kräver särskilda skäl.',[L(34),T(RAV+' 3.3.3')],
-   ['När socialnämnden inte går att nå, till exempel på natten, får förhör med barnet hållas ändå.']]);
  }
  start.push(['ska','Utredningen leds av åklagare eller av en polisanställd som myndigheten har förordnat. Polisen leder de flesta utredningar om enklare brott.',[L(32),T(RAV+' 5.1.2')],
   ['Finns det också en förundersökning mot någon som kan dömas ska båda utredningarna ledas av samma person.']]);
@@ -151,7 +169,7 @@ function childList(a,k){
   ['ska','Underrätta socialnämnden i god tid om tid och plats för förhöret.',[FUK(16)]],
   ['ska','Anteckna i protokollet vilka som har underrättats och kallats.',[FUK('21 b')]],
   ['ska','Gör en orosanmälan till socialnämnden om du misstänker att barnet far illa.',[T('SoL 19 kap. 1 §')]]]});
- S.push({h:'Förhör',items:[
+ const forhor=[
   ['ska','Håll förhör bara efter medgivande av undersökningsledaren.',[FUK(15)],['Utan medgivande får du bara ställa de frågor som är oundgängliga för att klarlägga om barnet har begått brottet.']],
   ['ska','Informera barnet om rätten att inte yttra sig och att inte medverka i utredningen av sin egen skuld. Försäkra dig om att barnet har förstått.',[L(32),T(RAV+' 5.1.6')],['Anpassa informationen efter barnets ålder och mognad.']],
   ['ska','Se till att socialtjänsten är med vid förhöret.',[L(34),T(RAV+' 8.2')],
@@ -160,14 +178,17 @@ function childList(a,k){
    [k.min1?'För det här brottet ska barnet i praktiken alltid ha ett juridiskt biträde. Biträdet ska vara med vid alla förhör i sak.':'Biträde förordnas om det finns särskilda skäl, till exempel många förhör, stora skadeståndskrav, sexualbrott eller funktionsnedsättning.','Åklagaren eller vårdnadshavaren ansöker. Under jourtid görs ansökan hos beredskapsdomstolen.']],
   ['tid','Barnet är skyldigt att stanna för förhör i högst tre timmar. Är det av synnerlig vikt får tiden förlängas med sex timmar om barnet kan misstänkas för brottet.',[RB(23,9)]],
   ...(k.min1?[['far','Spela in förhöret med ljud och bild.',[T(RAV+' 5.1.6')],['Det bör regelmässigt övervägas vid allvarliga brott och när förhöret kan bli bevisning mot någon som kan dömas.']]]:[]),
-  ['ska','Planera och håll förhöret så att barnet inte tar skada. Det ska inte väcka uppseende.',[FUK(17),FUK(18)],['Hämtning till förhör bör inte ske i skolan, och uniformerad personal bör undvikas.']]]});
+  ['ska','Planera och håll förhöret så att barnet inte tar skada. Det ska inte väcka uppseende.',[FUK(17),FUK(18)],['Hämtning till förhör bör inte ske i skolan, och uniformerad personal bör undvikas.']]];
+ const stay=forhor.find(i=>i[0]==='tid');
+ if(talk)S.push({h:'Förhör',items:forhor.filter(i=>held||i!==stay)});
+ else S[0].items.push(forhor.find(i=>/juridiskt biträde/.test(i[1])));
  const fri=[];
- if(k.prison)fri.push(['far','Barnet får gripas på bar gärning eller på flykt från brottsplatsen. Polisen eller åklagaren ska sedan omedelbart besluta om barnet ska friges eller hållas kvar för förhör.',[L(35),T(RAV+' 10.3')],['Beslutet att hålla kvar barnet för förhör är inte ett åklagarbeslut.']]);
+ if(is14&&gripen&&k.prison)fri.push(['ska','Polisen eller åklagaren ska omedelbart besluta om det gripna barnet ska friges eller hållas kvar för förhör.',[L(35),T(RAV+' 10.3')],['Beslutet att hålla kvar barnet för förhör är inte ett åklagarbeslut.']]);
+ if(held&&!talk)fri.push(stay);
  fri.push(['inte','Barnet får aldrig sättas i arrest eller tas i förvar. Det gäller också den som är medtagen eller hämtad till förhör.',[L(35),T(RAV+' 5.1.6')]]);
  fri.push(['inte','Anhållande, häktning och reseförbud får inte användas.',[L('35 a')]]);
- fri.push(['far','Håll kvar barnet i högst sex timmar för att lämna över det till föräldrar, socialtjänsten eller en annan lämplig vuxen.',[L(35),L(14)],['Tiden räknas från beslutet om frigivning eller från att förhöret avslutades. Polismyndigheten beslutar.']]);
- if(held||k.prison)S.push({h:'Gripande och kvarhållande',items:fri});
- else S.push({h:'Kvarhållande',items:fri});
+ if(held)fri.push(['far','Håll kvar barnet i högst sex timmar för att lämna över det till föräldrar, socialtjänsten eller en annan lämplig vuxen.',[L(35),L(14)],['Tiden räknas från beslutet om frigivning eller från att förhöret avslutades. Polismyndigheten beslutar.']]);
+ S.push({h:held?'Kvarhållande':'Frihetsberövande',items:fri});
  const tv=[
   ['far','Beslag, husrannsakan och kroppsvisitation får användas enligt rättegångsbalkens regler.',[L(36),T(RAV+' 10.4')],['Vid kroppsvisitation får barnet hållas kvar i högst tre timmar.','Väg in barnets ålder och mognad. Ju yngre barnet är, desto större återhållsamhet.']],
   ['tid','Det krävs särskilda skäl för att tillfälligt ta hand om barnets mobiltelefon inför förhör, och för kvarstad, penningbeslag och genomsökning på distans.',[L(36),T(RAV+' 10.6')]]];
@@ -177,7 +198,7 @@ function childList(a,k){
  if(k.min4)tv.push(['far','Dna-prov, fingeravtryck och fotografi får tas för registrering om barnet är skäligen misstänkt. Åklagaren beslutar.',[L('36 k'),L('36 m')],['Barnet får hållas kvar i tre timmar, och ytterligare tre timmar vid synnerliga skäl.']]);
  tv.push(['ska','En kroppsbesiktning får bara göras eller bevittnas av läkare, sjuksköterska eller en person av samma kön som barnet.',[L('36 d')],['Undantag: blodprov, alkoholutandningsprov, salivprov för dna och hårprov.']]);
  tv.push(['inte','Andra tvångsmedel än de som räknas upp i LuL och i 23 kap. 7–9 a §§ rättegångsbalken får inte användas mot barnet.',[L('35 a')]]);
- S.push({h:'Tvångsmedel',items:tv});
+ if(a.force===true)S.push({h:'Tvångsmedel',items:tv});
  const end=[
   ['ska','Skicka protokollet över förhöret och åtgärderna till socialnämnden omgående, om misstanken kvarstår.',[L(34)]],
   ['ska','Skicka utredningsprotokollet till socialnämnden så snart som möjligt när utredningen är avslutad.',[L(37),T('RåRS 2026:1')],['Avslutas utredningen utan bevistalan ska protokollet bara innehålla det som socialnämnden behöver för att bedöma vilka insatser som kan bli aktuella.']],
@@ -190,13 +211,25 @@ function childList(a,k){
 
 /* assess(c, ans) → {question} eller {result} */
 function assess(c,ans){
- const a=ans||{},k=card(c);
+ const a={...(ans||{})},k=card(c);
  const ask=(id,step)=>({question:{id,...Q[id]},step});
  if(a.age===undefined)return ask('age',1);
  let step=2;
  if(a.age==='14'&&k.min4){if(a.after===undefined)return ask('after',step);step++;}
- if(a.held===undefined)return ask('held',step);
- const r=regime(a,k)==='vuxen'?youthList(a,k):childList(a,k);
+ const reg=regime(a,k),young=a.age==='u12'||a.age==='12';
+ if(a.status===undefined){
+  // Under 14 år tas gripande inte upp: frågan gäller bara om barnet är medtaget eller hämtat.
+  if(young){if(a.taken===undefined)return ask('taken',step);a.status=a.taken?'forhor':'fri';}
+  else return ask('status',step);
+ }
+ step++;
+ if(a.interview===undefined)return ask('interview',step);step++;
+ if(reg==='vuxen'){if(a.confessed===undefined)return ask('confessed',step);}
+ else{
+  if(!k.min1){if(a.socReq===undefined)return ask('socReq',step);step++;}
+  if(a.force===undefined)return ask('force',step);
+ }
+ const r=reg==='vuxen'?youthList(a,k):childList(a,k);
  return {result:{...r,checked:CHECKED,unknown:k.unknown,age:(AGES.find(x=>x[0]===a.age)||[])[1]}};
 }
 
