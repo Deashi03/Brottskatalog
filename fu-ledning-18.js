@@ -386,8 +386,10 @@ function render(c,ans){
   (x.later&&x.later.length?'<div class="fu18-later"><strong>Åklagaren tar över ledningen om</strong><ul>'+x.later.map(l=>'<li>'+esc(l)+'</li>').join('')+'</ul></div>':'')+
   (x.notes.length?'<ul class="fu18-notes">'+x.notes.map(n=>'<li>'+esc(n)+'</li>').join('')+'</ul>':'')+
   '<details class="pros171-more"><summary>Källor</summary>'+src+'<p class="source-label">ÅFS 2005:9 kontrollerad mot Åklagarmyndighetens regelförteckning 2026-09-30. Riktlinjer återges i sammanfattning.</p></details>'+
+  // 2.4: är den gripne under 18 år leder en knapp vidare till Ung misstänkt.
+  (ans.ung===true&&window.BK_LUL24&&window.BK_LUL24.available(c)?'<button type="button" class="fu18-btn fu18-lul24" data-fu18="lul24">Öppna Ung misstänkt</button>':'')+
   '<div class="fu18-end">'+back+'<button type="button" class="fu18-btn fu18-restart" data-fu18="restart">Börja om</button></div></div>';
 }
 
-window.BK_FU18={release:'2.3.1',classify,traits,assess,render,TAKEOVER,INFO,SVAR_ITEMS,SOURCES,ENKEL,VILLKOR,EJ};
+window.BK_FU18={release:'2.4',classify,traits,assess,render,TAKEOVER,INFO,SVAR_ITEMS,SOURCES,ENKEL,VILLKOR,EJ};
 })();
