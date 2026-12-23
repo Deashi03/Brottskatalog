@@ -1,4 +1,8 @@
-# Brottskatalog 1.7.3 (3 november 2026)
+# Brottskatalog 2.4 (21 december 2026)
+
+2.4 gör om Ung misstänkt från grunden: frågor som besvaras med ett tryck, ett exakt besked för läget med FU-ledning och åklagarkontakt inbyggt, och en sida per arbetsmoment. Se [CHANGELOG.md](CHANGELOG.md).
+
+## 1.7.3 (3 november 2026)
 
 1.7.3 renodlar brottskortet till huvudfunktionerna: straffskala, häktning, åtalsregel, lagtext, rekvisit och tvångsmedel. Övriga fördjupningsavsnitt är borttagna. Se [CHANGELOG.md](CHANGELOG.md).
 

@@ -1,5 +1,30 @@
 # Ändringslogg – Brottskatalog
 
+## 2.4 – 2026-12-21
+
+### Ung misstänkt är omgjort från grunden
+- **Exakt besked för läget.** Verktyget frågar tills det vet vilket läge du står i och visar sedan bara det som gäller där. Det som redan är gjort står inte kvar under Gör nu.
+- **Ett tryck per fråga.** Varje fråga besvaras med ja eller nej eller med en av högst fyra knappar. Inget ska skrivas, och varje fråga ryms på skärmen utan att bläddra, även på en liten iPhone.
+- **Ingen onödig fråga.** En fråga ställs bara om svaret kan ändra resultatet. Exempel: leder åklagaren redan för att brottet inte är av enkel beskaffenhet ställs ingen fråga om närstående, hatbrottsmotiv eller kontaktförbud. En 16-åring som är gripen för rån får mellan 9 och 13 frågor.
+- **Nya frågor:** om gripandet är anmält till åklagaren och vad åklagaren har beslutat, om vårdnadshavaren och socialnämnden är underrättade och om det finns skäl att vänta, om det finns oro för att den unge far illa, var du står med förhöret, om försvarare är begärd och med, om socialtjänsten kan vara med, och för barn under 15 år om undersökningsledaren har medgett förhöret, om juridiskt biträde har begärts, om det finns något annat skäl att utreda brottet och vilket tvångsmedel det gäller.
+- **FU-ledning och åklagarkontakt ingår.** Verktyget räknar ut vem som leder och när åklagaren ska kontaktas med samma regler som menyn FU-ledning och åklagarkontakt. Menyn ligger kvar oförändrad för vuxna misstänkta. Är den gripne under 18 år finns där en knapp som öppnar Ung misstänkt.
+- **Under 15 år:** samma regler om ledning gäller för en utredning enligt 31 § LuL som för en förundersökning, utom att en målsägande under 15 år inte gör att åklagaren tar över (ÅFS 2005:9 1 §).
+
+### Ny resultatvy
+- **Översikten** visar läget som en mening, tre besked (hur brottet utreds, vem som leder och var åklagarkontakten står), Gör nu i ordning, det som inte får göras och knappar för arbetsmomenten.
+- **En sida per arbetsmoment:** åklagaren, underrättelser, försvarare eller juridiskt biträde, förhöret, gripandet eller kvarhållandet, utredningen, tvångsmedel och avslut. Bara de moment som är aktuella visas.
+- Varje regel är en rad som fälls ut med förklaring och lagrum. Tidsgränser står överst på sidan för det moment de hör till.
+- **Mina svar** visar alla svar. Ett tryck på ett svar ändrar just det, och övriga svar ligger kvar.
+- Verktyget öppnas som en hel vy i stället för i bottenrutan.
+
+### Kontroller
+- `scripts/v24_test.mjs` prövar för alla brottsprofiler att varje fråga som ställs kan ändra resultatet, att svar som inte efterfrågas inte påverkar resultatet och att ledningen är densamma som i FU-ledningsverktyget. För rån prövas alla 13 312 möjliga lägen.
+- Webbläsartestet mäter att varje fråga ryms på en skärm som är 375 gånger 667 punkter.
+
+### Inte ändrat
+- Reglernas text och lagrum är desamma som i 2.3.1. Några regler är delade i två där de förut täckte två lägen.
+- Verktyget anger vad som krävs, till exempel synnerliga skäl, men avgör inte om kravet är uppfyllt.
+
 ## 2.3.1 – 2026-12-16
 
 ### Ung misstänkt: fler frågor och snävare svar
