@@ -4282,5 +4282,735 @@ ny('v05-ockerpantning',[
  ['Penningböter','Straffskalan är böter eller fängelse i högst två år.']],s:'BrB 9:10'}]);
 farre['v05-ockerpantning']='Ovanligt brott utan läst praxis. Ett eget exempel som följer lagtextens rekvisit.';
 
-window.BK_OVNING_DATA26={checked:'2026-12-30',skipAuto:['knivbrott','grovt-knivbrott','v04-arbetsmiljobrott'],sets,farre,lawHash:{"stold":"12re47o","ringa-stold":"ezxvqs","grov-stold":"1o4zpwa","inbrottsstold":"1lslh8a","ran":"gkb4qv","grovt-ran":"ie2h2q","v03-tillgrepp-av-fortskaffningsmedel":"ki26pu","v04-ringa-tillgrepp-av-fortskaffningsmedel":"18xnk76","v03-grovt-tillgrepp-av-fortskaffningsmedel":"1wsiglq","v03-egenmaktigt-forfarande":"aewgz0","v03-grovt-egenmaktigt-forfarande":"1kdyb8i","v03-sjalvtakt":"znn1wy","v03-olovlig-energiavledning":"3uerkq","v03-grov-olovlig-energiavledning":"1pjowi8","knivbrott":"eztiga","grovt-knivbrott":"1o4fe5a","v03-mord":"12xkom","v03-drap":"103qnjx","v03-barnadrap":"p31vty","misshandel":"4jx6cq","ringa-misshandel":"nvuoyy","grov-misshandel":"doituk","synnerligen-grov-misshandel":"1tvagkh","v03-vallande-till-annans-dod":"rl7qpf","v03-grovt-vallande-till-annans-dod":"1forh93","v03-vallande-till-kroppsskada-eller-sjukdom":"1x5cm81","v03-grovt-vallande-till-kroppsskada-eller-sjukdom":"1ao36qr","v03-framkallande-av-fara-for-annan":"lzsjb3","v04-arbetsmiljobrott":"9jbmjt","skadegorelse":"otaob1","ringa-skadegorelse":"1042wlx","grov-skadegorelse":"1aq2hxn","v03-averkan":"dnqt41","v03-tagande-av-olovlig-vag":"1yiyvzs","vald-hot-tjansteman":"11slseb","grovt-vald-hot-tjansteman":"1qrsshp","v05-angrepp-mot-tjansteman":"1k2owdx","v05-grovt-angrepp-mot-tjansteman":"wga18","forolampning-tjansteman":"16v0myr","valdsamt-motstand":"1t9h2n7","v03-overgrepp-i-rattssak":"11uixd8","v03-grovt-overgrepp-i-rattssak":"1kgpjon","v03-skyddande-av-brottsling":"mqatc9","v04-grovt-skyddande-av-brottsling":"m1y6u","v04-rymning":"1gixzca","v04-grov-rymning":"11wtik6","v03-framjande-av-flykt":"1y5jom8","v04-grovt-framjande-av-rymning-eller-flykt":"wf3efq","v15-cover-overtradelse-av-myndighets-bud":"15d3mhy","v15-cover-hindrande-av-forrattning":"1at1365","v03-foregivande-av-allman-stallning":"1rybgtp","v21-foregivande-av-allman-stallning-grovt":"1l3glxp","v05-otillborligt-verkande-vid-rostning":"1mnyjbz","v05-grovt-otillborligt-verkande-vid-rostning":"16kz9c1","v06-tagande-av-otillborlig-forman-vid-rostning":"1mnyjbz","v06-brott-mot-rosthemlighet":"t11fbl","v03-manniskorov":"1khe4qa","v21-manniskorov-mindre-grovt":"1bb5eyc","v03-manniskohandel":"2azynu","v21-manniskohandel-mindre-grovt":"ugt2xi","v03-manniskoexploatering":"1t7kj4y","v04-grov-manniskoexploatering":"1o52iq8","v03-olaga-frihetsberovande":"qto98o","v15-olaga-frihetsberovande-mindre-grovt":"gevhww","v05-barnfridsbrott":"1se291g","v05-grovt-barnfridsbrott":"nxui4o","v05-ringa-barnfridsbrott":"hgh5ok","v03-grov-fridskrankning":"1lv504b","v03-grov-kvinnofridskrankning":"1lv504b","v03-olaga-forfoljelse":"9wnwu9","v15-family-aktenskapstvang":"11ma1f4","v15-family-barnaktenskapsbrott":"11ma1f4","v15-family-aktenskapsresebrott":"9d37v1","v15-family-aktenskapsresebrott-mot-barn":"9d37v1","v15-hedersfortryck":"1ip86ms","v03-olaga-tvang":"1juubgc","v03-grovt-olaga-tvang":"1cgf46h","v15-oskuldskontroll":"1919bqz","v15-intygande-av-sexuell-oskuld":"gh3rph","v03-olaga-hot":"11b8pnw","v03-grovt-olaga-hot":"skndef","v03-krankande-fotografering":"ip1cts","v03-olovlig-identitetsanvandning":"17n32yy","v03-olaga-integritetsintrang":"1wcj09b","v03-grovt-olaga-integritetsintrang":"5w2mhn","hemfridsbrott":"1igo4ky","grovt-hemfridsbrott":"bmzqyv","olaga-intrang":"1igo4ky","grovt-olaga-intrang":"bmzqyv","v15-uppmaning-till-sjalvmord":"1kbd8pp","v15-oaktsam-uppmaning-till-sjalvmord":"a2vtbx","psykiskt-vald":"4bxcxy","ofredande":"yfnzb1","v03-brytande-av-post-eller-telehemlighet":"oi7pjv","v03-intrang-i-forvar":"9n1fw","v03-olovlig-avlyssning":"15mh0fx","v15-brb4-9b":"1rh5e0w","v03-dataintrang":"1pir9ke","v03-grovt-dataintrang":"w8kcv1","bedrageri":"1n9dvm9","ringa-bedrageri":"wb3gqg","grovt-bedrageri":"29iy9v","v04-grovt-fordringsbedrageri":"2ehi9v","v05-olovlig-befattning-med-betalningsverktyg":"1yzd9nq","v05-grov-olovlig-befattning-med-betalningsverktyg":"meel3n","v04-foretagskapning":"n4e9ux","v03-utpressning":"1d9vou9","v04-ringa-utpressning":"1knvv4w","v03-grov-utpressning":"r2ai07","v03-ocker":"1qs45u4","v04-grovt-ocker":"1selgc9","v03-haleri":"1sini0s","v03-grovt-haleri":"xgfytc","v03-haleriforseelse":"1o67k5v","v04-utforselhaleri":"6z3roy","v04-grovt-utforselhaleri":"fagxme","v05-oredligt-forfarande":"d2098x","v05-svindleri":"140egj0","v05-ringa-svindleri":"v9my24","v05-grovt-svindleri":"5ffnzk","v05-ockerpantning":"9wc7s5"}};
+// ---------- Brottsbalken 6 kap. ----------
+const K6={vt:'@v03-valdtakt',vtm:'@v21-valdtakt-mindre-grovt',gvt:'@v03-grov-valdtakt',ovt:'@v03-oaktsam-valdtakt',so:'@v03-sexuellt-overgrepp',som:'@v21-sexuellt-overgrepp-mindre-grovt',gso:'@v03-grovt-sexuellt-overgrepp',oso:'@v03-oaktsamt-sexuellt-overgrepp',vtb:'@v03-valdtakt-mot-barn',gvtb:'@v03-grov-valdtakt-mot-barn',sub:'@v03-sexuellt-utnyttjande-av-barn',sob:'@v03-sexuellt-overgrepp-mot-barn',sobm:'@v21-sexuellt-overgrepp-mot-barn-mindre-grovt',gsob:'@v04-grovt-sexuellt-overgrepp-mot-barn',sav:'@v15-family-samlag-med-avkomling',ssy:'@v15-family-samlag-med-syskon',pos:'@v03-utnyttjande-av-barn-for-sexuell-posering',gpos:'@v04-grovt-utnyttjande-av-barn-for-sexuell-posering',bkop:'@v04-utnyttjande-av-barn-genom-kop-av-sexuell-handling',bkopm:'@v21-utnyttjande-av-barn-kop-mindre-grovt',sof:'@v03-sexuellt-ofredande',gsof:'@v04-grovt-sexuellt-ofredande',sofb:'@v04-sexuellt-ofredande-mot-barn',gsofb:'@v04-grovt-sexuellt-ofredande-mot-barn',kon:'@v04-kontakt-for-att-traffa-ett-barn-i-sexuellt-syfte',kop:'@v03-kop-av-sexuell-tjanst',kpl:'@v03-koppleri',gkpl:'@v03-grovt-koppleri'};
+
+ny('v03-valdtakt',[
+{t:'typ',k:'p',n:2,q:'En man misstänker att hans sambo har varit otrogen. Mot hennes uttryckliga vilja, och med våld, håller han fast henne och för in två fingrar i hennes underliv och ”gräver runt” för att kontrollera saken. Det hela går fort. Hur bedömde HD gärningen?',a:[
+ [K6.vt,'HD fann att handlingen var en sexuell handling jämförlig med samlag, även om syftet var kontroll. Eftersom den utfördes med våld mot hennes uttryckliga vilja och var förödmjukande var brottet inte mindre grovt.'],
+ [K6.vtm,'HD fann att våldet, hennes uttryckliga nej och det förödmjukande syftet gjorde att den lindrigare straffskalan inte skulle tillämpas.'],
+ [K6.so,'Att föra in fingrar i underlivet är enligt HD jämförligt med samlag, och då är brottet våldtäkt.'],
+ ['@misshandel','HD fann att handlingen var sexuell i lagens mening, oavsett att syftet var att kontrollera henne.']],s:'NJA 2013 s. 548'},
+{t:'typ',k:'e',n:1,q:'Efter en fest somnar en kvinna i en soffa. En man som också var på festen drar av henne byxorna och genomför ett vaginalt samlag med henne medan hon sover. Hon vaknar först när han är klar. Vilket brott?',a:[
+ [K6.vt,'Han genomför ett samlag med en person som inte deltar frivilligt. Den som utnyttjas när hon sover kan enligt 6 kap. 1 § första stycket 2 aldrig anses delta frivilligt.'],
+ [K6.ovt,'Han vet att hon sover. Då är det uppsåt och inte oaktsamhet i fråga om att hon inte deltar frivilligt.'],
+ [K6.so,'Samlag omfattas av 1 §. Sexuellt övergrepp gäller andra sexuella handlingar än de som avses där.'],
+ [K6.sof,'Sexuellt ofredande gäller bara i andra fall än de som avses tidigare i kapitlet.']],s:'BrB 6:1'},
+{t:'typ',k:'e',n:1,q:'En man följer efter en kvinna som går hem genom en park. Han slår henne i ansiktet, trycker ned henne på marken, håller fast hennes armar och genomför ett vaginalt samlag med henne medan hon skriker och försöker ta sig loss. Han har inget tillhygge och är ensam. Vilket brott?',a:[
+ [K6.vt,'Han genomför ett samlag med en person som inte deltar frivilligt. Deltagandet är en följd av misshandel och annat våld, och då kan det aldrig anses frivilligt.'],
+ [K6.gvt,'För grovt brott ska särskilt beaktas våld eller hot av särskilt allvarlig art, flera gärningsmän eller särskild hänsynslöshet eller råhet. Uppgifterna här visar inget av det utöver det våld som en sådan gärning typiskt innefattar.'],
+ [K6.vtm,'Ett överfall med slag och fasthållning är inte ett sådant undantagsfall som den lindrigare straffskalan är till för.'],
+ ['@misshandel','Våldet är medlet för att genomföra samlaget. Gärningen bedöms enligt 6 kap. 1 §.']],s:'BrB 6:1'},
+{t:'typ',k:'e',n:1,q:'En kvinna följer med en man hem. När han börjar klä av henne säger hon tydligt ”nej, jag vill inte” och börjar gråta. Han svarar ”kom igen nu” och genomför ett vaginalt samlag medan hon ligger stel och gråter. Han använder inget våld och säger inget som skrämmer henne. Vilket brott?',a:[
+ [K6.vt,'Han genomför ett samlag med en person som inte deltar frivilligt. Sedan 2018 krävs varken våld eller hot. Hon har uttryckligen sagt nej, och han vet det.'],
+ ['Inget brott, eftersom han inte använde våld eller tvång','Sedan 2018 är det avgörande om deltagandet är frivilligt, inte om våld eller tvång har använts.'],
+ [K6.ovt,'Hon har sagt nej och gråter. Han vet alltså att hon inte deltar frivilligt, och då är det uppsåt.'],
+ [K6.so,'Samlag omfattas av 1 §, inte av 2 §.']],s:'BrB 6:1'},
+{t:'typ',k:'e',n:2,q:'En kvinna har druckit så mycket att hon inte kan stå upp eller prata sammanhängande. En man som ser det bär in henne i ett sovrum, lägger henne på sängen och genomför ett analt samlag med henne. Hon förmår varken säga något eller göra motstånd. Vilket brott?',a:[
+ [K6.vt,'Han utnyttjar otillbörligt att hon på grund av berusning befinner sig i en särskilt utsatt situation. Då kan hon enligt 6 kap. 1 § första stycket 2 aldrig anses delta frivilligt.'],
+ ['Inget brott, eftersom hon inte sa nej','Den som på grund av berusning är i en särskilt utsatt situation och utnyttjas kan aldrig anses delta frivilligt.'],
+ [K6.ovt,'Han ser hennes tillstånd och utnyttjar det. Det är uppsåt.'],
+ [K6.so,'Analt samlag omfattas uttryckligen av 1 §.']],s:'BrB 6:1'},
+{t:'typ',k:'f',n:3,q:'En man har fått nakenbilder av en vuxen kvinna. Han skriver till henne att han lägger ut bilderna med hennes namn på nätet om hon inte filmar när hon för in ett föremål i sitt underliv och skickar filmen till honom. Av rädsla gör hon det samma kväll, ensam hemma, och skickar filmen. Han ser den först efteråt. Vilket brott?',a:[
+ [K6.vt,'Sedan 2022 döms också den som förmår en person som inte deltar frivilligt att företa en sexuell handling som är jämförlig med samlag. Enligt förarbetena gäller det just när gärningsmannen varken deltar fysiskt eller i realtid. Hennes deltagande är en följd av hot om brottslig gärning och är därför aldrig frivilligt.'],
+ ['Inget sexualbrott, eftersom han inte var med när handlingen utfördes','Så var rättsläget före 2022, se NJA 2018 s. 1103. Lagen ändrades för att täcka just dessa fall.'],
+ [K6.sof,'Sexuellt ofredande gäller bara i andra fall än de som avses tidigare i kapitlet. Här är handlingen jämförlig med samlag.'],
+ ['@v03-olaga-integritetsintrang','Han har inte spridit bilderna. Han har använt dem för att förmå henne till en sexuell handling.']],s:'prop. 2021/22:231 s. 84–85, BrB 6:1'},
+{t:'grans',n:2,q:'I vilka tre situationer kan en person enligt lagtexten aldrig anses delta frivilligt?',a:[
+ ['När deltagandet är en följd av våld eller vissa hot, när gärningsmannen otillbörligt utnyttjar en särskilt utsatt situation, och när gärningsmannen allvarligt missbrukar en beroendeställning','Det är punkterna 1–3 i 6 kap. 1 § första stycket.'],
+ ['När personen är under arton år, berusad eller gift med någon annan','Ålder under arton år och äktenskap nämns inte. Berusning räknas bara om den innebär en särskilt utsatt situation som utnyttjas otillbörligt.'],
+ ['När personen har sagt nej, har somnat eller har ångrat sig efteråt','Ånger i efterhand gör inte deltagandet ofrivilligt.'],
+ ['När personen inte uttryckligen har sagt ja','Frivillighet kan komma till uttryck genom ord, handling eller på annat sätt. De tre punkterna gäller andra situationer.']],s:'BrB 6:1'},
+{t:'grans',n:3,q:'Krävs det penetration för att det ska vara fråga om ett vaginalt, analt eller oralt samlag i lagens mening?',a:[
+ ['Nej, det räcker med beröring, till exempel att med tungan vidröra en kvinnas underliv','Det anges i förarbetena till 2022 års ändring av samlagsbegreppet.'],
+ ['Ja, alltid','Enligt förarbetena krävs inte penetration.'],
+ ['Ja, utom vid oralt samlag','Inte heller vaginalt eller analt samlag kräver penetration.'],
+ ['Frågan är inte reglerad','Förarbetena till 2022 års lagändring behandlar den uttryckligen.']],s:'prop. 2021/22:231 s. 84'},
+{t:'stadie',n:2,q:'Vilka förstadier och liknande gärningar är straffbara vid våldtäkt?',a:[
+ ['Försök, förberedelse och stämpling samt underlåtenhet att avslöja eller förhindra brottet','Det framgår av 6 kap. 15 §.'],
+ ['Bara försök','Också förberedelse, stämpling och underlåtenhet att avslöja eller förhindra brottet är straffbart.'],
+ ['Försök och förberedelse men inte stämpling','Också stämpling är straffbar.'],
+ ['Inga','Försök, förberedelse, stämpling och underlåtenhet att avslöja eller förhindra är straffbart.']],s:'BrB 6:15'},
+{t:'straff',n:1,q:'Vilken straffskala har våldtäkt av normalgraden?',a:[
+ ['Fängelse i lägst tre och högst sex år','Det framgår av 6 kap. 1 § första stycket.'],
+ ['Fängelse i lägst två och högst sex år','Det var den tidigare straffskalan. Minimistraffet är numera tre år.'],
+ ['Fängelse i lägst sex månader och högst fyra år','Det är straffskalan för mindre grovt brott.'],
+ ['Fängelse i lägst fem och högst tolv år','Det är straffskalan för grov våldtäkt.']],s:'BrB 6:1'}]);
+
+ny('v21-valdtakt-mindre-grovt',[
+{t:'typ',k:'p',n:3,q:'Fem vänner sover över i samma säng, alla med kläderna på. Två av dem har aldrig flörtat med varandra. Under natten för den ene in sina fingrar i den andras underliv och för hennes hand mot sin penis. Det pågår i några sekunder. Han slutar genast när hon visar att hon inte vill. Inget våld och inga förödmjukande inslag förekommer. Hur rubricerade HD gärningen?',a:[
+ [K6.vtm,'HD fann att handlingen var jämförlig med samlag och alltså våldtäkt, men att brottet var mindre grovt: inget våld eller hot, inga förnedrande inslag, ett kortvarigt förlopp och han avbröt så fort hon visade att det var oönskat.'],
+ [K6.vt,'HD bedömde brottet som mindre grovt med hänsyn till det kortvariga förloppet och att han avbröt genast.'],
+ [K6.so,'Att föra in fingrar i underlivet är enligt HD jämförligt med samlag. Då är det våldtäkt, låt vara mindre grovt brott.'],
+ [K6.sof,'Handlingen är en sexuell handling jämförlig med samlag och bedöms enligt 1 §.']],s:'NJA 2025 s. 818'},
+{t:'typ',k:'p',n:3,q:'En kvinna går med på att ha sex med sin man. Under tiden för han upp två fingrar i hennes underliv, inte som en del av det sexuella utan för att känna efter om hon har en annan mans sperma i sig. Han förstår att hon inte vill bli kontrollerad på det sättet men gör det ändå. Hon reagerar omedelbart. Hur bedömde HD just den handlingen?',a:[
+ [K6.vtm,'HD fann att kontrollen tydligt skilde sig från det hon frivilligt deltog i och på ett grundläggande sätt förändrade situationen. Den handlingen var därför inte frivillig. Brottet bedömdes som våldtäkt, mindre grovt brott.'],
+ ['Inget brott, eftersom hon deltog frivilligt i det sexuella umgänget','HD fann att frivilligt deltagande i vissa sexuella handlingar inte gör andra, tydligt avvikande handlingar vid samma tillfälle frivilliga.'],
+ [K6.so,'Att föra in fingrar i underlivet är jämförligt med samlag, och då tillämpas 1 §.'],
+ [K6.ovt,'Det var klarlagt att han förstod att hon inte ville bli utsatt för kontrollen.']],s:'NJA 2024 s. 106'},
+{t:'typ',k:'p',n:3,q:'En man arbetar på ett boende för en kvinna med intellektuell funktionsnedsättning, motsvarande en mental ålder på 9–12 år. Han är i praktiken den enda som arbetar med henne. Under lång tid har han vaginala och orala samlag med henne på boendet. Det är inte visat annat än att det skedde inom ramen för en kärleksrelation. Hur bedömde HD:s majoritet gärningarna?',a:[
+ [K6.vtm,'HD fann att han otillbörligt utnyttjade att hon på grund av funktionsnedsättningen och omständigheterna befann sig i en särskilt utsatt situation. Det var våldtäkt, och brotten bedömdes som mindre grova. Två justitieråd var skiljaktiga.'],
+ ['Inget brott, eftersom det var en kärleksrelation','HD fann att hon inte hade samma möjlighet som andra att sätta gränser och att han otillbörligt utnyttjade det.'],
+ [K6.gvt,'HD bedömde brotten som mindre grova.'],
+ [K6.so,'Vaginala och orala samlag omfattas av 1 §.']],s:'NJA 2025 s. 575'},
+{t:'grans',n:2,q:'Vilka omständigheter har HD pekat på när en våldtäkt har bedömts som mindre grov?',a:[
+ ['Att våld eller hot inte har förekommit, att det inte har funnits förödmjukande eller förnedrande inslag utöver handlingen i sig, att förloppet har varit kortvarigt och att gärningsmannen har avbrutit så snart den andra visat att det var oönskat','Det är de omständigheter HD lyfter fram i NJA 2025 s. 818 och, med hänvisning till NJA 2008 s. 482 I, i NJA 2013 s. 548.'],
+ ['Att parterna är gifta eller sambor','En relation gör inte i sig brottet mindre grovt.'],
+ ['Att gärningsmannen var berusad','Berusning hos gärningsmannen är inget skäl för den lindrigare straffskalan.'],
+ ['Att målsäganden inte anmälde genast','När anmälan gjordes påverkar inte rubriceringen.']],s:'NJA 2025 s. 818'},
+{t:'straff',n:1,q:'Vilken straffskala gäller för våldtäkt som är mindre grovt brott?',a:[
+ ['Fängelse i lägst sex månader och högst fyra år','Det framgår av 6 kap. 1 § andra stycket.'],
+ ['Fängelse i högst fyra år','Sedan 2022 finns ett minimistraff på sex månader.'],
+ ['Fängelse i lägst tre och högst sex år','Det är straffskalan för normalgraden.'],
+ ['Böter eller fängelse i högst två år','Straffskalan är fängelse i sex månader till fyra år.']],s:'BrB 6:1'}]);
+farre['v21-valdtakt-mindre-grovt']='Tre typexempel, alla lästa HD-avgöranden. Egna exempel ges inte, eftersom gränsen mot normalgraden är en helhetsbedömning.';
+
+ny('v03-grov-valdtakt',[
+{t:'typ',k:'p',n:2,q:'En kvinna sover över hos en bekant. Hon väcks av att han håller i hennes hår och riktar en omkring 15 centimeter lång kniv med spetsen mot hennes hals. Han säger att han hugger henne om hon inte gör som han vill. Under ungefär en halvtimme tvingar han henne till samlag och oralsex, med kniven nära hennes kropp nästan hela tiden. Något annat våld förekommer inte. Hur rubricerade HD gärningen?',a:[
+ [K6.gvt,'HD fann att knivhotet var av särskilt allvarligt slag och att det, tillsammans med att övergreppet inte var kortvarigt och innefattade flera sexuella inslag, gjorde brottet grovt.'],
+ [K6.vt,'Hovrätten bedömde det så, men HD ändrade: knivhotet tillsammans med varaktigheten och de flera sexuella inslagen gjorde brottet grovt.'],
+ [K6.vtm,'Ett knivhot under en halvtimme är långt ifrån ett mindre grovt brott.'],
+ ['@v03-grovt-olaga-tvang','Tvånget var medlet för att genomföra samlagen. Gärningen bedöms enligt 6 kap. 1 §.']],s:'NJA 2022 s. 75'},
+{t:'typ',k:'p',n:2,q:'En kvinna sitter i en bil med två män. Hon är så påverkad av alkohol och narkotika att hon är sömndrucken och tidvis handlingsförlamad. Båda männen utför sexuella handlingar med henne i bilen. Sedan genomför den ene ett samlag med henne medan den andre står utanför. Därefter lyfter de tillsammans över henne till baksätet, där den andre genomför ett samlag. Hur rubricerade HD gärningen för den förste mannen?',a:[
+ [K6.gvt,'HD fann att fler än en hade förgripit sig på henne, delvis gemensamt och delvis var för sig men i en följd och i varandras omedelbara närhet. Med hänsyn till det och omständigheterna i övrigt var våldtäkten grov.'],
+ [K6.vt,'Hovrätten bedömde det så, men HD ändrade till grov våldtäkt eftersom fler än en hade förgripit sig på henne.'],
+ ['Två skilda brott av normalgraden, ett för varje man','HD såg det som att fler än en förgrep sig på henne, vilket särskilt ska beaktas vid bedömningen av om brottet är grovt.'],
+ [K6.gso,'Samlag omfattas av 1 §, inte av 2 §.']],s:'NJA 2016 s. 819'},
+{t:'grans',n:2,q:'Vilka omständigheter ska särskilt beaktas vid bedömningen av om en våldtäkt är grov?',a:[
+ ['Om gärningsmannen har använt våld eller hot av särskilt allvarlig art, om fler än en har förgripit sig på offret eller på annat sätt deltagit i övergreppet, eller om gärningsmannen med hänsyn till tillvägagångssättet, offrets låga ålder eller annars har visat särskild hänsynslöshet eller råhet','Det framgår av 6 kap. 1 § tredje stycket.'],
+ ['Bara om vapen har använts','Också flera gärningsmän och särskild hänsynslöshet eller råhet ska beaktas.'],
+ ['Om gärningen har skett utomhus','Platsen nämns inte.'],
+ ['Om gärningsmannen och offret inte kände varandra','Det nämns inte som särskild omständighet.']],s:'BrB 6:1'},
+{t:'grans',n:3,q:'Kan den som själv bara har genomfört ett av flera övergrepp dömas för grov våldtäkt på grund av att fler än en har förgripit sig på offret?',a:[
+ ['Ja, om hans uppsåt omfattar att det var flera som förgrep sig på offret','Det uttalade HD med hänvisning till förarbetena. Det krävs inte heller att alla kan dömas som gärningsmän.'],
+ ['Nej, han måste själv ha genomfört alla övergreppen','Det räcker att fler än en har förgripit sig på offret och att hans uppsåt omfattar det.'],
+ ['Ja, oavsett vad han kände till','Hans uppsåt måste omfatta att det var flera som förgrep sig på offret.'],
+ ['Nej, då döms alla för medhjälp','Den som har genomfört samlaget döms som gärningsman.']],s:'NJA 2016 s. 819'},
+{t:'straff',n:1,q:'Vilken straffskala har grov våldtäkt?',a:[
+ ['Fängelse i lägst fem och högst tolv år','Det framgår av 6 kap. 1 § tredje stycket. Maximistraffet höjdes 2026 från tio till tolv år.'],
+ ['Fängelse i lägst fem och högst tio år','Det var straffskalan före 2026 års höjning av maximistraffet.'],
+ ['Fängelse i lägst fyra och högst tio år','Det var en ännu äldre straffskala.'],
+ ['Fängelse i lägst tre och högst sex år','Det är straffskalan för normalgraden.']],s:'BrB 6:1, prop. 2025/26:218 s. 88'}]);
+farre['v03-grov-valdtakt']='Två typexempel, båda lästa HD-avgöranden. Gränsen är en helhetsbedömning, så egna exempel ges inte.';
+
+ny('v03-oaktsam-valdtakt',[
+{t:'typ',k:'p',n:3,q:'En man får sova över hos en kvinna. Hon har i förväg skickat ett meddelande till honom om att hon inte vill ha sex. De lägger sig i samma säng. Han börjar röra vid henne, för in fingrar i hennes underliv och genomför ett samlag. Hon är passiv hela tiden, och han är osäker på om hon sover. Han inser att det finns en risk att hon inte vill, men fortsätter. Det går inte att bevisa att han var likgiltig inför den risken. Hur bedömde HD gärningen?',a:[
+ [K6.ovt,'HD fann att uppsåt inte var visat men att han hade insett risken för att hon inte deltog frivilligt och ändå genomfört handlingarna. Han var medvetet oaktsam, vilket i regel är grov oaktsamhet.'],
+ [K6.vt,'HD ogillade åtalet för våldtäkt eftersom det fanns kvarstående tvivel om han var likgiltig inför att hon inte deltog frivilligt.'],
+ ['Inget brott, eftersom hon inte sa nej under tiden','Passivitet är inte ett uttryck för frivillighet. Han insåg risken och tog den.'],
+ [K6.oso,'Samlag och fingrar i underlivet är handlingar som avses i 1 §, och då är det oaktsamma brottet oaktsam våldtäkt.']],s:'NJA 2019 s. 668'},
+{t:'grans',n:3,q:'En man och en kvinna har en sexuell relation. En natt har de först sex som hon deltar frivilligt i. När han då tar ett grepp om hennes hals visar hon att hon inte vill, och han slutar genast. Senare samma natt deltar hon inte frivilligt i oralsex och samlag, men hon är passiv och säger inte ifrån. Det är inte utrett att han misstänkte att hon inte ville. Hur bedömde HD åtalet för oaktsam våldtäkt?',a:[
+ ['Han frikändes: det fanns inte tydligt stöd för att han borde ha förstått, och den oaktsamhet som möjligen fanns var i vart fall inte så påfallande klandervärd att den var grov','HD uttalade att omedveten oaktsamhet kan räcka, men bara om den är grov.'],
+ ['Han dömdes för oaktsam våldtäkt, eftersom all oaktsamhet räcker','Lagen kräver grov oaktsamhet.'],
+ ['Han dömdes för våldtäkt','Det var inte utrett att han ens misstänkte att hon inte deltog frivilligt.'],
+ ['Han frikändes, eftersom omedveten oaktsamhet aldrig kan räcka','Omedveten oaktsamhet kan räcka om den är grov. Här var den inte det.']],s:'NJA 2022 s. 237'},
+{t:'grans',n:2,q:'Vad är det gärningsmannen ska ha varit grovt oaktsam om för att dömas för oaktsam våldtäkt?',a:[
+ ['Omständigheten att den andra personen inte deltar frivilligt','Det framgår av 6 kap. 1 a §. Själva den sexuella handlingen ska vara uppsåtlig.'],
+ ['Att en sexuell handling över huvud taget äger rum','Den sexuella handlingen ska vara uppsåtlig. Oaktsamheten gäller frivilligheten.'],
+ ['Den andra personens ålder','Oaktsamhet om ålder regleras i 6 kap. 13 §.'],
+ ['Risken för graviditet eller smitta','Oaktsamheten gäller att den andra inte deltar frivilligt.']],s:'BrB 6:1 a'},
+{t:'grans',n:3,q:'När ska det inte dömas till ansvar för oaktsam våldtäkt, trots att gärningsmannen har varit grovt oaktsam?',a:[
+ ['När gärningen med hänsyn till omständigheterna är mindre allvarlig','Det framgår av 6 kap. 1 a § andra stycket. Enligt HD bör ansvar normalt inte komma i fråga om gärningen vid uppsåt hade bedömts som mindre grovt brott.'],
+ ['När parterna är gifta','Någon sådan regel finns inte.'],
+ ['När gärningsmannen är under 21 år','Någon sådan regel finns inte.'],
+ ['Aldrig, ansvar följer alltid','Andra stycket innehåller ett uttryckligt undantag.']],s:'BrB 6:1 a, NJA 2019 s. 668'},
+{t:'stadie',n:3,q:'Är försök till oaktsam våldtäkt straffbart?',a:[
+ ['Nej, oaktsam våldtäkt nämns inte i 6 kap. 15 §','Bara de uppsåtliga brotten räknas upp där.'],
+ ['Ja, på samma sätt som vid våldtäkt','Oaktsam våldtäkt finns inte med i uppräkningen.'],
+ ['Ja, men bara förberedelse','Oaktsam våldtäkt finns inte med i uppräkningen.'],
+ ['Ja, om gärningen är grov','Någon grov grad av oaktsam våldtäkt finns inte.']],s:'BrB 6:15'},
+{t:'straff',n:1,q:'Vilken straffskala har oaktsam våldtäkt?',a:[
+ ['Fängelse i högst fyra år','Det framgår av 6 kap. 1 a §.'],
+ ['Fängelse i lägst tre och högst sex år','Det är straffskalan för våldtäkt.'],
+ ['Böter eller fängelse i högst två år','Böter ingår inte, och straffmaximum är fyra år.'],
+ ['Fängelse i lägst sex månader och högst fyra år','Något särskilt minimistraff anges inte.']],s:'BrB 6:1 a'}]);
+farre['v03-oaktsam-valdtakt']='Ett typexempel ur HD:s första avgörande om brottet. Bedömningen av grov oaktsamhet är så beroende av det enskilda fallet att egna exempel inte ges.';
+
+ny('v03-sexuellt-overgrepp',[
+{t:'typ',k:'p',n:3,q:'En kvinna ligger nästan naken och sover eller är medvetslös. En man placerar sin penis alldeles intill hennes mun, utan att den rör vid henne. Hur bedömde HD gärningen?',a:[
+ [K6.so,'HD fann att agerandet, trots att ingen fysisk beröring skedde, hade en påtaglig sexuell prägel och tydligt var ägnat att kränka hennes sexuella integritet. Det var en sexuell handling enligt 6 kap. 2 §.'],
+ [K6.sof,'HD fann att det var en sexuell handling i lagens mening, och då tillämpas 2 § före bestämmelsen om sexuellt ofredande.'],
+ [K6.vt,'Åtalet och domen gällde en annan sexuell handling än samlag eller därmed jämförlig handling. Någon beröring skedde inte.'],
+ ['Inget brott, eftersom han aldrig rörde vid henne','HD fann att en sexuell handling inte alltid kräver fysisk beröring.']],s:'NJA 2024 s. 194'},
+{t:'typ',k:'e',n:2,q:'På en fest har en kvinna somnat på en säng. En man lägger sig bredvid henne, för in handen innanför hennes trosor och smeker hennes könsorgan under ett par minuter utan att föra in fingrarna. Hon vaknar och knuffar bort honom. Vilket brott?',a:[
+ [K6.so,'Han genomför en annan sexuell handling än samlag eller därmed jämförlig handling med en person som inte deltar frivilligt. Den som utnyttjas när hon sover kan aldrig anses delta frivilligt.'],
+ [K6.sof,'En varaktig beröring av könsorganet är en sexuell handling. Sexuellt ofredande gäller bara i andra fall än de som avses tidigare i kapitlet.'],
+ [K6.vt,'Uppgifterna anger att fingrarna inte fördes in. HD har i NJA 2008 s. 1096 II bedömt en beröring av könsorganet utan penetration som inte jämförlig med samlag.'],
+ ['@ofredande','Handlingen är sexuell och bedöms enligt 6 kap.']],s:'BrB 6:2'},
+{t:'grans',n:3,q:'HD har prövat hur det ska rubriceras att en arbetsgivare onanerade åt en 17-årig anställd. Är en sådan handling enligt HD normalt jämförlig med samlag?',a:[
+ ['Nej, att onanera åt en annan person är i de flesta fall inte en kränkning jämförlig med den vid ett påtvingat samlag','HD bedömde därför gärningen enligt 2 §, som då hette sexuellt tvång och i dag heter sexuellt övergrepp.'],
+ ['Ja, alltid','HD uttalade, med hänvisning till förarbetena, att det i de flesta fall inte är så.'],
+ ['Ja, om offret är under arton år','Åldern ändrade inte bedömningen i målet.'],
+ ['Frågan har inte prövats','HD prövade den i NJA 2008 s. 482 II.']],s:'NJA 2008 s. 482'},
+{t:'grans',n:2,q:'Vad skiljer sexuellt övergrepp från våldtäkt?',a:[
+ ['Sexuellt övergrepp gäller andra sexuella handlingar än samlag och handlingar som med hänsyn till kränkningens allvar är jämförliga med samlag','Kravet på att den andra inte deltar frivilligt är detsamma.'],
+ ['Vid sexuellt övergrepp krävs inte att deltagandet är ofrivilligt','Kravet på ofrivillighet är detsamma i 1 § och 2 §.'],
+ ['Sexuellt övergrepp gäller bara mot barn','Mot barn finns särskilda bestämmelser i 4–6 §§.'],
+ ['Sexuellt övergrepp kräver våld','Varken våldtäkt eller sexuellt övergrepp kräver våld.']],s:'BrB 6:2'},
+{t:'stadie',n:2,q:'Är försök till sexuellt övergrepp straffbart?',a:[
+ ['Ja, försök är straffbart, men inte förberedelse eller stämpling','Det framgår av 6 kap. 15 §.'],
+ ['Nej','Försök till sexuellt övergrepp nämns i 6 kap. 15 § första stycket.'],
+ ['Ja, och även förberedelse och stämpling','Förberedelse och stämpling gäller bara de brott som räknas upp i andra stycket.'],
+ ['Bara vid grovt brott','Försök är straffbart vid både normalgraden och grovt brott.']],s:'BrB 6:15'},
+{t:'straff',n:1,q:'Vilken straffskala har sexuellt övergrepp av normalgraden?',a:[
+ ['Fängelse i lägst sex månader och högst två år','Det framgår av 6 kap. 2 § första stycket.'],
+ ['Fängelse i högst två år','Sedan 2022 finns ett minimistraff på sex månader.'],
+ ['Fängelse i högst ett år','Det är straffskalan för mindre grovt brott.'],
+ ['Fängelse i lägst ett och högst sex år','Det är straffskalan för grovt brott.']],s:'BrB 6:2'}]);
+farre['v03-sexuellt-overgrepp']='Två typexempel: ett läst HD-avgörande och ett eget. Gränsen mot våldtäkt (jämförligt med samlag) och mot sexuellt ofredande avgörs i det enskilda fallet.';
+
+ny('v21-sexuellt-overgrepp-mindre-grovt',[
+{t:'straff',n:1,q:'Vilken straffskala gäller för sexuellt övergrepp som är mindre grovt brott?',a:[
+ ['Fängelse i högst ett år','Det framgår av 6 kap. 2 § andra stycket.'],
+ ['Böter eller fängelse i högst ett år','Böter ingår inte i straffskalan.'],
+ ['Fängelse i lägst sex månader och högst två år','Det är straffskalan för normalgraden.'],
+ ['Fängelse i högst sex månader','Straffmaximum är ett år.']],s:'BrB 6:2'},
+{t:'ovrigt',n:2,q:'Är ”sexuellt övergrepp, mindre grovt brott” en egen brottsbeteckning i lagtexten?',a:[
+ ['Nej, lagen anger bara en lindrigare straffskala för sexuellt övergrepp om brottet är mindre grovt','Brottsbeteckningen är sexuellt övergrepp. I domslut anges ofta tillägget mindre grovt brott.'],
+ ['Ja, brottet heter sexuellt ofredande','Sexuellt ofredande är ett annat brott i 10 §.'],
+ ['Ja, brottet heter ringa sexuellt övergrepp','Någon sådan brottsbeteckning finns inte.'],
+ ['Ja, brottet heter sexuellt tvång','Sexuellt tvång var den äldre beteckningen på brottet i 2 §.']],s:'BrB 6:2'}]);
+farre['v21-sexuellt-overgrepp-mindre-grovt']='Ingen läst praxis om var gränsen mot normalgraden går efter 2022 års ändringar. Därför finns inga typexempel.';
+
+ny('v03-grovt-sexuellt-overgrepp',[
+{t:'grans',n:2,q:'Vilka omständigheter ska särskilt beaktas vid bedömningen av om ett sexuellt övergrepp är grovt?',a:[
+ ['Samma som vid grov våldtäkt: våld eller hot av särskilt allvarlig art, att fler än en har förgripit sig på offret eller deltagit, eller särskild hänsynslöshet eller råhet','Det framgår av 6 kap. 2 § tredje stycket.'],
+ ['Bara offrets ålder','Låg ålder är en av flera omständigheter.'],
+ ['Om handlingen är jämförlig med samlag','Då är brottet våldtäkt, inte grovt sexuellt övergrepp.'],
+ ['Om gärningen har filmats','Det nämns inte uttryckligen i lagtexten.']],s:'BrB 6:2'},
+{t:'grans',n:3,q:'En arbetsgivare utsatte en 17-årig anställd för en sexuell handling enligt 2 §. Räckte den anställdes ålder och arbetsgivarens ansvar för honom enligt HD för att brottet skulle vara grovt?',a:[
+ ['Nej, det var inte tillräckligt för att han skulle anses ha visat särskild hänsynslöshet','HD bedömde brottet enligt normalgraden.'],
+ ['Ja, brott mot någon under arton år är alltid grovt','Någon sådan regel finns inte.'],
+ ['Ja, eftersom han var arbetsgivare','HD fann att det inte räckte.'],
+ ['HD prövade inte frågan','HD prövade den uttryckligen.']],s:'NJA 2008 s. 482'},
+{t:'straff',n:1,q:'Vilken straffskala har grovt sexuellt övergrepp?',a:[
+ ['Fängelse i lägst ett och högst sex år','Det framgår av 6 kap. 2 § tredje stycket.'],
+ ['Fängelse i lägst sex månader och högst sex år','Minimistraffet är ett år.'],
+ ['Fängelse i lägst fem och högst tolv år','Det är straffskalan för grov våldtäkt.'],
+ ['Fängelse i lägst sex månader och högst två år','Det är straffskalan för normalgraden.']],s:'BrB 6:2'}]);
+farre['v03-grovt-sexuellt-overgrepp']='Ingen läst praxis där grovt sexuellt övergrepp döms ut enligt nu gällande lydelse. Gränsen är en helhetsbedömning.';
+
+ny('v03-oaktsamt-sexuellt-overgrepp',[
+{t:'grans',n:2,q:'Vad skiljer oaktsamt sexuellt övergrepp från sexuellt övergrepp?',a:[
+ ['Gärningsmannen har inte uppsåt till men är grovt oaktsam beträffande att den andra personen inte deltar frivilligt','Det framgår av 6 kap. 3 §.'],
+ ['Den sexuella handlingen har skett av misstag','Den sexuella handlingen ska vara uppsåtlig. Oaktsamheten gäller frivilligheten.'],
+ ['Gärningsmannen har varit oaktsam om den andres ålder','Oaktsamhet om ålder regleras i 6 kap. 13 §.'],
+ ['Det räcker med vanlig oaktsamhet','Lagen kräver grov oaktsamhet.']],s:'BrB 6:3'},
+{t:'grans',n:3,q:'Finns det något undantag från ansvar för oaktsamt sexuellt övergrepp?',a:[
+ ['Ja, om gärningen med hänsyn till omständigheterna är mindre allvarlig ska det inte dömas till ansvar','Det framgår av 6 kap. 3 § andra stycket.'],
+ ['Nej','Andra stycket innehåller ett uttryckligt undantag.'],
+ ['Ja, om parterna är gifta','Någon sådan regel finns inte.'],
+ ['Ja, om gärningsmannen ber om ursäkt','Någon sådan regel finns inte.']],s:'BrB 6:3'},
+{t:'straff',n:1,q:'Vilken straffskala har oaktsamt sexuellt övergrepp?',a:[
+ ['Fängelse i högst fyra år','Det framgår av 6 kap. 3 §.'],
+ ['Fängelse i lägst sex månader och högst två år','Det är straffskalan för det uppsåtliga brottet.'],
+ ['Böter eller fängelse i högst ett år','Straffskalan är fängelse i högst fyra år.'],
+ ['Fängelse i högst ett år','Straffmaximum är fyra år.']],s:'BrB 6:3'}]);
+farre['v03-oaktsamt-sexuellt-overgrepp']='Ingen läst praxis om brottet. Bedömningen av grov oaktsamhet är beroende av det enskilda fallet.';
+
+ny('v03-valdtakt-mot-barn',[
+{t:'typ',k:'p',n:3,q:'En vuxen man har länge sökt kontakt med en elvaårig flicka på nätet. I en videochatt, där han ser henne i realtid, instruerar han henne att posera naken och att föra upp en penna och sedan en ficklampa i sitt underliv, medan han spelar in. Han är inte på samma plats som hon. Hur rubricerade HD gärningen?',a:[
+ [K6.vtb,'HD fann att han genom att i realtid instruera och titta hade genomfört den sexuella handlingen med henne, och att den med hänsyn till kränkningens allvar var jämförlig med samlag: hon var elva år, penetrerade sig själv med föremål, instruktionerna var förödmjukande och han dokumenterade det.'],
+ [K6.sob,'HD fann att handlingen var jämförlig med samlag, och då är brottet våldtäkt mot barn.'],
+ [K6.pos,'Han dömdes också för det, men den del där hon förde in föremål i underlivet var en sexuell handling jämförlig med samlag.'],
+ ['Inget brott enligt 4–6 §§, eftersom han inte var på samma plats','HD fann att den som instruerar och ser på i realtid genomför handlingen med barnet.']],s:'NJA 2021 s. 827'},
+{t:'typ',k:'p',n:3,q:'En ung man förmår en flicka till bland annat ett samlag genom att lova betalning. Hon är under femton år. Han vet inte hur gammal hon är, men det fanns tydliga varningssignaler om hennes ålder som han inte kontrollerade. Hur bedömde HD gärningen?',a:[
+ [K6.vtb,'HD fann att han var oaktsam om att hon inte hade fyllt femton år, vilket räcker enligt 6 kap. 13 §. Eftersom han hade förmått henne genom att lova betalning kunde brottet inte anses mindre grovt.'],
+ [K6.sub,'HD fann att brottet inte kunde anses mindre grovt när barnet hade förmåtts genom löfte om betalning.'],
+ [K6.bkop,'Barnet var under femton år. Då tillämpas 4 §, som går före 9 §.'],
+ ['Inget brott enligt 4 §, eftersom han inte visste hennes ålder','Enligt 6 kap. 13 § räcker det att gärningsmannen har varit oaktsam om åldern.']],s:'NJA 2022 s. 826'},
+{t:'typ',k:'e',n:1,q:'En 25-årig man har ett vaginalt samlag med en 13-årig flicka. Hon säger själv att hon ville, och han har varken övertalat eller tvingat henne. Han vet hur gammal hon är. Vilket brott?',a:[
+ [K6.vtb,'Den som genomför ett samlag med ett barn under femton år döms för våldtäkt mot barn. Det krävs inte att barnet deltar ofrivilligt.'],
+ ['Inget brott, eftersom hon deltog frivilligt','Ett barn under femton år kan inte samtycka till samlag med rättslig verkan. Frivillighet är inget rekvisit i 4 §.'],
+ [K6.vt,'Mot barn under femton år tillämpas den särskilda bestämmelsen i 4 §.'],
+ [K6.sub,'Det lindrigare brottet gäller bara om gärningen är mindre grov. Med tolv års åldersskillnad och ett barn på tretton år finns inget som talar för det.']],s:'BrB 6:4'},
+{t:'typ',k:'e',n:2,q:'En man bor sedan tio år ihop med sin sambo och hennes dotter, som han har uppfostrat som sin egen. När dottern är 16 år har han ett vaginalt samlag med henne. Hon gör inget motstånd. Vilket brott?',a:[
+ [K6.vtb,'Bestämmelsen gäller också mot ett barn som har fyllt femton men inte arton år och som står under gärningsmannens fostran. Det framgår av 6 kap. 4 § andra stycket 1 b.'],
+ ['Inget brott, eftersom hon har fyllt femton år','För barn mellan femton och arton år som står under gärningsmannens fostran gäller 4 § andra stycket.'],
+ [K6.sav,'Hon är inte hans avkomling, och det brottet gäller bara i andra fall än de som avses tidigare i kapitlet.'],
+ [K6.vt,'Våldtäkt kräver att personen inte deltar frivilligt. Här gäller den särskilda bestämmelsen om barn under gärningsmannens fostran.']],s:'BrB 6:4'},
+{t:'typ',k:'e',n:1,q:'En 30-årig fotbollstränare tar med en 14-årig spelare till omklädningsrummet efter träningen och låter henne utföra oralsex på honom. Han vet hur gammal hon är. Vilket brott?',a:[
+ [K6.vtb,'Han genomför ett oralt samlag med ett barn under femton år.'],
+ [K6.sob,'Oralt samlag omfattas av 4 §. Sexuellt övergrepp mot barn gäller andra sexuella handlingar.'],
+ [K6.sofb,'Det brottet gäller bara i andra fall än de som avses tidigare i kapitlet.'],
+ [K6.sub,'Det lindrigare brottet gäller bara om gärningen är mindre grov. En vuxen tränare och en 14-årig spelare är inte ett sådant fall.']],s:'BrB 6:4'},
+{t:'typ',k:'f',n:3,q:'En vuxen man utger sig i en chatt för att vara en jämnårig pojke och får en tolvårig flicka att lova att göra som han ber. På hans uppmaning filmar hon senare samma kväll, ensam i sitt rum, när hon för in fingrar i sitt underliv, och skickar filmen till honom. Han ser den först dagen efter. Vilket brott?',a:[
+ [K6.vtb,'Sedan 2022 döms också den som på ett otillbörligt sätt förmår barnet att företa en sådan handling. Enligt förarbetena gäller det just när gärningsmannen inte deltar i realtid, och att utge sig för att vara jämnårig nämns som exempel på otillbörlig påverkan.'],
+ ['Inget brott enligt 4 §, eftersom han inte deltog när handlingen utfördes','Så var rättsläget före 2022, se NJA 2018 s. 1103. Lagen ändrades för att täcka just dessa fall.'],
+ [K6.sofb,'Det brottet gäller bara i andra fall än de som avses tidigare i kapitlet. Handlingen här är jämförlig med samlag.'],
+ [K6.kon,'Han har inte bara föreslagit en träff. Han har förmått barnet till en sexuell handling.']],s:'prop. 2021/22:231 s. 87, BrB 6:4'},
+{t:'grans',n:2,q:'Måste åklagaren visa att gärningsmannen visste att barnet var under femton år?',a:[
+ ['Nej, det räcker att gärningsmannen var oaktsam beträffande att barnet inte hade uppnått den åldern','Det framgår av 6 kap. 13 §. Sedan 2018 räcker också omedveten oaktsamhet, se NJA 2022 s. 826.'],
+ ['Ja, uppsåt krävs alltid','6 kap. 13 § gör att oaktsamhet räcker i fråga om åldern.'],
+ ['Nej, ansvaret är strikt','Det krävs åtminstone oaktsamhet om åldern.'],
+ ['Ja, om barnet har ljugit om sin ålder','Då prövas om gärningsmannen ändå var oaktsam, till exempel för att han bortsåg från varningssignaler.']],s:'BrB 6:13'},
+{t:'stadie',n:2,q:'Vilka förstadier och liknande gärningar är straffbara vid våldtäkt mot barn?',a:[
+ ['Försök, förberedelse och stämpling samt underlåtenhet att avslöja eller förhindra brottet','Det framgår av 6 kap. 15 §.'],
+ ['Bara försök','Också förberedelse, stämpling och underlåtenhet att avslöja eller förhindra brottet är straffbart.'],
+ ['Försök och förberedelse men inte stämpling','Också stämpling är straffbar.'],
+ ['Inga','Försök, förberedelse, stämpling och underlåtenhet att avslöja eller förhindra är straffbart.']],s:'BrB 6:15'},
+{t:'straff',n:1,q:'Vilken straffskala har våldtäkt mot barn av normalgraden?',a:[
+ ['Fängelse i lägst tre och högst sex år','Det framgår av 6 kap. 4 § första stycket.'],
+ ['Fängelse i lägst två och högst sex år','Det var den tidigare straffskalan. Minimistraffet är numera tre år.'],
+ ['Fängelse i högst fyra år','Det är straffskalan för sexuellt utnyttjande av barn.'],
+ ['Fängelse i lägst fem och högst tolv år','Det är straffskalan för grov våldtäkt mot barn.']],s:'BrB 6:4'}]);
+
+ny('v03-grov-valdtakt-mot-barn',[
+{t:'grans',n:2,q:'Vilka omständigheter ska särskilt beaktas vid bedömningen av om en våldtäkt mot barn är grov?',a:[
+ ['Om gärningsmannen har använt våld eller hot om brottslig gärning, om fler än en har förgripit sig på barnet eller deltagit, eller om gärningsmannen med hänsyn till tillvägagångssättet, barnets låga ålder eller annars har visat särskild hänsynslöshet eller råhet','Det framgår av 6 kap. 4 § tredje stycket.'],
+ ['Bara om barnet är under tio år','Låg ålder är en av flera omständigheter, och någon bestämd åldersgräns anges inte.'],
+ ['Om gärningsmannen är över trettio år','Gärningsmannens ålder nämns inte.'],
+ ['Om gärningen har skett i barnets hem','Platsen nämns inte uttryckligen.']],s:'BrB 6:4'},
+{t:'grans',n:3,q:'Vid grov våldtäkt mot en vuxen krävs våld eller hot av ”särskilt allvarlig art”. Vad gäller i motsvarande punkt vid grov våldtäkt mot barn?',a:[
+ ['Det räcker att gärningsmannen har använt våld eller hot om brottslig gärning','Lagtexten i 4 § tredje stycket ställer inte kravet att våldet eller hotet ska vara av särskilt allvarlig art.'],
+ ['Samma krav på särskilt allvarlig art','Lagtexterna skiljer sig åt på den punkten.'],
+ ['Våld och hot saknar betydelse när offret är ett barn','Våld eller hot om brottslig gärning ska särskilt beaktas.'],
+ ['Det krävs att vapen har använts','Vapen nämns inte i lagtexten.']],s:'BrB 6:4 och 6:1'},
+{t:'straff',n:1,q:'Vilken straffskala har grov våldtäkt mot barn?',a:[
+ ['Fängelse i lägst fem och högst tolv år','Det framgår av 6 kap. 4 § tredje stycket. Maximistraffet höjdes 2026 från tio till tolv år.'],
+ ['Fängelse i lägst fem och högst tio år','Det var straffskalan före 2026 års höjning av maximistraffet.'],
+ ['Fängelse i lägst tre och högst sex år','Det är straffskalan för normalgraden.'],
+ ['Fängelse i lägst sex och högst arton år','Straffskalan är fem till tolv år.']],s:'BrB 6:4, prop. 2025/26:218 s. 88'}]);
+farre['v03-grov-valdtakt-mot-barn']='Gränsen är en helhetsbedömning, och inget läst HD-avgörande prövar den enligt nu gällande lydelse. Därför finns inga typexempel.';
+
+ny('v03-sexuellt-utnyttjande-av-barn',[
+{t:'grans',n:2,q:'När döms för sexuellt utnyttjande av barn i stället för våldtäkt mot barn?',a:[
+ ['När ett brott enligt 4 § första eller andra stycket med hänsyn till omständigheterna är mindre grovt','Det framgår av 6 kap. 5 §.'],
+ ['När barnet har fyllt femton år','Åldersgränserna är desamma som i 4 §.'],
+ ['När handlingen inte är jämförlig med samlag','Då tillämpas 6 §, sexuellt övergrepp mot barn.'],
+ ['När gärningsmannen inte kände till barnets ålder','Oaktsamhet om ålder regleras i 13 § och leder inte i sig till det lindrigare brottet.']],s:'BrB 6:5'},
+{t:'grans',n:3,q:'En ung man förmår en flicka under femton år till samlag genom att lova betalning. Kan gärningen enligt HD bedömas som det lindrigare brottet sexuellt utnyttjande av barn?',a:[
+ ['Nej, när barnet har förmåtts genom löfte om betalning kan brottet inte anses mindre grovt','Det gällde enligt HD även när gärningsmannen bara var omedvetet oaktsam om åldern.'],
+ ['Ja, om han inte visste hennes ålder','HD fann att det inte fanns utrymme för det ens vid omedveten oaktsamhet om åldern.'],
+ ['Ja, om hon tog initiativet','Ersättningen gjorde att brottet inte kunde anses mindre grovt.'],
+ ['Ja, alltid när inget våld har använts','Avsaknad av våld gör inte brottet mindre grovt.']],s:'NJA 2022 s. 826'},
+{t:'grans',n:3,q:'En pojke på 17 år och en månad och en flicka på 14 år och sju månader är kamrater sedan länge och har ett samlag som båda vill. Ingen påtryckning förekommer. Hur bedömde HD pojkens ansvar?',a:[
+ ['Han skulle inte dömas: det var uppenbart att samlaget inte innebar något övergrepp mot henne, och ansvarsfrihetsregeln i 6 kap. 14 § tillämpades','HD fann att regeln kan tillämpas också vid en kamratlig relation. Ett kärleksförhållande krävs inte.'],
+ ['Han dömdes för våldtäkt mot barn','HD tillämpade ansvarsfrihetsregeln i 14 §.'],
+ ['Han dömdes för sexuellt utnyttjande av barn','Gärningen föll under 5 §, men ansvarsfrihetsregeln i 14 § tillämpades.'],
+ ['Han frikändes eftersom han var under arton år','Skälet var den ringa skillnaden i ålder och utveckling och omständigheterna i övrigt, inte hans ålder i sig.']],s:'NJA 2007 s. 201'},
+{t:'stadie',n:2,q:'Är försök till sexuellt utnyttjande av barn straffbart?',a:[
+ ['Ja, försök är straffbart','Brottet räknas upp i 6 kap. 15 § första stycket.'],
+ ['Nej','Brottet räknas upp i 6 kap. 15 § första stycket.'],
+ ['Ja, och även stämpling','Stämpling gäller bara de brott som räknas upp i andra stycket.'],
+ ['Bara om barnet är under tolv år','Någon sådan gräns finns inte.']],s:'BrB 6:15'},
+{t:'straff',n:1,q:'Vilken straffskala har sexuellt utnyttjande av barn?',a:[
+ ['Fängelse i högst fyra år','Det framgår av 6 kap. 5 §.'],
+ ['Fängelse i lägst tre och högst sex år','Det är straffskalan för våldtäkt mot barn.'],
+ ['Fängelse i högst två år','Straffmaximum är fyra år.'],
+ ['Böter eller fängelse i högst ett år','Böter ingår inte, och straffmaximum är fyra år.']],s:'BrB 6:5'}]);
+farre['v03-sexuellt-utnyttjande-av-barn']='Brottet är den mindre grova graden av våldtäkt mot barn och tillämpas restriktivt. Gränsen avgörs i det enskilda fallet, så bara gränsfrågor ur praxis ges.';
+
+ny('v03-sexuellt-overgrepp-mot-barn',[
+{t:'typ',k:'p',n:2,q:'En praktikant på en förskola för in handen mellan skinkorna på en fyraårig pojke och vidrör hans analöppning och könsorgan. Beröringen är kortvarig och ger pojken övergående smärta men ingen skada. Hur rubricerade HD gärningen?',a:[
+ [K6.sob,'HD fann att handlingen inte var jämförlig med samlag och därför inte våldtäkt mot barn. Den var inte heller grov, trots pojkens ålder och praktikantens tillsynsansvar.'],
+ [K6.vtb,'HD fann att handlingen med hänsyn till kränkningens art inte var jämförlig med samlag.'],
+ [K6.gsob,'HD fann att varken tillvägagångssättet eller pojkens ålder räckte för att brottet skulle vara grovt enligt den lydelse som då gällde.'],
+ [K6.sofb,'Det var en sexuell handling, och då tillämpas 6 § före bestämmelsen om sexuellt ofredande.']],s:'NJA 2006 s. 221'},
+{t:'typ',k:'p',n:3,q:'En vuxen man har videosamtal med en flicka under femton år. Han får henne att smeka sina bröst och onanera inför kameran medan han ser på och själv onanerar. De är aldrig i samma rum. Omfattas det enligt HD av bestämmelsen om sexuellt övergrepp mot barn?',a:[
+ ['Ja, att få barnet att utföra en sexuell handling på sig själv inför honom är att genomföra en sexuell handling med barnet','HD fann att det gäller även om gärningsmannen inte själv utför handlingen och inte är på samma plats.'],
+ ['Nej, han måste själv röra vid barnet','HD fann att beröring från gärningsmannen inte krävs.'],
+ ['Nej, det är bara utnyttjande av barn för sexuell posering','Att förmå barnet att smeka sig och onanera är en sexuell handling och inte bara posering.'],
+ ['Nej, det strider mot legalitetsprincipen','HD fann att tillämpningen inte strider mot legalitetsprincipen.']],s:'NJA 2015 s. 501'},
+{t:'typ',k:'e',n:2,q:'En 40-årig man tar en tolvårig flickas hand, lägger den om sin penis och får henne att onanera åt honom under några minuter. Vilket brott?',a:[
+ [K6.sob,'Han genomför med ett barn under femton år en annan sexuell handling än samlag eller därmed jämförlig handling. Att onanera åt någon är enligt NJA 2008 s. 482 II i de flesta fall inte jämförligt med samlag.'],
+ [K6.sofb,'En varaktig beröring av könsorganet är en sexuell handling, och då tillämpas 6 § före 10 §.'],
+ [K6.pos,'Posering gäller att barnet visar upp sig. Här utförs en sexuell handling med barnet.'],
+ [K6.sobm,'En vuxen man som får en tolvåring att onanera åt honom i flera minuter är inte ett mindre grovt fall.']],s:'BrB 6:6'},
+{t:'stadie',n:2,q:'Är försök till sexuellt övergrepp mot barn straffbart?',a:[
+ ['Ja, försök är straffbart','Brottet räknas upp i 6 kap. 15 § första stycket.'],
+ ['Nej','Brottet räknas upp i 6 kap. 15 § första stycket.'],
+ ['Ja, och även förberedelse och stämpling','Förberedelse och stämpling gäller bara de brott som räknas upp i andra stycket.'],
+ ['Bara vid grovt brott','Försök är straffbart också vid normalgraden.']],s:'BrB 6:15'},
+{t:'straff',n:1,q:'Vilken straffskala har sexuellt övergrepp mot barn av normalgraden?',a:[
+ ['Fängelse i lägst sex månader och högst två år','Det framgår av 6 kap. 6 § första stycket.'],
+ ['Fängelse i högst två år','Sedan 2022 finns ett minimistraff på sex månader.'],
+ ['Fängelse i högst ett år','Det är straffskalan för mindre grovt brott.'],
+ ['Fängelse i lägst ett år och sex månader och högst sex år','Det är straffskalan för grovt brott.']],s:'BrB 6:6'}]);
+farre['v03-sexuellt-overgrepp-mot-barn']='Tre typexempel: två lästa HD-avgöranden och ett eget. NJA 2008 s. 1096 II används inte, eftersom samlagsbegreppet ändrades 2022.';
+
+ny('v21-sexuellt-overgrepp-mot-barn-mindre-grovt',[
+{t:'grans',n:3,q:'Kan ansvarsfrihetsregeln i 6 kap. 14 § tillämpas på ett sexuellt övergrepp mot barn?',a:[
+ ['Ja, men bara på en gärning enligt 6 § andra stycket, alltså ett mindre grovt brott, mot ett barn under femton år','Det krävs också att det är uppenbart att gärningen inte har inneburit något övergrepp mot barnet.'],
+ ['Ja, på alla grader av brottet','Regeln gäller bara det mindre grova brottet enligt 6 § andra stycket.'],
+ ['Nej, aldrig','14 § nämner uttryckligen 6 § andra stycket.'],
+ ['Ja, om barnets föräldrar samtycker','Föräldrarnas samtycke saknar betydelse.']],s:'BrB 6:14'},
+{t:'straff',n:1,q:'Vilken straffskala gäller för sexuellt övergrepp mot barn som är mindre grovt brott?',a:[
+ ['Fängelse i högst ett år','Det framgår av 6 kap. 6 § andra stycket.'],
+ ['Böter eller fängelse i högst ett år','Böter ingår inte i straffskalan.'],
+ ['Fängelse i lägst sex månader och högst två år','Det är straffskalan för normalgraden.'],
+ ['Fängelse i högst sex månader','Straffmaximum är ett år.']],s:'BrB 6:6'}]);
+farre['v21-sexuellt-overgrepp-mot-barn-mindre-grovt']='Ingen läst praxis om gränsen mot normalgraden enligt nu gällande lydelse. Därför finns inga typexempel.';
+
+ny('v04-grovt-sexuellt-overgrepp-mot-barn',[
+{t:'grans',n:2,q:'Vilka omständigheter ska särskilt beaktas vid bedömningen av om ett sexuellt övergrepp mot barn är grovt?',a:[
+ ['Om gärningsmannen är närstående till barnet eller har utnyttjat sin ställning eller missbrukat ett särskilt förtroende, om fler än en har förgripit sig på barnet eller deltagit, eller om brottet med hänsyn till tillvägagångssättet, barnets låga ålder eller annars har inneburit ett hänsynslöst utnyttjande av barnet','Det framgår av 6 kap. 6 § tredje stycket.'],
+ ['Bara om våld har använts','Våld nämns inte uttryckligen i uppräkningen.'],
+ ['Om handlingen är jämförlig med samlag','Då är brottet våldtäkt mot barn.'],
+ ['Om barnet har fyllt femton år','Åldersgränserna påverkar om bestämmelsen alls är tillämplig, inte graden.']],s:'BrB 6:6'},
+{t:'straff',n:1,q:'Vilken straffskala har grovt sexuellt övergrepp mot barn?',a:[
+ ['Fängelse i lägst ett år och sex månader och högst sex år','Det framgår av 6 kap. 6 § tredje stycket.'],
+ ['Fängelse i lägst ett och högst sex år','Det är straffskalan för grovt sexuellt övergrepp mot vuxna. Mot barn är minimistraffet ett år och sex månader.'],
+ ['Fängelse i lägst sex månader och högst två år','Det är straffskalan för normalgraden.'],
+ ['Fängelse i lägst fem och högst tolv år','Det är straffskalan för grov våldtäkt mot barn.']],s:'BrB 6:6'},
+{t:'stadie',n:2,q:'Vilka förstadier är straffbara vid grovt sexuellt övergrepp mot barn?',a:[
+ ['Bara försök','Brottet räknas upp i 6 kap. 15 § första stycket men inte i andra stycket.'],
+ ['Försök, förberedelse och stämpling','Förberedelse och stämpling gäller bara de brott som räknas upp i andra stycket.'],
+ ['Inga','Försök är straffbart.'],
+ ['Bara stämpling','Det är försök som är straffbart.']],s:'BrB 6:15'}]);
+farre['v04-grovt-sexuellt-overgrepp-mot-barn']='Kvalifikationsgrunderna har ändrats sedan de lästa HD-avgörandena, och gränsen är en helhetsbedömning. Därför finns inga typexempel.';
+
+ny('v15-family-samlag-med-avkomling',[
+{t:'typ',k:'e',n:2,q:'En 50-årig man och hans 25-åriga biologiska dotter har vid flera tillfällen vaginala samlag. Båda deltar helt frivilligt, och ingen av dem har påverkat den andra otillbörligt. Vilket brott begår mannen?',a:[
+ [K6.sav,'Den som har vaginalt samlag med sitt eget barn döms för samlag med avkomling, när gärningen inte är straffbar enligt någon tidigare bestämmelse i kapitlet.'],
+ ['Inget brott, eftersom båda är vuxna och deltar frivilligt','Samlag med eget barn är straffbart även när båda är vuxna och deltar frivilligt.'],
+ [K6.vt,'Våldtäkt kräver att personen inte deltar frivilligt. Här deltar båda frivilligt.'],
+ [K6.vtb,'Dottern är 25 år. Bestämmelsen om avkomlingar mellan femton och arton år gäller inte.']],s:'BrB 6:7'},
+{t:'grans',n:2,q:'Vilken sexuell handling omfattas av bestämmelsen om samlag med avkomling?',a:[
+ ['Bara vaginalt samlag','Lagtexten i 6 kap. 7 § anger uttryckligen vaginalt samlag.'],
+ ['Alla sexuella handlingar','Bara vaginalt samlag omfattas.'],
+ ['Vaginalt, analt och oralt samlag','Bara vaginalt samlag omfattas av 7 §.'],
+ ['Samlag och jämförliga handlingar','Bara vaginalt samlag omfattas.']],s:'BrB 6:7'},
+{t:'vem',n:3,q:'En kvinna har förmåtts till ett samlag med sin far genom olaga tvång. Kan hon dömas för brott enligt 6 kap. 7 §?',a:[
+ ['Nej, bestämmelsen gäller inte den som har förmåtts till gärningen genom olaga tvång eller på annat otillbörligt sätt','Det framgår av 6 kap. 7 § tredje stycket.'],
+ ['Ja, båda döms alltid','Tredje stycket undantar den som har förmåtts genom tvång eller på annat otillbörligt sätt.'],
+ ['Ja, men straffet sätts ned','Hon ska inte dömas alls.'],
+ ['Nej, bara föräldern kan någonsin dömas','Bestämmelsen gäller den som har samlag med eget barn eller dess avkomling. Undantaget i tredje stycket är skälet här.']],s:'BrB 6:7'},
+{t:'straff',n:1,q:'Vilken straffskala har samlag med avkomling?',a:[
+ ['Fängelse i högst två år','Det framgår av 6 kap. 7 § första stycket.'],
+ ['Fängelse i högst ett år','Det är straffskalan för samlag med syskon.'],
+ ['Böter eller fängelse i högst två år','Böter ingår inte i straffskalan.'],
+ ['Fängelse i lägst sex månader och högst fyra år','Straffskalan är fängelse i högst två år.']],s:'BrB 6:7'}]);
+farre['v15-family-samlag-med-avkomling']='Ovanligt brott. Ett eget exempel som följer lagtextens rekvisit. Det lästa HD-avgörandet gäller bara påföljden.';
+
+ny('v15-family-samlag-med-syskon',[
+{t:'typ',k:'e',n:2,q:'En 30-årig man och hans 28-åriga syster, som har samma mor och far, har ett vaginalt samlag som båda deltar frivilligt i. Vilket brott?',a:[
+ [K6.ssy,'Den som har vaginalt samlag med sitt helsyskon döms för samlag med syskon.'],
+ [K6.sav,'Det brottet gäller samlag med eget barn eller dess avkomling.'],
+ ['Inget brott, eftersom båda är vuxna och deltar frivilligt','Samlag mellan helsyskon är straffbart även när båda är vuxna och deltar frivilligt.'],
+ [K6.vt,'Våldtäkt kräver att personen inte deltar frivilligt.']],s:'BrB 6:7'},
+{t:'grans',n:2,q:'Två vuxna halvsyskon, med samma mor men olika fäder, har ett frivilligt vaginalt samlag. Är det samlag med syskon?',a:[
+ ['Nej, bestämmelsen gäller bara helsyskon','Lagtexten i 6 kap. 7 § andra stycket anger helsyskon.'],
+ ['Ja, alla syskon omfattas','Bara helsyskon omfattas.'],
+ ['Ja, om de har vuxit upp tillsammans','Uppväxten avgör inte. Lagtexten anger helsyskon.'],
+ ['Ja, men straffet är lägre','Gärningen omfattas inte alls av bestämmelsen.']],s:'BrB 6:7'},
+{t:'straff',n:1,q:'Vilken straffskala har samlag med syskon?',a:[
+ ['Fängelse i högst ett år','Det framgår av 6 kap. 7 § andra stycket.'],
+ ['Fängelse i högst två år','Det är straffskalan för samlag med avkomling.'],
+ ['Böter eller fängelse i högst ett år','Böter ingår inte i straffskalan.'],
+ ['Böter','Straffskalan är fängelse i högst ett år.']],s:'BrB 6:7'}]);
+farre['v15-family-samlag-med-syskon']='Ovanligt brott utan läst praxis. Ett eget exempel som följer lagtextens rekvisit.';
+
+ny('v03-utnyttjande-av-barn-for-sexuell-posering',[
+{t:'typ',k:'e',n:1,q:'En vuxen man chattar med en trettonårig flicka och får henne att i ett videosamtal klä av sig naken och visa upp sitt underliv för kameran. Hon rör inte vid sig själv, och han ger inga andra instruktioner. Vilket brott i 6 kap.?',a:[
+ [K6.pos,'Han främjar att ett barn under femton år utför sexuell posering.'],
+ [K6.sob,'Enbart posering, utan att barnet utför någon sexuell handling på sig själv, faller normalt utanför begreppet sexuell handling.'],
+ [K6.vtb,'Ingen handling jämförlig med samlag har förekommit.'],
+ [K6.kon,'Han har inte föreslagit någon träff.']],s:'BrB 6:8'},
+{t:'typ',k:'f',n:3,q:'En man är barnvakt åt en tioårig flicka. När hon sover drar han av henne täcket och nattlinnet, särar på hennes ben så att underlivet exponeras och står och tittar. Han rör inte vid hennes könsorgan. Flickan vaknar aldrig. Vilket brott i 6 kap.?',a:[
+ [K6.pos,'Sedan 2022 döms också den som försätter barnet i en situation som innebär sexuell posering. Enligt förarbetena omfattas just fall där barnet är passivt, till exempel på grund av sömn.'],
+ ['Inget brott enligt 8 §, eftersom barnet inte själv poserade','Sedan 2022 omfattas också den som försätter ett passivt barn i en sådan situation.'],
+ [K6.sob,'Uppgifterna anger ingen beröring av könsorganet eller annan sexuell handling med barnet.'],
+ [K6.sofb,'Det brottet gäller bara i andra fall än de som avses tidigare i kapitlet.']],s:'prop. 2021/22:231 s. 89–90, BrB 6:8'},
+{t:'grans',n:2,q:'När är det straffbart enligt 6 kap. 8 § att främja att en sextonåring utför sexuell posering?',a:[
+ ['När poseringen är ägnad att skada barnets hälsa eller utveckling','Det framgår av 6 kap. 8 § andra stycket och gäller barn som har fyllt femton men inte arton år.'],
+ ['Alltid','För barn mellan femton och arton år krävs att poseringen är ägnad att skada hälsa eller utveckling.'],
+ ['Aldrig','Andra stycket gäller just barn mellan femton och arton år.'],
+ ['Bara om ersättning har betalats','Ersättning är inget rekvisit i 8 §.']],s:'BrB 6:8'},
+{t:'straff',n:1,q:'Vilken straffskala har utnyttjande av barn för sexuell posering av normalgraden?',a:[
+ ['Fängelse i högst två år','Det framgår av 6 kap. 8 § första stycket. Böter togs bort ur straffskalan 2022.'],
+ ['Böter eller fängelse i högst två år','Det var straffskalan före 2022.'],
+ ['Fängelse i lägst sex månader och högst sex år','Det är straffskalan för grovt brott.'],
+ ['Fängelse i högst ett år','Straffmaximum är två år.']],s:'BrB 6:8'}]);
+farre['v03-utnyttjande-av-barn-for-sexuell-posering']='Två typexempel: ett eget och ett som bygger på förarbetena till 2022 års utvidgning. Gränsen mot sexuell handling avgörs i det enskilda fallet.';
+
+ny('v04-grovt-utnyttjande-av-barn-for-sexuell-posering',[
+{t:'grans',n:2,q:'Vilka omständigheter ska särskilt beaktas vid bedömningen av om ett utnyttjande av barn för sexuell posering är grovt?',a:[
+ ['Om brottet har avsett en verksamhet som bedrivits i större omfattning, medfört betydande vinning eller inneburit ett hänsynslöst utnyttjande av barnet','Det framgår av 6 kap. 8 § tredje stycket.'],
+ ['Om våld av särskilt allvarlig art har använts','Det är en omständighet vid grov våldtäkt.'],
+ ['Om barnet är under tio år','Någon bestämd åldersgräns anges inte.'],
+ ['Om poseringen har skett på internet','Tekniken nämns inte.']],s:'BrB 6:8'},
+{t:'stadie',n:3,q:'Vilka förstadier och liknande gärningar är straffbara vid grovt utnyttjande av barn för sexuell posering?',a:[
+ ['Försök, förberedelse och stämpling samt underlåtenhet att avslöja eller förhindra brottet','Brottet räknas upp i båda styckena i 6 kap. 15 §.'],
+ ['Bara försök','Det grova brottet räknas upp också i andra stycket.'],
+ ['Inga','Försök, förberedelse, stämpling och underlåtenhet att avslöja eller förhindra är straffbart.'],
+ ['Försök och förberedelse men inte stämpling','Också stämpling är straffbar.']],s:'BrB 6:15'},
+{t:'straff',n:1,q:'Vilken straffskala har grovt utnyttjande av barn för sexuell posering?',a:[
+ ['Fängelse i lägst sex månader och högst sex år','Det framgår av 6 kap. 8 § tredje stycket.'],
+ ['Fängelse i högst två år','Det är straffskalan för normalgraden.'],
+ ['Fängelse i lägst ett och högst sex år','Minimistraffet är sex månader.'],
+ ['Fängelse i lägst två och högst tio år','Det är straffskalan för grovt koppleri.']],s:'BrB 6:8'}]);
+farre['v04-grovt-utnyttjande-av-barn-for-sexuell-posering']='Ingen läst praxis om gränsen mot grovt brott. Gränsen är en helhetsbedömning.';
+
+ny('v04-utnyttjande-av-barn-genom-kop-av-sexuell-handling',[
+{t:'typ',k:'e',n:1,q:'En 45-årig man får kontakt med en 16-årig flicka på nätet och erbjuder henne 2 000 kronor för ett samlag. De träffas, han betalar och samlaget genomförs. Han vet hur gammal hon är. Hon står inte i något beroendeförhållande till honom, och hon tvingas inte. Vilket brott?',a:[
+ [K6.bkop,'Han förmår ett barn som inte har fyllt arton år att mot ersättning företa en sexuell handling.'],
+ [K6.kop,'Det brottet gäller bara i andra fall än de som avses tidigare i kapitlet. När den som säljer är under arton år tillämpas 9 §.'],
+ [K6.vtb,'Hon har fyllt femton år, och uppgifterna anger inget av de särskilda förhållanden som avses i 4 § andra stycket.'],
+ ['Inget brott, eftersom hon har fyllt femton år','Att förmå någon under arton år till en sexuell handling mot ersättning är straffbart enligt 9 §.']],s:'BrB 6:9'},
+{t:'grans',n:3,q:'En man frågar upprepade gånger och närgånget en flicka under arton år på gatan om han får köpa sex av henne, trots att hon tydligt har sagt nej. Åklagaren åtalar bara för sexuellt ofredande. Hur dömde HD?',a:[
+ ['För sexuellt ofredande: handlandet hade en klar sexuell inriktning, och han framhärdade trots hennes nej','HD prövade bara det åtalade brottet. Hovrätten hade ansett att gärningen var ett försök till köp av sexuell handling av barn, som inte var åtalat.'],
+ ['För försök till utnyttjande av barn genom köp av sexuell handling','Det brottet var inte åtalat, och HD dömde för sexuellt ofredande.'],
+ ['Han frikändes','Tingsrätten och hovrätten frikände, men HD dömde för sexuellt ofredande.'],
+ ['För ofredande enligt 4 kap. 7 §','HD dömde för sexuellt ofredande enligt 6 kap. 10 §.']],s:'NJA 2016 s. 129'},
+{t:'grans',n:2,q:'Spelar det någon roll om det är någon annan än den som utför den sexuella handlingen med barnet som har betalat ersättningen?',a:[
+ ['Nej, bestämmelsen gäller även om ersättningen har utlovats eller getts av någon annan','Det framgår av 6 kap. 9 § tredje stycket.'],
+ ['Ja, då är gärningen straffri','Tredje stycket gör att det saknar betydelse vem som betalar.'],
+ ['Ja, då döms bara den som har betalat','Den som förmår barnet till handlingen döms, även om någon annan betalar.'],
+ ['Ja, då är det koppleri i stället','Koppleri gäller den som främjar eller ekonomiskt utnyttjar att andra säljer sexuella handlingar.']],s:'BrB 6:9'},
+{t:'stadie',n:2,q:'Är försök till utnyttjande av barn genom köp av sexuell handling straffbart?',a:[
+ ['Ja, försök är straffbart','Brottet räknas upp i 6 kap. 15 § första stycket.'],
+ ['Nej','Brottet räknas upp i 6 kap. 15 § första stycket.'],
+ ['Ja, och även stämpling','Stämpling gäller bara de brott som räknas upp i andra stycket.'],
+ ['Bara om barnet är under femton år','Bestämmelsen gäller barn under arton år.']],s:'BrB 6:15'},
+{t:'straff',n:1,q:'Vilken straffskala har utnyttjande av barn genom köp av sexuell handling av normalgraden?',a:[
+ ['Fängelse i lägst sex månader och högst fyra år','Det framgår av 6 kap. 9 § första stycket.'],
+ ['Fängelse i högst fyra år','Det finns ett minimistraff på sex månader.'],
+ ['Fängelse i högst ett år','Det är straffskalan för mindre grovt brott och för köp av sexuell handling av vuxna.'],
+ ['Böter eller fängelse i högst två år','Straffskalan är fängelse i sex månader till fyra år.']],s:'BrB 6:9'}]);
+farre['v04-utnyttjande-av-barn-genom-kop-av-sexuell-handling']='Ett eget typexempel som följer lagtextens rekvisit. De lästa HD-avgörandena gäller påföljd och ett angränsande brott.';
+
+ny('v21-utnyttjande-av-barn-kop-mindre-grovt',[
+{t:'grans',n:3,q:'Vilket exempel ger förarbetena på när ett köp av sexuell handling av barn kan vara mindre grovt?',a:[
+ ['Undantagsfall där offret är nära arton år, åldersskillnaden mot gärningsmannen är liten och omständigheterna även i övrigt klart avviker från det normala','Förarbetena betonar att den lindrigare straffskalan är till för undantagsfall.'],
+ ['Alla fall där barnet har fyllt femton år','Bestämmelsen i 9 § gäller alla under arton år. Mindre grovt brott är ett undantag.'],
+ ['Alla fall där ersättningen är låg','Ersättningens storlek anges inte som exempel.'],
+ ['Alla fall där barnet tog initiativet','Det anges inte som exempel i förarbetena.']],s:'prop. 2021/22:231 s. 90'},
+{t:'straff',n:1,q:'Vilken straffskala gäller för utnyttjande av barn genom köp av sexuell handling som är mindre grovt brott?',a:[
+ ['Fängelse i högst ett år','Det framgår av 6 kap. 9 § andra stycket.'],
+ ['Böter eller fängelse i högst ett år','Böter ingår inte i straffskalan.'],
+ ['Fängelse i lägst sex månader och högst fyra år','Det är straffskalan för normalgraden.'],
+ ['Fängelse i högst sex månader','Straffmaximum är ett år.']],s:'BrB 6:9'}]);
+farre['v21-utnyttjande-av-barn-kop-mindre-grovt']='Den lindrigare straffskalan är till för undantagsfall enligt förarbetena, och ingen läst praxis drar gränsen. Därför finns inga typexempel.';
+
+ny('v03-sexuellt-ofredande',[
+{t:'typ',k:'p',n:2,q:'I en rulltrappa i tunnelbanan för en man in sin mobiltelefon under kjolen på kvinnan framför och fotograferar hennes underliv. Han rör inte vid henne, och hon märker ingenting förrän efteråt. Hur bedömde HD gärningen?',a:[
+ [K6.sof,'HD fann att handlandet hade en tydlig sexuell inriktning och var ett så tydligt intrång i hennes rätt att bestämma över sin kropp att det skulle jämställas med beröring. Det var ett sexuellt ofredande trots att hon inte märkte det när det skedde.'],
+ ['Inget brott, eftersom hon inte märkte något','HD fann att ansvar kan komma i fråga även när den angripna inte uppfattar gärningen medan den pågår.'],
+ [K6.so,'Åtalet och domen gällde sexuellt ofredande. Någon sexuell handling i den mening som avses i 2 § var det inte fråga om.'],
+ ['@ofredande','Handlandet hade en tydlig sexuell inriktning, och då tillämpas 6 kap. 10 §.']],s:'NJA 2017 s. 393'},
+{t:'typ',k:'p',n:2,q:'En man går fram till en flicka under arton år på en allmän plats och frågar om han får betala för sex. Hon säger tydligt nej. Han fortsätter ändå, upprepar frågan flera gånger och är närgången för att få henne att ändra sig. Hur bedömde HD gärningen?',a:[
+ [K6.sof,'HD fann att handlandet hade en klar sexuell inriktning och att han, genom att upprepat och närgånget framhärda trots hennes nej, ofredade henne på ett sätt som var ägnat att kränka hennes sexuella integritet.'],
+ ['Inget brott, det är tillåtet att fråga','Tingsrätten och hovrätten frikände, men HD fann att det upprepade och närgångna framhärdandet efter hennes nej var straffbart.'],
+ ['@ofredande','Handlandet hade en klar sexuell inriktning, och då tillämpas 6 kap. 10 §.'],
+ [K6.kop,'Någon sexuell handling mot ersättning kom aldrig till stånd, och HD dömde för sexuellt ofredande.']],s:'NJA 2016 s. 129'},
+{t:'typ',k:'e',n:1,q:'En man ställer sig vid en joggingslinga, och när två vuxna kvinnor springer förbi drar han ned byxorna, visar sitt könsorgan och onanerar medan han ser på dem. Kvinnorna blir rädda och äcklade. Vilket brott?',a:[
+ [K6.sof,'Han blottar sig för andra på ett sätt som är ägnat att väcka obehag. Det är sexuellt ofredande enligt 6 kap. 10 § andra stycket.'],
+ ['@v03-forargelsevackande-beteende','Blottning som är ägnad att väcka obehag är särskilt reglerad i 6 kap. 10 §.'],
+ [K6.so,'Han utför ingen sexuell handling med kvinnorna.'],
+ [K6.sofb,'Kvinnorna är vuxna. Brottet mot barn gäller barn under femton år.']],s:'BrB 6:10'},
+{t:'typ',k:'e',n:1,q:'På en fullsatt buss ställer sig en man bakom en vuxen kvinna, lägger händerna om hennes bröst utanpå tröjan och kramar dem. Hon vrider sig loss. Vilket brott?',a:[
+ [K6.sof,'Han ofredar genom sitt handlande en person på ett sätt som är ägnat att kränka hennes sexuella integritet. Att ta på en kvinnas bröst har en tydlig sexuell prägel.'],
+ ['@ofredande','Handlandet har en tydlig sexuell prägel, och då tillämpas 6 kap. 10 §.'],
+ [K6.so,'En kortvarig beröring av brösten utanpå kläderna är normalt inte en sådan sexuell handling som avses i 2 §.'],
+ ['Inget brott, det var bara en kort beröring','Också en kort beröring med tydlig sexuell prägel är straffbar.']],s:'BrB 6:10'},
+{t:'grans',n:2,q:'En man smeker en kvinna på underbenet utanpå kläderna och säger att han tycker det är mysigt att hon är där. Hon upplever det som ett obehagligt närmande. Hur bedömde HD åtalet för sexuellt ofredande?',a:[
+ ['Han frikändes: att smeka någon på underbenet utanpå kläderna har typiskt sett inte en tydlig sexuell inriktning eller prägel','HD fann att det inte heller var ett ofredande enligt 4 kap. 7 §, eftersom fridskränkningen inte var tillräckligt kännbar.'],
+ ['Han dömdes för sexuellt ofredande','HD frikände honom.'],
+ ['Han dömdes för ofredande','HD fann att beröringarna inte var en så kännbar fridskränkning.'],
+ ['Han dömdes för sexuellt övergrepp','HD frikände honom helt.']],s:'NJA 2018 s. 443'},
+{t:'grans',n:2,q:'Efter en middag lägger en man kortvarigt handen på låret på en kvinna som sitter bredvid med korslagda ben och jeans. Han tar bort handen så snart hon visar att hon inte vill. Hur bedömde HD gärningen?',a:[
+ ['Han frikändes: agerandet var olämpligt och ovälkommet men hade inte en så tydlig sexuell inriktning eller prägel att det var straffbart','HD fann att det inte heller var ett ofredande, eftersom beteendet inte var hänsynslöst.'],
+ ['Sexuellt ofredande','HD frikände honom.'],
+ ['Ofredande','HD fann att beteendet inte var så hänsynslöst som krävs.'],
+ ['Sexuellt övergrepp, mindre grovt brott','HD frikände honom helt.']],s:'NJA 2018 s. 1091'},
+{t:'grans',n:3,q:'En högstadielärare säger under en lektion spontant till en femtonårig elev att hon ”får stora bröst” när hon spänner ett tyngdlyftarbälte över tröjan. Hur bedömde HD åtalet för sexuellt ofredande?',a:[
+ ['Han frikändes: uttalandet var opassande och olämpligt men hade inte en så tydlig sexuell inriktning eller prägel som krävs','HD uttalade att en kommentar om någons bröst många gånger kan vara straffbar, men att det beror på omständigheterna.'],
+ ['Han dömdes, eftersom varje kommentar om någons bröst är straffbar','HD fann att enbart det förhållandet inte räcker.'],
+ ['Han dömdes för sexuellt ofredande mot barn','Eleven hade fyllt femton år, och HD frikände honom.'],
+ ['Han dömdes för ofredande','HD frikände honom.']],s:'NJA 2024 s. 564'},
+{t:'stadie',n:2,q:'Är försök till sexuellt ofredande straffbart?',a:[
+ ['Nej, sexuellt ofredande nämns inte i 6 kap. 15 §','Brottet finns inte med i uppräkningen.'],
+ ['Ja','Sexuellt ofredande finns inte med i uppräkningen i 6 kap. 15 §.'],
+ ['Ja, men bara mot barn','Inte heller sexuellt ofredande mot barn nämns i 6 kap. 15 §.'],
+ ['Ja, men bara vid grovt brott','Inte heller de grova brotten nämns i 6 kap. 15 §.']],s:'BrB 6:15'},
+{t:'straff',n:1,q:'Vilken straffskala har sexuellt ofredande av normalgraden?',a:[
+ ['Böter eller fängelse i högst två år','Det framgår av 6 kap. 10 § andra stycket.'],
+ ['Fängelse i högst två år','Det är straffskalan för sexuellt ofredande mot barn. Mot den som har fyllt femton år ingår böter.'],
+ ['Böter eller fängelse i högst ett år','Straffmaximum är två år.'],
+ ['Fängelse i lägst sex månader och högst tre år','Det är straffskalan för grovt brott.']],s:'BrB 6:10'}]);
+farre['v03-sexuellt-ofredande']='Fyra typexempel: två lästa HD-avgöranden och två egna. Tre friande HD-avgöranden används som gränsfrågor.';
+
+ny('v04-grovt-sexuellt-ofredande',[
+{t:'typ',k:'f',n:2,q:'På en festival omringar fem män en vuxen kvinna i publiken. De håller sig tätt intill henne och turas om att ta på hennes bröst och skinkor utanpå kläderna medan hon försöker ta sig ut ur ringen. Hur ska gärningen som utgångspunkt rubriceras enligt förarbetena?',a:[
+ [K6.gsof,'Att fler än en har förgripit sig på offret ska särskilt beaktas. Förarbetena anger att situationer där flera gärningsmän i grupp handgripligen antastar någon som utgångspunkt bör kunna bedömas som grovt brott.'],
+ [K6.sof,'Flera gärningsmän som i grupp handgripligen antastar någon bör enligt förarbetena som utgångspunkt bedömas som grovt brott.'],
+ [K6.gso,'Beröring av bröst och skinkor utanpå kläderna är normalt inte en sådan sexuell handling som avses i 2 §.'],
+ ['@ofredande','Handlandet har en tydlig sexuell prägel och bedöms enligt 6 kap. 10 §.']],s:'prop. 2021/22:231 s. 92, BrB 6:10'},
+{t:'grans',n:3,q:'Tre män ropar vid ett enstaka tillfälle sexuella kommentarer efter en kvinna på gatan. Bör det enligt förarbetena bedömas som grovt sexuellt ofredande för att de var flera?',a:[
+ ['Nej, tillfälliga rent verbala sexuella yttranden bör i allmänhet inte bedömas som grovt brott även om gärningsmännen är flera','Förarbetena anger att bedömningen måste göras med hänsyn till vad slags handlande det rör sig om.'],
+ ['Ja, alltid när gärningsmännen är fler än en','Förarbetena undantar i allmänhet tillfälliga rent verbala yttranden.'],
+ ['Ja, om de är fler än två','Antalet avgör inte ensamt.'],
+ ['Verbala yttranden kan aldrig vara sexuellt ofredande','Yttranden med tydlig sexuell inriktning kan vara straffbara. Frågan här gäller graden.']],s:'prop. 2021/22:231 s. 92'},
+{t:'grans',n:2,q:'Vilka omständigheter ska särskilt beaktas vid bedömningen av om ett sexuellt ofredande är grovt?',a:[
+ ['Om fler än en har förgripit sig på offret eller på annat sätt deltagit, eller om gärningsmannen med hänsyn till offrets låga ålder eller någon annan omständighet har visat särskild hänsynslöshet','Det framgår av 6 kap. 10 § fjärde stycket.'],
+ ['Om våld av särskilt allvarlig art har använts','Det är en omständighet vid grov våldtäkt.'],
+ ['Om gärningen har skett på allmän plats','Platsen nämns inte.'],
+ ['Om gärningen har medfört betydande vinning','Det är en omständighet vid grovt koppleri.']],s:'BrB 6:10'},
+{t:'straff',n:1,q:'Vilken straffskala har grovt sexuellt ofredande?',a:[
+ ['Fängelse i lägst sex månader och högst tre år','Det framgår av 6 kap. 10 § tredje stycket.'],
+ ['Böter eller fängelse i högst två år','Det är straffskalan för normalgraden.'],
+ ['Fängelse i lägst ett och högst sex år','Det är straffskalan för grovt sexuellt övergrepp.'],
+ ['Fängelse i lägst sex månader och högst fyra år','Straffmaximum är tre år.']],s:'BrB 6:10'}]);
+farre['v04-grovt-sexuellt-ofredande']='Brottsbeteckningen infördes 2022 och saknar läst praxis. Ett exempel som bygger direkt på förarbetenas utgångspunkt.';
+
+ny('v04-sexuellt-ofredande-mot-barn',[
+{t:'typ',k:'e',n:1,q:'En vuxen man sätter sig bredvid en elvaårig flicka i en simhall och tar på hennes bröst utanpå baddräkten. Han vet att hon är ett barn. Vilket brott?',a:[
+ [K6.sofb,'Den som sexuellt berör ett barn under femton år döms för sexuellt ofredande mot barn, när gärningen inte är straffbar enligt någon tidigare bestämmelse i kapitlet.'],
+ [K6.sof,'När barnet är under femton år gäller den särskilda brottsbeteckningen sexuellt ofredande mot barn, med fängelse i straffskalan.'],
+ [K6.sob,'En kortvarig beröring av brösten utanpå baddräkten är normalt inte en sådan sexuell handling som avses i 6 §.'],
+ ['@ofredande','Beröringen är sexuell och bedöms enligt 6 kap. 10 §.']],s:'BrB 6:10'},
+{t:'typ',k:'e',n:1,q:'En man står utanför en skolgård på rasten. När två tioåriga elever ser åt hans håll drar han ned byxorna och visar sitt könsorgan för dem. Barnen blir rädda och springer till en lärare. Vilket brott?',a:[
+ [K6.sofb,'Han blottar sig på ett sätt som är ägnat att väcka obehag, och gärningen riktas mot barn under femton år. Då döms för sexuellt ofredande mot barn enligt 6 kap. 10 § första stycket andra meningen.'],
+ [K6.sof,'När gärningen enligt andra stycket begås mot ett barn under femton år heter brottet sexuellt ofredande mot barn.'],
+ [K6.pos,'Det är mannen som visar upp sig. Barnen poserar inte.'],
+ ['@v03-forargelsevackande-beteende','Blottning som är ägnad att väcka obehag är särskilt reglerad i 6 kap. 10 §.']],s:'BrB 6:10'},
+{t:'grans',n:2,q:'En vuxen blottar sig för en sextonåring på ett sätt som är ägnat att väcka obehag. Vilken brottsbeteckning gäller?',a:[
+ ['Sexuellt ofredande, eftersom sexuellt ofredande mot barn bara gäller barn under femton år','Sextonåringens ålder kan ändå ha betydelse för om brottet är grovt.'],
+ ['Sexuellt ofredande mot barn, eftersom alla under arton år är barn','Den brottsbeteckningen gäller bara mot barn under femton år.'],
+ ['Sexuellt övergrepp mot barn','Blottning är normalt inte en sexuell handling i den mening som avses i 6 §.'],
+ ['Inget brott','Blottning som är ägnad att väcka obehag är straffbar oavsett den utsattes ålder.']],s:'BrB 6:10'},
+{t:'grans',n:3,q:'Gäller äldre praxis om vad som är sexuellt ofredande också för brottet sexuellt ofredande mot barn, som fick sin egen beteckning 2022?',a:[
+ ['Ja, de straffbara gärningarna är desamma som tidigare, och tidigare praxis om det straffbara området är alltjämt vägledande','Det anges i förarbetena till 2022 års ändring.'],
+ ['Nej, all äldre praxis är överspelad','Förarbetena anger att tidigare praxis alltjämt är vägledande.'],
+ ['Bara praxis från hovrätterna','Förarbetena gör ingen sådan begränsning.'],
+ ['Förarbetena tar inte upp frågan','Frågan behandlas uttryckligen i författningskommentaren.']],s:'prop. 2021/22:231 s. 91'},
+{t:'straff',n:1,q:'Vilken straffskala har sexuellt ofredande mot barn av normalgraden?',a:[
+ ['Fängelse i högst två år','Det framgår av 6 kap. 10 § första stycket. Böter ingår inte.'],
+ ['Böter eller fängelse i högst två år','Det är straffskalan för sexuellt ofredande mot den som har fyllt femton år.'],
+ ['Fängelse i lägst sex månader och högst tre år','Det är straffskalan för grovt brott.'],
+ ['Fängelse i lägst sex månader och högst två år','Något särskilt minimistraff anges inte.']],s:'BrB 6:10'}]);
+farre['v04-sexuellt-ofredande-mot-barn']='Två egna typexempel som följer lagtextens två led. Brottsbeteckningen är från 2022, och ingen praxis om den är läst.';
+
+ny('v04-grovt-sexuellt-ofredande-mot-barn',[
+{t:'grans',n:2,q:'Vad anger förarbetena om betydelsen av offrets ålder för om ett sexuellt ofredande är grovt?',a:[
+ ['Låg ålder kan innebära särskild hänsynslöshet, även när offret har fyllt femton men inte arton år, och vid sexuella beröringar bör åldern väga tyngre ju yngre offret är','Det anges i författningskommentaren till 6 kap. 10 §.'],
+ ['Åldern saknar betydelse','Offrets låga ålder nämns uttryckligen i lagtexten.'],
+ ['Brott mot barn under femton år är alltid grova','Någon sådan regel finns inte. Bedömningen görs utifrån alla omständigheter.'],
+ ['Bara barn under tio år räknas','Någon sådan åldersgräns anges inte.']],s:'prop. 2021/22:231 s. 92'},
+{t:'straff',n:1,q:'Vilken straffskala har grovt sexuellt ofredande mot barn?',a:[
+ ['Fängelse i lägst sex månader och högst tre år','Det framgår av 6 kap. 10 § tredje stycket.'],
+ ['Fängelse i högst två år','Det är straffskalan för normalgraden.'],
+ ['Fängelse i lägst ett år och sex månader och högst sex år','Det är straffskalan för grovt sexuellt övergrepp mot barn.'],
+ ['Fängelse i lägst ett och högst sex år','Straffskalan är sex månader till tre år.']],s:'BrB 6:10'},
+{t:'stadie',n:2,q:'Är försök till grovt sexuellt ofredande mot barn straffbart?',a:[
+ ['Nej, brottet nämns inte i 6 kap. 15 §','Inget av brotten i 10 § finns med i uppräkningen.'],
+ ['Ja','Brottet finns inte med i uppräkningen i 6 kap. 15 §.'],
+ ['Ja, och även förberedelse','Brottet finns inte med i uppräkningen.'],
+ ['Ja, men bara stämpling','Brottet finns inte med i uppräkningen.']],s:'BrB 6:15'}]);
+farre['v04-grovt-sexuellt-ofredande-mot-barn']='Brottsbeteckningen infördes 2022 och saknar läst praxis. Gränsen är en helhetsbedömning.';
+
+ny('v04-kontakt-for-att-traffa-ett-barn-i-sexuellt-syfte',[
+{t:'typ',k:'e',n:2,q:'En 35-årig man chattar med en flicka som han vet är tretton år. Han skriver att han vill ha sex med henne och föreslår att de ska ses på ett hotell på lördag. Hon svarar inte, och någon träff blir aldrig av. Vilket brott har han begått?',a:[
+ [K6.kon,'Den som i syfte att begå vissa sexualbrott mot ett barn under femton år föreslår en träff döms för detta brott. Det räcker med förslaget. Träffen behöver inte bli av.'],
+ ['Försök till våldtäkt mot barn','Att föreslå en träff är inte att påbörja utförandet av ett samlag. Den särskilda bestämmelsen i 10 a § träffar just förslaget.'],
+ ['Inget brott, eftersom de aldrig träffades','Brottet är fullbordat redan när han föreslår träffen i det syftet.'],
+ [K6.sofb,'Det avgörande här är förslaget om en träff i syfte att begå ett sexualbrott, som regleras särskilt i 10 a §.']],s:'BrB 6:10 a'},
+{t:'grans',n:2,q:'Vilken ålder ska barnet ha för att bestämmelsen om kontakt för att träffa ett barn i sexuellt syfte ska gälla?',a:[
+ ['Under femton år','Det framgår av 6 kap. 10 a §.'],
+ ['Under arton år','Bestämmelsen gäller barn under femton år.'],
+ ['Under tolv år','Bestämmelsen gäller barn under femton år.'],
+ ['Under sexton år','Bestämmelsen gäller barn under femton år.']],s:'BrB 6:10 a'},
+{t:'grans',n:3,q:'En femtonårig pojke föreslår en träff med sin fjortonåriga flickvän för att de ska ha sex, i en relation som är helt ömsesidig. När ska han enligt lagen inte dömas?',a:[
+ ['När träffen syftade till en sådan gärning som, om den hade fullbordats, uppenbarligen inte skulle ha inneburit något övergrepp mot barnet','Det framgår av ansvarsfrihetsregeln i 6 kap. 14 § andra stycket.'],
+ ['Aldrig, ansvarsfrihet finns inte för det här brottet','14 § andra stycket gäller just 10 a §.'],
+ ['Alltid när båda är under arton år','Det krävs en bedömning enligt 14 §.'],
+ ['När föräldrarna har godkänt träffen','Föräldrarnas inställning är inte avgörande.']],s:'BrB 6:14'},
+{t:'straff',n:1,q:'Vilken straffskala har kontakt för att träffa ett barn i sexuellt syfte?',a:[
+ ['Fängelse i högst två år','Det framgår av 6 kap. 10 a §. Böter togs bort ur straffskalan 2026.'],
+ ['Böter eller fängelse i högst två år','Det var straffskalan före 2026.'],
+ ['Böter eller fängelse i högst ett år','Det var en ännu äldre straffskala.'],
+ ['Fängelse i lägst sex månader och högst två år','Något särskilt minimistraff anges inte.']],s:'BrB 6:10 a, prop. 2025/26:218 s. 88'}]);
+farre['v04-kontakt-for-att-traffa-ett-barn-i-sexuellt-syfte']='Ingen läst praxis om brottet. Ett eget exempel där syftet och förslaget anges uttryckligen.';
+
+ny('v03-kop-av-sexuell-tjanst',[
+{t:'typ',k:'e',n:1,q:'En man svarar på en annons och kommer överens med en vuxen kvinna om att betala 1 500 kronor för ett samlag. De träffas i en lägenhet, han betalar och samlaget genomförs. Hon är inte tvingad av någon. Vilket brott begår mannen?',a:[
+ [K6.kop,'Han förmår en person att mot ersättning företa en sexuell handling i huvudsakligt syfte att själv delta i den.'],
+ ['Inget brott, eftersom båda är vuxna och överens','Att köpa en sexuell handling är straffbart även när den som säljer deltar frivilligt. Att sälja är inte straffbart.'],
+ [K6.kpl,'Koppleri gäller den som främjar eller ekonomiskt utnyttjar att andra säljer sexuella handlingar, inte köparen.'],
+ [K6.bkop,'Det brottet gäller när den som säljer är under arton år.']],s:'BrB 6:11'},
+{t:'typ',k:'f',n:3,q:'En man kontaktar en vuxen kvinna på en webbplats och betalar henne 800 kronor för en privat direktsänd föreställning. Han bestämmer vad hon ska göra, och hon onanerar framför kameran enligt hans instruktioner. De träffas aldrig. Vilket brott sedan den 1 juli 2025?',a:[
+ [K6.kop,'Sedan 2025 omfattas också sexuella handlingar utan fysisk kontakt som förevisas köparen. Enligt förarbetena är kravet på orsakssamband uppfyllt när köparen beställer eller styr innehållet, också under en liveshow.'],
+ ['Inget brott, eftersom de aldrig träffades','Så var det före den 1 juli 2025. Nu omfattas också handlingar som förevisas köparen på distans.'],
+ [K6.kpl,'Han är köpare. Koppleri gäller den som främjar eller ekonomiskt utnyttjar andras försäljning.'],
+ [K6.sof,'Hon deltar frivilligt mot ersättning. Det straffbara är köpet.']],s:'prop. 2024/25:124 s. 60, BrB 6:11'},
+{t:'grans',n:3,q:'En man betalar för en prenumeration på ett konto där en person löpande lägger ut förinspelat pornografiskt material. Han påverkar inte innehållet. Är det köp av sexuell handling?',a:[
+ ['Nej, att köpa en förinspelad film eller betala för att följa ett konto utan att påverka innehållet faller i allmänhet utanför det straffbara området','Det krävs enligt förarbetena att köparen har förmått personen att i det enskilda fallet utföra en sexuell handling mot ersättning.'],
+ ['Ja, all betalning för pornografi omfattas','Förarbetena undantar köp där köparen inte påverkar innehållet.'],
+ ['Ja, om personen är över arton år','Åldern avgör inte den frågan.'],
+ ['Ja, men bara om materialet laddas ned','Nedladdning är inte avgörande.']],s:'prop. 2024/25:124 s. 60'},
+{t:'grans',n:3,q:'En man betalar en person för att skriva sexuella textmeddelanden till honom i en chatt. Inga bilder eller filmer förekommer. Omfattas det av köp av sexuell handling?',a:[
+ ['Nej, förmedling enbart via ljud eller text omfattas inte','Med ”förevisas” avses enligt förarbetena att handlingen görs tillgänglig visuellt.'],
+ ['Ja, all sexuell kontakt mot betalning omfattas','Förarbetena undantar förmedling enbart via ljud eller text.'],
+ ['Ja, om det sker i realtid','Realtid är inte avgörande. Handlingen ska förevisas visuellt.'],
+ ['Ja, om betalningen sker i förskott','Betalningssättet är inte avgörande.']],s:'prop. 2024/25:124 s. 60'},
+{t:'ovrigt',n:2,q:'Vad heter brottet i 6 kap. 11 § sedan den 1 juli 2025?',a:[
+ ['Köp av sexuell handling','Brottsbeteckningen ändrades från köp av sexuell tjänst när bestämmelsen utvidgades till handlingar på distans.'],
+ ['Köp av sexuell tjänst','Det var beteckningen före den 1 juli 2025.'],
+ ['Sexköp','Det är ett vardagligt uttryck, inte lagens brottsbeteckning.'],
+ ['Utnyttjande av person genom köp av sexuell handling','Någon sådan beteckning finns inte. Den liknande beteckningen i 9 § gäller barn.']],s:'BrB 6:11'},
+{t:'stadie',n:2,q:'Är försök till köp av sexuell handling straffbart?',a:[
+ ['Ja, försök är straffbart','Brottet räknas upp i 6 kap. 15 § första stycket.'],
+ ['Nej','Brottet räknas upp i 6 kap. 15 § första stycket.'],
+ ['Ja, och även förberedelse','Förberedelse nämns inte för det här brottet.'],
+ ['Bara om köparen har betalat i förskott','Någon sådan regel finns inte.']],s:'BrB 6:15'},
+{t:'straff',n:1,q:'Vilken straffskala har köp av sexuell handling?',a:[
+ ['Fängelse i högst ett år','Det framgår av 6 kap. 11 §. Böter togs bort ur straffskalan 2022.'],
+ ['Böter eller fängelse i högst ett år','Det var straffskalan före 2022.'],
+ ['Böter eller fängelse i högst sex månader','Det var en ännu äldre straffskala.'],
+ ['Fängelse i lägst sex månader och högst fyra år','Det är straffskalan för köp av sexuell handling av barn.']],s:'BrB 6:11'}]);
+farre['v03-kop-av-sexuell-tjanst']='Två typexempel: ett eget grundfall och ett som bygger på förarbetena till 2025 års utvidgning. Bestämmelsen är ny i sin nuvarande lydelse och saknar läst praxis.';
+
+ny('v03-koppleri',[
+{t:'typ',k:'e',n:1,q:'En man hyr en lägenhet och låter tre vuxna kvinnor ta emot sexköpare där. Han lägger ut annonserna, bokar kunderna och tar hälften av det kvinnorna får betalt. Kvinnorna har själva valt att komma och är inte tvingade. Verksamheten pågår i två veckor. Vilket brott?',a:[
+ [K6.kpl,'Han främjar och utnyttjar ekonomiskt på ett otillbörligt sätt att personer förmås att mot ersättning företa sexuella handlingar.'],
+ [K6.kop,'Han köper inga sexuella handlingar själv. Han främjar och tjänar på andras.'],
+ ['@v03-manniskohandel','Människohandel kräver otillbörliga medel som tvång eller vilseledande och ett syfte att exploatera. Uppgifterna anger att kvinnorna inte är tvingade.'],
+ ['Inget brott, eftersom kvinnorna deltar frivilligt','Koppleri kräver inte att de som säljer är tvingade.']],s:'BrB 6:12'},
+{t:'typ',k:'e',n:2,q:'En hyresvärd får veta att en lägenhet han hyr ut används nästan enbart för att ta emot sexköpare. Han låter hyresförhållandet fortsätta som förut och gör ingenting för att få det att upphöra. Verksamheten fortsätter i flera månader. Vilket brott?',a:[
+ [K6.kpl,'Den som har upplåtit en lägenhet, får veta att den till väsentlig del används för sexuella handlingar mot ersättning och inte gör vad som skäligen kan begäras för att få upplåtelsen att upphöra anses ha främjat verksamheten, om den fortsätter.'],
+ ['Inget brott, eftersom han inte själv har gjort något','Enligt 6 kap. 12 § andra stycket anses hyresvärden i den situationen ha främjat verksamheten.'],
+ [K6.kop,'Han köper inga sexuella handlingar.'],
+ ['Medhjälp till köp av sexuell handling','Lagen anger uttryckligen att han ska dömas för koppleri enligt första stycket.']],s:'BrB 6:12'},
+{t:'grans',n:3,q:'Kan koppleri sedan den 1 juli 2025 avse sexuella handlingar som inte utförs fysiskt med köparen?',a:[
+ ['Ja, koppleri kan avse också sexuella handlingar som förevisas köparen, till exempel i form av foton eller film','Koppleribestämmelsen hänvisar till handlingar på det sätt som avses i 9 eller 11 §, och 11 § utvidgades 2025.'],
+ ['Nej, koppleri kräver fysisk kontakt mellan säljare och köpare','Sedan 2025 omfattas också handlingar som förevisas köparen.'],
+ ['Bara om de inblandade är under arton år','Någon sådan begränsning finns inte.'],
+ ['Bara vid grovt brott','Utvidgningen gäller också normalgraden.']],s:'prop. 2024/25:124 s. 61'},
+{t:'stadie',n:2,q:'Vilka förstadier är straffbara vid koppleri av normalgraden?',a:[
+ ['Försök och förberedelse','Det framgår av 6 kap. 15 §. Stämpling gäller bara grovt koppleri.'],
+ ['Bara försök','Också förberedelse till koppleri är straffbar.'],
+ ['Försök, förberedelse och stämpling','Stämpling är straffbar bara vid grovt koppleri.'],
+ ['Inga','Försök och förberedelse är straffbart.']],s:'BrB 6:15'},
+{t:'straff',n:1,q:'Vilken straffskala har koppleri av normalgraden?',a:[
+ ['Fängelse i högst fyra år','Det framgår av 6 kap. 12 § första stycket.'],
+ ['Böter eller fängelse i högst två år','Böter ingår inte, och straffmaximum är fyra år.'],
+ ['Fängelse i lägst två och högst tio år','Det är straffskalan för grovt koppleri.'],
+ ['Fängelse i högst ett år','Det är straffskalan för köp av sexuell handling.']],s:'BrB 6:12'}]);
+farre['v03-koppleri']='Två egna typexempel som följer var sitt stycke i lagtexten. De lästa HD-avgörandena gäller graden och påföljden.';
+
+ny('v03-grovt-koppleri',[
+{t:'grans',n:2,q:'Vilka omständigheter ska särskilt beaktas vid bedömningen av om ett koppleri är grovt?',a:[
+ ['Om brottet har avsett en verksamhet som bedrivits i större omfattning, medfört betydande vinning eller inneburit ett hänsynslöst utnyttjande av annan','Det framgår av 6 kap. 12 § tredje stycket.'],
+ ['Om våld eller hot av särskilt allvarlig art har använts','Det är en omständighet vid grov våldtäkt.'],
+ ['Om verksamheten har bedrivits i en lägenhet','Platsen nämns inte.'],
+ ['Om fler än en person har sålt sexuella handlingar','Antalet säljare nämns inte i sig. Omfattningen av verksamheten ska beaktas.']],s:'BrB 6:12'},
+{t:'grans',n:3,q:'Några kvinnor hade frivilligt och utan påtryckning rest till Sverige för att sälja sex, och de tilltalade främjade det. Antalet kontakter med sexköpare var inte påtagligt högt. Någon högre grad av organisation eller planerad yrkesmässighet var inte visad. Bedömde HD koppleriet som grovt?',a:[
+ ['Nej, verksamheten var inte av större omfattning, något hänsynslöst utnyttjande var inte visat, och åklagaren hade inte visat den planering och organisation som annars hade kunnat göra brottet grovt','HD betonade att bedömningen beror på vad åklagaren konkret har visat.'],
+ ['Ja, koppleri med utländska kvinnor är alltid grovt','Någon sådan regel finns inte.'],
+ ['Ja, eftersom de tilltalade var flera','Att flera var inblandade räckte inte för att brottet skulle vara grovt.'],
+ ['HD tog inte ställning till graden','HD prövade uttryckligen om brotten var grova.']],s:'NJA 2004 s. 646'},
+{t:'stadie',n:2,q:'Vilka förstadier och liknande gärningar är straffbara vid grovt koppleri?',a:[
+ ['Försök, förberedelse och stämpling samt underlåtenhet att avslöja eller förhindra brottet','Det framgår av 6 kap. 15 §.'],
+ ['Bara försök och förberedelse','Vid grovt koppleri är också stämpling och underlåtenhet att avslöja eller förhindra brottet straffbart.'],
+ ['Bara försök','Också förberedelse, stämpling och underlåtenhet att avslöja eller förhindra är straffbart.'],
+ ['Inga','Alla de uppräknade formerna är straffbara.']],s:'BrB 6:15'},
+{t:'straff',n:1,q:'Vilken straffskala har grovt koppleri?',a:[
+ ['Fängelse i lägst två och högst tio år','Det framgår av 6 kap. 12 § tredje stycket.'],
+ ['Fängelse i lägst två och högst åtta år','Straffmaximum är tio år.'],
+ ['Fängelse i högst fyra år','Det är straffskalan för normalgraden.'],
+ ['Fängelse i lägst fem och högst tolv år','Det är straffskalan för grov våldtäkt.']],s:'BrB 6:12'}]);
+farre['v03-grovt-koppleri']='Det lästa HD-avgörandet slutar i att brottet inte var grovt, och gränsen beror på vad som visas i det enskilda fallet. Därför finns inga typexempel.';
+
+window.BK_OVNING_DATA26={checked:'2026-12-30',skipAuto:['knivbrott','grovt-knivbrott','v04-arbetsmiljobrott'],sets,farre,lawHash:{"stold":"12re47o","ringa-stold":"ezxvqs","grov-stold":"1o4zpwa","inbrottsstold":"1lslh8a","ran":"gkb4qv","grovt-ran":"ie2h2q","v03-tillgrepp-av-fortskaffningsmedel":"ki26pu","v04-ringa-tillgrepp-av-fortskaffningsmedel":"18xnk76","v03-grovt-tillgrepp-av-fortskaffningsmedel":"1wsiglq","v03-egenmaktigt-forfarande":"aewgz0","v03-grovt-egenmaktigt-forfarande":"1kdyb8i","v03-sjalvtakt":"znn1wy","v03-olovlig-energiavledning":"3uerkq","v03-grov-olovlig-energiavledning":"1pjowi8","knivbrott":"eztiga","grovt-knivbrott":"1o4fe5a","v03-mord":"12xkom","v03-drap":"103qnjx","v03-barnadrap":"p31vty","misshandel":"4jx6cq","ringa-misshandel":"nvuoyy","grov-misshandel":"doituk","synnerligen-grov-misshandel":"1tvagkh","v03-vallande-till-annans-dod":"rl7qpf","v03-grovt-vallande-till-annans-dod":"1forh93","v03-vallande-till-kroppsskada-eller-sjukdom":"1x5cm81","v03-grovt-vallande-till-kroppsskada-eller-sjukdom":"1ao36qr","v03-framkallande-av-fara-for-annan":"lzsjb3","v04-arbetsmiljobrott":"9jbmjt","skadegorelse":"otaob1","ringa-skadegorelse":"1042wlx","grov-skadegorelse":"1aq2hxn","v03-averkan":"dnqt41","v03-tagande-av-olovlig-vag":"1yiyvzs","vald-hot-tjansteman":"11slseb","grovt-vald-hot-tjansteman":"1qrsshp","v05-angrepp-mot-tjansteman":"1k2owdx","v05-grovt-angrepp-mot-tjansteman":"wga18","forolampning-tjansteman":"16v0myr","valdsamt-motstand":"1t9h2n7","v03-overgrepp-i-rattssak":"11uixd8","v03-grovt-overgrepp-i-rattssak":"1kgpjon","v03-skyddande-av-brottsling":"mqatc9","v04-grovt-skyddande-av-brottsling":"m1y6u","v04-rymning":"1gixzca","v04-grov-rymning":"11wtik6","v03-framjande-av-flykt":"1y5jom8","v04-grovt-framjande-av-rymning-eller-flykt":"wf3efq","v15-cover-overtradelse-av-myndighets-bud":"15d3mhy","v15-cover-hindrande-av-forrattning":"1at1365","v03-foregivande-av-allman-stallning":"1rybgtp","v21-foregivande-av-allman-stallning-grovt":"1l3glxp","v05-otillborligt-verkande-vid-rostning":"1mnyjbz","v05-grovt-otillborligt-verkande-vid-rostning":"16kz9c1","v06-tagande-av-otillborlig-forman-vid-rostning":"1mnyjbz","v06-brott-mot-rosthemlighet":"t11fbl","v03-manniskorov":"1khe4qa","v21-manniskorov-mindre-grovt":"1bb5eyc","v03-manniskohandel":"2azynu","v21-manniskohandel-mindre-grovt":"ugt2xi","v03-manniskoexploatering":"1t7kj4y","v04-grov-manniskoexploatering":"1o52iq8","v03-olaga-frihetsberovande":"qto98o","v15-olaga-frihetsberovande-mindre-grovt":"gevhww","v05-barnfridsbrott":"1se291g","v05-grovt-barnfridsbrott":"nxui4o","v05-ringa-barnfridsbrott":"hgh5ok","v03-grov-fridskrankning":"1lv504b","v03-grov-kvinnofridskrankning":"1lv504b","v03-olaga-forfoljelse":"9wnwu9","v15-family-aktenskapstvang":"11ma1f4","v15-family-barnaktenskapsbrott":"11ma1f4","v15-family-aktenskapsresebrott":"9d37v1","v15-family-aktenskapsresebrott-mot-barn":"9d37v1","v15-hedersfortryck":"1ip86ms","v03-olaga-tvang":"1juubgc","v03-grovt-olaga-tvang":"1cgf46h","v15-oskuldskontroll":"1919bqz","v15-intygande-av-sexuell-oskuld":"gh3rph","v03-olaga-hot":"11b8pnw","v03-grovt-olaga-hot":"skndef","v03-krankande-fotografering":"ip1cts","v03-olovlig-identitetsanvandning":"17n32yy","v03-olaga-integritetsintrang":"1wcj09b","v03-grovt-olaga-integritetsintrang":"5w2mhn","hemfridsbrott":"1igo4ky","grovt-hemfridsbrott":"bmzqyv","olaga-intrang":"1igo4ky","grovt-olaga-intrang":"bmzqyv","v15-uppmaning-till-sjalvmord":"1kbd8pp","v15-oaktsam-uppmaning-till-sjalvmord":"a2vtbx","psykiskt-vald":"4bxcxy","ofredande":"yfnzb1","v03-brytande-av-post-eller-telehemlighet":"oi7pjv","v03-intrang-i-forvar":"9n1fw","v03-olovlig-avlyssning":"15mh0fx","v15-brb4-9b":"1rh5e0w","v03-dataintrang":"1pir9ke","v03-grovt-dataintrang":"w8kcv1","bedrageri":"1n9dvm9","ringa-bedrageri":"wb3gqg","grovt-bedrageri":"29iy9v","v04-grovt-fordringsbedrageri":"2ehi9v","v05-olovlig-befattning-med-betalningsverktyg":"1yzd9nq","v05-grov-olovlig-befattning-med-betalningsverktyg":"meel3n","v04-foretagskapning":"n4e9ux","v03-utpressning":"1d9vou9","v04-ringa-utpressning":"1knvv4w","v03-grov-utpressning":"r2ai07","v03-ocker":"1qs45u4","v04-grovt-ocker":"1selgc9","v03-haleri":"1sini0s","v03-grovt-haleri":"xgfytc","v03-haleriforseelse":"1o67k5v","v04-utforselhaleri":"6z3roy","v04-grovt-utforselhaleri":"fagxme","v05-oredligt-forfarande":"d2098x","v05-svindleri":"140egj0","v05-ringa-svindleri":"v9my24","v05-grovt-svindleri":"5ffnzk","v05-ockerpantning":"9wc7s5","v03-valdtakt":"t3ar6n","v21-valdtakt-mindre-grovt":"1bz522t","v03-grov-valdtakt":"7rcrim","v03-oaktsam-valdtakt":"1lcvrx4","v03-sexuellt-overgrepp":"sdwdv3","v21-sexuellt-overgrepp-mindre-grovt":"1xnksg4","v03-grovt-sexuellt-overgrepp":"1w9uv61","v03-oaktsamt-sexuellt-overgrepp":"13mp1c3","v03-valdtakt-mot-barn":"swewmw","v03-grov-valdtakt-mot-barn":"1g5rev","v03-sexuellt-utnyttjande-av-barn":"1avxo8z","v03-sexuellt-overgrepp-mot-barn":"f3mlxb","v21-sexuellt-overgrepp-mot-barn-mindre-grovt":"1awrwtq","v04-grovt-sexuellt-overgrepp-mot-barn":"l2ihj9","v15-family-samlag-med-avkomling":"zsnaxu","v15-family-samlag-med-syskon":"zsmj7l","v03-utnyttjande-av-barn-for-sexuell-posering":"9mo0vt","v04-grovt-utnyttjande-av-barn-for-sexuell-posering":"1c74vd3","v04-utnyttjande-av-barn-genom-kop-av-sexuell-handling":"mfuuun","v21-utnyttjande-av-barn-kop-mindre-grovt":"15bjsua","v03-sexuellt-ofredande":"61s14p","v04-grovt-sexuellt-ofredande":"ul10tp","v04-sexuellt-ofredande-mot-barn":"1kpirb6","v04-grovt-sexuellt-ofredande-mot-barn":"ul10tp","v04-kontakt-for-att-traffa-ett-barn-i-sexuellt-syfte":"153nm0m","v03-kop-av-sexuell-tjanst":"117qsaq","v03-koppleri":"11nq54b","v03-grovt-koppleri":"yk0449"}};
 })();
