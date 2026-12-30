@@ -138,7 +138,7 @@ assert.ok(html.includes('coercive-filter')&&html.includes('decision-help'),'Meas
 assert.ok(html.includes('data-decision-info')&&html.includes('status-icon.good'),'Conditional help and green prosecution UI missing');
 assert.ok(html.includes('.app-shell.nav-layout>main.page'),'Scroll viewport CSS missing');
 assert.ok(html.includes('.app-shell.nav-layout>.bottom-nav'),'Non-overlay navigation CSS missing');
-assert.equal((html.match(/app.className='app-shell nav-layout '/g)||[]).length,3,'All three tabs must use content viewport');
+assert.equal((html.match(/app.className='app-shell nav-layout '/g)||[]).length,4,'All four tabs must use content viewport');
 
 console.log('PASS full 0.9 load:',JSON.stringify({total:cs.length,base:cs.length-stages.length,stages:stages.length,byStatus:stages.reduce((a,c)=>(a[c.stageStatus]=(a[c.stageStatus]||0)+1,a),{}),measures:coercive.length,legalCases:cases.length,warnings:warning.length}));
 if(warning.length)console.log('CAVEAT unresolved legacy law-text imports:',warning.slice(0,6).join('; '));

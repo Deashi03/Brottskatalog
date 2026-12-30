@@ -1,5 +1,22 @@
 # Ändringslogg – Brottskatalog
 
+## 2.5 – 2026-12-30
+
+### Ny flik: Lagar
+- **Alla 1 096 brott ordnade efter de 320 lagar och förordningar de finns i.** Fliken ligger bredvid Sök i bottenmenyn.
+- **Kapitelvy** för de tio författningar där straffbestämmelserna finns i flera kapitel, till exempel brottsbalken, ordningslagen och socialtjänstlagen. Övriga går direkt till rubriceringarna, i paragrafordning. Har författningen bara ett brott öppnas kortet direkt.
+- **Viktigast** överst, därefter alla författningar från A till Ö med bokstavsregister. ”Lagen om” räknas inte i sorteringen.
+- **Sök** på lagens namn, förkortning, SFS-nummer, kapitel eller brott. Träffarna visas lag för lag. I lagar med kapitelvy går det att söka inom lagen. Lagtexten genomsöks inte.
+- **Filter** på samma områden som på startsidan.
+- Tillbaka från ett brott leder till samma ställe i listan.
+
+### Kontroller
+- `scripts/v25_test.mjs` prövar att varje brott finns i precis en författning, i rätt kapitel och under rätt SFS-nummer. `scripts/v25_ui_test.mjs` prövar fliken i iPhone-bredd.
+- Lagnamn och kapitelrubriker byggs ur Lagboken med `scripts/build_lagar_25.mjs`.
+
+### Inte ändrat
+- Brottskorten och innehållet i dem. Rättelserna från faktagranskningen ingår inte i den här versionen.
+
 ## 2.4 – 2026-12-21
 
 ### Ung misstänkt är omgjort från grunden

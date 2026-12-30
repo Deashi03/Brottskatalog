@@ -1,4 +1,8 @@
-# Brottskatalog 2.4 (21 december 2026)
+# Brottskatalog 2.5 (30 december 2026)
+
+2.5 lägger till fliken Lagar: alla brott ordnade efter den lag eller förordning de finns i, med kapitelvy när straffbestämmelserna finns i flera kapitel. Se [CHANGELOG.md](CHANGELOG.md).
+
+## 2.4 (21 december 2026)
 
 2.4 gör om Ung misstänkt från grunden: frågor som besvaras med ett tryck, ett exakt besked för läget med FU-ledning och åklagarkontakt inbyggt, och en sida per arbetsmoment. Se [CHANGELOG.md](CHANGELOG.md).
 
