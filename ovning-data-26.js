@@ -2418,5 +2418,1275 @@ farre['v05-grovt-otillborligt-verkande-vid-rostning']='Ovanligt brott. Två exem
 farre['v06-tagande-av-otillborlig-forman-vid-rostning']='Ovanligt brott. Två exempel ur lagtexten.';
 farre['v06-brott-mot-rosthemlighet']='Ovanligt brott. Två exempel ur lagtexten.';
 
-window.BK_OVNING_DATA26={checked:'2026-12-30',skipAuto:['knivbrott','grovt-knivbrott','v04-arbetsmiljobrott'],sets,farre,lawHash:{"stold":"12re47o","ringa-stold":"ezxvqs","grov-stold":"1o4zpwa","inbrottsstold":"1lslh8a","ran":"gkb4qv","grovt-ran":"ie2h2q","v03-tillgrepp-av-fortskaffningsmedel":"ki26pu","v04-ringa-tillgrepp-av-fortskaffningsmedel":"18xnk76","v03-grovt-tillgrepp-av-fortskaffningsmedel":"1wsiglq","v03-egenmaktigt-forfarande":"aewgz0","v03-grovt-egenmaktigt-forfarande":"1kdyb8i","v03-sjalvtakt":"znn1wy","v03-olovlig-energiavledning":"3uerkq","v03-grov-olovlig-energiavledning":"1pjowi8","knivbrott":"eztiga","grovt-knivbrott":"1o4fe5a","v03-mord":"12xkom","v03-drap":"103qnjx","v03-barnadrap":"p31vty","misshandel":"4jx6cq","ringa-misshandel":"nvuoyy","grov-misshandel":"doituk","synnerligen-grov-misshandel":"1tvagkh","v03-vallande-till-annans-dod":"rl7qpf","v03-grovt-vallande-till-annans-dod":"1forh93","v03-vallande-till-kroppsskada-eller-sjukdom":"1x5cm81","v03-grovt-vallande-till-kroppsskada-eller-sjukdom":"1ao36qr","v03-framkallande-av-fara-for-annan":"lzsjb3","v04-arbetsmiljobrott":"9jbmjt","skadegorelse":"otaob1","ringa-skadegorelse":"1042wlx","grov-skadegorelse":"1aq2hxn","v03-averkan":"dnqt41","v03-tagande-av-olovlig-vag":"1yiyvzs","vald-hot-tjansteman":"11slseb","grovt-vald-hot-tjansteman":"1qrsshp","v05-angrepp-mot-tjansteman":"1k2owdx","v05-grovt-angrepp-mot-tjansteman":"wga18","forolampning-tjansteman":"16v0myr","valdsamt-motstand":"1t9h2n7","v03-overgrepp-i-rattssak":"11uixd8","v03-grovt-overgrepp-i-rattssak":"1kgpjon","v03-skyddande-av-brottsling":"mqatc9","v04-grovt-skyddande-av-brottsling":"m1y6u","v04-rymning":"1gixzca","v04-grov-rymning":"11wtik6","v03-framjande-av-flykt":"1y5jom8","v04-grovt-framjande-av-rymning-eller-flykt":"wf3efq","v15-cover-overtradelse-av-myndighets-bud":"15d3mhy","v15-cover-hindrande-av-forrattning":"1at1365","v03-foregivande-av-allman-stallning":"1rybgtp","v21-foregivande-av-allman-stallning-grovt":"1l3glxp","v05-otillborligt-verkande-vid-rostning":"1mnyjbz","v05-grovt-otillborligt-verkande-vid-rostning":"16kz9c1","v06-tagande-av-otillborlig-forman-vid-rostning":"1mnyjbz","v06-brott-mot-rosthemlighet":"t11fbl"}};
+// ---------- Brottsbalken 4 kap. (del 1: 1–2 §§) ----------
+const K4={mro:'@v03-manniskorov',mrom:'@v21-manniskorov-mindre-grovt',mha:'@v03-manniskohandel',mham:'@v21-manniskohandel-mindre-grovt',mex:'@v03-manniskoexploatering',gmex:'@v04-grov-manniskoexploatering',ofb:'@v03-olaga-frihetsberovande',ofbm:'@v15-olaga-frihetsberovande-mindre-grovt',bfb:'@v05-barnfridsbrott',gbfb:'@v05-grovt-barnfridsbrott',rbfb:'@v05-ringa-barnfridsbrott',gfk:'@v03-grov-fridskrankning',gkfk:'@v03-grov-kvinnofridskrankning',ofo:'@v03-olaga-forfoljelse',akt:'@v15-family-aktenskapstvang',bab:'@v15-family-barnaktenskapsbrott',arb:'@v15-family-aktenskapsresebrott',arbb:'@v15-family-aktenskapsresebrott-mot-barn',hed:'@v15-hedersfortryck',otv:'@v03-olaga-tvang',gotv:'@v03-grovt-olaga-tvang',osk:'@v15-oskuldskontroll',isk:'@v15-intygande-av-sexuell-oskuld',oho:'@v03-olaga-hot',goho:'@v03-grovt-olaga-hot',kfo:'@v03-krankande-fotografering',oid:'@v03-olovlig-identitetsanvandning',oii:'@v03-olaga-integritetsintrang',goii:'@v03-grovt-olaga-integritetsintrang',hfb:'@hemfridsbrott',ghfb:'@grovt-hemfridsbrott',oin:'@olaga-intrang',goin:'@grovt-olaga-intrang',usj:'@v15-uppmaning-till-sjalvmord',ousj:'@v15-oaktsam-uppmaning-till-sjalvmord',psv:'@psykiskt-vald',ofr:'@ofredande',bpt:'@v03-brytande-av-post-eller-telehemlighet',oav:'@v03-olovlig-avlyssning',f9b:'@v15-brb4-9b',dai:'@v03-dataintrang',gdai:'@v03-grovt-dataintrang',iif:'@v03-intrang-i-forvar'};
+
+ny('v03-manniskorov',[
+{t:'typ',k:'e',n:1,q:'Tre män drar in en företagares åttaåriga dotter i en skåpbil utanför skolan, kör henne till en stuga och låser in henne. Samma kväll ringer de pappan och kräver två miljoner kronor för att släppa henne. Vilket brott utgör bortförandet?',a:[
+ [K4.mro,'De bemäktigar sig barnet, för bort det och spärrar in det med uppsåt att öva utpressning. Det är människorov enligt 4 kap. 1 §.'],
+ [K4.ofb,'Olaga frihetsberövande gäller ”i annat fall” än människorov. Här finns bemäktigandet och uppsåtet att öva utpressning.'],
+ [K4.mha,'Människohandel kräver ett syfte att exploatera personen, till exempel för sexuella ändamål eller tvångsarbete.'],
+ [K4.otv,'Olaga tvång täcker inte att någon förs bort och spärras in i syfte att pressa någon på pengar.']],s:'BrB 4:1'},
+{t:'typ',k:'p',n:2,q:'En man sätter sig i baksätet på en bil. Föraren säger att mannens kusin är skyldig honom pengar. Mannen får flera hårda slag i ansiktet, hans mobil tas ifrån honom och han körs till en åker där han sparkas mot huvudet och magen. Med en handduk över huvudet förs han sedan till en lägenhet. Efter omkring åtta timmar lyckas han fly. Syftet var att skada honom och pressa honom på pengar. Hur bedömde HD gärningen?',a:[
+ ['Människorov enligt första stycket och dessutom grov misshandel','HD fann att brottet inte var mindre grovt. Frihetsberövandet var inte helt kortvarigt, våldet var kraftigt och behandlingen var förnedrande och ägnad att få honom att frukta för sitt liv. Den grova misshandeln dömdes det särskilt för.'],
+ ['Människorov, mindre grovt brott','HD uttalade att ett människorov bara i undantagsfall är mindre grovt. Här talade våldet, tiden och den förnedrande behandlingen emot det.'],
+ ['Olaga frihetsberövande och grov misshandel','Gärningsmännen hade bemäktigat sig honom med uppsåt att skada honom och pressa honom på pengar. Då är det människorov.'],
+ ['Enbart människorov, våldet ingår i det brottet','HD dömde särskilt för den grova misshandeln, som inte konsumerades av människorovet.']],s:'NJA 2019 s. 553'},
+{t:'typ',k:'e',n:2,q:'En man väntar utanför sin före detta flickväns arbete, trycker in henne i bagageutrymmet på sin bil och kör henne till ett ödehus. Han har med sig rep och en hammare och har i förväg skrivit till en vän att han ska ”krossa hennes knän så att hon aldrig går igen”. Polisen hittar dem innan han har hunnit göra något mer. Vilket brott?',a:[
+ [K4.mro,'Han har bemäktigat sig henne och fört bort henne med uppsåt att skada henne till liv eller hälsa. Brottet är fullbordat redan genom bortförandet med det uppsåtet.'],
+ [K4.ofb,'Uppsåtet att skada henne till hälsan fanns redan när han bemäktigade sig henne. Då är det människorov.'],
+ ['Försök till människorov','Skadan behöver inte ha inträffat. Det räcker att bortförandet sker med uppsåt att skada.'],
+ [K4.otv,'Hon tvingas inte bara att tåla något, hon förs bort och berövas friheten med uppsåt att skadas.']],s:'BrB 4:1'},
+{t:'grans',n:2,q:'Vad är det som skiljer människorov från olaga frihetsberövande?',a:[
+ ['Gärningsmannen bemäktigar sig offret och har uppsåt att skada offret till liv eller hälsa, tvinga offret till tjänst eller öva utpressning','Det är de särskilda rekvisiten i 4 kap. 1 §. Olaga frihetsberövande gäller övriga fall.'],
+ ['Att frihetsberövandet varar längre än ett dygn','Tiden har betydelse för hur allvarligt brottet är, men ingen tidsgräns skiljer brotten åt.'],
+ ['Att offret är ett barn','Människorov kan begås mot både barn och vuxna.'],
+ ['Att offret förs utomlands','Det krävs inte. Det räcker att offret förs bort eller spärras in.']],s:'BrB 4:1 och 4:2'},
+{t:'grans',n:3,q:'Två personer tar med sig en man i en bil och håller kvar honom. Med slag och besked om att han annars grävs ned i skogen får de honom att försöka bära ut datorer ur en butik åt dem utan att betala. Åklagaren påstod uppsåt att ”tvinga till tjänst”. Hur bedömde hovrätten gärningen?',a:[
+ ['Olaga frihetsberövande och olaga tvång','Hovrätten fann att det inte var att tvinga någon till tjänst i den mening som avses i 4 kap. 1 §. Människorov tar sikte på de allra allvarligaste frihetsberövandena.'],
+ ['Människorov','Hovrätten ansåg att uppsåtet inte motsvarade vad lagen menar med att tvinga någon till tjänst.'],
+ ['Människohandel','Det var inte åtalat som människohandel, och hovrätten dömde för olaga frihetsberövande och olaga tvång.'],
+ ['Enbart olaga tvång','Mannen hade också förts bort och hållits kvar, vilket bedömdes som olaga frihetsberövande.']],s:'RH 2014:38'},
+{t:'straff',n:1,q:'Vilken straffskala har människorov som inte är mindre grovt?',a:[
+ ['Fängelse på viss tid, lägst fyra och högst arton år, eller på livstid','Det framgår av 4 kap. 1 § första stycket.'],
+ ['Fängelse i lägst ett och högst tio år','Det är straffskalan för olaga frihetsberövande.'],
+ ['Fängelse i lägst två och högst tio år','Det är straffskalan för människohandel.'],
+ ['Fängelse i högst sex år','Det är straffskalan för människorov som är mindre grovt.']],s:'BrB 4:1'},
+{t:'stadie',n:2,q:'Vilka förstadier och liknande gärningar är straffbara vid människorov?',a:[
+ ['Försök, förberedelse, stämpling och underlåtenhet att avslöja eller förhindra brottet','Det framgår av 4 kap. 10 §.'],
+ ['Bara försök','Också förberedelse, stämpling och underlåtenhet att avslöja eller förhindra brottet är straffbart.'],
+ ['Försök och förberedelse men inte stämpling','Stämpling är också straffbar enligt 4 kap. 10 §.'],
+ ['Inga, brottet måste vara fullbordat','Människorov är ett av de brott där flest förstadier är straffbara.']],s:'BrB 4:10'}]);
+farre['v03-manniskorov']='Tre typexempel: ett läst HD-avgörande och två egna där bemäktigandet och det särskilda uppsåtet anges uttryckligen. Övriga lästa avgöranden används som gränsfrågor.';
+
+ny('v21-manniskorov-mindre-grovt',[
+{t:'grans',n:2,q:'Hur ska man enligt HD se på möjligheten att bedöma ett människorov som mindre grovt?',a:[
+ ['Utgångspunkten är första stycket, och brottet är mindre grovt bara i undantagsfall','Det uttalade HD i NJA 2019 s. 553 med hänvisning till förarbetena.'],
+ ['De flesta människorov är mindre grova','Det är tvärtom. Mindre grovt brott är ett undantag.'],
+ ['Brottet är mindre grovt så snart offret släpps inom ett dygn','Tiden är en av flera omständigheter. Åtta timmar med kraftigt våld räckte inte i NJA 2019 s. 553.'],
+ ['Brottet är mindre grovt när ingen lösensumma har betalats','Det avgör inte graden. Brottet är fullbordat redan genom bortförandet med det särskilda uppsåtet.']],s:'NJA 2019 s. 553'},
+{t:'grans',n:3,q:'Vilka omständigheter har enligt HD betydelse för om ett människorov är mindre grovt?',a:[
+ ['Syftet med gärningen, graden av organisation och planering, hur bemäktigandet genomfördes, frihetsberövandets längd och det lidande offret utsattes för','HD angav dessa omständigheter i NJA 2019 s. 553. Vapen, kraftigt våld och organiserad form talar för första stycket.'],
+ ['Bara hur länge frihetsberövandet varade','Längden är en omständighet bland flera.'],
+ ['Bara om gärningsmannen är tidigare ostraffad','Tidigare brottslighet påverkar påföljden men inte brottets grad.'],
+ ['Bara hur stor summa som krävdes','Summan är inte avgörande. HD pekade på syfte, organisation, genomförande, längd och lidande.']],s:'NJA 2019 s. 553'},
+{t:'straff',n:1,q:'Vilken straffskala gäller för människorov som är mindre grovt?',a:[
+ ['Fängelse i högst sex år','Det framgår av 4 kap. 1 § andra stycket.'],
+ ['Böter eller fängelse i högst två år','Det är straffskalan för olaga frihetsberövande som är mindre grovt.'],
+ ['Fängelse i lägst fyra och högst arton år, eller på livstid','Det är straffskalan enligt första stycket.'],
+ ['Fängelse i lägst sex månader och högst fyra år','Det är straffskalan för människohandel som är mindre grov.']],s:'BrB 4:1'},
+{t:'ovrigt',n:2,q:'Är ”människorov, mindre grovt brott” ett eget brott med egen brottsbeteckning?',a:[
+ ['Nej, brottet heter människorov, men en lindrigare straffskala gäller enligt andra stycket','Andra stycket anger bara en annan straffskala för det mindre grova fallet.'],
+ ['Ja, det heter ringa människorov','Någon sådan beteckning finns inte i 4 kap. 1 §.'],
+ ['Ja, det heter olaga frihetsberövande','Olaga frihetsberövande är ett annat brott i 4 kap. 2 §.'],
+ ['Nej, och straffskalan är densamma','Straffskalan är lindrigare, fängelse i högst sex år.']],s:'BrB 4:1'}]);
+farre['v21-manniskorov-mindre-grovt']='Mindre grovt människorov är enligt HD ett undantagsfall och saknar läst avgörande från högsta instans där det döms ut. Gränsen övas med gränsfrågor i stället för typexempel.';
+
+ny('v03-manniskohandel',[
+{t:'typ',k:'e',n:1,q:'En man lovar en 22-årig kvinna i ett annat land ett arbete som servitris i Sverige och betalar hennes resa. När hon kommer fram tar han hennes pass, säger att hon är skyldig honom 80 000 kronor för resan och kör henne till en lägenhet där hon ska ta emot sexköpare tills skulden är betald. Hon känner ingen i Sverige och har inga pengar. Vilket brott har han begått redan genom att rekrytera och ta emot henne?',a:[
+ [K4.mha,'Han har genom vilseledande rekryterat, transporterat och tagit emot henne i syfte att hon ska exploateras för sexuella ändamål.'],
+ ['@v03-koppleri','Koppleri gäller den som främjar eller utnyttjar att någon har tillfälliga sexuella förbindelser mot ersättning. Här har han dessutom med otillbörliga medel rekryterat henne i exploateringssyfte, och det är människohandel.'],
+ [K4.mex,'Människoexploatering gäller tvångsarbete, arbete under uppenbart orimliga villkor och tiggeri, och bara när det inte är människohandel.'],
+ [K4.mro,'Hon har inte förts bort eller spärrats in med det uppsåt som krävs för människorov.']],s:'BrB 4:1 a'},
+{t:'typ',k:'p',n:2,q:'Två män i 20-årsåldern tar med sig två 16-åriga pojkar från Rumänien till Sverige. Här låter de pojkarna, som saknar pengar och inte kan språket, ta varor i butiker åt dem utan att betala. Hur bedömde hovrätten männens gärning?',a:[
+ [K4.mha,'Hovrätten dömde för människohandel. Männen hade tagit kontroll över de minderåriga i syfte att utnyttja dem i brottslig verksamhet i en situation som innebar nödläge för pojkarna.'],
+ [K4.mex,'Brottet människoexploatering fanns inte då, och det gäller bara när gärningen inte är människohandel.'],
+ [K4.ofb,'Pojkarna var inte inspärrade. Det avgörande var att de transporterades i syfte att exploateras.'],
+ ['Inget brott mot pojkarna, bara delaktighet i deras egna brott','Hovrätten dömde männen för människohandel med pojkarna som brottsoffer.']],s:'RH 2010:34'},
+{t:'typ',k:'e',n:2,q:'En kvinna tar emot en 15-årig flicka som har skickats till Sverige och inhyser henne hos sig. Avsikten är att flickan ska ta emot sexköpare i lägenheten. Flickan har inte blivit lurad eller pressad utan har själv gått med på upplägget. Kvinnan vet hur gammal flickan är. Vilket brott?',a:[
+ [K4.mha,'När offret är under arton år krävs inget otillbörligt medel. Det räcker att hon tar emot och inhyser flickan i syfte att hon ska exploateras för sexuella ändamål.'],
+ ['Inget brott enligt 4 kap., flickan gick själv med på det','Vid personer under arton år döms för människohandel även om inget otillbörligt medel har använts. Samtycket saknar betydelse.'],
+ [K4.mex,'Människoexploatering omfattar inte exploatering för sexuella ändamål.'],
+ [K4.ofb,'Flickan berövas inte friheten. Brottet ligger i att hon tas emot i exploateringssyfte.']],s:'BrB 4:1 a'},
+{t:'grans',n:2,q:'Måste exploateringen ha kommit till stånd för att människohandeln ska vara fullbordad?',a:[
+ ['Nej, det räcker att handelsåtgärden vidtas i syfte att personen ska exploateras','Lagtexten kräver att åtgärden vidtas ”i syfte att” personen ska exploateras.'],
+ ['Ja, offret måste ha utnyttjats minst en gång','Lagen kräver bara ett syfte att exploatera, inte att det har förverkligats.'],
+ ['Ja, och gärningsmannen måste ha tjänat pengar','Vinning är inget rekvisit i 4 kap. 1 a §.'],
+ ['Nej, men offret måste ha förts över en landsgräns','Människohandel kräver inte att någon gräns passeras.']],s:'BrB 4:1 a'},
+{t:'grans',n:3,q:'Vilka handlingar, så kallade handelsåtgärder, anges i bestämmelsen om människohandel?',a:[
+ ['Rekryterar, transporterar, överför, inhyser eller tar emot en person','Det är de fem handelsåtgärderna i 4 kap. 1 a §.'],
+ ['Köper, säljer eller byter en person','Lagtexten talar om att rekrytera, transportera, överföra, inhysa eller ta emot.'],
+ ['För bort eller spärrar in en person','Det är handlingarna vid människorov.'],
+ ['Anställer en person utan arbetstillstånd','Det är inte en handelsåtgärd enligt 4 kap. 1 a §.']],s:'BrB 4:1 a'},
+{t:'vem',n:3,q:'En man tar emot en 17-åring i syfte att hon ska exploateras för sexuella ändamål. Han trodde att hon var 19 år men hade skälig anledning att anta att hon var yngre. Kan han dömas enligt regeln om offer under arton år?',a:[
+ ['Ja, det räcker att han var oaktsam i fråga om att hon inte hade fyllt arton år','Det framgår av 4 kap. 1 a § andra stycket.'],
+ ['Nej, det krävs uppsåt till åldern','För åldern räcker oaktsamhet enligt andra stycket.'],
+ ['Nej, regeln gäller bara barn under femton år','Gränsen är arton år.'],
+ ['Ja, ansvaret är strikt och gäller oavsett vad han kunde förstå','Det krävs åtminstone oaktsamhet i fråga om åldern.']],s:'BrB 4:1 a'},
+{t:'straff',n:1,q:'Vilken straffskala har människohandel som inte är mindre grov?',a:[
+ ['Fängelse i lägst två och högst tio år','Det framgår av 4 kap. 1 a § första stycket.'],
+ ['Fängelse i lägst fyra och högst arton år, eller på livstid','Det är straffskalan för människorov.'],
+ ['Fängelse i högst fyra år','Det är straffskalan för människoexploatering.'],
+ ['Fängelse i lägst sex månader och högst fyra år','Det är straffskalan för mindre grovt brott.']],s:'BrB 4:1 a'}]);
+farre['v03-manniskohandel']='Ett läst hovrättsavgörande och två egna exempel där varje rekvisit anges uttryckligen. Praxis från högsta instans om rubriceringen saknas bland de lästa avgörandena.';
+
+ny('v21-manniskohandel-mindre-grovt',[
+{t:'straff',n:1,q:'Vilken straffskala gäller för människohandel som är mindre grov?',a:[
+ ['Fängelse i lägst sex månader och högst fyra år','Det framgår av 4 kap. 1 a § tredje stycket.'],
+ ['Böter eller fängelse i högst två år','Böter finns inte i straffskalan för människohandel.'],
+ ['Fängelse i högst sex år','Det är straffskalan för människorov som är mindre grovt.'],
+ ['Fängelse i lägst två och högst tio år','Det är straffskalan för människohandel enligt första stycket.']],s:'BrB 4:1 a'},
+{t:'ovrigt',n:2,q:'Gäller den lindrigare straffskalan för mindre grov människohandel också när offret är under arton år?',a:[
+ ['Ja, tredje stycket gäller brott enligt både första och andra stycket','Lagtexten anger ”ett brott som avses i första eller andra stycket”.'],
+ ['Nej, brott mot barn kan aldrig vara mindre grova','Tredje stycket omfattar uttryckligen också andra stycket.'],
+ ['Nej, då gäller i stället straffskalan för människorov','Människorov är ett annat brott med egna rekvisit.'],
+ ['Ja, och då kan också böter dömas ut','Straffminimum är fängelse i sex månader.']],s:'BrB 4:1 a'},
+{t:'stadie',n:2,q:'Är försök, förberedelse och stämpling till människohandel straffbart?',a:[
+ ['Ja, och också underlåtenhet att avslöja eller förhindra brottet','Det framgår av 4 kap. 10 §.'],
+ ['Bara försök','Också förberedelse, stämpling och underlåtenhet att avslöja eller förhindra brottet är straffbart.'],
+ ['Nej, bara fullbordat brott','Förstadierna är straffbara enligt 4 kap. 10 §.'],
+ ['Bara när offret är under arton år','Någon sådan begränsning finns inte i 4 kap. 10 §.']],s:'BrB 4:10'}]);
+farre['v21-manniskohandel-mindre-grovt']='Inget läst avgörande dömer för mindre grov människohandel, och var gränsen går är en bedömning. Därför finns inga typexempel, bara frågor om straffskalan och reglerna.';
+
+ny('v03-manniskoexploatering',[
+{t:'typ',k:'f',n:1,q:'En man ordnar resan till Sverige för fyra fattiga personer och säger sedan att de är skyldiga honom för resan. Han placerar ut dem utanför butiker varje morgon, övervakar dem och tar varje kväll hand om alla pengar de har fått i sina muggar. Vilket brott?',a:[
+ [K4.mex,'Han utnyttjar deras beroendeställning och svåra situation och exploaterar dem i tiggeri. Förarbetena nämner den som organiserar eller övervakar någon annans tiggeri och skuldförhållanden som exempel.'],
+ [K4.mha,'Människohandel kräver att personernas alternativ allvarligt begränsas och ett syfte med en handelsåtgärd. Frågan beskriver själva exploateringen i tiggeri, som träffas av 4 kap. 1 b §.'],
+ ['@v03-ocker','Ocker gäller den som vid avtal utnyttjar någons trångmål för att bereda sig en förmån som står i uppenbart missförhållande till vederlaget.'],
+ ['Inget brott, att tigga är tillåtet','Att tigga är inte brottsligt, men att exploatera andra i tiggeri är det.']],s:'prop. 2017/18:123 s. 59–60, BrB 4:1 b'},
+{t:'typ',k:'f',n:2,q:'En restaurangägare har tre anställda som vistas i Sverige utan tillstånd. De arbetar fjorton timmar om dagen, sju dagar i veckan. När de vill sluta säger han att han anmäler dem till Migrationsverket och håller inne deras lön om de inte fortsätter. De arbetar kvar. Vilket brott?',a:[
+ [K4.mex,'Han utnyttjar deras svåra situation och exploaterar dem i tvångsarbete. Förarbetena nämner besked om anmälan till myndighet och om utebliven lön som exempel på vad som gör ett arbete till tvångsarbete.'],
+ [K4.otv,'Olaga tvång genom att ange någon för brott kan ligga nära, men när personer exploateras i tvångsarbete tillämpas den särskilda bestämmelsen i 4 kap. 1 b §.'],
+ [K4.ofb,'De anställda är inte inspärrade eller på annat sätt berövade friheten.'],
+ ['Inget brott enligt brottsbalken, bara brott mot arbetstidslagen','Att exploatera någon i tvångsarbete genom att utnyttja en svår situation är människoexploatering.']],s:'prop. 2017/18:123 s. 60, BrB 4:1 b'},
+{t:'grans',n:2,q:'Vilka tre former av exploatering omfattas av brottet människoexploatering?',a:[
+ ['Tvångsarbete, arbete under uppenbart orimliga villkor och tiggeri','Det är de tre formerna i 4 kap. 1 b §.'],
+ ['Sexuella ändamål, organhandel och krigstjänst','De hör till människohandel i 4 kap. 1 a §.'],
+ ['Tiggeri, brottslig verksamhet och sexuella ändamål','Bara tiggeri finns med i 4 kap. 1 b §.'],
+ ['Alla slags arbete med lägre lön än kollektivavtal','Villkoren ska vara uppenbart orimliga, vilket är ett högt krav.']],s:'BrB 4:1 b'},
+{t:'grans',n:3,q:'På vilket sätt är kravet på otillbörligt medel lägre vid människoexploatering än vid människohandel?',a:[
+ ['Det krävs inte att offrets alternativ allvarligt begränsas','Enligt förarbetena behöver offret inte ha saknat något annat verkligt eller godtagbart alternativ.'],
+ ['Det krävs inget otillbörligt medel alls mot vuxna','Mot vuxna krävs olaga tvång, vilseledande eller utnyttjande av beroendeställning, skyddslöshet eller svår situation.'],
+ ['Det räcker med oaktsamhet i alla delar','Oaktsamhet räcker bara i fråga om att offret är under arton år.'],
+ ['Det finns ingen skillnad','Vid människohandel ska utnyttjandet av utsatt belägenhet allvarligt begränsa personens alternativ.']],s:'prop. 2017/18:123 s. 59'},
+{t:'straff',n:1,q:'Vilken straffskala har människoexploatering som inte är grov?',a:[
+ ['Fängelse i högst fyra år','Det framgår av 4 kap. 1 b § första stycket.'],
+ ['Böter eller fängelse i högst två år','Böter ingår inte i straffskalan.'],
+ ['Fängelse i lägst två och högst tio år','Det är straffskalan för grov människoexploatering.'],
+ ['Fängelse i lägst sex månader och högst fyra år','Det är straffskalan för mindre grov människohandel.']],s:'BrB 4:1 b'},
+{t:'stadie',n:2,q:'Vilka förstadier är straffbara vid människoexploatering som inte är grov?',a:[
+ ['Försök, förberedelse och stämpling','Det framgår av 4 kap. 10 § andra meningen.'],
+ ['Försök, förberedelse, stämpling och underlåtenhet att avslöja eller förhindra brottet','Underlåtenhet att avslöja eller förhindra brottet gäller den grova graden.'],
+ ['Bara försök','Också förberedelse och stämpling är straffbart.'],
+ ['Inga','Förstadierna är straffbara enligt 4 kap. 10 §.']],s:'BrB 4:10'}]);
+farre['v03-manniskoexploatering']='Brottet infördes 2018 och saknar läst vägledande praxis. Två exempel som bygger på förarbetenas egna exempel används.';
+
+ny('v04-grov-manniskoexploatering',[
+{t:'grans',n:2,q:'Vad ska särskilt beaktas vid bedömningen av om en människoexploatering är grov?',a:[
+ ['Om gärningen avsett en verksamhet som bedrivits i större omfattning, medfört betydande vinning eller inneburit ett särskilt hänsynslöst utnyttjande av annan','Det är de tre omständigheterna i 4 kap. 1 b § tredje stycket.'],
+ ['Om offret har förts över en landsgräns','Det nämns inte i tredje stycket.'],
+ ['Om gärningsmannen har använt vapen eller sprängämne','Det är omständigheter vid till exempel grovt olaga tvång, inte vid grov människoexploatering.'],
+ ['Om gärningen har skett genom inbrott','Det är en omständighet vid grovt hemfridsbrott och grovt olaga intrång.']],s:'BrB 4:1 b'},
+{t:'straff',n:1,q:'Vilken straffskala har grov människoexploatering?',a:[
+ ['Fängelse i lägst två och högst tio år','Det framgår av 4 kap. 1 b § tredje stycket.'],
+ ['Fängelse i högst fyra år','Det är straffskalan för brott av normalgraden.'],
+ ['Fängelse i lägst ett och högst sex år','Det är straffskalan för till exempel grovt olaga tvång.'],
+ ['Fängelse i lägst fyra och högst arton år','Det är straffskalan för människorov.']],s:'BrB 4:1 b'},
+{t:'stadie',n:3,q:'Vad gäller för den som får veta att en grov människoexploatering pågår men inte gör något?',a:[
+ ['Underlåtenhet att avslöja eller förhindra brottet kan vara straffbar','Grov människoexploatering finns med i första meningen i 4 kap. 10 §.'],
+ ['Det är aldrig straffbart att vara passiv','För grov människoexploatering är underlåtenhet att avslöja eller förhindra brottet straffbar enligt 4 kap. 10 § och 23 kap.'],
+ ['Det är straffbart bara för myndighetspersoner','Någon sådan begränsning finns inte i 4 kap. 10 §.'],
+ ['Det bedöms alltid som medhjälp','Underlåtenhet att avslöja eller förhindra brott är en egen ansvarsform i 23 kap.']],s:'BrB 4:10'}]);
+farre['v04-grov-manniskoexploatering']='Ingen läst praxis om den grova graden, och gränsen är en helhetsbedömning. Därför finns inga typexempel, bara frågor om kvalifikationsgrunderna och reglerna.';
+
+ny('v03-olaga-frihetsberovande',[
+{t:'typ',k:'e',n:1,q:'En man låser in sin före detta sambo i ett källarförråd och låter henne sitta där i två dygn innan en granne hör henne ropa. Han har inte krävt något av henne och har inte haft någon tanke på att skada henne kroppsligt. Vilket brott?',a:[
+ [K4.ofb,'Han spärrar in henne och berövar henne friheten. Det särskilda uppsåt som krävs för människorov saknas.'],
+ [K4.mro,'Människorov kräver uppsåt att skada till liv eller hälsa, tvinga till tjänst eller öva utpressning. Något sådant uppsåt fanns inte.'],
+ [K4.otv,'Hon tvingas inte bara att göra eller tåla något. Hon är inspärrad i två dygn, och det är ett frihetsberövande.'],
+ [K4.ofr,'Ofredande gäller lindrigare fridsstörningar. Att spärra in någon är ett frihetsberövande.']],s:'BrB 4:2'},
+{t:'typ',k:'p',n:2,q:'En man tar med sig en nioårig flicka till sin bostad och håller henne kvar där i omkring arton timmar trots att hon är mycket rädd och vill hem. Det går inte att visa att han redan när han tog med sig flickan hade uppsåt att skada henne. Hur bedömde hovrätten gärningen?',a:[
+ [K4.ofb,'Hovrätten dömde för olaga frihetsberövande. För människorov krävs att uppsåtet att skada fanns redan vid bemäktigandet. Senare uppkomna tankar räcker inte.'],
+ [K4.mro,'Det gick inte att visa att uppsåtet att skada fanns redan när han bemäktigade sig flickan.'],
+ ['Olaga frihetsberövande, mindre grovt brott','Hovrätten fann att brottet inte var mindre allvarligt. Det gällde ett barn och pågick i närmare ett dygn.'],
+ ['@v05-egenmaktighet-med-barn','Egenmäktighet med barn gäller den som skiljer ett barn från vårdnadshavaren. Här var flickan dessutom berövad friheten, och det bedömdes som olaga frihetsberövande.']],s:'RH 2013:49'},
+{t:'typ',k:'p',n:3,q:'Ett barn skolkar och följer frivilligt med en vuxen kvinna till hennes bostad långt från skolan. Barnet kan i praktiken inte ta sig hem själv. När pappan och polisen ringer och söker barnet säger kvinnan inte att barnet är hos henne, och hon ber barnet hålla sig borta från fönstren. Barnet är kvar i ett par timmar. Hur bedömde hovrätten gärningen?',a:[
+ ['Olaga frihetsberövande, mindre grovt brott','Hovrätten fann att barnet var berövat friheten trots att det följde med frivilligt. Brottet var mindre grovt eftersom det varade ett par timmar och barnet inte utsattes för något obehag.'],
+ ['Inget brott, barnet följde med frivilligt','Hovrätten fann att kvinnan gjorde det omöjligt för barnet att ta sig hem och att hon var likgiltig inför att barnet var berövat friheten.'],
+ ['Olaga frihetsberövande enligt första stycket','Hovrätten bedömde brottet som mindre grovt med hänsyn till den korta tiden och att barnet inte utsattes för obehag.'],
+ [K4.mro,'Det fanns inget uppsåt att skada barnet, tvinga det till tjänst eller öva utpressning.']],s:'RH 2026:11'},
+{t:'grans',n:2,q:'En man vrider om låsvredet på dörren till sitt kontorsrum och ställer sig bredvid dörren för att få en besökare att uppge sitt namn. Dörren kan lätt öppnas inifrån, och det hela varar fem till tio sekunder. Hur bedömde hovrätten gärningen?',a:[
+ ['Inget olaga frihetsberövande','Hindret var inte väsentligt och varade en mycket kort stund. Det var inte ett frihetsberövande i lagens mening.'],
+ ['Olaga frihetsberövande, mindre grovt brott','Hovrätten fann att det inte alls var fråga om ett frihetsberövande.'],
+ ['Olaga frihetsberövande enligt första stycket','Hovrätten ogillade åtalet.'],
+ ['Olaga tvång','Hovrätten dömde inte för något brott. Åtalet avsåg olaga frihetsberövande och ogillades.']],s:'RH 2003:31'},
+{t:'grans',n:3,q:'En person som passar tre syskon låser in det äldsta barnet i ett sovrum en kort stund, eftersom barnet är oregerligt och hon behöver kunna ge småsyskonen mat. Hon säger att hon öppnar när de har ätit. Hur bedömde hovrätten gärningen?',a:[
+ ['Straffri enligt läran om social adekvans','Hovrätten fann att det under de förhållandena var tolerabelt från samhällelig synpunkt att under en kort stund låsa in barnet.'],
+ ['Olaga frihetsberövande, mindre grovt brott','Hovrätten ogillade åtalet.'],
+ ['Olaga frihetsberövande enligt första stycket','Hovrätten ogillade åtalet med hänvisning till social adekvans.'],
+ ['Straffri på grund av nödvärn','Hovrätten grundade inte friandet på nödvärn utan på läran om social adekvans.']],s:'RH 2023:15'},
+{t:'vem',n:3,q:'En anställd på ett kommunalt vård- och omsorgsboende ställer en fåtölj utanför en orolig boendes dörr och sitter där så att hon inte kan komma ut ur sitt rum under en inte obetydlig tid. Var det enligt HD ett frihetsberövande i lagens mening?',a:[
+ ['Ja, och det var inte tillåtet enligt oskrivna regler om social adekvans, men den anställde frikändes eftersom han trodde att åtgärden låg inom ramen för vad han fick göra','HD fann att gärningen objektivt var ett otillåtet frihetsberövande men att uppsåt saknades.'],
+ ['Nej, vårdpersonal kan inte begå olaga frihetsberövande','Bestämmelsen gäller alla. HD fann att åtgärden var ett frihetsberövande.'],
+ ['Ja, och den anställde dömdes för olaga frihetsberövande','HD frikände honom på grund av bristande uppsåt.'],
+ ['Nej, en fåtölj är inget lås','Att stänga in någon i ett rum på det sättet är enligt HD ett frihetsberövande.']],s:'NJA 2018 s. 1051'},
+{t:'straff',n:1,q:'Vilken straffskala har olaga frihetsberövande som inte är mindre grovt?',a:[
+ ['Fängelse i lägst ett och högst tio år','Det framgår av 4 kap. 2 § första stycket.'],
+ ['Böter eller fängelse i högst två år','Det är straffskalan för mindre grovt brott.'],
+ ['Fängelse i lägst fyra och högst arton år','Det är straffskalan för människorov.'],
+ ['Fängelse i högst fyra år','Straffskalan är fängelse i lägst ett och högst tio år.']],s:'BrB 4:2'},
+{t:'stadie',n:2,q:'Vilka förstadier är straffbara vid olaga frihetsberövande?',a:[
+ ['Försök, förberedelse och stämpling, och dessutom underlåtenhet att avslöja eller förhindra brottet','Det framgår av 4 kap. 10 § första meningen.'],
+ ['Bara försök','Också förberedelse, stämpling och underlåtenhet att avslöja eller förhindra brottet är straffbart.'],
+ ['Inga','Förstadierna är straffbara enligt 4 kap. 10 §.'],
+ ['Bara förberedelse','Försök och stämpling är också straffbart.']],s:'BrB 4:10'}]);
+farre['v03-olaga-frihetsberovande']='Tre typexempel, varav två ur lästa hovrättsavgöranden. Övriga lästa avgöranden slutar i frikännande och används som gränsfrågor.';
+
+ny('v15-olaga-frihetsberovande-mindre-grovt',[
+{t:'grans',n:2,q:'Vad har enligt hovrätten i RH 2026:11 främst betydelse för om ett olaga frihetsberövande är mindre grovt?',a:[
+ ['Frihetsberövandets längd, och därutöver det lidande eller obehag offret fått utstå och arten av intrånget','Hovrätten angav längden som det främsta och nämnde också lidandet och arten av intrång.'],
+ ['Om gärningsmannen har ångrat sig','Ånger nämndes inte som grund för rubriceringen.'],
+ ['Om offret var över eller under arton år','Att offret var ett barn beaktades, men brottet bedömdes ändå som mindre grovt.'],
+ ['Om gärningen skedde i en bostad eller utomhus','Platsen var inte avgörande.']],s:'RH 2026:11'},
+{t:'straff',n:1,q:'Vilken straffskala gäller för olaga frihetsberövande som är mindre grovt?',a:[
+ ['Böter eller fängelse i högst två år','Det framgår av 4 kap. 2 § andra stycket.'],
+ ['Fängelse i högst sex år','Det är straffskalan för människorov som är mindre grovt.'],
+ ['Böter eller fängelse i högst sex månader','Straffmaximum är två år.'],
+ ['Fängelse i lägst ett och högst tio år','Det är straffskalan enligt första stycket.']],s:'BrB 4:2'},
+{t:'ovrigt',n:2,q:'Är ”olaga frihetsberövande, mindre grovt brott” ett eget brott med egen brottsbeteckning?',a:[
+ ['Nej, brottet heter olaga frihetsberövande, men en lindrigare straffskala gäller enligt andra stycket','Andra stycket anger bara en annan straffskala för det mindre grova fallet.'],
+ ['Ja, det heter ringa frihetsberövande','Någon sådan beteckning finns inte i 4 kap. 2 §.'],
+ ['Ja, det heter olaga tvång','Olaga tvång är ett annat brott i 4 kap. 4 §.'],
+ ['Nej, och straffskalan är densamma','Straffskalan är lindrigare, böter eller fängelse i högst två år.']],s:'BrB 4:2'}]);
+farre['v15-olaga-frihetsberovande-mindre-grovt']='Det lästa avgörandet om mindre grovt brott (RH 2026:11) används som typexempel under olaga frihetsberövande. Gränsen är i övrigt en bedömning och övas med gränsfrågor.';
+
+// ---------- Brottsbalken 4 kap. (del 2: 3–4 g §§) ----------
+ny('v05-barnfridsbrott',[
+{t:'typ',k:'f',n:1,q:'En man slår sin sambo med knuten hand i ansiktet så att hon börjar blöda ur näsan. Hon står med parets fem månader gamla dotter i famnen när slaget träffar. Vilket brott begår han mot dottern?',a:[
+ [K4.bfb,'Slaget är en brottslig gärning som räknas upp i 4 kap. 3 §, och den bevittnas av ett barn som är närstående till båda. Enligt förarbetena anses ett spädbarn i mammans famn ha bevittnat gärningen.'],
+ ['Inget brott mot dottern, hon är för liten för att förstå','Enligt förarbetena krävs inte att barnet förstår eller kan berätta om vad det har upplevt.'],
+ [K4.gbfb,'Grovt brott förutsätter i första hand att den bevittnade gärningen var av mycket allvarlig art eller att gärningsmannen visade särskild hänsynslöshet.'],
+ [K4.rbfb,'Enligt förarbetena bör bevittnande av ett slag av det här slaget, som inte är ringa, i regel bedömas som barnfridsbrott av normalgraden.']],s:'prop. 2020/21:170 s. 45–46, BrB 4:3'},
+{t:'typ',k:'p',n:2,q:'En man skriker högt åt sin fru att det kommer att gå mycket illa för henne om hon inte gör som han vill. Parets son är i bostaden. Han ser inte föräldrarna men hör pappan skrika och förstår att mamman är i fara. Pappan vet att barnen är hemma. Hur bedömde hovrätten gärningen mot sonen?',a:[
+ [K4.bfb,'Hovrätten fann att sonen hade uppfattat tillräckligt av de straffbara momenten för att ha bevittnat brottet. Pappan var likgiltig inför att barnen hörde, vilket räcker som uppsåt.'],
+ ['Inget brott mot sonen, han såg ingenting','Att bevittna är att se eller höra gärningen. Det räckte att sonen hörde.'],
+ ['Inget brott mot sonen, pappan ville inte att han skulle höra','Likgiltighetsuppsåt räcker. Pappan insåg risken och var likgiltig inför den.'],
+ [K4.gbfb,'Hovrätten dömde för barnfridsbrott av normalgraden.']],s:'RH 2023:37'},
+{t:'typ',k:'p',n:3,q:'En man låter ett femårigt barn röra vid hans könsorgan flera gånger. Barnets nioåriga syskon är i rummet och ser vad som händer. Båda barnen är närstående till mannen. Hur bedömde HD gärningen mot nioåringen i den del som gäller att barnet fick se övergreppet?',a:[
+ [K4.bfb,'HD dömde för barnfridsbrott. Nioåringen hade bevittnat ett sexuellt övergrepp mot ett närstående barn. Grundbrottet var inte av sådan mycket allvarlig art att barnfridsbrottet skulle bedömas som grovt.'],
+ [K4.gbfb,'HD fann att varken grundbrottets art eller en helhetsbedömning gav skäl att bedöma barnfridsbrottet som grovt.'],
+ ['Inget brott mot nioåringen, barnfridsbrott gäller bara våld mellan vuxna','Också sexualbrott enligt 6 kap. finns i uppräkningen, och offret för grundbrottet kan vara ett barn.'],
+ [K4.rbfb,'HD dömde för brott av normalgraden.']],s:'NJA 2025 s. 326'},
+{t:'typ',k:'f',n:2,q:'En man ringer sin före detta fru. Hon har högtalaren på, och parets tioårige son sitter bredvid. Mannen hör sonens röst men fortsätter och säger att han ska komma och skära halsen av henne. Sonen hör allt. Vilket brott begår mannen mot sonen?',a:[
+ [K4.bfb,'Sonen har hört gärningen begås. Enligt förarbetena omfattas också att barnet hör hur något sådant framförs över telefon.'],
+ ['Inget brott mot sonen, de var inte på samma plats','Barnet behöver enligt förarbetena inte vara på samma plats som gärningsmannen.'],
+ [K4.oho,'Det brottet begås mot mamman. Mot sonen är det barnfridsbrott att han får bevittna det.'],
+ [K4.ofr,'Mot sonen är det barnfridsbrott, eftersom han är närstående till båda och bevittnar gärningen.']],s:'prop. 2020/21:170 s. 45, BrB 4:3'},
+{t:'grans',n:2,q:'Ett barn kommer hem från skolan och ser att mamman har ett blåmärke och gråter. Pappan slog henne en timme tidigare när barnet inte var hemma. Har barnet bevittnat gärningen i lagens mening?',a:[
+ ['Nej, det räcker inte att barnet bara ser följderna','Enligt förarbetena ska barnet ha sett eller hört gärningen begås.'],
+ ['Ja, barnet har sett skadan','Att se följderna av gärningen är enligt förarbetena inte att bevittna den.'],
+ ['Ja, om barnet förstår vad som har hänt','Barnets förståelse i efterhand ersätter inte kravet på att ha sett eller hört gärningen.'],
+ ['Nej, eftersom barnet måste ha sett hela händelseförloppet','Hela förloppet behöver inte ha bevittnats, men något av de straffbara momenten.']],s:'prop. 2020/21:170 s. 45'},
+{t:'vem',n:2,q:'En okänd man slår ett barns pappa i ansiktet på en parkering medan barnet ser på. Är det barnfridsbrott?',a:[
+ ['Nej, barnet måste vara närstående eller tidigare närstående till både gärningsmannen och den som utsätts','Det framgår av 4 kap. 3 §. Barnet är inte närstående till den okände mannen.'],
+ ['Ja, det räcker att barnet är närstående till den som blir slagen','Barnet ska vara närstående till båda.'],
+ ['Ja, alla brott som barn ser är barnfridsbrott','Brottet gäller bara vissa uppräknade gärningar mellan personer som barnet är närstående till.'],
+ ['Nej, barnfridsbrott gäller bara i bostäder','Platsen saknar betydelse.']],s:'BrB 4:3'},
+{t:'grans',n:3,q:'En pappa kallar vid ett enstaka tillfälle mamman för grova skällsord inför deras barn. Kan det vara barnfridsbrott?',a:[
+ ['Nej, förolämpning finns inte bland de gärningar som räknas upp i 4 kap. 3 §','Uppräkningen är uttömmande och omfattar bland annat vissa brott i 3, 4, 6 och 12 kap.'],
+ ['Ja, alla brott mot en förälder omfattas','Uppräkningen i 4 kap. 3 § är uttömmande.'],
+ ['Ja, eftersom förolämpning hör till 5 kap.','Brotten i 5 kap. finns inte med i uppräkningen.'],
+ ['Nej, eftersom bara våldsbrott omfattas','Också till exempel hemfridsbrott, ofredande, psykiskt våld och skadegörelse omfattas.']],s:'BrB 4:3'},
+{t:'straff',n:1,q:'Vilken straffskala har barnfridsbrott av normalgraden?',a:[
+ ['Fängelse i högst två år','Det framgår av 4 kap. 3 § första stycket.'],
+ ['Böter eller fängelse i högst sex månader','Det är straffskalan för ringa barnfridsbrott.'],
+ ['Fängelse i lägst ett och högst sex år','Det är straffskalan för grovt barnfridsbrott.'],
+ ['Böter eller fängelse i högst ett år','Böter ingår inte i straffskalan för normalgraden.']],s:'BrB 4:3'}]);
+farre['v05-barnfridsbrott']='Fyra typexempel: två lästa avgöranden och två exempel direkt ur förarbetena. Fler tydliga fall utan bedömningsinslag finns inte bland de lästa källorna.';
+
+ny('v05-grovt-barnfridsbrott',[
+{t:'typ',k:'f',n:2,q:'En man hugger sin fru flera gånger i magen med en kökskniv så att hon får livshotande skador. Parets sexåriga dotter står i köket och ser allt. Hur ska gärningen mot dottern rubriceras?',a:[
+ [K4.gbfb,'Enligt förarbetena finns det regelmässigt skäl att bedöma brottet som grovt när barnet får bevittna att en förälder utsätts för mycket allvarligt våld.'],
+ [K4.bfb,'Den bevittnade gärningen var av mycket allvarlig art, vilket särskilt ska beaktas och enligt förarbetena regelmässigt gör brottet grovt.'],
+ [K4.rbfb,'Ringa brott kan komma i fråga när grundbrottet är lindrigt, inte vid livshotande knivvåld.'],
+ ['Inget särskilt brott mot dottern, det ingår i brottet mot mamman','Barnfridsbrottet är ett eget brott mot barnet.']],s:'prop. 2020/21:170 s. 47, BrB 4:3'},
+{t:'typ',k:'f',n:3,q:'En man ställer sin åttaårige son framför sig och säger: ”Nu ska du se vad som händer när du skvallrar.” Sedan slår han pojkens mamma upprepade gånger med ett bälte medan han håller kvar pojken så att han måste se på. Hur ska gärningen mot sonen rubriceras?',a:[
+ [K4.gbfb,'Förarbetena anger som exempel på särskild hänsynslöshet att den bevittnade gärningen begås i syfte att straffa eller förnedra barnet.'],
+ [K4.bfb,'Att gärningen begås just för att straffa barnet är enligt förarbetena ett exempel på särskild hänsynslöshet, som särskilt ska beaktas.'],
+ [K4.rbfb,'Gärningen är inte lindrig, och den begås för att straffa barnet.'],
+ [K4.otv,'Att barnet hålls kvar kan vara ett eget brott, men frågan gäller bevittnandet, som är barnfridsbrott.']],s:'prop. 2020/21:170 s. 47, BrB 4:3'},
+{t:'grans',n:2,q:'Vad ska särskilt beaktas vid bedömningen av om ett barnfridsbrott är grovt?',a:[
+ ['Om den bevittnade gärningen har varit av mycket allvarlig art eller om gärningsmannen har visat särskild hänsynslöshet','Det framgår av 4 kap. 3 § andra stycket.'],
+ ['Om barnet är under sju år','Någon åldersgräns finns inte i bestämmelsen.'],
+ ['Om gärningen har skett i barnets hem','Platsen nämns inte i bestämmelsen.'],
+ ['Om barnet självt har skadats','Då kan ett annat brott mot barnet föreligga. Lagtexten pekar på grundbrottets art och gärningsmannens hänsynslöshet.']],s:'BrB 4:3'},
+{t:'straff',n:1,q:'Vilken straffskala har grovt barnfridsbrott?',a:[
+ ['Fängelse i lägst ett och högst sex år','Det framgår av 4 kap. 3 § andra stycket i dess nuvarande lydelse.'],
+ ['Fängelse i högst två år','Det är straffskalan för normalgraden.'],
+ ['Fängelse i lägst nio månader och högst fyra år','Det var straffskalan när brottet infördes 2021. Den har därefter skärpts.'],
+ ['Fängelse i lägst två och högst tio år','Straffskalan är ett till sex år.']],s:'BrB 4:3'}]);
+farre['v05-grovt-barnfridsbrott']='Två exempel direkt ur förarbetenas uttalanden om grovt brott. Det enda lästa HD-avgörandet (NJA 2025 s. 326) stannade vid normalgraden och används där.';
+
+ny('v05-ringa-barnfridsbrott',[
+{t:'grans',n:2,q:'Vad är enligt förarbetena en utgångspunkt för bedömningen av om ett barnfridsbrott är ringa?',a:[
+ ['Straffskalan för det brott som barnet har bevittnat','Enligt förarbetena kan brottet många gånger vara ringa om barnet har bevittnat till exempel ett mindre allvarligt ofredande eller ett hemfridsbrott som inte är grovt.'],
+ ['Barnets ålder','Åldern anges inte som utgångspunkt för gränsen mot ringa brott.'],
+ ['Om barnet har vittnat i målet','Det saknar betydelse för rubriceringen.'],
+ ['Om föräldrarna har försonats','Det saknar betydelse för rubriceringen.']],s:'prop. 2020/21:170 s. 46'},
+{t:'grans',n:3,q:'Ett barn ser sin pappa ge mamman ett slag som är misshandel av normalgraden. Hur bör barnfridsbrottet enligt förarbetena i regel bedömas?',a:[
+ ['Som barnfridsbrott av normalgraden','Förarbetena anger att bevittnande av en misshandel av normalgraden i regel bör bedömas som barnfridsbrott av normalgraden.'],
+ ['Som ringa barnfridsbrott','Ringa brott kan enligt förarbetena många gånger föreligga vid till exempel ett mindre allvarligt ofredande, men i regel inte vid misshandel av normalgraden.'],
+ ['Som grovt barnfridsbrott','Grovt brott förutsätter i första hand en gärning av mycket allvarlig art eller särskild hänsynslöshet.'],
+ ['Inte som något brott','Misshandel finns bland de gärningar som räknas upp i 4 kap. 3 §.']],s:'prop. 2020/21:170 s. 46'},
+{t:'straff',n:1,q:'Vilken straffskala har ringa barnfridsbrott?',a:[
+ ['Böter eller fängelse i högst sex månader','Det framgår av 4 kap. 3 § första stycket andra meningen.'],
+ ['Penningböter','Straffskalan är böter eller fängelse i högst sex månader.'],
+ ['Fängelse i högst två år','Det är straffskalan för normalgraden.'],
+ ['Böter eller fängelse i högst ett år','Straffmaximum är sex månader.']],s:'BrB 4:3'}]);
+farre['v05-ringa-barnfridsbrott']='Förarbetena säger att brottet ”många gånger” kan vara ringa i vissa fall, vilket inte ger ett säkert typexempel. Ingen läst praxis. Gränsen övas med gränsfrågor.';
+
+ny('v03-grov-fridskrankning',[
+{t:'typ',k:'p',n:2,q:'En kvinna och en man är ett par i omkring tre månader. De har var sin bostad men sover hos varandra i stort sett varje natt från början, delar delvis ekonomi och mat, och han har nyckel till hennes lägenhet. Under förhållandet begår hon upprepade brottsliga gärningar mot honom som kränker hans integritet och är ägnade att allvarligt skada hans självkänsla. Hur bedömde HD gärningarna?',a:[
+ [K4.gfk,'HD fann att de var närstående trots att förhållandet var kort och de inte var sambor, eftersom relationen var så intensiv och sammanflätad. Hon dömdes för grov fridskränkning.'],
+ ['Varje gärning för sig, eftersom de inte var sambor','HD fann att de var närstående i lagens mening.'],
+ [K4.gkfk,'Det brottet kan bara begås av en man mot en kvinna som han är eller har varit gift eller sambo med.'],
+ [K4.ofo,'När gärningarna begås mot en närstående och är ägnade att allvarligt skada självkänslan döms för grov fridskränkning.']],s:'NJA 2025 s. 295'},
+{t:'typ',k:'p',n:2,q:'En man och en kvinna är ett par i ungefär ett och ett halvt år utan att bo ihop. Från det att förhållandet har varat i mer än ett halvår slår han henne och säger att han ska skada henne vid upprepade tillfällen. Hur bedömde HD gärningarna?',a:[
+ [K4.gfk,'HD fann att begreppet närstående i första stycket omfattar en kvinna som mannen har levt med i en fast parrelation utan att vara sambo. Han dömdes för grov fridskränkning.'],
+ [K4.gkfk,'Det brottet kräver att de är eller har varit gifta eller sambor. Det var de inte.'],
+ ['Varje gärning för sig, eftersom andra stycket uttömmande reglerar man mot kvinna','HD avvisade den tolkningen. Första stycket kan tillämpas på en fast parrelation utan samboende.'],
+ [K4.ofo,'Vid en närstående och gärningar som är ägnade att allvarligt skada självkänslan döms för grov fridskränkning.']],s:'NJA 2004 s. 97'},
+{t:'typ',k:'e',n:1,q:'En 30-årig man bor hos sin mamma. Under ett halvår ger han henne slag i ansiktet vid fem tillfällen, säger flera gånger att han ska döda henne och slår sönder hennes möbler vid två tillfällen. Hon vågar till slut knappt gå ut ur sitt rum. Vilket brott?',a:[
+ [K4.gfk,'Han begår upprepade brottsliga gärningar enligt 3, 4 och 12 kap. mot en närstående. Var och en är ett led i en upprepad kränkning, och de är ägnade att allvarligt skada hennes självkänsla.'],
+ [K4.gkfk,'Det brottet gäller en man mot en kvinna som han är eller har varit gift eller sambo med, inte en son mot sin mamma.'],
+ [K4.hed,'Hedersförtryck kräver att ett motiv har varit att bevara eller återupprätta heder.'],
+ [K4.psv,'Psykiskt våld gäller kränkningar som beskyllningar, otillbörliga hot och övervakning. Här är gärningarna brott i sig och begås mot en närstående, och då döms för grov fridskränkning.']],s:'BrB 4:4 a'},
+{t:'grans',n:3,q:'En man slår en kvinna vid fyra tillfällen under ett parförhållande som varar knappt tre månader. Den första gärningen sker några veckor efter att de träffades. Inget särskilt har kommit fram om hur de levde tillsammans. Hur bedömde hovrätten gärningarna?',a:[
+ ['Som fyra enskilda fall av misshandel, eftersom de inte var närstående','Hovrätten fann att relationen var för kortvarig och att inget i övrigt visade att de var närstående.'],
+ [K4.gfk,'Hovrätten fann att de inte var närstående i lagens mening.'],
+ [K4.gkfk,'De var varken gifta eller sambor, och hovrätten fann att de inte heller var närstående.'],
+ [K4.ofo,'Åtalet gällde fridskränkningsbrott, och hovrätten dömde för de enskilda gärningarna.']],s:'RH 2016:29'},
+{t:'grans',n:3,q:'En man slår sin sambo med ett bälte och begår flera andra övergrepp mot henne, men allt sker under två dagar och utlöses av samma sak. Hur bedömde hovrätten frågan om kränkningen var upprepad?',a:[
+ ['Kränkningen var inte upprepad, och han dömdes för de enskilda brotten','Övergreppen var inte av sådan omfattning och karaktär att kränkningen kunde anses upprepad.'],
+ ['Kränkningen var upprepad eftersom det var mer än en gärning','Antalet räcker inte ensamt. Hovrätten vägde in att allt skedde under två dagar av samma orsak.'],
+ ['Kränkningen var upprepad eftersom motivet var att kontrollera henne','Hovrätten uttalade att motivet inte ändrade bedömningen.'],
+ ['Frågan saknade betydelse','Att kränkningen är upprepad är ett rekvisit i 4 kap. 4 a §.']],s:'RH 2008:7'},
+{t:'grans',n:2,q:'Vilka brott kan sedan den 1 juli 2026 ingå i en grov fridskränkning?',a:[
+ ['Brottsliga gärningar enligt 3–6 eller 12 kap. brottsbalken eller 24 § lagen om kontaktförbud, och straffbara förstadier till dem','Det framgår av 4 kap. 4 a § i dess nuvarande lydelse. Hela 5 kap. omfattas numera.'],
+ ['Bara misshandel','Uppräkningen är betydligt vidare.'],
+ ['Alla brott i brottsbalken','Bara de kapitel och den lag som räknas upp omfattas.'],
+ ['Bara brott i 3 och 4 kap.','Också 5, 6 och 12 kap. och överträdelse av kontaktförbud omfattas.']],s:'BrB 4:4 a'},
+{t:'straff',n:1,q:'Vilken straffskala har grov fridskränkning?',a:[
+ ['Fängelse i lägst ett och högst sex år','Det framgår av 4 kap. 4 a §.'],
+ ['Fängelse i högst fyra år','Det är straffskalan för olaga förföljelse.'],
+ ['Fängelse i lägst sex månader och högst sex år','Minimistraffet är ett år.'],
+ ['Böter eller fängelse i högst två år','Böter ingår inte i straffskalan.']],s:'BrB 4:4 a'}]);
+farre['v03-grov-fridskrankning']='Tre typexempel, varav två ur lästa HD-avgöranden. Övriga lästa avgöranden används som gränsfrågor, eftersom de handlar om var gränsen går.';
+
+ny('v03-grov-kvinnofridskrankning',[
+{t:'typ',k:'p',n:2,q:'En man ger sin fru slag vid tre tillfällen under loppet av drygt ett år. Varje gärning är för sig av relativt lindrigt slag, men han har några år tidigare slagit henne allvarligare, och de tre gärningarna begås inför parets barn. Hur bedömde HD gärningarna?',a:[
+ [K4.gkfk,'HD fann att gärningarna var en upprepad kränkning och att de, sedda i ljuset av de tidigare allvarligare gärningarna och att de begicks inför barnen, var ägnade att allvarligt skada hennes självkänsla.'],
+ ['Tre enskilda fall av misshandel, eftersom det gick för lång tid mellan dem','HD fann att det tidsmässiga avståndet inte var så stort att kränkningen inte var upprepad.'],
+ [K4.gfk,'När en man begår gärningarna mot en kvinna som han är gift med döms i stället för grov kvinnofridskränkning.'],
+ ['Tre enskilda fall av misshandel, eftersom varje gärning var lindrig','HD gjorde en sammantagen bedömning av kvinnans hela situation.']],s:'NJA 2024 s. 632'},
+{t:'typ',k:'p',n:3,q:'En man begår ett flertal övergrepp mot sin fru under en sammanhängande tid. Bara övergreppen en viss dag är av allvarligare slag. Hon är nyinflyttad till Sverige, kan inte svenska, är ensam hemma med små barn och saknar socialt nätverk, och han begränsar hennes kontakter med omvärlden. Hur bedömde HD gärningarna?',a:[
+ [K4.gkfk,'HD fann att övergreppen var så många att kränkningen klart var upprepad och att de, med hänsyn till hela hennes situation, var ägnade att allvarligt skada hennes självkänsla.'],
+ ['Enskilda brott, eftersom de flesta övergreppen var lindriga','Antalet övergrepp översteg klart vad som krävs, och hennes hela situation skulle beaktas.'],
+ [K4.gfk,'De var gifta, och gärningsmannen var en man och offret en kvinna. Då döms för grov kvinnofridskränkning.'],
+ [K4.ofb,'Att han begränsade hennes kontakter bedömdes inte som ett frihetsberövande utan vägdes in i fridskränkningsbrottet.']],s:'NJA 2003 s. 144'},
+{t:'typ',k:'e',n:1,q:'En man och en kvinna är sambor. Under åtta månader slår han henne vid sex tillfällen, tar struptag på henne vid två tillfällen och säger flera gånger att han ska döda henne om hon lämnar honom. Hon slutar träffa sina vänner och vågar inte säga emot. Vilket brott?',a:[
+ [K4.gkfk,'En man begår upprepade brottsliga gärningar mot en kvinna som han bor tillsammans med under äktenskapsliknande förhållanden, och gärningarna är ägnade att allvarligt skada hennes självkänsla.'],
+ [K4.gfk,'När gärningarna begås av en man mot en kvinna som han är eller har varit gift eller sambo med döms i stället för grov kvinnofridskränkning.'],
+ [K4.ofo,'Olaga förföljelse kräver inte närstående och har lägre straff. Här är rekvisiten för grov kvinnofridskränkning uppfyllda.'],
+ [K4.psv,'Gärningarna är våld och besked om att döda, alltså brott i sig, och begås mot en sambo. Då döms för grov kvinnofridskränkning.']],s:'BrB 4:4 a'},
+{t:'vem',n:1,q:'Vem kan dömas för grov kvinnofridskränkning?',a:[
+ ['En man som begår gärningarna mot en kvinna som han är eller har varit gift med eller bor eller har bott tillsammans med under äktenskapsliknande förhållanden','Det framgår av 4 kap. 4 a § andra stycket.'],
+ ['Vem som helst som begår gärningarna mot en kvinna','Andra stycket gäller bara en man i förhållande till sin nuvarande eller tidigare hustru eller sambo.'],
+ ['En man som begår gärningarna mot en kvinnlig släkting','Mot andra närstående än hustru eller sambo döms för grov fridskränkning.'],
+ ['En kvinna som begår gärningarna mot en man','Då döms för grov fridskränkning enligt första stycket.']],s:'BrB 4:4 a'},
+{t:'grans',n:2,q:'Hur många gärningar krävs för att kränkningen ska anses upprepad?',a:[
+ ['Det beror på gärningarnas karaktär: ju allvarligare gärningar, desto färre krävs','Det har HD uttalat med hänvisning till förarbetena, bland annat i NJA 2003 s. 144.'],
+ ['Alltid minst fem','Någon fast siffra finns inte.'],
+ ['Alltid minst tio','Någon fast siffra finns inte.'],
+ ['Det räcker alltid med två','Det beror på hur allvarliga gärningarna är och på sambandet mellan dem.']],s:'NJA 2003 s. 144'},
+{t:'straff',n:1,q:'Vilken straffskala har grov kvinnofridskränkning?',a:[
+ ['Fängelse i lägst ett och högst sex år, samma som för grov fridskränkning','Andra stycket hänvisar till samma straff.'],
+ ['Fängelse i lägst två och högst åtta år','Straffskalan är densamma som för grov fridskränkning, ett till sex år.'],
+ ['Fängelse i högst fyra år','Det är straffskalan för olaga förföljelse.'],
+ ['Fängelse i lägst nio månader och högst sex år','Det var den tidigare straffskalan. Minimistraffet är numera ett år.']],s:'BrB 4:4 a'}]);
+farre['v03-grov-kvinnofridskrankning']='Tre typexempel, varav två ur lästa HD-avgöranden. Fler säkra fall utan bedömningsinslag finns inte bland de lästa källorna.';
+
+ny('v03-olaga-forfoljelse',[
+{t:'typ',k:'p',n:2,q:'En man har kontaktförbud mot en kvinna. Under drygt en månad uppehåller han sig i stort sett dagligen i närheten av hennes bostad och den lokal där hon arbetar, i strid mot förbudet. Han har tidigare dömts för liknande gärningar mot henne. Varje enskild överträdelse är förhållandevis lindrig. Hur bedömde HD gärningarna?',a:[
+ [K4.ofo,'HD fann att var och en av gärningarna var ett led i en upprepad kränkning av kvinnans integritet och dömde för olaga förföljelse.'],
+ ['Enbart flera fall av överträdelse av kontaktförbud','När gärningarna är led i en upprepad kränkning av integriteten döms i stället för olaga förföljelse.'],
+ [K4.gfk,'Det brottet kräver bland annat att gärningarna är ägnade att allvarligt skada självkänslan och att personerna är närstående. HD dömde för olaga förföljelse.'],
+ [K4.ofr,'Ofredande kan ingå i en olaga förföljelse, men här dömdes för det samlade brottet.']],s:'NJA 2013 s. 1227'},
+{t:'typ',k:'e',n:1,q:'En man har blivit avvisad av en kollega som han aldrig har haft något förhållande med. Under fyra månader skickar han hundratals sms till henne på nätterna, ställer sig flera gånger i hennes trädgård och tittar in genom fönstren, repar hennes bil och lägger vid två tillfällen ut nakenbilder på henne i en öppen grupp på nätet. Vilket brott?',a:[
+ [K4.ofo,'Han förföljer henne genom gärningar som räknas upp i 4 kap. 4 b §, bland annat ofredande, hemfridsbrott, skadegörelse och olaga integritetsintrång, och var och en är ett led i en upprepad kränkning av hennes integritet.'],
+ [K4.gfk,'De är inte och har aldrig varit närstående.'],
+ [K4.gkfk,'De har aldrig varit gifta eller sambor.'],
+ [K4.psv,'Gärningarna är brott i sig som räknas upp i 4 kap. 4 b §, och de bildar tillsammans en olaga förföljelse.']],s:'BrB 4:4 b'},
+{t:'grans',n:2,q:'Vilken skillnad finns mellan olaga förföljelse och grov fridskränkning när det gäller vem brottet kan riktas mot?',a:[
+ ['Olaga förföljelse kräver inte att personerna är eller har varit närstående','4 kap. 4 b § gäller den som förföljer ”en person”. Grov fridskränkning kräver en närstående eller tidigare närstående.'],
+ ['Olaga förföljelse kan bara begås mot en tidigare partner','Något sådant krav finns inte.'],
+ ['Det finns ingen skillnad','Grov fridskränkning kräver närstående, olaga förföljelse gör det inte.'],
+ ['Olaga förföljelse kan bara begås mot offentliga personer','Brottet kan begås mot vem som helst.']],s:'BrB 4:4 b'},
+{t:'grans',n:3,q:'Krävs det för olaga förföljelse att gärningarna är ägnade att allvarligt skada personens självkänsla?',a:[
+ ['Nej, det räcker att var och en av gärningarna har utgjort led i en upprepad kränkning av personens integritet','Kravet på självkänslan finns i 4 a § men inte i 4 b §.'],
+ ['Ja, på samma sätt som vid grov fridskränkning','Det kravet finns inte i 4 kap. 4 b §.'],
+ ['Ja, och skadan måste dessutom vara styrkt med läkarintyg','Något sådant krav finns inte.'],
+ ['Nej, det räcker med en enda gärning','Gärningarna ska vara led i en upprepad kränkning.']],s:'BrB 4:4 b'},
+{t:'straff',n:1,q:'Vilken straffskala har olaga förföljelse?',a:[
+ ['Fängelse i högst fyra år','Det framgår av 4 kap. 4 b §.'],
+ ['Fängelse i lägst ett och högst sex år','Det är straffskalan för grov fridskränkning.'],
+ ['Böter eller fängelse i högst två år','Böter ingår inte i straffskalan.'],
+ ['Böter eller fängelse i högst ett år','Det är straffskalan för till exempel ofredande.']],s:'BrB 4:4 b'}]);
+farre['v03-olaga-forfoljelse']='Ett läst HD-avgörande och ett eget exempel där flera uppräknade brott tydligt upprepas mot samma person.';
+
+ny('v15-family-aktenskapstvang',[
+{t:'typ',k:'e',n:1,q:'En pappa säger till sin 20-åriga dotter att han kommer att döda henne om hon inte gifter sig med en släkting som familjen har valt. Av rädsla skriver hon under vid en vigsel hos en svensk myndighet, och äktenskapet är giltigt. Vilket brott begår pappan?',a:[
+ [K4.akt,'Han förmår henne genom olaga tvång att ingå ett äktenskap som är giltigt. Det är äktenskapstvång enligt 4 kap. 4 c §.'],
+ [K4.otv,'När tvånget leder till att någon ingår äktenskap tillämpas den särskilda bestämmelsen om äktenskapstvång.'],
+ [K4.bab,'Barnäktenskapsbrott gäller när den som gifts bort är under arton år.'],
+ [K4.oho,'Hon tvingas dessutom att ingå äktenskap, och då är det äktenskapstvång.']],s:'BrB 4:4 c'},
+{t:'typ',k:'e',n:2,q:'En 19-årig kvinna får av sina föräldrar veta att hon blir slagen om hon inte ”gifter sig” med en man vid en religiös ceremoni. Ceremonin saknar rättslig verkan, men inom gruppen betraktas de därefter som makar med skyldigheter mot varandra, och gruppens regler bestämmer hur förbindelsen kan upplösas. Hon går med på ceremonin av rädsla. Vilket brott?',a:[
+ [K4.akt,'Bestämmelsen gäller också den som förmår någon att ingå en äktenskapsliknande förbindelse enligt regler som gäller inom en grupp, om parterna betraktas som makar och reglerna omfattar upplösning.'],
+ ['Inget brott, ceremonin är inte juridiskt giltig','Andra stycket i 4 kap. 4 c § omfattar just äktenskapsliknande förbindelser som inte är giltiga äktenskap.'],
+ [K4.otv,'När tvånget gäller att ingå en sådan förbindelse tillämpas bestämmelsen om äktenskapstvång.'],
+ [K4.hed,'Hedersförtryck kräver upprepade brottsliga gärningar med hedersmotiv. Här är det en gärning som träffas av äktenskapstvång.']],s:'BrB 4:4 c'},
+{t:'grans',n:2,q:'Vilka medel anges i bestämmelsen om äktenskapstvång?',a:[
+ ['Olaga tvång, utnyttjande av utsatt belägenhet eller vilseledande om att ett äktenskap ingås eller om förutsättningarna för dess upplösning','Det framgår av 4 kap. 4 c § första stycket.'],
+ ['Bara våld','Också hot, utnyttjande av utsatt belägenhet och vilseledande omfattas.'],
+ ['Alla slags övertalning','Övertalning utan något av de angivna medlen omfattas inte när personen är vuxen.'],
+ ['Bara betalning av hemgift','Det är inget av de medel som anges.']],s:'BrB 4:4 c'},
+{t:'straff',n:1,q:'Vilken straffskala har äktenskapstvång?',a:[
+ ['Fängelse i lägst sex månader och högst sex år','Det framgår av 4 kap. 4 c § i dess nuvarande lydelse.'],
+ ['Fängelse i högst fyra år','Det var den tidigare straffskalan och är i dag straffskalan för äktenskapsresebrott.'],
+ ['Böter eller fängelse i högst två år','Det är straffskalan för olaga tvång.'],
+ ['Fängelse i lägst ett och högst sex år','Minimistraffet är sex månader.']],s:'BrB 4:4 c'},
+{t:'stadie',n:2,q:'Vilka förstadier är straffbara vid äktenskapstvång?',a:[
+ ['Försök, förberedelse och stämpling, och dessutom underlåtenhet att avslöja eller förhindra brottet','Det framgår av 4 kap. 10 § första meningen.'],
+ ['Bara försök','Också förberedelse, stämpling och underlåtenhet att avslöja eller förhindra brottet är straffbart.'],
+ ['Inga','Förstadierna är straffbara enligt 4 kap. 10 §.'],
+ ['Bara stämpling','Försök och förberedelse är också straffbart.']],s:'BrB 4:10'}]);
+farre['v15-family-aktenskapstvang']='Ingen läst praxis. Två egna exempel där tvånget och förbindelsen anges uttryckligen enligt lagtexten.';
+
+ny('v15-family-barnaktenskapsbrott',[
+{t:'typ',k:'e',n:1,q:'Två föräldrar ordnar en religiös vigselceremoni mellan sin 16-åriga dotter och en 24-årig man. Dottern vill själv, och ingen har pressat eller lurat henne. Inom gruppen betraktas de efter ceremonin som makar med skyldigheter mot varandra, och gruppens regler bestämmer hur förbindelsen kan upplösas. Vilket brott begår föräldrarna?',a:[
+ [K4.bab,'Den som förmår eller tillåter en person under arton år att ingå ett äktenskap eller en sådan äktenskapsliknande förbindelse döms för barnäktenskapsbrott, även utan tvång.'],
+ ['Inget brott, dottern ville själv','Vid personer under arton år krävs inget tvång eller vilseledande. Det räcker att föräldrarna förmår eller tillåter det.'],
+ [K4.akt,'Äktenskapstvång förutsätter olaga tvång, utnyttjande av utsatt belägenhet eller vilseledande. När personen är under arton år döms för barnäktenskapsbrott.'],
+ [K4.arbb,'Det brottet gäller resor till en annan stat i syfte att barnet ska giftas bort där.']],s:'BrB 4:4 c'},
+{t:'typ',k:'e',n:2,q:'En farbror säger till sin 17-åriga brorsdotter att han kommer att slå henne sönder och samman om hon inte gifter sig med hans affärsbekant. Hon ingår av rädsla ett äktenskap som är giltigt i det land där det ingås. Vilket brott begår farbrodern?',a:[
+ [K4.bab,'En gärning som annars vore äktenskapstvång döms som barnäktenskapsbrott när den begås mot en person som inte har fyllt arton år.'],
+ [K4.akt,'När gärningen begås mot en person under arton år är brottsbeteckningen barnäktenskapsbrott.'],
+ [K4.otv,'När tvånget gäller att ingå äktenskap tillämpas 4 kap. 4 c §.'],
+ [K4.mha,'Människohandel kräver en handelsåtgärd i syfte att personen ska exploateras. Bestämmelsen i 4 c § gäller ”i annat fall”.']],s:'BrB 4:4 c'},
+{t:'vem',n:3,q:'En man låter sin dotter ingå äktenskap utomlands. Han trodde att hon hade fyllt arton år men borde ha förstått att hon var sjutton. Kan han dömas för barnäktenskapsbrott?',a:[
+ ['Ja, det räcker att han var oaktsam i fråga om att hon inte hade fyllt arton år','Det framgår av 4 kap. 4 c § tredje stycket sista meningen.'],
+ ['Nej, det krävs uppsåt till åldern','För åldern räcker oaktsamhet.'],
+ ['Nej, brottet gäller bara barn under femton år','Gränsen är arton år.'],
+ ['Ja, ansvaret är strikt oavsett vad han kunde förstå','Det krävs åtminstone oaktsamhet i fråga om åldern.']],s:'BrB 4:4 c'},
+{t:'straff',n:1,q:'Vilken straffskala har barnäktenskapsbrott?',a:[
+ ['Fängelse i lägst sex månader och högst sex år','Det framgår av 4 kap. 4 c § tredje stycket i dess nuvarande lydelse.'],
+ ['Fängelse i högst fyra år','Det var den tidigare straffskalan.'],
+ ['Böter eller fängelse i högst två år','Böter ingår inte i straffskalan.'],
+ ['Fängelse i lägst två och högst tio år','Straffskalan är sex månader till sex år.']],s:'BrB 4:4 c'}]);
+farre['v15-family-barnaktenskapsbrott']='Ingen läst praxis. Två egna exempel som följer direkt av lagtextens två led.';
+
+ny('v15-family-aktenskapsresebrott',[
+{t:'typ',k:'e',n:2,q:'En mamma säger till sin 21-åriga dotter att mormor är döende och att de måste resa till släkten utomlands. Det är inte sant. Avsikten är att dottern där ska tvingas att gifta sig. Dottern, som bor i Sverige, följer med på resan. Vilket brott har mamman begått när de har rest?',a:[
+ [K4.arb,'Hon har genom vilseledande förmått dottern att resa till en annan stat än den där hon bor, i syfte att dottern där ska utsättas för äktenskapstvång.'],
+ [K4.akt,'Något äktenskap har ännu inte ingåtts. Resan i det syftet är ett eget brott.'],
+ ['Inget brott förrän ett äktenskap har ingåtts','Äktenskapsresebrottet är fullbordat genom att personen förmås att resa i det syftet.'],
+ [K4.mha,'Bestämmelsen gäller ”i annat fall” än människohandel, och syftet här är ett tvångsäktenskap, inte exploatering.']],s:'BrB 4:4 d'},
+{t:'grans',n:2,q:'Vad är det som ska ha hänt för att äktenskapsresebrottet ska vara fullbordat?',a:[
+ ['Personen ska ha förmåtts att resa till en annan stat än den där han eller hon bor, i syfte att utsättas för äktenskapstvång där','Det framgår av 4 kap. 4 d §. Något äktenskap behöver inte ha ingåtts.'],
+ ['Ett äktenskap ska ha ingåtts utomlands','Då är det äktenskapstvång. Resebrottet tar sikte på resan.'],
+ ['Biljetter ska ha köpts','Brottet kräver att personen förmås att resa. Försök är dock straffbart.'],
+ ['Personen ska ha varit borta i minst en månad','Någon tidsgräns finns inte.']],s:'BrB 4:4 d'},
+{t:'straff',n:1,q:'Vilken straffskala har äktenskapsresebrott?',a:[
+ ['Fängelse i högst fyra år','Det framgår av 4 kap. 4 d § första stycket.'],
+ ['Fängelse i lägst sex månader och högst sex år','Det är straffskalan för äktenskapstvång.'],
+ ['Fängelse i högst två år','Det var den tidigare straffskalan för det som då hette vilseledande till äktenskapsresa.'],
+ ['Böter eller fängelse i högst ett år','Böter ingår inte i straffskalan.']],s:'BrB 4:4 d'},
+{t:'stadie',n:2,q:'Är försök till äktenskapsresebrott straffbart?',a:[
+ ['Ja, försök är straffbart, men inte förberedelse eller stämpling','4 kap. 10 § nämner bara försök för äktenskapsresebrott.'],
+ ['Nej','Försök är straffbart enligt 4 kap. 10 §.'],
+ ['Ja, och också förberedelse och stämpling','Bara försök nämns för det här brottet.'],
+ ['Bara om offret är under arton år','Försök är straffbart för båda brotten i 4 d §.']],s:'BrB 4:10'}]);
+farre['v15-family-aktenskapsresebrott']='Ingen läst praxis. Ett eget exempel som följer lagtextens rekvisit.';
+
+ny('v15-family-aktenskapsresebrott-mot-barn',[
+{t:'typ',k:'e',n:2,q:'Två föräldrar som bor i Sverige låter sin 15-åriga dotter resa med en släkting till ett annat land. De vet att syftet med resan är att hon där ska giftas bort. Ingen har lurat eller pressat dottern. Vilket brott begår föräldrarna?',a:[
+ [K4.arbb,'Den som förmår eller tillåter en person under arton år att resa till en annan stat i syfte att barnet där ska utsättas för barnäktenskapsbrott döms för äktenskapsresebrott mot barn.'],
+ ['Inget brott, ingen har lurat eller pressat henne','När barnet är under arton år räcker det att föräldrarna tillåter resan i det syftet.'],
+ [K4.bab,'Något äktenskap har ännu inte ingåtts. Resan i det syftet är ett eget brott.'],
+ [K4.arb,'När gärningen gäller en person under arton år är brottsbeteckningen äktenskapsresebrott mot barn.']],s:'BrB 4:4 d'},
+{t:'vem',n:3,q:'Räcker oaktsamhet i fråga om barnets ålder för ansvar för äktenskapsresebrott mot barn?',a:[
+ ['Ja, det räcker att gärningsmannen var oaktsam i fråga om att personen inte hade fyllt arton år','Det framgår av 4 kap. 4 d § andra stycket sista meningen.'],
+ ['Nej, det krävs uppsåt','För åldern räcker oaktsamhet.'],
+ ['Nej, åldern saknar betydelse för brottet','Brottet förutsätter att personen inte har fyllt arton år.'],
+ ['Ja, men bara om barnet är under femton år','Gränsen är arton år.']],s:'BrB 4:4 d'},
+{t:'straff',n:1,q:'Vilken straffskala har äktenskapsresebrott mot barn?',a:[
+ ['Fängelse i högst fyra år','Det framgår av 4 kap. 4 d § andra stycket.'],
+ ['Fängelse i lägst sex månader och högst sex år','Det är straffskalan för barnäktenskapsbrott.'],
+ ['Böter eller fängelse i högst två år','Böter ingår inte i straffskalan.'],
+ ['Fängelse i lägst ett och högst sex år','Straffskalan är fängelse i högst fyra år.']],s:'BrB 4:4 d'}]);
+farre['v15-family-aktenskapsresebrott-mot-barn']='Ingen läst praxis. Ett eget exempel som följer lagtextens rekvisit.';
+
+ny('v15-hedersfortryck',[
+{t:'typ',k:'e',n:1,q:'En 17-årig flicka har börjat träffa en pojke. Under ett år slår hennes pappa och bror henne vid fyra tillfällen, låser in henne i hennes rum över en helg och säger flera gånger att de ska döda henne. Varje gång säger de att hon drar skam över familjen och att familjens anseende måste återställas. Vilket brott?',a:[
+ [K4.hed,'De begår upprepade brottsliga gärningar enligt 3 och 4 kap. mot henne, ett motiv är att återupprätta familjens heder, och gärningarna är ägnade att allvarligt skada hennes självkänsla.'],
+ [K4.gfk,'Rekvisiten för grov fridskränkning kan också vara uppfyllda, men enligt förarbetena bör hedersförtryck ha företräde eftersom det är mer specialiserat.'],
+ [K4.gkfk,'Det brottet gäller en man mot hans nuvarande eller tidigare hustru eller sambo.'],
+ [K4.ofo,'Olaga förföljelse har lägre straff och kräver inget hedersmotiv. Här är rekvisiten för hedersförtryck uppfyllda.']],s:'BrB 4:4 e'},
+{t:'vem',n:2,q:'Måste gärningsmannen och offret vara närstående för att det ska vara hedersförtryck?',a:[
+ ['Nej, bestämmelsen gäller gärningar mot ”en person” och kräver inget närståendeförhållande','Det skiljer hedersförtryck från grov fridskränkning. Också till exempel avlägsna släktingar eller andra i gruppen kan dömas.'],
+ ['Ja, på samma sätt som vid grov fridskränkning','Något krav på närstående finns inte i 4 kap. 4 e §.'],
+ ['Ja, de måste bo tillsammans','Något sådant krav finns inte.'],
+ ['Ja, de måste vara släkt i rakt nedstigande led','Något sådant krav finns inte.']],s:'BrB 4:4 e'},
+{t:'grans',n:2,q:'Vilket motiv krävs för hedersförtryck?',a:[
+ ['Att ett motiv har varit att bevara eller återupprätta en persons eller familjs, släkts eller annan liknande grupps heder','Det framgår av 4 kap. 4 e §. Det räcker att det är ett av motiven.'],
+ ['Att det enda motivet har varit heder','Lagtexten kräver bara att heder har varit ”ett motiv”.'],
+ ['Att motivet har varit religiöst','Lagtexten talar om heder, inte religion.'],
+ ['Inget särskilt motiv krävs','Hedersmotivet är det som skiljer brottet från grov fridskränkning.']],s:'BrB 4:4 e'},
+{t:'grans',n:3,q:'Hur förhåller sig hedersförtryck till grov fridskränkning när rekvisiten för båda är uppfyllda?',a:[
+ ['Hedersförtryck bör ha företräde eftersom det är mer specialiserat','Det uttalas i förarbetena, även om bedömningen ytterst görs av domstolen i det enskilda fallet.'],
+ ['Grov fridskränkning har alltid företräde','Förarbetena anger att hedersförtryck bör ha företräde.'],
+ ['Man döms alltid för båda brotten','Samma gärningar ska inte läggas till grund för båda brotten.'],
+ ['Åklagaren väljer fritt','Förarbetena anger en utgångspunkt, nämligen att hedersförtryck har företräde.']],s:'prop. 2021/22:138 s. 40'},
+{t:'straff',n:1,q:'Vilken straffskala har hedersförtryck?',a:[
+ ['Fängelse i lägst ett och högst sex år','Det framgår av 4 kap. 4 e §.'],
+ ['Fängelse i högst fyra år','Det är straffskalan för olaga förföljelse.'],
+ ['Fängelse i lägst två och högst åtta år','Straffskalan är ett till sex år.'],
+ ['Böter eller fängelse i högst två år','Böter ingår inte i straffskalan.']],s:'BrB 4:4 e'}]);
+farre['v15-hedersfortryck']='Brottet infördes 2022 och saknar läst praxis. Ett eget exempel där hedersmotivet och de upprepade brotten anges uttryckligen.';
+
+ny('v03-olaga-tvang',[
+{t:'typ',k:'p',n:2,q:'En grupp poliser i en polisbuss tar utan laglig grund med sig en man från Stockholms centrum, håller honom kvar i bussen med våld och kör honom till Skeppsholmen, där han släpps av. Hur bedömde HD gärningen för föraren och för en polis som satt med utan att ingripa?',a:[
+ [K4.otv,'HD dömde båda för olaga tvång. Också den som inte var förman var skyldig att ingripa mot en uppenbart lagstridig åtgärd och blev annars medansvarig.'],
+ ['Bara befälet kunde dömas','HD fann att var och en i gruppen har ett visst ansvar för vad som händer och dömde också den som inte hade befälsställning.'],
+ ['Inget brott, poliser får förflytta personer','Det fanns ingen laglig grund för åtgärden.'],
+ [K4.mro,'Det fanns inget uppsåt att skada mannen, tvinga honom till tjänst eller öva utpressning.']],s:'NJA 1987 s. 655'},
+{t:'typ',k:'e',n:1,q:'En man har filmat sin granne med mobilen. Grannen tar tag i hans arm och vrider den bakåt tills mannen raderar filmen. Vilket brott begår grannen?',a:[
+ [K4.otv,'Han tvingar med våld mannen att göra något, nämligen att radera filmen.'],
+ [K4.ofr,'Ofredande gäller att antasta eller störa. Här används våld för att tvinga fram en viss handling.'],
+ ['@v03-sjalvtakt','Självtäkt gäller den som olovligen tar tillbaka egendom eller rubbar någons besittning för att själv ta sig rätt.'],
+ [K4.oho,'Han uttalar inget om framtida brott. Han använder våld för att tvinga fram en handling.']],s:'BrB 4:4'},
+{t:'typ',k:'e',n:1,q:'En man ställer sig framför en kvinna i ett trapphus, visar en kniv och säger att han skär henne om hon inte följer med honom ned i källaren. Hon går med av rädsla. I källaren ångrar han sig och låter henne gå efter någon minut. Vilket brott?',a:[
+ [K4.otv,'Han tvingar henne genom att uttala att han ska begå en brottslig gärning mot henne att göra något, nämligen följa med.'],
+ [K4.oho,'Uttalandet användes för att tvinga fram en handling, och hon gjorde som han sa. Då är det olaga tvång.'],
+ [K4.ofb,'Hon fördes inte bort eller spärrades in på ett sätt som berövade henne friheten. Det avgörande är att hon tvingades följa med.'],
+ [K4.ofr,'Ofredande täcker inte att någon tvingas att göra något under knivhot.']],s:'BrB 4:4'},
+{t:'grans',n:2,q:'Vad skiljer olaga tvång från olaga hot?',a:[
+ ['Vid olaga tvång ska hotet eller våldet ha lett till att den utsatte gör, tål eller underlåter något','Olaga hot kräver ingen sådan effekt. Där räcker det att hotet är ägnat att framkalla allvarlig rädsla.'],
+ ['Olaga tvång kräver alltid vapen','Det räcker med våld eller hot om brottslig gärning.'],
+ ['Olaga hot kräver att den hotade blir skadad','Olaga hot kräver ingen skada.'],
+ ['Det finns ingen skillnad','Olaga tvång förutsätter att någon tvingas att göra, tåla eller underlåta något.']],s:'BrB 4:4 och 4:5'},
+{t:'grans',n:3,q:'En person tvingar någon att göra något genom att säga att han annars anmäler honom för ett brott. När är det olaga tvång?',a:[
+ ['När tvånget är otillbörligt','Det framgår av 4 kap. 4 § första stycket andra meningen, som också gäller besked om att lämna menligt meddelande om någon.'],
+ ['Alltid','Det krävs att tvånget är otillbörligt.'],
+ ['Aldrig, det är tillåtet att anmäla brott','Att använda en anmälan som påtryckning kan vara olaga tvång när det är otillbörligt.'],
+ ['Bara om anmälan är falsk','Lagtexten kräver inte att anmälan är falsk, utan att tvånget är otillbörligt.']],s:'BrB 4:4'},
+{t:'grans',n:3,q:'En man säger till en bilförare att han sparkar honom om han inte lämnar bilen. Föraren kliver ur, och mannen kör i väg med bilen. De två hade umgåtts före händelsen. Hur bedömde hovrätten gärningen?',a:[
+ ['Olaga tvång och tillgrepp av fortskaffningsmedel, inget av brotten grovt','Hovrätten fann att tvånget var av förhållandevis mindre allvarlig karaktär.'],
+ ['@ran','Hovrätten dömde inte för rån. Tvånget var av förhållandevis mindre allvarlig karaktär, och det som togs var ett fordon som brukades.'],
+ [K4.gotv,'Hovrätten fann att tvånget inte var grovt.'],
+ ['Enbart olaga hot','Föraren tvingades lämna bilen, och fordonet togs. Hovrätten dömde för olaga tvång och tillgrepp av fortskaffningsmedel.']],s:'RH 1999:4'},
+{t:'atal',n:3,q:'När gäller särskilda åtalsregler för olaga tvång?',a:[
+ ['När tvånget utövas genom hot att åtala eller ange någon för brott eller att lämna menligt meddelande om någon','Då får åklagare väcka åtal bara om målsäganden anger brottet eller om åtal är påkallat från allmän synpunkt.'],
+ ['Alltid','Olaga tvång genom våld eller hot om brottslig gärning hör under allmänt åtal utan inskränkning.'],
+ ['Aldrig','4 kap. 11 § innehåller en särregel för tvång genom hot att åtala, ange eller lämna menligt meddelande.'],
+ ['Bara när den utsatte är under arton år','Någon sådan regel finns inte i 4 kap. 11 §.']],s:'BrB 4:11'},
+{t:'straff',n:1,q:'Vilken straffskala har olaga tvång som inte är grovt?',a:[
+ ['Böter eller fängelse i högst två år','Det framgår av 4 kap. 4 § första stycket.'],
+ ['Fängelse i lägst ett och högst sex år','Det är straffskalan för grovt olaga tvång.'],
+ ['Böter eller fängelse i högst ett år','Straffmaximum är två år.'],
+ ['Fängelse i högst fyra år','Böter ingår i straffskalan, och maximum är två år.']],s:'BrB 4:4'}]);
+farre['v03-olaga-tvang']='Tre typexempel: ett läst HD-avgörande och två egna där tvånget och effekten anges uttryckligen. Övriga lästa avgöranden används som gränsfrågor.';
+
+ny('v03-grovt-olaga-tvang',[
+{t:'typ',k:'e',n:2,q:'Två maskerade män tränger in hos en man på natten. En av dem trycker en laddad pistol mot hans tinning och säger att han blir skjuten om han inte klär av sig och går ut naken på gatan, vilket han gör. Hur ska gärningen mot mannen rubriceras?',a:[
+ [K4.gotv,'Han tvingas att göra något genom ett hot som påtagligt har förstärkts med hjälp av vapen, och gärningen är hänsynslös. Det är omständigheter som särskilt ska beaktas enligt 4 kap. 4 § andra stycket.'],
+ [K4.otv,'Hotet förstärktes påtagligt med en laddad pistol mot huvudet, vilket särskilt ska beaktas och här gör brottet grovt.'],
+ [K4.goho,'Mannen tvingades dessutom att göra något. Då är det olaga tvång.'],
+ ['@ran','Inget togs från mannen. Rån kräver att någon stjäl eller tvingar fram en förmögenhetsöverföring.']],s:'BrB 4:4'},
+{t:'grans',n:2,q:'Vad ska särskilt beaktas vid bedömningen av om ett olaga tvång är grovt?',a:[
+ ['Om gärningen har innefattat våld av allvarligt slag, hot som påtagligt har förstärkts med vapen, sprängämne eller vapenattrapp eller genom anspelning på ett våldskapital eller som annars har varit av allvarligt slag, eller annars har varit av särskilt hänsynslös eller farlig art','Det är de tre punkterna i 4 kap. 4 § andra stycket.'],
+ ['Bara om vapen har använts','Också allvarligt våld, anspelning på våldskapital och särskild hänsynslöshet eller farlighet ska beaktas.'],
+ ['Om gärningen har skett genom inbrott','Det är en omständighet vid grovt hemfridsbrott och grovt olaga intrång.'],
+ ['Om den utsatte är en närstående','Det nämns inte i andra stycket.']],s:'BrB 4:4'},
+{t:'straff',n:1,q:'Vilken straffskala har grovt olaga tvång?',a:[
+ ['Fängelse i lägst ett och högst sex år','Det framgår av 4 kap. 4 § andra stycket.'],
+ ['Fängelse i lägst sex månader och högst sex år','Det var den tidigare straffskalan. Minimistraffet är numera ett år.'],
+ ['Fängelse i lägst ett och högst fyra år','Det är straffskalan för grovt olaga hot.'],
+ ['Böter eller fängelse i högst två år','Det är straffskalan för normalgraden.']],s:'BrB 4:4'},
+{t:'stadie',n:2,q:'Är försök till olaga tvång straffbart?',a:[
+ ['Bara när brottet skulle vara grovt, och då också förberedelse och stämpling','4 kap. 10 § nämner grovt olaga tvång men inte olaga tvång av normalgraden.'],
+ ['Ja, alltid','Bara det grova brottet nämns i 4 kap. 10 §.'],
+ ['Nej, aldrig','Försök, förberedelse och stämpling till grovt olaga tvång är straffbart.'],
+ ['Bara försök, och bara vid normalgraden','Det är tvärtom den grova graden som omfattas.']],s:'BrB 4:10'}]);
+farre['v03-grovt-olaga-tvang']='Kvalifikationsgrunderna och minimistraffet är från 2023. Äldre praxis om gränsen används inte som typexempel. Ett eget exempel direkt på lagtextens kvalifikationsgrund.';
+
+ny('v15-oskuldskontroll',[
+{t:'typ',k:'f',n:1,q:'En läkare på en privat klinik undersöker en 19-årig kvinnas underliv. Det är hennes föräldrar som har bokat tiden, och läkarens avsikt är att bedöma om hon har haft samlag. Kvinnan har själv gått med på undersökningen. Vilket brott begår läkaren?',a:[
+ [K4.osk,'Han undersöker någon annans kvinnliga könsorgan i syfte att bedöma om personen har haft vaginalt samlag. Enligt förarbetena saknar samtycke betydelse.'],
+ ['Inget brott, hon samtyckte','Förarbetena anger uttryckligen att det saknar betydelse om den undersökta har samtyckt.'],
+ [K4.isk,'Det brottet gäller den som intygar något om saken. Själva undersökningen är oskuldskontroll.'],
+ ['@v03-sexuellt-ofredande','Undersökningen görs inte i sexuellt syfte utan för att bedöma om hon har haft samlag, och det är särskilt straffbelagt som oskuldskontroll.']],s:'prop. 2024/25:189 s. 65–66, BrB 4:4 f'},
+{t:'typ',k:'f',n:2,q:'En kvinna ber sin 18-åriga systerdotter att lägga sig på en säng och börjar inspektera hennes könsorgan för att bedöma om det syns att hon har haft samlag. Systerdottern reser sig och går innan kvinnan har hunnit bilda sig någon uppfattning. Vilket brott?',a:[
+ [K4.osk,'Brottet är enligt förarbetena fullbordat när undersökningen påbörjas i det syftet. Någon bedömning behöver inte ha hunnit göras.'],
+ ['Försök till oskuldskontroll','Brottet är fullbordat redan när undersökningen påbörjas.'],
+ ['Inget brott, kvinnan är inte läkare','Bestämmelsen gäller alla, inte bara vårdpersonal.'],
+ [K4.isk,'Hon har inte intygat något. Hon har påbörjat en undersökning.']],s:'prop. 2024/25:189 s. 66, BrB 4:4 f'},
+{t:'grans',n:2,q:'En gynekolog undersöker en ung kvinna som är orolig för om hennes underliv ser normalt ut. Är det oskuldskontroll?',a:[
+ ['Nej, undersökningen görs inte i syfte att bedöma om hon har haft samlag','Förarbetena nämner gynekologiska undersökningar vid allmän oro för underlivets anatomi som exempel på det som faller utanför.'],
+ ['Ja, alla undersökningar av unga kvinnors underliv omfattas','Det avgörande är syftet med undersökningen.'],
+ ['Ja, om hon är under tjugo år','Någon åldersgräns finns inte. Syftet avgör.'],
+ ['Nej, eftersom läkare aldrig kan begå brottet','Också läkare kan dömas om syftet är att bedöma om någon har haft samlag.']],s:'prop. 2024/25:189 s. 66'},
+{t:'vem',n:3,q:'Vilket uppsåt krävs i fråga om syftet med undersökningen vid oskuldskontroll?',a:[
+ ['Avsikt: gärningspersonens avsikt ska ha varit att bedöma om personen har haft eller framstår som att ha haft samlag','Förarbetena anger att insiktsuppsåt eller likgiltighetsuppsåt inte räcker i den delen.'],
+ ['Likgiltighetsuppsåt räcker','Förarbetena anger att det inte räcker.'],
+ ['Oaktsamhet räcker','Brottet kräver uppsåt, och i fråga om syftet avsikt.'],
+ ['Inget uppsåt krävs','Brottet kräver uppsåt.']],s:'prop. 2024/25:189 s. 66'},
+{t:'straff',n:1,q:'Vilken straffskala har oskuldskontroll?',a:[
+ ['Fängelse i högst ett år','Det framgår av 4 kap. 4 f §. Om gärningen är ringa utgör den inte brott.'],
+ ['Böter eller fängelse i högst sex månader','Det är straffskalan för intygande av sexuell oskuld.'],
+ ['Böter','Böter ingår inte i straffskalan.'],
+ ['Fängelse i högst två år','Straffmaximum är ett år.']],s:'BrB 4:4 f'}]);
+farre['v15-oskuldskontroll']='Brottet infördes den 1 december 2025 och saknar praxis. Två exempel direkt ur förarbetena.';
+
+ny('v15-intygande-av-sexuell-oskuld',[
+{t:'typ',k:'f',n:1,q:'En läkare skriver ett intyg till en ung kvinnas familj där det står att hon har ”intakt mödomshinna” och att hon därför inte har haft samlag. Kvinnan har själv bett om intyget. Vilket brott begår läkaren?',a:[
+ [K4.isk,'Han intygar skriftligen, med hänvisning till könsorganets beskaffenhet, att någon annan inte har haft vaginalt samlag. Samtycke saknar enligt förarbetena betydelse.'],
+ [K4.osk,'Det brottet gäller själva undersökningen. Att utfärda intyget är ett eget brott.'],
+ ['Inget brott, hon bad själv om intyget','Förarbetena anger att samtycke saknar betydelse.'],
+ ['@v03-brott-mot-tystnadsplikt','Hon har själv bett om att intyget lämnas ut. Det straffbara är själva intygandet.']],s:'prop. 2024/25:189 s. 67–68, BrB 4:4 g'},
+{t:'grans',n:2,q:'En kvinna säger till en bekant familj: ”Jag vet att er dotter aldrig har haft samlag.” Hon hänvisar inte på något sätt till en undersökning eller till hur flickans könsorgan ser ut. Är det intygande av sexuell oskuld?',a:[
+ ['Nej, uttalandet måste ha en koppling till könsorganets utseende eller tillstånd','Förarbetena anger att det faller utanför att bara uttala att någon har haft eller inte haft samlag.'],
+ ['Ja, alla uttalanden om någons sexuella erfarenhet omfattas','Lagtexten kräver en hänvisning till det kvinnliga könsorganets beskaffenhet.'],
+ ['Ja, om uttalandet är muntligt','Muntliga intyganden omfattas, men bara om de hänvisar till könsorganets beskaffenhet.'],
+ ['Nej, eftersom bara läkare kan begå brottet','Bestämmelsen gäller alla.']],s:'prop. 2024/25:189 s. 68'},
+{t:'grans',n:3,q:'Någon skickar vidare ett sådant intyg som en läkare har skrivit, utan att själv gå i god för innehållet. Har den personen intygat något i lagens mening?',a:[
+ ['Nej, att bara vidarebefordra en uppgift från någon annan är inte att intyga','Enligt förarbetena krävs att avsändaren bestyrker eller ställer sig bakom uppgiften.'],
+ ['Ja, alla som sprider intyget döms','Förarbetena anger att vidarebefordran inte är ett intygande.'],
+ ['Ja, om mottagaren är en familjemedlem','Mottagaren saknar betydelse för vad som är ett intygande.'],
+ ['Nej, eftersom bara skriftliga intyg omfattas','Också muntliga intyganden omfattas. Skälet är i stället att vidarebefordran inte är att intyga.']],s:'prop. 2024/25:189 s. 67'},
+{t:'straff',n:1,q:'Vilken straffskala har intygande av sexuell oskuld?',a:[
+ ['Böter eller fängelse i högst sex månader','Det framgår av 4 kap. 4 g §. Om gärningen är ringa utgör den inte brott.'],
+ ['Fängelse i högst ett år','Det är straffskalan för oskuldskontroll.'],
+ ['Penningböter','Straffskalan är böter eller fängelse i högst sex månader.'],
+ ['Böter eller fängelse i högst två år','Straffmaximum är sex månader.']],s:'BrB 4:4 g'}]);
+farre['v15-intygande-av-sexuell-oskuld']='Brottet infördes den 1 december 2025 och saknar praxis. Ett exempel direkt ur förarbetena.';
+
+// ---------- Brottsbalken 4 kap. (del 3: 5–9 c §§) ----------
+ny('v03-olaga-hot',[
+{t:'typ',k:'p',n:2,q:'En 16-åring lägger ut en text i sociala medier där det står att det ska ske en skjutning på en namngiven gymnasieskola en viss dag i samma vecka. Texten riktar sig mot ”alla” på skolan, omkring 2 500 elever och anställda, och den sprids snabbt bland dem. Hur bedömde HD gärningen?',a:[
+ [K4.oho,'HD fann att kretsen var avgränsad och bestod av enskilda personer, och att meddelandet var ägnat att framkalla allvarlig rädsla hos dem. Han dömdes för olaga hot.'],
+ ['Inget olaga hot, eftersom meddelandet inte riktades mot någon bestämd person','HD fann att alla på en viss skola är en avgränsad krets av enskilda personer, inte en anonym allmänhet.'],
+ [K4.goho,'HD dömde för brott av normalgraden.'],
+ ['@v03-uppvigling','Han uppmanade inte andra att begå brott. Meddelandet var riktat mot dem som fanns på skolan.']],s:'NJA 2020 s. 510'},
+{t:'typ',k:'p',n:2,q:'En man uttalar att han ska skada en person och går samtidigt mot honom med en påslagen vinkelslip som han håller i ansiktshöjd. Han gör inget utfall med verktyget. Hur bedömde HD gärningen?',a:[
+ [K4.oho,'HD dömde för olaga hot av normalgraden. Vinkelslipen var visserligen att se som ett vapen, men situationen var inte så akut eller överhängande att hotet påtagligt hade förstärkts med hjälp av vapen, och brottet var inte heller annars grovt.'],
+ [K4.goho,'HD fann att kvalifikationsgrunden om vapen inte var uppfylld och att brottet inte heller vid en helhetsbedömning var grovt.'],
+ ['Inget brott, eftersom den utsatte hade erfarenhet som polis och inte blev rädd','HD uttalade att den utsattes vana vid sådana situationer inte påverkar bedömningen av om uttalandet var ägnat att framkalla allvarlig rädsla.'],
+ ['Försök till grov misshandel','Åtalet gällde uttalandet och agerandet med vinkelslipen, och HD dömde för olaga hot.']],s:'NJA 2024 s. 335'},
+{t:'typ',k:'p',n:3,q:'Under ett gräl säger en kvinna till en annan kvinnas pappa att hon har fyra personer som kan göra illa dottern när hon går på gatan. De två är ensamma i rummet. Pappan berättar det för dottern, som blir rädd. Hur bedömde HD gärningen?',a:[
+ [K4.oho,'HD dömde för olaga hot. Det fanns typiskt sett en beaktansvärd risk för att uttalandet skulle föras vidare, det kom också till den andra kvinnans kännedom, och den som uttalade det var likgiltig inför det.'],
+ ['Inget brott, uttalandet gjordes inte direkt till den som avsågs','HD fann att ansvar kan komma i fråga när uttalandet vidareförmedlas genom någon annan.'],
+ ['Inget brott, eftersom det krävs avsikt att uttalandet ska nå fram','HD fann att likgiltighetsuppsåt räcker.'],
+ [K4.ofr,'Uttalandet gällde en brottslig gärning och var ägnat att framkalla allvarlig rädsla. Då är det olaga hot.']],s:'NJA 2025 s. 530'},
+{t:'typ',k:'e',n:1,q:'En man skickar ett sms till sin före detta sambo: ”Jag vet var du bor nu. I natt kommer jag och tänder eld på huset när du och barnen sover.” Han gör aldrig något mer. Vilket brott?',a:[
+ [K4.oho,'Han uttalar att han ska begå en brottslig gärning på ett sätt som är ägnat att framkalla allvarlig rädsla för hennes och barnens säkerhet.'],
+ ['Försök till mordbrand','Han har inte påbörjat något utförande. Meddelandet i sig är olaga hot.'],
+ [K4.ofr,'Ofredande gäller lindrigare fridsstörningar. Ett besked om att bränna ned någons hus med familjen i är olaga hot.'],
+ [K4.otv,'Han kräver inte att hon ska göra, tåla eller underlåta något.']],s:'BrB 4:5'},
+{t:'grans',n:2,q:'En person ringer in ett meddelande om att något ska hända på skolorna i en stad. Åklagaren påstår att det riktats mot elever och personal på skolor i staden. Hur bedömde hovrätten åtalet för olaga hot?',a:[
+ ['Åtalet för olaga hot ogillades, eftersom det inte riktades mot någon eller några enskilda personer utan mot en obestämd krets','Personen dömdes i stället för falskt larm.'],
+ ['Olaga hot mot var och en av eleverna','Hovrätten fann att kretsen var obestämd.'],
+ ['Grovt olaga hot','Åtalet för olaga hot ogillades.'],
+ ['Inget brott alls','Personen dömdes för falskt larm.']],s:'RH 2017:18'},
+{t:'grans',n:3,q:'En rejält berusad man fäller till sin fru yttranden som enligt ordalagen är dödshot. Sådana yttranden har varit vanliga mellan dem utan att vara allvarligt menade, och hon är vid tillfället skyddad av andra personer och av en låst dörr. Hur bedömde hovrätten åtalet?',a:[
+ ['Åtalet ogillades, eftersom yttrandena inte var ägnade att framkalla allvarlig fruktan','Hovrätten gjorde en bedömning av situationen i sin helhet. En ledamot var skiljaktig.'],
+ [K4.oho,'Hovrättens majoritet fann att yttrandena under de omständigheterna inte var ägnade att framkalla allvarlig fruktan.'],
+ [K4.goho,'Åtalet ogillades.'],
+ [K4.ofr,'Åtalet gällde olaga hot och ogillades.']],s:'RH 2002:6'},
+{t:'grans',n:2,q:'Måste den som hotas faktiskt ha blivit rädd för att det ska vara olaga hot?',a:[
+ ['Nej, det räcker att hotet är ägnat att framkalla allvarlig rädsla','Lagtexten använder uttrycket ”ägnat att”. I NJA 2024 s. 335 saknade det betydelse att den utsatte hade lättare än andra att hantera situationen.'],
+ ['Ja, verklig rädsla måste bevisas','Lagtexten kräver bara att hotet är ägnat att framkalla allvarlig rädsla.'],
+ ['Ja, och rädslan måste ha lett till sjukskrivning','Något sådant krav finns inte.'],
+ ['Nej, och hotet behöver inte ens ha kommit till den hotades kännedom','Hotet måste ha kommit till den hotades kännedom, se NJA 2025 s. 530.']],s:'NJA 2024 s. 335'},
+{t:'ovrigt',n:3,q:'En man slår en kvinna och håller under samma händelse en kniv mot henne och säger att han ska döda henne. Kan han dömas för båda gärningarna?',a:[
+ ['Ja, HD har dömt för misshandel och olaga hot i brottskonkurrens','Hotet konsumerades inte av misshandeln.'],
+ ['Nej, hotet ingår alltid i misshandeln','HD dömde för båda brotten.'],
+ ['Nej, misshandeln ingår alltid i hotet','HD dömde för båda brotten.'],
+ ['Ja, men bara om gärningarna sker olika dagar','I HD:s fall skedde de vid samma tillfälle.']],s:'NJA 2008 s. 1010'},
+{t:'straff',n:1,q:'Vilken straffskala har olaga hot som inte är grovt?',a:[
+ ['Böter eller fängelse i högst två år','Det framgår av 4 kap. 5 § första stycket.'],
+ ['Böter eller fängelse i högst ett år','Straffmaximum är två år.'],
+ ['Fängelse i lägst ett och högst fyra år','Det är straffskalan för grovt olaga hot.'],
+ ['Böter eller fängelse i högst sex månader','Straffmaximum är två år.']],s:'BrB 4:5'}]);
+farre['v03-olaga-hot']='Fyra typexempel, varav tre ur lästa HD-avgöranden. Övriga lästa avgöranden slutar i frikännande och används som gränsfrågor.';
+
+ny('v03-grovt-olaga-hot',[
+{t:'typ',k:'e',n:2,q:'En man ringer på hos sin granne. När grannen öppnar riktar mannen en laddad pistol mot hans ansikte på en halv meters avstånd och säger: ”Nästa gång du klagar skjuter jag dig.” Hur ska gärningen rubriceras?',a:[
+ [K4.goho,'Hotet har påtagligt förstärkts med hjälp av vapen i en akut situation. Det ska särskilt beaktas enligt 4 kap. 5 § andra stycket.'],
+ [K4.oho,'Ett laddat skjutvapen riktat mot ansiktet på nära håll förstärker hotet påtagligt, vilket särskilt ska beaktas och här gör brottet grovt.'],
+ [K4.otv,'Uttalandet gäller framtiden och tvingar inte grannen att göra något i stunden.'],
+ ['Försök till mord','Han har inte påbörjat något dödande. Han uttalar vad som ska hända nästa gång.']],s:'BrB 4:5'},
+{t:'grans',n:3,q:'När är ett hot enligt HD ”påtagligt förstärkt med hjälp av vapen”?',a:[
+ ['När vapnet används så att hotet framstår som akut eller överhängande','I NJA 2024 s. 335 räckte det inte att gå mot den utsatte med en påslagen vinkelslip utan att göra något utfall.'],
+ ['Så snart gärningsmannen har ett vapen på sig','Vapnet ska påtagligt förstärka hotet.'],
+ ['Bara när vapnet är ett skjutvapen','Också andra föremål kan räknas som vapen, till exempel en vinkelslip.'],
+ ['Bara när vapnet faktiskt har använts mot kroppen','Det krävs inte, men hotet ska framstå som akut eller överhängande.']],s:'NJA 2024 s. 335'},
+{t:'grans',n:2,q:'Vad ska särskilt beaktas vid bedömningen av om ett olaga hot är grovt?',a:[
+ ['Om hotet påtagligt har förstärkts med hjälp av vapen, sprängämne eller vapenattrapp eller genom anspelning på ett våldskapital eller annars har varit av allvarligt slag, eller om gärningen annars har varit av särskilt hänsynslös eller farlig art','Det är de två punkterna i 4 kap. 5 § andra stycket.'],
+ ['Om den hotade är under arton år','Det nämns inte i andra stycket.'],
+ ['Om hotet har framförts skriftligen','Formen nämns inte i andra stycket.'],
+ ['Om gärningen har skett genom inbrott','Det är en omständighet vid grovt hemfridsbrott och grovt olaga intrång.']],s:'BrB 4:5'},
+{t:'straff',n:1,q:'Vilken straffskala har grovt olaga hot?',a:[
+ ['Fängelse i lägst ett och högst fyra år','Det framgår av 4 kap. 5 § andra stycket.'],
+ ['Fängelse i lägst nio månader och högst fyra år','Det var den tidigare straffskalan. Minimistraffet är numera ett år.'],
+ ['Fängelse i lägst ett och högst sex år','Det är straffskalan för grovt olaga tvång.'],
+ ['Böter eller fängelse i högst två år','Det är straffskalan för normalgraden.']],s:'BrB 4:5'},
+{t:'stadie',n:2,q:'Är försök till olaga hot straffbart?',a:[
+ ['Bara när brottet skulle vara grovt, och då också förberedelse och stämpling','4 kap. 10 § nämner grovt olaga hot men inte olaga hot av normalgraden.'],
+ ['Ja, alltid','Bara det grova brottet nämns i 4 kap. 10 §.'],
+ ['Nej, aldrig','Försök, förberedelse och stämpling till grovt olaga hot är straffbart.'],
+ ['Bara vid normalgraden','Det är tvärtom den grova graden som omfattas.']],s:'BrB 4:10'}]);
+farre['v03-grovt-olaga-hot']='Kvalifikationsgrunderna och minimistraffet är från 2023. Det enda lästa HD-avgörandet efter reformen stannade vid normalgraden och används som gränsfråga. Ett eget exempel direkt på lagtextens kvalifikationsgrund.';
+
+ny('v03-krankande-fotografering',[
+{t:'typ',k:'p',n:2,q:'En man och en kvinna har kontakt med varandra via webbkamera. Kvinnan sitter i sin bostad. Utan att säga något startar mannen inspelningsfunktionen på sin dator och spelar in henne. Hon vet inte om att hon spelas in. Hur bedömde HD gärningen?',a:[
+ [K4.kfo,'HD fann att bildupptagningen skedde i hemlighet, eftersom hon var omedveten om inspelningen, och att den uppenbart inte var försvarlig.'],
+ ['Inget brott, hon visste ju att kameran var på','Det avgörande var att hon inte visste att bilderna spelades in.'],
+ [K4.oii,'Det brottet gäller spridning av bilder. Här gällde frågan själva inspelningen.'],
+ [K4.oav,'Olovlig avlyssning gäller upptagning av ljud, och inte samtal som man själv deltar i.']],s:'NJA 2018 s. 844'},
+{t:'typ',k:'p',n:3,q:'En pappa som inte har någon kontakt med sin dotter fotograferar henne när hon är inomhus i sin bostad. Varken dottern eller hennes vårdnadshavare vet om det eller har gått med på det. Han vill ha en bild av henne och visa sin mamma och syster hur stor hon har blivit. Hur bedömde HD gärningen?',a:[
+ [K4.kfo,'HD dömde för kränkande fotografering. Hans intresse av att få en bild gjorde inte gärningen försvarlig. Två justitieråd var skiljaktiga och ville ogilla åtalet.'],
+ ['Inget brott, gärningen var försvarlig','HD:s majoritet fann att gärningen inte var försvarlig.'],
+ [K4.ofr,'HD dömde för kränkande fotografering, som är den särskilda bestämmelsen om hemlig bildupptagning i bostad.'],
+ [K4.hfb,'Åtalet gällde fotograferingen, inte att han hade trängt in i bostaden.']],s:'NJA 2022 s. 1034'},
+{t:'typ',k:'e',n:1,q:'En anställd på ett gym sätter upp en liten dold kamera i damernas omklädningsrum och filmar kvinnor som byter om. Ingen av dem vet om det. Vilket brott?',a:[
+ [K4.kfo,'Han tar olovligen och i hemlighet upp bild med tekniskt hjälpmedel av personer som befinner sig i ett omklädningsrum.'],
+ ['@v03-sexuellt-ofredande','Den särskilda bestämmelsen om hemlig bildupptagning i omklädningsrum är kränkande fotografering.'],
+ [K4.oav,'Olovlig avlyssning gäller ljud. Här tas bild upp.'],
+ [K4.oin,'Han är anställd och får vistas i lokalerna. Brottet ligger i den hemliga filmningen.']],s:'BrB 4:6 a'},
+{t:'grans',n:2,q:'En man fotograferar i hemlighet en kvinna som solar på en allmän badstrand. Är det kränkande fotografering?',a:[
+ ['Nej, bestämmelsen gäller bara den som befinner sig inomhus i en bostad eller på en toalett, i ett omklädningsrum eller ett annat liknande utrymme','Platsen är ett rekvisit i 4 kap. 6 a §. En allmän strand omfattas inte.'],
+ ['Ja, all hemlig fotografering är straffbar','Brottet är begränsat till vissa platser.'],
+ ['Ja, om hon är lättklädd','Klädseln avgör inte. Platsen är ett rekvisit.'],
+ ['Nej, eftersom fotografering alltid är tillåten','Hemlig fotografering på de angivna platserna är straffbar.']],s:'BrB 4:6 a'},
+{t:'vem',n:3,q:'Gäller bestämmelsen om kränkande fotografering den som tar upp bild som ett led i en myndighets verksamhet?',a:[
+ ['Nej, första stycket gäller inte då','Det framgår av 4 kap. 6 a § tredje stycket.'],
+ ['Ja, utan undantag','Tredje stycket undantar bildupptagning som ett led i en myndighets verksamhet.'],
+ ['Ja, men straffet är lindrigare','Bestämmelsen gäller inte alls i de fallen.'],
+ ['Nej, men bara om domstol har gett tillstånd i förväg','Undantaget i tredje stycket är inte knutet till ett domstolsbeslut.']],s:'BrB 4:6 a'},
+{t:'atal',n:2,q:'När får åklagare väcka åtal för kränkande fotografering?',a:[
+ ['Om målsäganden anger brottet till åtal eller om åtal är påkallat från allmän synpunkt','Det framgår av 4 kap. 11 §.'],
+ ['Alltid, utan särskilda förutsättningar','4 kap. 11 § begränsar åtalsrätten.'],
+ ['Aldrig, bara målsäganden får väcka åtal','Åklagare får väcka åtal under de förutsättningar som anges i 4 kap. 11 §.'],
+ ['Bara om bilden har spridits','Spridning är inget villkor för åtal.']],s:'BrB 4:11'},
+{t:'straff',n:1,q:'Vilken straffskala har kränkande fotografering?',a:[
+ ['Böter eller fängelse i högst två år','Det framgår av 4 kap. 6 a §.'],
+ ['Böter eller fängelse i högst ett år','Straffmaximum är två år.'],
+ ['Böter eller fängelse i högst sex månader','Straffmaximum är två år.'],
+ ['Fängelse i högst fyra år','Böter ingår i straffskalan, och maximum är två år.']],s:'BrB 4:6 a'}]);
+farre['v03-krankande-fotografering']='Tre typexempel, varav två ur lästa HD-avgöranden. Fler lästa avgöranden med fällande dom finns inte.';
+
+ny('v03-olovlig-identitetsanvandning',[
+{t:'typ',k:'e',n:1,q:'En kvinna beställer kläder för 15 000 kronor på kredit i en nätbutik och uppger sin systers namn och personnummer. Systern vet ingenting om det. Hon får fakturor och inkassokrav och måste lägga ned mycket tid på att bestrida dem. Vilket brott begår kvinnan mot systern?',a:[
+ [K4.oid,'Hon använder olovligen systerns identitetsuppgifter, utger sig för att vara henne och ger därigenom upphov till skada eller olägenhet för systern.'],
+ [K4.dai,'Hon bereder sig inte olovligen tillgång till uppgifter. Hon utger sig för att vara någon annan.'],
+ [K4.ofr,'Den särskilda bestämmelsen om att utge sig för att vara någon annan med dennes identitetsuppgifter är olovlig identitetsanvändning.'],
+ ['Inget brott mot systern, bara mot nätbutiken','Mot butiken kan det vara ett annat brott, men mot systern är det olovlig identitetsanvändning.']],s:'BrB 4:6 b'},
+{t:'typ',k:'e',n:2,q:'En man skapar en profil på en kontaktsajt med sin grannes namn, fotografi och telefonnummer och skriver i grannens namn att han söker sexuella kontakter. Grannen, som inte har gått med på något, får under flera veckor samtal och meddelanden från okända. Vilket brott?',a:[
+ [K4.oid,'Han använder olovligen grannens identitetsuppgifter, utger sig för att vara honom och ger därigenom upphov till olägenhet för honom.'],
+ [K4.oii,'Det brottet gäller spridning av vissa integritetskänsliga bilder eller uppgifter. Här ligger brottet i att han utger sig för att vara grannen.'],
+ [K4.dai,'Han har inte berett sig tillgång till grannens uppgifter i något system.'],
+ ['Inget brott, uppgifterna är inte hemliga','Uppgifterna behöver inte vara hemliga. Det avgörande är att han olovligen utger sig för att vara grannen och orsakar olägenhet.']],s:'BrB 4:6 b'},
+{t:'grans',n:2,q:'En person utger sig på nätet för att vara ”Kim Andersson”, en påhittad person som inte finns. Är det olovlig identitetsanvändning?',a:[
+ ['Nej, brottet kräver att man använder en annan persons identitetsuppgifter','En påhittad identitet tillhör ingen annan person, och ingen drabbas av skada eller olägenhet på det sätt lagen kräver.'],
+ ['Ja, alla falska namn omfattas','Brottet gäller en annan persons identitetsuppgifter.'],
+ ['Ja, om det sker på internet','Tekniken avgör inte. Det krävs en verklig annan persons uppgifter.'],
+ ['Nej, eftersom brottet bara gäller personnummer','Också andra identitetsuppgifter, som namn, omfattas, men de ska tillhöra en annan person.']],s:'BrB 4:6 b'},
+{t:'grans',n:3,q:'Vad måste användningen av någon annans identitetsuppgifter ha lett till för att brottet ska vara fullbordat?',a:[
+ ['Skada eller olägenhet för den vars uppgifter har använts','Det är ett rekvisit i 4 kap. 6 b §.'],
+ ['Ekonomisk vinning för gärningsmannen','Vinning är inget rekvisit.'],
+ ['Att en myndighet har vilseletts','Något sådant krav finns inte.'],
+ ['Ingenting, det räcker att uppgifterna har använts','Lagtexten kräver att användningen ger upphov till skada eller olägenhet.']],s:'BrB 4:6 b'},
+{t:'atal',n:2,q:'När får åklagare väcka åtal för olovlig identitetsanvändning?',a:[
+ ['Om målsäganden anger brottet till åtal eller om åtal är påkallat från allmän synpunkt','Det framgår av 4 kap. 11 §.'],
+ ['Alltid, utan särskilda förutsättningar','4 kap. 11 § begränsar åtalsrätten.'],
+ ['Aldrig','Åklagare får väcka åtal under de förutsättningar som anges i 4 kap. 11 §.'],
+ ['Bara om skadan överstiger ett prisbasbelopp','Någon beloppsgräns finns inte.']],s:'BrB 4:11'},
+{t:'straff',n:1,q:'Vilken straffskala har olovlig identitetsanvändning?',a:[
+ ['Böter eller fängelse i högst två år','Det framgår av 4 kap. 6 b §.'],
+ ['Böter eller fängelse i högst sex månader','Straffmaximum är två år.'],
+ ['Penningböter','Straffskalan är böter eller fängelse i högst två år.'],
+ ['Fängelse i högst fyra år','Böter ingår i straffskalan, och maximum är två år.']],s:'BrB 4:6 b'}]);
+farre['v03-olovlig-identitetsanvandning']='Ingen läst praxis om rubriceringen. Två egna exempel där varje rekvisit anges uttryckligen.';
+
+ny('v03-olaga-integritetsintrang',[
+{t:'typ',k:'p',n:2,q:'En person lägger ut en bild för sina omkring 500 följare på Instagram. Bilden visar en 17-åring som hänger över en toalettstol efter att ha kräkts, påtagligt berusad. 17-åringen har inte gått med på det. Hur bedömde HD gärningen?',a:[
+ [K4.oii,'HD fann att bilden visade någon i en mycket utsatt situation, att den hade spritts och att spridningen var ägnad att medföra allvarlig skada. Personen dömdes för olaga integritetsintrång.'],
+ ['@v03-fortal','HD dömde för olaga integritetsintrång, som gäller spridning av bild på någon i en mycket utsatt situation.'],
+ [K4.kfo,'Det brottet gäller själva bildupptagningen på vissa platser. Här gällde frågan spridningen.'],
+ ['Inget brott, 500 följare är inte spridning','HD fann att bilden hade spritts i lagens mening.']],s:'NJA 2020 s. 273'},
+{t:'typ',k:'e',n:1,q:'När ett förhållande tar slut lägger mannen upp en film på ett öppet forum på nätet. Filmen visar hur han och kvinnan har samlag, och han skriver ut hennes namn. Hon har inte gått med på det. Vilket brott?',a:[
+ [K4.oii,'Han gör intrång i hennes privatliv genom att sprida bild på hennes sexualliv och nakna kropp, och spridningen är ägnad att medföra allvarlig skada för henne.'],
+ [K4.kfo,'Det brottet gäller hemlig bildupptagning. Här ligger brottet i att filmen sprids.'],
+ [K4.ofr,'Spridning av bilder på någons sexualliv träffas av den särskilda bestämmelsen om olaga integritetsintrång.'],
+ ['@v03-sexuellt-ofredande','Det straffbara här är spridningen av filmen, som är olaga integritetsintrång.']],s:'BrB 4:6 c'},
+{t:'typ',k:'e',n:2,q:'En sjuksköterska fotograferar en bekants journal, där det framgår att den bekante har en hivinfektion, och lägger ut bilden med namn i en Facebookgrupp för ortens invånare med 3 000 medlemmar. Vilket brott begår hon genom att lägga ut bilden?',a:[
+ [K4.oii,'Hon sprider en uppgift om någons hälsotillstånd, och spridningen är ägnad att medföra allvarlig skada för den som uppgiften rör.'],
+ [K4.oid,'Hon utger sig inte för att vara den bekante.'],
+ [K4.iif,'Hon har inte brutit sig in i något tillslutet förvar. Brottet ligger i spridningen.'],
+ [K4.ofr,'Spridning av uppgifter om någons hälsotillstånd träffas av den särskilda bestämmelsen om olaga integritetsintrång.']],s:'BrB 4:6 c'},
+{t:'grans',n:2,q:'En man visar en nakenbild på sin före detta flickvän för en enda vän och ingen annan. Har han ”spridit” bilden i lagens mening?',a:[
+ ['Nej, att sprida innebär att göra bilden tillgänglig för fler än ett fåtal personer','Så beskrivs spridningsrekvisitet i förarbetena.'],
+ ['Ja, det räcker att en enda person får se bilden','Spridning kräver fler än ett fåtal personer.'],
+ ['Ja, om vännen är man','Mottagarens kön saknar betydelse.'],
+ ['Nej, eftersom spridning bara kan ske på internet','Tekniken saknar betydelse. Det avgörande är hur många som får del av bilden.']],s:'prop. 2016/17:222 s. 95'},
+{t:'grans',n:3,q:'En man har lagt ut integritetskränkande bilder på en kvinna på nätet. Åtalet gäller bara att han därefter har låtit bli att ta bort dem. Hur bedömde HD det?',a:[
+ ['Han frikändes i den delen, eftersom underlåtenhet att ta bort bilder inte är straffbar som olaga integritetsintrång och brottet inte är perdurerande','HD fann att det straffbara är spridningen, inte att bilderna får ligga kvar. Själva publiceringen bedömdes i målet som grovt förtal.'],
+ ['Han dömdes, eftersom brottet pågår så länge bilderna ligger kvar','HD fann att olaga integritetsintrång inte är ett perdurerande brott.'],
+ ['Han dömdes för grovt brott','Han frikändes i den delen.'],
+ ['Han dömdes för ofredande','Han frikändes i den del som gällde underlåtenheten.']],s:'NJA 2020 s. 917'},
+{t:'atal',n:2,q:'När får åklagare väcka åtal för olaga integritetsintrång?',a:[
+ ['Om målsäganden anger brottet till åtal eller om åtal är påkallat från allmän synpunkt','Det framgår av 4 kap. 11 §.'],
+ ['Alltid, utan särskilda förutsättningar','4 kap. 11 § begränsar åtalsrätten för brott av normalgraden.'],
+ ['Aldrig','Åklagare får väcka åtal under de förutsättningar som anges i 4 kap. 11 §.'],
+ ['Bara om bilden har visats i tv','Något sådant villkor finns inte.']],s:'BrB 4:11'},
+{t:'straff',n:1,q:'Vilken straffskala har olaga integritetsintrång som inte är grovt?',a:[
+ ['Böter eller fängelse i högst två år','Det framgår av 4 kap. 6 c §.'],
+ ['Böter eller fängelse i högst ett år','Straffmaximum är två år.'],
+ ['Fängelse i lägst sex månader och högst sex år','Det är straffskalan för grovt brott.'],
+ ['Penningböter','Straffskalan är böter eller fängelse i högst två år.']],s:'BrB 4:6 c'}]);
+farre['v03-olaga-integritetsintrang']='Tre typexempel: ett läst HD-avgörande och två egna där bildens eller uppgiftens slag och spridningen anges uttryckligen.';
+
+ny('v03-grovt-olaga-integritetsintrang',[
+{t:'typ',k:'e',n:2,q:'En man laddar upp en film där hans före detta flickvän har samlag på flera stora porrsajter, tillsammans med hennes fullständiga namn, adress och arbetsplats. Filmen visas hundratusentals gånger och går inte att få bort. Hur ska gärningen rubriceras?',a:[
+ [K4.goii,'Bildens innehåll och sättet för och omfattningen av spridningen gör att den är ägnad att medföra mycket allvarlig skada, vilket särskilt ska beaktas enligt 4 kap. 6 d §.'],
+ [K4.oii,'Innehållet, namnuppgifterna och den mycket stora spridningen är just det som särskilt ska beaktas vid bedömningen av om brottet är grovt.'],
+ [K4.kfo,'Det brottet gäller hemlig bildupptagning. Här ligger brottet i spridningen.'],
+ ['@v03-grovt-fortal','Den särskilda bestämmelsen om spridning av bild på någons sexualliv är olaga integritetsintrång.']],s:'BrB 4:6 d'},
+{t:'grans',n:2,q:'Vad ska särskilt beaktas vid bedömningen av om ett olaga integritetsintrång är grovt?',a:[
+ ['Om gärningen med hänsyn till bildens eller uppgiftens innehåll eller sättet för eller omfattningen av spridningen var ägnad att medföra mycket allvarlig skada','Det framgår av 4 kap. 6 d § andra stycket.'],
+ ['Om gärningsmannen har tjänat pengar på spridningen','Vinning nämns inte i bestämmelsen.'],
+ ['Om bilden har tagits i hemlighet','Hur bilden har kommit till nämns inte i bestämmelsen.'],
+ ['Om den som bilden rör är en offentlig person','Det nämns inte i bestämmelsen.']],s:'BrB 4:6 d'},
+{t:'straff',n:1,q:'Vilken straffskala har grovt olaga integritetsintrång?',a:[
+ ['Fängelse i lägst sex månader och högst sex år','Det framgår av 4 kap. 6 d § i dess nuvarande lydelse.'],
+ ['Fängelse i lägst sex månader och högst fyra år','Det var den tidigare straffskalan. Maximistraffet är numera sex år.'],
+ ['Böter eller fängelse i högst två år','Det är straffskalan för normalgraden.'],
+ ['Fängelse i lägst ett och högst sex år','Minimistraffet är sex månader.']],s:'BrB 4:6 d'}]);
+farre['v03-grovt-olaga-integritetsintrang']='Ingen läst praxis om den grova graden. Ett eget exempel där både innehållet och spridningens omfattning är extrema.';
+
+ny('hemfridsbrott',[
+{t:'typ',k:'e',n:1,q:'En kvinna har gjort slut med sin pojkvän, som inte bor hos henne. Han kommer på besök, och när hon ber honom gå vägrar han. Han sätter sig i hennes soffa och stannar kvar i två timmar trots att hon gång på gång säger åt honom att lämna lägenheten. Vilket brott?',a:[
+ [K4.hfb,'Han stannar olovligen kvar i någon annans bostad. Det är hemfridsbrott enligt 4 kap. 6 § första stycket.'],
+ [K4.oin,'Olaga intrång gäller andra platser än bostäder, till exempel kontor, butiker och trapphus.'],
+ [K4.ofr,'Att olovligen stanna kvar i någons bostad träffas av den särskilda bestämmelsen om hemfridsbrott.'],
+ ['Inget brott, hon släppte själv in honom','Brottet omfattar också den som stannar kvar olovligen efter att ha blivit insläppt.']],s:'BrB 4:6'},
+{t:'typ',k:'e',n:1,q:'En okänd man går en natt in genom en olåst altandörr till en villa och ställer sig i hallen. Familjen vaknar och han går därifrån utan att ha tagit eller förstört något. Vilket brott?',a:[
+ [K4.hfb,'Han tränger olovligen in i någon annans bostad. Det krävs inte att dörren var låst eller att han tog något.'],
+ ['Inget brott, dörren var olåst','Att tränga in olovligen kräver inte att något lås forceras.'],
+ [K4.ghfb,'Ingen av de omständigheter som särskilt ska beaktas finns här. Det var inget inbrott, inget våld och ingen skada.'],
+ [K4.oin,'En villa är en bostad, och då är brottet hemfridsbrott.']],s:'BrB 4:6'},
+{t:'typ',k:'f',n:2,q:'En man får tag i ett nyckelkort och går olovligen in i ett hotellrum där en gäst bor under en veckas semester. Gästen kommer tillbaka och hittar honom där. Vilket brott?',a:[
+ [K4.hfb,'Enligt förarbetena omfattar uttrycket ”annat liknande boende” också tillfälliga bostäder som hotellrum.'],
+ [K4.oin,'Hotellrummet är gästens tillfälliga bostad, och då är brottet hemfridsbrott.'],
+ ['Inget brott mot gästen, bara mot hotellet','Hemfridsskyddet gäller den som bor i rummet, oberoende av vem som äger det.'],
+ [K4.iif,'Intrång i förvar gäller brev och sådant som förvaras förseglat, under lås eller annars tillslutet, inte bostäder.']],s:'prop. 2021/22:194 s. 40, BrB 4:6'},
+{t:'typ',k:'e',n:2,q:'En man kliver över staketet till en villatomt, ställer sig i trädgården tätt intill huset och står kvar där en lång stund. När ägaren kommer ut och säger åt honom att gå vägrar han. Vilket brott?',a:[
+ [K4.hfb,'Hemfridsbrott omfattar också den som olovligen tränger in eller stannar kvar i en trädgård som tillhör bostaden.'],
+ [K4.oin,'Trädgården tillhör bostaden och omfattas därför av hemfridsbrottet.'],
+ ['Inget brott, han var aldrig inne i huset','Sedan 2022 anges uttryckligen att trädgård, gårdsplan och liknande plats som tillhör bostaden omfattas.'],
+ ['@v03-tagande-av-olovlig-vag','Det brottet gäller den som tar väg över tomt eller plantering som kan skadas. Här stannar han kvar vid huset trots tillsägelse.']],s:'BrB 4:6'},
+{t:'grans',n:2,q:'En person går genom en villaträdgård fram till ytterdörren för att ringa på. Är det hemfridsbrott?',a:[
+ ['Nej, enligt förarbetena är sådant som inte i egentlig mening är klandervärt inte straffbart','Förarbetena nämner just att gå genom en trädgård för att ringa på dörren som exempel.'],
+ ['Ja, varje steg in på tomten är straffbart','Förarbetena undantar gärningar som allmänt inte uppfattas som klandervärda.'],
+ ['Ja, om det sker efter klockan 22','Någon sådan tidsgräns finns inte.'],
+ ['Nej, eftersom trädgårdar aldrig omfattas','Trädgårdar som tillhör bostaden omfattas, men inte ett sådant normalt beteende.']],s:'prop. 2021/22:194 s. 40'},
+{t:'grans',n:2,q:'En obehörig person tränger sig in i trapphuset i ett flerfamiljshus och vägrar gå därifrån. Vilket brott är det enligt förarbetena?',a:[
+ ['Olaga intrång, eftersom trappuppgångar och andra gemensamma utrymmen i flerfamiljshus hör dit','Förarbetena räknar upp trappuppgångar bland de platser som skyddas av bestämmelsen om olaga intrång.'],
+ ['Hemfridsbrott','Trapphuset är inte någons bostad. Det hör enligt förarbetena till det område som skyddas av olaga intrång.'],
+ ['Inget brott, trapphus är allmän plats','Ett trapphus är inte allmän plats, och intrång där kan vara olaga intrång.'],
+ ['Ofredande','Den särskilda bestämmelsen om intrång i byggnader är olaga intrång.']],s:'prop. 2021/22:194 s. 41'},
+{t:'vem',n:3,q:'Makar har en gemensam villa. Kvinnan har av domstol fått rätt att bo kvar, och mannen har besöksförbud. Han tar sig ändå in i villan och uppehåller sig där. Kan han dömas för hemfridsbrott i den tidigare gemensamma bostaden?',a:[
+ ['Ja, hovrätten dömde mannen för hemfridsbrott','När den ena maken har tillerkänts rätten att bo kvar har hon hemfridsskydd också mot den andra maken.'],
+ ['Nej, man kan aldrig begå hemfridsbrott i en bostad man äger','Hemfridsskyddet gäller i princip oberoende av äganderätten.'],
+ ['Nej, makar kan aldrig begå hemfridsbrott mot varandra','Det gäller så länge bostaden är gemensam, men inte när den ena har fått rätten att bo kvar.'],
+ ['Ja, men bara om han bryter upp dörren','Det räcker att han olovligen tränger in eller stannar kvar.']],s:'RH 2009:33'},
+{t:'atal',n:2,q:'När får åklagare väcka åtal för hemfridsbrott som inte är grovt?',a:[
+ ['Om målsäganden anger brottet till åtal eller om åtal är påkallat från allmän synpunkt','Det framgår av 4 kap. 11 §.'],
+ ['Alltid, utan särskilda förutsättningar','4 kap. 11 § begränsar åtalsrätten för hemfridsbrott.'],
+ ['Aldrig','Åklagare får väcka åtal under de förutsättningar som anges i 4 kap. 11 §.'],
+ ['Bara om något har förstörts','Något sådant villkor finns inte.']],s:'BrB 4:11'},
+{t:'straff',n:1,q:'Vilken straffskala har hemfridsbrott som inte är grovt?',a:[
+ ['Böter eller fängelse i högst ett år','Det framgår av 4 kap. 6 § första stycket. Fängelse infördes i straffskalan 2022.'],
+ ['Böter','Det var straffskalan före 2022.'],
+ ['Böter eller fängelse i högst två år','Straffmaximum är ett år.'],
+ ['Fängelse i lägst sex månader och högst tre år','Det är straffskalan för grovt hemfridsbrott.']],s:'BrB 4:6'}]);
+farre['hemfridsbrott']='Fyra typexempel: ett ur förarbetena och tre egna som följer lagtextens led. De lästa avgörandena gäller mest den grova graden enligt äldre rätt.';
+
+ny('grovt-hemfridsbrott',[
+{t:'typ',k:'e',n:2,q:'En man krossar mitt i natten ett fönster till sin före detta frus lägenhet och klättrar in. Han sparkar sönder möbler, knuffar omkull henne och säger att han ska döda henne. Hur ska det rubriceras att han tar sig in i bostaden på det sättet?',a:[
+ [K4.ghfb,'Gärningen har skett genom inbrott och har innefattat våld, hot om brottslig gärning och skada på egendom. Det är omständigheter som särskilt ska beaktas enligt 4 kap. 6 § tredje stycket.'],
+ [K4.hfb,'Inbrott, våld, hot om brottslig gärning och skada på egendom ska särskilt beaktas, och här finns alla.'],
+ [K4.goin,'En lägenhet är en bostad, och då är brottet hemfridsbrott.'],
+ ['@inbrottsstold','Han tar ingenting. Det är intrånget i bostaden som ska rubriceras.']],s:'BrB 4:6'},
+{t:'grans',n:2,q:'Vad ska särskilt beaktas vid bedömningen av om ett hemfridsbrott eller olaga intrång är grovt?',a:[
+ ['Om gärningen har skett genom inbrott, har innefattat våld, hot om brottslig gärning, ofredande eller skada på egendom, eller annars har varit av särskilt hänsynslös eller farlig art','Det är de tre punkterna i 4 kap. 6 § tredje stycket.'],
+ ['Om gärningen har skett nattetid','Tidpunkten nämns inte i tredje stycket.'],
+ ['Om gärningsmannen är tidigare dömd','Det påverkar påföljden men inte rubriceringen.'],
+ ['Om bostaden är en villa','Typen av bostad nämns inte.']],s:'BrB 4:6'},
+{t:'grans',n:3,q:'Vad menas enligt förarbetena med inbrott i den här bestämmelsen?',a:[
+ ['Att någon tar sig in i någon annans låsta utrymme, till exempel genom att krossa ett fönster eller dyrka upp ett lås','Det krävs enligt förarbetena inte att gärningspersonen tar något på platsen.'],
+ ['Att någon tar sig in och stjäl något','Det krävs inte att något tas.'],
+ ['Att någon går in genom en olåst dörr','Inbrott förutsätter att utrymmet var låst.'],
+ ['Att någon stannar kvar efter tillsägelse','Det är att stanna kvar, inte inbrott.']],s:'prop. 2021/22:194 s. 41–42'},
+{t:'straff',n:1,q:'Vilken straffskala har grovt hemfridsbrott?',a:[
+ ['Fängelse i lägst sex månader och högst tre år','Det framgår av 4 kap. 6 § tredje stycket.'],
+ ['Böter eller fängelse i högst ett år','Det är straffskalan för normalgraden.'],
+ ['Fängelse i högst två år','Det var straffskalan före 2022.'],
+ ['Fängelse i lägst ett och högst fyra år','Straffskalan är sex månader till tre år.']],s:'BrB 4:6'},
+{t:'stadie',n:2,q:'Är försök till hemfridsbrott straffbart?',a:[
+ ['Bara när brottet skulle vara grovt, och då också förberedelse och stämpling','4 kap. 10 § nämner grovt hemfridsbrott men inte normalgraden.'],
+ ['Ja, alltid','Bara det grova brottet nämns i 4 kap. 10 §.'],
+ ['Nej, aldrig','Försök, förberedelse och stämpling till grovt hemfridsbrott är straffbart.'],
+ ['Bara vid normalgraden','Det är tvärtom den grova graden som omfattas.']],s:'BrB 4:10'}]);
+farre['grovt-hemfridsbrott']='Kvalifikationsgrunderna och straffskalan är från 2022. Äldre praxis om gränsen används inte. Ett eget exempel där samtliga uppräknade omständigheter finns.';
+
+ny('olaga-intrang',[
+{t:'typ',k:'p',n:2,q:'En man deltar i en demonstration inne i en bilbutik. Personalen beslutar att stänga butiken i förtid, och polisen meddelar demonstranterna det och uppmanar dem att gå. Mannen stannar kvar i butiken i tio till femton minuter efter det. Hur bedömde HD gärningen?',a:[
+ [K4.oin,'HD fann att butiken omfattades av bestämmelsen sedan den hade stängts och att han obehörigen stannade kvar. Demonstrationsfriheten ledde inte till någon annan bedömning.'],
+ ['Inget brott, eftersom butiker är öppna för allmänheten','Sedan butiken hade stängts var den inte längre öppen för allmänheten.'],
+ ['Inget brott, eftersom demonstrationsfriheten går före','HD fann att det finns ett visst utrymme för sådana hänsyn men att kvarstannandet här var obehörigt.'],
+ [K4.hfb,'En butik är inte en bostad.']],s:'NJA 2023 s. 1057'},
+{t:'typ',k:'p',n:3,q:'En man tar sig in i en stängd restaurang genom att passera två låsta dörrar. För att komma förbi den andra skruvar han loss ett låsvred, som han sedan skruvar tillbaka. Han är där en kort stund, förstör ingenting och stör ingen. Hur bedömde HD gärningen?',a:[
+ [K4.oin,'HD fann att intrånget hade skett genom inbrott men att brottet vid en helhetsbedömning var av normalgraden. Det var kortvarigt, orsakade ingen skada och innebar ingen allvarlig integritetskränkning.'],
+ [K4.goin,'Inbrott ska särskilt beaktas, men HD fann vid en helhetsbedömning att brottet inte var grovt.'],
+ ['Försök till stöld','Åtalet gällde intrånget, och HD dömde för olaga intrång.'],
+ [K4.hfb,'En restaurang är inte en bostad.']],s:'NJA 2025 s. 3'},
+{t:'typ',k:'e',n:1,q:'En man gömmer sig på en toalett i ett varuhus strax före stängning. När personalen har låst och gått hem går han ut i varuhuset och sover där över natten utan att ta eller förstöra något. Vilket brott?',a:[
+ [K4.oin,'Han stannar obehörigen kvar i en byggnad som inte är en bostad.'],
+ [K4.hfb,'Ett varuhus är inte en bostad eller ett liknande boende.'],
+ ['@v03-egenmaktigt-forfarande','Det brottet gäller den som olovligen tar och brukar eller annars rubbar någon annans besittning till en sak. Att stanna kvar i en byggnad är olaga intrång.'],
+ ['Inget brott, han tog ingenting','Olaga intrång kräver inte att något tas.']],s:'BrB 4:6'},
+{t:'typ',k:'f',n:2,q:'Fem personer går in på gårdsplanen mellan ladugården och maskinhallen på en bondgård. Gårdsplanen är inte inhägnad och saknar skyltar, men den är tydligt avskild från vägen. Bonden säger åt dem att gå, men de stannar kvar i en timme. Vilket brott?',a:[
+ [K4.oin,'Bestämmelsen omfattar gårdsplaner. Enligt förarbetena behöver ytan inte vara inhägnad eller skyltad om det på annat sätt går att se att det inte är en allmän plats, vilket oftast gäller gårdsplaner vid lantbruk.'],
+ ['Inget brott, det fanns varken staket eller skylt','Förarbetena anger att inhägnad eller skyltning inte krävs.'],
+ [K4.hfb,'Gårdsplanen ligger vid ekonomibyggnader, inte vid bostaden.'],
+ ['@v03-tagande-av-olovlig-vag','De tar inte väg över marken utan stannar kvar på gårdsplanen trots tillsägelse.']],s:'prop. 2021/22:194 s. 41, BrB 4:6'},
+{t:'grans',n:2,q:'Vad innebär kravet på att intrånget eller kvarstannandet ska ha skett ”obehörigen”?',a:[
+ ['Att förfaranden som har skett med samtycke, har stöd i lag eller sedvana eller efter en intresseavvägning inte bör vara straffbara faller utanför','Så beskrivs rekvisitet i förarbetena. Intrångets karaktär och varaktighet och personens agerande kan ha betydelse.'],
+ ['Att gärningsmannen ska ha brutit ett lås','Något sådant krav finns inte.'],
+ ['Att gärningsmannen ska vara tidigare dömd','Det saknar betydelse för rekvisitet.'],
+ ['Att platsen ska vara skyddsobjekt','Bestämmelsen gäller byggnader, fartyg, gårdsplaner och liknande platser i allmänhet.']],s:'prop. 2021/22:194 s. 41'},
+{t:'atal',n:2,q:'När får åklagare väcka åtal för olaga intrång som inte är grovt?',a:[
+ ['Om målsäganden anger brottet till åtal eller om åtal är påkallat från allmän synpunkt','Det framgår av 4 kap. 11 §.'],
+ ['Alltid, utan särskilda förutsättningar','4 kap. 11 § begränsar åtalsrätten för olaga intrång.'],
+ ['Aldrig','Åklagare får väcka åtal under de förutsättningar som anges i 4 kap. 11 §.'],
+ ['Bara om polisen var på plats','Något sådant villkor finns inte.']],s:'BrB 4:11'},
+{t:'straff',n:1,q:'Vilken straffskala har olaga intrång som inte är grovt?',a:[
+ ['Böter eller fängelse i högst ett år','Det framgår av 4 kap. 6 § andra stycket.'],
+ ['Böter','Det var straffskalan före 2022.'],
+ ['Böter eller fängelse i högst sex månader','Straffmaximum är ett år.'],
+ ['Fängelse i lägst sex månader och högst tre år','Det är straffskalan för grovt olaga intrång.']],s:'BrB 4:6'}]);
+farre['olaga-intrang']='Fyra typexempel: två lästa HD-avgöranden, ett ur förarbetena och ett eget. Fler lästa avgöranden enligt nu gällande lydelse finns inte.';
+
+ny('grovt-olaga-intrang',[
+{t:'typ',k:'f',n:2,q:'En grupp maskerade personer bryter en natt upp dörren till en djuruppfödares stallbyggnad med en kofot. De släpper ut djuren och slår sönder burar och utfodringsanläggning för att stoppa verksamheten. Hur ska det rubriceras att de tar sig in i byggnaden på det sättet?',a:[
+ [K4.goin,'Gärningen har skett genom inbrott och innefattat skada på egendom. Förarbetena nämner dessutom intrång i syfte att förhindra en pågående verksamhet, till exempel djuruppfödning, genom sabotage som exempel på särskilt farlig art.'],
+ [K4.oin,'Inbrott, skada på egendom och syftet att sabotera verksamheten ska särskilt beaktas, och här finns alla.'],
+ [K4.ghfb,'En stallbyggnad är inte en bostad.'],
+ ['Enbart skadegörelse','Skadorna kan vara ett eget brott, men frågan gäller intrånget, som är grovt olaga intrång.']],s:'prop. 2021/22:194 s. 42, BrB 4:6'},
+{t:'grans',n:3,q:'Är ett olaga intrång alltid grovt när det har skett genom inbrott?',a:[
+ ['Nej, inbrott ska särskilt beaktas, men frågan avgörs genom en helhetsbedömning','I NJA 2025 s. 3 bedömdes ett kortvarigt intrång genom inbrott i en restaurang, utan skador eller störningar, som brott av normalgraden.'],
+ ['Ja, alltid','HD har bedömt ett intrång genom inbrott som brott av normalgraden.'],
+ ['Nej, inbrott saknar helt betydelse','Inbrott är en av de omständigheter som särskilt ska beaktas.'],
+ ['Ja, om det sker nattetid','Tidpunkten är inte avgörande.']],s:'NJA 2025 s. 3'},
+{t:'straff',n:1,q:'Vilken straffskala har grovt olaga intrång?',a:[
+ ['Fängelse i lägst sex månader och högst tre år','Det framgår av 4 kap. 6 § tredje stycket.'],
+ ['Böter eller fängelse i högst ett år','Det är straffskalan för normalgraden.'],
+ ['Fängelse i högst två år','Det var straffskalan före 2022.'],
+ ['Fängelse i lägst ett och högst sex år','Straffskalan är sex månader till tre år.']],s:'BrB 4:6'},
+{t:'stadie',n:2,q:'Vilka förstadier är straffbara vid grovt olaga intrång?',a:[
+ ['Försök, förberedelse och stämpling','Det framgår av 4 kap. 10 §.'],
+ ['Bara försök','Också förberedelse och stämpling är straffbart.'],
+ ['Inga','Förstadierna till det grova brottet är straffbara.'],
+ ['Försök, förberedelse, stämpling och underlåtenhet att avslöja brottet','Underlåtenhet att avslöja eller förhindra brottet gäller inte här.']],s:'BrB 4:10'}]);
+farre['grovt-olaga-intrang']='Kvalifikationsgrunderna är från 2022. Det lästa HD-avgörandet efter reformen stannade vid normalgraden och används som gränsfråga. Ett exempel ur förarbetena.';
+
+ny('v15-uppmaning-till-sjalvmord',[
+{t:'typ',k:'f',n:1,q:'En 17-åring som mår mycket dåligt psykiskt står på fel sida om ett broräcke. En bekant som vet hur hon mår ställer sig nedanför och ropar: ”Hoppa då, ingen kommer att sakna dig.” Vilket brott begår den bekante?',a:[
+ [K4.usj,'Förarbetena nämner just en uppmaning till någon som står på en bro om att hoppa. Ordet självmord behöver inte uttalas. Att hon är ung och mår psykiskt dåligt gör att gärningen är ägnad att medföra en inte obetydlig fara.'],
+ ['Inget brott, ordet självmord uttalades inte','Enligt förarbetena räcker det att det framgår av omständigheterna vad som åsyftas.'],
+ [K4.ofr,'Den särskilda bestämmelsen om uppmaning till självmord tillämpas.'],
+ [K4.oho,'Han uttalar inte att han själv ska begå något brott mot henne.']],s:'prop. 2020/21:74 s. 29, BrB 4:7 a'},
+{t:'typ',k:'f',n:2,q:'En kvinna har i en chatt skrivit att hon är deprimerad och inte vill leva längre. En man som har läst det skickar henne en utförlig steg-för-steg-beskrivning av en viss metod att ta sitt liv och skriver att hon ”vet vad hon ska göra”. Vilket brott?',a:[
+ [K4.usj,'Att ge utförliga instruktioner om en specifik metod, till exempel en så kallad självmordsmanual, är enligt förarbetena att på annat liknande sätt utöva psykisk påverkan. Hennes psykiska ohälsa gör gärningen farlig.'],
+ ['Inget brott, han uppmanade henne inte uttryckligen','Bestämmelsen omfattar också den som på annat liknande sätt utövar psykisk påverkan.'],
+ [K4.ousj,'Han kände till hennes psykiska ohälsa. Då är det uppsåtligt brott.'],
+ ['Medhjälp till självmord','Självmord är inte ett brott, och därför finns ingen medhjälp. Bestämmelsen i 4 kap. 7 a § är ett eget brott.']],s:'prop. 2020/21:74 s. 29, BrB 4:7 a'},
+{t:'grans',n:2,q:'Någon uppmanar en annan person att skära sig i armarna, utan att det handlar om att ta sitt liv. Omfattas det av bestämmelsen om uppmaning till självmord?',a:[
+ ['Nej, bestämmelsen omfattar inte andra former av självskadebeteende än självmord och självmordsförsök','Det anges uttryckligen i förarbetena.'],
+ ['Ja, allt självskadebeteende omfattas','Bestämmelsen är begränsad till handlingar som typiskt sett räknas till självmord eller självmordsförsök.'],
+ ['Ja, om personen är under arton år','Någon sådan regel finns inte.'],
+ ['Nej, eftersom bara skriftliga uppmaningar omfattas','Både muntliga och skriftliga uppmaningar omfattas.']],s:'prop. 2020/21:74 s. 29'},
+{t:'grans',n:2,q:'Måste den som uppmanas ha försökt ta sitt liv för att brottet ska vara fullbordat?',a:[
+ ['Nej, det räcker att gärningen är ägnad att medföra en inte obetydlig fara för självmord','Åklagaren behöver enligt förarbetena inte bevisa att det i det enskilda fallet uppstod en sådan fara.'],
+ ['Ja, ett försök krävs','Lagtexten kräver bara att gärningen är ägnad att medföra fara.'],
+ ['Ja, och försöket måste ha lett till sjukhusvård','Något sådant krav finns inte.'],
+ ['Nej, och det saknar betydelse hur mottagaren mår','Mottagarens situation och hälsotillstånd är enligt förarbetena avgörande för bedömningen av faran.']],s:'prop. 2020/21:74 s. 29–30'},
+{t:'grans',n:3,q:'När ska det enligt tredje stycket inte dömas till ansvar för uppmaning till självmord?',a:[
+ ['När gärningen med hänsyn till omständigheterna är mindre allvarlig','Förarbetena nämner en närstående i en desperat situation under stor press som exempel. Regeln ska tillämpas restriktivt.'],
+ ['När den uppmanade är vuxen','Brottet gäller också vuxna.'],
+ ['När uppmaningen sker på internet','Tekniken saknar betydelse.'],
+ ['När gärningsmannen ber om ursäkt','Det nämns inte som grund för ansvarsfrihet.']],s:'BrB 4:7 a'},
+{t:'straff',n:1,q:'Vilken straffskala har uppmaning till självmord?',a:[
+ ['Fängelse i högst två år','Det framgår av 4 kap. 7 a § första stycket.'],
+ ['Böter eller fängelse i högst sex månader','Det är straffskalan för det oaktsamma brottet.'],
+ ['Böter eller fängelse i högst ett år','Böter ingår inte i straffskalan för det uppsåtliga brottet.'],
+ ['Fängelse i högst fyra år','Straffmaximum är två år.']],s:'BrB 4:7 a'}]);
+farre['v15-uppmaning-till-sjalvmord']='Brottet infördes 2021 och saknar läst praxis. Två exempel direkt ur förarbetena.';
+
+ny('v15-oaktsam-uppmaning-till-sjalvmord',[
+{t:'typ',k:'e',n:2,q:'I en gruppchatt skriver en man till en annan deltagare: ”Gå och ta livet av dig.” Mottagaren har strax dessförinnan i samma chatt skrivit flera inlägg om att han är djupt deprimerad och har tankar på att dö. Mannen hade inte läst inläggen men borde ha gjort det innan han skrev. Vilket brott?',a:[
+ [K4.ousj,'Han uppmanar uppsåtligen men saknar uppsåt till de omständigheter som gör uppmaningen farlig. Han är oaktsam i fråga om dem, och då döms enligt andra stycket.'],
+ [K4.usj,'Det uppsåtliga brottet kräver uppsåt till de omständigheter som gör gärningen farlig, till exempel mottagarens psykiska ohälsa.'],
+ ['Inget brott, han kände inte till hur mottagaren mådde','Oaktsamhet i fråga om de omständigheterna räcker för ansvar enligt andra stycket.'],
+ [K4.oho,'Han uttalar inte att han själv ska begå något brott mot mottagaren.']],s:'BrB 4:7 a'},
+{t:'grans',n:2,q:'Vad är det gärningsmannen ska ha varit oaktsam i fråga om vid oaktsam uppmaning till självmord?',a:[
+ ['De omständigheter som innebär att gärningen är ägnad att medföra en inte obetydlig fara för självmord','Det framgår av 4 kap. 7 a § andra stycket. Själva uppmaningen ska fortfarande vara uppsåtlig.'],
+ ['Själva uppmaningen, som kan ha sagts av misstag','Uppmaningen ska vara uppsåtlig. Oaktsamheten gäller de omständigheter som gör den farlig.'],
+ ['Mottagarens ålder','Åldern kan ha betydelse för faran men är inte det oaktsamheten särskilt avser.'],
+ ['Om någon annan hörde uppmaningen','Det saknar betydelse.']],s:'BrB 4:7 a'},
+{t:'straff',n:1,q:'Vilken straffskala har oaktsam uppmaning till självmord?',a:[
+ ['Böter eller fängelse i högst sex månader','Det framgår av 4 kap. 7 a § andra stycket.'],
+ ['Fängelse i högst två år','Det är straffskalan för det uppsåtliga brottet.'],
+ ['Penningböter','Straffskalan är böter eller fängelse i högst sex månader.'],
+ ['Böter eller fängelse i högst ett år','Straffmaximum är sex månader.']],s:'BrB 4:7 a'}]);
+farre['v15-oaktsam-uppmaning-till-sjalvmord']='Brottet infördes 2021 och saknar läst praxis. Ett eget exempel där oaktsamheten anges uttryckligen.';
+
+ny('psykiskt-vald',[
+{t:'typ',k:'f',n:2,q:'Under ett års tid säger en man nästan dagligen till sin flickvän att hon är värdelös och ful. Han kräver att få gå igenom hennes mobil varje kväll, har lagt in en spårningsapp i den, bestämmer vilka hon får träffa och säger att han annars berättar hennes mest privata hemligheter för hennes familj. Hon rättar sig efter honom och slutar träffa sina vänner. Inget av detta är var för sig våld eller ett besked om brott mot henne. Vilket brott?',a:[
+ [K4.psv,'Han utsätter henne upprepat för kränkningar i form av nedsättande uttalanden, otillbörligt hot, otillbörligt tvång och otillbörlig övervakning, som sammantagna är ägnade att allvarligt skada hennes självkänsla. Förarbetena nämner just sådana exempel.'],
+ [K4.gkfk,'Fridskränkningsbrotten kräver att varje gärning är ett brott i sig. Psykiskt våld omfattar också kränkningar som inte är brott var för sig.'],
+ [K4.ofo,'Olaga förföljelse förutsätter att de enskilda gärningarna är brott som räknas upp i 4 kap. 4 b §.'],
+ ['Inget brott, eftersom ingen enskild handling är straffbar','Sedan den 1 juli 2026 är upprepade kränkningar av det här slaget straffbara som psykiskt våld.']],s:'prop. 2025/26:138 s. 81–84, BrB 4:7 b'},
+{t:'grans',n:2,q:'Ett par grälar. Vid två tillfällen under ett år säger den ena i affekt något nedsättande till den andra. Är det psykiskt våld?',a:[
+ ['Nej, att någon eller några enstaka gånger i affekt uttala sig nedsättande omfattas inte','Enligt förarbetena krävs gärningar som tillsammans når en viss allvarlighetsgrad, och som utgångspunkt fler kränkningar än vid fridskränkningsbrotten.'],
+ ['Ja, två tillfällen är upprepat','Enligt förarbetena kan ett fåtal kränkningar med långa uppehåll sällan anses upprepade.'],
+ ['Ja, om de är gifta','Något sådant krav eller undantag finns inte.'],
+ ['Nej, eftersom psykiskt våld kräver fysiskt våld','Brottet gäller just kränkningar som inte är fysiskt våld.']],s:'prop. 2025/26:138 s. 83'},
+{t:'vem',n:2,q:'Måste gärningsmannen och den utsatte vara närstående för att det ska vara psykiskt våld?',a:[
+ ['Nej, bestämmelsen gäller den som utsätter ”en annan person” för kränkningarna','Lagtexten i 4 kap. 7 b § ställer inget krav på närstående.'],
+ ['Ja, de måste vara eller ha varit gifta eller sambor','Något sådant krav finns inte i lagtexten.'],
+ ['Ja, de måste vara släkt','Något sådant krav finns inte i lagtexten.'],
+ ['Ja, de måste bo tillsammans','Något sådant krav finns inte i lagtexten.']],s:'BrB 4:7 b'},
+{t:'grans',n:3,q:'En förälder bestämmer vilka tider en 13-åring ska vara hemma och kontrollerar vilka appar barnet använder. Är det otillbörligt tvång eller otillbörlig övervakning?',a:[
+ ['Nej, föräldrar måste inom sitt tillsynsansvar kunna styra och uppfostra barnet utan att det är otillbörligt','Enligt förarbetena omfattas bara verkligt klandervärda beteenden som klart ligger utanför det godtagbara.'],
+ ['Ja, all övervakning av en annan person är otillbörlig','Förarbetena undantar bland annat det som ryms i föräldrars tillsynsansvar.'],
+ ['Ja, om barnet protesterar','Barnets protester gör inte normal tillsyn otillbörlig.'],
+ ['Nej, eftersom barn inte kan utsättas för psykiskt våld','Barn kan utsättas för brottet. Skälet är i stället att normal tillsyn inte är otillbörlig.']],s:'prop. 2025/26:138 s. 83'},
+{t:'grans',n:3,q:'Vad krävs enligt andra stycket för att otillbörlig övervakning ensam ska vara psykiskt våld?',a:[
+ ['Att övervakningen är varaktig och att gärningen har varit ägnad att allvarligt skada personens självkänsla','Det framgår av 4 kap. 7 b § andra stycket.'],
+ ['Att övervakningen sker med kamera','Tekniken avgör inte.'],
+ ['Att övervakningen har pågått i minst ett år','Lagtexten anger ingen viss tid, men övervakningen ska vara varaktig.'],
+ ['Att den övervakade aldrig får veta om det','Tvärtom krävs enligt förarbetena att den utsatte blir medveten om övervakningen, om än i efterhand.']],s:'BrB 4:7 b'},
+{t:'straff',n:1,q:'Vilken straffskala har psykiskt våld?',a:[
+ ['Fängelse i högst fyra år','Det framgår av 4 kap. 7 b §.'],
+ ['Böter eller fängelse i högst ett år','Det är straffskalan för ofredande.'],
+ ['Fängelse i lägst ett och högst sex år','Det är straffskalan för grov fridskränkning.'],
+ ['Böter eller fängelse i högst två år','Böter ingår inte i straffskalan.']],s:'BrB 4:7 b'}]);
+farre['psykiskt-vald']='Brottet infördes den 1 juli 2026 och saknar praxis. Ett exempel som bygger på förarbetenas egna exempel. Gränserna övas med gränsfrågor.';
+
+ny('ofredande',[
+{t:'typ',k:'p',n:2,q:'En man och en kvinna har två söner tillsammans och tvistar om vårdnaden. Han skickar ett mejl till henne med rubriken ”well du fick som du ville”. Mejlet innehåller bara en bild av honom med en snara om halsen som är fäst i en takbjälke. Hur bedömde HD gärningen?',a:[
+ [K4.ofr,'HD fann att mejlet i sitt sammanhang var ett sådant hänsynslöst agerande som kan vara ofredande och dömde honom för det.'],
+ [K4.oho,'Han uttalade inte att han skulle begå något brott mot henne. Det gällde hans eget liv.'],
+ [K4.usj,'Han uppmanade inte henne att ta sitt liv.'],
+ ['Inget brott, ett enstaka mejl kan inte vara straffbart','HD fann att också ett enstaka mejl av det här slaget kan vara ett hänsynslöst agerande.']],s:'NJA 2022 s. 667'},
+{t:'typ',k:'p',n:2,q:'En man fäster utan sin före detta frus vetskap en gps-sändare på hennes bil för att kunna se var hon befinner sig. Sändaren sitter där i drygt en vecka innan hon hittar den. Hur bedömde hovrätten gärningen?',a:[
+ [K4.ofr,'Hovrätten fastställde tingsrättens dom för ofredande.'],
+ [K4.dai,'Han beredde sig inte tillgång till uppgifter i hennes system. Han satte en egen sändare på hennes bil.'],
+ [K4.kfo,'Ingen bild togs upp.'],
+ ['Inget brott, hon märkte ingenting medan det pågick','Hovrätten dömde för ofredande.']],s:'RH 2026:1'},
+{t:'typ',k:'e',n:1,q:'Under två veckor ringer en man en kvinna som han har träffat en gång omkring fyrtio gånger varje natt. När hon svarar lägger han på. Hon har sagt åt honom att sluta. Vilket brott?',a:[
+ [K4.ofr,'Han utsätter henne för störande kontakter, och gärningen är ägnad att kränka hennes frid på ett kännbart sätt.'],
+ [K4.oho,'Han uttalar ingenting om att begå brott.'],
+ [K4.hfb,'Han tränger inte in i hennes bostad.'],
+ [K4.gfk,'De är inte närstående, och det är ett och samma slags gärning under en kort tid.']],s:'BrB 4:7'},
+{t:'typ',k:'e',n:1,q:'En man går fram till en kvinna som han inte känner på en perrong, tar tag i hennes jacka, rycker av henne mössan och håller sitt ansikte några centimeter från hennes medan han följer efter henne när hon försöker gå undan. Hon får ingen skada och känner ingen smärta. Vilket brott?',a:[
+ [K4.ofr,'Han antastar henne fysiskt, och gärningen är ägnad att kränka hennes frid på ett kännbart sätt.'],
+ ['@misshandel','Hon tillfogas varken kroppsskada, sjukdom eller smärta.'],
+ [K4.otv,'Han tvingar henne inte att göra, tåla eller underlåta något på det sätt som avses där.'],
+ ['@v03-sexuellt-ofredande','Ingenting i agerandet har sexuell innebörd.']],s:'BrB 4:7'},
+{t:'grans',n:2,q:'Vilka tre slags ageranden anges i bestämmelsen om ofredande?',a:[
+ ['Att fysiskt antasta någon, att utsätta någon för störande kontakter och annat hänsynslöst agerande','Det framgår av 4 kap. 7 §. Gärningen ska dessutom vara ägnad att kränka den utsattes frid på ett kännbart sätt.'],
+ ['Slag, sparkar och knuffar','Det som orsakar smärta eller skada är misshandel.'],
+ ['Skällsord, beskyllningar och förödmjukande beteende','Det är handlingarna vid förolämpning.'],
+ ['Hot, tvång och övervakning','De hör till andra bestämmelser, bland annat psykiskt våld.']],s:'BrB 4:7'},
+{t:'atal',n:2,q:'När gäller särskilda åtalsregler för ofredande?',a:[
+ ['När ofredandet inte har förövats på allmän plats','Då får åklagare väcka åtal bara om målsäganden anger brottet eller om åtal är påkallat från allmän synpunkt.'],
+ ['Alltid','Ofredande på allmän plats hör under allmänt åtal utan inskränkning.'],
+ ['Aldrig','4 kap. 11 § begränsar åtalsrätten för ofredande som inte har förövats på allmän plats.'],
+ ['När ofredandet har förövats på allmän plats','Det är tvärtom.']],s:'BrB 4:11'},
+{t:'straff',n:1,q:'Vilken straffskala har ofredande?',a:[
+ ['Böter eller fängelse i högst ett år','Det framgår av 4 kap. 7 §.'],
+ ['Penningböter','Straffskalan är böter eller fängelse i högst ett år.'],
+ ['Böter eller fängelse i högst sex månader','Straffmaximum är ett år.'],
+ ['Böter eller fängelse i högst två år','Straffmaximum är ett år.']],s:'BrB 4:7'}]);
+farre['ofredande']='Fyra typexempel: två lästa avgöranden och två egna. Äldre avgöranden om att spotta på polismän används inte, eftersom 17 kap. ändrades 2025.';
+
+ny('v03-brytande-av-post-eller-telehemlighet',[
+{t:'typ',k:'e',n:1,q:'En brevbärare är nyfiken på ett brev som han ska dela ut. Han ångar upp kuvertet i bilen, läser brevet, klistrar igen det och delar ut det. Vilket brott?',a:[
+ [K4.bpt,'Han bereder sig olovligen tillgång till ett meddelande som ett postbefordringsföretag förmedlar som postförsändelse.'],
+ [K4.iif,'Intrång i förvar gäller ”utan att fall är för handen som i 8 § sägs”. Här är brevet under postbefordran, och då tillämpas 8 §.'],
+ [K4.dai,'Det gäller ett fysiskt brev, inte uppgifter för automatiserad behandling.'],
+ ['@v03-brott-mot-tystnadsplikt','Han röjer ingenting. Brottet ligger i att han olovligen läser brevet.']],s:'BrB 4:8'},
+{t:'typ',k:'e',n:2,q:'En tekniker hos en teleoperatör går utan något arbetsskäl in i operatörens system och läser en bekants sms medan de förmedlas genom nätet. Vilket brott?',a:[
+ [K4.bpt,'Han bereder sig olovligen tillgång till meddelanden som förmedlas i ett elektroniskt kommunikationsnät.'],
+ [K4.oav,'Olovlig avlyssning gäller ”i annat fall än som sägs i 8 §” och avser tal, samtal och förhandlingar.'],
+ [K4.iif,'Meddelandena är under förmedling i ett elektroniskt kommunikationsnät, och då tillämpas 8 §.'],
+ [K4.kfo,'Ingen bild tas upp.']],s:'BrB 4:8'},
+{t:'grans',n:2,q:'Ett brev har delats ut och ligger i mottagarens brevlåda. En granne tar brevet, öppnar det och läser. Vilket brott är det?',a:[
+ ['Intrång i förvar, eftersom brevet inte längre förmedlas av postföretaget','Brytande av posthemlighet gäller meddelanden under befordran. Därefter gäller 4 kap. 9 § om den som olovligen bryter brev.'],
+ ['Brytande av post- eller telehemlighet','Brevet är redan utdelat och förmedlas inte längre.'],
+ ['Dataintrång','Det gäller ett fysiskt brev.'],
+ ['Inget brott','Att olovligen bryta någon annans brev är intrång i förvar.']],s:'BrB 4:8 och 4:9'},
+{t:'straff',n:1,q:'Vilken straffskala har brytande av post- eller telehemlighet?',a:[
+ ['Böter eller fängelse i högst två år','Det framgår av 4 kap. 8 §.'],
+ ['Böter eller fängelse i högst sex månader','Straffmaximum är två år.'],
+ ['Penningböter','Straffskalan är böter eller fängelse i högst två år.'],
+ ['Fängelse i högst fyra år','Böter ingår i straffskalan, och maximum är två år.']],s:'BrB 4:8'}]);
+farre['v03-brytande-av-post-eller-telehemlighet']='Ingen läst praxis om rubriceringen. Två egna exempel som följer lagtextens två led.';
+
+ny('v03-intrang-i-forvar',[
+{t:'typ',k:'p',n:2,q:'En föreståndare på ett ungdomshem öppnar en försändelse från en svensk domstol till en av de intagna innan den intagne själv har fått den. Hur bedömdes gärningen?',a:[
+ [K4.iif,'Tingsrätten dömde för intrång i förvar, och hovrätten fastställde domen.'],
+ [K4.bpt,'Försändelsen hade redan kommit fram till hemmet och förmedlades inte längre av postföretaget.'],
+ ['@v03-tjanstefel','Domstolarna dömde för intrång i förvar.'],
+ ['Inget brott, föreståndare får öppna de intagnas post','Domstolarna fann att hon olovligen hade öppnat försändelsen.']],s:'RH 2016:14'},
+{t:'typ',k:'e',n:1,q:'En man misstänker att hans sambo döljer något. När hon är på jobbet bryter han upp hennes låsta skrivbordslåda med en skruvmejsel och läser hennes dagbok. Vilket brott?',a:[
+ [K4.iif,'Han bereder sig olovligen tillgång till något som förvaras under lås.'],
+ [K4.hfb,'Han bor själv i bostaden. Brottet gäller den låsta lådan.'],
+ [K4.dai,'Dagboken är inte uppgifter för automatiserad behandling.'],
+ ['Inget brott, sambor har inga hemligheter för varandra','Också en sambo kan begå intrång i förvar genom att bryta upp den andras låsta förvar.']],s:'BrB 4:9'},
+{t:'typ',k:'e',n:1,q:'En kvinna tar ett igenklistrat brev som är adresserat till hennes granne ur grannens brevlåda, sprättar upp det, läser det och lägger tillbaka det. Vilket brott?',a:[
+ [K4.iif,'Hon bryter olovligen ett brev. Brevet är redan utdelat, så 8 § om posthemlighet gäller inte.'],
+ [K4.bpt,'Brevet förmedlas inte längre av postföretaget.'],
+ ['@stold','Hon lägger tillbaka brevet och har inget uppsåt att tillägna sig det.'],
+ [K4.ofr,'Den särskilda bestämmelsen om att olovligen bryta brev är intrång i förvar.']],s:'BrB 4:9'},
+{t:'atal',n:2,q:'När får åklagare väcka åtal för intrång i förvar?',a:[
+ ['Om målsäganden anger brottet till åtal eller om åtal är påkallat från allmän synpunkt','Det framgår av 4 kap. 11 §.'],
+ ['Alltid, utan särskilda förutsättningar','4 kap. 11 § begränsar åtalsrätten.'],
+ ['Aldrig','Åklagare får väcka åtal under de förutsättningar som anges i 4 kap. 11 §.'],
+ ['Bara om något har tagits','Något sådant villkor finns inte.']],s:'BrB 4:11'},
+{t:'straff',n:1,q:'Vilken straffskala har intrång i förvar?',a:[
+ ['Böter eller fängelse i högst två år','Det framgår av 4 kap. 9 §.'],
+ ['Böter','Också fängelse i högst två år ingår.'],
+ ['Böter eller fängelse i högst sex månader','Straffmaximum är två år.'],
+ ['Fängelse i högst ett år','Böter ingår i straffskalan, och maximum är två år.']],s:'BrB 4:9'}]);
+farre['v03-intrang-i-forvar']='Tre typexempel: ett läst hovrättsavgörande och två egna som följer lagtextens led.';
+
+ny('v03-olovlig-avlyssning',[
+{t:'typ',k:'e',n:1,q:'En man gömmer en inspelande mobiltelefon under sängen i sin före detta frus sovrum. Under en vecka spelar den in hennes samtal med sin nya partner. Mannen är själv aldrig i rummet. Vilket brott?',a:[
+ [K4.oav,'Han tar olovligen och i hemlighet upp samtal mellan andra med ett tekniskt hjälpmedel för återgivning av ljud.'],
+ [K4.kfo,'Det brottet gäller bild. Här tas ljud upp.'],
+ [K4.bpt,'Samtalen förs i rummet och förmedlas inte i ett elektroniskt kommunikationsnät.'],
+ [K4.ofr,'Den särskilda bestämmelsen om hemlig upptagning av andras samtal är olovlig avlyssning.']],s:'BrB 4:9 a'},
+{t:'grans',n:2,q:'En kvinna spelar i hemlighet in ett samtal som hon själv deltar i. Är det olovlig avlyssning?',a:[
+ ['Nej, bestämmelsen gäller samtal mellan andra som man själv inte deltar i','Det framgår av 4 kap. 9 a §.'],
+ ['Ja, alla dolda inspelningar är straffbara','Den som själv deltar i samtalet omfattas inte.'],
+ ['Ja, om motparten inte har gått med på det','Samtycke krävs inte när man själv deltar.'],
+ ['Nej, eftersom bara myndigheter kan begå brottet','Bestämmelsen gäller alla.']],s:'BrB 4:9 a'},
+{t:'atal',n:3,q:'När gäller särskilda åtalsregler för olovlig avlyssning?',a:[
+ ['När avlyssningen inte har förövats på allmän plats','Då får åklagare väcka åtal bara om målsäganden anger brottet eller om åtal är påkallat från allmän synpunkt.'],
+ ['Alltid','Olovlig avlyssning på allmän plats hör under allmänt åtal utan inskränkning.'],
+ ['Aldrig','4 kap. 11 § begränsar åtalsrätten för avlyssning som inte har förövats på allmän plats.'],
+ ['När avlyssningen har förövats på allmän plats','Det är tvärtom.']],s:'BrB 4:11'},
+{t:'straff',n:1,q:'Vilken straffskala har olovlig avlyssning?',a:[
+ ['Böter eller fängelse i högst två år','Det framgår av 4 kap. 9 a §.'],
+ ['Böter eller fängelse i högst sex månader','Straffmaximum är två år.'],
+ ['Penningböter','Straffskalan är böter eller fängelse i högst två år.'],
+ ['Fängelse i högst fyra år','Böter ingår i straffskalan, och maximum är två år.']],s:'BrB 4:9 a'}]);
+farre['v03-olovlig-avlyssning']='Ingen läst praxis om rubriceringen. Ett eget exempel som följer lagtextens rekvisit.';
+
+ny('v15-brb4-9b',[
+{t:'typ',k:'e',n:2,q:'En man skruvar fast en dold kamera i taket i ett omklädningsrum för att i hemlighet filma dem som byter om. En städare hittar kameran innan den har spelat in något. Vilket brott?',a:[
+ [K4.f9b,'Han har anbringat ett tekniskt hjälpmedel med uppsåt att utföra brott enligt 6 a §, och något fullbordat brott har inte begåtts. Då döms för förberedelse enligt 4 kap. 9 b §.'],
+ [K4.kfo,'Ingen bild har tagits upp, så brottet är inte fullbordat.'],
+ ['Inget brott, kameran spelade aldrig in något','Redan att anbringa hjälpmedlet med det uppsåtet är straffbart enligt 4 kap. 9 b §.'],
+ [K4.oav,'Kameran var avsedd att ta upp bild, och inget har tagits upp.']],s:'BrB 4:9 b'},
+{t:'typ',k:'e',n:2,q:'En man tejpar fast en påslagen ljudinspelare under bordet i ett sammanträdesrum där ett annat företags styrelse ska ha ett slutet möte nästa dag. Inspelaren upptäcks och tas bort före mötet. Vilket brott?',a:[
+ [K4.f9b,'Han har anbringat ett tekniskt hjälpmedel med uppsåt att utföra olovlig avlyssning enligt 9 a §, och något fullbordat brott har inte begåtts.'],
+ [K4.oav,'Ingenting har avlyssnats eller tagits upp, så brottet är inte fullbordat.'],
+ [K4.oin,'Frågan gäller inspelaren, inte hur han kom in i rummet.'],
+ ['Inget brott förrän mötet har börjat','Redan att anbringa hjälpmedlet med det uppsåtet är straffbart.']],s:'BrB 4:9 b'},
+{t:'grans',n:2,q:'Vad gäller enligt 4 kap. 9 b § om gärningsmannen också har hunnit fullborda brottet?',a:[
+ ['Då döms för det fullbordade brottet och inte för förberedelse','Bestämmelsen gäller bara ”om han eller hon inte gjort sig skyldig till fullbordat brott”.'],
+ ['Då döms för både förberedelse och fullbordat brott','Förberedelseansvaret är subsidiärt.'],
+ ['Då döms bara för förberedelse','Det fullbordade brottet har företräde.'],
+ ['Då är gärningen straffri','Det fullbordade brottet är straffbart.']],s:'BrB 4:9 b'},
+{t:'straff',n:1,q:'Vilken straffskala gäller för förberedelse enligt 4 kap. 9 b §?',a:[
+ ['Böter eller fängelse i högst två år','Det framgår av 4 kap. 9 b §.'],
+ ['Böter','Också fängelse i högst två år ingår.'],
+ ['Böter eller fängelse i högst sex månader','Straffmaximum är två år.'],
+ ['Fängelse i högst ett år','Böter ingår i straffskalan, och maximum är två år.']],s:'BrB 4:9 b'}]);
+farre['v15-brb4-9b']='Ingen läst praxis. Två egna exempel som följer lagtextens rekvisit.';
+
+ny('v03-dataintrang',[
+{t:'typ',k:'p',n:1,q:'En polis gör sökningar på sig själv i polisens it-system. Sökningarna behövs inte för någon arbetsuppgift. Hur bedömde HD gärningen?',a:[
+ [K4.dai,'HD dömde för dataintrång. En sökning är tillåten bara om den är nödvändig för en arbetsuppgift. Annars sker den olovligen.'],
+ ['Inget brott, han sökte bara på sig själv','HD fann att också sökningar på den egna personen sker olovligen när de inte behövs i tjänsten.'],
+ ['@v03-tjanstefel','HD dömde för dataintrång.'],
+ ['@v03-brott-mot-tystnadsplikt','Han röjde ingenting. Brottet ligger i att han olovligen beredde sig tillgång till uppgifterna.']],s:'NJA 2014 s. 221'},
+{t:'typ',k:'p',n:2,q:'En polis har behörighet att söka i polisens register. Han gör minst sju sökningar på en privatperson trots att det inte behövs för hans arbetsuppgifter. Han säger att sökningarna inte gav honom några uppgifter. Hur bedömde hovrätten gärningen?',a:[
+ [K4.dai,'Hovrätten dömde för dataintrång. Sökningarna skedde olovligen, och påståendet att de inte gav någon information godtogs inte utan stöd av andra omständigheter.'],
+ ['Inget brott, han hade behörighet till registren','Behörigheten gäller bara sökningar som behövs i tjänsten.'],
+ ['Försök till dataintrång','Hovrätten dömde för fullbordat brott.'],
+ ['@v03-tjanstefel','Hovrätten dömde för dataintrång.']],s:'RH 2000:90'},
+{t:'typ',k:'e',n:1,q:'En man gissar lösenordet till sin före detta flickväns e-postkonto, loggar in och läser igenom hennes mejl från det senaste året. Vilket brott?',a:[
+ [K4.dai,'Han bereder sig olovligen tillgång till uppgifter som är avsedda för automatiserad behandling.'],
+ [K4.bpt,'Mejlen är redan mottagna och lagrade på kontot. De förmedlas inte längre i nätet.'],
+ [K4.iif,'Intrång i förvar gäller brev och sådant som förvaras förseglat eller under lås. För uppgifter i datorsystem tillämpas bestämmelsen om dataintrång.'],
+ [K4.oid,'Han utger sig inte för att vara henne på ett sätt som orsakar henne skada. Han läser hennes mejl.']],s:'BrB 4:9 c'},
+{t:'typ',k:'e',n:2,q:'En sjuksköterska öppnar av nyfikenhet sin grannes patientjournal i sjukhusets journalsystem. Hon deltar inte i vården av grannen och har inget arbetsskäl. Vilket brott?',a:[
+ [K4.dai,'Hon bereder sig olovligen tillgång till uppgifter som är avsedda för automatiserad behandling. Behörighet till systemet ger inte rätt att läsa journaler utan arbetsskäl.'],
+ ['@v03-brott-mot-tystnadsplikt','Hon har inte röjt något för någon annan. Brottet ligger i att hon olovligen läser journalen.'],
+ ['Inget brott, hon har behörighet till journalsystemet','Behörigheten gäller bara det som behövs i arbetet, jämför NJA 2014 s. 221.'],
+ [K4.oii,'Hon sprider ingenting.']],s:'BrB 4:9 c'},
+{t:'grans',n:3,q:'En anställd installerar olovligen ett chattprogram på sin arbetsdator. Åklagaren påstår att han därigenom har ”fört in en uppgift i register”. Hur bedömde hovrätten åtalet för dataintrång?',a:[
+ ['Han frikändes från dataintrång','Hovrätten fann att installationen inte var att föra in en uppgift i register i lagens mening.'],
+ ['Han dömdes för dataintrång','Hovrätten frikände honom i den delen.'],
+ ['Han dömdes för grovt dataintrång','Hovrätten frikände honom från dataintrång.'],
+ ['Han dömdes för försök till dataintrång','Hovrätten frikände honom från dataintrång.']],s:'RH 2015:15'},
+{t:'stadie',n:3,q:'När är försök och förberedelse till dataintrång straffbart?',a:[
+ ['När brottet, om det hade fullbordats, inte skulle ha varit att anse som ringa','Det framgår av 4 kap. 10 §. För grovt dataintrång gäller detsamma utan den begränsningen.'],
+ ['Alltid','Försök och förberedelse till brott som skulle ha varit ringa är inte straffbart.'],
+ ['Aldrig','Det är straffbart när brottet inte skulle ha varit ringa.'],
+ ['Bara vid grovt brott','Också vid normalgraden, om brottet inte skulle ha varit ringa.']],s:'BrB 4:10'},
+{t:'straff',n:1,q:'Vilken straffskala har dataintrång som inte är grovt?',a:[
+ ['Böter eller fängelse i högst två år','Det framgår av 4 kap. 9 c § första stycket.'],
+ ['Böter eller fängelse i högst sex månader','Straffmaximum är två år.'],
+ ['Fängelse i lägst ett och högst åtta år','Det är straffskalan för grovt dataintrång.'],
+ ['Böter','Också fängelse i högst två år ingår.']],s:'BrB 4:9 c'}]);
+farre['v03-dataintrang']='Fyra typexempel: två lästa avgöranden och två egna. Fler lästa avgöranden med fällande dom om rubriceringen finns inte.';
+
+ny('v03-grovt-dataintrang',[
+{t:'typ',k:'e',n:2,q:'En man tar sig in i ett regionsjukhus datasystem och krypterar samtliga patientjournaler och system för läkemedel. Under en vecka måste operationer ställas in och patienter flyttas till andra sjukhus. Han kräver betalning för att låsa upp uppgifterna. Hur ska det rubriceras att han tar sig in i systemet och krypterar uppgifterna?',a:[
+ [K4.gdai,'Gärningen har orsakat allvarlig skada, avsett ett stort antal uppgifter och varit av särskilt farlig art. Det är de omständigheter som särskilt ska beaktas enligt 4 kap. 9 c § andra stycket.'],
+ [K4.dai,'Allvarlig skada, ett stort antal uppgifter och särskild farlighet ska särskilt beaktas, och här finns alla.'],
+ ['@v03-sabotage','Frågan gäller intrånget i systemet, som är grovt dataintrång.'],
+ ['Enbart utpressning','Kravet på betalning kan vara ett eget brott, men intrånget och krypteringen är grovt dataintrång.']],s:'BrB 4:9 c'},
+{t:'grans',n:2,q:'Vad ska särskilt beaktas vid bedömningen av om ett dataintrång är grovt?',a:[
+ ['Om gärningen har orsakat allvarlig skada eller avsett ett stort antal uppgifter eller annars varit av särskilt farlig art','Det framgår av 4 kap. 9 c § andra stycket.'],
+ ['Om gärningsmannen är anställd hos en myndighet','Det nämns inte i bestämmelsen.'],
+ ['Om intrånget har skett nattetid','Tidpunkten nämns inte.'],
+ ['Om gärningsmannen har använt sitt eget lösenord','Det nämns inte i bestämmelsen.']],s:'BrB 4:9 c'},
+{t:'straff',n:1,q:'Vilken straffskala har grovt dataintrång?',a:[
+ ['Fängelse i lägst ett och högst åtta år','Det framgår av 4 kap. 9 c § andra stycket i dess nuvarande lydelse.'],
+ ['Fängelse i lägst sex månader och högst sex år','Det var den tidigare straffskalan. Den har skärpts.'],
+ ['Böter eller fängelse i högst två år','Det är straffskalan för normalgraden.'],
+ ['Fängelse i lägst två och högst tio år','Straffskalan är ett till åtta år.']],s:'BrB 4:9 c'}]);
+farre['v03-grovt-dataintrang']='Ingen läst praxis om den grova graden, och straffskalan ändrades 2026. Ett eget exempel där samtliga uppräknade omständigheter finns.';
+
+
+window.BK_OVNING_DATA26={checked:'2026-12-30',skipAuto:['knivbrott','grovt-knivbrott','v04-arbetsmiljobrott'],sets,farre,lawHash:{"stold":"12re47o","ringa-stold":"ezxvqs","grov-stold":"1o4zpwa","inbrottsstold":"1lslh8a","ran":"gkb4qv","grovt-ran":"ie2h2q","v03-tillgrepp-av-fortskaffningsmedel":"ki26pu","v04-ringa-tillgrepp-av-fortskaffningsmedel":"18xnk76","v03-grovt-tillgrepp-av-fortskaffningsmedel":"1wsiglq","v03-egenmaktigt-forfarande":"aewgz0","v03-grovt-egenmaktigt-forfarande":"1kdyb8i","v03-sjalvtakt":"znn1wy","v03-olovlig-energiavledning":"3uerkq","v03-grov-olovlig-energiavledning":"1pjowi8","knivbrott":"eztiga","grovt-knivbrott":"1o4fe5a","v03-mord":"12xkom","v03-drap":"103qnjx","v03-barnadrap":"p31vty","misshandel":"4jx6cq","ringa-misshandel":"nvuoyy","grov-misshandel":"doituk","synnerligen-grov-misshandel":"1tvagkh","v03-vallande-till-annans-dod":"rl7qpf","v03-grovt-vallande-till-annans-dod":"1forh93","v03-vallande-till-kroppsskada-eller-sjukdom":"1x5cm81","v03-grovt-vallande-till-kroppsskada-eller-sjukdom":"1ao36qr","v03-framkallande-av-fara-for-annan":"lzsjb3","v04-arbetsmiljobrott":"9jbmjt","skadegorelse":"otaob1","ringa-skadegorelse":"1042wlx","grov-skadegorelse":"1aq2hxn","v03-averkan":"dnqt41","v03-tagande-av-olovlig-vag":"1yiyvzs","vald-hot-tjansteman":"11slseb","grovt-vald-hot-tjansteman":"1qrsshp","v05-angrepp-mot-tjansteman":"1k2owdx","v05-grovt-angrepp-mot-tjansteman":"wga18","forolampning-tjansteman":"16v0myr","valdsamt-motstand":"1t9h2n7","v03-overgrepp-i-rattssak":"11uixd8","v03-grovt-overgrepp-i-rattssak":"1kgpjon","v03-skyddande-av-brottsling":"mqatc9","v04-grovt-skyddande-av-brottsling":"m1y6u","v04-rymning":"1gixzca","v04-grov-rymning":"11wtik6","v03-framjande-av-flykt":"1y5jom8","v04-grovt-framjande-av-rymning-eller-flykt":"wf3efq","v15-cover-overtradelse-av-myndighets-bud":"15d3mhy","v15-cover-hindrande-av-forrattning":"1at1365","v03-foregivande-av-allman-stallning":"1rybgtp","v21-foregivande-av-allman-stallning-grovt":"1l3glxp","v05-otillborligt-verkande-vid-rostning":"1mnyjbz","v05-grovt-otillborligt-verkande-vid-rostning":"16kz9c1","v06-tagande-av-otillborlig-forman-vid-rostning":"1mnyjbz","v06-brott-mot-rosthemlighet":"t11fbl","v03-manniskorov":"1khe4qa","v21-manniskorov-mindre-grovt":"1bb5eyc","v03-manniskohandel":"2azynu","v21-manniskohandel-mindre-grovt":"ugt2xi","v03-manniskoexploatering":"1t7kj4y","v04-grov-manniskoexploatering":"1o52iq8","v03-olaga-frihetsberovande":"qto98o","v15-olaga-frihetsberovande-mindre-grovt":"gevhww","v05-barnfridsbrott":"1se291g","v05-grovt-barnfridsbrott":"nxui4o","v05-ringa-barnfridsbrott":"hgh5ok","v03-grov-fridskrankning":"1lv504b","v03-grov-kvinnofridskrankning":"1lv504b","v03-olaga-forfoljelse":"9wnwu9","v15-family-aktenskapstvang":"11ma1f4","v15-family-barnaktenskapsbrott":"11ma1f4","v15-family-aktenskapsresebrott":"9d37v1","v15-family-aktenskapsresebrott-mot-barn":"9d37v1","v15-hedersfortryck":"1ip86ms","v03-olaga-tvang":"1juubgc","v03-grovt-olaga-tvang":"1cgf46h","v15-oskuldskontroll":"1919bqz","v15-intygande-av-sexuell-oskuld":"gh3rph","v03-olaga-hot":"11b8pnw","v03-grovt-olaga-hot":"skndef","v03-krankande-fotografering":"ip1cts","v03-olovlig-identitetsanvandning":"17n32yy","v03-olaga-integritetsintrang":"1wcj09b","v03-grovt-olaga-integritetsintrang":"5w2mhn","hemfridsbrott":"1igo4ky","grovt-hemfridsbrott":"bmzqyv","olaga-intrang":"1igo4ky","grovt-olaga-intrang":"bmzqyv","v15-uppmaning-till-sjalvmord":"1kbd8pp","v15-oaktsam-uppmaning-till-sjalvmord":"a2vtbx","psykiskt-vald":"4bxcxy","ofredande":"yfnzb1","v03-brytande-av-post-eller-telehemlighet":"oi7pjv","v03-intrang-i-forvar":"9n1fw","v03-olovlig-avlyssning":"15mh0fx","v15-brb4-9b":"1rh5e0w","v03-dataintrang":"1pir9ke","v03-grovt-dataintrang":"w8kcv1"}};
 })();
