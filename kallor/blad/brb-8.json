@@ -2,7 +2,7 @@
  "kapitel": "BrB 8 kap.",
  "register": "kallor/register-brb.json",
  "gallrat": "2026-12-30",
- "forklaring": "Alla avgöranden som lagen.nu knyter till 8 kap. Gallringen är gjord på referatrubriken. status: lasa = rör rubricering, rekvisit eller fullbordan och ska läsas i domskälen; ej = rör påföljd, utvisning, process eller annat lagrum och används inte.",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till 8 kap. Gallringen är gjord på referatrubriken. status: last = domstolens egna skäl lästa; delvis = början och slutet av skälen lästa men inte mellanleden, eller bara underrättens text: får inte ensamt bära en fråga; ej = rör påföljd, utvisning, process eller annat lagrum och används inte. handling = vad gärningsmannen konkret gjorde, till frågetexterna.",
  "fall": {
   "hfd/2016:8": {
    "namn": "HFD 2016 ref. 8",
@@ -19,7 +19,10 @@
     "8:8"
    ],
    "rubrik": "Åklagare, som i stämningsansökningen angavs företräda målsäganden, förde vid TR talan om ansvar å tilltalad för egenmäktigt förfarande, alternativt brott mot naturvårdslagen, bestående i att den tilltalade uppsatt ett stängsel och därigenom avstängt såväl grannen som allmänheten från tillträde till visst strandområde. Stämningsansökningen upptog också ett särskilt yrkande om förpliktande av den ti",
-   "status": "lasa"
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Resningsärende om vite. Gärningen (taggtrådsstängsel ner till havet som stänger av grannen och allmänheten från strandområde) dömdes av tingsrätten som egenmäktigt förfarande. HD prövade inte rubriceringen: används inte som källa.",
+   "handling": ""
   },
   "nja/1981s273": {
    "namn": "Rånet i lägenheten (NJA 1981 s. 273)",
@@ -105,7 +108,10 @@
     "8:8"
    ],
    "rubrik": "I syfte att skapa politisk opinion mot tilltänkt förvaring i urberget av radioaktivt avfall från kärnkraftsindustrin hindrade en grupp personer tillhörande en s k aktionsgrupp, \"Rädda Voxnadalen\", genom att sätta sig på en transportväg ett arbetsfordon från att komma fram till platsen för provborrningar, som ägde rum på enskild person tillhörig fastighet med fastighetsägarens medgivande och i övri",
-   "status": "lasa"
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Demonstranter som sätter sig i dubbla led över en transportväg och hindrar ett arbetsfordon rubbar besittningen: egenmäktigt förfarande (medgivet). Nöd godtogs inte. Mellanleden inte lästa.",
+   "handling": "Ett tjugotal personer satte sig i dubbla led över transportvägen till en provborrningsplats och vägrade flytta sig när arbetsfordonet skulle fram, även efter polisens tillsägelse."
   },
   "nja/1982s645": {
    "namn": "NJA 1982 s. 645",
@@ -150,7 +156,10 @@
     "8:8"
    ],
    "rubrik": "Strejkande arbetstagare, som befann sig på sin arbetsplats (en inhägnad hamnterminal), utnyttjade sin vistelse där för att störa arbetsgivarföretagets verksamhet genom åtgärder som innefattade egenmäktigt förfarande. De anmanades därefter av en arbetsgivarrepresentant att avlägsna sig, men de kvarstannade likväl på arbetsplatsen. Genom kvarstannandet har de ansetts ha gjort sig skyldiga till olaga",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Rör olaga intrång (4 kap. 6 §): strejkande som stör verksamheten med egenmäktiga åtgärder och stannar kvar trots tillsägelse. Hör till 4 kap.",
+   "handling": ""
   },
   "nja/1984s266": {
    "namn": "NJA 1984 s. 266",
@@ -167,7 +176,10 @@
     "8:9"
    ],
    "rubrik": "Resningsärende. Ägaren av en utarrenderad jordbruksfastighet har, sedan arrendet upphört men medan arrendatorn alltjämt brukade fastigheten, utan arrendatorns medgivande plöjt upp ett område och vidtagit vissa andra åtgärder på fastigheten. Fastighetsägaren har ansetts härigenom ha gjort sig skyldig till självtäkt 8 kap 9 § och 11 § 2 st BrB.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s beslut i resningsärende",
+   "slutsats": "Fastighetsägare som har rätt att få tillbaka en utarrenderad gård men på egen hand plöjer upp mark medan arrendatorn ännu brukar den rubbar arrendatorns besittning: självtäkt (8 kap. 9 §). Läst i piloten bara i rubrik, nu i HD:s skäl.",
+   "handling": "Arrendet hade upphört men arrendatorn brukade fortfarande marken. Ägaren, som hade rätt att få tillbaka gården, körde själv ut och plöjde upp ett område utan att fråga arrendatorn."
   },
   "nja/1984s512": {
    "namn": "NJA 1984 s. 512",
@@ -175,7 +187,10 @@
     "8:10"
    ],
    "rubrik": "En elabonnent, som har gjort ingrepp i två elmätare och därmed åstadkommit att mätarna registrerat en mindre strömförbrukning än den verkliga, har dömts för olovlig kraftavledning.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Abonnent som gör ingrepp i elmätaren så att den visar lägre förbrukning döms för olovlig kraftavledning (i dag olovlig energiavledning, 8 kap. 10 §), även om gärningen också kunde ses som stöld eller bedrägeri.",
+   "handling": "En elabonnent gjorde ingrepp i sina två elmätare så att de registrerade mindre el än han förbrukade, under drygt två år."
   },
   "nja/1984s751": {
    "namn": "Biltillgreppet i Lidköping (NJA 1984 s. 751)",
@@ -185,7 +200,10 @@
     "8:7"
    ],
    "rubrik": "Tillgrepp av fortskaffningsmedel. Gärningsmannen har klättrat över ett nätstängsel kring en industritomt, tillgripit en personbil värd närmare 100 000 kr och fört ut den genom att forcera stängslet, med skador på bilen som följd. Brottet har vid en allsidig bedömning av samtliga omständigheter ansetts inte böra betecknas som grovt.",
-   "status": "lasa"
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Tillgrepp av en bil värd närmare 100 000 kr från inhägnad industritomt, där bilen kördes ut genom stängslet, dömdes enligt 8 kap. 7 § första stycket, alltså inte grovt brott. Mellanleden i skälen inte lästa.",
+   "handling": "Mannen klättrade på natten över stängslet till en bilfirmas område, tog en bil och körde den rakt igenom stängslet. Han körde omkring i två dygn tills polisen stoppade honom i en annan stad."
   },
   "nja/1984s889": {
    "namn": "NJA 1984 s. 889",
@@ -297,7 +315,10 @@
     "8:7"
    ],
    "rubrik": "En styrman på ett utländskt fartyg, som befann sig utanför svenskt sjöterritorium, har under vapenhot tagit fartyget i besittning och fört det till svensk hamn. Under färden har de övriga besättningsmännen hållits inlåsta i olika utrymmen på fartyget. Styrmannen har dömts för olaga frihetsberövande, till grepp av fortskaffningsmedel, grovt brott, och, såvitt gäller befattningen med vapnet (en gasp",
-   "status": "lasa"
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Styrman som under vapenhot tar ett fartyg i besittning, låser in besättningen och för fartyget till svensk hamn dömdes för olaga frihetsberövande och grovt tillgrepp av fortskaffningsmedel. Mellanleden i skälen inte lästa.",
+   "handling": "Styrmannen på ett lastfartyg hotade besättningen med pistol, låste in dem i olika utrymmen och förde fartyget till en hamn i ett annat land."
   },
   "nja/1987s520": {
    "namn": "NJA 1987 s. 520",
@@ -409,7 +430,10 @@
     "8:8"
    ],
    "rubrik": "Fråga om brottsrubricering och påföljd när någon genom inbrott trängt in i annans bostadslägenhet.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Den som krossar en ruta och går in i någon annans lägenhet döms för hemfridsbrott (grovt), inte också för egenmäktigt förfarande och skadegörelse: vid konkurrens döms som regel för ett av brotten. Hör till 4 kap.",
+   "handling": ""
   },
   "nja/1990s324": {
    "namn": "NJA 1990 s. 324",
@@ -417,7 +441,10 @@
     "8:2"
    ],
    "rubrik": "En butikskontrollant har, som påtryckningsmedel mot en snattare som skulle gripas, omhändertagit snattarens handväska. Fråga om åtgärdens laglighet.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Envarsgripande: en butikskontrollant som griper en person på bar gärning för snatteri får som påtryckningsmedel ta hand om den gripnas handväska, när det är försvarligt. Den gripna har då inte rätt till nödvärn. Används i tvångsmedelsdelen (RB 24 kap. 7 § andra stycket).",
+   "handling": "En butikskontrollant visade sin legitimation för en kvinna som hade tagit varor utan att betala. När kvinnan försökte gå tog kontrollanten hennes handväska för att få henne att stanna tills polisen kom. Kvinnan slog då kontrollanten."
   },
   "nja/1990s578": {
    "namn": "NJA 1990 s. 578",
@@ -457,7 +484,10 @@
     "8:7"
    ],
    "rubrik": "Tillgrepp av fortskaffningsmedel har ansetts inte kunna utgöra för brott till häleri. 9 kap 6 §, 8 kap 7 § och 10 kap 7 § 1 st BrB. (Begränsad prövning enligt 54 kap 11 a § RB.)",
-   "status": "lasa"
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Tillgrepp av fortskaffningsmedel kan inte vara förbrott till häleri. HD dömde i enlighet med betänkandet, som inte lästs: används inte.",
+   "handling": ""
   },
   "nja/1991s117": {
    "namn": "NJA 1991 s. 117",
@@ -467,7 +497,10 @@
     "8:9"
    ],
    "rubrik": "Fråga om rättsvillfarelse beträffande äganderätten vid stöld. Tillika fråga om gränsdragningen mellan egenmäktigt förfarande och självtäkt.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Den som tar ner och för bort en skylt hon felaktigt tror sig äga har inte uppsåt till stöld. Gärningen är egenmäktigt förfarande och inte självtäkt, eftersom självtäkt kräver att hon på grund av någon särskild omständighet trodde sig ha rätt att just då ta saken i besittning. Mellanleden om villfarelsen inte lästa.",
+   "handling": "Kvinnan tog ner och förde bort en restaurangs vägskylt, värd minst 10 000 kr, i tron att skylten var hennes."
   },
   "nja/1991s444": {
    "namn": "Gaturånet (NJA 1991 s. 444)",
@@ -570,7 +603,10 @@
     "8:8"
    ],
    "rubrik": "Tillgrepp av pass har ansetts inte utgöra stöld utan egenmäktigt förfarande.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Att ta någon annans pass överför inget förmögenhetsvärde och innebär inte sådan skada som stöld kräver. Gärningen är egenmäktigt förfarande.",
+   "handling": "Mannen tog en bekants pass i dennes lägenhet och använde det några dagar senare i passkontrollen på en flygplats."
   },
   "nja/1993s718": {
    "namn": "NJA 1993 s. 718",
@@ -663,7 +699,10 @@
     "8:7"
    ],
    "rubrik": "Ägare till motorcykel, som överlämnat denna till annan för provkörning, har med hänsyn till omständigheterna inte ansetts ha frånhänt sig besittningen till motorcykeln.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Den som låter en spekulant provköra en motorcykel på en sträcka av 300 meter, som han kan övervaka, under 5 till 10 minuter har inte lämnat ifrån sig besittningen. Spekulanten som kör iväg begår ett tillgreppsbrott. Försäkringsmål, men besittningsbedömningen är densamma.",
+   "handling": "En spekulant fick provköra säljarens motorcykel på en 300 meter lång sträcka där säljaren stod och såg på. I stället för att vända körde han därifrån och kom inte tillbaka."
   },
   "nja/1995s405": {
    "namn": "Getingerånet (NJA 1995 s. 405)",
@@ -820,7 +859,10 @@
     "8:8"
    ],
    "rubrik": "Fråga om ansvarsbefrielse på grund av nöd, när enskilda personer sökt hindra skogsavverkning på ett område för vilket länsstyrelsen två dagar senare utfärdat ett avverkningsförbud.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Den som kedjar fast sig vid en skogsmaskin hindrar ägaren att använda den och rubbar besittningen: egenmäktigt förfarande. Nöd förelåg inte.",
+   "handling": "Två personer kedjade fast sig vid en skogsmaskin i ett avverkningsområde så att skogsbolaget inte kunde använda den."
   },
   "nja/2000s421": {
    "namn": "Skånerånen (NJA 2000 s. 421)",
@@ -1031,7 +1073,10 @@
     "8:4"
    ],
    "rubrik": "Fråga om visst handlande utgjort medhjälp till grov stöld och, när detta ansetts vara förhållandet, om det varit fråga om ett ringa fall som inte bör föranleda ansvar.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Den som tar emot det uppbrutna fönstret och sedan står vakt vid vägen under ett bostadsinbrott döms för medhjälp till grov stöld. Det var inte ett ringa fall. Rubriceringen av huvudbrottet är historik (i dag 8 kap. 4 a §).",
+   "handling": ""
   },
   "nja/2007s266": {
    "namn": "NJA 2007 s. 266",
@@ -1049,7 +1094,10 @@
     "8:8"
    ],
    "rubrik": "Tillgrepp av registreringsskylt till bil har ansetts inte utgöra stöld.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s beslut",
+   "slutsats": "Registreringsskyltar till en bil är offentliga kontrollmärken utan fristående marknadsvärde. Att ta dem är inte stöld utan egenmäktigt förfarande. Läst i piloten.",
+   "handling": "Kvinnan skruvade loss registreringsskyltarna från en parkerad bil och tog dem med sig."
   },
   "nja/2007s400": {
    "namn": "NJA 2007 s. 400",
@@ -1128,7 +1176,10 @@
     "8:12"
    ],
    "rubrik": "Frågor om påföljd och utvisning vid fickstöld.",
-   "status": "lasa"
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Plånbok som tas ur en 83-årig kvinnas handväska, som hon bär, i en galleria är grov stöld (sak som någon bar på sig). HD prövade påföljd och utvisning. Mellanleden inte lästa i dag.",
+   "handling": "Två personer ställde sig tätt intill en äldre kvinna i en galleria. Den ena skymde medan den andra öppnade kvinnans handväska, som hon bar på axeln, och tog plånboken."
   },
   "nja/2009s586": {
    "namn": "NJA 2009 s. 586",
@@ -1262,7 +1313,10 @@
     "8:12"
    ],
    "rubrik": "Ett gärningspåstående om att den tilltalade har gjort sig skyldig till fullbordad stöld har ansetts innefatta ett påstående om även försök till stöld. Eftersom den tilltalade i förväg hade fått reda på att bestämmelserna om försök till stöld skulle kunna vara tillämpliga och beretts möjlighet att anpassa sitt försvar efter detta har det inte funnits något hinder för domstolen att döma för försök t",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Processfråga: ett åtal för fullbordad stöld innefattar också försök till stöld. Den tilltalade dömdes för försök till stöld av varor för 1 156 kr. Rör inte gränsen mellan försök och fullbordan närmare.",
+   "handling": ""
   },
   "nja/2015s668": {
    "namn": "Sparken på benet (NJA 2015 s. 668)",
@@ -1422,7 +1476,10 @@
     "8:7"
    ],
    "rubrik": "Ett tillgrepp av en moped har vid en samlad bedömning ansetts utgöra ett ringa fall av tillgrepp av fortskaffningsmedel",
-   "status": "lasa"
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Tillgrepp av en moped av en ung person tillsammans med en kamrat bedömdes vid en samlad bedömning som ringa tillgrepp av fortskaffningsmedel. Vilka omständigheter som avgjorde inte lästa.",
+   "handling": "Två ungdomar tog en moped som stod uppställd och körde omkring på den."
   },
   "nja/2021s215": {
    "namn": "Raplåten (NJA 2021 s. 215)",
@@ -1489,7 +1546,10 @@
     "8:4 a"
    ],
    "rubrik": "Fråga om en stöld i en bostad som gärningsmannen släppts in i ska bedömas som grov stöld.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Den som släppts in i en bostad som bärhjälp och i hallen tar en plånbok ur ägarens jacka döms för stöld, inte grov stöld och inte inbrottsstöld (inget intrång). Plånboken var inte i ägarens omedelbara närhet. Läst i piloten.",
+   "handling": "Mannen hade släppts in i en villa för att hjälpa till att bära ett piano. Medan säljaren var i ett annat rum sökte han igenom säljarens jacka i hallen och tog plånboken med 870 kr och bankkort."
   },
   "nja/2024s293": {
    "namn": "Kontraktsvård och frihetsberövande (NJA 2024 s. 293)",
@@ -1515,7 +1575,10 @@
     "8:8"
    ],
    "rubrik": "Ett brukande vid tillgrepp av fortskaffningsmedel förutsätter att fortskaffningsmedlet används för förflyttning. Det krävs däremot inte att motorn används.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Att bruka ett motordrivet fortskaffningsmedel är att använda det för förflyttning, oavsett om motorn används. Den som går ombord på någon annans motorbåt, lossar förtöjningarna och låter båten driva med strömmen begår tillgrepp av fortskaffningsmedel. Läst i piloten.",
+   "handling": "Två personer gick ombord på en motorbåt vid en gästbrygga, lossade förtöjningarna och lät båten driva nedför älven utan att starta motorn. Efter en stund lämnade de båten."
   },
   "nja/2025s1024": {
    "namn": "Ringa stöld-gränsen II (NJA 2025 s. 1024)",
@@ -1524,7 +1587,10 @@
     "8:2"
    ],
    "rubrik": "Värdegränsen mellan stöld och ringa stöld vid butikstillgrepp går vid 1 500 kr.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl (läst i piloten)",
+   "slutsats": "Värdegränsen mellan stöld och ringa stöld vid butikstillgrepp är 1 500 kr. Nästa höjning när 800 kr i december 1990 motsvarar mer än 2 000 kr.",
+   "handling": "Varor för strax under 1 500 kr togs i en butik."
   },
   "nja/2025s187": {
    "namn": "Jackan (NJA 2025 s. 187)",
@@ -1546,7 +1612,10 @@
     "8:8"
    ],
    "rubrik": "Fråga om ett olaga intrång som har skett genom inbrott ska bedömas som grovt.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Rör 4 kap. 6 §: olaga intrång i en restaurang genom att skruva loss ett låsvred bedömdes inte som grovt. Hör till 4 kap., används där.",
+   "handling": ""
   },
   "nja/2025s62": {
    "namn": "Utlämning och reseförbud (NJA 2025 s. 62)",
@@ -1638,7 +1707,10 @@
     "8:4"
    ],
    "rubrik": "Påföljd för grov stöld genom väskryckning.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Handväska som rycks från en kvinna som bär den och sitter på en bänk är grov stöld (väskryckning), även när väskan är värd 350 kr. Hovrätten prövade påföljden.",
+   "handling": "Mannen ryckte handväskan från en kvinna som satt på en bänk utanför ett hotell och sprang därifrån."
   },
   "rh/1993:75": {
    "namn": "RH 1993:75",
@@ -1657,7 +1729,10 @@
     "8:7"
    ],
    "rubrik": "En person som fått sig anvisad en stulen bil har gjort sig skyldig till tillgrepp när han tagit bilen i sin besittning. Tillika fråga om förverkande av villkorligt medgiven frihet när senare brottslighet framstår som lindrigare än den tidigare.",
-   "status": "lasa"
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Den som får en stulen bil anvisad och tar den i sin besittning begår själv tillgrepp av fortskaffningsmedel. Hovrättens skäl i den delen inte lästa.",
+   "handling": "Mannen fick veta var en stulen bil stod, hämtade den och körde omkring i den."
   },
   "rh/1994:139": {
    "namn": "RH 1994:139",
@@ -1737,7 +1812,10 @@
     "8:8"
    ],
    "rubrik": "Fråga om ansvar för egenmäktigt förfarande vad gäller fastighet. En fastighet med därpå uppfört bostadshus och ett större uthus ägdes gemensamt av mannen och kvinnan i ett samboförhållande. I uthuset och omkring denna byggnad förvarade mannen virke och annat material till en av honom på en annan fastighet bedriven rörelse. Mannen fortsatte detta nyttjande av fastigheten även sedan samboförhållande",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Sambo som ställer en container och lägger upp virke på den gemensamt ägda fastigheten: så begränsade besittningsintrång att de inte medför ansvar för egenmäktigt förfarande. Hovrättspraxis om nedre gränsen: används inte som typexempel.",
+   "handling": ""
   },
   "rh/1995:67": {
    "namn": "RH 1995:67",
@@ -1768,7 +1846,10 @@
     "8:2"
    ],
    "rubrik": "Åtgärd efter det att brottet fullbordats har inte ansetts kunna kvalificera detta som stöld i stället för snatteri.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Varor för 198 kr: att larmet tas bort först efter att tillgreppet har fullbordats kan inte göra brottet till stöld i stället för snatteri.",
+   "handling": "Kvinnan gick ut genom kassan med varor för 198 kr utan att betala och tog därefter bort larmbrickorna för att dölja tillgreppet."
   },
   "rh/1996:2": {
    "namn": "RH 1996:2",
@@ -1846,7 +1927,10 @@
     "8:7"
    ],
    "rubrik": "En person tvingade till sig en bil genom att hota föraren med att sparka honom, om denne inte lämnade bilen. Handlandet bedömdes som olaga tvång och tillgrepp av fortskaffningsmedel, vilka brott inte var grova.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Passagerare som tar bilnycklarna, hotar föraren med att sparka honom om han inte lämnar bilen och sedan kör iväg döms för olaga tvång och tillgrepp av fortskaffningsmedel. Inget av brotten var grovt.",
+   "handling": "Passageraren tog bilnycklarna när bilen stannat, sa att han skulle sparka föraren om denne inte genast klev ur, och körde sedan bilen till en annan stad."
   },
   "rh/1999:72": {
    "namn": "RH 1999:72",
@@ -1854,7 +1938,10 @@
     "8:4"
    ],
    "rubrik": "Påföljden för tilltalade som trängt sig in hos ensamboende åldringar i deras hem för att stjäla har av hovrätten bestämts till ett års fängelse.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Två personer som tar sig in hos över 90 år gamla ensamboende kvinnor för att stjäla dömdes för grov stöld och försök till grov stöld. Historik: prövas i dag mot 8 kap. 4 a §.",
+   "handling": "Två kvinnor ringde på hos en 89-årig kvinna. Den ena föste in henne i köket och sa åt henne att sitta ner medan den andra smög in i sovrummet för att leta efter värdesaker."
   },
   "rh/2000:33": {
    "namn": "RH 2000:33",
@@ -1874,7 +1961,10 @@
     "8:8"
    ],
    "rubrik": "Vid tillgrepp i förening med våld, begånget under rus, har tillägnelseuppsåt inte ansetts föreligga, och gärningen har bedömts som egenmäktigt förfarande, grovt brott. Påföljden har, utan hinder av bestämmelsen i 51 kap. 25 § rättegångsbalken, ansetts kunna ändras från skyddstillsyn med föreskrift om nykterhetsvårdande behandling till villkorlig dom jämte ett med hänsyn till ådömd skadeståndsskyld",
-   "status": "lasa"
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Den som under rus sliter sedlar ur handen på en kvinna vid en bankomat och vrider om hennes fingrar dömdes för grovt egenmäktigt förfarande, eftersom tillägnelseuppsåt inte ansågs visat. Hovrättens skäl i rubriceringsdelen inte lästa.",
+   "handling": "Kvinnan slet till sig sedlar som en annan kvinna just tagit ut ur en bankomat, tog ett hårt tag om hennes axel och hals, klöste henne och vred om hennes fingrar."
   },
   "rh/2000:67": {
    "namn": "RH 2000:67",
@@ -1882,7 +1972,10 @@
     "8:8"
    ],
    "rubrik": "En person, A, ansågs företräda innehavaren av enskild fiskerätt och härigenom ha behörighet enligt 47 § fiskelagen (1993:787) att ta i beslag bl.a. fiskeredskap hos den som ertappades med att olovligen fiska i det aktuella vattnet. Eftersom A i ett visst fall inte hade för avsikt att följa regleringen i fiskelagen av beslag - i fråga om anmälningsskyldighet gentemot polis eller åklagare -ansågs A:",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Den som tar fiskespö och rulle från en person som fiskar olovligt, utan avsikt att anmäla beslaget till polis eller åklagare, gör inget beslag enligt fiskelagen utan tar sakerna olovligen: egenmäktigt förfarande.",
+   "handling": "En man som företrädde fiskerättsägaren tog fiskespö och rulle från en person som fiskade utan fiskekort, och behöll dem utan att anmäla saken till polisen."
   },
   "rh/2000:92": {
    "namn": "RH 2000:92",
@@ -1925,7 +2018,10 @@
     "8:8"
    ],
    "rubrik": "Allmän plats för vilken lokala trafikföreskrifter utfärdats hade enligt ett arrendeavtal upplåtits för parkering för endast vissa taxibolags bilar. Förare av taxibil som parkerat på området och som inte var ansluten till något av de bolag som omfattades av avtalet har dömts för egenmäktigt förfarande.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Taxiförare som trots polismans tillsägelse och skyltar ställer upp bilen i en fil som andra taxibolag arrenderar rubbar deras besittning: egenmäktigt förfarande. Att bara köra igenom området är inte straffbart.",
+   "handling": "En taxiförare ställde sin bil i en taxifil som tre andra bolag hyrde, trots skyltar och trots att en polis just sagt åt honom att inte göra det."
   },
   "rh/2004:75": {
    "namn": "RH 2004:75",
@@ -1934,7 +2030,10 @@
     "8:12"
    ],
    "rubrik": "Åtal för stöld avseende tillgrepp på ett varuhus av en borrmaskin har inte bifallits då stöldbrottet inte befunnits fullbordat. Frågan om huruvida personen i stället gjort sig skyldig till försök till stöld har ansetts kunna komma under bedömande utan att åtalet justerades.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Borrmaskin för 2 519 kr som förts ut på varuhusets inhägnade utomhusavdelning men inte från varuhusets område: stölden var inte fullbordad, och gärningen var försök till stöld.",
+   "handling": "Mannen bar en borrmaskin för 2 519 kr från verktygsavdelningen till trädgårdsavdelningen utomhus och lade den vid stängslet, för att hämta den från utsidan senare."
   },
   "rh/2005:67": {
    "namn": "RH 2005:67",
@@ -1989,7 +2088,10 @@
     "8:2"
    ],
    "rubrik": "Tillgrepp i en självbetjäningsaffär med kassaspärr har inte ansetts som fullbordat snatteri när ingripande skett innan hela kassaområdet har passerats.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "I en självbetjäningsbutik är tillgreppet fullbordat först när hela kassaområdet har passerats. Den som stoppas dessförinnan har inte fullbordat brottet, och försök till ringa stöld är inte straffbart.",
+   "handling": "Mannen stoppade en grillad kyckling och ett korvpaket innanför jackan och stoppades av personalen i höjd med den enda öppna kassan, innan han hade gått förbi kassaområdet."
   },
   "rh/2007:35": {
    "namn": "RH 2007:35",
@@ -2009,7 +2111,10 @@
     "8:2"
    ],
    "rubrik": "I en butik utan kassaspärr eller larmbåge har en gärningsman tillgripit en vara och hejdats av en anställd i dörröppningen. Fråga om snatteribrottet har fullbordats eller ej.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "I en butik utan kassaspärr och larmbåge är tillgreppet fullbordat först när varan har förts ut ur butiken. Den som hejdas mitt i dörröppningen har inte fullbordat brottet.",
+   "handling": "Kvinnan stoppade ett par örhängen för 69 kr i fickan och hejdades av en anställd mitt i dörröppningen på väg ut."
   },
   "rh/2007:62": {
    "namn": "RH 2007:62",
@@ -2162,7 +2267,10 @@
     "8:12"
    ],
    "rubrik": "Det är fortfarande möjligt att döma för försök till tillgrepp av fortskaffningsmedel när försöket sker utan nyckel eller datorutrustning och avser personbilar.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Försök att starta en bil med tång och skruvmejsel är försök till tillgrepp av fortskaffningsmedel även om bilen har elektronisk startspärr: faran för fullbordan var utesluten bara på grund av tillfälliga omständigheter.",
+   "handling": "Två män tog sig in i en parkerad bil och försökte starta den med tång och skruvmejsel. Bilen hade elektronisk startspärr och gick inte att starta."
   },
   "rh/2016:43": {
    "namn": "RH 2016:43",
@@ -2201,7 +2309,10 @@
     "8:4 a"
    ],
    "rubrik": "Tilltalad som trängt sig in i en äldre persons rum i ett serviceboende och tagit sex stycken oskrapade trisslotter till ett värde av 180 kr har dömts för inbrottsstöld. Fråga om rubricering och straffmätning.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Den som tränger sig in i en äldre persons rum på ett serviceboende och tar sex trisslotter för 180 kr döms för inbrottsstöld. Det låga värdet gör inte gärningen mindre allvarlig.",
+   "handling": "Mannen gick in i en äldre mans rum på ett serviceboende och tog sex oskrapade skraplotter värda 180 kr."
   },
   "rh/2022:15": {
    "namn": "RH 2022:15",
