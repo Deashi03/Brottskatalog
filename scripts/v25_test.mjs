@@ -4,7 +4,7 @@ import { loadCatalog } from './lagar25_catalog.mjs';
 // 2.5: fliken Lagar – varje brott finns i precis en författning, i rätt kapitel och i paragrafordning.
 const root=path.resolve(import.meta.dirname,'..');
 const {W,crimes,base,categories,html,read}=loadCatalog(root),G=W.BK_LAGAR25,D=W.BK_LAGAR_DATA25,sw=read('service-worker.js');
-assert.ok(html.includes("window.BK_RELEASE = '2.5';")&&sw.includes("'brottskatalog-v250-20261230'"));
+assert.ok(html.includes("window.BK_RELEASE = '2.6';")&&sw.includes("'brottskatalog-v260-20261230'"));
 for(const f of ['./lagar-data-25.js','./lagar-25.js'])assert.ok(html.includes('src="'+f+'"')&&sw.includes('"'+f+'"'),f+' laddas och finns offline');
 const {list,byId,byKey}=G.init(crimes),hint=' Kör: node scripts/build_lagar_25.mjs ../Lagbok';
 // Alla brott finns, inga dubbletter och inga förstadiekort.
