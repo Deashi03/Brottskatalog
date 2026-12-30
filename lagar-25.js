@@ -62,7 +62,7 @@ function listResults(s,h){
  if(s.query.trim())return hits(s.query,h);
  if(s.category!=='Alla'){const ls=L.list.filter(l=>l.crimes.some(c=>c.category===s.category));
   return heading(h.esc(s.category),ls.length+(ls.length===1?' lag':' lagar'))+alphabet(ls,h);}
- return heading('Viktigast','')+box(TOP.map(k=>L.byKey[k]).filter(Boolean).map(l=>row(l,h)))+
+ return heading('Viktigast',window.BK_OVNING26?window.BK_OVNING26.button():'')+box(TOP.map(k=>L.byKey[k]).filter(Boolean).map(l=>row(l,h)))+
   '<div id="lag25-all">'+heading('Alla lagar och förordningar',L.list.length)+'</div>'+alphabet(L.list,h);
 }
 const categories=all=>all.filter(x=>x==='Alla'||L.list.some(l=>l.crimes.some(c=>c.category===x)));

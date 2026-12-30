@@ -887,3 +887,9 @@ jobs:
         run: node scripts/fu18_ui_test.mjs
       - name: Verify 2.5 offences by statute on iPhone
         run: node scripts/v25_ui_test.mjs
+      - name: Verify 2.6 practice questions (form, answers against the cards, session selection)
+        run: node scripts/v26_test.mjs
+      - name: Verify 2.6 practice questions are locked to the current statute text
+        run: node scripts/ovning26_hash.mjs --check
+      - name: Verify 2.6 practice mode on iPhone
+        run: node scripts/v26_ui_test.mjs

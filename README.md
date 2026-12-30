@@ -1,4 +1,8 @@
-# Brottskatalog 2.5 (30 december 2026)
+# Brottskatalog 2.6 (30 december 2026)
+
+2.6 lägger till Lär dig brotten: övningsfrågor per brottsrubricering, med en förklaring till varje svarsalternativ. Piloten omfattar brottsbalken 8 kap. och knivlagen. Frågorna ligger i `ovning-data-26.js`. Se [CHANGELOG.md](CHANGELOG.md).
+
+## 2.5 (30 december 2026)
 
 2.5 lägger till fliken Lagar: alla brott ordnade efter den lag eller förordning de finns i, med kapitelvy när straffbestämmelserna finns i flera kapitel. Se [CHANGELOG.md](CHANGELOG.md).
 

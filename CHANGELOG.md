@@ -1,5 +1,28 @@
 # Ändringslogg – Brottskatalog
 
+## 2.6 – 2026-12-30
+
+### Nytt: Lär dig brotten (pilot)
+- **Knappen Lär dig brotten** sitter till höger om rubriken Viktigast i fliken Lagar.
+- **Välj** hela lagar, hela kapitel eller enskilda brott. Rutan väljer allt under en rad, namnet öppnar raden. Valet sparas på enheten.
+- **Piloten omfattar brottsbalken 8 kap. och knivlagen:** 16 brott och 130 frågor. 102 är handskrivna och 28 om straffskalan skapas ur brottskortens egna uppgifter, så att de inte kan avvika från kortet.
+- **Frågetyper:** typexempel (hitta rätt brott), gränsdragning mellan närliggande brott, straffskala, vem som kan dömas, åtalsregler och förstadier. Lätta frågor kommer först.
+- **Varje svarsalternativ har en egen förklaring.** Efter svaret visas förklaringen till det valda alternativet och till det rätta, med källa. Övriga förklaringar visas med ett tryck.
+- **Urvalet** tar först frågor som senast blev fel, sedan nya frågor, och fördelar frågorna jämnt mellan de valda brotten. Efter passet går det att öva på de missade frågorna.
+- **Ljud och animationer** vid rätt och fel svar är flyttade från Swechan och Japanskan. Ljudet kan stängas av i passet.
+- **Flagga frågan** sparar frågan i en lista som kan kopieras från väljaren.
+
+### Så är frågorna kontrollerade
+- Rätt svar följer av lagtexten (hämtad från riksdagen 2026-12-30), av förarbeten eller av ett avgörande. Varje felaktigt alternativ faller på ett namngivet rekvisit.
+- 24 avgöranden anges som källa där de används, bland annat NJA 2025 s. 1024 (1 500 kr), NJA 2024 s. 12, NJA 2025 s. 187, NJA 2008 s. 900, NJA 2024 s. 542, NJA 2007 s. 345, NJA 2023 s. 1052 och NJA 2026 s. 117. Domskälen är lästa hos lagen.nu, som återger Domstolsverkets text. För NJA 1984 s. 315, NJA 2005 s. 523, NJA 2009 s. 559 och NJA 2019 s. 951 är bara referatrubriken eller återgivningen i ett senare avgörande läst.
+- Frågorna är skrivna av en AI och inte granskade av en jurist.
+- Vid gradindelade brott frågar typexemplen efter utgångspunkten, eftersom en samlad bedömning alltid görs.
+- Frågorna är låsta mot kortens lagtext och straffskala (`scripts/ovning26_hash.mjs --check`). Ändras lagtexten på ett kort faller testet tills frågorna har granskats på nytt.
+
+### Inte gjort
+- Frågor för övriga lagar och kapitel. Brott med lite praxis har färre än 15 frågor, till exempel de grova graderna av tillgrepp av fortskaffningsmedel, egenmäktigt förfarande och olovlig energiavledning.
+- Lagändringarna som träder i kraft den 1 januari 2027 är fortfarande inte inlagda. Ingen av dem rör brottsbalken 8 kap. eller knivlagen.
+
 ## 2.5 – 2026-12-30
 
 ### Ny flik: Lagar
