@@ -9,7 +9,7 @@ const last=new Set(),known=new Set();
 const key=s=>s.replace(/\s+/g,' ').replace(/^NJA (\d{4}) s\. (\d+)$/,'nja/$1s$2').replace(/^RH (\d{4}):(\d+)$/,'rh/$1:$2');
 for(const b of blad)for(const[k,v]of Object.entries(b.fall)){known.add(k);if(v.status==='last')last.add(k);}
 // Brottsnamn och deras verbformer får inte stå i ett typexempels frågetext.
-const NAMN=/(?<![a-zåäö])(stöld\w*|stjäl\w*|stal|stulit|stulen|stulna|snatt\w*|rån|rånet|råna\w*|rånar\w*|bankrån\w*|gaturån\w*|inbrott\w*|tillgrep\w*|tillgrip\w*|tillgrepp\w*|egenmäkt\w*|självtäkt\w*|energiavled\w*|misshand\w*|hot|hotet|hota\w*|utpress\w*|bedrägeri\w*|bedra\w*|häleri\w*|olaga|intrång\w*|skadegör\w*|knivbrott\w*|förskingr\w*|mord\w*|mörda\w*|dråp\w*|barnadråp\w*|vålla\w*|arbetsmiljöbrott\w*|framkalla\w*)(?![a-zåäö])/i;
+const NAMN=/(?<![a-zåäö])(våldtäkt\w*|våldta\w*|ofreda\w*|förtal\w*|förolämp\w*|kopple\w*|ocker\w*|människorov\w*|kidnapp\w*|förfölj\w*|fridskränk\w*|hemfridsbrott\w*|svindleri\w*|stöld\w*|stjäl\w*|stal|stulit|stulen|stulna|snatt\w*|rån|rånet|råna\w*|rånar\w*|bankrån\w*|gaturån\w*|inbrott\w*|tillgrep\w*|tillgrip\w*|tillgrepp\w*|egenmäkt\w*|självtäkt\w*|energiavled\w*|misshand\w*|hot|hotet|hota\w*|utpress\w*|bedrägeri\w*|bedra\w*|häleri\w*|olaga|intrång\w*|skadegör\w*|knivbrott\w*|förskingr\w*|mord\w*|mörda\w*|dråp\w*|barnadråp\w*|vålla\w*|arbetsmiljöbrott\w*|framkalla\w*)(?![a-zåäö])/i;
 const CASE=/(NJA \d{4} s\. \d+|RH \d{4}:\d+)/g;
 // Nya avgöranden som ännu saknar NJA-nummer anges med målnummer och ska finnas i ett källblad som hd/<målnummer>/<datum>.
 const MAL=/mål (B ?\d+-\d+)/;

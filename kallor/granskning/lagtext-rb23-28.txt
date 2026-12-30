@@ -1,0 +1,753 @@
+RÄTTEGÅNGSBALKEN (1942:740), 23–28 kap., i lydelse den 30 december 2026 (hämtad från lagen.nu, som återger riksdagens rättsdatabas). Bestämmelser märkta ”Träder i kraft” med ett senare datum eller ”den dag som regeringen bestämmer” gäller ännu inte.
+
+23 kap. Om förundersökning
+
+1 § 
+En förundersökning ska inledas så snart det på grund av angivelse eller av annat skäl finns anledning att anta att ett brott som hör under allmänt åtal har förövats.
+En förundersökning behöver dock inte inledas, om det är uppenbart att brottet inte går att utreda. Att förundersökning inte behöver inledas i vissa andra fall följer av 4 a, 4 b och 22 §§.
+Om det krävs angivelse för att brottet ska höra under allmänt åtal, får förundersökning trots det inledas utan angivelse, om det innebär fara att avvakta en angivelse. I så fall ska målsäganden underrättas snarast. Om denne då inte anger brottet till åtal, ska förundersökningen läggas ned. Lag (2026:1337).
+
+2 § 
+Under förundersökningen skall utredas, vem som skäligen kan misstänkas för brottet och om tillräckliga skäl föreligga för åtal mot honom, samt målet så beredas, att bevisningen kan vid huvudförhandlingen förebringas i ett sammanhang.
+
+3 § 
+Beslut att inleda en förundersökning ska fattas av Polismyndigheten, Säkerhetspolisen eller åklagaren. En förundersökning inleds även genom att en polisman beslutar om och verkställer ett tvångsmedel enligt 24-28 kap., om inte
+1.22 § är tillämplig,
+2.ett föremål tas i beslag för att det skäligen kan antas bli förverkat enligt 36 kap. 12 § brottsbalken om förverkande av särskilda brottsverktyg, eller
+3.förutsättningarna för rapporteftergift enligt 9 § andra stycket polislagen (1984:387), 3 kap. 18 § andra stycket kustbevakningslagen (2019:32) eller 2 kap. 9 § tullbefogenhetslagen (2024:710) är uppfyllda. Om förundersökningen har inletts av Polismyndigheten eller Säkerhetspolisen och saken inte är av enkel beskaffenhet, ska ledningen av förundersökningen om brottet övertas av åklagaren, så snart någon skäligen kan misstänkas för brottet. Åklagaren ska också i annat fall överta ledningen när det är motiverat av särskilda skäl.
+När förundersökningen leds av åklagaren, får han eller hon anlita biträde av Polismyndigheten eller Säkerhetspolisen för att genomföra den. Åklagaren får också uppdra åt en polisman att vidta en viss åtgärd som hör till förundersökningen, om det är lämpligt med hänsyn till åtgärdens beskaffenhet.
+Det som i denna balk föreskrivs om Polismyndigheten gäller för Säkerhetspolisen då den leder förundersökning eller biträder åklagare i en förundersökning.
+Innan förundersökning hunnit inledas, får en polisman hålla förhör och vidta andra utredningsåtgärder som är av betydelse för utredningen. Detsamma gäller i fall där förundersökning inletts genom en polismans användning av tvångsmedel. Lag (2024:784).
+
+4 § 
+En förundersökning ska bedrivas objektivt. Vid förundersökningen ska undersökningsledaren och den som biträder honom eller henne söka efter, ta till vara och beakta omständigheter och bevis som talar såväl till den misstänktes fördel som till hans eller hennes nackdel.
+Förundersökningen ska bedrivas så att inte någon onödigt utsätts för misstanke eller orsakas kostnad eller olägenhet. Förundersökningen ska också bedrivas så skyndsamt som omständigheterna medger. Om det inte längre finns anledning att fullfölja förundersökningen, ska den läggas ned.
+Även brottsbekämpande verksamhet före en förundersökning ska bedrivas objektivt. Lag (2016:546).
+
+4 a § 
+En förundersökning får vidare läggas ned
+1.om fortsatt utredning skulle kräva kostnader som inte står i rimligt förhållande till sakens betydelse och det dessutom kan antas att brottets straffvärde inte överstiger fängelse i tre månader, eller
+2.om det kan antas att åtal för brottet inte skulle komma att ske till följd av bestämmelser om åtalsunderlåtelse i 20 kap. eller om särskild åtalsprövning samt något väsentligt allmänt eller enskilt intresse inte åsidosätts genom att förundersökningen läggs ned.
+Om det finns förutsättningar för att lägga ned en förundersökning enligt första stycket redan innan en sådan har inletts, får det beslutas att förundersökning inte ska inledas.
+Beslut enligt denna paragraf att lägga ned en förundersökning meddelas av den åklagare som leder förundersökningen om det kan antas att åtal för brottet inte skulle komma att ske till följd av bestämmelserna om åtalsunderlåtelse i 20 kap. 7 § första stycket eller om särskild åtalsprövning. Detsamma gäller beslut att inte inleda förundersökning i motsvarande fall. Om förundersökningen leds av Polismyndigheten beslutar undersökningsledaren i dessa frågor. Övriga beslut enligt denna paragraf meddelas av åklagare. Lag (2014:649).
+
+4 b § 
+En åklagare får även lägga ned en förundersökning om
+1.det har beslutats att den misstänkte ska avvisas eller utvisas,
+2.det kan antas att brottets straffvärde inte överstiger fängelse i sex månader, och
+3.något väsentligt allmänt eller enskilt intresse inte åsidosätts genom att förundersökningen läggs ned.
+Vid bedömningen av om förundersökningen ska läggas ned ska särskild hänsyn tas till när beslutet om avvisning eller utvisning kan förväntas verkställas och när åtal kan förväntas väckas.
+Om det finns förutsättningar för att lägga ned en förundersökning enligt första stycket redan innan en sådan har inletts, får en åklagare besluta att någon förundersökning inte ska inledas.
+Denna paragraf ska tillämpas på motsvarande sätt i fråga om sådana beslut som anges i 1 kap. 9 § utlänningslagen (2005:716). Lag (2026:1337).
+
+5 § 
+Ska enligt 21 kap. 3 a eller 3 b § en offentlig försvarare utses för den misstänkte eller den tidigare tilltalade, ska undersökningsledaren göra anmälan om det hos rätten. Undersökningsledaren ska också göra anmälan hos rätten, om målsäganden begär att få ett målsägandebiträde eller om det annars finns anledning att förordna ett sådant biträde. Avser förundersökningen brott enligt 6 kap. brottsbalken, ska anmälan om målsägandebiträde göras omedelbart när förundersökningen har inletts eller återupptagits, om det inte är uppenbart att målsäganden saknar behov av sådant biträde.
+Om det inte pågår någon förundersökning ska anmälan enligt första stycket göras av åklagaren. Lag (2018:619).
+
+6 § 
+Under förundersökningen må förhör hållas med envar, som antages kunna lämna upplysning av betydelse för utredningen.
+
+6 a § 
+Den som skall höras under förundersökningen får vid vite kallas att infinna sig vid förhöret, om det är lämpligt med hänsyn till omständigheterna i det enskilda fallet. Vite får inte föreläggas, om förhöret avses ske per telefon eller om väglängden till den plats där förhöret skall hållas överstiger tio mil från den plats där den kallade har sin bostad eller stadigvarande uppehåller sig och det inte är av synnerlig vikt för utredningen att förhöret äger rum.
+Beslut om vitesföreläggande enligt första stycket meddelas av undersökningsledaren eller av en polisman som får leda förhöret.
+Uteblir den som har kallats vid vite, får nytt vite föreläggas i samband med kallelse till förhör en senare dag. Lag (2002:440).
+
+6 b § 
+Frågor om utdömande av vite som har förelagts med stöd av 6 a § prövas av åklagaren.
+Den som har förpliktats att betala ett vite får inom tre veckor från det att han eller hon fick del av beslutet begära rättens prövning av detta. Begäran om sådan prövning skall göras hos åklagaren, som med eget yttrande skall överlämna ärendet till rätten.
+Om någon begäran om rättens prövning inte har gjorts inom den angivna tiden, får åklagarens beslut verkställas enligt utsökningsbalken. Lag (2002:440).
+
+7 § 
+Den som utan giltig orsak underlåter att följa en kallelse att inställa sig till ett förhör får hämtas till förhöret, om det har satts ut att hållas på en plats inom en väglängd av tio mil från den plats där han eller hon har sin bostad eller vid kallelsens mottagande uppehöll sig.
+Utan föregående kallelse får den som uppehåller sig inom en väglängd av tio mil från den plats där förhör skall hållas hämtas till förhöret, om undersökningen avser ett brott på vilket fängelse kan följa och det skäligen kan befaras att han eller hon inte skulle följa en kallelse eller att han eller hon med anledning av en kallelse skulle genom undanröjande av bevis eller på annat sätt försvåra utredningen.
+När det är av synnerlig vikt för utredningen att förhöret äger rum, får hämtning enligt första eller andra stycket ske oavsett väglängden.
+Hämtning till förhör av den som skall höras som vittne eller annars utan att vara misstänkt för brott, bör äga rum endast när det föreligger skäl av särskild vikt för en sådan åtgärd.
+Är den som skall höras anhållen eller häktad, skall han eller hon inställas på den plats som bestämts för förhöret. Lag (2002:440).
+
+8 § 
+På tillsägelse av en polisman är den som befinner sig på den plats, där ett brott förövas, skyldig att medfölja till ett förhör som hålls omedelbart därefter. Vägrar han utan giltig orsak, får polismannen ta med honom till förhöret.
+Vad som sägs i första stycket gäller också den som befinner sig inom ett område i anslutning till den plats där ett brott nyligen förövats, om det för brottet inte är föreskrivet lindrigare straff än fängelse i fyra år. Detta gäller också vid försök till ett sådant brott.
+Bestämmelserna i första och andra styckena gäller även innan förundersökning hunnit inledas. Lag (1994:1412).
+
+8 a § 
+En grupp av personer som befinner sig på eller i anslutning till den plats där ett brott nyligen har förövats får hållas kvar på platsen, om
+1.syftet är att identifiera de som ingår i gruppen,
+2.det finns synnerlig anledning att anta att identifiering är av betydelse för utredningen av brottet, och
+3.det för brottet inte är föreskrivet lindrigare straff än fängelse i fyra år eller försök till ett sådant brott.
+Ett kvarhållande får beslutas endast om skälen för åtgärden uppväger det intrång eller men i övrigt som åtgärden innebär för de personer som ingår i gruppen eller för något annat motstående intresse.
+Beslut meddelas av undersökningsledaren eller åklagaren. Lag (2026:967).
+
+8 b § 
+Ett kvarhållande enligt 8 a § får pågå upp till en timme. Om fortsatt kvarhållande är av synnerlig vikt för utredningen får det pågå i ytterligare en timme. Lag (2026:967).
+
+9 § 
+Den som inte är anhållen eller häktad är inte skyldig att stanna kvar för förhör längre än sex timmar. Är det av synnerlig vikt att den som kan misstänkas för brottet är tillgänglig för fortsatt förhör, är han eller hon skyldig att stanna kvar ytterligare sex timmar.
+Den som är under 15 år är inte skyldig att stanna kvar för förhör längre än tre timmar. Om det är av synnerlig vikt för utredningen är den hörde skyldig att stanna kvar ytterligare tre timmar eller, om han eller hon kan misstänkas för brottet, ytterligare sex timmar.
+Sedan förhöret har avslutats eller tiden då den hörde är skyldig att stanna kvar har gått ut, får han eller hon omedelbart avlägsna sig. Utan synnerliga skäl får det inte krävas att han eller hon infinner sig till nytt förhör tidigare än tolv timmar efter det.
+Den som kan misstänkas för brottet får tas i förvar under den tid han eller hon är skyldig att stanna kvar, om det är nödvändigt med hänsyn till ändamålet med ingripandet, ordning eller säkerhet. Lag (2025:860).
+
+9 a § 
+Om det kan antas att utredningen annars försvåras, är den som ska förhöras skyldig att på tillsägelse tillfälligt lämna ifrån sig elektronisk kommunikationsutrustning som han eller hon bär med sig eller har på sig. Om han eller hon vägrar, får en polisman tillfälligt omhänderta utrustningen.
+Om det är nödvändigt för att söka efter egendom som anges i första stycket och det är föreskrivet fängelse för brottet, får en polisman kroppsvisitera den som ska höras. Någon annan än den som skäligen kan misstänkas för brottet får dock kroppsvisiteras endast om det finns synnerlig anledning att anta att utredningen annars kommer att försvåras.
+Bestämmelserna i första och andra styckena gäller även innan en förundersökning har hunnit inledas. Lag (2016:546).
+
+9 b § 
+Egendom som tas om hand enligt 9 a § ska lämnas tillbaka så snart det inte längre finns skäl för åtgärden och senast vid den tidpunkt då den som ska höras inte längre är skyldig att stanna kvar för förhör enligt 9 §.
+Det ska föras protokoll över åtgärder enligt 9 a §. Lag (2016:546).
+
+10 § 
+/Upphör att gälla: den dag som regeringen bestämmer/
+Undersökningsledaren bestämmer, med de begränsningar som följer av andra-sjunde styckena, vem som får närvara vid ett förhör.
+Vid ett förhör ska om möjligt ett trovärdigt vittne utsett av undersökningsledaren närvara.
+Ett biträde till en person som förhörs har rätt att närvara vid förhöret om det kan ske utan men för utredningen och om biträdet uppfyller de krav som ställs på en försvarare i 21 kap. 3 § tredje stycket.
+Den misstänkte har rätt att själv närvara och ha sin försvarare närvarande vid ett förhör som hålls på den misstänktes begäran enligt 18 b § första stycket. Vid andra förhör med den misstänkte har han eller hon rätt att ha sin försvarare närvarande. En försvarare som inte uppfyller de krav som ställs i 21 kap. 5 § första stycket får dock förhindras att närvara om det är nödvändigt för att sakens utredning inte väsentligen ska försvåras eller för att avvärja fara för någons liv, fysiska hälsa eller frihet. Vid förhör med någon annan än den misstänkte får den misstänktes försvarare närvara om det kan ske utan men för utredningen.
+Om en person förhörs i en annan förundersökning än den i vilken han eller hon är misstänkt, har personen rätt att ha sin försvarare närvarande om han eller hon medverkar i den utredningen på ett sådant sätt att 29 kap. 5 a § brottsbalken kan komma att tillämpas. Försvararen får, i den ordning som undersökningsledaren bestämmer, ställa frågor vid förhöret.
+Ett målsägandebiträde har rätt att närvara vid förhör med målsäganden. Detsamma gäller en stödperson, om hans eller hennes närvaro inte är till men för utredningen.
+När den som hörs är under 15 år bör den som har vårdnaden om honom eller henne vara närvarande vid förhöret, om det kan ske utan men för utredningen.
+Undersökningsledaren får besluta att det som har förekommit vid ett förhör inte får uppenbaras. Lag (2022:791).
+
+10 § 
+/Träder i kraft: den dag som regeringen bestämmer/
+
+21 kap. 3 § tredje stycket.
+18 b § första stycket. Vid andra förhör med den misstänkte har han eller hon rätt att ha sin försvarare närvarande. En försvarare som inte uppfyller de krav som ställs i 21 kap. 5 § första stycket får dock förhindras att närvara om det är nödvändigt för att sakens utredning inte väsentligen ska försvåras eller för att avvärja fara för någons liv, fysiska hälsa eller frihet. Vid förhör med någon annan än den misstänkte får den misstänktes försvarare närvara om det kan ske utan men för utredningen.
+28 kap. 13 § brottsbalken kan komma att tillämpas. Försvararen får, i den ordning som undersökningsledaren bestämmer, ställa frågor vid förhöret.
+stödperson, om hans eller hennes närvaro inte är till men för utredningen.
+
+Lag (2026:1657).
+
+11 § 
+Är den misstänkte eller hans försvarare närvarande vid förhör, får han i den ordning undersökningsledaren bestämmer framställa frågor till den som hörs. Detsamma gäller målsägandebiträde vid förhör med målsäganden. Om någon annan är närvarande vid förhör, får denne inte utan undersökningsledarens tillstånd vid förhöret meddela sig med den hörde. Lag (1988:610).
+
+12 § 
+Under förhör må ej i syfte att framkalla bekännelse eller uttalande i viss riktning användas medvetet oriktiga uppgifter, löften eller förespeglingar om särskilda förmåner, hot, tvång, uttröttning eller andra otillbörliga åtgärder. Den som höres må icke förmenas att intaga sedvanliga måltider eller åtnjuta nödig vila.
+
+13 § 
+Vägrar någon vid förhör att yttra sig angående omständighet, som är av vikt för utredningen, och är han, om åtal väcks, skyldig att
+i målet vittna därom, eller är det annars av synnerlig vikt för utredningen att någon, som är skyldig att vittna i målet, redan under förundersökningen hörs som vittne, får på undersökningsledarens begäran vittnesförhör med honom äga rum inför rätten.
+Förhör, som avses i första stycket, får inte äga rum, innan förundersökningen fortskridit så långt, att någon skäligen kan misstänkas för brottet. Om förhöret gäller i tillämpliga delar vad som föreskrivs om bevisupptagning utom huvudförhandling. Den misstänkte skall ges tillfälle att närvara vid förhöret.
+Ersättning för hans inställelse betalas av allmänna medel enligt föreskrifter som meddelas av regeringen. Lag (1996:1624).
+
+14 § 
+Undersökningsledaren får inhämta ett yttrande från en sakkunnig. Innan ett yttrande inhämtas från någon annan än en myndighet, ska den misstänkte eller försvararen ges tillfälle att yttra sig om valet av sakkunnig, om inte särskilda skäl talar mot detta.
+Om en sakkunnig redan under förundersökningen bör utses av rätten, får undersökningsledaren framställa en begäran om det. Han eller hon får också begära att rätten ska förelägga att ett skriftligt bevis ska läggas fram eller att ett föremål ska tillhandahållas för besiktning eller besluta att en allmän handling som kan antas ha betydelse som bevis ska tillhandahållas vid förundersökningen.
+Innan någon är skäligen misstänkt får ett föreläggande enligt andra stycket beslutas endast om det är uppenbart att den som föreläggandet riktas mot inte kan komma att misstänkas för brottet. Lag (2022:316).
+
+15 § 
+På yrkande av undersökningsledaren eller den misstänkte får rätten ta upp bevis under förundersökningen om
+1.det finns en risk att ett bevis som ska åberopas vid huvudförhandlingen dessförinnan går förlorat eller blir svårt att ta upp vid förhandlingen, eller
+2.någon är skäligen misstänkt för brottet och har underrättats om misstanken enligt 18 § och det är lämpligt att ta upp bevis.
+Vid bedömningen av om det enligt första stycket 2 är lämpligt att ta upp bevis ska rätten beakta utredningens omfattning, brottets beskaffenhet, bevisupptagningens betydelse för frågan om att häva ett häktningsbeslut eller restriktioner enligt 24 kap. 5 a § och övriga omständigheter. Lag (2021:1107).
+
+15 a § 
+Ett sammanträde för bevisupptagning enligt 15 § ska hållas skyndsamt. Om bevisupptagningen kan antas få betydelse för frågan om att häva ett häktningsbeslut eller restriktioner ska sammanträdet hållas före eller vid en ny förhandling i häktningsfrågan, dock senast inom två veckor efter det att yrkandet har framställts. Lag (2021:1107).
+
+15 b § 
+Bestämmelserna om bevis som tas upp utom huvudförhandling gäller i tillämpliga delar även för bevis som tas upp av rätten under förundersökningen. Ska en misstänkt höras enligt 15 § gäller dock att rätten, om det är nödvändigt med hänsyn till utredningen, får besluta om undantag i fråga om kallelse och närvaro när det gäller andra misstänkta och deras försvarare i samma mål.
+Kostnaden för bevisupptagningen och för den misstänktes inställelse ska betalas av allmänna medel.
+Regeringen kan med stöd av 8 kap. 7 § regeringsformen meddela närmare föreskrifter om ersättning för den misstänktes inställelse. Lag (2021:1107).
+
+16 § 
+I fråga om användande av tvångsmedel under förundersökningen gäller 24–28 kap.
+I fråga om tolk och översättning av handlingar under förundersökningen tillämpas 5 kap. 6 och 8 §§ samt 33 kap. 9 §. Undersökningsledaren beslutar i dessa frågor. Lag (2013:663).
+17 § Har upphävts genom lag (2014:649).
+
+18 § 
+När förundersökningen har kommit så långt att någon skäligen misstänks för brottet, ska den misstänkte underrättas om misstanken när han eller hon hörs.
+Efter underrättelsen har den misstänkte och försvararen rätt att fortlöpande, i den mån det kan ske utan men för utredningen, ta del av det som har förekommit vid förundersökningen. Denna rätt gäller med de begränsningar som följer av 10 kap. 3 § offentlighets- och sekretesslagen (2009:400).
+I fråga om rätten för den som anhålls eller häktas att ta del av det som har förekommit vid förundersökningen gäller även 24 kap. 9 a §. Lag (2017:176).
+
+18 a § 
+När undersökningsledaren har slutfört den utredning som han eller hon anser är nödvändig har den misstänkte och försvararen rätt att ta del av det som har förekommit vid förundersökningen. Den misstänkte och försvararen ska underrättas om detta och om att de har rätt att begära att förundersökningen kompletteras. De ska ges skälig tid att ange den utredning de anser är önskvärd och i övrigt anföra det som de anser är nödvändigt. Något åtal får inte beslutas innan detta har skett.
+Rätten enligt första stycket att ta del av det som har förekommit vid förundersökningen gäller även efter det att åtalet har väckts och fram till dess att åtalet slutligt har prövats eller saken annars slutligt har avgjorts. Denna rätt gäller med de begränsningar som följer av 10 kap. 3 och 3 a §§ offentlighets- och sekretesslagen (2009:400).
+Om ett strafföreläggande har godkänts på förhand enligt 48 kap. 10 § behöver någon underrättelse enligt första stycket inte lämnas. Lag (2022:1532).
+
+18 b § 
+På begäran av den misstänkte eller försvararen ska ett förhör eller någon annan utredning äga rum, om det kan antas vara av betydelse för förundersökningen. Om en sådan begäran avslås ska skälen för det anges.
+Innan åklagaren beslutar i fråga om åtal, får han eller hon hålla ett särskilt sammanträde med den misstänkte eller försvararen, om det kan antas vara till fördel för åtalsbeslutet eller för sakens fortsatta handläggning i övrigt. Lag (2017:176).
+
+18 c § 
+Om den misstänkte eller försvararen ska närvara vid ett förhör med någon annan än den misstänkte för att ställa frågor, har de rätt att ta del av det som förekommit vid förundersökningen i den utsträckning det behövs för att den misstänkte ska kunna ta tillvara sin rätt vid förhöret. Detsamma gäller om förhöret ska ske inför rätten enligt 15 § på yrkande av undersökningsledaren.
+Rätten enligt första stycket att ta del av det som har förekommit vid förundersökningen gäller med de begränsningar som följer av 10 kap. 3 § offentlighets- och sekretesslagen (2009:400). Lag (2021:1107).
+
+19 § 
+Om undersökningsledaren har slutfört den utredning som han eller hon anser är nödvändig utan att bifalla en begäran som avses i 18 b § första stycket, eller om den misstänkte eller försvararen anser att det finns någon annan brist i utredningen, kan de anmäla detta till rätten.
+Rätten ska så snart det går pröva anmälan. Om det finns skäl för det får rätten hålla förhör med den misstänkte eller någon annan eller vidta den åtgärd i övrigt som behövs. Ersättning för den misstänktes inställelse betalas av allmänna medel enligt föreskrifter som meddelas av regeringen. Lag (2017:176).
+
+20 § 
+Då förundersökningen avslutas, skall beslut meddelas, huruvida åtal skall väckas. Lag (1957:38)
+
+21 § 
+Vid förundersökningen ska det föras ett protokoll över det som har förekommit som är av betydelse för utredningen.
+När en utsaga av en misstänkt eller någon annan har upptecknats ska utsagan läsas upp eller den som hörts ges tillfälle att på något annat sätt granska uppteckningen. Den hörde ska också tillfrågas om han eller hon har något att invända mot innehållet. Uppteckningen och granskningen ska göras innan förhöret avslutas eller, om förhöret är särskilt omfattande eller har behandlat komplicerade sakförhållanden eller har dokumenterats genom en ljudupptagning eller en ljud- och bildupptagning, så snart som möjligt därefter. En invändning som inte medför någon ändring ska antecknas. Efter granskningen får uppteckningen inte ändras. Om utsagan har antecknats i protokollet först efter granskningen, ska uppteckningen biläggas handlingarna.
+Andra stycket gäller inte förhör som dokumenteras genom en ljudupptagning eller en ljud- och bildupptagning, och som upptecknas skriftligen i sin helhet.
+I mindre mål får i stället för protokoll kortfattade anteckningar föras över det väsentliga som har förekommit vid förundersökningen. Lag (2026:566).
+
+21 a § 
+Så snart åtal har beslutats har den misstänkte och försvararen rätt att på begäran få en papperskopia av protokoll eller anteckningar från förundersökningen. Om en offentlig försvarare har förordnats för den misstänkte, ska en kopia lämnas eller sändas till försvararen.
+Den misstänkte och försvararen har också rätt att på begäran få en sammanställning över och en kopia av handlingar som innehåller sådant som har förekommit vid förundersökningen och som inte ingår i protokollet eller anteckningarna. En kopia behöver inte lämnas om det finns
+1.risk för att en sekretessbelagd uppgift obehörigen kommer att lämnas vidare, eller
+2.hinder mot det med hänsyn till materialets omfattning eller karaktär.
+När den misstänkte eller försvararen får ta del av ett protokoll eller en annan handling som innehåller en sekretessbelagd uppgift, får ett förbehåll göras i enlighet med 10 kap. 4 § offentlighets- och sekretesslagen (2009:400). Lag (2023:534).
+
+21 b § 
+Förhör ska dokumenteras genom ljud- och bildupptagning om inte tekniska skäl eller andra särskilda omständigheter talar emot det.
+Om ett förhör inte dokumenteras genom en ljud- och bildupptagning, får det i stället dokumenteras genom en ljudupptagning. Lag (2026:566).
+
+21 c § 
+Ljudupptagningar och ljud- och bildupptagningar av förhör ska bevaras till dess att förundersökningen har lagts ned eller avslutats eller, om åtal har väckts, målet slutligt har avgjorts. Lag (2017:176).
+
+21 d § 
+Frågor om den misstänktes och försvararens rätt att ta del av det som har förekommit vid förundersökningen prövas av undersökningsledaren.
+Ett beslut att begränsa rätten att ta del av det som har förekommit vid förundersökningen eller att göra ett förbehåll som inskränker rätten att lämna uppgift vidare eller att utnyttja uppgiften kan anmälas till rätten av den misstänkte eller försvararen, när undersökningsledaren har slutfört den utredning som han eller hon anser är nödvändig. För rättens prövning gäller 19 § andra stycket. Lag (2017:176).
+
+22 § 
+Förundersökning enligt detta kapitel behöver inte genomföras, om det ändå finns tillräckliga skäl för åtal och det gäller ett brott som inte kan antas föranleda någon annan påföljd än böter eller ett sådant brott som avses i 45 kap. 2 § första eller andra stycket. Beslag och penningbeslag får i dessa fall användas enligt vad som föreskrivs i 27 kap.
+Vill åklagaren utvidga väckt åtal, får det ske, utan att förundersökning enligt detta kapitel ägt rum. Lag (2024:784).
+
+23 § 
+Finnes, sedan åtal väckts, ytterligare utredning erforderlig, gälle därom i tillämpliga delar vad i detta kapitel stadgas.
+
+24 § 
+Regeringen eller den myndighet som regeringen bestämmer kan med stöd av 8 kap. 7 § regeringsformen meddela närmare föreskrifter om
+1.fördelningen av uppgifter mellan allmänna åklagare och undersökningsledare vid Polismyndigheten, Säkerhetspolisen, Tullverket och Kustbevakningen,
+2.undersökningsledares verksamhet,
+3.underrättelse enligt 18 a § första stycket, och
+4.protokoll och anteckningar vid förundersökning. Lag (2024:711).
+
+24 kap. Om häktning och anhållande
+
+1 § 
+Den som på sannolika skäl är misstänkt för ett brott för vilket det är föreskrivet fängelse i ett år eller mer får häktas, om det med hänsyn till brottets beskaffenhet, den misstänktes förhållanden eller någon annan om-ständighet finns risk för att han eller hon
+1.avviker eller på något annat sätt undandrar sig lagföring eller straff,
+2.genom att undanröja bevis eller på något annat sätt försvårar sakens utredning, eller
+3.fortsätter sin brottsliga verksamhet.
+Häktning ska ske om det inte är uppenbart att skäl till häktning saknas och misstanken avser
+1.ett brott för vilket det inte är föreskrivet lindrigare straff än fängelse i ett år och sex månader,
+2.försök, förberedelse eller stämpling till ett brott för vilket det inte är föreskrivet lindrigare straff än fängelse i fyra år, eller
+3.grov fridskränkning, grov kvinnofridskränkning eller hedersförtryck enligt 4 kap. 4 a eller 4 e § brottsbalken.
+Häktning får ske endast om skälen för åtgärden uppväger det intrång eller men i övrigt som åtgärden innebär för den misstänkte eller för något annat motstående intresse.
+Kan det antas att den misstänkte kommer att dömas endast till böter, får häktning inte ske. Lag (2026:1319).
+
+2 § 
+Den som på sannolika skäl är misstänkt för brott får häktas oberoende av brottets beskaffenhet,
+1.om han är okänd och vägrar att uppge namn och hemvist eller om hans uppgift om detta kan antas vara osann, eller 2. om han saknar hemvist inom riket och det finns risk för att han genom att bege sig från riket undandrar sig lagföring eller straff. Lag (1987:1211).
+
+3 § 
+Även den som endast är skäligen misstänkt för brott får, med den begränsning som följer av 19 §, häktas, om
+1.förutsättningarna för häktning i övrigt är uppfyllda enligt vad som sägs i 1 § första, tredje och fjärde styckena eller 2 § och
+2.det är av synnerlig vikt att han tas i förvar i avvaktan på ytterligare utredning om brottet. Lag (1989:650).
+
+4 § 
+Om det på grund av den misstänktes ålder, hälsotillstånd eller någon annan liknande omständighet kan befaras att häktning skulle komma att medföra allvarligt men för den misstänkte, får häktning ske endast om det är uppenbart att betryggande övervakning inte kan ordnas. Detsamma gäller kvinna som har fött så kort tid förut att häktning kan befaras medföra allvarligt men för barnet. Vill den misstänkte inte underkasta sig övervakning, skall häktning ske.
+Om ytterligare inskränkningar i fråga om häktning av den som är under arton år finns särskilda bestämmelser.
+Att reseförbud eller anmälningsskyldighet får träda i stället för häktning föreskrivs i 25 kap. Lag (1987:1211).
+
+4 a § 
+En misstänkt får vara berövad friheten i Sverige som häktad under en sammanhängande tid om högst nio månader fram till dess att åtal har väckts. Om det finns synnerliga skäl får rätten på begäran av åklagaren besluta att tiden får överskridas. Lag (2021:285).
+
+5 § 
+Beslut att häkta någon meddelas av rätten. I häktningsbeslutet skall anges det brott som misstanken avser och grunden för häktningen.
+Om hävning av häktningsbeslut finns bestämmelser i 20 §. Lag (1987:1211).
+
+5 a § 
+Om rätten beslutar att häkta någon, förordnar att någon ska stanna kvar i häkte eller medger förlängning av tiden för att väcka åtal, ska den samtidigt på begäran av åklagaren pröva om och i så fall på vilket sätt den häktades kontakter med omvärlden ska få inskränkas enligt 6 kap. 2 § häkteslagen (2010:611). Tillstånd till sådana restriktioner får meddelas endast om det finns risk för att den misstänkte undanröjer bevis eller på annat sätt försvårar sakens utredning.
+Tillstånd till restriktioner får meddelas endast om skälen för åtgärden uppväger det intrång eller men i övrigt som åtgärden innebär för den misstänkte eller för något annat motstående intresse.
+Om det på grund av senare inträffade omständigheter är nödvändigt, får åklagaren meddela beslut som innebär inskränkningar i den häktades kontakter med omvärlden även om rätten inte har meddelat tillstånd till restriktionen i fråga. Om åklagaren har meddelat ett sådant beslut ska han eller hon samma dag eller senast dagen därefter begära rättens prövning enligt första stycket. När en sådan framställning kommit in till rätten, ska rätten så snart det kan ske och senast inom en vecka hålla förhandling i frågan. För handläggningen vid rätten gäller vad som är föreskrivet om häktningsförhandling.
+Tillstånd till restriktioner förfaller om rätten inte medger fortsatt tillstånd i samband med att den förordnar att någon ska stanna kvar i häkte eller medger förlängning av tiden för att väcka åtal. Lag (2021:285).
+
+6 § 
+Om det finns skäl att häkta någon, får han anhållas i avvaktan på rättens prövning av häktningsfrågan.
+Finns inte fulla skäl till häktning men är den misstänkte skäligen misstänkt för brottet, får han anhållas, om det är av synnerlig vikt att han tas i förvar i avvaktan på ytterligare utredning.
+Beslut om anhållande meddelas av åklagaren. I anhållningsbeslutet skall anges det brott som misstanken avser och grunden för anhållandet. Lag (1987:1211).
+
+7 § 
+Om det finns skäl att anhålla någon, får en polisman i brådskande fall gripa honom även utan anhållningsbeslut.
+Om den som har begått brott, på vilket fängelse kan följa, påträffas på bar gärning eller flyende fot, får han gripas av envar. Envar får också gripa den som är efterlyst för brott. Den gripne skall skyndsamt överlämnas till närmaste polisman. Lag (1987:1211).
+
+8 § 
+Har ett beslut att anhålla någon meddelats i den misstänktes frånvaro, ska han eller hon, så snart beslutet har verkställts, förhöras. Förhöret ska hållas av en åklagare eller av en polisman eller annan anställd vid Polismyndigheten eller Ekobrottsmyndigheten som myndigheten har utsett. Har åklagaren inte redan underrättats om frihetsberövandet, ska det skyndsamt anmälas till honom eller henne. Åklagaren ska efter förhöret omedelbart besluta om den misstänkte ska förbli anhållen.
+Har någon gripits enligt 7 §, ska han eller hon så snart som möjligt förhöras av en åklagare eller av en polisman eller annan anställd vid Polismyndigheten eller Ekobrottsmyndigheten som myndigheten har utsett. Har åklagaren inte redan underrättats om frihetsberövandet, ska det skyndsamt anmälas till honom eller henne. Åklagaren ska efter förhöret omedelbart besluta om den misstänkte ska anhållas. Anhålls inte den misstänkte, ska åklagaren omedelbart häva beslutet om gripande.
+Innan åklagaren har underrättats om frihetsberövandet, får beslutet om gripande hävas av Polismyndigheten, om det är uppenbart att det inte finns skäl för fortsatt frihetsberövande. I omedelbar anslutning till gripandet får beslutet under samma förutsättningar hävas även av den polisman som har fattat beslutet.
+Om den som misstänks för brott avviker och det finns skäl för anhållande, får åklagaren efterlysa honom eller henne. Lag (2014:1410).
+
+9 § 
+När någon grips eller anhålls eller när ett anhållningsbeslut enligt 8 § första stycket verkställs, ska den frihetsberövade få besked om det brott som han eller hon är misstänkt för samt grunden för frihetsberövandet. Lag (2008:67).
+
+9 a § 
+Den som anhålls eller häktas har rätt att ta del av de omständigheter som ligger till grund för beslutet om anhållande eller häktning. Lag (2014:257).
+
+10 § 
+Om det inte längre finns skäl för ett anhållningsbeslut, skall åklagaren omedelbart häva beslutet. Lag (1987:1211).
+
+11 § 
+Om inte anhållningsbeslutet hävs, skall åklagaren inom tid som anges i 12 § muntligen eller skriftligen göra framställning hos rätten om häktning av den anhållne.
+I framställningen skall anges det brott som misstanken avser, grunden för häktningsyrkandet samt tidpunkten för frihetsberövandet.
+Den anhållne och hans försvarare skall, om möjligt, genast underrättas om häktningsframställningen genom åklagarens försorg. Lag (1987:1211).
+
+12 § 
+Häktningsframställning skall göras utan dröjsmål och senast klockan tolv tredje dagen efter anhållningsbeslutet.
+Har anhållningsbeslutet meddelats i den misstänktes frånvaro, skall vid tillämpning av första stycket som dag för beslutet anses dagen då beslutet verkställdes.
+Görs inte häktningsframställning inom föreskriven tid, skall åklagaren omedelbart häva anhållningsbeslutet. Lag (1995:1310).
+
+13 § 
+Har en häktningsframställning gjorts, skall rätten utan dröjsmål hålla förhandling i häktningsfrågan.
+Häktningsförhandlingen får aldrig hållas senare än fyra dygn efter det att den misstänkte greps eller anhållningsbeslutet verkställdes. Lag (1995:1310).
+
+13 a § 
+Åklagaren får avvakta med häktningsframställningen och rätten får avvakta med häktningsförhandlingen i syfte att förhandlingen i häktningsfrågan ska kunna hållas gemensamt med en huvudförhandling.
+En gemensam förhandling ska hållas så snart det kan ske. Tidpunkterna för när en häktningsframställning senast ska göras enligt 12 § första och andra styckena och för när en häktningsförhandling senast ska hållas enligt 13 § andra stycket får inte överskridas. Lag (2021:285).
+
+14 § 
+Vid häktningsförhandlingen skall den som yrkar häktning och, om det inte finns synnerligt hinder, den anhållne vara närvarande.
+Den som yrkar häktning skall ange de omständigheter som yrkandet grundas på. Detsamma gäller i fråga om en begäran om tillstånd till restriktioner enligt 5 a §. Den anhållne och hans försvarare skall få tillfälle att yttra sig. Utöver vad handlingarna från förundersökningen innehåller samt vad parterna i övrigt anför får utredning angående brottet inte läggas fram, om det inte finns särskilda skäl till det. Lag (1998:601).
+
+15 § 
+Häktningsförhandlingen skall, om möjligt, pågå utan avbrott till dess häktningsfrågan kan avgöras.
+Uppskov får äga rum endast om det finns synnerliga skäl till det. Uppskovet får inte vara längre än fyra dagar, om inte den misstänkte begär det.
+Uppskjuts förhandlingen, skall anhållandet bestå, om inte rätten bestämmer något annat. Lag (1987:1211).
+
+16 § 
+Sedan häktningsförhandlingen avslutats, skall rätten omedelbart meddela beslut i häktningsfrågan.
+Beslutas häktning av en anhållen som inte är närvarande vid rätten, tillämpas 17 § tredje och fjärde styckena.
+Beslutas ej häktning, skall rätten omedelbart häva anhållningsbeslutet. Lag (1987:1211).
+
+17 § 
+En fråga om att häkta den som inte är anhållen får tas upp på yrkande av åklagaren. Efter åtalet får rätten även på yrkande av målsäganden eller självmant ta upp frågan.
+Då en fråga om häktning enligt första stycket har väckts, skall häktningsförhandling inför rätten hållas så snart som möjligt. I fråga om sådan förhandling gäller i tillämpliga delar vad som sägs i 14 16 §§. Har den misstänkte kallats till förhandlingen eller finns det anledning att anta att han avvikit eller på annat sätt håller sig undan, utgör dock hans utevaro ej hinder för förhandlingen. Uteblir målsäganden trots att han kallats till förhandlingen, får frågan ändå avgöras.
+Har rätten beslutat om häktning av någon som inte är närvarande vid rätten skall, så snart beslutet har verkställts eller hindret för hans närvaro har upphört, anmälan om detta göras hos rätten.
+När en anmälan enligt tredje stycket har gjorts, skall rätten utan dröjsmål hålla förhandling i häktningsfrågan. Häktningsförhandlingen får aldrig hållas senare än fyra dygn efter det att häktningsbeslutet har verkställts eller hindret för den misstänktes närvaro vid rätten har upphört. Lag (1995:1310).
+
+18 § 
+När rätten beslutar om häktning ska, om inte åtal redan har väckts, rätten sätta ut den tid, inom vilken åtal ska väckas. Tiden får inte bestämmas längre än vad som är oundgängligen nödvändigt.
+Är den utsatta tiden otillräcklig, får rätten medge förlängning av tiden, om detta begärs före tidens utgång. Åklagaren ska i samband med begäran om förlängning redovisa en tidsplan för förundersökningen. Den misstänkte eller hans eller hennes försvarare ska om möjligt beredas tillfälle att yttra sig.
+Om inte åtal väcks inom två veckor ska rätten, så länge den misstänkte är häktad och till dess åtal har väckts, med högst två veckors mellanrum hålla en ny förhandling i häktningsfrågan och därvid särskilt se till att utredningen bedrivs så skyndsamt som möjligt. Om det med hänsyn till utredningen eller av någon annan anledning är uppenbart att förhandling inom den nu angivna tiden skulle vara utan betydelse, får rätten bestämma längre tids mellanrum.
+Tid för att väcka åtal behöver inte bestämmas då rätten beslutar om häktning enligt 3 § eller om häktning av någon som inte är närvarande vid rätten. Lag (2021:285).
+
+18 a § 
+Om åklagaren begär att häktningstiden enligt 4 a § ska få överskridas ska rätten senast den dag tiden går ut hålla förhandling i häktningsfrågan. Lag (2021:285).
+
+19 § 
+Har någon som är närvarande vid rätten häktats med stöd av 3 §, skall åklagaren, så snart han anser att det finns sannolika skäl för att den misstänkte begått brottet, anmäla detta till rätten. Rätten skall utan dröjsmål efter en sådan anmälan hålla ny förhandling i häktningsfrågan. Förhandling måste alltid, oberoende av anmälan, hållas inom en vecka från häktningsbeslutet.
+Om det när förhandlingen hålls inte framkommit sannolika skäl för att den misstänkte begått brottet eller i övrigt inte längre finns skäl för häktning, skall beslutet om häktning omedelbart hävas. Lag (1995:1310).
+
+20 § 
+Rätten ska omedelbart häva ett häktningsbeslut,
+1.om inte åtal har väckts eller förlängning av tiden har begärts inom den tid som avses i 18 §,
+2.om inte åtal har väckts eller överskridande av tiden har begärts senast klockan elva dagen före den dag tiden i 4 a § går ut, eller
+3.om det inte längre finns skäl för beslutet.
+Innan åtal har väckts, får häktningsbeslutet hävas även av åklagaren. Rätten ska snarast underrättas om åtgärden. Lag (2021:285).
+
+21 § 
+Döms den misstänkte för brottet och är han häktad, skall rätten, enligt de grunder som anges i detta kapitel, pröva om han skall stanna kvar i häkte till dess domen vinner laga kraft. Om den misstänkte inte är häktad, får rätten förordna att han skall häktas. I fråga om tillstånd till restriktioner gäller bestämmelserna i 5 a §.
+Vid tillämpningen av första stycket skall bestämmelserna i detta kapitel om häktning, i de fall där det finns risk för att den misstänkte undandrar sig straff, gälla även i de fall där det finns risk för att den misstänkte undandrar sig utvisning. Om rätten har beslutat om utvisning får den förordna om häktning trots att det för brottet inte är föreskrivet fängelse ett år eller däröver. Förordnandet om häktning skall dock inte gälla under den tid då den dömde avtjänar en frihetsberövande påföljd som han har dömts till i målet. Lag (1998:601).
+
+21 a § 
+Den som har frihetsberövats genom gripande enligt 7 § första stycket, genom överlämnande till en polisman enligt 7 § andra stycket och då inte har frigetts, genom anhållande eller genom häktning enligt 17 § har rätt att så snart som möjligt få någon av sina närmaste anhöriga eller någon annan person som står honom eller henne särskilt nära underrättad om frihetsberövandet. Undersökningsledaren får besluta att skjuta upp en underrättelse om det är nödvändigt för att sakens utredning inte väsentligen ska försvåras. När det inte längre finns skäl för beslutet ska en underrättelse lämnas så snart som möjligt.
+Om den frihetsberövade motsätter sig att någon underrättas om frihetsberövandet, får en underrättelse lämnas bara om det finns synnerliga skäl.
+En underrättelse behöver inte lämnas om frihetsberövandet har upphört. Lag (2016:929).
+
+22 § 
+Den som är gripen, anhållen eller häktad skall tas i förvar. Den som är gripen behöver dock inte tas i förvar om det inte är nödvändigt med hänsyn till ändamålet med gripandet, ordning eller säkerhet. Den som häktas skall utan dröjsmål föras till häkte.
+Om det är av synnerlig vikt att den häktade, för utredning av det brott som föranlett häktningen eller något annat brott som han är misstänkt för, förvaras på en annan plats än som anges i första stycket, får rätten på åklagarens begäran förordna att den häktade tills vidare inte skall föras till häkte. Rätten eller åklagaren får även besluta att den häktade, sedan han förts till häkte, skall föras till en plats utom häktet för förhör eller annan åtgärd.
+Om förvaring av den som är häktad och undergår eller har undergått rättspsykiatrisk undersökning finns särskilda bestämmelser. Lag (1998:24).
+
+23 § 
+Oavsett samtycke får ingen som är misstänkt för brott hållas i förvar annat än enligt föreskrift i detta kapitel eller annars i lag.
+Om skyldighet för den som misstänks för brott att stanna kvar för förhör finns bestämmelser i 23 kap. Lag (1987:1211).
+
+24 § 
+I fråga om behandlingen av den som är anhållen eller häktad samt om ersättning av allmänna medel åt den som varit oskyldigt anhållen eller häktad finns särskilda bestämmelser. Lag (2021:285).
+
+25 kap. Om reseförbud och anmälningsskyldighet
+
+1 § 
+Om någon är skäligen misstänkt för ett brott på vilket fängelse kan följa och det med hänsyn till brottets beskaffenhet, den misstänktes förhållande eller någon annan omständighet finns risk för att han eller hon avviker eller på något annat sätt undandrar sig lagföring eller straff men det i övrigt inte finns anledning att anhålla eller häkta den misstänkte, får han eller hon, om det är tillräckligt, i stället
+1.meddelas förbud att utan tillstånd lämna anvisad vistelseort (reseförbud), eller
+2.föreläggas att på viss ort och vissa tider anmäla sig hos Polismyndigheten (anmälningsskyldighet).
+Oberoende av brottets beskaffenhet får också reseförbud eller anmälningsskyldighet beslutas, om det finns risk för att den misstänkte genom att bege sig från riket undandrar sig lagföring eller straff.
+Finns det skäl att häkta eller anhålla någon, men kan det antas att syftet kan tillgodoses genom reseförbud eller anmälningsskyldighet, får beslut om detta meddelas även i andra fall än som avses i första stycket.
+Reseförbud eller anmälningsskyldighet får åläggas endast om skälen för åtgärden uppväger det intrång eller men i övrigt som den innebär för den misstänkte eller något annat motstående intresse. Lag (2014:649).
+
+2 § 
+I samband med reseförbud eller anmälningsskyldighet får föreskrivas att den misstänkte på vissa tider skall vara tillgänglig i sin bostad eller på sin arbetsplats. Det får också ställas upp annat villkor som behövs för den misstänktes övervakande. Vidare får reseförbud förenas med anmälningsskyldighet.
+I fråga om anmälningsskyldighet gäller vid tillämpning av denna balk i övrigt vad som är föreskrivet om reseförbud. Lag (1981:1294).
+
+3 § 
+Reseförbud meddelas av åklagaren eller rätten.
+Fråga om reseförbud får tas upp av rätten på yrkande av åklagaren eller då rätten har att besluta om den misstänktes häktning eller hans kvarhållande i häkte. Efter åtalet får rätten även på yrkande av målsäganden eller självmant ta upp frågan.
+Väckes vid rätten fråga om reseförbud, skall, så snart ske kan, förhandling därom äga rum inför rätten. Om sådan förhandling gälle i tillämpliga delar vad i 24 kap. 17 § är stadgat. Är fara i dröjsmål, må rätten omedelbart meddela reseförbud att gälla, till dess annorlunda förordnas. Lag (1981:1295).
+
+4 § 
+Beslut om reseförbud skall innehålla uppgift å det brott misstanken avser samt angiva den ort, där den misstänkte skall uppehållasig, och vad han i övrigt har att iakttaga. I beslutet skall erinras om påföljden för överträdelse av förbudet och för underlåtenhet att fullgöra därmed förenat villkor.
+Beslutet skall delgivas den misstänkte.
+
+5 § 
+Har reseförbud meddelats av åklagaren, får den misstänkte begära rättens prövning av förbudet. Då begäran kommit in, skall rätten, så snart det kan ske och, om synnerligt hinder ej möter, senast på fjärde dagen därefter hålla förhandling som avses i 3 §. Utsätts huvudförhandling att hållas inom en vecka, sedan begäran framställdes, får dock, om inte rätten finner att särskild förhandling bör äga rum, förhandlingen anstå till huvudförhandlingen. Lag (1981:1294).
+
+6 § 
+Då rätten meddelar reseförbud eller fastställer sådant förbud, skall, om ej åtal redan väckts, rätten utsätta den tid, inom vilken åtal skall väckas. Denna må ej bestämmas längre, än som finnes oundgängligen erforderligt. I annat fall skall åtal väckas inom en månad, sedan reseförbudet meddelades.
+Finnes tid, som avses i första stycket, otillräcklig, må rätten, om framställning därom göres före tidens utgång, medgiva förlängning av tiden.
+
+7 § 
+Reseförbud skall omedelbart hävas om
+1.det inom den tid som avses i 6 § varken har väckts åtal eller till rätten inkommit framställning om förlängning av tiden, eller
+2.reseförbudet av något annat skäl inte längre bör gälla.
+Reseförbud hävs av rätten. Även åklagaren får häva ett reseförbud, om inte förbudet har meddelats eller fastställts av rätten och åtal har väckts. Rätten får överlåta till åklagaren att besluta om tillfälliga undantag från reseförbudet eller från föreskrifter som har meddelats i samband med detta.
+Vad som anges i 24 kap. 21 § om häktning skall tillämpas i fråga om reseförbud. Lag (2000:172).
+
+8 § 
+Väckes i mål, som fullföljts till högre rätt, fråga om reseförbud, äge denna utan förhandling besluta däröver. Finnes förhandling erforderlig, skall den hållas, så snart ske kan. Om sådan förhandling gälle i tillämpliga delar vad i 24 kap. 17 § är stadgat.
+
+9 § 
+Överträdes reseförbud eller fullgöres ej därmed förenat villkor, skall den misstänkte omedelbart anhållas eller häktas, om det ej är uppenbart, att skäl därtill ej förekomma.
+
+26 kap. Om kvarstad
+
+1 § 
+Är någon skäligen misstänkt för brott och kan det skäligen befaras, att han genom att avvika eller genom att undanskaffa egendom eller annorledes undandrager sig att betala böter, värdet av förverkad egendom, företagsbot eller annan ersättning till det allmänna eller skadestånd eller annan ersättning till målsägande, som kan antagas komma att på grund av brottet ådömas honom, får förordnas om kvarstad på så mycket av hans egendom att fordringen kan antas bli täckt vid utmätning.
+Kvarstad får beslutas endast om skälen för åtgärden uppväger det intrång eller men i övrigt som åtgärden innebär för den misstänkte eller något annat motstående intresse. Lag (1989:650).
+
+2 § 
+Beslut om kvarstad meddelas av rätten.
+Fråga om kvarstad får upptagas på yrkande av undersökningsledaren, åklagaren eller målsäganden. Efter åtalet får rätten även självmant upptaga fråga därom.
+I anledning av målsägandens anspråk på skadestånd eller annan ersättning får undersökningsledaren eller åklagaren yrka kvarstad endast om anspråket anmälts hos honom. Rätten får endast på yrkande förordna därom.
+Väcks fråga om kvarstad, skall, så snart det kan ske, förhandling därom äga rum inför rätten. Om sådan förhandling gäller i tillämpliga delar vad som sägs i 24 kap. 17 §. Är det fara i dröjsmål, får rätten omedelbart bevilja åtgärden att gälla till dess annorlunda förordnas. Lag (1981:828).
+
+3 § 
+I avvaktan på rättens beslut om kvarstad får åklagaren ta egendom i förvar.
+Om det är fara i dröjsmål, får en polisman ta lös egendom i förvar. En sådan åtgärd ska skyndsamt anmälas till åklagaren, som omedelbart prövar om egendomen ska förbli i förvar.
+Förvar får beslutas endast om skälen för åtgärden uppväger det intrång eller men i övrigt som åtgärden innebär för den som beslutet avser eller något annat motstående intresse. Lag (2008:376).
+
+3 a § 
+Om det som tagits i förvar är ett föremål och om det kan ske utan fara för att föremålet går förlorat och annars är lämpligt, får det lämnas kvar i innehavarens besittning. Avser beslutet om förvar en fordran eller annan rättighet, ska gäldenären eller annan förpliktad meddelas förbud att fullgöra sin förpliktelse till annan än Kronofogdemyndigheten.
+Har egendom tagits i förvar, får ägaren eller innehavaren inte överlåta egendomen eller förfoga över den på annat sätt till skada för den vars intressen förvarsbeslutet ska skydda. I fråga om utmätning av egendom som tagits i förvar gäller vad som är föreskrivet i 16 kap. 15 § utsökningsbalken om utmätning av egendom som belagts med kvarstad för fordran.
+Det som tagits i förvar ska vårdas väl och hållas under noggrann tillsyn. Lag (2008:376).
+
+3 b § 
+Över förvar ska protokoll föras. I protokollet ska noga anges vad som tagits i förvar, var och när åtgärden ägt rum, vad som varit ändamålet med den och vilka som varit närvarande när den vidtogs.
+Om den vars egendom tas i förvar inte är närvarande vid åtgärden, ska han eller hon utan dröjsmål underrättas om den och om vad som har skett med den egendom som tagits i förvar.
+Den vars egendom tagits i förvar ska på begäran få ett bevis om åtgärden. Beviset ska också innehålla uppgift om det brott som misstanken avser. Lag (2008:376).
+
+4 § 
+Har åklagaren tagit egendom i förvar eller beslutat att egendom ska förbli i förvar, ska han eller hon så snart som möjligt och senast fem dagar därefter till rätten ge in en framställning om kvarstad. Görs inte en sådan framställning, ska egendomen omedelbart återställas.
+När en framställning har kommit in, ska rätten så snart som möjligt och, om det inte finns något synnerligt hinder mot det, senast inom fyra dagar därefter hålla en sådan förhandling som avses i 2 §. Om huvudförhandling sätts ut att hållas inom en vecka sedan framställningen kom in och rätten inte anser att det behöver hållas en särskild förhandling, får framställningen dock prövas vid huvudförhandlingen.
+Beslutas kvarstad, ska omhändertagen egendom förbli i myndighetens vård till dess beslutet har verkställts, om inte rätten bestämmer annat. Lag (2008:376).
+
+5 § 
+Då rätten förordnar om kvarstad, skall, om ej åtal redan väckts, rätten utsätta den tid, inom vilken åtal skall väckas. Denna får ej bestämmas längre än som är oundgängligen erforderligt.
+Finnes den utsatta tiden otillräcklig, må rätten, om framställning därom göres före tidens utgång, medgiva förlängning av tiden. Lag (1981:828).
+
+6 § 
+Har ej inom tid, som avses i 5 §, åtal väckts eller till rätten inkommit framställning om förlängning av tiden eller har för skulden ställts säkerhet eller förekommer eljest ej längre skäl för kvarstad, skall rätten omedelbart häva åtgärden.
+Då målet avgöres, pröve rätten, om åtgärden fortfarande skall bestå. Rätten äge ock i samband med domen förordna om åtgärd, som nu sagts. Lag (1981:828).
+
+7 § 
+Bestämmelserna i 25 kap. 8 § om reseförbud gäller också beträffande kvarstad. Lag (1981:828).
+
+8 § 
+I fråga om verkställandet av kvarstad finns bestämmelser i utsökningsbalken. Rätten får meddela närmare föreskrifter om verkställandet, om det behövs. Lag (1981:828).
+
+27 kap. Om beslag, penningbeslag, kopiering, biometrisk autentisering och hemliga tvångsmedelBeslag m.m.
+
+1 § 
+Ett föremål får tas i beslag om det skäligen kan antas att
+1.föremålet har betydelse för utredning om brott,
+2.någon har blivit av med föremålet genom brott,
+3.föremålet kan bli förverkat,
+4.föremålet kan användas för att utföra en genomsökning på distans, eller
+5.föremålet har betydelse för en utredning om förverkande.
+Det som sägs i detta kapitel om föremål ska också tillämpas i fråga om skriftlig handling, om inte annat är föreskrivet.
+Tvångsmedel enligt detta kapitel får beslutas endast om skälen för åtgärden uppväger det intrång eller men i övrigt som åtgärden innebär för den misstänkte eller för något annat motstående intresse. Lag (2024:784).
+
+1 a § 
+Egendom i form av pengar, fordran eller annan rättighet får tas i penningbeslag om det skäligen kan antas att
+1.någon blivit av med egendomen genom brott, eller
+2.egendomen kan bli förverkad.
+Penningbeslag får endast avse sådan egendom som finns tillgänglig.
+Avser penningbeslaget en fordran eller annan rättighet, ska gäldenären eller någon annan förpliktad meddelas förbud att fullgöra sin förpliktelse till någon annan än Polismyndigheten.
+För penningbeslag gäller i övrigt bestämmelserna om beslag i denna balk. Lag (2024:784).
+
+2 § 
+En skriftlig handling får inte tas i beslag om
+1.den kan antas innehålla uppgifter som en befattningshavare eller någon annan som avses i 36 kap. 5 § inte får höras som vittne om, och
+2.handlingen innehas av honom eller henne eller av den som tystnadsplikten gäller till förmån för. Lag (2022:316).
+
+3 § 
+Brev, telegram eller annan försändelse som finns hos ett post- eller telebefordringsföretag, får tas i beslag endast om det för brottet är föreskrivet fängelse i ett år eller däröver och försändelsen hade kunnat tas i beslag hos mottagaren. Lag (1993:602).
+
+4 § 
+Den som med laga rätt griper eller anhåller en misstänkt eller verkställer häktning, husrannsakan, kroppsvisitation eller kroppsbesiktning får ta föremål som därvid påträffas i beslag.
+Föremål, som i annat fall påträffas, får tas i beslag efter beslut av undersökningsledaren eller åklagaren. Vid fara i dröjsmål, får även utan sådant beslut åtgärden vidtas av polisman, om det inte är fråga om en försändelse som avses i 3 §.
+Verkställs beslag av någon annan än undersökningsledaren eller åklagaren och har denne inte beslutat beslaget, skall anmälan skyndsamt göras hos honom, som omedelbart skall pröva om beslaget skall bestå. Lag (1993:1408).
+
+4 a § 
+Om en målsägande eller någon som trätt i dennes ställe har framställt anspråk på det beslagtagna föremålet och det är uppenbart att han eller hon har bättre rätt till detta än den hos vilken beslaget har gjorts, får undersökningsledaren eller åklagaren innan åtal väckts besluta att föremålet skall lämnas ut till honom eller henne.
+En underrättelse om beslutet skall genast sändas till den hos vilken beslaget har gjorts. Lag (2003:163).
+
+5 § 
+Rätten må förordna om beslag å föremål, som företes vid rätten eller eljest är tillgängligt för beslag.
+Fråga om beslag må av rätten upptagas på yrkande av undersökningsledaren eller åklagaren. Efter åtalet äge rätten även på yrkande av målsäganden så ock självmant upptaga fråga därom.
+Väckes vid rätten fråga om beslag, skall, så snart ske kan, förhandling därom äga rum inför rätten. Om sådan förhandling gälle i tillämpliga delar vad i 24 kap. 17 § är stadgat. Är fara i dröjsmål, må rätten omedelbart förordna om beslag att gälla, till dess annorlunda förordnas.
+
+6 § 
+Har ett beslag verkställts utan rättens förordnande, får den som drabbats av beslaget begära rättens prövning av beslaget. När en sådan begäran har kommit in, skall rätten så snart som möjligt och, om det inte finns något synnerligt hinder mot det, senast inom fyra dagar därefter hålla en sådan förhandling som avses i 5 §. Om huvudförhandling sätts ut att hållas inom en vecka sedan begäran framställdes och rätten inte anser att det behöver hållas en särskild förhandling, får begäran dock prövas vid huvudförhandlingen.
+Har beslut fattats enligt 4 a § om att ett beslagtaget föremål skall lämnas ut, får den som drabbats av beslaget begära rättens prövning av beslutet. För denna prövning gäller vad som sägs i första stycket. Den som har framställt anspråk på föremålet skall underrättas om förhandlingen. Lag (2003:163).
+
+7 § 
+Då rätten förordnar om beslag eller fastställer verkställt beslag, skall, om inte åtal redan har väckts, rätten utsätta den tid, inom vilken åtal skall väckas. Tiden får inte sättas längre, än vad som är nödvändigt.
+Om den tid som avses i första stycket är otillräcklig, får rätten medge förlängning av tiden, om framställning om detta görs före tidens utgång. Lag (1994:1412).
+
+8 § 
+Om det inte inom den tid som avses i 7 § har väckts åtal eller kommit in någon begäran till rätten om förlängning av tiden eller om det annars inte längre finns skäl för beslag, ska beslaget omedelbart hävas.
+Har beslut fattats enligt 4 a § om att ett beslagtaget föremål ska lämnas ut, får beslaget hävas först tre veckor efter det att en underrättelse om beslutet enligt 4 a § andra stycket har sänts till den som beslaget har gjorts hos. Om denne medger det får dock beslaget hävas omedelbart. Detsamma gäller om rätten fastställer ett beslut enligt 4 a § om att föremålet ska lämnas ut.
+Om någon har framställt ett anspråk på ett beslagtaget föremål eller yrkat att en viss åtgärd ska vidtas med detta föremål, utan att det har fattats beslut enligt 4 a § om att föremålet ska lämnas ut, får beslaget hävas först tre veckor efter det att en underrättelse om att beslaget kan komma att hävas har sänts till den som har framställt anspråket. Om denne medger det ska dock beslaget hävas omedelbart. Av underrättelsen ska det framgå hos vem beslaget har gjorts. Den som beslaget har gjorts hos behöver inte underrättas i detta fall.
+Ett beslag hävs av rätten eller, om beslaget inte har meddelats eller fastställts av rätten, av undersökningsledaren eller åklagaren. Om den som har drabbats av beslaget har begärt rättens prövning av ett beslut enligt 4 a § om att ett beslagtaget föremål ska lämnas ut, hävs beslaget av rätten.
+När målet avgörs ska rätten pröva om ett beslag fortfarande ska bestå. Om målet avgörs genom dom ska tredje stycket inte tillämpas. Om det inte finns särskilda skäl mot det, ska rätten besluta att beslag som har gjorts för att ett föremål skäligen kan antas ha betydelse för utredning om brott ska bestå till dess att domen fått laga kraft. Rätten får i samband med dom besluta om beslag. Lag (2016:546).
+
+8 a § 
+När ett beslag har hävts ska, om föremålet inte enligt 4 a § ska lämnas ut till målsäganden eller någon som trätt i dennes ställe, föremålet lämnas ut till den hos vilken beslaget har gjorts. Gör denne inte anspråk på föremålet eller kan det inte utredas hos vem beslaget har gjorts, ska föremålet lämnas ut till den som gör anspråk på det om denne kan visa sannolika skäl för sin rätt till föremålet.
+Om den som ett föremål ska lämnas ut till enligt första stycket inte hämtar det, eller föremålet inte kan lämnas ut till någon enligt samma stycke, tillämpas lagen (1974:1066) om förfarande med förverkad egendom och hittegods m.m. Lag (2009:1171).
+
+8 b § 
+När ett föremål enligt 8 a § ska lämnas ut till den hos vilken beslaget gjorts eller den som gör anspråk på föremålet ska denne så snart som möjligt efter det att beslaget har hävts, underrättas om att föremålet kan hämtas och att det, om det inte hämtas, kan komma att säljas för statens räkning eller förstöras.
+Om det i fall som avses i 8 a § är känt att någon annan också har drabbats av beslaget ska även denne underrättas om att beslaget har hävts och, om föremålet ska lämnas ut, till vem utlämnandet ska ske. Lag (2009:1171).
+
+9 § 
+Rätten får förordna att en försändelse som får tas i beslag och som väntas komma in till ett befordringsföretag ska, när försändelsen kommer in, hållas kvar till dess att frågan om beslag har avgjorts. Frågan om att hålla
+kvar en försändelse får endast tas upp på yrkande av undersökningsledaren eller åklagaren.
+Ett förordnande ska meddelas att gälla en viss tid, högst en månad, från den dag då förordnandet delgavs befordringsföretaget. I förordnandet ska det anges vilka försändelser som förordnandet omfattar och att det utan tillstånd av undersökningsledaren eller åklagaren inte får lämnas meddelande om åtgärden till avsändaren, mottagaren eller någon annan.
+När en försändelse hållits kvar på grund av ett förordnande, ska befordringsföretaget snarast möjligt anmäla det till den som har begärt förordnandet. Den som har begärt förordnandet ska omedelbart pröva om försändelsen ska tas i beslag. Lag (2023:534).
+
+9 a § 
+Om det kan befaras att det skulle medföra en fördröjning av väsentlig betydelse för utredningen att inhämta rättens förordnande enligt 9 §, får ett sådant förordnande beslutas av åklagaren. När en försändelse har hållits kvar på grund av åklagarens förordnande, ska befordringsföretaget utan dröjsmål anmäla detta till åklagaren. Åklagaren ska omedelbart pröva om försändelsen ska tas i beslag.
+Om åklagaren har beslutat ett förordnande enligt första stycket, ska han eller hon utan dröjsmål skriftligt anmäla beslutet till rätten. I anmälan ska skälen för åtgärden anges. Rätten ska skyndsamt pröva ärendet. Om rätten finner att det inte finns skäl för åtgärden, ska den upphäva förordnandet.
+Om ett förordnande om att hålla kvar en försändelse har upphört att gälla innan rätten har prövat ett ärende enligt andra stycket, ska åklagaren anmäla åtgärden till Säkerhets- och integritetsskyddsnämnden vid Myndigheten för säkerhet och integritetsskydd. Lag (2025:1466).
+
+10 § 
+Beslagtaget föremål skall tas i förvar av den som verkställt beslaget. Om det kan ske utan fara och eljest är lämpligt, får dock föremålet lämnas kvar i innehavarens besittning. Ett föremål som lämnas kvar i innehavarens besittning skall förseglas eller märkas som beslagtaget, såvida det ej framstår som obehövligt.
+Den från vilken beslag har skett får ej överlåta föremålet eller i strid mot ändamålet med beslaget förfoga över föremålet på annat sätt. Ett föremål som ej tas i förvar eller förseglas får nyttjas av innehavaren, om ej annat beslutas.
+Föremål, som tagits i beslag, skall väl vårdas, och noggrann tillsyn skall hållas däröver, att det icke förbytes eller förändras eller annat missbruk sker därmed. Lag (1981:828).
+
+11 § 
+Om den som beslag sker från inte är närvarande vid beslaget, ska han eller hon så snart det kan ske utan men för utredningen underrättas om det och om vad som har skett med det beslagtagna. Om en försändelse hos ett befordringsföretag har tagits i beslag, ska, så snart det kan ske utan men för utredningen, mottagaren underrättas och, om avsändaren är känd, även denne. Lag (2022:316).
+
+11 a § 
+Den hos vilken ett beslag görs skall underrättas om att det kan komma att fattas ett beslut enligt 4 a §. Någon underrättelse behövs inte, om det är uppenbart att ett sådant beslut inte kommer att fattas. Lag (2003:163).
+
+11 b § 
+Vid genomsökning av handlingar i en beslagtagen elektronisk kommunikationsutrustning eller av en kopia av sådana handlingar ska den som drabbats av åtgärden få tillfälle att närvara, om det kan antas att det kommer fram uppgifter som enligt 2 § hindrar beslag.
+Det som sägs i första stycket gäller inte om det finns särskilda skäl mot närvaro.
+Undersökningsledaren får besluta att det som förekommit vid en genomsökning inte får uppenbaras. Lag (2022:316).
+
+11 c § 
+Den som avses i 11 b § första stycket har rätt att ha ett biträde närvarande om det kan ske utan men för utredningen och biträdet uppfyller de krav som ställs på en försvarare i 21 kap. 3 § tredje stycket.
+Om den som avses i 11 b § första stycket är under femton år bör den som har vårdnaden om honom eller henne vara närvarande vid genomsökningen, om det kan ske utan men för utredningen. Lag (2022:316).
+
+12 § 
+Post- eller telegrafförsändelse, handelsbok eller annan enskild handling, som tages i beslag, må icke närmare undersökas, ej heller brev eller annan sluten handling öppnas av annan än rätten, undersökningsledaren eller åklagaren; dock må sakkunnig eller annan, som anlitas för utredningen angående brottet eller eljest därvid höres, efter anvisning av myndighet, som nu sagts, granska handlingen. Äger den som verkställer beslaget ej närmare undersöka handlingen, skall den av honom förseglas.
+Handling, varom här är fråga, skall snarast möjligt undersökas. Kan innehållet i post- eller telegrafförsändelse i sin helhet eller till någon del utan men för utredningen meddelas mottagaren, skall avskrift eller utdrag av handlingen ofördröjligen tillställas honom.
+
+13 § 
+När ett föremål tas i beslag ska detta protokollföras. I protokollet ska ändamålet med beslaget och vad som förekommit vid beslaget anges. Det beslagtagna föremålet ska beskrivas noga. Vid omfattande beslag får de beslagtagna föremålen beskrivas genom samlande beteckningar om det är lämpligt.
+Den som har drabbats av ett beslag har rätt att på begäran få ett bevis om beslaget. Beviset ska även innehålla uppgift om det brott som misstanken avser. Lag (2016:546).
+
+14 § 
+Vad i 25 kap. 8 § är stadgat om reseförbud äge motsvarande tillämpning beträffande beslag.
+
+14 a § 
+Har upphävts genom lag (2024:784)
+
+15 § 
+För säkerställande av utredning om brott må byggnad eller rum tillstängas, tillträde till visst område förbjudas, förbud meddelas mot flyttande av visst föremål eller annan dylik åtgärd vidtagas.
+Om åtgärd, som nu nämnts, gälle i tillämpliga delar vad i detta kapitel är stadgat om beslag.
+
+16 § 
+Den som i elektronisk form innehar en viss lagrad uppgift som skäligen kan antas ha betydelse för utredningen om ett brott får föreläggas att bevara uppgiften.
+I föreläggandet ska det anges hur länge uppgiften ska bevaras. Tiden får inte bestämmas till längre än nödvändigt och får inte överstiga 90 dagar från dagen för beslutet.
+Om det finns särskilda skäl får tiden för bevarande förlängas med högst 90 dagar.
+Ett föreläggande får inte riktas mot den som skäligen kan misstänkas för brottet eller mot någon till honom eller henne sådan närstående person som avses i 36 kap. 3 §. Lag (2021:238).
+
+16 a § 
+Ett föreläggande enligt 16 § får beslutas av undersökningsledaren eller en åklagare.
+I föreläggandet får det anges att den som har förelagts att bevara en viss uppgift inte får uppenbara att åtgärden har vidtagits.
+Den som har förelagts att bevara en viss uppgift får begära rättens prövning av föreläggandet. För rättens prövning gäller 6 § första stycket. Lag (2021:238).
+
+17 § 
+Hava i lag eller författning givits avvikande bestämmelser om beslag, vare de gällande.Kopiering
+
+17 a § 
+En handling som omfattas av ett beslag eller påträffas vid en husrannsakan eller en genomsökning på distans får kopieras om den skäligen kan antas ha betydelse för utredning om brott eller om utvidgat förverkande enligt 36 kap. 6 § brottsbalken.
+En handling som inte får tas i beslag enligt 2 eller 3 § får inte heller kopieras. Lag (2024:784).
+
+17 b § 
+Den som med laga rätt verkställer ett beslag, en husrannsakan eller en genomsökning på distans får besluta om att en handling ska kopieras enligt 17 a §. Lag (2022:316).
+
+17 c § 
+Den som ska underrättas om ett beslag, en husrannsakan eller en genomsökning på distans enligt 11 § eller 28 kap. 7 eller 10 g § ska även underrättas om att en handling har kopierats enligt 17 a §, så snart det kan ske utan men för utredningen. Lag (2022:316).
+
+17 d § 
+Om en kopia enligt 17 a § varken läggs till grund för ett beslut att väcka åtal eller används som bevisning till stöd för åtalet, ska den förstöras när ett avgörande i sak har fått laga kraft eller när en åtalsunderlåtelse har beslutats.
+En kopia ska omedelbart förstöras i de delar som den omfattas av förbud enligt 17 a § andra stycket.
+En åtgärd enligt andra stycket ska protokollföras. Lag (2022:316).
+
+17 e § 
+Om en kopia enligt 17 a § förvaras hos en brottsbekämpande myndighet får den som drabbats av kopieringen begära rättens prövning av om kopian ska förstöras. Rätten till prövning gäller så länge förundersökningen pågår eller, om åtal har väckts, till dess att målet har avgjorts slutligt.
+Om förutsättningarna för kopiering har upphört får rätten besluta att kopian ska förstöras. Rätten får även besluta att en kopia ska förstöras i de delar som den omfattas av förbud enligt 17 a § andra stycket.
+När en begäran enligt första stycket har kommit in till rätten ska en förhandling enligt 5 § hållas så snart som möjligt. I högre rätt tillämpas 25 kap. 8 § i fråga om reseförbud även i fråga om kopiering. Lag (2022:316).
+
+Biometrisk autentisering
+
+17 f § 
+Om det finns anledning att anta att någon har möjlighet att öppna ett avläsningsbart informationssystem genom biometrisk autentisering är han eller hon skyldig att på tillsägelse av en polisman medverka till detta, om en genomsökning av ett beslagtaget föremål, en husrannsakan eller en genomsökning på distans annars försvåras. Om han eller hon vägrar, får en polisman genomföra autentiseringen. Lag (2022:316).
+
+(18 § och följande, om hemliga tvångsmedel, är utelämnade här.)
+
+28 kap. Om husrannsakan, genomsökning på distans, kroppsvisitation, kroppsbesiktning och vissa andra åtgärder
+
+1 § 
+Om det finns anledning att anta att ett brott har begåtts på vilket fängelse kan följa, får husrannsakan företas i hus, rum eller slutet förvaringsställe för att söka efter föremål som kan tas i beslag eller i förvar eller som kan användas för att utföra en genomsökning på distans eller annars för att utröna omständigheter som kan vara av betydelse för utredning om brottet eller om utvidgat förverkande enligt 36 kap. 6 § brottsbalken.
+Hos någon annan än den som skäligen kan misstänkas för brottet får husrannsakan dock företas bara om brottet har begåtts hos honom eller henne eller om den misstänkte har gripits där eller om det annars finns synnerlig anledning att det vid husrannsakan ska anträffas föremål som kan tas i beslag eller i förvar eller att annan utredning om brottet eller om utvidgat förverkande enligt 36 kap. 6 § brottsbalken kan vinnas.
+För husrannsakan hos den misstänkte får hans eller hennes samtycke inte åberopas i något fall, om inte den misstänkte själv har begärt att husrannsakan ska göras. Lag (2024:784).
+
+2 § 
+För att söka efter den som ska gripas, anhållas, häktas, hämtas till förhör eller till inställelse vid rätten eller underkastas kroppsvisitation, kroppsbesiktning eller upptagning av fingeravtryck och andra underlag som anges i 14 § får husrannsakan göras hos honom eller henne, eller hos någon annan om det finns synnerlig anledning att anta att den sökte uppehåller sig där. Detsamma gäller i fråga om en tilltalad som söks för delgivning av stämning eller kallelse till förhandling, om försök till delgivning har misslyckats eller bedöms som utsiktslösa. Lag (2025:128).
+
+2 a § 
+För att söka efter någon som skall gripas, anhållas eller häktas som misstänkt för brott, för vilket inte är föreskrivet lindrigare straff än fängelse i fyra år, eller försök till sådant brott, får husrannsakan företas i transportmedel på viss plats, om det finns särskild anledning att anta att den sökte kan komma att passera platsen. Lag (1991:666).
+
+3 § 
+I en lokal som är tillgänglig för allmänheten får för ändamål som avses i 1 eller 2 § husrannsakan ske också i annat fall än som avses där.
+I en lokal som brukar användas gemensamt av personer som kan antas ägna sig åt brottslig verksamhet får för ändamål som avses i 1 eller 2 § husrannsakan ske, om det förekommer anledning att brott har förövats för vilket det är föreskrivet fängelse ett år eller däröver och det finns särskild anledning att anta att ändamålet med rannsakningen kommer att uppfyllas. Detta gäller dock inte lokal som huvudsakligen utgör bostad.
+Bestämmelsen i andra stycket gäller också utrymmen och fordon som finns i omedelbar anslutning till lokalen och brukas av dem som använder lokalen. Lag (1999:72).
+
+3 a § 
+Husrannsakan får beslutas endast om skälen för åtgärden uppväger det intrång eller men i övrigt som åtgärden innebär för den misstänkte eller för något annat motstående intresse. Lag (1989:650).
+
+4 § 
+Förordnande om husrannsakan meddelas, utom i fall som avses i tredje stycket, av undersökningsledaren, åklagaren eller rätten. Förordnande om husrannsakan för delgivning ska alltid meddelas av rätten. Kan i annat fall husrannsakan antas bli av stor omfattning eller medföra synnerlig olägenhet för den hos vilken åtgärden företas, bör, om det inte är fara i dröjsmål, åtgärden inte vidtas utan rättens förordnande.
+Fråga om husrannsakan får rätten ta upp på yrkande av undersökningsledaren eller åklagaren. Efter åtalet får rätten även på yrkande av målsägande eller självmant ta upp en sådan fråga. Fråga om husrannsakan för delgivning tas upp av rätten självmant eller på yrkande av Polismyndigheten eller åklagaren.
+Förordnande om husrannsakan för eftersökande av den som ska häktas enligt beslut som avses i 24 kap. 17 § tredje stycket eller hämtas till inställelse vid rätten meddelas av Polismyndigheten eller polisman enligt bestämmelser i polislagen (1984:387). Lag (2014:649).
+
+5 § 
+En polisman får företa husrannsakan utan förordnande enligt 4 §, om det är fara i dröjsmål. Detta gäller dock inte husrannsakan för delgivning. Lag (1995:637).
+
+6 § 
+Vid husrannsakan må olägenhet eller skada ej förorsakas utöver vad som är oundgängligen nödvändigt.
+Rum eller förvaringsställe må, om det erfordras, öppnas med våld. Har så skett, skall det efter förrättningen på lämpligt sätt åter tillslutas.
+Husrannsakan må ej utan särskilt skäl verkställas mellan klockan nio eftermiddagen och klockan sex förmiddagen.
+
+7 § 
+Vid husrannsakan skall såvitt möjligt ett av förrättningsmannen anmodat trovärdigt vittne närvara. Förrättningsmannen äge anlita erforderligt biträde av sakkunnig eller annan.
+Den, hos vilken husrannsakan företages, eller, om han ej är tillstädes, hans hemmavarande husfolk skall erhålla tillfälle att övervara förrättningen så ock att tillkalla vittne, dock utan att undersökningen därigenom uppehålles. Har varken han eller någon av hans husfolk eller av dem tillkallat vittne närvarit, skall han, så snart det kan ske utan men för utredningen, underrättas om den vidtagna åtgärden.
+Vid förrättningen må målsägande eller hans ombud tillåtas att närvara för att tillhandagå med nödiga upplysningar; dock skall tillses, att målsäganden eller ombudet icke i vidare mån än för ändamålet erfordras vinner kännedom om förhållande, som därvid yppas.
+
+8 § 
+Post- eller telegrafförsändelse, handelsbok eller annan enskild handling, som anträffas vid husrannsakan, må icke närmare undersökas, ej heller brev eller annan sluten handling öppnas i annan ordning än i 27 kap. 12 § första stycket sägs.
+
+9 § 
+Över husrannsakan skall föras protokoll, vari angives ändmålet med förrättningen och vad därvid förekommit.
+Den, hos vilken husrannsakan företagits, äge på begäran erhålla bevis därom, innehållande även uppgift å det brott misstanken avser.
+
+10 § 
+För ändamål, som sägs i 1 eller 2 §, äge undersökningsledaren eller åklagaren så ock polisman företaga undersökning å annat ställe än i 1 § avses, även om det icke är tillgängligt för allmänheten.Genomsökning på distans
+
+10 a § 
+Genomsökning på distans innebär att söka efter handlingar som finns lagrade i ett avläsningsbart informationssystem utanför den elektroniska kommunikationsutrustning som används för att utföra genomsökningen. Lag (2022:316).
+
+10 b § 
+Om det finns anledning att anta att ett brott har begåtts på vilket fängelse kan följa får en genomsökning på distans utföras för att söka efter handlingar som kan vara av betydelse för utredning om brottet eller om utvidgat förverkande enligt 36 kap. 6 § brottsbalken.
+Genomsökning på distans får utföras i ett avläsningsbart informationssystem som den som skäligen kan misstänkas för brottet kan antas ha använt. Även i annat fall får en genomsökning på distans utföras om det finns synnerlig anledning att anta att det går att påträffa handlingar som avses i första stycket.
+Genomsökning på distans får endast utföras genom autentisering i det avläsningsbara informationssystem som åtgärden avser. Lag (2024:784).
+
+10 c § 
+Genomsökning på distans får inte avse uppgifter som enligt 27 kap. 2 § hindrar beslag.
+Om det vid en genomsökning på distans kommer fram uppgifter som omfattas av första stycket ska genomsökningen omedelbart avbrytas i den del den avser sådana uppgifter. Lag (2022:316).
+
+10 d § 
+Beslut om genomsökning på distans fattas av undersökningsledaren, åklagaren eller rätten. En polisman får vidta åtgärden även utan ett sådant beslut, om det är fara i dröjsmål och genomsökningen inte kan antas bli av stor omfattning eller medföra synnerlig olägenhet för den som drabbas av åtgärden.
+Om genomsökningen kan antas bli av stor omfattning eller medföra synnerlig olägenhet för den som drabbas av åtgärden bör, om det inte är fara i dröjsmål, åtgärden inte vidtas utan rättens beslut.
+Fråga om genomsökning på distans får tas upp av rätten på begäran av undersökningsledaren eller åklagaren. Efter åtalet får rätten även på yrkande av målsäganden eller självmant ta upp en sådan fråga. Lag (2022:316).
+
+10 e § 
+Om en genomsökning på distans verkställs vid en husrannsakan ska 7 § tillämpas i fråga om rätt till närvaro vid genomsökningen.
+I andra fall än som avses i första stycket, får den närvara som kan antas ha använt det avläsningsbara informationssystem som genomsökningen avser, om det kan antas att det i informationssystemet finns uppgifter som enligt 27 kap. 2 § hindrar beslag.
+Det som sägs i första och andra styckena gäller inte om det finns särskilda skäl mot närvaro.
+I övrigt ska 27 kap. 11 b § tredje stycket och 11 c § tillämpas vid en genomsökning på distans. Lag (2022:316).
+
+10 f § 
+Om det kan antas att utredningen annars försvåras, är den som närvarar vid en genomsökning på distans skyldig att på tillsägelse tillfälligt lämna ifrån sig annan elektronisk kommunikationsutrustning än sådan som används för att utföra genomsökningen och som han eller hon bär med sig eller har på sig. Om han eller hon vägrar, får en polisman tillfälligt omhänderta utrustningen.
+Om det är nödvändigt för att söka efter sådan utrustning som anges i första stycket och det är föreskrivet fängelse för brottet, får en polisman kroppsvisitera den som är skäligen misstänkt för brottet. Någon annan än den som skäligen kan misstänkas för brottet får kroppsvisiteras endast om det finns synnerlig anledning att anta att utredningen annars kommer att försvåras. Lag (2022:316).
+
+10 g § 
+Om en genomsökning på distans har utförts utan att den som drabbats av åtgärden har varit närvarande ska han eller hon, så snart det kan ske utan men för utredningen, underrättas om åtgärden. Lag (2022:316).
+
+10 h § 
+En genomsökning på distans ska protokollföras. I protokollet ska följande anges:
+–ändamålet med åtgärden,
+–när åtgärden påbörjades och avslutades,
+–om åtgärder enligt 10 f § har vidtagits, och
+–vad som i övrigt förekommit vid genomsökningen.
+Den som har drabbats av en genomsökning på distans har rätt att på begäran få ett bevis om åtgärden. Beviset ska även innehålla uppgift om det brott som misstanken avser. Lag (2022:316).
+
+10 i § 
+Bestämmelserna i 1 § tredje stycket, 3 a § och 8 § om husrannsakan ska tillämpas även i fråga om genomsökning på distans. Lag (2022:316).
+
+Kroppsvisitation och kroppsbesiktning
+
+11 § 
+Om det finns anledning att anta att ett brott har begåtts på vilket fängelse kan följa, får kroppsvisitation göras på den som skäligen kan misstänkas för brottet för att söka efter föremål som kan tas i beslag eller i förvar eller som kan användas för att utföra en genomsökning på distans. Kroppsvisitation får också annars göras för att utröna omständigheter som kan vara av betydelse för utredning om brottet eller om utvidgat förverkande enligt 36 kap. 6 § brottsbalken.
+Någon annan än den som skäligen kan misstänkas för brottet får kroppsvisiteras endast om det finns synnerlig anledning att anta att det därigenom kommer att anträffas sådana föremål som avses i första stycket eller att det annars är av betydelse för utredningen om brottet eller om utvidgat förverkande enligt 36 kap. 6 § brottsbalken.
+Med kroppsvisitation avses en undersökning av kläder och annat som någon bär på sig samt av väskor, paket och andra föremål som någon har med sig. Lag (2024:784).
+
+12 § 
+Den som är skäligen misstänkt för ett brott på vilket fängelse kan följa, får kroppsbesiktigas
+1.för att söka efter föremål som kan tas i beslag eller i förvar eller som kan användas för att utföra en genomsökning på distans,
+2.för att utröna omständigheter som kan vara av betydelse för utredning om brottet eller om utvidgat förverkande enligt 36 kap. 6 § brottsbalken, eller
+3.för utredning om den misstänktes ålder, om åldern har betydelse för om påföljd får dömas ut eller betydelse för påföljdsfrågan i övrigt.
+Med kroppsbesiktning avses undersökning av människokroppens yttre och inre samt att prov tas från människokroppen och undersöks. En kroppsbesiktning får inte utföras så att den som undersöks riskerar framtida ohälsa eller skada.
+Bestämmelser om kroppsbesiktning genom prov för dna-analys finns i 12 a-12 c §§. Lag (2025:128).
+
+12 a § 
+Kroppsbesiktning genom ett prov för dna-analys får göras på den som är skäligen misstänkt för ett brott för vilket fängelse ingår i straffskalan
+1.för att utröna omständigheter som kan vara av betydelse för utredning om brottet eller om utvidgat förverkande enligt 36 kap. 6 § brottsbalken,
+2.för utredning om den misstänktes ålder, om åldern har betydelse för om påföljd får dömas ut eller betydelse för påföljdsfrågan i övrigt, eller
+3.för att registrera den misstänktes dna-profil i ett biometriregister som förs enligt lagen (2018:1693) om polisens behandling av personuppgifter inom brottsdatalagens område.
+Ett prov för dna-analys ska tas på den som är anhållen eller häktad misstänkt för brott.
+Om den misstänktes dna-profil redan finns i ett biometriregister, får ett nytt prov tas endast om det är av betydelse för utredningen eller om det finns särskilda skäl. Lag (2025:128).
+
+12 b § 
+Kroppsbesiktning genom ett prov för dna-analys får vid utredning om ett brott för vilket fängelse ingår i straffskalan göras på någon annan än den som är skäligen misstänkt, om det finns synnerlig anledning att anta att det är av betydelse för utredningen om brottet. Detta gäller inte den som är under 15 år. Lag (2025:128).
+
+12 c § 
+Kroppsbesiktning genom ett prov för dna-analys enligt 12 a och 12 b §§ ska göras genom att salivprov tas. Ett prov för dna-analys enligt 12 a § första stycket 1 och 2 får dock tas på annat sätt om det är av betydelse för utredningen. Lag (2025:128).
+
+13 § 
+I fråga om kroppsvisitation och kroppsbesiktning gäller i tillämpliga delar det som föreskrivs om husrannsakan i 3 a, 4, 8 och 9 §§. Om det är fara i dröjsmål, får en polisman besluta om kroppsvisitation och kroppsbesiktning. Ett beslut om att ta prov för dna-analys enligt 12 a § första stycket 3 får även fattas av Polismyndigheten.
+Kroppsvisitation och kroppsbesiktning som är av mera väsentlig omfattning ska verkställas inomhus och i ett avskilt rum eller i ett annat avskilt utrymme som är lämpligt. Om åtgärden utförs av någon annan än en läkare ska den som utför åtgärden se till att ett vittne närvarar, om det är möjligt. Blodprov får inte tas av någon annan än en läkare eller en legitimerad sjuksköterska. Annan mera ingående undersökning får utföras endast av läkare.
+Kroppsvisitation eller kroppsbesiktning av en kvinna får inte verkställas eller bevittnas av någon annan än en kvinna, läkare eller legitimerad sjuksköterska. Kroppsvisitation som enbart innebär att föremål som en kvinna har med sig undersöks och kroppsbesiktning som enbart innebär att blodprov, alkoholutandningsprov, salivprov för dna-analys eller hårprov tas får dock verkställas och bevittnas av en man. Lag (2025:128).
+
+13 a § 
+Den som ska kroppsvisiteras får hållas kvar för ändamålet upp till tre timmar eller, om det finns synnerliga skäl, ytterligare tre timmar.
+Den som ska kroppsbesiktigas får hållas kvar för ändamålet upp till sex timmar eller, om det finns synnerliga skäl, ytterligare sex timmar.
+En polisman får ta med den som ska kroppsvisiteras eller kroppsbesiktigas till den plats där åtgärden ska genomföras. Lag (2016:546).
+
+Upptagning av fingeravtryck och andra underlag
+
+14 § 
+Fingeravtryck, fotografi, video, röstprov och handstilsprov får tas av den som är skäligen misstänkt för ett brott för vilket fängelse ingår i straffskalan
+1.för att utröna omständigheter som kan vara av betydelse för utredning om brottet, eller
+2.för att registrera underlagen i ett biometriregister som förs enligt lagen (2018:1693) om polisens behandling av personuppgifter inom brottsdatalagens område.
+Avtryck av fot och öra får tas av den som är skäligen misstänkt för ett brott för vilket fängelse ingår i straffskalan för att utröna omständigheter som kan vara av betydelse för utredning om brottet.
+Fingeravtryck och fotografi av ansikte ska tas av den som är anhållen eller häktad misstänkt för brott.
+Om ett sådant underlag som avses i första stycket redan finns i ett biometriregister får en ny upptagning göras endast om det är av betydelse för utredningen om brottet eller om det finns särskilda skäl.
+Med fingeravtryck avses även handavtryck. Lag (2025:128).
+
+14 a § 
+Fingeravtryck och andra underlag som anges i 14 § får vid utredning om ett brott för vilket fängelse ingår i straffskalan tas av någon annan än den som är skäligen misstänkt, om det finns synnerlig anledning att anta att det är av betydelse för utredningen om brottet. Lag (2025:128).
+
+14 b § 
+I fråga om upptagning av fingeravtryck och andra underlag enligt 14 och 14 a §§ gäller i tillämpliga delar det som föreskrivs om husrannsakan i 3 a, 4 och 9 §§ och det som föreskrivs om kroppsvisitation och kroppsbesiktning i 13 a § andra och tredje styckena. Om det är fara i dröjsmål, får en polisman besluta om upptagning enligt 14 och 14 a §§. Ett beslut om en upptagning enligt 14 § första stycket 2 får även fattas av Polismyndigheten. Lag (2025:128).
+
+15 § 
+Hava i lag eller författning givits avvikande bestämmelser om husrannsakan, kroppsvisitation eller kroppsbesiktning, vare de gällande.

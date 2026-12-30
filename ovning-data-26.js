@@ -1,4 +1,4 @@
-/* Brottskatalog 2.9 – frågor till Lär dig brotten: brottsbalken 3 och 8 kap. och knivlagen.
+/* Brottskatalog 2.9 – frågor till Lär dig brotten: brottsbalken 3, 4, 6, 8, 9, 12 och 17 kap., knivlagen och tvångsmedlen i rättegångsbalken 23–28 kap.
  *
  * Varje fråga: t = typ (typ, grans, straff, vem, atal, stadie, ovrigt), n = nivå 1–3, q = frågan,
  * a = svarsalternativ som [text eller @brotts-id, förklaring]. Det FÖRSTA alternativet är det rätta; appen blandar ordningen.
@@ -3748,7 +3748,7 @@ ny('ringa-bedrageri',[
 {t:'typ',k:'e',n:1,q:'En man äter en trerättersmiddag för 650 kronor på en restaurang. När notan kommer går han på toaletten och smiter sedan ut genom bakdörren. Han har inte sagt något osant till personalen. Vilket brott?',a:[
  [K9.rbed,'Enligt 9 kap. 2 § andra stycket döms den som utan att göra rätt för sig tillgodogör sig förtäring som tillhandahålls under förutsättning av kontant betalning, oavsett om han vilseleder någon eller inte.'],
  ['Inget brott, han vilseledde ingen','Andra stycket gäller oavsett om någon vilseleds eller inte.'],
- ['@v03-ringa-stold','Maten serverades frivilligt till honom. Den särskilda regeln om att inte göra rätt för sig finns i 9 kap. 2 §.'],
+ ['@ringa-stold','Maten serverades frivilligt till honom. Den särskilda regeln om att inte göra rätt för sig finns i 9 kap. 2 §.'],
  [K9.bed,'Värdet är ringa, och då tillämpas 9 kap. 2 § andra stycket.']],s:'BrB 9:2'},
 {t:'typ',k:'e',n:1,q:'En kvinna åker taxi hem från krogen. Resan kostar 300 kronor. När bilen stannar öppnar hon dörren och springer därifrån utan att betala. Vilket brott?',a:[
  [K9.rbed,'Hon tillgodogör sig transport som tillhandahålls under förutsättning av kontant betalning utan att göra rätt för sig.'],
@@ -5012,5 +5012,365 @@ ny('v03-grovt-koppleri',[
  ['Fängelse i lägst fem och högst tolv år','Det är straffskalan för grov våldtäkt.']],s:'BrB 6:12'}]);
 farre['v03-grovt-koppleri']='Det lästa HD-avgörandet slutar i att brottet inte var grovt, och gränsen beror på vad som visas i det enskilda fallet. Därför finns inga typexempel.';
 
-window.BK_OVNING_DATA26={checked:'2026-12-30',skipAuto:['knivbrott','grovt-knivbrott','v04-arbetsmiljobrott'],sets,farre,lawHash:{"stold":"12re47o","ringa-stold":"ezxvqs","grov-stold":"1o4zpwa","inbrottsstold":"1lslh8a","ran":"gkb4qv","grovt-ran":"ie2h2q","v03-tillgrepp-av-fortskaffningsmedel":"ki26pu","v04-ringa-tillgrepp-av-fortskaffningsmedel":"18xnk76","v03-grovt-tillgrepp-av-fortskaffningsmedel":"1wsiglq","v03-egenmaktigt-forfarande":"aewgz0","v03-grovt-egenmaktigt-forfarande":"1kdyb8i","v03-sjalvtakt":"znn1wy","v03-olovlig-energiavledning":"3uerkq","v03-grov-olovlig-energiavledning":"1pjowi8","knivbrott":"eztiga","grovt-knivbrott":"1o4fe5a","v03-mord":"12xkom","v03-drap":"103qnjx","v03-barnadrap":"p31vty","misshandel":"4jx6cq","ringa-misshandel":"nvuoyy","grov-misshandel":"doituk","synnerligen-grov-misshandel":"1tvagkh","v03-vallande-till-annans-dod":"rl7qpf","v03-grovt-vallande-till-annans-dod":"1forh93","v03-vallande-till-kroppsskada-eller-sjukdom":"1x5cm81","v03-grovt-vallande-till-kroppsskada-eller-sjukdom":"1ao36qr","v03-framkallande-av-fara-for-annan":"lzsjb3","v04-arbetsmiljobrott":"9jbmjt","skadegorelse":"otaob1","ringa-skadegorelse":"1042wlx","grov-skadegorelse":"1aq2hxn","v03-averkan":"dnqt41","v03-tagande-av-olovlig-vag":"1yiyvzs","vald-hot-tjansteman":"11slseb","grovt-vald-hot-tjansteman":"1qrsshp","v05-angrepp-mot-tjansteman":"1k2owdx","v05-grovt-angrepp-mot-tjansteman":"wga18","forolampning-tjansteman":"16v0myr","valdsamt-motstand":"1t9h2n7","v03-overgrepp-i-rattssak":"11uixd8","v03-grovt-overgrepp-i-rattssak":"1kgpjon","v03-skyddande-av-brottsling":"mqatc9","v04-grovt-skyddande-av-brottsling":"m1y6u","v04-rymning":"1gixzca","v04-grov-rymning":"11wtik6","v03-framjande-av-flykt":"1y5jom8","v04-grovt-framjande-av-rymning-eller-flykt":"wf3efq","v15-cover-overtradelse-av-myndighets-bud":"15d3mhy","v15-cover-hindrande-av-forrattning":"1at1365","v03-foregivande-av-allman-stallning":"1rybgtp","v21-foregivande-av-allman-stallning-grovt":"1l3glxp","v05-otillborligt-verkande-vid-rostning":"1mnyjbz","v05-grovt-otillborligt-verkande-vid-rostning":"16kz9c1","v06-tagande-av-otillborlig-forman-vid-rostning":"1mnyjbz","v06-brott-mot-rosthemlighet":"t11fbl","v03-manniskorov":"1khe4qa","v21-manniskorov-mindre-grovt":"1bb5eyc","v03-manniskohandel":"2azynu","v21-manniskohandel-mindre-grovt":"ugt2xi","v03-manniskoexploatering":"1t7kj4y","v04-grov-manniskoexploatering":"1o52iq8","v03-olaga-frihetsberovande":"qto98o","v15-olaga-frihetsberovande-mindre-grovt":"gevhww","v05-barnfridsbrott":"1se291g","v05-grovt-barnfridsbrott":"nxui4o","v05-ringa-barnfridsbrott":"hgh5ok","v03-grov-fridskrankning":"1lv504b","v03-grov-kvinnofridskrankning":"1lv504b","v03-olaga-forfoljelse":"9wnwu9","v15-family-aktenskapstvang":"11ma1f4","v15-family-barnaktenskapsbrott":"11ma1f4","v15-family-aktenskapsresebrott":"9d37v1","v15-family-aktenskapsresebrott-mot-barn":"9d37v1","v15-hedersfortryck":"1ip86ms","v03-olaga-tvang":"1juubgc","v03-grovt-olaga-tvang":"1cgf46h","v15-oskuldskontroll":"1919bqz","v15-intygande-av-sexuell-oskuld":"gh3rph","v03-olaga-hot":"11b8pnw","v03-grovt-olaga-hot":"skndef","v03-krankande-fotografering":"ip1cts","v03-olovlig-identitetsanvandning":"17n32yy","v03-olaga-integritetsintrang":"1wcj09b","v03-grovt-olaga-integritetsintrang":"5w2mhn","hemfridsbrott":"1igo4ky","grovt-hemfridsbrott":"bmzqyv","olaga-intrang":"1igo4ky","grovt-olaga-intrang":"bmzqyv","v15-uppmaning-till-sjalvmord":"1kbd8pp","v15-oaktsam-uppmaning-till-sjalvmord":"a2vtbx","psykiskt-vald":"4bxcxy","ofredande":"yfnzb1","v03-brytande-av-post-eller-telehemlighet":"oi7pjv","v03-intrang-i-forvar":"9n1fw","v03-olovlig-avlyssning":"15mh0fx","v15-brb4-9b":"1rh5e0w","v03-dataintrang":"1pir9ke","v03-grovt-dataintrang":"w8kcv1","bedrageri":"1n9dvm9","ringa-bedrageri":"wb3gqg","grovt-bedrageri":"29iy9v","v04-grovt-fordringsbedrageri":"2ehi9v","v05-olovlig-befattning-med-betalningsverktyg":"1yzd9nq","v05-grov-olovlig-befattning-med-betalningsverktyg":"meel3n","v04-foretagskapning":"n4e9ux","v03-utpressning":"1d9vou9","v04-ringa-utpressning":"1knvv4w","v03-grov-utpressning":"r2ai07","v03-ocker":"1qs45u4","v04-grovt-ocker":"1selgc9","v03-haleri":"1sini0s","v03-grovt-haleri":"xgfytc","v03-haleriforseelse":"1o67k5v","v04-utforselhaleri":"6z3roy","v04-grovt-utforselhaleri":"fagxme","v05-oredligt-forfarande":"d2098x","v05-svindleri":"140egj0","v05-ringa-svindleri":"v9my24","v05-grovt-svindleri":"5ffnzk","v05-ockerpantning":"9wc7s5","v03-valdtakt":"t3ar6n","v21-valdtakt-mindre-grovt":"1bz522t","v03-grov-valdtakt":"7rcrim","v03-oaktsam-valdtakt":"1lcvrx4","v03-sexuellt-overgrepp":"sdwdv3","v21-sexuellt-overgrepp-mindre-grovt":"1xnksg4","v03-grovt-sexuellt-overgrepp":"1w9uv61","v03-oaktsamt-sexuellt-overgrepp":"13mp1c3","v03-valdtakt-mot-barn":"swewmw","v03-grov-valdtakt-mot-barn":"1g5rev","v03-sexuellt-utnyttjande-av-barn":"1avxo8z","v03-sexuellt-overgrepp-mot-barn":"f3mlxb","v21-sexuellt-overgrepp-mot-barn-mindre-grovt":"1awrwtq","v04-grovt-sexuellt-overgrepp-mot-barn":"l2ihj9","v15-family-samlag-med-avkomling":"zsnaxu","v15-family-samlag-med-syskon":"zsmj7l","v03-utnyttjande-av-barn-for-sexuell-posering":"9mo0vt","v04-grovt-utnyttjande-av-barn-for-sexuell-posering":"1c74vd3","v04-utnyttjande-av-barn-genom-kop-av-sexuell-handling":"mfuuun","v21-utnyttjande-av-barn-kop-mindre-grovt":"15bjsua","v03-sexuellt-ofredande":"61s14p","v04-grovt-sexuellt-ofredande":"ul10tp","v04-sexuellt-ofredande-mot-barn":"1kpirb6","v04-grovt-sexuellt-ofredande-mot-barn":"ul10tp","v04-kontakt-for-att-traffa-ett-barn-i-sexuellt-syfte":"153nm0m","v03-kop-av-sexuell-tjanst":"117qsaq","v03-koppleri":"11nq54b","v03-grovt-koppleri":"yk0449"}};
+// ---------- Öva tvångsmedel: rättegångsbalken 23–28 kap. och JO-beslut ----------
+// g = kapitel, k:'jo' = bedömningsfråga ur ett JO-beslut (JO:s egen sammanfattning läst), annars regelfråga ur lagtexten.
+const TV=[
+// RB 23 kap.
+{g:'RB 23 kap.',n:1,q:'En man har fått en kallelse till förhör på polisstationen, som ligger två mil från hans bostad. Han uteblir utan giltig orsak. Vad får göras?',a:[
+ ['Han får hämtas till förhöret','Den som utan giltig orsak inte följer en kallelse får hämtas, om förhöret ska hållas inom tio mil från bostaden eller den plats där han uppehöll sig när kallelsen togs emot.'],
+ ['Han får gripas','Gripande kräver skäl för anhållande enligt 24 kap. Att utebli från ett förhör räcker inte.'],
+ ['Ingenting, förhör är frivilliga','Den som uteblir utan giltig orsak får hämtas enligt 23 kap. 7 § första stycket.'],
+ ['Han får bara kallas på nytt vid vite','Vite är en möjlighet, men hämtning är också tillåten enligt 23 kap. 7 §.']],s:'RB 23:7'},
+{g:'RB 23 kap.',n:2,q:'När får någon hämtas till förhör utan att först ha kallats?',a:[
+ ['När brottet kan ge fängelse och det skäligen kan befaras att personen inte följer en kallelse eller försvårar utredningen','Det framgår av 23 kap. 7 § andra stycket. Personen ska också uppehålla sig inom tio mil, om det inte är av synnerlig vikt att förhöret hålls.'],
+ ['Alltid när utredaren bedömer att det går fortare att hämta personen än att skicka en kallelse och vänta på att den följs','Lagen kräver ett brott som kan ge fängelse och en konkret risk för att kallelsen inte följs eller att utredningen försvåras.'],
+ ['Bara när åklagaren redan har anhållit personen i hans eller hennes frånvaro','Den som ska anhållas hämtas inte till förhör. Hämtning har egna förutsättningar.'],
+ ['Aldrig, eftersom en skriftlig kallelse alltid måste ha delgetts personen först','23 kap. 7 § andra stycket tillåter hämtning utan kallelse under vissa förutsättningar.']],s:'RB 23:7'},
+{g:'RB 23 kap.',n:3,k:'jo',q:'En kvinna misstänks för att ha anordnat en allmän sammankomst utan tillstånd. Polisen beslutar att hon ska hämtas till förhör utan kallelse och gör fem dagar senare husrannsakan i hennes bostad för att hämta henne. Inget konkret talar för att hon inte skulle komma på en kallelse eller skulle försvåra utredningen. Hur bedömde JO besluten?',a:[
+ ['Besluten om hämtning utan kallelse och om husrannsakan saknade stöd i lag','JO fann att utredningen inte gav underlag för att det skäligen kunde befaras att hon inte skulle följa en kallelse eller skulle försvåra utredningen. JO betonade också att hämtning inte får användas i annat syfte än det lagstiftaren avsett.'],
+ ['Båda besluten var riktiga, eftersom det misstänkta brottet kan ge fängelse','Det räcker inte. Det måste också skäligen kunna befaras att kallelsen inte följs eller att utredningen försvåras.'],
+ ['Hämtningen var riktig men husrannsakan var fel','Husrannsakan för att söka efter den som ska hämtas förutsätter ett lagligt hämtningsbeslut. Båda besluten saknade stöd.'],
+ ['JO uttalade sig inte i sak','JO kritiserade Polismyndigheten för besluten och för bristfällig dokumentation.']],s:'JO dnr 5081-2020; RB 23:7'},
+{g:'RB 23 kap.',n:3,k:'jo',q:'En man grips som misstänkt för ett allvarligt brott på ett bristfälligt underlag. Efter en timme står det klart att skälen inte räcker för gripande. Polisen beslutar då i stället att han ska hämtas till förhör utan kallelse och håller kvar honom. Vad uttalade JO?',a:[
+ ['Hämtning till förhör får inte ersätta ett gripande som det saknas förutsättningar för','JO kritiserade både beslutet om gripande och beslutet om hämtning.'],
+ ['Det var rätt att byta till hämtning, som är det mindre ingripande tvångsmedlet','JO fann att hämtningsbeslutet var en förhastad åtgärd utan egna förutsättningar.'],
+ ['Hämtning till förhör utan kallelse är alltid tillåten vid allvarliga brott','Hämtning utan kallelse har egna förutsättningar i 23 kap. 7 § andra stycket.'],
+ ['Polisen borde själv ha beslutat att anhålla honom i stället','Anhållande beslutas av åklagare och kräver skäl som inte fanns.']],s:'JO dnr 4761-2013; RB 23:7 och 24:7'},
+{g:'RB 23 kap.',n:1,q:'En polispatrull kommer till en butik där en man just nu slår sönder inredningen. En kund som står bredvid och har sett allt vill gå hem. Vad gäller?',a:[
+ ['Kunden är skyldig att följa med till ett förhör som hålls omedelbart, och får annars tas med','Den som befinner sig på den plats där ett brott förövas är skyldig att följa med till ett förhör som hålls omedelbart därefter.'],
+ ['Kunden får gripas och hållas kvar i egenskap av vittne till brottet','Vittnen grips inte. Bestämmelsen i 23 kap. 8 § ger rätt att ta med personen till förhör.'],
+ ['Kunden får gå hem och kan bara kallas skriftligt till ett senare förhör','23 kap. 8 § ger rätt att kräva att personen följer med direkt.'],
+ ['Kunden får hållas kvar på platsen i upp till tolv timmar utan vidare','Skyldigheten att stanna för förhör är som huvudregel högst sex timmar enligt 23 kap. 9 §.']],s:'RB 23:8'},
+{g:'RB 23 kap.',n:2,q:'När gäller skyldigheten att följa med till förhör också den som befinner sig inom ett område i anslutning till den plats där ett brott nyligen har förövats?',a:[
+ ['När brottet har ett minimistraff på fängelse i fyra år, eller vid försök till ett sådant brott','Det framgår av 23 kap. 8 § andra stycket.'],
+ ['Vid alla brott som kan ge fängelse, och vid försök till sådana brott','Den utvidgade regeln kräver ett minimistraff på fyra års fängelse.'],
+ ['Bara vid mord, och inte vid försök till mord','Regeln gäller alla brott med minst fyra års minimistraff.'],
+ ['Aldrig, skyldigheten gäller bara den som är på själva brottsplatsen','Andra stycket utvidgar skyldigheten vid de allvarligaste brotten.']],s:'RB 23:8'},
+{g:'RB 23 kap.',n:1,q:'Hur länge är en vuxen som inte är anhållen eller häktad skyldig att stanna kvar för förhör?',a:[
+ ['Sex timmar, och den som kan misstänkas ytterligare sex timmar om det är av synnerlig vikt','Det framgår av 23 kap. 9 § första stycket.'],
+ ['Tolv timmar, oavsett om personen är misstänkt eller vittne','Förlängningen med sex timmar gäller bara den som kan misstänkas för brottet och kräver synnerlig vikt.'],
+ ['Tre timmar, och ytterligare tre timmar om det är av synnerlig vikt','Tre timmar gäller för den som är under femton år.'],
+ ['Tills förhörsledaren bedömer att förhöret är klart','Lagen sätter en yttersta gräns.']],s:'RB 23:9'},
+{g:'RB 23 kap.',n:2,q:'Hur länge är ett barn under femton år som huvudregel skyldigt att stanna kvar för förhör?',a:[
+ ['Tre timmar','Det framgår av 23 kap. 9 § andra stycket. Tiden kan förlängas om det är av synnerlig vikt för utredningen.'],
+ ['Sex timmar','Sex timmar är huvudregeln för den som har fyllt femton år.'],
+ ['En timme','Huvudregeln för barn under femton år är tre timmar.'],
+ ['Barn under femton år får inte förhöras','De får förhöras, men tiden är kortare.']],s:'RB 23:9'},
+{g:'RB 23 kap.',n:3,k:'jo',q:'En man misstänks för att ha använt narkotika, tas med till förhör och kroppsbesiktigas. När provet är taget hålls han kvar i nästan tre timmar innan han förhörs. Under tiden gör polisen husrannsakan i hans bostad. Hur bedömde JO kvarhållandet?',a:[
+ ['Det fanns inte förutsättningar att ta med honom till förhör eller att hålla kvar honom','JO fann betydande fel och fick intrycket att polisen ville genomföra husrannsakan utan att han kunde närvara, vilket JO betecknade som allvarligt.'],
+ ['Det var tillåtet, eftersom sextimmarsgränsen inte hade passerats','Sextimmarsgränsen är en yttersta gräns. Det måste finnas förutsättningar för förhöret och för att hålla kvar personen.'],
+ ['Det var tillåtet, eftersom husrannsakan i hans bostad pågick','Att hålla kvar någon för att han inte ska kunna närvara vid en husrannsakan är inte ett godtagbart syfte.'],
+ ['JO kritiserade bara att åtgärderna var bristfälligt dokumenterade','JO kritiserade också kroppsvisitationen, beslaget av telefonen, medtagandet och kvarhållandet.']],s:'JO dnr 7330-2016; RB 23:8, 23:9 och 28:7'},
+{g:'RB 23 kap.',n:2,q:'En misstänkt som ska förhöras har sin mobiltelefon i fickan. När får polisen kräva att han tillfälligt lämnar ifrån sig den?',a:[
+ ['När det kan antas att utredningen annars försvåras','Det framgår av 23 kap. 9 a §. Vägrar han får en polisman tillfälligt omhänderta utrustningen.'],
+ ['Alltid under ett förhör','Lagen kräver att det kan antas att utredningen annars försvåras.'],
+ ['När förhörsledaren inte vill bli inspelad','Bestämmelsen är till för att hindra att utredningen försvåras, inte för att hindra inspelning.'],
+ ['Aldrig utan beslut om beslag','23 kap. 9 a § ger en egen rätt till tillfälligt omhändertagande.']],s:'RB 23:9 a'},
+{g:'RB 23 kap.',n:3,k:'jo',q:'En misstänkt vill spela in sitt eget förhör med mobiltelefonen. Polisen säger nej, tar telefonen ifrån honom med hänvisning till 23 kap. 9 a § och söker igenom hans jacka. Det finns ingen risk att han försvårar utredningen. Hur bedömde JO åtgärderna?',a:[
+ ['De saknade lagstöd: bestämmelsen är inte till för att hindra att förhöret spelas in','JO fann att polisen varken hade rätt att omhänderta telefonen eller att söka igenom jackan. Bestämmelsen kan enligt JO inte användas för att upprätthålla ordningen vid förhöret eller för att förhörsledaren tycker att en inspelning är obehaglig.'],
+ ['De var tillåtna, eftersom den som hörs inte får spela in sitt förhör','Bestämmelsen syftar till att hindra att utredningen försvåras genom kommunikation med andra.'],
+ ['Omhändertagandet var tillåtet, men inte genomsökningen av jackan','Ingen av åtgärderna hade stöd i lag.'],
+ ['De var tillåtna, eftersom telefonen kunde ha tagits i beslag','Polisen åberopade 23 kap. 9 a §, och förutsättningarna där var inte uppfyllda.']],s:'JO dnr 8063-2019; RB 23:9 a'},
+{g:'RB 23 kap.',n:2,q:'En polisman griper en person på bar gärning innan någon har beslutat att inleda förundersökning. Vad gäller om förundersökningen?',a:[
+ ['Förundersökningen inleds genom att polismannen beslutar om och verkställer tvångsmedlet','Det framgår av 23 kap. 3 § första stycket, med vissa undantag.'],
+ ['Gripandet är ogiltigt utan ett föregående beslut om förundersökning','Tvångsmedlet inleder i sig förundersökningen.'],
+ ['Förundersökning inleds först när åklagaren har anhållit personen','Den inleds redan genom polismannens användning av tvångsmedlet.'],
+ ['Ingen förundersökning behövs vid gripande','Förundersökningen inleds genom tvångsmedlet.']],s:'RB 23:3'},
+{g:'RB 23 kap.',n:2,q:'När ska den som är misstänkt för brott underrättas om misstanken?',a:[
+ ['När han eller hon har blivit skäligen misstänkt för brottet, i samband med förhöret','Det framgår av 23 kap. 18 §.'],
+ ['Först när åklagaren väcker åtal för brottet','Underrättelsen ska ske redan när den skäligen misstänkte hörs.'],
+ ['Bara om den misstänkte själv frågar vad saken gäller','Underrättelsen är en skyldighet för utredaren.'],
+ ['Först vid slutdelgivningen, när förundersökningen är klar och den misstänkte får ta del av hela utredningen','Då sker slutdelgivning. Misstanken ska delges tidigare.']],s:'RB 23:18'},
+{g:'RB 23 kap.',n:3,k:'jo',q:'En sextonåring hämtas till förhör och hans mobiltelefon tas i beslag. Redan vid hämtningen frågar polisen efter pinkoden, innan han har delgetts misstanke och fått veta att han har rätt att vara tyst. Vad uttalade JO?',a:[
+ ['Frågan får ställas, men den bör ställas inom ett förhör, efter delgivning av misstanke och information om rättigheter','JO fann att agerandet äventyrade rätten till en rättvis rättegång och inte var förenligt med barnkonventionen. Den misstänkte ska enligt JO också kunna ha en försvarare närvarande.'],
+ ['Polisen får aldrig fråga en misstänkt om koden till en beslagtagen telefon','JO uttalade att frågan får ställas, men inom ramen för ett förhör.'],
+ ['Den misstänkte är skyldig att uppge koden när telefonen har tagits i beslag, och frågan får därför ställas när som helst','Den misstänkte har rätt att vara tyst och behöver inte bidra till utredningen av sin egen skuld.'],
+ ['Frågan var oproblematisk, eftersom telefonen redan var tagen i beslag','Uppgiften om lösenordet är enligt JO en del av utredningen av brottet.']],s:'JO dnr 2426-2022; RB 23:18'},
+{g:'RB 23 kap.',n:3,k:'jo',q:'En sjuttonåring som misstänks för ringa narkotikabrott säger att han inte vill förhöras utan försvarare och namnger den advokat han vill ha. Polisen håller ändå förhöret utan försvarare. Hur bedömde JO det?',a:[
+ ['Polisen respekterade inte hans rätt till försvarare, och det var inte förenligt med barnets bästa','JO kritiserade Polismyndigheten.'],
+ ['Det var tillåtet att hålla förhöret, eftersom brottet var ringa','Rätten att ha försvarare närvarande vid förhör gäller den misstänkte även vid mindre allvarliga brott.'],
+ ['Det var tillåtet, eftersom han hade fyllt femton år och var straffmyndig','Hans ålder gjorde tvärtom rätten till försvarare särskilt viktig.'],
+ ['Förhöret fick hållas utan försvarare, men det borde ha spelats in','JO:s kritik gällde att förhöret hölls utan försvarare.']],s:'JO dnr 4030-2024; RB 23:10'},
+// RB 24 kap.
+{g:'RB 24 kap.',n:1,q:'Vilka är de tre särskilda häktningsskälen i 24 kap. 1 §?',a:[
+ ['Risk för att den misstänkte avviker, försvårar utredningen eller fortsätter sin brottsliga verksamhet','De brukar kallas flyktfara, kollusionsfara och recidivfara.'],
+ ['Risk för att den misstänkte hotar vittnen, saknar bostad eller är påverkad','Lagen anger flyktfara, kollusionsfara och recidivfara.'],
+ ['Brottets svårhet, den misstänktes ålder och allmänhetens förtroende','Det är inte de tre häktningsskälen.'],
+ ['Att brottet är erkänt, att bevisningen är stark och att straffet blir fängelse','Häktningsskälen gäller risker, inte bevisläget.']],s:'RB 24:1'},
+{g:'RB 24 kap.',n:1,q:'Vilken misstankegrad och vilken straffskala kräver huvudregeln om häktning i 24 kap. 1 § första stycket?',a:[
+ ['Sannolika skäl och ett brott med fängelse i ett år eller mer i straffskalan','Dessutom krävs något av de särskilda häktningsskälen.'],
+ ['Skälig misstanke och ett brott för vilket fängelse kan följa','Skälig misstanke räcker bara enligt 24 kap. 3 §, när det är av synnerlig vikt att personen tas i förvar.'],
+ ['Sannolika skäl och ett brott med minst två års minimistraff','Kravet är att fängelse i ett år eller mer är föreskrivet för brottet.'],
+ ['Tillräckliga skäl för åtal och ett brott som kan ge fängelse','Det är kravet för åtal, inte för häktning.']],s:'RB 24:1'},
+{g:'RB 24 kap.',n:2,q:'När ska häktning ske, om det inte är uppenbart att skäl till häktning saknas?',a:[
+ ['Bland annat när brottet har ett minimistraff på fängelse i ett år och sex månader','Det framgår av 24 kap. 1 § andra stycket i dess nuvarande lydelse. Regeln gäller också vissa förstadier och bland annat grov fridskränkning.'],
+ ['Bara när brottet har ett minimistraff på fängelse i två år','Gränsen är numera ett år och sex månader.'],
+ ['Vid alla brott som har fängelse i straffskalan','Presumtionen gäller bara de allvarligare brotten som räknas upp i andra stycket.'],
+ ['Aldrig, rätten avgör alltid fritt om någon ska häktas','Andra stycket innehåller en presumtion för häktning.']],s:'RB 24:1'},
+{g:'RB 24 kap.',n:2,q:'En person misstänks för ett brott som bara kan ge böter. Han är okänd och vägrar säga vad han heter och var han bor. Kan han häktas?',a:[
+ ['Ja, den som är okänd och vägrar uppge namn och hemvist får häktas oavsett brottets beskaffenhet','Det framgår av 24 kap. 2 §. Proportionalitetsprincipen gäller ändå. Det krävs sannolika skäl för misstanken.'],
+ ['Nej, häktning är aldrig möjlig när brottet bara kan ge böter','24 kap. 2 § gäller oberoende av brottets beskaffenhet.'],
+ ['Ja, men bara om han dessutom är utländsk medborgare','Medborgarskapet avgör inte.'],
+ ['Nej, polisen får bara fotografera honom och ta hans fingeravtryck för att kunna fastställa vem han är','24 kap. 2 § ger en möjlighet till häktning.']],s:'RB 24:2'},
+{g:'RB 24 kap.',n:3,k:'jo',q:'Tre kvinnor misstänks för en förseelse mot lokala ordningsföreskrifter, som bara kan ge penningböter. De saknar hemvist i Sverige, och polisen griper dem för att de annars kan lämna landet. Hur bedömde JO gripandena?',a:[
+ ['Det var oförenligt med proportionalitetsprincipen att gripa dem för en förseelse som bara kan ge penningböter','JO kritiserade polisen. Att 24 kap. 2 § formellt kan vara tillämplig räcker inte, eftersom åtgärden också måste vara proportionerlig.'],
+ ['Gripandena var riktiga, eftersom 24 kap. 2 § gäller oberoende av brottets beskaffenhet','Också då måste skälen för åtgärden uppväga intrånget.'],
+ ['Gripandena var fel eftersom utlänningar inte får gripas','Skälet var proportionaliteten, inte kvinnornas hemvist.'],
+ ['JO godtog gripandena men kritiserade dokumentationen','JO fann gripandena oproportionerliga.']],s:'JO dnr 457-2014; RB 24:2 och 24:7'},
+{g:'RB 24 kap.',n:1,q:'Vem beslutar om anhållande?',a:[
+ ['Åklagaren','Det framgår av 24 kap. 6 § tredje stycket.'],
+ ['Polisen','En polisman får gripa i brådskande fall, men anhållande beslutas av åklagare.'],
+ ['Rätten','Rätten beslutar om häktning.'],
+ ['Undersökningsledaren, oavsett om det är polis eller åklagare','Beslutet är förbehållet åklagaren.']],s:'RB 24:6'},
+{g:'RB 24 kap.',n:1,q:'När får en polisman gripa en misstänkt utan att åklagaren har beslutat om anhållande?',a:[
+ ['När det finns skäl att anhålla personen och fallet är brådskande','Det framgår av 24 kap. 7 § första stycket.'],
+ ['Alltid när någon är skäligen misstänkt för ett brott','Det krävs skäl för anhållande och att fallet är brådskande.'],
+ ['Bara när personen påträffas på bar gärning eller flyende fot','På bar gärning får var och en gripa. En polisman får också gripa i brådskande fall när det finns anhållningsskäl.'],
+ ['Bara efter ett muntligt besked från rätten','Rätten beslutar om häktning, inte om gripande.']],s:'RB 24:7'},
+{g:'RB 24 kap.',n:3,k:'jo',q:'En polis för ut en man från en nattklubb och misstänker att mannens dyra klocka kommer från brott. Polisen hinner ringa flera samtal men kontaktar inte åklagare, utan griper själv mannen. Vad uttalade JO?',a:[
+ ['Åklagaren skulle ha prövat frågan: fallet är inte brådskande när det finns tid att kontakta åklagare','JO uttalade att gripande är en provisorisk åtgärd i avvaktan på åklagarens beslut.'],
+ ['Gripandet var riktigt, eftersom polisen alltid får gripa vid skälig misstanke','Polismans gripande förutsätter ett brådskande fall.'],
+ ['Gripandet var fel eftersom häleri inte kan leda till gripande','JO:s kritik gällde att åklagaren inte kontaktades trots att det fanns tid, inte vilket brott misstanken avsåg.'],
+ ['JO uttalade sig bara om beslaget','Beslaget hade prövats av domstol. JO:s granskning gällde gripandet.']],s:'JO dnr 2676-2022; RB 24:7'},
+{g:'RB 24 kap.',n:1,q:'En butiksvakt ser en person springa från butiken med varor som han just har tagit utan att betala. Brottet kan ge fängelse. Får en privatperson gripa honom?',a:[
+ ['Ja, var och en får gripa den som påträffas på bar gärning, om brottet kan ge fängelse','Det framgår av 24 kap. 7 § andra stycket. Detsamma gäller den som påträffas på flyende fot. Den gripne ska skyndsamt överlämnas till närmaste polisman.'],
+ ['Nej, bara poliser får gripa den som misstänks för brott','Envarsgripande är tillåtet enligt 24 kap. 7 § andra stycket.'],
+ ['Ja, men rätten gäller bara ordningsvakter och väktare i tjänst','Rätten gäller var och en.'],
+ ['Ja, och den gripne får hållas kvar tills ägaren har fått tillbaka varorna','Den gripne ska skyndsamt överlämnas till polis.']],s:'RB 24:7'},
+{g:'RB 24 kap.',n:2,q:'Vad ska ske så snart som möjligt när en polisman har gripit någon?',a:[
+ ['Den gripne ska förhöras, och gripandet ska skyndsamt anmälas till åklagaren','Det framgår av 24 kap. 8 § andra stycket. Åklagaren ska efter förhöret omedelbart besluta om den misstänkte ska anhållas.'],
+ ['Den gripne ska föras till häkte i väntan på rättens prövning','Till häkte förs den som har häktats.'],
+ ['Rätten ska underrättas om gripandet inom ett dygn','Det är åklagaren som ska underrättas skyndsamt.'],
+ ['Den gripne ska friges om förhör inte har hållits inom sex timmar','Någon sådan regel finns inte. Åklagaren ska omedelbart besluta om anhållande efter förhöret.']],s:'RB 24:8'},
+{g:'RB 24 kap.',n:3,k:'jo',q:'En femtonåring grips för försök till stöld ur ett skåp på ett badhus. Förhöret börjar nästan fem timmar efter gripandet, och först en timme därefter anmäls gripandet till åklagaren. Hur bedömde JO polisens hantering?',a:[
+ ['Den höll inte skyndsamhetskravet: är den gripne under arton år ska åklagaren underrättas snarast','JO kritiserade också två åklagare för att femtonåringen anhölls och för att anhållandet inte hävdes tidigare. JO uttalade att anmälan ofta bör göras redan före förhöret när den gripne är ung.'],
+ ['Den var riktig, eftersom förhöret måste hållas före anmälan till åklagaren','JO uttalade att anmälan till åklagaren ofta bör ske redan innan förhöret har hållits när den gripne är ung.'],
+ ['Den var riktig, eftersom lagen inte anger någon frist i timmar','Lagen kräver att anmälan görs skyndsamt, och det kravet var inte uppfyllt.'],
+ ['JO kritiserade bara åklagarna, inte polisens hantering','Också Polismyndigheten kritiserades för dröjsmålet.']],s:'JO dnr 6383-2014; RB 24:8'},
+{g:'RB 24 kap.',n:2,q:'Får polisen själv häva ett gripande?',a:[
+ ['Ja, före underrättelsen till åklagaren, om det är uppenbart att skäl för fortsatt frihetsberövande saknas','Det framgår av 24 kap. 8 § tredje stycket. Polismyndigheten får häva gripandet, och i omedelbar anslutning till gripandet även den polisman som fattade beslutet.'],
+ ['Nej, när någon väl är gripen får beslutet bara hävas av åklagaren, som ska underrättas skyndsamt','Före underrättelsen till åklagaren får polisen häva gripandet under de angivna förutsättningarna.'],
+ ['Nej, ett gripande kan bara hävas av rätten efter förhandling','Rätten prövar häktning, inte gripande.'],
+ ['Ja, när som helst och utan några särskilda förutsättningar','Det krävs att det är uppenbart att skäl för fortsatt frihetsberövande saknas och att åklagaren ännu inte har underrättats.']],s:'RB 24:8'},
+{g:'RB 24 kap.',n:1,q:'Vad ska den som grips få besked om?',a:[
+ ['Det brott som han eller hon är misstänkt för och grunden för frihetsberövandet','Det framgår av 24 kap. 9 §.'],
+ ['Hela det förundersökningsmaterial som finns mot honom eller henne','Den gripne ska få besked om brottet och grunden för frihetsberövandet.'],
+ ['Ingenting förrän en försvarare har kommit till platsen','Beskedet ska lämnas när personen grips.'],
+ ['Bara namnet på den polis som har fattat beslutet','Brottet och grunden för frihetsberövandet ska anges.']],s:'RB 24:9'},
+{g:'RB 24 kap.',n:2,q:'När ska åklagaren senast begära den anhållne häktad?',a:[
+ ['Senast klockan tolv tredje dagen efter anhållningsbeslutet','Det framgår av 24 kap. 12 §. Annars ska anhållandet omedelbart hävas. Framställningen ska göras utan dröjsmål.'],
+ ['Senast klockan tolv dagen efter anhållningsbeslutet','Fristen är klockan tolv tredje dagen efter anhållningsbeslutet.'],
+ ['Senast en vecka efter anhållningsbeslutet','Fristen är klockan tolv tredje dagen efter anhållningsbeslutet.'],
+ ['Senast fyra dygn efter att personen greps','Fyra dygn är den yttersta gränsen för när häktningsförhandlingen ska hållas.']],s:'RB 24:12'},
+{g:'RB 24 kap.',n:2,q:'Vem har rätt att få veta att en person har gripits?',a:[
+ ['Den frihetsberövade har rätt att så snart som möjligt få en nära anhörig underrättad','Det framgår av 24 kap. 21 a §. Underrättelsen får skjutas upp om det är nödvändigt för att utredningen inte väsentligen ska försvåras.'],
+ ['Ingen får underrättas förrän förundersökningen är avslutad','Huvudregeln är att en anhörig ska underrättas så snart som möjligt.'],
+ ['Bara den frihetsberövades arbetsgivare ska underrättas','Rätten gäller en närmaste anhörig eller någon annan som står särskilt nära.'],
+ ['Alla som ringer till polisen och frågar efter personen','Rätten gäller den frihetsberövade och avser en närstående.']],s:'RB 24:21 a'},
+// RB 25–26 kap.
+{g:'RB 25–26 kap.',n:2,q:'En person är skäligen misstänkt för ett brott som kan ge fängelse, och det finns en risk att han avviker. Det finns i övrigt ingen anledning att anhålla eller häkta honom. Vilka mindre ingripande åtgärder anger 25 kap.?',a:[
+ ['Reseförbud eller anmälningsskyldighet','Det framgår av 25 kap. 1 §.'],
+ ['Kvarstad eller förvar av egendom','Kvarstad gäller egendom och regleras i 26 kap.'],
+ ['Hämtning till förhör utan kallelse','Hämtning regleras i 23 kap. och har ett annat syfte.'],
+ ['Kontaktförbud eller tillträdesförbud','Kontaktförbud och tillträdesförbud regleras i särskilda lagar och har andra syften.']],s:'RB 25:1'},
+{g:'RB 25–26 kap.',n:2,q:'Vem beslutar om reseförbud?',a:[
+ ['Åklagaren eller rätten','Det framgår av 25 kap. 3 §.'],
+ ['En polisman på platsen','Reseförbud beslutas av åklagare eller rätten.'],
+ ['Polismyndigheten','Reseförbud beslutas av åklagare eller rätten.'],
+ ['Bara rätten','Också åklagaren får besluta om reseförbud.']],s:'RB 25:3'},
+{g:'RB 25–26 kap.',n:2,q:'Vad är syftet med kvarstad enligt 26 kap.?',a:[
+ ['Att säkra betalning av till exempel böter, skadestånd eller värdet av förverkad egendom','Det krävs skälig misstanke och att det skäligen kan befaras att han undandrar sig att betala.'],
+ ['Att säkra föremål som kan ha betydelse som bevis i utredningen','Bevisning säkras genom beslag enligt 27 kap.'],
+ ['Att hindra den misstänkte från att lämna landet före rättegången','Det är syftet med reseförbud.'],
+ ['Att straffa den misstänkte redan innan domen har fallit','Kvarstad är en säkerhetsåtgärd, inte ett straff.']],s:'RB 26:1'},
+{g:'RB 25–26 kap.',n:3,q:'Vid en husrannsakan hos en person som misstänks för grovt bedrägeri hittar polisen 300 000 kronor i kontanter. Det finns inget som tyder på att just de pengarna kommer från brottet, men det kan befaras att han gör sig av med dem för att slippa betala skadestånd. Det är fara i dröjsmål. Vad får en polisman göra?',a:[
+ ['Ta pengarna i förvar och skyndsamt anmäla det till åklagaren','Det framgår av 26 kap. 3 §. Kvarstad beslutas sedan av rätten. Åklagaren prövar omedelbart om pengarna ska förbli i förvar.'],
+ ['Själv besluta om kvarstad på pengarna och anmäla det till rätten','Kvarstad beslutas av rätten.'],
+ ['Ingenting, eftersom pengarna inte är bevis i utredningen','Förvar enligt 26 kap. 3 § syftar till att säkra betalning, inte bevisning.'],
+ ['Besluta att pengarna är förverkade och ta hand om dem','Förverkande beslutas inte av en polisman på platsen.']],s:'RB 26:3'},
+// RB 27 kap.
+{g:'RB 27 kap.',n:1,q:'När får ett föremål tas i beslag?',a:[
+ ['När det skäligen kan antas ha betydelse för utredningen, vara frånhänt någon genom brott eller kunna förverkas','Det är tre av de fem punkterna i 27 kap. 1 §. De två andra gäller föremål som kan användas för en genomsökning på distans och föremål som har betydelse för en utredning om förverkande.'],
+ ['Bara när föremålet tillhör den som är misstänkt för brottet','Vem som äger föremålet avgör inte.'],
+ ['Bara när brottet har fängelse i ett år eller mer i straffskalan','Något sådant allmänt krav finns inte för beslag.'],
+ ['När polisen bedömer att föremålet behövs i den egna verksamheten eller annars kan komma till nytta för utredare','Beslag kräver något av de ändamål som anges i lagen.']],s:'RB 27:1'},
+{g:'RB 27 kap.',n:1,q:'En polisman genomför en laglig kroppsvisitation och hittar en påse med narkotika. Behöver han ett särskilt beslut av undersökningsledaren för att ta påsen i beslag?',a:[
+ ['Nej, den som lagligen verkställer en kroppsvisitation får ta föremål som påträffas i beslag','Det framgår av 27 kap. 4 § första stycket. Detsamma gäller vid gripande, husrannsakan och kroppsbesiktning.'],
+ ['Ja, undersökningsledaren måste alltid besluta om beslaget först','Vid en laglig kroppsvisitation får den som verkställer åtgärden själv ta föremålet i beslag.'],
+ ['Ja, om föremålets värde överstiger 1 000 kronor','Någon värdegräns finns inte.'],
+ ['Nej, men beslaget måste godkännas av rätten samma dag','Någon sådan regel finns inte.']],s:'RB 27:4'},
+{g:'RB 27 kap.',n:2,q:'En polisman ser ett föremål som bör tas i beslag, utan att han håller på med ett gripande, en husrannsakan eller en kroppsvisitation. Vad gäller?',a:[
+ ['Undersökningsledaren eller åklagaren beslutar, men vid fara i dröjsmål får polismannen själv ta föremålet','Det framgår av 27 kap. 4 § andra och tredje styckena. Ett eget beslag ska skyndsamt anmälas.'],
+ ['Polismannen får aldrig ta föremålet utan ett beslut från åklagaren','Vid fara i dröjsmål får han det.'],
+ ['Polismannen får alltid ta föremålet på eget ansvar och behöver inte anmäla det till någon i efterhand','Utan fara i dröjsmål krävs beslut av undersökningsledaren eller åklagaren, och ett eget beslag ska anmälas skyndsamt.'],
+ ['Bara rätten får besluta om beslag i den situationen','Undersökningsledaren eller åklagaren får besluta.']],s:'RB 27:4'},
+{g:'RB 27 kap.',n:2,q:'Vilka handlingar får inte tas i beslag enligt 27 kap. 2 §?',a:[
+ ['Handlingar som kan antas innehålla sådant som till exempel en advokat eller läkare inte får vittna om','Det är beslagsförbudet i 27 kap. 2 §. Förbudet gäller när handlingen innehas av den personen eller av den som tystnadsplikten gäller till förmån för.'],
+ ['Alla privata brev, dagböcker och andra personliga anteckningar som den misstänkte själv har skrivit','Beslagsförbudet gäller handlingar som omfattas av vissa yrkesgruppers tystnadsplikt.'],
+ ['Alla handlingar som tillhör någon annan än den misstänkte','Ägandet avgör inte.'],
+ ['Alla handlingar som bara finns i elektronisk form','Formen avgör inte.']],s:'RB 27:2'},
+{g:'RB 27 kap.',n:3,k:'jo',q:'I en beslagtagen mobiltelefon hittar polisen sms som mannen har skickat till sin tidigare försvarare, med uppgifter han anförtrott henne som försvarare. Polisen skriver promemorior om innehållet, och åklagaren åberopar sms:en som bevis. Vad uttalade JO?',a:[
+ ['Uppgifterna omfattades av beslagsförbudet och skulle inte ha lästs, skrivits ut eller använts','JO kritiserade både Polismyndigheten och åklagaren. Den som söker igenom en telefon måste enligt JO vara uppmärksam på sådan information.'],
+ ['Det var tillåtet, eftersom telefonen var lagligen beslagtagen','Beslagsförbudet gäller också information som påträffas i en lagligen beslagtagen telefon.'],
+ ['Det var tillåtet, eftersom advokaten inte längre var hans försvarare','Uppgifterna hade anförtrotts henne som försvarare och omfattades av förbudet.'],
+ ['Polisen fick läsa och dokumentera dem, men åklagaren fick inte åberopa dem','Också polisens hantering kritiserades.']],s:'JO dnr 1447-2018; RB 27:2'},
+{g:'RB 27 kap.',n:3,k:'jo',q:'En man misstänks för ringa narkotikabrott genom eget bruk och får lämna urinprov. Samtidigt tar polisen hans mobiltelefon i beslag och går igenom den på platsen. Inget konkret talar för att telefonens innehåll behövs som bevis. Hur bedömde JO beslaget?',a:[
+ ['Förutsättningar saknades: behovet var inte konkret och åtgärden inte proportionerlig','JO kritiserade Polismyndigheten för beslaget och undersökningen av telefonen.'],
+ ['Det var riktigt, eftersom en telefon alltid kan ha betydelse för utredningen','Det krävs ett konkret behov i det enskilda fallet och att åtgärden är proportionerlig.'],
+ ['Det var fel eftersom telefoner aldrig får beslagtas vid ringa brott','JO:s bedömning byggde på behovet och proportionaliteten i det enskilda fallet.'],
+ ['JO kritiserade bara att genomsökningen gjordes på platsen','Kritiken gällde att förutsättningar saknades för både beslaget och undersökningen.']],s:'JO dnr 3535-2024; RB 27:1'},
+{g:'RB 27 kap.',n:2,q:'Vad har den som har drabbats av ett beslag rätt att få på begäran?',a:[
+ ['Ett bevis om beslaget, med uppgift om det brott som misstanken avser','Det framgår av 27 kap. 13 §. Beslaget ska också protokollföras.'],
+ ['Föremålet tillbaka inom ett dygn om åtal inte har väckts','Någon sådan regel finns inte.'],
+ ['Ersättning som motsvarar föremålets värde','Beslag ger inte rätt till ersättning på begäran.'],
+ ['Ingenting förrän åtal har väckts i målet','Beviset ska lämnas på begäran.']],s:'RB 27:13'},
+{g:'RB 27 kap.',n:2,q:'Polisen har beslagtagit en mobiltelefon som låses upp med ansiktsigenkänning. Den misstänkte vägrar medverka. Vad gäller?',a:[
+ ['Han är skyldig att medverka, och om han vägrar får en polisman genomföra autentiseringen','Det framgår av 27 kap. 17 f §, om genomsökningen annars försvåras. Bestämmelsen gäller biometri, inte lösenord.'],
+ ['Polisen får inte göra något utan hans frivilliga medverkan','27 kap. 17 f § ger rätt att genomföra biometrisk autentisering.'],
+ ['Han kan föreläggas vid vite att låsa upp telefonen','Lagen anger att polismannen får genomföra autentiseringen.'],
+ ['Han är skyldig att i stället uppge telefonens pinkod, eftersom biometrisk upplåsning inte får tvingas fram','Bestämmelsen gäller biometrisk autentisering. Den misstänkte är inte skyldig att uppge ett lösenord.']],s:'RB 27:17 f'},
+{g:'RB 27 kap.',n:2,q:'Polisen vill spärra av en lägenhet där ett grovt brott har begåtts, för att säkra spår. Vilket stöd finns i 27 kap.?',a:[
+ ['En byggnad eller ett rum får stängas till, eller tillträde till ett område förbjudas','Det framgår av 27 kap. 15 §. Reglerna om beslag gäller i tillämpliga delar.'],
+ ['Inget, en avspärrning av en bostad kräver alltid ett beslut av rätten på begäran av åklagaren','27 kap. 15 § ger stöd för avspärrning.'],
+ ['Bara reglerna om husrannsakan i 28 kap. kan användas','Avspärrning har ett eget stöd i 27 kap. 15 §.'],
+ ['Bara ordningslagens regler om avspärrning kan användas','I en brottsutredning finns stödet i 27 kap. 15 §.']],s:'RB 27:15'},
+// RB 28 kap.
+{g:'RB 28 kap.',n:1,q:'Vilket grundkrav gäller för husrannsakan för att söka efter föremål eller utreda omständigheter enligt 28 kap. 1 §?',a:[
+ ['Anledning att anta att ett brott som kan ge fängelse har begåtts','Det framgår av 28 kap. 1 § första stycket.'],
+ ['Någon ska vara på sannolika skäl misstänkt för brottet','Det räcker att det finns anledning att anta att ett brott som kan ge fängelse har begåtts.'],
+ ['Brottet ska kunna ge fängelse i minst ett år','Kravet är att fängelse kan följa på brottet.'],
+ ['Åtal ska ha väckts för brottet','Husrannsakan är ett tvångsmedel under förundersökningen.']],s:'RB 28:1'},
+{g:'RB 28 kap.',n:2,q:'När får husrannsakan göras hos någon annan än den som skäligen kan misstänkas för brottet?',a:[
+ ['Om brottet begicks där, om den misstänkte greps där eller om det annars finns synnerlig anledning','Det framgår av 28 kap. 1 § andra stycket. Den synnerliga anledningen ska avse att föremål kan anträffas eller att annan utredning om brottet kan vinnas.'],
+ ['På samma villkor som hos den som är skäligen misstänkt, eftersom lagen inte skiljer mellan dem','Hos andra gäller strängare krav.'],
+ ['Aldrig, husrannsakan får bara göras hos den misstänkte','Det är tillåtet i de fall som anges i andra stycket.'],
+ ['Bara om den som bor där samtycker till åtgärden','Samtycke är inte förutsättningen. Lagen anger tre situationer.']],s:'RB 28:1'},
+{g:'RB 28 kap.',n:2,q:'En misstänkt säger till polisen: ”Ni får gärna titta i min lägenhet.” Kan polisen grunda en husrannsakan på det samtycket?',a:[
+ ['Nej, samtycket får inte åberopas om han inte själv har begärt husrannsakan','Det framgår av 28 kap. 1 § tredje stycket.'],
+ ['Ja, den misstänktes samtycke räcker alltid som grund','Hos den misstänkte får samtycke inte åberopas.'],
+ ['Ja, om samtycket lämnas skriftligt och undertecknas','Formen avgör inte.'],
+ ['Ja, om ett vittne kan intyga att han samtyckte','Samtycket får inte åberopas.']],s:'RB 28:1'},
+{g:'RB 28 kap.',n:3,k:'jo',q:'En man stoppas utanför sin bostad. Han visar tecken på att vara narkotikapåverkad och har just kommit ut från bostaden. Polisen beslutar om husrannsakan där för att söka efter narkotika. Hur bedömde JO beslutet?',a:[
+ ['JO kritiserade inte beslutet: omständigheten kunde ge skäl att misstänka narkotika i bostaden','JO påminde samtidigt om vikten av dokumentation. Att någon som just har kommit ut ur sin bostad är påverkad kan enligt JO vara en konkret omständighet av det slaget.'],
+ ['Beslutet saknade stöd, eftersom eget bruk aldrig kan motivera husrannsakan','JO fann, med hänsyn till det bedömningsutrymme som finns, inte skäl till kritik.'],
+ ['Beslutet var fel, eftersom han inte var gripen när det fattades','Husrannsakan kräver inte att någon är gripen.'],
+ ['JO riktade allvarlig kritik mot polisen för beslutet','JO kritiserade inte beslutet om husrannsakan.']],s:'JO dnr 971-2015; RB 28:1'},
+{g:'RB 28 kap.',n:3,k:'jo',q:'Polisen hittar en ”försäljningstelefon” hos en person som misstänks för narkotikaförsäljning. På grund av sms i telefonen anses ett antal andra personer skäligen misstänkta för eget bruk och innehav, och polisen gör husrannsakan och kroppsbesiktning hos dem. Hur bedömde JO det?',a:[
+ ['Omständigheterna räckte inte för skälig misstanke, och därför saknades grund för besluten','JO kritiserade polismyndigheten.'],
+ ['Sms till en säljares telefon räcker alltid för skälig misstanke','JO fann att omständigheterna inte var tillräckliga.'],
+ ['Husrannsakan var riktig, men kroppsbesiktningen saknade grund','Grund saknades för båda besluten.'],
+ ['JO prövade inte om misstankarna var tillräckligt starka','Just misstankegraden var avgörande för JO.']],s:'JO dnr 1151-2013; RB 28:1 och 28:12'},
+{g:'RB 28 kap.',n:2,q:'Polisen ska gripa en man och tror att han gömmer sig hos sin syster. Vad krävs för husrannsakan hos systern för att söka efter honom?',a:[
+ ['Synnerlig anledning att anta att han uppehåller sig där','Det framgår av 28 kap. 2 §.'],
+ ['Ingenting särskilt, det räcker att han ska gripas','Hos någon annan än den sökte krävs synnerlig anledning.'],
+ ['Systerns samtycke','Samtycke är inte förutsättningen.'],
+ ['Att systern själv är misstänkt','Det krävs inte.']],s:'RB 28:2'},
+{g:'RB 28 kap.',n:3,k:'jo',q:'Polisen söker en man som misstänks för försök till mord och gör husrannsakan i två lägenheter som tillhör andra personer. Det framgår inte vilka uppgifter som talade för att han fanns där, och beslutsfattaren uppger olika syften i efterhand. Vad uttalade JO?',a:[
+ ['Det krävdes synnerlig anledning att anta att den eftersökte fanns i lägenheterna, och det fanns inte','JO kritiserade också dokumentationen. JO uttalade att en polis som använder tvång alltid måste ha klart för sig vilket tvångsmedel som tillämpas och vilka förutsättningar som gäller.'],
+ ['Husrannsakningarna var riktiga, eftersom misstanken gällde ett mycket allvarligt brott','Brottets allvar ersätter inte kravet på synnerlig anledning.'],
+ ['Husrannsakan för att söka en person får aldrig göras hos någon annan','Den är tillåten om det finns synnerlig anledning att anta att den sökte uppehåller sig där.'],
+ ['JO kritiserade bara att husrannsakningarna inte dokumenterades','JO fann också att grund för husrannsakningarna saknades.']],s:'JO dnr 239-2018; RB 28:2'},
+{g:'RB 28 kap.',n:3,q:'När får husrannsakan göras i en lokal som brukar användas gemensamt av personer som kan antas ägna sig åt brottslig verksamhet, till exempel en klubblokal?',a:[
+ ['Vid brott med fängelse i ett år eller mer i straffskalan och särskild anledning att anta att ändamålet uppfylls','Det framgår av 28 kap. 3 § andra stycket. Lokalen får inte huvudsakligen utgöra bostad.'],
+ ['Alltid, eftersom lokaler som används av personer i brottslig verksamhet saknar skydd mot husrannsakan','Lagen ställer krav på brottets straffskala och på särskild anledning.'],
+ ['Aldrig utan att rätten först har lämnat tillstånd','Bestämmelsen kräver inte rättens beslut i sig.'],
+ ['På samma villkor som i en bostad hos någon som inte är misstänkt','För sådana lokaler gäller den särskilda regeln i 3 § andra stycket.']],s:'RB 28:3'},
+{g:'RB 28 kap.',n:3,k:'jo',q:'Polisen spanar mot en mc-klubbs lokal som är lokalt känd för narkotikahantering. En man som är känd i narkotikasammanhang går in en kort stund och stoppas sedan, påverkad och med tre narkotikaklassade tabletter. Polisen gör husrannsakan i lokalen. Hur bedömde JO det?',a:[
+ ['Det fanns inte sådan synnerlig eller särskild anledning som lagen kräver','JO kritiserade Polismyndigheten för beslutet och för dokumentationen. Beslutet saknade därför rättslig grund.'],
+ ['Beslutet var riktigt, eftersom klubben var känd för narkotika','Allmän kännedom om en lokal räcker inte.'],
+ ['Beslutet var riktigt, eftersom mannen hade narkotika på sig','Det gav inte tillräcklig anledning att anta att ändamålet med husrannsakan i lokalen skulle uppfyllas.'],
+ ['JO fann att lokalen var en bostad och därför särskilt skyddad','Bedömningen gällde kraven i 28 kap. 1 § och 3 §.']],s:'JO dnr 3729-2019; RB 28:1 och 28:3'},
+{g:'RB 28 kap.',n:1,q:'Vem beslutar som huvudregel om husrannsakan?',a:[
+ ['Undersökningsledaren, åklagaren eller rätten','Det framgår av 28 kap. 4 §. En polisman får besluta själv bara vid fara i dröjsmål.'],
+ ['Varje polisman som deltar i utredningen','En polisman får besluta själv bara vid fara i dröjsmål.'],
+ ['Bara rätten, efter ansökan av åklagaren','Också undersökningsledaren och åklagaren får besluta.'],
+ ['Bara åklagaren, oavsett vem som leder utredningen','Också undersökningsledaren och rätten får besluta.']],s:'RB 28:4'},
+{g:'RB 28 kap.',n:3,k:'jo',q:'Polisen får ett anonymt tips om att en man har narkotika i sin bil och åker till parkeringen där han står. Efter ett samtal med honom stärks misstanken, och en av poliserna beslutar själv om husrannsakan i bilen. Inget talar för att beslutet inte kan vänta tills en undersökningsledare har kontaktats. Hur bedömde JO beslutet?',a:[
+ ['Det var inte fara i dröjsmål, och poliserna borde ha kontaktat en undersökningsledare','JO kritiserade också att husrannsakan inte dokumenterades. Det måste finnas någon faktisk omständighet som talar för att beslutet inte kan vänta.'],
+ ['Det var riktigt, eftersom bilar alltid innebär fara i dröjsmål','Bedömningen ska göras utifrån förhållandena i det enskilda fallet.'],
+ ['Det var riktigt, eftersom en polisman alltid får besluta om husrannsakan i fordon','Också för fordon krävs fara i dröjsmål för att en polisman ska få besluta själv.'],
+ ['Det var fel eftersom anonyma tips aldrig får användas','JO:s kritik gällde att det inte var fara i dröjsmål.']],s:'JO dnr 5316-2018; RB 28:5'},
+{g:'RB 28 kap.',n:2,q:'Polisen ska göra husrannsakan i en bostad klockan 23.30. Vad gäller om tidpunkten?',a:[
+ ['Den får inte utan särskilt skäl verkställas mellan klockan 21 och klockan 6','Det framgår av 28 kap. 6 § tredje stycket.'],
+ ['Husrannsakan i en bostad får aldrig göras nattetid','Den får göras om det finns särskilt skäl.'],
+ ['Tidpunkten saknar betydelse när beslutet väl är fattat','Nattetid krävs särskilt skäl.'],
+ ['Den får göras nattetid bara om rätten har gett tillstånd','Lagen kräver särskilt skäl, inte rättens tillstånd.']],s:'RB 28:6'},
+{g:'RB 28 kap.',n:2,q:'Vilken rätt har den som en husrannsakan görs hos när det gäller närvaro?',a:[
+ ['Han eller hon, eller annars hemmavarande husfolk, ska få tillfälle att närvara och tillkalla ett vittne','Det framgår av 28 kap. 7 §. Har ingen närvarat ska han underrättas så snart det kan ske utan men för utredningen. Det gäller om undersökningen inte uppehålls av det.'],
+ ['Ingen rätt alls, eftersom närvaro kan störa undersökningen','28 kap. 7 § ger rätt till närvaro.'],
+ ['Rätt att få husrannsakan uppskjuten tills en advokat eller ett annat ombud har hunnit komma till platsen','Rätten gäller närvaro och vittne, utan att undersökningen uppehålls.'],
+ ['Bara rätt att i efterhand få en kopia av protokollet','Huvudregeln är att han ska få närvara.']],s:'RB 28:7'},
+{g:'RB 28 kap.',n:3,k:'jo',q:'Polisen kommer för att göra husrannsakan i en lägenhet. Hemma finns bara lägenhetsinnehavarens två minderåriga barn. Polisen börjar husrannsakan utan att kontakta lägenhetsinnehavaren. Vad uttalade JO?',a:[
+ ['Den som närvarar bör vara vuxen. Är bara barn hemma bör polisen kontakta innehavaren','JO kritiserade Polismyndigheten för att husrannsakan påbörjades utan kontakt. Polisen har då enligt JO samma skyldighet att kontakta innehavaren som om ingen hade varit hemma.'],
+ ['Barnen räknades som hemmavarande husfolk, så kravet var uppfyllt','JO fann att den närvarande bör vara vuxen för att innehavarens intresse ska kunna tas till vara.'],
+ ['Husrannsakan får aldrig göras när minderåriga barn är hemma','JO uttalade inte det. Kritiken gällde att innehavaren inte kontaktades.'],
+ ['Polisen borde ha väntat tills socialtjänsten var på plats','Det avgörande var att lägenhetsinnehavaren inte kontaktades.']],s:'JO dnr 263-2016; RB 28:7'},
+{g:'RB 28 kap.',n:1,q:'Vad är skillnaden mellan kroppsvisitation och kroppsbesiktning?',a:[
+ ['Visitation gäller kläder och medhavda saker. Besiktning gäller kroppen och prov från den','Definitionerna finns i 28 kap. 11 § tredje stycket och 12 § andra stycket. Kroppsvisitation är en undersökning av kläder och annat som någon bär på sig samt av väskor, paket och andra föremål som någon har med sig. Kroppsbesiktning är en undersökning av kroppens yttre och inre samt provtagning från kroppen.'],
+ ['Kroppsvisitation görs av polis och kroppsbesiktning av läkare','Skillnaden ligger i vad som undersöks, inte i vem som gör det.'],
+ ['Kroppsvisitation görs utomhus och kroppsbesiktning inomhus','Skillnaden ligger i vad som undersöks.'],
+ ['Det är två ord för samma tvångsmedel med samma förutsättningar','De är olika tvångsmedel med olika förutsättningar.']],s:'RB 28:11 och 28:12'},
+{g:'RB 28 kap.',n:1,q:'Vad krävs för att en person ska få kroppsbesiktigas, till exempel lämna urinprov?',a:[
+ ['Personen ska vara skäligen misstänkt för ett brott som kan ge fängelse','Det framgår av 28 kap. 12 §. För dna-prov finns särskilda regler i 12 a–12 c §§.'],
+ ['Det räcker att polisen har en känsla av att något är fel','Det krävs skälig misstanke, alltså konkreta omständigheter som med viss styrka pekar på brott.'],
+ ['Personen ska vara på sannolika skäl misstänkt','Skälig misstanke räcker.'],
+ ['Personen ska vara anhållen','Det krävs inte.']],s:'RB 28:12'},
+{g:'RB 28 kap.',n:3,k:'jo',q:'Poliser känner igen en man från narkotikasammanhang. På ett apotek uppfattar de honom som undvikande, och han vägrar ta händerna ur fickorna. En polis beslutar att kroppsvisitera honom där, inför andra kunder. Hur bedömde JO ingripandet?',a:[
+ ['Skälig misstanke saknades, fel person beslutade och visitationen inför andra stred mot hänsynsprincipen','JO kritiserade Polismyndigheten på alla tre punkterna och för dokumentationen. Beslutet borde ha fattats av en undersökningsledare, eftersom det inte var fara i dröjsmål.'],
+ ['Kroppsvisitationen var riktig, eftersom han var känd och uppträdde undvikande','Att någon är känd sedan tidigare och uppträder undvikande räckte inte för skälig misstanke.'],
+ ['Beslutet var riktigt, men visitationen borde ha gjorts avskilt','JO fann också att misstanken inte räckte och att fel person beslutade.'],
+ ['JO godtog åtgärden som ett brottsförebyggande ingripande','Åtgärden beslutades enligt rättegångsbalken och saknade grund.']],s:'JO dnr 2606-2020; RB 28:11 och 28:13'},
+{g:'RB 28 kap.',n:3,k:'jo',q:'En sextonåring som misstänks för narkotikabrott får på polisstationen ta av sig kläderna och dra ned kalsongerna, så att poliserna kan se om han har narkotika i kläderna. Undersökningsledaren har bara beslutat om kroppsvisitation. Hur bedömde JO åtgärden?',a:[
+ ['Den genomfördes så att den blev en kroppsbesiktning, en mer ingripande åtgärd än den beslutade','JO uttalade att polisen kan erbjuda till exempel en filt att skyla sig med, och att ett beslut om kroppsbesiktning annars måste fattas av en behörig befattningshavare.'],
+ ['Det var en kroppsvisitation, eftersom syftet var att undersöka kläderna','JO fann att sättet den genomfördes på gjorde den till en kroppsbesiktning, oavsett polisernas avsikt.'],
+ ['Åtgärden var tillåten eftersom han var på en polisstation','Platsen ändrar inte vilket tvångsmedel det är.'],
+ ['Åtgärden var förbjuden eftersom han var under arton år','JO:s kritik gällde att åtgärden gick utöver beslutet.']],s:'JO dnr 5705-2019; RB 28:11 och 28:12'},
+{g:'RB 28 kap.',n:3,k:'jo',q:'En kvinna stoppas i sin bil. Polisen misstänker narkotikabrott, och en kvinnlig polis låter henne klä av sig, först på överkroppen och sedan på underkroppen, baktill i en minibuss. Vad uttalade JO om platsen?',a:[
+ ['Det var en kroppsbesiktning av mera väsentlig omfattning, som ska göras inomhus i ett avskilt rum','JO fann dessutom att det inte fanns fog för skälig misstanke. En minibuss är enligt JO inte inomhus. Lagen har därefter ändrats så att också ett annat avskilt utrymme som är lämpligt godtas.'],
+ ['En minibuss är tillräckligt avskild, eftersom ingen utomstående såg något','JO fann att det inte fanns rättsligt utrymme att göra en sådan kroppsbesiktning på en plats som inte är inomhus enligt den lydelse som då gällde.'],
+ ['Platsen saknar betydelse när en kvinnlig polis genomför åtgärden','Kravet på plats gäller oavsett vem som genomför åtgärden.'],
+ ['Det var bara en kroppsvisitation, som får göras var som helst','JO fann att den som tvingas klä av sig så att kroppen iakttas utsätts för en kroppsbesiktning.']],s:'JO dnr 7001-2017; RB 28:13'},
+{g:'RB 28 kap.',n:2,q:'Var ska en kroppsvisitation eller kroppsbesiktning av mera väsentlig omfattning verkställas enligt nu gällande lagtext?',a:[
+ ['Inomhus i ett avskilt rum, eller i ett annat lämpligt avskilt utrymme','Det framgår av 28 kap. 13 § andra stycket i dess nuvarande lydelse.'],
+ ['Var som helst, om en polis av samma kön genomför den','Lagen ställer krav på avskildhet.'],
+ ['Alltid på en polisstation eller i ett häkte','Lagen kräver ett avskilt rum inomhus eller ett annat lämpligt avskilt utrymme.'],
+ ['Alltid på sjukhus eller annan vårdinrättning','Bara mera ingående undersökningar ska utföras av läkare.']],s:'RB 28:13'},
+{g:'RB 28 kap.',n:3,k:'jo',q:'En man misstänks för att ha använt narkotika och blir enligt egen uppgift beordrad av polisen att lämna urinprov utomhus vid ett buskage. Vad uttalade JO om urinprov utomhus?',a:[
+ ['Utgångspunkten är inomhus i ett avskilt rum, om inte den misstänkte själv vill annat','JO fann att provet i det här fallet borde ha tagits på en närbelägen polisstation. Prov kan lämnas utomhus om den misstänkte självmant önskar det och det kan ske i tillfredsställande avskildhet och med värdighet.'],
+ ['Urinprov får tas utomhus så snart det går fortare för polisen','Utgångspunkten är inomhus och i avskildhet.'],
+ ['Urinprov får aldrig tas utomhus, inte ens på egen begäran','JO godtog det om den misstänkte självmant önskar det och avskildheten är tillfredsställande.'],
+ ['Platsen saknar betydelse, eftersom urinprov inte är en kroppsbesiktning','Provtagning från kroppen är kroppsbesiktning.']],s:'JO dnr 3820-2013; RB 28:13'},
+{g:'RB 28 kap.',n:2,q:'Vem får verkställa en kroppsvisitation av en kvinna där hennes kläder undersöks?',a:[
+ ['Bara en kvinna, en läkare eller en legitimerad sjuksköterska','Det framgår av 28 kap. 13 § tredje stycket. Undantag gäller bland annat när bara föremål som hon har med sig undersöks.'],
+ ['Vilken polis som helst, om åtgärden görs avskilt','Huvudregeln är att åtgärden ska verkställas av en kvinna, läkare eller legitimerad sjuksköterska.'],
+ ['Bara en läkare eller en legitimerad sjuksköterska','Också en kvinna som inte är läkare eller sjuksköterska får verkställa den.'],
+ ['En man, om en kvinna är med som vittne','Varken verkställighet eller bevittnande får som huvudregel göras av en man.']],s:'RB 28:13'},
+{g:'RB 28 kap.',n:2,q:'Hur länge får den som ska kroppsbesiktigas hållas kvar för ändamålet?',a:[
+ ['Upp till sex timmar, eller ytterligare sex timmar om det finns synnerliga skäl','Det framgår av 28 kap. 13 a §. För kroppsvisitation är tiderna tre plus tre timmar.'],
+ ['Upp till tre timmar, eller ytterligare tre timmar vid synnerliga skäl','Tre timmar gäller för kroppsvisitation.'],
+ ['Upp till tolv timmar utan några särskilda skäl','Efter sex timmar krävs synnerliga skäl.'],
+ ['Så länge det behövs för att provet ska kunna tas','Lagen sätter en yttersta gräns.']],s:'RB 28:13 a'},
+{g:'RB 28 kap.',n:3,k:'jo',q:'Under en skidsemester misstänks flera personer i ett sällskap för ringa narkotikabrott. Polisen gör kroppsbesiktningar, förhör och husrannsakan i stugan, och de misstänkta hålls kvar och bevakas i flera timmar. Vad riktade JO allvarlig kritik mot?',a:[
+ ['Att husrannsakan saknade förutsättningar och att de misstänkta hölls kvar utan lagstöd','JO betonade att alla som beslutar om eller verkställer en tvångsåtgärd måste ha klart för sig vilken åtgärd som rättsligt sett vidtas och vilka förutsättningar som gäller.'],
+ ['Att polisen över huvud taget ingrep mot ringa narkotikabrott','Kritiken gällde att tvångsåtgärder användes utan lagstöd.'],
+ ['Bara att för många poliser deltog i insatsen','Den allvarliga kritiken gällde bristen på lagstöd.'],
+ ['Att inga förhör hölls med de misstänkta på platsen','Förhör hölls. Kritiken gällde husrannsakan och kvarhållandet.']],s:'JO dnr 2681-2025; RB 28:1 och 28:13 a'},
+{g:'RB 28 kap.',n:2,q:'På vem får fingeravtryck och fotografi tas för att registreras i ett biometriregister?',a:[
+ ['På den som är skäligen misstänkt för ett brott som kan ge fängelse','Det framgår av 28 kap. 14 §. Fingeravtryck och fotografi av ansiktet ska tas på den som är anhållen eller häktad.'],
+ ['På alla som polisen kontrollerar identiteten på','Det krävs skälig misstanke om ett brott med fängelse i straffskalan.'],
+ ['Bara på den som har dömts för ett brott','Det räcker med skälig misstanke.'],
+ ['Bara på den som samtycker till åtgärden','Samtycke är inte förutsättningen.']],s:'RB 28:14'},
+{g:'RB 28 kap.',n:3,k:'jo',q:'En femtonåring misstänks för ofredande. I samband med förhöret tar polisen ett salivprov för att registrera hans dna-profil, utan närmare överväganden. Misstanken skrivs senare av. Hur bedömde JO provtagningen?',a:[
+ ['Den stred mot proportionalitetsprincipen och principen om barnets bästa, eftersom brottet var så lindrigt','JO kritiserade Polismyndigheten. Det hade enligt JO krävts någon ytterligare konkret omständighet kring personen eller gärningen.'],
+ ['Den var riktig, eftersom salivprov får tas vid alla brott med fängelse i straffskalan','Också då ska åtgärden vara proportionerlig, och barnets bästa ska beaktas.'],
+ ['Den var fel eftersom dna-prov aldrig får tas på den som är under arton år','JO:s bedömning byggde på proportionaliteten, inte på ett generellt förbud.'],
+ ['JO kritiserade bara att misstanken skrevs av','Kritiken gällde provtagningen.']],s:'JO dnr 15160-2025; RB 28:12 a och 28:3 a'},
+{g:'RB 28 kap.',n:2,q:'Vilken princip gäller uttryckligen för husrannsakan, kroppsvisitation och kroppsbesiktning enligt 28 kap. 3 a § och 13 §?',a:[
+ ['Skälen för åtgärden ska uppväga det intrång eller men som den innebär för den enskilde','Det är proportionalitetsprincipen. Också andra motstående intressen ska vägas in.'],
+ ['Åtgärden får beslutas så snart den kan vara till nytta för utredningen','Nyttan ska vägas mot intrånget.'],
+ ['Åtgärden får bara beslutas vid brott med minst ett års fängelse','Det finns inget sådant generellt krav. Proportionaliteten prövas i varje fall.'],
+ ['Åtgärden kräver alltid att den misstänkte samtycker','Tvångsmedel bygger inte på samtycke.']],s:'RB 28:3 a och 28:13'}
+];
+
+window.BK_OVNING_DATA26={tvang:TV,checked:'2026-12-30',skipAuto:['knivbrott','grovt-knivbrott','v04-arbetsmiljobrott'],sets,farre,lawHash:{"stold":"12re47o","ringa-stold":"ezxvqs","grov-stold":"1o4zpwa","inbrottsstold":"1lslh8a","ran":"gkb4qv","grovt-ran":"ie2h2q","v03-tillgrepp-av-fortskaffningsmedel":"ki26pu","v04-ringa-tillgrepp-av-fortskaffningsmedel":"18xnk76","v03-grovt-tillgrepp-av-fortskaffningsmedel":"1wsiglq","v03-egenmaktigt-forfarande":"aewgz0","v03-grovt-egenmaktigt-forfarande":"1kdyb8i","v03-sjalvtakt":"znn1wy","v03-olovlig-energiavledning":"3uerkq","v03-grov-olovlig-energiavledning":"1pjowi8","knivbrott":"eztiga","grovt-knivbrott":"1o4fe5a","v03-mord":"12xkom","v03-drap":"103qnjx","v03-barnadrap":"p31vty","misshandel":"4jx6cq","ringa-misshandel":"nvuoyy","grov-misshandel":"doituk","synnerligen-grov-misshandel":"1tvagkh","v03-vallande-till-annans-dod":"rl7qpf","v03-grovt-vallande-till-annans-dod":"1forh93","v03-vallande-till-kroppsskada-eller-sjukdom":"1x5cm81","v03-grovt-vallande-till-kroppsskada-eller-sjukdom":"1ao36qr","v03-framkallande-av-fara-for-annan":"lzsjb3","v04-arbetsmiljobrott":"9jbmjt","skadegorelse":"otaob1","ringa-skadegorelse":"1042wlx","grov-skadegorelse":"1aq2hxn","v03-averkan":"dnqt41","v03-tagande-av-olovlig-vag":"1yiyvzs","vald-hot-tjansteman":"11slseb","grovt-vald-hot-tjansteman":"1qrsshp","v05-angrepp-mot-tjansteman":"1k2owdx","v05-grovt-angrepp-mot-tjansteman":"wga18","forolampning-tjansteman":"16v0myr","valdsamt-motstand":"1t9h2n7","v03-overgrepp-i-rattssak":"11uixd8","v03-grovt-overgrepp-i-rattssak":"1kgpjon","v03-skyddande-av-brottsling":"mqatc9","v04-grovt-skyddande-av-brottsling":"m1y6u","v04-rymning":"1gixzca","v04-grov-rymning":"11wtik6","v03-framjande-av-flykt":"1y5jom8","v04-grovt-framjande-av-rymning-eller-flykt":"wf3efq","v15-cover-overtradelse-av-myndighets-bud":"15d3mhy","v15-cover-hindrande-av-forrattning":"1at1365","v03-foregivande-av-allman-stallning":"1rybgtp","v21-foregivande-av-allman-stallning-grovt":"1l3glxp","v05-otillborligt-verkande-vid-rostning":"1mnyjbz","v05-grovt-otillborligt-verkande-vid-rostning":"16kz9c1","v06-tagande-av-otillborlig-forman-vid-rostning":"1mnyjbz","v06-brott-mot-rosthemlighet":"t11fbl","v03-manniskorov":"1khe4qa","v21-manniskorov-mindre-grovt":"1bb5eyc","v03-manniskohandel":"2azynu","v21-manniskohandel-mindre-grovt":"ugt2xi","v03-manniskoexploatering":"1t7kj4y","v04-grov-manniskoexploatering":"1o52iq8","v03-olaga-frihetsberovande":"qto98o","v15-olaga-frihetsberovande-mindre-grovt":"gevhww","v05-barnfridsbrott":"1se291g","v05-grovt-barnfridsbrott":"nxui4o","v05-ringa-barnfridsbrott":"hgh5ok","v03-grov-fridskrankning":"1lv504b","v03-grov-kvinnofridskrankning":"1lv504b","v03-olaga-forfoljelse":"9wnwu9","v15-family-aktenskapstvang":"11ma1f4","v15-family-barnaktenskapsbrott":"11ma1f4","v15-family-aktenskapsresebrott":"9d37v1","v15-family-aktenskapsresebrott-mot-barn":"9d37v1","v15-hedersfortryck":"1ip86ms","v03-olaga-tvang":"1juubgc","v03-grovt-olaga-tvang":"1cgf46h","v15-oskuldskontroll":"1919bqz","v15-intygande-av-sexuell-oskuld":"gh3rph","v03-olaga-hot":"11b8pnw","v03-grovt-olaga-hot":"skndef","v03-krankande-fotografering":"ip1cts","v03-olovlig-identitetsanvandning":"17n32yy","v03-olaga-integritetsintrang":"1wcj09b","v03-grovt-olaga-integritetsintrang":"5w2mhn","hemfridsbrott":"1igo4ky","grovt-hemfridsbrott":"bmzqyv","olaga-intrang":"1igo4ky","grovt-olaga-intrang":"bmzqyv","v15-uppmaning-till-sjalvmord":"1kbd8pp","v15-oaktsam-uppmaning-till-sjalvmord":"a2vtbx","psykiskt-vald":"4bxcxy","ofredande":"yfnzb1","v03-brytande-av-post-eller-telehemlighet":"oi7pjv","v03-intrang-i-forvar":"9n1fw","v03-olovlig-avlyssning":"15mh0fx","v15-brb4-9b":"1rh5e0w","v03-dataintrang":"1pir9ke","v03-grovt-dataintrang":"w8kcv1","bedrageri":"1n9dvm9","ringa-bedrageri":"wb3gqg","grovt-bedrageri":"29iy9v","v04-grovt-fordringsbedrageri":"2ehi9v","v05-olovlig-befattning-med-betalningsverktyg":"1yzd9nq","v05-grov-olovlig-befattning-med-betalningsverktyg":"meel3n","v04-foretagskapning":"n4e9ux","v03-utpressning":"1d9vou9","v04-ringa-utpressning":"1knvv4w","v03-grov-utpressning":"r2ai07","v03-ocker":"1qs45u4","v04-grovt-ocker":"1selgc9","v03-haleri":"1sini0s","v03-grovt-haleri":"xgfytc","v03-haleriforseelse":"1o67k5v","v04-utforselhaleri":"6z3roy","v04-grovt-utforselhaleri":"fagxme","v05-oredligt-forfarande":"d2098x","v05-svindleri":"140egj0","v05-ringa-svindleri":"v9my24","v05-grovt-svindleri":"5ffnzk","v05-ockerpantning":"9wc7s5","v03-valdtakt":"t3ar6n","v21-valdtakt-mindre-grovt":"1bz522t","v03-grov-valdtakt":"7rcrim","v03-oaktsam-valdtakt":"1lcvrx4","v03-sexuellt-overgrepp":"sdwdv3","v21-sexuellt-overgrepp-mindre-grovt":"1xnksg4","v03-grovt-sexuellt-overgrepp":"1w9uv61","v03-oaktsamt-sexuellt-overgrepp":"13mp1c3","v03-valdtakt-mot-barn":"swewmw","v03-grov-valdtakt-mot-barn":"1g5rev","v03-sexuellt-utnyttjande-av-barn":"1avxo8z","v03-sexuellt-overgrepp-mot-barn":"f3mlxb","v21-sexuellt-overgrepp-mot-barn-mindre-grovt":"1awrwtq","v04-grovt-sexuellt-overgrepp-mot-barn":"l2ihj9","v15-family-samlag-med-avkomling":"zsnaxu","v15-family-samlag-med-syskon":"zsmj7l","v03-utnyttjande-av-barn-for-sexuell-posering":"9mo0vt","v04-grovt-utnyttjande-av-barn-for-sexuell-posering":"1c74vd3","v04-utnyttjande-av-barn-genom-kop-av-sexuell-handling":"mfuuun","v21-utnyttjande-av-barn-kop-mindre-grovt":"15bjsua","v03-sexuellt-ofredande":"61s14p","v04-grovt-sexuellt-ofredande":"ul10tp","v04-sexuellt-ofredande-mot-barn":"1kpirb6","v04-grovt-sexuellt-ofredande-mot-barn":"ul10tp","v04-kontakt-for-att-traffa-ett-barn-i-sexuellt-syfte":"153nm0m","v03-kop-av-sexuell-tjanst":"117qsaq","v03-koppleri":"11nq54b","v03-grovt-koppleri":"yk0449"}};
 })();

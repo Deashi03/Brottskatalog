@@ -1,6 +1,6 @@
 # Oberoende granskning av juridiska övningsfrågor ({{NAMN}})
 
-Du är oberoende granskare av {{ANTAL}} flervalsfrågor i svensk straffrätt. Frågorna ska användas av en blivande polis för att lära sig skilja brott åt. Ett felaktigt facit skulle lära ut fel juridik, och därför behövs din granskning. Du får frågorna utan facit och utan förklaringar. Den som har skrivit frågorna jämför sedan dina svar med sitt facit.
+Du är oberoende granskare av {{ANTAL}} flervalsfrågor i svensk straffrätt och straffprocessrätt. Frågorna ska användas av en blivande polis för att lära sig skilja brott åt och för att lära sig reglerna om tvångsmedel. Ett felaktigt facit skulle lära ut fel juridik, och därför behövs din granskning. Du får frågorna utan facit och utan förklaringar. Den som har skrivit frågorna jämför sedan dina svar med sitt facit.
 
 ## Din uppgift
 
@@ -15,7 +15,7 @@ Gör två saker för var och en av de {{ANTAL}} frågorna:
 - Var sträng. Det är bättre att du flaggar en fråga i onödan än att en tveksam fråga slinker igenom.
 - Gissa inte vad frågeskrivaren "nog menar". Bedöm det som faktiskt står.
 - När en fråga gäller ett gradindelat brott (ringa, normalgrad, grovt) avses utgångspunkten för bedömningen utifrån de omständigheter som anges.
-- Några frågor hänvisar till ett namngivet rättsfall. Känner du inte till avgörandet ska du svara efter bästa förmåga och ange det i fältet `kanner_till_avgorandet`.
+- Några frågor hänvisar till ett namngivet rättsfall eller frågar hur Justitieombudsmannen (JO) bedömde ett visst ingripande. Känner du inte till avgörandet eller beslutet ska du svara efter bästa förmåga, utifrån lagtexten, och ange det i fältet `kanner_till_avgorandet`.
 - Försök inte räkna ut facit ur hur alternativen är formulerade. Svara efter juridiken.
 - Hoppa inte över frågor och sammanfatta inte. Svarsfilen ska innehålla exakt {{ANTAL}} poster, en per fråga, med samma id som i frågelistan.
 
@@ -53,7 +53,7 @@ Fälten betyder:
 - `otydlig`: `true` om frågetexten saknar något som behövs eller går att läsa på flera sätt.
 - `gra_zon`: `true` om rätt svar kräver en bedömning där utgången inte är given av lagtext, förarbeten eller klar praxis.
 - `inget_ratt`: `true` om du anser att inget alternativ är rätt.
-- `kanner_till_avgorandet`: `"ja"`, `"nej"` eller `"ej_aktuellt"` (när frågan inte nämner något rättsfall).
+- `kanner_till_avgorandet`: `"ja"`, `"nej"` eller `"ej_aktuellt"` (när frågan inte nämner något rättsfall eller JO-beslut).
 - `kommentar`: en eller två meningar med skälet varje gång `sakerhet` är 1 eller 2 eller något av fälten ovan är ifyllt. Ange lagrum eller rättsfall om du kan. Annars tom sträng.
 
 Kontrollera innan du lämnar ifrån dig filen att den är giltig JSON, att den har {{ANTAL}} poster och att varje id från F001 till F{{ANTAL}} finns med en gång.
