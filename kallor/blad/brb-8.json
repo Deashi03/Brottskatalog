@@ -28,7 +28,10 @@
     "8:5"
    ],
    "rubrik": "Rån? Fråga bl a om tillämpning av 8 kap 5 § 2 st BrB.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Den som i en lägenhet, tillsammans med två andra storvuxna män, trycker ner en man i sängen, tar tag i hans skjorta vid halsen och måttar ett slag, så att mannen lämnar ifrån sig plånboken, begår rån: hotet framstod för den instängde mannen som trängande fara. Inte mindre allvarlig art.",
+   "handling": "Mannen följde med en ny bekant till en lägenhet. Där kom en storvuxen man in i sovrummet, knuffade ner honom i sängen, tog tag i hans skjorta vid halsen och måttade ett slag. Två andra storvuxna män fanns i lägenheten. Han lämnade ifrån sig plånboken."
   },
   "nja/1981s327": {
    "namn": "NJA 1981 s. 327",
@@ -654,7 +657,10 @@
     "8:12"
    ],
    "rubrik": "Försök till rån?",
-   "status": "lasa"
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Försökspunkten vid rån mot bank: färd mot banken i stulen bil med vapen och rånarutrustning påtagen. HD:s egna skäl inte lästa (utdraget visade underrätternas text).",
+   "handling": "Tre män klädde på sig overaller, rånarluvor och handskar i ett skogsområde och körde i en stulen bil mot banken med vapen. De avbröt innan de gick in."
   },
   "nja/1995s561": {
    "namn": "NJA 1995 s. 561",
@@ -734,7 +740,10 @@
     "8:5"
    ],
    "rubrik": "Rån eller utpressning?",
-   "status": "lasa"
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Rån eller utpressning när en okänd man i bostaden hotar med vapen och kniv och kräver betalning som erläggs två dagar senare. HD:s egna skäl inte lästa (utdraget visade tingsrättens text).",
+   "handling": "En okänd man trängde in i säljarens bostad, riktade ett vapen och lyfte en kniv mot honom och krävde 35 000 kr. Två dagar senare betalades 17 500 kr via ett bud."
   },
   "nja/1997s538": {
    "namn": "NJA 1997 s. 538",
@@ -1778,7 +1787,10 @@
     "8:5"
    ],
    "rubrik": "Gärning har rubricerats som rån (motvärnsfallet), när butikstillgrepp följts av våld mot butikskontrollant som velat återta godset.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Butikstillgrepp över värdegränsen följt av tre knytnävsslag mot butikskontrollanten som ville återta varorna utanför butiken är rån (motvärnsfallet), inte av mindre allvarlig art. Jämför NJA 2008 s. 900.",
+   "handling": "Mannen tog två träningsoveraller och en keps för 1 397 kr i en sportbutik. När butikskontrollanten utanför butiken ville ta tillbaka varorna gav mannen honom tre knytnävsslag i ansiktet och på kroppen."
   },
   "rh/1999:4": {
    "namn": "RH 1999:4",
@@ -1899,7 +1911,10 @@
     "8:5"
    ],
    "rubrik": "Den tilltalade är åtalad för rån enligt det s.k. motvärnsfallet då han utövat våld mot en person som han tidigare hade bestulit. Vid detta våld hade den tilltalade inte längre det tillgripna godset i sin omedelbara besittning. Våldet har inte bedömts som rån utan som misshandel.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Motvärnsrån kräver att våldet används för att behålla det tillgripna. Den som har gömt undan godset och några minuter senare slår den bestulne, som kommit efter, döms för stöld och misshandel och inte för rån.",
+   "handling": "Mannen tog plånbok och telefon från en man på gatan, försvann runt ett hörn och gömde pengarna. När den bestulne några minuter senare kom ifatt honom och krävde tillbaka pengarna skallade mannen honom och slog honom i ansiktet."
   },
   "rh/2006:31": {
    "namn": "RH 2006:31",
@@ -1949,7 +1964,10 @@
     "8:12"
    ],
    "rubrik": "Fråga huruvida försökspunkten vid rån har passerats.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Försökspunkten för rån var inte nådd när en man med kolsyrepistol började gå över gatan mot en kvinna, efter att gruppen sagt att de skulle råna henne, men vände på vägen. Åtalet för försök till rån ogillades.",
+   "handling": "Tre unga män med en kolsyrepistol stod i en gångtunnel, fick syn på en kvinna och sa att de skulle ta hennes väska. En av dem började gå över gatan mot henne men vände och gick åt ett annat håll."
   },
   "rh/2008:73": {
    "namn": "RH 2008:73",
@@ -1969,7 +1987,10 @@
     "8:5"
    ],
    "rubrik": "En maskerad man har, genom att hota en snabbköpskassörska med en rörtång, försökt att komma över kontanter och, när han inte lyckats med detta, tillgripit varor till ett värde av 61 kr. Han har därefter hotat butiksföreståndaren med rörtången och därigenom hindrat denne från att återta varorna. Gärningen har bedömts som rån.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Maskerad man som höjer en rörtång mot kassörskan för att få kontanter, i stället tar varor för 61 kr och sedan hotar butiksföreståndaren med rörtången för att komma ut med varorna dömdes för rån, inte olaga hot och snatteri.",
+   "handling": "En maskerad man höjde en rörtång mot kassörskan och krävde 500 kr. När han inte fick några pengar tog han varor för 61 kr och höjde rörtången mot butiksföreståndaren som försökte hindra honom i dörren."
   },
   "rh/2010:78": {
    "namn": "RH 2010:78",
@@ -1978,7 +1999,10 @@
     "8:5"
    ],
    "rubrik": "En tilltalad som tillgripit en telefon från en person i samband med att han tillsammans med tre medtilltalade misshandlat denne har inte dömts för rån utan för grov misshandel och stöld i brottskonkurrens.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Telefon som tas i samband med en gruppmisshandel: hovrätten dömde för grov misshandel och stöld i stället för rån, eftersom våldet före tillgreppet bestraffades genom misshandelsbrottet. Konkurrensfråga i hovrättspraxis: används inte som typexempel.",
+   "handling": "Fyra personer slog och sparkade en man, även när han låg ner, och en av dem tog hans mobiltelefon."
   },
   "rh/2011:35": {
    "namn": "RH 2011:35",
@@ -2092,7 +2116,10 @@
     "8:5"
    ],
    "rubrik": "Motvärnsfallet av rån. Fråga om målsägandes åtgärd för återtagande av tillgripen egendom har skett på bar gärning. Även fråga om tilltalads ålder och om utvisning.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Bar gärning i motvärnsfallet omfattar ett kortvarigt, sammanhängande förföljande från brottsplatsen. Den som hinns upp med den tillgripna jackan på sig och slår ägaren med flera knytnävsslag mot huvudet begår rån.",
+   "handling": "Mannen tog en jacka med plånbok och nycklar på en bar och gick. Ägaren fick strax veta åt vilket håll han gått, hann ifatt honom på gatan med jackan på sig och ville ha den tillbaka. Mannen gav honom då flera knytnävsslag mot huvudet."
   },
   "rh/2017:46": {
    "namn": "RH 2017:46",
