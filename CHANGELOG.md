@@ -10,6 +10,9 @@
 - **Fast överkant i passet.** Raden med kryss, förlopp och ljud låg i den rullande ytan och saknade marginal mot telefonens statusfält. Den ligger nu utanför den rullande ytan, under statusfältet, med egen bakgrund. Högtalaren är en ritad ikon.
 - **Frågor om tvångsmedel.** Två frågor per brott skapas ur brottskortets straffskala och appens tvångsmedelslista (RB 23–28 kap.): vilken åtgärd som är utesluten redan av straffskalan, och vilken som inte hindras av den. 30 frågor för de 16 brotten. Frågorna prövar bara straffskalans gräns, och förklaringen säger att övriga villkor prövas för sig. Gränserna i RB 23:8, 23:8 a, 23:9 a, 27:3, 28:1, 28:2 a, 28:3, 28:11, 28:12 och 28:12 a är lästa mot lagtexten hos riksdagen 2026-12-30.
 
+### Källregister
+- `kallor/register-brb.json` och `kallor/register-rb.json` listar per paragraf alla rättsfall, JO-beslut och propositioner som lagen.nu knyter till paragrafen: 2 185 rättsfall för brottsbalken, varav 235 för 8 kap., och 448 JO-beslut för RB 23–28 kap. Registret byggs av `scripts/kallregister.py` och säger vad som finns att läsa, inte vad som är läst. Det redovisas i källblad per kapitel.
+
 ### Inte gjort
 - Sex typexempel per brott, omskrivning av frågetexter som nämner brottets namn, fler kapitel, knappen Öva tvångsmedel och frågor ur JO-beslut. De kommer kapitel för kapitel enligt planen.
 - Överkanten är inte provad på en iPhone.
