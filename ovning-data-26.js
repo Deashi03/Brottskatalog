@@ -3688,5 +3688,599 @@ ny('v03-grovt-dataintrang',[
 farre['v03-grovt-dataintrang']='Ingen läst praxis om den grova graden, och straffskalan ändrades 2026. Ett eget exempel där samtliga uppräknade omständigheter finns.';
 
 
-window.BK_OVNING_DATA26={checked:'2026-12-30',skipAuto:['knivbrott','grovt-knivbrott','v04-arbetsmiljobrott'],sets,farre,lawHash:{"stold":"12re47o","ringa-stold":"ezxvqs","grov-stold":"1o4zpwa","inbrottsstold":"1lslh8a","ran":"gkb4qv","grovt-ran":"ie2h2q","v03-tillgrepp-av-fortskaffningsmedel":"ki26pu","v04-ringa-tillgrepp-av-fortskaffningsmedel":"18xnk76","v03-grovt-tillgrepp-av-fortskaffningsmedel":"1wsiglq","v03-egenmaktigt-forfarande":"aewgz0","v03-grovt-egenmaktigt-forfarande":"1kdyb8i","v03-sjalvtakt":"znn1wy","v03-olovlig-energiavledning":"3uerkq","v03-grov-olovlig-energiavledning":"1pjowi8","knivbrott":"eztiga","grovt-knivbrott":"1o4fe5a","v03-mord":"12xkom","v03-drap":"103qnjx","v03-barnadrap":"p31vty","misshandel":"4jx6cq","ringa-misshandel":"nvuoyy","grov-misshandel":"doituk","synnerligen-grov-misshandel":"1tvagkh","v03-vallande-till-annans-dod":"rl7qpf","v03-grovt-vallande-till-annans-dod":"1forh93","v03-vallande-till-kroppsskada-eller-sjukdom":"1x5cm81","v03-grovt-vallande-till-kroppsskada-eller-sjukdom":"1ao36qr","v03-framkallande-av-fara-for-annan":"lzsjb3","v04-arbetsmiljobrott":"9jbmjt","skadegorelse":"otaob1","ringa-skadegorelse":"1042wlx","grov-skadegorelse":"1aq2hxn","v03-averkan":"dnqt41","v03-tagande-av-olovlig-vag":"1yiyvzs","vald-hot-tjansteman":"11slseb","grovt-vald-hot-tjansteman":"1qrsshp","v05-angrepp-mot-tjansteman":"1k2owdx","v05-grovt-angrepp-mot-tjansteman":"wga18","forolampning-tjansteman":"16v0myr","valdsamt-motstand":"1t9h2n7","v03-overgrepp-i-rattssak":"11uixd8","v03-grovt-overgrepp-i-rattssak":"1kgpjon","v03-skyddande-av-brottsling":"mqatc9","v04-grovt-skyddande-av-brottsling":"m1y6u","v04-rymning":"1gixzca","v04-grov-rymning":"11wtik6","v03-framjande-av-flykt":"1y5jom8","v04-grovt-framjande-av-rymning-eller-flykt":"wf3efq","v15-cover-overtradelse-av-myndighets-bud":"15d3mhy","v15-cover-hindrande-av-forrattning":"1at1365","v03-foregivande-av-allman-stallning":"1rybgtp","v21-foregivande-av-allman-stallning-grovt":"1l3glxp","v05-otillborligt-verkande-vid-rostning":"1mnyjbz","v05-grovt-otillborligt-verkande-vid-rostning":"16kz9c1","v06-tagande-av-otillborlig-forman-vid-rostning":"1mnyjbz","v06-brott-mot-rosthemlighet":"t11fbl","v03-manniskorov":"1khe4qa","v21-manniskorov-mindre-grovt":"1bb5eyc","v03-manniskohandel":"2azynu","v21-manniskohandel-mindre-grovt":"ugt2xi","v03-manniskoexploatering":"1t7kj4y","v04-grov-manniskoexploatering":"1o52iq8","v03-olaga-frihetsberovande":"qto98o","v15-olaga-frihetsberovande-mindre-grovt":"gevhww","v05-barnfridsbrott":"1se291g","v05-grovt-barnfridsbrott":"nxui4o","v05-ringa-barnfridsbrott":"hgh5ok","v03-grov-fridskrankning":"1lv504b","v03-grov-kvinnofridskrankning":"1lv504b","v03-olaga-forfoljelse":"9wnwu9","v15-family-aktenskapstvang":"11ma1f4","v15-family-barnaktenskapsbrott":"11ma1f4","v15-family-aktenskapsresebrott":"9d37v1","v15-family-aktenskapsresebrott-mot-barn":"9d37v1","v15-hedersfortryck":"1ip86ms","v03-olaga-tvang":"1juubgc","v03-grovt-olaga-tvang":"1cgf46h","v15-oskuldskontroll":"1919bqz","v15-intygande-av-sexuell-oskuld":"gh3rph","v03-olaga-hot":"11b8pnw","v03-grovt-olaga-hot":"skndef","v03-krankande-fotografering":"ip1cts","v03-olovlig-identitetsanvandning":"17n32yy","v03-olaga-integritetsintrang":"1wcj09b","v03-grovt-olaga-integritetsintrang":"5w2mhn","hemfridsbrott":"1igo4ky","grovt-hemfridsbrott":"bmzqyv","olaga-intrang":"1igo4ky","grovt-olaga-intrang":"bmzqyv","v15-uppmaning-till-sjalvmord":"1kbd8pp","v15-oaktsam-uppmaning-till-sjalvmord":"a2vtbx","psykiskt-vald":"4bxcxy","ofredande":"yfnzb1","v03-brytande-av-post-eller-telehemlighet":"oi7pjv","v03-intrang-i-forvar":"9n1fw","v03-olovlig-avlyssning":"15mh0fx","v15-brb4-9b":"1rh5e0w","v03-dataintrang":"1pir9ke","v03-grovt-dataintrang":"w8kcv1"}};
+// ---------- Brottsbalken 9 kap. ----------
+const K9={bed:'@bedrageri',rbed:'@ringa-bedrageri',gbed:'@grovt-bedrageri',gfb:'@v04-grovt-fordringsbedrageri',obb:'@v05-olovlig-befattning-med-betalningsverktyg',gobb:'@v05-grov-olovlig-befattning-med-betalningsverktyg',fkp:'@v04-foretagskapning',utp:'@v03-utpressning',gutp:'@v03-grov-utpressning',rutp:'@v04-ringa-utpressning',ock:'@v03-ocker',gock:'@v04-grovt-ocker',hal:'@v03-haleri',ghal:'@v03-grovt-haleri',hfs:'@v03-haleriforseelse',uhl:'@v04-utforselhaleri',guhl:'@v04-grovt-utforselhaleri',orf:'@v05-oredligt-forfarande',svi:'@v05-svindleri',gsvi:'@v05-grovt-svindleri',rsvi:'@v05-ringa-svindleri',okp:'@v05-ockerpantning'};
+
+ny('bedrageri',[
+{t:'typ',k:'p',n:2,q:'En bostadsrätt säljs genom budgivning. Säljarnas dotter lägger flera bud utan att ha någon avsikt att köpa, bara för att driva upp priset. Köparna betalar till slut 3 260 000 kronor. Det högsta verkliga budet från någon annan var 3 000 000 kronor. Hur bedömde HD dotterns gärning?',a:[
+ [K9.bed,'HD fann att de falska buden var ett vilseledande som satte den ordnade budgivningen ur spel. Det innebar skada för köparna och vinning för säljarna.'],
+ ['Inget brott, eftersom det inte går att visa vad priset annars hade blivit','HD fann att frågan om bostadsrättens marknadsvärde saknar betydelse. Att den ordnade budgivningen sattes ur spel var i sig en ekonomisk skada för köparna.'],
+ [K9.orf,'Oredligt förfarande gäller när vinning saknas. Här innebar gärningen vinning för säljarna.'],
+ [K9.svi,'Svindleri gäller vilseledande uppgifter som sprids bland allmänheten för att påverka priset. Här vilseleddes bestämda köpare i en enskild affär.']],s:'NJA 2016 s. 39'},
+{t:'typ',k:'p',n:2,q:'Banken har av misstag fört in ett för högt saldo i en kunds bankbok. Kunden vet om felet. Han går till banken, visar upp bankboken och tar ut mer pengar än han har på kontot. Hur bedömde HD gärningen?',a:[
+ [K9.bed,'HD dömde för bedrägeri. Genom att visa upp bankboken vid uttaget vilseledde han banken om sitt tillgodohavande.'],
+ ['Inget brott, felet var bankens','Han utnyttjade felet genom att aktivt visa upp bankboken för att få ut pengarna.'],
+ ['@v03-olovligt-forfogande','Han hade inte pengarna i sin besittning. Han fick banken att betala ut dem genom vilseledande.'],
+ [K9.rbed,'HD dömde för bedrägeri av normalgraden.']],s:'NJA 1993 s. 274'},
+{t:'typ',k:'e',n:1,q:'En man annonserar ut en mobiltelefon som han inte har. En köpare swishar 4 000 kronor i förskott. Mannen blockerar köparen och skickar aldrig något, vilket var hans plan från början. Vilket brott?',a:[
+ [K9.bed,'Han förmår genom vilseledande köparen att betala, vilket innebär vinning för honom och skada för köparen.'],
+ ['@stold','Han tar inte pengarna. Köparen lämnar dem själv ifrån sig på grund av vilseledandet.'],
+ [K9.orf,'Oredligt förfarande gäller ”i annat fall” och kräver ingen vinning. Här finns både vinning och skada.'],
+ ['@v03-olovligt-forfogande','Det brottet gäller den som har något i sin besittning med skyldighet mot någon annan. Här lurades pengarna till honom från början.']],s:'BrB 9:1'},
+{t:'typ',k:'e',n:1,q:'En kvinna beställer möbler för 45 000 kronor mot faktura. Redan när hon beställer har hon bestämt sig för att aldrig betala, och hon vet att hon saknar pengar. Möblerna levereras, och hon betalar inte. Vilket brott?',a:[
+ [K9.bed,'Hon vilseleder säljaren om sin vilja och förmåga att betala och förmår säljaren att leverera, vilket innebär vinning för henne och skada för säljaren.'],
+ ['Inget brott, det är bara en obetald skuld','Att inte betala en skuld är inget brott, men att beställa utan att från början ha vilja och förmåga att betala är ett vilseledande.'],
+ ['@stold','Möblerna lämnas frivilligt till henne på grund av vilseledandet.'],
+ [K9.ock,'Ocker gäller den som utnyttjar någons trångmål, oförstånd, lättsinne eller beroendeställning.']],s:'BrB 9:1'},
+{t:'typ',k:'e',n:2,q:'En it-tekniker som inte arbetar med löner går in i arbetsgivarens lönesystem och ändrar sin egen månadslön så att systemet automatiskt betalar ut 5 000 kronor för mycket till honom varje månad. Ingen människa granskar utbetalningarna. Vilket förmögenhetsbrott?',a:[
+ [K9.bed,'Enligt andra stycket döms för bedrägeri också den som olovligen påverkar resultatet av en automatisk informationsbehandling så att det innebär vinning för honom och skada för någon annan.'],
+ ['Inget bedrägeri, eftersom ingen människa blev vilseledd','Andra stycket kräver inte att någon människa vilseleds.'],
+ ['@stold','Pengarna betalas ut av systemet. Han tar dem inte ur någons besittning.'],
+ [K9.obb,'Han använder inget betalningsverktyg. Han ändrar en uppgift i lönesystemet.']],s:'BrB 9:1'},
+{t:'grans',n:3,q:'En person får socialbidrag utbetalt vid 25 tillfällen med ungefär en månads mellanrum efter att ha lämnat oriktiga uppgifter. Ska utbetalningarna enligt HD läggas ihop till ett enda grovt bedrägeri?',a:[
+ ['Nej, HD förklarade att gärningarna inte skulle bedömas som grovt bedrägeri','Varje tillfälle bedömdes för sig, och åtalet för bedrägeri av normalgraden var preskriberat.'],
+ ['Ja, det sammanlagda beloppet avgör alltid','HD lade inte ihop tillfällena till ett grovt brott.'],
+ ['Ja, om tillfällena är fler än tio','Någon sådan regel finns inte.'],
+ ['Nej, eftersom socialbidrag aldrig kan vara föremål för bedrägeri','Det kan det. Frågan gällde om gärningarna tillsammans var ett grovt brott.']],s:'NJA 2007 s. 973'},
+{t:'grans',n:3,q:'En man får sjukersättning och anmäler inte till Försäkringskassan att hans arbetsförmåga har ändrats. Det går inte att bevisa att han förstod att han var skyldig att anmäla det. Hur bedömde HD åtalet för bedrägeri?',a:[
+ ['Han frikändes, eftersom det inte var bevisat att hans uppsåt omfattade att han var skyldig att göra en anmälan','HD uttalade också att en underlåten anmälan utgör en gärning vid varje utbetalningstillfälle.'],
+ ['Han dömdes, eftersom okunnighet om anmälningsskyldigheten aldrig spelar någon roll','HD krävde uppsåt till anmälningsskyldigheten.'],
+ ['Han dömdes för grovt bedrägeri','Han frikändes.'],
+ ['Han dömdes för oredligt förfarande','Han frikändes helt.']],s:'NJA 2012 s. 886'},
+{t:'stadie',n:2,q:'Vilka förstadier är straffbara vid bedrägeri av normalgraden?',a:[
+ ['Försök och förberedelse','Det framgår av 9 kap. 11 §. Stämpling är straffbar bara vid grovt bedrägeri.'],
+ ['Försök, förberedelse och stämpling','Stämpling nämns bara för grovt bedrägeri.'],
+ ['Bara försök','Också förberedelse är straffbar.'],
+ ['Inga','Försök och förberedelse är straffbart enligt 9 kap. 11 §.']],s:'BrB 9:11'},
+{t:'straff',n:1,q:'Vilken straffskala har bedrägeri av normalgraden?',a:[
+ ['Fängelse i högst två år','Det framgår av 9 kap. 1 §.'],
+ ['Böter eller fängelse i högst sex månader','Det är straffskalan för ringa bedrägeri.'],
+ ['Fängelse i lägst ett och högst sex år','Det är straffskalan för grovt bedrägeri.'],
+ ['Böter eller fängelse i högst två år','Böter ingår inte i straffskalan för normalgraden.']],s:'BrB 9:1'}]);
+farre['bedrageri']='Fem typexempel: två lästa HD-avgöranden och tre egna där vilseledandet, vinningen och skadan anges uttryckligen. Äldre avgöranden om kontokort utan täckning används inte, eftersom betalningstekniken är en annan i dag.';
+
+ny('ringa-bedrageri',[
+{t:'typ',k:'p',n:2,q:'En man knyter ett snöre runt ett tiokronorsmynt, stoppar myntet i en parkeringsautomat, får ut en parkeringsbiljett och drar sedan upp myntet igen. Hur bedömde hovrätten gärningen?',a:[
+ [K9.rbed,'Hovrätten bedömde gärningen som det som då hette bedrägligt beteende och i dag heter ringa bedrägeri. Skadan var obetydlig, och förfarandet var inte så förslaget att brottet skulle bedömas som bedrägeri av normalgraden.'],
+ [K9.bed,'Hovrätten fann att brottet var ringa med hänsyn till skadans omfattning och övriga omständigheter.'],
+ ['@stold','Han fick ut biljetten genom att påverka automaten, och hovrätten bedömde gärningen enligt 9 kap.'],
+ ['Inget brott, det var bara tio kronor','Också små belopp omfattas. Gärningen var ett ringa brott.']],s:'RH 1996:160'},
+{t:'typ',k:'e',n:1,q:'En man äter en trerättersmiddag för 650 kronor på en restaurang. När notan kommer går han på toaletten och smiter sedan ut genom bakdörren. Han har inte sagt något osant till personalen. Vilket brott?',a:[
+ [K9.rbed,'Enligt 9 kap. 2 § andra stycket döms den som utan att göra rätt för sig tillgodogör sig förtäring som tillhandahålls under förutsättning av kontant betalning, oavsett om han vilseleder någon eller inte.'],
+ ['Inget brott, han vilseledde ingen','Andra stycket gäller oavsett om någon vilseleds eller inte.'],
+ ['@v03-ringa-stold','Maten serverades frivilligt till honom. Den särskilda regeln om att inte göra rätt för sig finns i 9 kap. 2 §.'],
+ [K9.bed,'Värdet är ringa, och då tillämpas 9 kap. 2 § andra stycket.']],s:'BrB 9:2'},
+{t:'typ',k:'e',n:1,q:'En kvinna åker taxi hem från krogen. Resan kostar 300 kronor. När bilen stannar öppnar hon dörren och springer därifrån utan att betala. Vilket brott?',a:[
+ [K9.rbed,'Hon tillgodogör sig transport som tillhandahålls under förutsättning av kontant betalning utan att göra rätt för sig.'],
+ ['@v03-egenmaktigt-forfarande','Hon tar ingen sak och rubbar ingen besittning. Den särskilda regeln finns i 9 kap. 2 § andra stycket.'],
+ [K9.orf,'Oredligt förfarande kräver vilseledande och gäller ”i annat fall”. Här finns en särskild regel.'],
+ ['Inget brott, bara en civilrättslig skuld','Att tillgodogöra sig transport utan att göra rätt för sig är straffbart enligt 9 kap. 2 § andra stycket.']],s:'BrB 9:2'},
+{t:'grans',n:2,q:'När gäller andra stycket i 9 kap. 2 § inte, trots att någon har låtit bli att göra rätt för sig?',a:[
+ ['När gärningen avser ett värde som inte är ringa och i övrigt är sådan som avses i 1 §','Då döms i stället för bedrägeri.'],
+ ['När gärningen sker på en restaurang','Förtäring nämns uttryckligen i andra stycket.'],
+ ['När ingen har blivit vilseledd','Andra stycket gäller oavsett om någon vilseleds eller inte.'],
+ ['När personen är tidigare ostraffad','Det påverkar inte rubriceringen.']],s:'BrB 9:2'},
+{t:'atal',n:3,q:'Vad gäller för åtal för ringa bedrägeri enligt 9 kap. 2 § andra stycket, till exempel att smita från en restaurangnota?',a:[
+ ['Åklagare får väcka åtal bara om åtal är motiverat från allmän synpunkt','Det framgår av 9 kap. 12 § andra stycket.'],
+ ['Åklagare får alltid väcka åtal','9 kap. 12 § andra stycket begränsar åtalsrätten.'],
+ ['Bara målsäganden får väcka åtal','Åklagare får väcka åtal om det är motiverat från allmän synpunkt.'],
+ ['Åtal får aldrig väckas','Åtal får väckas om det är motiverat från allmän synpunkt.']],s:'BrB 9:12'},
+{t:'stadie',n:2,q:'Är försök till ringa bedrägeri straffbart?',a:[
+ ['Nej, 9 kap. 11 § nämner bara bedrägeri och grovt bedrägeri','Ringa bedrägeri finns inte med i uppräkningen.'],
+ ['Ja, alltid','Ringa bedrägeri nämns inte i 9 kap. 11 §.'],
+ ['Ja, om värdet överstiger 500 kronor','Någon sådan regel finns inte.'],
+ ['Ja, men bara förberedelse','Varken försök eller förberedelse till ringa bedrägeri är straffbart.']],s:'BrB 9:11'},
+{t:'straff',n:1,q:'Vilken straffskala har ringa bedrägeri?',a:[
+ ['Böter eller fängelse i högst sex månader','Det framgår av 9 kap. 2 §.'],
+ ['Penningböter','Straffskalan är böter eller fängelse i högst sex månader.'],
+ ['Fängelse i högst två år','Det är straffskalan för normalgraden.'],
+ ['Böter eller fängelse i högst ett år','Straffmaximum är sex månader.']],s:'BrB 9:2'}]);
+farre['ringa-bedrageri']='Tre typexempel: ett läst hovrättsavgörande och två egna som följer lagtextens uppräkning i andra stycket.';
+
+ny('grovt-bedrageri',[
+{t:'typ',k:'p',n:2,q:'En man ansöker om bostadslån hos en bank. Han lämnar oriktiga uppgifter om sin lön och anställning och bifogar falska handlingar som styrker dem. Banken beviljar lånet. Han betalar därefter ränta och amortering enligt villkoren, och banken har pant i bostadsrätten. Hur bedömde HD gärningen?',a:[
+ [K9.gbed,'HD dömde för grovt bedrägeri medelst brukande av falsk urkund. Skada uppkom redan genom att lånet var mer riskfyllt än banken hade anledning att räkna med, och brottet var grovt särskilt eftersom falska handlingar hade använts.'],
+ ['Inget brott, eftersom banken inte har förlorat några pengar','HD fann att skadan ligger i den ökade risken för förlust. Att lånet sköts och att det finns pant saknar betydelse.'],
+ [K9.bed,'HD bedömde brottet som grovt, särskilt med hänsyn till att falska handlingar hade använts.'],
+ ['Enbart brukande av falsk urkund','HD dömde för grovt bedrägeri medelst brukande av falsk urkund.']],s:'NJA 2024 s. 763'},
+{t:'typ',k:'e',n:2,q:'En grupp ringer under ett halvår upp hundratals personer över 80 år, utger sig för att arbeta på deras bank och får dem att logga in med bank-id ”för att stoppa en misstänkt överföring”. Gruppen arbetar med manus och fördelade roller och tömmer på det sättet ett femtiotal konton på sammanlagt sex miljoner kronor. Hur ska gärningarna rubriceras?',a:[
+ [K9.gbed,'Gärningarna har ingått i en brottslighet som utövats i organiserad form och systematiskt, har avsett betydande värde och har på ett hänsynslöst sätt utnyttjat offrens utsatta ställning. Det är omständigheter som särskilt ska beaktas enligt 9 kap. 3 §.'],
+ [K9.bed,'Organiserad och systematisk brottslighet, betydande värde och hänsynslöst utnyttjande av utsatta offer ska särskilt beaktas, och här finns alla.'],
+ [K9.gfb,'Det brottet gäller betalningsuppmaningar som riktas till en vidare krets. Här vilseleds varje person i ett samtal till en överföring.'],
+ [K9.gutp,'Offren tvingas inte. De vilseleds.']],s:'BrB 9:3'},
+{t:'grans',n:2,q:'Vilka omständigheter ska särskilt beaktas vid bedömningen av om ett bedrägeri är grovt?',a:[
+ ['Missbruk av allmänt förtroende eller användning av urkund eller annat vars brukande är straffbart eller vilseledande bokföring, hänsynslöst utnyttjande av offrets skyddslösa eller utsatta ställning, betydande värde eller synnerligen kännbar skada, organiserad eller systematisk brottslighet, eller särskilt farlig art','Det är de fem punkterna i 9 kap. 3 § andra stycket.'],
+ ['Bara om värdet överstiger en viss summa','Värdet är en av fem punkter.'],
+ ['Om gärningen har skett genom inbrott','Det är en omständighet vid andra brott, inte vid grovt bedrägeri.'],
+ ['Om vapen eller sprängämne har använts','Det är omständigheter vid till exempel grov utpressning.']],s:'BrB 9:3'},
+{t:'grans',n:3,q:'Minimistraffet för grovt bedrägeri höjdes 2026 från sex månader till ett år. Var det enligt förarbetena avsett att flytta gränsen mellan bedrägeri och grovt bedrägeri?',a:[
+ ['Nej, höjningen är inte avsedd att påverka gränsdragningen utan att höja straffnivån för de gärningar som är grova','Det uttalas i författningskommentaren.'],
+ ['Ja, färre gärningar ska nu bedömas som grova','Förarbetena säger att gränsdragningen inte ska påverkas.'],
+ ['Ja, fler gärningar ska nu bedömas som grova','Förarbetena säger att gränsdragningen inte ska påverkas.'],
+ ['Förarbetena säger ingenting om det','Frågan behandlas uttryckligen i författningskommentaren.']],s:'prop. 2025/26:218 s. 191'},
+{t:'atal',n:3,q:'Gäller inskränkningen i åklagarens åtalsrätt vid brott mot närstående enligt 8 kap. 13 § också för grovt bedrägeri?',a:[
+ ['Nej, grovt bedrägeri och grov utpressning är undantagna','Det framgår av 9 kap. 12 § första stycket.'],
+ ['Ja, för alla brott i 9 kap.','Grovt bedrägeri och grov utpressning är undantagna.'],
+ ['Ja, men bara mellan makar','Undantaget för grovt bedrägeri gäller generellt.'],
+ ['Nej, inskränkningen gäller inget brott i 9 kap.','Den gäller övriga brott i kapitlet.']],s:'BrB 9:12'},
+{t:'stadie',n:2,q:'Vilka förstadier är straffbara vid grovt bedrägeri?',a:[
+ ['Försök, förberedelse och stämpling','Det framgår av 9 kap. 11 §.'],
+ ['Bara försök och förberedelse','Stämpling till grovt bedrägeri är också straffbar.'],
+ ['Bara försök','Också förberedelse och stämpling är straffbart.'],
+ ['Inga','Alla tre förstadierna är straffbara.']],s:'BrB 9:11'},
+{t:'straff',n:1,q:'Vilken straffskala har grovt bedrägeri?',a:[
+ ['Fängelse i lägst ett och högst sex år','Det framgår av 9 kap. 3 § i dess nuvarande lydelse.'],
+ ['Fängelse i lägst sex månader och högst sex år','Det var straffskalan före den 1 augusti 2026.'],
+ ['Fängelse i högst två år','Det är straffskalan för normalgraden.'],
+ ['Fängelse i lägst två och högst åtta år','Det är straffskalan för grov utpressning.']],s:'BrB 9:3'}]);
+farre['grovt-bedrageri']='Två typexempel: ett läst HD-avgörande och ett eget där flera kvalifikationsgrunder finns samtidigt. Gränsen i övrigt är en helhetsbedömning.';
+
+ny('v04-grovt-fordringsbedrageri',[
+{t:'typ',k:'f',n:2,q:'En man skickar fakturor på 1 900 kronor vardera till 3 000 småföretag för en ”katalogtjänst” som inget av dem har beställt. Fakturorna är utformade så att mottagarna ska tro att de har en skuld. Posten stoppar hela utskicket på grund av fel porto, så ingen faktura kommer fram. Vilket brott?',a:[
+ [K9.gfb,'Han har till en vidare krets riktat betalningsuppmaningar i syfte att vilseleda, och förfarandet avser betydande värde. Enligt förarbetena är brottet fullbordat när uppmaningarna har avsänts, även om de stoppas på vägen.'],
+ ['Försök till grovt fordringsbedrägeri','Brottet är enligt förarbetena fullbordat även om uppmaningarna inte når mottagarna.'],
+ ['Försök till bedrägeri mot vart och ett av företagen','Den särskilda bestämmelsen i 9 kap. 3 a § gör att varje mottagare inte behöver utredas för sig.'],
+ [K9.svi,'Svindleri gäller vilseledande uppgifter för att påverka priset på egendom, inte bluffakturor.']],s:'prop. 2016/17:131 s. 97, BrB 9:3 a'},
+{t:'grans',n:2,q:'En person skickar tre mycket stora bluffakturor till tre olika företag. Är det grovt fordringsbedrägeri?',a:[
+ ['Nej, enstaka eller ett fåtal betalningsuppmaningar är inte riktade till en vidare krets, även om beloppet är mycket stort','Enligt förarbetena kan i stället bedrägeri, grovt bedrägeri eller försök till sådana brott komma i fråga.'],
+ ['Ja, om beloppet sammanlagt är betydande','Kravet på en vidare krets är inte uppfyllt.'],
+ ['Ja, alla bluffakturor omfattas','Uppmaningarna ska ha riktats till ett större antal mottagare.'],
+ ['Nej, eftersom företag inte kan vara brottsoffer','Företag kan vara mottagare. Skälet är att kretsen är för liten.']],s:'prop. 2016/17:131 s. 97'},
+{t:'grans',n:3,q:'Måste någon ha betalat för att grovt fordringsbedrägeri ska vara fullbordat?',a:[
+ ['Nej, det räcker att betalningsuppmaningarna har riktats till en vidare krets i syfte att vilseleda och att förfarandet avser betydande värde','Lagtexten kräver bara ett syfte att vilseleda till en handling som innebär vinning och skada.'],
+ ['Ja, minst en mottagare måste ha betalat','Någon betalning krävs inte.'],
+ ['Ja, betalningarna måste uppgå till betydande värde','Det är förfarandet som ska avse betydande värde, inte de faktiska betalningarna.'],
+ ['Nej, men minst en mottagare måste ha läst uppmaningen','Uppmaningarna behöver enligt förarbetena inte ens ha nått mottagarna.']],s:'BrB 9:3 a'},
+{t:'stadie',n:3,q:'Vilket förstadium till grovt fordringsbedrägeri är straffbart enligt 9 kap. 11 §?',a:[
+ ['Förberedelse','Det framgår av sista meningen i 9 kap. 11 § första stycket i dess nuvarande lydelse.'],
+ ['Försök, förberedelse och stämpling','Bara förberedelse nämns för grovt fordringsbedrägeri.'],
+ ['Bara stämpling','Det är förberedelse som nämns.'],
+ ['Inget','Förberedelse är straffbar.']],s:'BrB 9:11'},
+{t:'straff',n:1,q:'Vilken straffskala har grovt fordringsbedrägeri?',a:[
+ ['Fängelse i lägst ett och högst sex år','Det framgår av 9 kap. 3 a § i dess nuvarande lydelse.'],
+ ['Fängelse i lägst sex månader och högst sex år','Det var straffskalan före den 1 augusti 2026.'],
+ ['Fängelse i högst två år','Brottet finns bara i grov form, med ett till sex års fängelse.'],
+ ['Böter eller fängelse i högst två år','Böter ingår inte i straffskalan.']],s:'BrB 9:3 a'}]);
+farre['v04-grovt-fordringsbedrageri']='Brottet infördes 2017 och saknar läst praxis. Ett exempel som bygger på förarbetenas egna uttalanden.';
+
+ny('v05-olovlig-befattning-med-betalningsverktyg',[
+{t:'typ',k:'f',n:2,q:'En man ringer upp en kvinna, säger att han arbetar på hennes bank och får henne att legitimera sig med bank-id två gånger. På det sättet kopplar han sin egen Swish-app till hennes bankkonto. Han har ännu inte fört över några pengar. Vilket brott har han begått genom detta?',a:[
+ [K9.obb,'Han har olovligen införskaffat ett betalningsverktyg. Förarbetena använder just detta exempel och anger att brottet är fullbordat när appen har kopplats till kontot. Skada eller vinning krävs inte.'],
+ ['Inget fullbordat brott, eftersom inga pengar har förts över','Punkten 1 kräver varken skada eller vinning.'],
+ [K9.fkp,'Företagskapning gäller juridiska personers identitetsuppgifter.'],
+ ['@v03-olovlig-identitetsanvandning','Han har skaffat sig ett verktyg för att föra över pengar, och det träffas av 9 kap. 3 c §.']],s:'prop. 2020/21:73 s. 32, BrB 9:3 c'},
+{t:'typ',k:'f',n:2,q:'En man har kommit över andras kortuppgifter. Han präglar och kodar egna plastkort med uppgifterna för att kunna handla med dem i butiker. Polisen hittar korten innan något av dem har använts. Vilket brott?',a:[
+ [K9.obb,'Han har för bedräglig användning framställt falska betalningsverktyg. Förarbetena nämner just att tillverka ett kontokort med olovligen åtkomna kortuppgifter.'],
+ ['Inget brott förrän korten har använts','Framställningen för bedräglig användning är straffbar i sig enligt punkten 2.'],
+ ['@v03-urkundsforfalskning','Den särskilda bestämmelsen om falska betalningsverktyg finns i 9 kap. 3 c §.'],
+ [K9.hal,'Häleri gäller befattning med sådant som har frånhänts någon genom brott. Här framställer han själv falska kort.']],s:'prop. 2020/21:73 s. 32, BrB 9:3 c'},
+{t:'grans',n:2,q:'Vad menas med betalningsverktyg i 9 kap. 3 c §?',a:[
+ ['Skyddade verktyg, handlingar eller uppgifter som ger möjlighet att överföra pengar eller ett penningvärde','Det är legaldefinitionen i andra stycket. Både fysiska kort och till exempel Swish omfattas.'],
+ ['Bara fysiska kontokort','Också icke-fysiska verktyg och uppgifter omfattas.'],
+ ['Bara sedlar och mynt','Kontanter är inte betalningsverktyg i bestämmelsens mening.'],
+ ['Alla slags värdehandlingar','Definitionen kräver att verktyget är skyddat och ger möjlighet att överföra pengar eller penningvärde.']],s:'BrB 9:3 c'},
+{t:'grans',n:3,q:'När ska det inte dömas enligt 9 kap. 3 c § trots att rekvisiten är uppfyllda?',a:[
+ ['När gärningen är belagd med samma eller strängare straff enligt någon annan bestämmelse i brottsbalken','Det framgår av sista stycket. Bestämmelsen är alltså subsidiär till exempelvis stöld och bedrägeri.'],
+ ['När betalningsverktyget är ett kontokort','Kontokort omfattas.'],
+ ['När gärningsmannen inte har tjänat något','Vinning krävs inte.'],
+ ['När verktyget aldrig har använts','Också att införskaffa eller framställa är straffbart.']],s:'BrB 9:3 c'},
+{t:'stadie',n:2,q:'Vilka förstadier är straffbara vid olovlig befattning med betalningsverktyg?',a:[
+ ['Försök och förberedelse','Det framgår av 9 kap. 11 §.'],
+ ['Försök, förberedelse och stämpling','Stämpling nämns inte för det här brottet.'],
+ ['Bara försök','Också förberedelse är straffbar.'],
+ ['Inga','Försök och förberedelse är straffbart.']],s:'BrB 9:11'},
+{t:'straff',n:1,q:'Vilken straffskala har olovlig befattning med betalningsverktyg som inte är grov?',a:[
+ ['Böter eller fängelse i högst två år','Det framgår av 9 kap. 3 c § första stycket.'],
+ ['Fängelse i högst två år','Också böter ingår i straffskalan.'],
+ ['Böter eller fängelse i högst sex månader','Straffmaximum är två år.'],
+ ['Fängelse i lägst ett och högst sex år','Det är straffskalan för grovt brott.']],s:'BrB 9:3 c'}]);
+farre['v05-olovlig-befattning-med-betalningsverktyg']='Brottet infördes 2021 och saknar läst praxis om rubriceringen. Två exempel direkt ur förarbetena. Egna exempel undviks eftersom bestämmelsen är subsidiär.';
+
+ny('v05-grov-olovlig-befattning-med-betalningsverktyg',[
+{t:'grans',n:2,q:'Vad ska särskilt beaktas vid bedömningen av om en olovlig befattning med betalningsverktyg är grov?',a:[
+ ['Hänsynslöst utnyttjande av offrets skyddslösa eller utsatta ställning, betydande värde eller risk för synnerligen kännbar skada, organiserad eller systematisk brottslighet, eller särskilt farlig art','Det är de fyra punkterna i 9 kap. 3 c § tredje stycket.'],
+ ['Om betalningsverktyget är ett fysiskt kort','Formen nämns inte.'],
+ ['Om gärningen har skett på internet','Tekniken nämns inte.'],
+ ['Om gärningsmannen har använt urkund','Det är en omständighet vid grovt bedrägeri.']],s:'BrB 9:3 c'},
+{t:'grans',n:3,q:'På vilket sätt skiljer sig värdepunkten vid grov olovlig befattning med betalningsverktyg från den vid grovt bedrägeri?',a:[
+ ['Det räcker att gärningen har ”kunnat medföra” synnerligen kännbar skada','Vid grovt bedrägeri ska gärningen ha ”inneburit” synnerligen kännbar skada. Här krävs ingen inträffad skada.'],
+ ['Värdet saknar helt betydelse','Betydande värde är en av punkterna.'],
+ ['Skadan måste överstiga en miljon kronor','Någon sådan gräns anges inte.'],
+ ['Det finns ingen skillnad','Lagtexterna är olika formulerade i den delen.']],s:'BrB 9:3 c och 9:3'},
+{t:'straff',n:1,q:'Vilken straffskala har grov olovlig befattning med betalningsverktyg?',a:[
+ ['Fängelse i lägst ett och högst sex år','Det framgår av 9 kap. 3 c § tredje stycket i dess nuvarande lydelse.'],
+ ['Fängelse i lägst sex månader och högst sex år','Det var straffskalan före den 1 augusti 2026.'],
+ ['Böter eller fängelse i högst två år','Det är straffskalan för normalgraden.'],
+ ['Fängelse i lägst två och högst åtta år','Straffskalan är ett till sex år.']],s:'BrB 9:3 c'}]);
+farre['v05-grov-olovlig-befattning-med-betalningsverktyg']='Ingen läst praxis om den grova graden, och gränsen är en helhetsbedömning. Därför finns inga typexempel, bara frågor om kvalifikationsgrunderna.';
+
+ny('v04-foretagskapning',[
+{t:'typ',k:'f',n:2,q:'En man skickar in en anmälan till Bolagsverket om att han har valts till ny styrelseledamot i ett aktiebolag som han inte har något med att göra. Avsikten är att som registrerad företrädare kunna tömma bolagets konton. Bolaget får lägga tid och pengar på att få registreringen rättad. Vilket brott har han begått redan genom anmälan?',a:[
+ [K9.fkp,'Han använder i vinningssyfte olovligen en juridisk persons identitetsuppgifter genom att utge sig för att företräda den, och det ger upphov till olägenhet för bolaget. Förarbetena beskriver detta som ett typfall.'],
+ ['@v03-olovlig-identitetsanvandning','Det brottet skyddar fysiska personers identitetsuppgifter. För juridiska personer gäller företagskapning.'],
+ [K9.bed,'Ingen förmögenhetsöverföring har skett ännu. Företagskapning kräver bara vinningssyfte, inte att vinning har uppkommit.'],
+ ['Inget brott förrän pengar har tagits','Det räcker att förmögenhetsöverföringen är avsedd.']],s:'prop. 2024/25:8 s. 87, BrB 9:3 d'},
+{t:'grans',n:2,q:'På vilka två sätt skiljer sig företagskapning från olovlig identitetsanvändning?',a:[
+ ['Företagskapning gäller juridiska personers identitetsuppgifter och kräver ett syfte att bereda sig eller någon annan vinning','Olovlig identitetsanvändning gäller fysiska personer och kräver inget vinningssyfte.'],
+ ['Företagskapning kräver inte att någon skada eller olägenhet uppstår','Båda brotten kräver skada eller olägenhet.'],
+ ['Företagskapning kan bara begås av anställda','Bestämmelsen gäller den som olovligen utger sig för att företräda den juridiska personen.'],
+ ['Det finns inga skillnader','Skyddsobjektet och kravet på vinningssyfte skiljer brotten åt.']],s:'prop. 2024/25:8 s. 87'},
+{t:'grans',n:3,q:'Måste gärningsmannen visa upp en förfalskad fullmakt eller liknande för att ha ”utgett sig för att företräda” en juridisk person?',a:[
+ ['Nej, det kan räcka med ett påstående, uttryckligt eller underförstått','Enligt förarbetena krävs ingen handling som ger sken av behörighet.'],
+ ['Ja, en falsk handling krävs alltid','Förarbetena anger att ett påstående kan räcka.'],
+ ['Ja, och den måste vara registrerad hos Bolagsverket','Något sådant krav finns inte.'],
+ ['Nej, men han måste ha varit anställd tidigare','Något sådant krav finns inte.']],s:'prop. 2024/25:8 s. 87'},
+{t:'straff',n:1,q:'Vilken straffskala har företagskapning?',a:[
+ ['Böter eller fängelse i högst två år','Det framgår av 9 kap. 3 d §.'],
+ ['Fängelse i högst två år','Också böter ingår i straffskalan.'],
+ ['Böter eller fängelse i högst sex månader','Straffmaximum är två år.'],
+ ['Fängelse i lägst sex månader och högst sex år','Straffskalan är böter eller fängelse i högst två år.']],s:'BrB 9:3 d'}]);
+farre['v04-foretagskapning']='Brottet infördes den 1 januari 2025 och saknar praxis. Ett exempel som förarbetena beskriver som typfall.';
+
+ny('v03-utpressning',[
+{t:'typ',k:'p',n:2,q:'En man vill ha betalt av en affärsbekant och ger en okänd person i uppdrag att ordna det. Den okände tar sig maskerad in i den bekantes bostad, riktar vapen och kniv mot honom och kräver att han betalar. Två dagar senare, efter att ha talat med sin fru, med en polis och med uppdragsgivaren, betalar den bekante 17 500 kronor av rädsla. Hur bedömde HD gärningen?',a:[
+ [K9.utp,'HD fann att faran inte var omedelbart överhängande i förhållande till betalningen, som skedde två dagar senare. Det var därför inte trängande fara som vid rån, och gärningen bedömdes som utpressning av normalgraden.'],
+ ['@ran','HD fann att det inte var trängande fara, eftersom betalningen skedde två dagar efter den akuta situationen.'],
+ [K9.gutp,'HD fann att varken skadan eller tvånget, om än allvarligt, gjorde brottet grovt enligt då gällande rätt.'],
+ ['@v03-olaga-tvang','Tvånget ledde till en betalning som innebar vinning och skada. Då är det utpressning.']],s:'NJA 1997 s. 507'},
+{t:'typ',k:'e',n:1,q:'En man går in på en restaurang och säger till ägaren: ”Du betalar 50 000 kronor till oss senast fredag. Annars brinner det här.” Ägaren är skyldig honom ingenting. På fredagen lämnar ägaren över pengarna av rädsla. Vilket brott?',a:[
+ [K9.utp,'Han förmår genom olaga tvång, här ett besked om brottslig gärning, ägaren till en betalning som innebär vinning för honom och skada för ägaren.'],
+ ['@ran','Rån kräver våld eller trängande fara. Här gällde beskedet något som skulle hända senare, och betalningen skedde flera dagar efteråt.'],
+ ['@v03-olaga-tvang','När tvånget leder till en förmögenhetsöverföring med vinning och skada är det utpressning.'],
+ [K9.bed,'Ägaren blev inte vilseledd. Han blev tvingad.']],s:'BrB 9:4'},
+{t:'typ',k:'e',n:1,q:'En man har fått nakenbilder av en kvinna. Han skriver till henne: ”Swisha 10 000 kronor i dag, annars lägger jag ut bilderna på nätet med ditt namn.” Hon betalar. Vilket brott?',a:[
+ [K9.utp,'Att sprida bilderna vore ett brott mot henne. Han förmår henne genom olaga tvång till en betalning som innebär vinning för honom och skada för henne.'],
+ ['@v03-olaga-integritetsintrang','Han har inte spridit bilderna. Han har använt dem för att tvinga fram en betalning.'],
+ ['@v03-olaga-tvang','När tvånget leder till en förmögenhetsöverföring med vinning och skada är det utpressning.'],
+ [K9.ock,'Ocker gäller avtal där någons trångmål utnyttjas, inte tvång.']],s:'BrB 9:4'},
+{t:'typ',k:'p',n:3,q:'En medlem i en känd mc-klubb kommer oanmäld hem till en privatperson, klädd i en jacka med klubbens emblem, och kräver 500 000 kronor inom en månad. Han har ingen rätt till pengarna. Vid det besöket säger han inget om vad som annars händer. Två månader senare kommer han tillbaka, och ännu senare uttalas också muntliga hotelser. Någon betalning sker aldrig. Hur bedömde hovrätten redan de första besöken?',a:[
+ ['Försök till utpressning','Hovrätten fann att klädseln och de oanmälda besöken förmedlade ett sådant besked om brottslig gärning som kan vara olaga tvång, och att det fanns fara för att brottet skulle fullbordas.'],
+ ['Inget brott vid de första besöken, eftersom inget uttryckligt uttalades då','Hovrätten fann att budskapet förmedlades redan genom klädseln och de oanmälda besöken i hemmet.'],
+ [K9.utp,'Ingen betalning skedde, så brottet fullbordades inte.'],
+ ['@ofredande','Syftet var att tvinga fram en betalning som han inte hade rätt till, och det bedömdes som försök till utpressning.']],s:'RH 2004:70'},
+{t:'grans',n:2,q:'Vad skiljer utpressning från rån när någon tvingas betala?',a:[
+ ['Vid rån används våld på person eller hot som innebär eller framstår som trängande fara, alltså omedelbart överhängande','Utpressning gäller annat olaga tvång och är subsidiär till rån enligt 9 kap. 4 §.'],
+ ['Vid rån tas alltid kontanter','Vad som tas avgör inte.'],
+ ['Vid utpressning används aldrig vapen','Vapen kan förekomma också vid utpressning, se NJA 1997 s. 507.'],
+ ['Det finns ingen skillnad','Utpressning gäller bara när brottet inte är rån eller grovt rån.']],s:'BrB 9:4 och 8:5'},
+{t:'grans',n:3,q:'Två män försöker med tvång få en företagare att betala en ”svart lön” som en av dem anser sig ha rätt till. De inser att företagaren inte har någon rättslig skyldighet att betala. Hur bedömde hovrätten gärningen?',a:[
+ ['Försök till utpressning, eftersom en betalning skulle ha inneburit vinning för dem och skada för företagaren','Att det fanns en överenskommelse om svart lön ändrade inte den bedömningen.'],
+ ['Försök till självtäkt, eftersom de bara krävde sin rätt','Hovrätten fann att de saknade ett rättsligt anspråk mot den som krävdes.'],
+ ['Inget brott','Hovrätten dömde för försök till utpressning.'],
+ ['Olaga tvång','Tvånget syftade till en betalning med vinning och skada, och det bedömdes som försök till utpressning.']],s:'RH 2018:44'},
+{t:'stadie',n:3,q:'Vad gäller särskilt för försök till utpressning?',a:[
+ ['Reglerna om frivilligt tillbakaträdande i 23 kap. 3 § gäller inte','Det framgår av 9 kap. 11 § första stycket andra meningen.'],
+ ['Försök är inte straffbart','Försök och förberedelse till utpressning är straffbart.'],
+ ['Försök straffas alltid lika som fullbordat brott','Någon sådan regel finns inte.'],
+ ['Försök är straffbart bara vid grovt brott','Försök är straffbart också vid normalgraden och ringa brott.']],s:'BrB 9:11'},
+{t:'straff',n:1,q:'Vilken straffskala har utpressning av normalgraden?',a:[
+ ['Fängelse i högst tre år','Det framgår av 9 kap. 4 § första stycket. Maximistraffet höjdes 2023.'],
+ ['Fängelse i högst två år','Det var straffskalan före 2023.'],
+ ['Böter eller fängelse i högst två år','Böter ingår inte i straffskalan för normalgraden.'],
+ ['Fängelse i lägst två och högst åtta år','Det är straffskalan för grov utpressning.']],s:'BrB 9:4'}]);
+farre['v03-utpressning']='Fyra typexempel: två lästa avgöranden och två egna där tvånget och betalningen anges uttryckligen.';
+
+ny('v04-ringa-utpressning',[
+{t:'grans',n:2,q:'När infördes ringa utpressning som egen brottsbeteckning, och vad innebär den?',a:[
+ ['2023, och den gäller utpressning som är ringa','Sedan 2023 anger 9 kap. 4 § första stycket att den som begår ett ringa brott döms för ringa utpressning.'],
+ ['1965, och den gäller utpressning utan vapen','Beteckningen infördes 2023 och är inte knuten till vapen.'],
+ ['2023, och den gäller utpressning mot närstående','Den gäller brott som är ringa, oavsett vem det riktas mot.'],
+ ['Den finns inte','Ringa utpressning finns i 9 kap. 4 § första stycket.']],s:'BrB 9:4'},
+{t:'stadie',n:3,q:'Är försök till ringa utpressning straffbart?',a:[
+ ['Ja, försök och förberedelse till ringa utpressning är straffbart','9 kap. 11 § nämner uttryckligen ringa utpressning, till skillnad från ringa bedrägeri.'],
+ ['Nej, ringa brott har aldrig straffbara förstadier','Ringa utpressning nämns uttryckligen i 9 kap. 11 §.'],
+ ['Bara stämpling','Stämpling är straffbar bara vid grov utpressning.'],
+ ['Bara om beloppet överstiger 1 000 kronor','Någon sådan gräns finns inte.']],s:'BrB 9:11'},
+{t:'straff',n:1,q:'Vilken straffskala har ringa utpressning?',a:[
+ ['Böter eller fängelse i högst sex månader','Det framgår av 9 kap. 4 § första stycket andra meningen.'],
+ ['Penningböter','Straffskalan är böter eller fängelse i högst sex månader.'],
+ ['Fängelse i högst tre år','Det är straffskalan för normalgraden.'],
+ ['Böter eller fängelse i högst ett år','Straffmaximum är sex månader.']],s:'BrB 9:4'}]);
+farre['v04-ringa-utpressning']='Beteckningen är från 2023. Ingen läst praxis och inga exempel i de lästa förarbetena, så ett säkert typexempel går inte att ge.';
+
+ny('v03-grov-utpressning',[
+{t:'typ',k:'e',n:2,q:'Två män söker upp en företagare på hans kontor. En av dem trycker en laddad pistol mot hans panna och säger att hans barn kommer att dö om han inte har fört över 200 000 kronor till dem inom en vecka. Fem dagar senare för han över pengarna. Hur ska gärningen rubriceras?',a:[
+ [K9.gutp,'Tvånget har påtagligt förstärkts med hjälp av vapen och varit av allvarligt slag. Det ska särskilt beaktas enligt 9 kap. 4 § andra stycket.'],
+ [K9.utp,'Ett laddat skjutvapen mot huvudet och besked om att barnen ska dö är just det som särskilt ska beaktas och gör brottet grovt.'],
+ ['@ran','Betalningen skedde fem dagar senare. Faran var då inte omedelbart överhängande i förhållande till betalningen, jämför NJA 1997 s. 507.'],
+ ['@v03-grovt-olaga-tvang','Tvånget ledde till en betalning med vinning och skada. Då är det utpressning.']],s:'BrB 9:4'},
+{t:'grans',n:2,q:'Vad ska särskilt beaktas vid bedömningen av om en utpressning är grov?',a:[
+ ['Om gärningen har innefattat våld av allvarligt slag, hot som påtagligt har förstärkts med vapen, sprängämne eller vapenattrapp eller genom anspelning på ett våldskapital eller som annars har varit av allvarligt slag, eller annars har varit av särskilt hänsynslös eller farlig art','Det är de tre punkterna i 9 kap. 4 § andra stycket.'],
+ ['Bara hur stort belopp som krävdes','Beloppet nämns inte bland punkterna.'],
+ ['Om gärningen har skett genom inbrott','Det nämns inte i andra stycket.'],
+ ['Om urkund har använts','Det är en omständighet vid grovt bedrägeri.']],s:'BrB 9:4'},
+{t:'grans',n:3,q:'Minimistraffet för grov utpressning höjdes 2023 till två år. Var det enligt förarbetena avsett att flytta gränsen mot utpressning av normalgraden?',a:[
+ ['Nej, höjningen är inte avsedd att påverka gränsdragningen utan att generellt höja straffnivån för grova brott','Det uttalas i författningskommentaren.'],
+ ['Ja, färre gärningar ska bedömas som grova','Förarbetena säger att gränsdragningen inte ska påverkas.'],
+ ['Ja, fler gärningar ska bedömas som grova','Förarbetena säger att gränsdragningen inte ska påverkas.'],
+ ['Förarbetena säger ingenting om det','Frågan behandlas uttryckligen.']],s:'prop. 2022/23:53 s. 142'},
+{t:'stadie',n:2,q:'Vilka förstadier är straffbara vid grov utpressning?',a:[
+ ['Försök, förberedelse och stämpling','Det framgår av 9 kap. 11 §.'],
+ ['Bara försök och förberedelse','Stämpling till grov utpressning är också straffbar.'],
+ ['Bara försök','Också förberedelse och stämpling är straffbart.'],
+ ['Inga','Alla tre förstadierna är straffbara.']],s:'BrB 9:11'},
+{t:'straff',n:1,q:'Vilken straffskala har grov utpressning?',a:[
+ ['Fängelse i lägst två och högst åtta år','Det framgår av 9 kap. 4 § andra stycket.'],
+ ['Fängelse i lägst ett och högst sex år','Det var den tidigare straffskalan.'],
+ ['Fängelse i högst tre år','Det är straffskalan för normalgraden.'],
+ ['Fängelse i lägst fyra och högst tio år','Straffskalan är två till åtta år.']],s:'BrB 9:4'}]);
+farre['v03-grov-utpressning']='Kvalifikationsgrunderna och straffskalan är från 2023. Ingen läst praxis efter reformen. Ett eget exempel direkt på lagtextens kvalifikationsgrund.';
+
+ny('v03-ocker',[
+{t:'typ',k:'p',n:2,q:'Ett finansbolag lämnar krediter utan säkerhet till privatpersoner. Räntorna och avgifterna är mycket höga, också med hänsyn till kreditrisken och bolagets egna upplåningskostnader, och kostnaderna ligger klart över vad andra finansbolag tog för liknande krediter. Hur bedömde HD gärningen för bolagets företrädare?',a:[
+ [K9.ock,'HD fann att räntorna och övriga förmåner stod i uppenbart missförhållande till motprestationerna och dömde för ocker enligt regeln om kreditgivning i näringsverksamhet.'],
+ ['Inget brott, det råder avtalsfrihet','Vid kreditgivning i näringsverksamhet är det straffbart att bereda sig ränta som står i uppenbart missförhållande till motprestationen.'],
+ [K9.bed,'Låntagarna var inte vilseledda om villkoren.'],
+ [K9.okp,'Ockerpantning gäller den som tar emot en falsk eller oriktig handling som påtryckningsmedel.']],s:'NJA 1995 s. 430'},
+{t:'typ',k:'e',n:1,q:'En kvinna behöver omedelbart 10 000 kronor för att inte bli vräkt samma dag. En bekant som vet det går med på att låna ut pengarna i en vecka, men bara om hon skriver över sin bil, värd 150 000 kronor, på honom. Hon ser ingen annan utväg och skriver på. Vilket brott begår den bekante?',a:[
+ [K9.ock,'Han utnyttjar vid ett avtal hennes trångmål till att bereda sig en förmån som står i uppenbart missförhållande till motprestationen.'],
+ [K9.utp,'Han tvingar henne inte genom våld eller besked om brott. Han utnyttjar hennes nödläge.'],
+ [K9.bed,'Hon är inte vilseledd. Hon förstår villkoren men ser ingen annan utväg.'],
+ ['Inget brott, hon skrev själv på','Att utnyttja någons trångmål på det sättet är straffbart som ocker.']],s:'BrB 9:5'},
+{t:'grans',n:2,q:'En kvinna med en sjukdom som sätter ned omdömet ger aktier och en fastighet i gåva till sin syster, som sköter hennes omsorg och ekonomi. Det finns ingen utredning om att systern förmådde eller påverkade henne att ge gåvorna. Kan systern enligt HD dömas för ocker för de gåvorna?',a:[
+ ['Nej, utan utredning om att mottagaren har förmått eller påverkat givaren kan gåvorna inte föranleda ansvar för ocker','Ocker förutsätter att någon utnyttjar den andres oförstånd eller liknande, inte bara tar emot något.'],
+ ['Ja, det räcker att givaren har nedsatt omdöme','HD krävde att mottagaren hade förmått eller påverkat givaren.'],
+ ['Ja, alla gåvor från sjuka personer är ocker','Något sådant gäller inte.'],
+ ['Nej, eftersom gåvor aldrig kan vara ocker','Ocker kan avse förmåner utan motprestation, men ett utnyttjande krävs.']],s:'NJA 2013 s. 1130'},
+{t:'grans',n:3,q:'En man får en äldre kvinna att ge honom en fullmakt över hennes bankkonton. Sedan tar han ut pengar för egen del med stöd av fullmakten. Åklagaren åtalar bara för ocker. Hur bedömde hovrätten åtalet?',a:[
+ ['Åtalet ogillades, eftersom han inte hade utnyttjat hennes oförstånd till att bereda sig en förmån utan hade missbrukat den behörighet som fullmakten gav','Hovrätten kunde inte pröva andra brott, eftersom åklagaren höll fast vid rubriceringen ocker.'],
+ ['Han dömdes för ocker','Hovrätten ogillade åtalet.'],
+ ['Han dömdes för grovt ocker','Hovrätten ogillade åtalet.'],
+ ['Han dömdes för förskingring','Hovrätten kunde inte pröva något annat brott än det åklagaren hade åtalat för.']],s:'RH 2018:22'},
+{t:'grans',n:2,q:'Vilka fyra svagheter hos motparten anges i bestämmelsen om ocker?',a:[
+ ['Trångmål, oförstånd, lättsinne eller beroendeställning','Det framgår av 9 kap. 5 § första stycket.'],
+ ['Ålder, sjukdom, fattigdom eller ensamhet','Lagtexten anger trångmål, oförstånd, lättsinne eller beroendeställning.'],
+ ['Villfarelse, rädsla, okunnighet eller brådska','Villfarelse hör till bedrägeri och rädsla till utpressning.'],
+ ['Skuld, missbruk, spelberoende eller arbetslöshet','De kan innebära trångmål men är inte lagens rekvisit.']],s:'BrB 9:5'},
+{t:'straff',n:1,q:'Vilken straffskala har ocker som inte är grovt?',a:[
+ ['Böter eller fängelse i högst två år','Det framgår av 9 kap. 5 § första stycket.'],
+ ['Fängelse i högst två år','Också böter ingår i straffskalan.'],
+ ['Böter eller fängelse i högst sex månader','Straffmaximum är två år.'],
+ ['Fängelse i lägst ett och högst sex år','Det är straffskalan för grovt ocker.']],s:'BrB 9:5'}]);
+farre['v03-ocker']='Två typexempel: ett läst HD-avgörande och ett eget med extremt missförhållande. Övriga lästa avgöranden slutar i frikännande och används som gränsfrågor.';
+
+ny('v04-grovt-ocker',[
+{t:'grans',n:2,q:'Vad ska särskilt beaktas vid bedömningen av om ett ocker är grovt?',a:[
+ ['Om gärningen har avsett betydande värde eller varit av särskilt farlig eller hänsynslös art','Det framgår av 9 kap. 5 § tredje stycket.'],
+ ['Om gärningsmannen har använt vapen','Det nämns inte i bestämmelsen.'],
+ ['Om motparten är ett företag','Det nämns inte i bestämmelsen.'],
+ ['Om avtalet är skriftligt','Formen nämns inte.']],s:'BrB 9:5'},
+{t:'stadie',n:3,q:'Vilka förstadier är straffbara vid ocker och grovt ocker?',a:[
+ ['Försök och förberedelse','Det framgår av 9 kap. 11 §. Stämpling nämns inte för ocker.'],
+ ['Försök, förberedelse och stämpling','Stämpling nämns inte för ocker eller grovt ocker.'],
+ ['Inga','Försök och förberedelse är straffbart.'],
+ ['Bara stämpling','Det är försök och förberedelse som nämns.']],s:'BrB 9:11'},
+{t:'straff',n:1,q:'Vilken straffskala har grovt ocker?',a:[
+ ['Fängelse i lägst ett och högst sex år','Det framgår av 9 kap. 5 § tredje stycket i dess nuvarande lydelse.'],
+ ['Fängelse i lägst sex månader och högst fyra år','Det var den tidigare straffskalan.'],
+ ['Böter eller fängelse i högst två år','Det är straffskalan för normalgraden.'],
+ ['Fängelse i lägst två och högst åtta år','Straffskalan är ett till sex år.']],s:'BrB 9:5'}]);
+farre['v04-grovt-ocker']='Ingen läst praxis där grovt ocker döms ut enligt nu gällande lydelse, och gränsen är en helhetsbedömning. Därför finns inga typexempel.';
+
+ny('v03-haleri',[
+{t:'typ',k:'p',n:3,q:'Värdefulla tavlor har försvunnit från ett museum. Två män tar hand om tavlorna för att åt någon annan lämna tillbaka dem till ägaren mot en lösensumma. De har haft viss kontakt med polisen men kan inte ha trott att polisen gick med på att de tog hand om tavlorna. Hur bedömde HD gärningen?',a:[
+ ['Häleri, som bedömdes som grovt','HD fann att befattning med tavlorna i syfte att mot lösensumma återföra dem till ägaren var häleri. En ledamot var skiljaktig.'],
+ ['Inget brott, eftersom tavlorna skulle lämnas tillbaka','Att ta befattning med godset för att mot betalning återföra det till ägaren var häleri.'],
+ [K9.utp,'Åtalet gällde befattningen med tavlorna, som bedömdes som häleri.'],
+ [K9.hfs,'HD dömde för häleri, som bedömdes som grovt.']],s:'NJA 1992 s. 37'},
+{t:'typ',k:'e',n:1,q:'En man köper en nästan ny elcykel, värd 30 000 kronor, för 2 000 kronor av en bekant. Den bekante berättar att han samma natt har brutit upp ett cykelförråd och tagit den där. Mannen ställer cykeln i sitt garage. Vilket brott begår mannen?',a:[
+ [K9.hal,'Han tar på ett sätt som är ägnat att försvåra ett återställande befattning med något som han vet är frånhänt annan genom brott.'],
+ [K9.hfs,'Han vet att cykeln kommer från ett brott och betalar en bråkdel av värdet. Det är inte ett ringa fall eller bara oaktsamhet.'],
+ ['Medhjälp till det brott som den bekante begick','Det brottet var redan avslutat. Den som därefter tar befattning med godset döms för häleri.'],
+ ['@v03-olovligt-forfogande','Det brottet gäller den som har något i sin besittning med skyldighet mot ägaren. Här tar han emot tjuvgods.']],s:'BrB 9:6'},
+{t:'typ',k:'e',n:2,q:'En kvinna vet att hennes sambo har kommit över 400 000 kronor genom att lura äldre personer. Hon låter honom betala hennes nya bil och en utlandsresa med pengarna. Själv har hon inte deltagit i hans brott. Vilket brott begår hon?',a:[
+ [K9.hal,'Hon bereder sig otillbörlig vinning av någon annans brottsliga förvärv. Det är häleri enligt 9 kap. 6 § första stycket 2.'],
+ ['Medhjälp till sambons brott','Hon har inte främjat hans brott. Hon har i efterhand dragit nytta av utbytet.'],
+ ['Inget brott, hon har inte själv lurat någon','Att bereda sig otillbörlig vinning av annans brottsliga förvärv är häleri.'],
+ [K9.hfs,'Hon vet var pengarna kommer ifrån, och värdet är stort.']],s:'BrB 9:6'},
+{t:'typ',k:'e',n:2,q:'En guldhandlare köper i sin butik flera gånger i veckan in smycken av samma unga män. De kan aldrig visa kvitton, smyckena är ofta graverade med andras namn, och han betalar långt under guldvärdet. Han frågar aldrig var de kommer ifrån. Det kan inte visas att han visste att smyckena kom från brott. Vilket brott?',a:[
+ [K9.hal,'Den som i näringsverksamhet förvärvar något som skäligen kan antas vara frånhänt annan genom brott döms för häleri enligt 9 kap. 6 § andra stycket, även utan visad insikt.'],
+ [K9.hfs,'Häleriförseelse enligt 7 § andra stycket 1 gäller ”i annat fall” än i näringsverksamhet. Här sker förvärven i hans näringsverksamhet.'],
+ ['Inget brott, eftersom det inte kan visas att han visste','I näringsverksamhet räcker det att godset skäligen kan antas vara frånhänt annan genom brott.'],
+ [K9.ock,'Han utnyttjar inte säljarnas trångmål i lagens mening. Brottet ligger i att han köper gods som skäligen kan antas komma från brott.']],s:'BrB 9:6'},
+{t:'grans',n:3,q:'En man hittar en övergiven cykel och förstår att någon har tagit den från ägaren och lämnat den. Han tar hand om den och säger att han tänkte lämna den till polisen, vilket inte kan motbevisas. Hur bedömde hovrätten åtalet för häleri eller häleriförseelse?',a:[
+ ['Åtalet ogillades, eftersom cykeln var hittegods och han fick ta hand om den enligt reglerna om hittegods','Hovrätten fann inte heller visat att han hade dröjt oskäligt med att anmäla fyndet.'],
+ ['Han dömdes för häleri','Hovrätten ogillade åtalet.'],
+ ['Han dömdes för häleriförseelse','Hovrätten ogillade åtalet.'],
+ ['Han dömdes för fyndförseelse','Hovrätten fann inte visat att han hade dröjt oskäligt med anmälan.']],s:'RH 1995:80'},
+{t:'grans',n:2,q:'Vilka tre former av häleri anges i 9 kap. 6 § första stycket?',a:[
+ ['Att ta befattning med något som är frånhänt annan genom brott, att bereda sig otillbörlig vinning av annans brottsliga förvärv och att hävda en genom brott tillkommen fordran','Det är punkterna 1–3 i första stycket.'],
+ ['Att stjäla, gömma och sälja','Den som själv har tagit godset döms för det brottet, inte för häleri.'],
+ ['Att köpa, låna och hyra','Lagtexten talar om befattning, otillbörlig vinning och att hävda fordran.'],
+ ['Att tvätta pengar, föra ut gods och ta emot gåvor','Penningtvätt regleras i en särskild lag, och utförsel i 6 a §.']],s:'BrB 9:6'},
+{t:'stadie',n:2,q:'Vilka förstadier är straffbara vid häleri?',a:[
+ ['Försök, förberedelse och stämpling','Det framgår av 9 kap. 11 §.'],
+ ['Bara försök','Också förberedelse och stämpling är straffbart.'],
+ ['Försök och förberedelse men inte stämpling','Stämpling till häleri är straffbar.'],
+ ['Inga','Alla tre förstadierna är straffbara.']],s:'BrB 9:11'},
+{t:'straff',n:1,q:'Vilken straffskala har häleri av normalgraden?',a:[
+ ['Fängelse i högst två år','Det framgår av 9 kap. 6 § första stycket.'],
+ ['Böter eller fängelse i högst sex månader','Det är straffskalan för häleriförseelse.'],
+ ['Böter eller fängelse i högst två år','Böter ingår inte i straffskalan för normalgraden.'],
+ ['Fängelse i lägst ett och högst sex år','Det är straffskalan för grovt häleri.']],s:'BrB 9:6'}]);
+farre['v03-haleri']='Fyra typexempel: ett läst HD-avgörande och tre egna som följer var sin punkt i lagtexten. Övriga lästa avgöranden slutar i frikännande.';
+
+ny('v03-grovt-haleri',[
+{t:'grans',n:2,q:'Vad ska särskilt beaktas vid bedömningen av om ett häleri är grovt?',a:[
+ ['Om gärningen har avsett betydande värde, ingått som ett led i en brottslighet som utövats systematiskt eller annars varit av särskilt farlig art','Det framgår av 9 kap. 6 § tredje stycket.'],
+ ['Om godset har förts ut ur landet','Utförsel regleras särskilt i 6 a §.'],
+ ['Om gärningsmannen har använt våld','Det nämns inte i bestämmelsen.'],
+ ['Om godset har sålts vidare','Det nämns inte som särskild omständighet.']],s:'BrB 9:6'},
+{t:'ovrigt',n:3,q:'Två män tar hand om mycket värdefulla tavlor som har försvunnit från ett museum för att mot lösensumma återföra dem. Hur bedömde HD brottens grad?',a:[
+ ['Som grova hälerier','HD fann att brotten var att anse som grova. Tavlorna hade ett mycket högt värde.'],
+ ['Som häleriförseelser','HD bedömde brotten som grova.'],
+ ['Som häleri av normalgraden','HD bedömde brotten som grova.'],
+ ['HD tog inte ställning till graden','HD angav uttryckligen att brotten var att anse som grova.']],s:'NJA 1992 s. 37'},
+{t:'straff',n:1,q:'Vilken straffskala har grovt häleri?',a:[
+ ['Fängelse i lägst ett och högst sex år','Det framgår av 9 kap. 6 § tredje stycket i dess nuvarande lydelse.'],
+ ['Fängelse i lägst sex månader och högst sex år','Det var straffskalan före den 1 augusti 2026.'],
+ ['Fängelse i högst två år','Det är straffskalan för normalgraden.'],
+ ['Fängelse i lägst två och högst åtta år','Straffskalan är ett till sex år.']],s:'BrB 9:6'}]);
+farre['v03-grovt-haleri']='Minimistraffet höjdes 2026. Det lästa HD-avgörandet om grovt häleri är från 1992 och används bara som en fråga om utgången, inte som typexempel för gränsen.';
+
+ny('v03-haleriforseelse',[
+{t:'typ',k:'e',n:1,q:'En privatperson blir en natt stoppad på gatan av en okänd man som har en ryggsäck full med nya mobiltelefoner utan kartonger och laddare. Mannen vill ha 500 kronor för en telefon som kostar 12 000 kronor i butik. Privatpersonen köper en och tar med den hem. Det kan inte visas att han faktiskt förstod att telefonen kom från ett brott. Vilket brott?',a:[
+ [K9.hfs,'Han förvärvar, utan att det sker i näringsverksamhet, något som skäligen kan antas vara frånhänt annan genom brott. Det är häleriförseelse enligt 9 kap. 7 § andra stycket 1.'],
+ [K9.hal,'Häleri enligt 6 § första stycket kräver insikt om brottet, och andra stycket gäller näringsverksamhet eller vanemässig verksamhet.'],
+ ['Inget brott, eftersom han inte visste något','Det räcker att godset skäligen kan antas vara frånhänt annan genom brott.'],
+ ['@v03-olovligt-forfogande','Det brottet gäller den som har något i sin besittning med skyldighet mot ägaren.']],s:'BrB 9:7'},
+{t:'typ',k:'e',n:2,q:'En man går med på att förvara tre förseglade lådor i sitt garage åt en bekant som han vet lever på brott. Den bekante säger att de måste bort ”innan polisen kommer” och betalar honom 3 000 kronor. Mannen tittar aldrig i lådorna, som innehåller verktyg som har tagits från en byggfirma. Han insåg inte att de kom från ett brott, men han hade skälig anledning att anta det. Vilket brott?',a:[
+ [K9.hfs,'Han har tagit sådan befattning som avses i 6 § första stycket utan att inse men med skälig anledning att anta att brott förelåg. Det är häleriförseelse enligt 9 kap. 7 § andra stycket 2.'],
+ [K9.hal,'Häleri enligt 6 § första stycket kräver uppsåt i fråga om att godset kommer från brott.'],
+ ['Inget brott, han tittade aldrig i lådorna','Det räcker att han hade skälig anledning att anta att brott förelåg.'],
+ ['@v03-skyddande-av-brottsling','Det brottet gäller den som döljer en gärningsman eller undanröjer bevis. Här förvarar han godset.']],s:'BrB 9:7'},
+{t:'grans',n:2,q:'I vilka fall döms för häleriförseelse?',a:[
+ ['När ett häleri eller utförselhäleri är ringa, och i de tre fall av oaktsamhet eller privata förvärv som räknas upp i 9 kap. 7 § andra stycket','Det framgår av 9 kap. 7 §.'],
+ ['Bara när värdet understiger 1 000 kronor','Också de särskilt uppräknade fallen i andra stycket omfattas.'],
+ ['Bara när gärningsmannen är under arton år','Någon sådan regel finns inte.'],
+ ['Bara när godset har lämnats tillbaka','Det avgör inte rubriceringen.']],s:'BrB 9:7'},
+{t:'stadie',n:2,q:'Är försök till häleriförseelse straffbart?',a:[
+ ['Nej, häleriförseelse nämns inte i 9 kap. 11 §','Bara häleri, grovt häleri, utförselhäleri och grovt utförselhäleri nämns.'],
+ ['Ja, försök och förberedelse','Häleriförseelse finns inte med i uppräkningen.'],
+ ['Ja, men bara stämpling','Häleriförseelse finns inte med i uppräkningen.'],
+ ['Ja, om värdet är högt','Någon sådan regel finns inte.']],s:'BrB 9:11'},
+{t:'straff',n:1,q:'Vilken straffskala har häleriförseelse?',a:[
+ ['Böter eller fängelse i högst sex månader','Det framgår av 9 kap. 7 §.'],
+ ['Penningböter','Straffskalan är böter eller fängelse i högst sex månader.'],
+ ['Fängelse i högst två år','Det är straffskalan för häleri.'],
+ ['Böter eller fängelse i högst ett år','Straffmaximum är sex månader.']],s:'BrB 9:7'}]);
+farre['v03-haleriforseelse']='De lästa HD-avgörandena om häleriförseelse slutar i frikännande. Två egna exempel som följer var sin punkt i lagtexten.';
+
+ny('v04-utforselhaleri',[
+{t:'typ',k:'f',n:1,q:'En man står med en skåpbil i kön till en färja som ska avgå till ett annat land. I bilen finns åtta båtmotorer och ett tjugotal bildelar utan kvitton eller andra papper. Han kan inte förklara var de kommer ifrån. Det går inte att utreda från vilka brott sakerna kommer. Vilket brott?',a:[
+ [K9.uhl,'Han tar befattning med något som skäligen kan antas vara frånhänt annan genom brott, i syfte att föra det ut ur landet. Förarbetena anger att syftet i allmänhet är enkelt att konstatera när någon påträffas med sådant gods i kön till en avgående färja.'],
+ ['Inget brott, eftersom inget förbrott kan styrkas','Enligt förarbetena behöver något förbrott inte styrkas. Det räcker att godset skäligen kan antas vara frånhänt annan genom brott.'],
+ [K9.hfs,'När syftet är att föra godset ut ur landet tillämpas den särskilda bestämmelsen om utförselhäleri.'],
+ ['@v09-smuggling','Det straffbara är befattningen med gods som skäligen kan antas komma från brott i syfte att föra ut det.']],s:'prop. 2024/25:129 s. 97, BrB 9:6 a'},
+{t:'grans',n:2,q:'Vad är det som skiljer utförselhäleri från övriga häleribrott?',a:[
+ ['Att befattningen sker i syfte att föra egendomen ut ur landet','Det anges i 9 kap. 6 a § och i förarbetena.'],
+ ['Att godset måste ha ett visst värde','Något värdekrav finns inte för normalgraden.'],
+ ['Att gärningsmannen måste vara utländsk medborgare','Något sådant krav finns inte.'],
+ ['Att godset redan måste ha lämnat landet','Det räcker med syftet att föra ut det.']],s:'BrB 9:6 a'},
+{t:'grans',n:3,q:'Måste åklagaren visa att den som döms för utförselhäleri visste att godset kom från brott?',a:[
+ ['Nej, det räcker att godset skäligen kan antas vara frånhänt annan genom brott','Det framgår av 9 kap. 6 a §. Faktorer som godsets art, mängd, utseende och pris kan beaktas.'],
+ ['Ja, full insikt krävs','Lagtexten kräver bara att godset skäligen kan antas komma från brott.'],
+ ['Ja, och det bestämda förbrottet måste vara lagfört','Något förbrott behöver enligt förarbetena inte styrkas.'],
+ ['Nej, ansvaret är strikt oavsett omständigheterna','Det krävs att omständigheterna är sådana att godset skäligen kan antas komma från brott.']],s:'BrB 9:6 a'},
+{t:'stadie',n:2,q:'Vilka förstadier är straffbara vid utförselhäleri?',a:[
+ ['Försök, förberedelse och stämpling','Det framgår av 9 kap. 11 §.'],
+ ['Bara försök','Också förberedelse och stämpling är straffbart.'],
+ ['Inga','Alla tre förstadierna är straffbara.'],
+ ['Försök och förberedelse men inte stämpling','Stämpling till utförselhäleri är straffbar.']],s:'BrB 9:11'},
+{t:'straff',n:1,q:'Vilken straffskala har utförselhäleri av normalgraden?',a:[
+ ['Fängelse i högst två år','Det framgår av 9 kap. 6 a § första stycket.'],
+ ['Böter eller fängelse i högst sex månader','Det är straffskalan för häleriförseelse.'],
+ ['Böter eller fängelse i högst två år','Böter ingår inte i straffskalan.'],
+ ['Fängelse i lägst ett och högst sex år','Det är straffskalan för grovt utförselhäleri.']],s:'BrB 9:6 a'}]);
+farre['v04-utforselhaleri']='Brottet infördes den 1 september 2025 och saknar praxis. Ett exempel direkt ur förarbetena.';
+
+ny('v04-grovt-utforselhaleri',[
+{t:'grans',n:2,q:'Vad ska särskilt beaktas vid bedömningen av om ett utförselhäleri är grovt?',a:[
+ ['Om gärningen har avsett betydande värde, ingått som ett led i en brottslighet som utövats systematiskt eller annars varit av särskilt farlig art','Det framgår av 9 kap. 6 a § andra stycket och är samma omständigheter som vid grovt häleri.'],
+ ['Om godset har förts ut med fartyg','Transportsättet nämns inte.'],
+ ['Om fler än tre personer har deltagit','Något sådant antal anges inte.'],
+ ['Om godset består av fordon','Typen av gods nämns inte.']],s:'BrB 9:6 a'},
+{t:'straff',n:1,q:'Vilken straffskala har grovt utförselhäleri?',a:[
+ ['Fängelse i lägst ett och högst sex år','Det framgår av 9 kap. 6 a § andra stycket i dess nuvarande lydelse.'],
+ ['Fängelse i lägst sex månader och högst sex år','Det var straffskalan när brottet infördes 2025. Minimistraffet höjdes 2026.'],
+ ['Fängelse i högst två år','Det är straffskalan för normalgraden.'],
+ ['Fängelse i lägst två och högst åtta år','Straffskalan är ett till sex år.']],s:'BrB 9:6 a'},
+{t:'ovrigt',n:3,q:'Vad heter brottet om ett utförselhäleri är ringa?',a:[
+ ['Häleriförseelse','9 kap. 7 § gäller ringa brott enligt både 6 § och 6 a §.'],
+ ['Ringa utförselhäleri','Någon sådan brottsbeteckning finns inte.'],
+ ['Utförselförseelse','Någon sådan brottsbeteckning finns inte.'],
+ ['Det finns ingen ringa grad','Ringa fall döms som häleriförseelse.']],s:'BrB 9:7'}]);
+farre['v04-grovt-utforselhaleri']='Brottet infördes 2025 och saknar praxis. Gränsen mot grovt brott är en helhetsbedömning, så inga typexempel ges.';
+
+ny('v05-oredligt-forfarande',[
+{t:'typ',k:'e',n:2,q:'En man vill jäklas med en granne som han är osams med. Han ringer en pizzeria, uppger grannens namn och adress och beställer trettio pizzor för leverans. Pizzerian bakar och kör ut pizzorna, som ingen vill ha eller betala. Mannen själv får ingenting ut av det. Vilket brott begår han mot pizzerian?',a:[
+ [K9.orf,'Han förmår genom vilseledande pizzerian till en handling som skadar den. Någon vinning finns inte, och då är det oredligt förfarande enligt 9 kap. 8 §.'],
+ [K9.bed,'Bedrägeri kräver att gärningen innebär vinning för gärningsmannen. Här finns bara skada.'],
+ ['@skadegorelse','Ingen egendom förstörs eller skadas i lagens mening. Pizzerian vilseleds till en förlust.'],
+ ['@ofredande','Mot pizzerian är det ett vilseledande som orsakar ekonomisk skada, och det träffas av 9 kap. 8 §.']],s:'BrB 9:8'},
+{t:'grans',n:2,q:'Vad är den avgörande skillnaden mellan oredligt förfarande och bedrägeri?',a:[
+ ['Oredligt förfarande kräver inte att gärningen innebär vinning för gärningsmannen','Det räcker med vilseledande som leder till skada. Bestämmelsen gäller ”i annat fall” än de tidigare i kapitlet.'],
+ ['Oredligt förfarande kräver inget vilseledande','Vilseledande krävs i båda fallen.'],
+ ['Oredligt förfarande kräver ingen skada','Skada krävs.'],
+ ['Oredligt förfarande gäller bara företag','Någon sådan begränsning finns inte.']],s:'BrB 9:8'},
+{t:'straff',n:1,q:'Vilken straffskala har oredligt förfarande?',a:[
+ ['Böter eller fängelse i högst två år','Det framgår av 9 kap. 8 §.'],
+ ['Fängelse i högst två år','Också böter ingår i straffskalan.'],
+ ['Böter eller fängelse i högst sex månader','Straffmaximum är två år.'],
+ ['Penningböter','Straffskalan är böter eller fängelse i högst två år.']],s:'BrB 9:8'},
+{t:'stadie',n:3,q:'Är försök till oredligt förfarande straffbart?',a:[
+ ['Nej, oredligt förfarande nämns inte i 9 kap. 11 §','Brottet finns inte med i uppräkningen.'],
+ ['Ja, försök och förberedelse','Oredligt förfarande finns inte med i uppräkningen.'],
+ ['Ja, men bara försök','Oredligt förfarande finns inte med i uppräkningen.'],
+ ['Ja, om skadan är stor','Någon sådan regel finns inte.']],s:'BrB 9:11'}]);
+farre['v05-oredligt-forfarande']='Ingen läst praxis om rubriceringen. Ett eget exempel där vilseledandet och skadan finns men vinning uttryckligen saknas.';
+
+ny('v05-svindleri',[
+{t:'typ',k:'e',n:2,q:'En man vill köpa tomter billigt i ett område. Han sprider i sociala medier och på anslagstavlor påhittade uppgifter om att marken i området är förgiftad av ett gammalt utsläpp, för att priserna ska falla. Vilket brott?',a:[
+ [K9.svi,'Han sprider bland allmänheten en vilseledande uppgift för att påverka priset på egendom. Det är svindleri enligt 9 kap. 9 § första stycket.'],
+ [K9.bed,'Han vilseleder inte en bestämd person till en disposition. Han sprider uppgiften bland allmänheten för att påverka priset.'],
+ ['@v03-fortal','Uppgiften gäller mark, inte en person.'],
+ [K9.orf,'Den särskilda bestämmelsen om att sprida vilseledande uppgifter för att påverka priset är svindleri.']],s:'BrB 9:9'},
+{t:'typ',k:'e',n:2,q:'Vd:n för ett onoterat bolag som söker nya delägare lägger ut en årsredovisning på bolagets webbplats. Han vet att intäkterna i den är tre gånger högre än de verkliga. Syftet är att bolaget ska se lönsamt ut för dem som överväger att satsa pengar. Vilket brott?',a:[
+ [K9.svi,'Den som på grund av sin ställning bör ha särskild kännedom om ett företag och uppsåtligen sprider en vilseledande uppgift som är ägnad att påverka bedömningen av företaget ekonomiskt och därigenom medföra skada döms för svindleri enligt andra stycket.'],
+ ['@v03-bokforingsbrott','Frågan gäller spridningen av de vilseledande uppgifterna bland allmänheten, som är svindleri.'],
+ [K9.gfb,'Han riktar inga betalningsuppmaningar till någon.'],
+ [K9.fkp,'Han är bolagets behörige företrädare.']],s:'BrB 9:9'},
+{t:'grans',n:2,q:'Vilken grad av skuld räcker för svindleri enligt andra stycket, om vilseledande uppgifter om ett företag?',a:[
+ ['Uppsåt eller grov oaktsamhet','Det framgår av 9 kap. 9 § andra stycket.'],
+ ['Bara uppsåt','Också grov oaktsamhet räcker enligt andra stycket.'],
+ ['Varje oaktsamhet','Det krävs åtminstone grov oaktsamhet.'],
+ ['Ingen skuld krävs','Uppsåt eller grov oaktsamhet krävs.']],s:'BrB 9:9'},
+{t:'straff',n:1,q:'Vilken straffskala har svindleri av normalgraden?',a:[
+ ['Fängelse i högst två år','Det framgår av 9 kap. 9 § första stycket.'],
+ ['Böter eller fängelse i högst sex månader','Det är straffskalan för ringa brott.'],
+ ['Böter eller fängelse i högst två år','Böter ingår bara i straffskalan för ringa brott.'],
+ ['Fängelse i lägst ett och högst sex år','Det är straffskalan för grovt svindleri.']],s:'BrB 9:9'}]);
+farre['v05-svindleri']='Ingen läst praxis med fällande dom. Två egna exempel som följer var sitt stycke i lagtexten. Exempel med noterade aktier undviks, eftersom marknadsmissbrukslagstiftningen då gäller.';
+
+ny('v05-ringa-svindleri',[
+{t:'straff',n:1,q:'Vilken straffskala gäller när ett svindleri är ringa?',a:[
+ ['Böter eller fängelse i högst sex månader','Det framgår av 9 kap. 9 § första stycket.'],
+ ['Penningböter','Straffskalan är böter eller fängelse i högst sex månader.'],
+ ['Fängelse i högst två år','Det är straffskalan för normalgraden.'],
+ ['Böter eller fängelse i högst ett år','Straffmaximum är sex månader.']],s:'BrB 9:9'},
+{t:'stadie',n:2,q:'Är försök till svindleri straffbart?',a:[
+ ['Nej, svindleri nämns inte i 9 kap. 11 §','Varken försök, förberedelse eller stämpling till svindleri är straffbart.'],
+ ['Ja, försök och förberedelse','Svindleri finns inte med i uppräkningen.'],
+ ['Ja, men bara vid grovt brott','Inte heller grovt svindleri nämns i 9 kap. 11 §.'],
+ ['Ja, men bara stämpling','Svindleri finns inte med i uppräkningen.']],s:'BrB 9:11'}]);
+farre['v05-ringa-svindleri']='Ingen läst praxis och inga uttalanden om var gränsen mot ringa brott går. Därför finns inga typexempel.';
+
+ny('v05-grovt-svindleri',[
+{t:'grans',n:2,q:'Vad ska särskilt beaktas vid bedömningen av om ett svindleri är grovt?',a:[
+ ['Om gärningen har varit av större omfattning, kunnat medföra avsevärd skada eller annars varit av särskilt farlig art','Det framgår av 9 kap. 9 § tredje stycket.'],
+ ['Om gärningen har avsett betydande värde','Lagtexten talar om större omfattning och avsevärd skada.'],
+ ['Om gärningsmannen har använt vapen','Det nämns inte i bestämmelsen.'],
+ ['Om uppgiften har spridits i tv','Mediet nämns inte.']],s:'BrB 9:9'},
+{t:'straff',n:1,q:'Vilken straffskala har grovt svindleri?',a:[
+ ['Fängelse i lägst ett och högst sex år','Det framgår av 9 kap. 9 § tredje stycket i dess nuvarande lydelse.'],
+ ['Fängelse i lägst sex månader och högst sex år','Det var straffskalan före den 1 augusti 2026.'],
+ ['Fängelse i högst två år','Det är straffskalan för normalgraden.'],
+ ['Fängelse i lägst två och högst åtta år','Straffskalan är ett till sex år.']],s:'BrB 9:9'}]);
+farre['v05-grovt-svindleri']='Ingen läst praxis med fällande dom för grovt svindleri, och gränsen är en helhetsbedömning. Därför finns inga typexempel.';
+
+ny('v05-ockerpantning',[
+{t:'typ',k:'e',n:2,q:'En långivare lånar ut 20 000 kronor. Som villkor kräver han att låntagaren skriver under ett skuldebrev på 200 000 kronor som båda vet är upprättat för skens skull. Långivaren tar emot det för att kunna pressa låntagaren med det om betalningen dröjer. Vilket brott begår långivaren?',a:[
+ [K9.okp,'Han tar emot en handling som är upprättad för skens skull för att använda den som påtryckningsmedel vid krav. Det är ockerpantning enligt 9 kap. 10 §.'],
+ [K9.ock,'Ocker gäller en förmån som står i uppenbart missförhållande till motprestationen. Här ligger brottet i att ta emot skenhandlingen som påtryckningsmedel.'],
+ [K9.utp,'Han har ännu inte tvingat fram någon betalning.'],
+ ['@v03-urkundsforfalskning','Skuldebrevet är äkta i den meningen att låntagaren själv har skrivit under. Det är dess innehåll som är för skens skull.']],s:'BrB 9:10'},
+{t:'grans',n:2,q:'Vilka slags handlingar anges i bestämmelsen om ockerpantning?',a:[
+ ['Handling som är falsk, upprättad för skens skull eller annars oriktig, eller check utan täckning','Det framgår av 9 kap. 10 §.'],
+ ['Bara falska sedlar','Lagtexten gäller handlingar och checkar utan täckning.'],
+ ['Bara pantbrev i fastighet','Lagtexten är inte begränsad till pantbrev.'],
+ ['Alla slags säkerheter','Det ska vara en falsk, skenbar eller oriktig handling eller en check utan täckning.']],s:'BrB 9:10'},
+{t:'straff',n:1,q:'Vilken straffskala har ockerpantning?',a:[
+ ['Böter eller fängelse i högst två år','Det framgår av 9 kap. 10 §.'],
+ ['Fängelse i högst två år','Också böter ingår i straffskalan.'],
+ ['Böter eller fängelse i högst sex månader','Straffmaximum är två år.'],
+ ['Penningböter','Straffskalan är böter eller fängelse i högst två år.']],s:'BrB 9:10'}]);
+farre['v05-ockerpantning']='Ovanligt brott utan läst praxis. Ett eget exempel som följer lagtextens rekvisit.';
+
+window.BK_OVNING_DATA26={checked:'2026-12-30',skipAuto:['knivbrott','grovt-knivbrott','v04-arbetsmiljobrott'],sets,farre,lawHash:{"stold":"12re47o","ringa-stold":"ezxvqs","grov-stold":"1o4zpwa","inbrottsstold":"1lslh8a","ran":"gkb4qv","grovt-ran":"ie2h2q","v03-tillgrepp-av-fortskaffningsmedel":"ki26pu","v04-ringa-tillgrepp-av-fortskaffningsmedel":"18xnk76","v03-grovt-tillgrepp-av-fortskaffningsmedel":"1wsiglq","v03-egenmaktigt-forfarande":"aewgz0","v03-grovt-egenmaktigt-forfarande":"1kdyb8i","v03-sjalvtakt":"znn1wy","v03-olovlig-energiavledning":"3uerkq","v03-grov-olovlig-energiavledning":"1pjowi8","knivbrott":"eztiga","grovt-knivbrott":"1o4fe5a","v03-mord":"12xkom","v03-drap":"103qnjx","v03-barnadrap":"p31vty","misshandel":"4jx6cq","ringa-misshandel":"nvuoyy","grov-misshandel":"doituk","synnerligen-grov-misshandel":"1tvagkh","v03-vallande-till-annans-dod":"rl7qpf","v03-grovt-vallande-till-annans-dod":"1forh93","v03-vallande-till-kroppsskada-eller-sjukdom":"1x5cm81","v03-grovt-vallande-till-kroppsskada-eller-sjukdom":"1ao36qr","v03-framkallande-av-fara-for-annan":"lzsjb3","v04-arbetsmiljobrott":"9jbmjt","skadegorelse":"otaob1","ringa-skadegorelse":"1042wlx","grov-skadegorelse":"1aq2hxn","v03-averkan":"dnqt41","v03-tagande-av-olovlig-vag":"1yiyvzs","vald-hot-tjansteman":"11slseb","grovt-vald-hot-tjansteman":"1qrsshp","v05-angrepp-mot-tjansteman":"1k2owdx","v05-grovt-angrepp-mot-tjansteman":"wga18","forolampning-tjansteman":"16v0myr","valdsamt-motstand":"1t9h2n7","v03-overgrepp-i-rattssak":"11uixd8","v03-grovt-overgrepp-i-rattssak":"1kgpjon","v03-skyddande-av-brottsling":"mqatc9","v04-grovt-skyddande-av-brottsling":"m1y6u","v04-rymning":"1gixzca","v04-grov-rymning":"11wtik6","v03-framjande-av-flykt":"1y5jom8","v04-grovt-framjande-av-rymning-eller-flykt":"wf3efq","v15-cover-overtradelse-av-myndighets-bud":"15d3mhy","v15-cover-hindrande-av-forrattning":"1at1365","v03-foregivande-av-allman-stallning":"1rybgtp","v21-foregivande-av-allman-stallning-grovt":"1l3glxp","v05-otillborligt-verkande-vid-rostning":"1mnyjbz","v05-grovt-otillborligt-verkande-vid-rostning":"16kz9c1","v06-tagande-av-otillborlig-forman-vid-rostning":"1mnyjbz","v06-brott-mot-rosthemlighet":"t11fbl","v03-manniskorov":"1khe4qa","v21-manniskorov-mindre-grovt":"1bb5eyc","v03-manniskohandel":"2azynu","v21-manniskohandel-mindre-grovt":"ugt2xi","v03-manniskoexploatering":"1t7kj4y","v04-grov-manniskoexploatering":"1o52iq8","v03-olaga-frihetsberovande":"qto98o","v15-olaga-frihetsberovande-mindre-grovt":"gevhww","v05-barnfridsbrott":"1se291g","v05-grovt-barnfridsbrott":"nxui4o","v05-ringa-barnfridsbrott":"hgh5ok","v03-grov-fridskrankning":"1lv504b","v03-grov-kvinnofridskrankning":"1lv504b","v03-olaga-forfoljelse":"9wnwu9","v15-family-aktenskapstvang":"11ma1f4","v15-family-barnaktenskapsbrott":"11ma1f4","v15-family-aktenskapsresebrott":"9d37v1","v15-family-aktenskapsresebrott-mot-barn":"9d37v1","v15-hedersfortryck":"1ip86ms","v03-olaga-tvang":"1juubgc","v03-grovt-olaga-tvang":"1cgf46h","v15-oskuldskontroll":"1919bqz","v15-intygande-av-sexuell-oskuld":"gh3rph","v03-olaga-hot":"11b8pnw","v03-grovt-olaga-hot":"skndef","v03-krankande-fotografering":"ip1cts","v03-olovlig-identitetsanvandning":"17n32yy","v03-olaga-integritetsintrang":"1wcj09b","v03-grovt-olaga-integritetsintrang":"5w2mhn","hemfridsbrott":"1igo4ky","grovt-hemfridsbrott":"bmzqyv","olaga-intrang":"1igo4ky","grovt-olaga-intrang":"bmzqyv","v15-uppmaning-till-sjalvmord":"1kbd8pp","v15-oaktsam-uppmaning-till-sjalvmord":"a2vtbx","psykiskt-vald":"4bxcxy","ofredande":"yfnzb1","v03-brytande-av-post-eller-telehemlighet":"oi7pjv","v03-intrang-i-forvar":"9n1fw","v03-olovlig-avlyssning":"15mh0fx","v15-brb4-9b":"1rh5e0w","v03-dataintrang":"1pir9ke","v03-grovt-dataintrang":"w8kcv1","bedrageri":"1n9dvm9","ringa-bedrageri":"wb3gqg","grovt-bedrageri":"29iy9v","v04-grovt-fordringsbedrageri":"2ehi9v","v05-olovlig-befattning-med-betalningsverktyg":"1yzd9nq","v05-grov-olovlig-befattning-med-betalningsverktyg":"meel3n","v04-foretagskapning":"n4e9ux","v03-utpressning":"1d9vou9","v04-ringa-utpressning":"1knvv4w","v03-grov-utpressning":"r2ai07","v03-ocker":"1qs45u4","v04-grovt-ocker":"1selgc9","v03-haleri":"1sini0s","v03-grovt-haleri":"xgfytc","v03-haleriforseelse":"1o67k5v","v04-utforselhaleri":"6z3roy","v04-grovt-utforselhaleri":"fagxme","v05-oredligt-forfarande":"d2098x","v05-svindleri":"140egj0","v05-ringa-svindleri":"v9my24","v05-grovt-svindleri":"5ffnzk","v05-ockerpantning":"9wc7s5"}};
 })();
