@@ -318,7 +318,10 @@
     "8:6"
    ],
    "rubrik": "Grovt rån?",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Rån mot kassörska med en sönderslagen glasflaska tryckt mot halsen, 630 kr, var inte grovt rån: impulshandling, viss valhänthet, inga allvarliga skador, många personer i butiken. Äldre praxis om graden: används som gränsexempel bara med försiktighet.",
+   "handling": "Mannen ställde sig vid kassan i en livsmedelsbutik strax före stängning, tryckte en sönderslagen läskflaska mot kassörskans hals så att tröjan skars sönder, och tog omkring 630 kr ur kassalådan. När hon grep om flaskan släppte han den och sprang."
   },
   "nja/1988s657": {
    "namn": "NJA 1988 s. 657",
@@ -343,7 +346,10 @@
     "8:6"
    ],
    "rubrik": "Grovt rån?",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Planerat rån mot ensambetjänat postkontor med pistol, där kassörskan lades på golvet och fick händerna bakbundna, 97 667 kr, bedömdes inte som grovt rån, med hänvisning till den återhållsamhet som då präglade praxis. Äldre praxis, jämför NJA 1994 s. 732 och NJA 2018 s. 767: används inte som typexempel.",
+   "handling": "Två förklädda män gick in på ett postkontor med en anställd. Den ene höll vakt vid dörren med en luftpistol. Den andre riktade en pistol mot kassörskan, hoppade över disken, lade henne på golvet, band hennes händer på ryggen och tog 97 667 kr."
   },
   "nja/1989s862": {
    "namn": "NJA 1989 s. 862",
@@ -496,7 +502,10 @@
     "8:7"
    ],
    "rubrik": "Två män har trängt sig in i en villa och under vapenhot tvingat den som bodde där att lämna ifrån sig nycklarna till en bil, som männen därefter tagit och brukat. Fråga om den straffrättsliga bedömningen av förfarandet.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Den som under vapenhot tvingar till sig bilnycklar i en bostad och sedan tar och brukar bilen döms för grovt olaga tvång och tillgrepp av fortskaffningsmedel, inte för rån, eftersom bilen togs för att brukas och inte för att tillägnas. Mellanleden i skälen inte lästa i dag, lästa i piloten.",
+   "handling": "Två män trängde in i en villa, riktade skarpladdade vapen mot kvinnan som bodde där, knuffade henne mot en dörr och tvingade henne att lämna ifrån sig bilnycklarna. De körde sedan därifrån i hennes bil och lämnade den senare."
   },
   "nja/1992s357": {
    "namn": "NJA 1992 s. 357",
@@ -505,7 +514,10 @@
     "8:6"
    ],
    "rubrik": "Grovt rån?",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Rån i bostaden mot en blind man: den som hotade med kniv dömdes för grovt rån (hänsynslöst utnyttjande av skyddslös ställning), medan medgärningsmannen, vars uppsåt inte omfattade kniven, dömdes för rån.",
+   "handling": "Två män trängde sig in hos en blind man, den ene hotade honom med kniv, och de tog föremål och kontanter för omkring 20 000 kr. Den andre höll fast honom när han försökte lämna lägenheten."
   },
   "nja/1992s474": {
    "namn": "NJA 1992 s. 474",
@@ -639,7 +651,10 @@
     "8:7"
    ],
    "rubrik": "Grovt rån?",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Två väl planlagda bankrån med vapenhot mot personal och kunder, där rånarna tog sig in i kassavalven och bytet blev omkring en miljon kronor per rån, var grova rån vid en samlad bedömning: brutalitet, ångest och skräck hos personal och kunder, betydande värden.",
+   "handling": "Beväpnade, maskerade män gick in på en bank, riktade vapen mot personal och kunder, tvingade personalen att öppna kassavalvet och tog omkring en miljon kronor."
   },
   "nja/1995s392": {
    "namn": "Provturen (NJA 1995 s. 392)",
@@ -657,10 +672,10 @@
     "8:12"
    ],
    "rubrik": "Försök till rån?",
-   "status": "delvis",
-   "last": "delvis",
-   "slutsats": "Försökspunkten vid rån mot bank: färd mot banken i stulen bil med vapen och rånarutrustning påtagen. HD:s egna skäl inte lästa (utdraget visade underrätternas text).",
-   "handling": "Tre män klädde på sig overaller, rånarluvor och handskar i ett skogsområde och körde i en stulen bil mot banken med vapen. De avbröt innan de gick in."
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "HD ändrade från försök till rån till förberedelse till rån: att med vapen och rånarutrustning färdas i stulen bil mot banken och avbryta innan man går in når inte försökspunkten. Mellanleden i skälen inte lästa.",
+   "handling": "Tre män rekognoscerade, tog en bil, klädde på sig overaller, rånarluvor och handskar i ett skogsområde och körde med vapen mot banken. De vände innan de kom fram."
   },
   "nja/1995s561": {
    "namn": "NJA 1995 s. 561",
@@ -740,10 +755,10 @@
     "8:5"
    ],
    "rubrik": "Rån eller utpressning?",
-   "status": "delvis",
-   "last": "delvis",
-   "slutsats": "Rån eller utpressning när en okänd man i bostaden hotar med vapen och kniv och kräver betalning som erläggs två dagar senare. HD:s egna skäl inte lästa (utdraget visade tingsrättens text).",
-   "handling": "En okänd man trängde in i säljarens bostad, riktade ett vapen och lyfte en kniv mot honom och krävde 35 000 kr. Två dagar senare betalades 17 500 kr via ett bud."
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "HD ändrade rubriceringen från rån till utpressning: hot med vapen och kniv i bostaden för att få betalt, där pengarna betalades via bud två dagar senare. Utpressningen var inte grov. Mellanleden i skälen (varför inte rån) lästa i piloten: vinningen kom inte i omedelbart samband med hotet.",
+   "handling": "En maskerad man trängde in i en mans bostad, riktade ett vapen och lyfte en kniv mot honom, låste in honom på övervåningen och krävde 35 000 kr. Två dagar senare lämnade ett bud 17 500 kr till den som skickat mannen."
   },
   "nja/1997s538": {
    "namn": "NJA 1997 s. 538",
@@ -778,7 +793,10 @@
     "8:6"
    ],
    "rubrik": "Fråga om rånbrott skall anses som grovt samt om påföljd för brottet. Även fråga om åklagaren i högre rätt får justera gärningsbeskrivningen till den tilltalades nackdel efter överklagande enbart i fråga om brottsrubricering och påföljd.",
-   "status": "lasa"
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Rån där HD inte frångick hovrättens bedömning att brottet inte var grovt. Mellanleden i skälen inte lästa: används inte.",
+   "handling": ""
   },
   "nja/1999s362": {
    "namn": "NJA 1999 s. 362",
@@ -846,7 +864,10 @@
     "8:7"
    ],
    "rubrik": "En tjugoåring har gjort sig skyldig till bl.a. grovt rån, olaga frihetsberövande och grov våldtäkt. Rånet har bedömts som grovt med hänsyn till att det har begåtts mot en taxiförare med hjälp av ett laddat vapen. Även fråga om påföljd för den samlade brottsligheten.",
-   "status": "lasa"
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Rån mot taxiförare med laddat vapen bedömdes som grovt rån. Mellanleden i skälen inte lästa.",
+   "handling": "Mannen satte sig i en taxi, riktade ett laddat vapen mot föraren och tog dagskassan."
   },
   "nja/2002s396": {
    "namn": "NJA 2002 s. 396",
@@ -999,7 +1020,10 @@
     "8:6"
    ],
    "rubrik": "Två personer, som åtalats för grovt rån tillsammans och i samråd med andra personer, har ansetts inte kunna fällas till ansvar som gärningsmän när det inte varit utrett att de deltagit vid själva genomförandet av rånet och det inte funnits underlag för slutsatsen att någon av dem haft en sådan ställning i förhållande till andra medverkande att han ändå kunnat betraktas som gärningsman enligt princ",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Medverkan: den som inte visats ha deltagit vid själva genomförandet av ett rån kan inte dömas som gärningsman bara för att han deltagit i planeringen, om det inte finns underlag för att han ändå intagit en sådan ställning. Rör ansvarsformen, inte rubriceringen.",
+   "handling": ""
   },
   "nja/2006s577": {
    "namn": "Vakthållningen (NJA 2006 s. 577)",
@@ -1076,7 +1100,10 @@
     "8:5"
    ],
    "rubrik": "En person har i ett varuhus tillgripit varor till ringa värde och med våld satt sig till motvärn när en butikskontrollant ingripit. Med hänsyn till våldets omfattning har handlandet bedömts som rån och inte annat brott som handlandet innefattat. Även fråga om tillämpning av straffmätningsbestämmelsen i 29 kap. 5 § första stycket 8 BrB.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Två dvd-filmer för 118 kr följt av flera knytnävsslag mot butikskontrollantens ansikte och huvud och ett knä i magen, när han ville återta varorna, är rån (motvärnsfallet). Våldets omfattning gör att gärningen inte är av mindre allvarlig art trots det låga värdet. Läst i piloten.",
+   "handling": "Mannen tog två dvd-filmer för 118 kr i ett varuhus. När butikskontrollanten utanför kassorna ville ta tillbaka dem gav mannen honom flera knytnävsslag i ansiktet och mot huvudet och knäade honom i magen."
   },
   "nja/2009s121": {
    "namn": "Ungdomsvård och ungdomstjänst (NJA 2009 s. 121)",
@@ -1138,7 +1165,10 @@
     "8:6"
    ],
    "rubrik": "En person rånades på gatan av tre personer och tvingades därefter till sitt hem där han hölls frihetsberövad under hotfulla och förnedrande former medan bostaden genomsöktes varefter han bands och låstes in i en garderob. Brottet har bedömts som grovt rån.",
-   "status": "lasa"
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Tre personer som drar omkull en man på gatan, går igenom hans fickor, tvingar honom till hans bostad, håller honom kvar under hot och förnedring medan bostaden söks igenom och sedan binder och låser in honom i en garderob begår grovt rån. Mellanleden i skälen inte lästa.",
+   "handling": "Tre personer drog bakifrån ner en man på gatan, höll för hans mun och gick igenom hans fickor. De tvingade honom sedan till hans lägenhet, höll honom kvar medan de sökte igenom bostaden och tog dator, kamera och 9 000 kr, band honom och låste in honom i en garderob."
   },
   "nja/2011s576": {
    "namn": "Byggnadsställningarna (NJA 2011 s. 576)",
@@ -1240,7 +1270,10 @@
     "8:5"
    ],
    "rubrik": "Ansvar för våld mot tjänsteman förutsätter våld på person, dvs. misshandel eller betvingande av kroppens rörelsefrihet.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Våld på person kräver misshandel eller betvingande av kroppens rörelsefrihet. En spark på benet som bara ger mindre kroppsligt obehag är inte våld på person. Rör 17 kap. 1 § men begreppet är detsamma i 8 kap. 5 §.",
+   "handling": ""
   },
   "nja/2016s1143": {
    "namn": "Bagagestölderna (NJA 2016 s. 1143)",
@@ -1301,7 +1334,10 @@
     "8:6"
    ],
    "rubrik": "Grovt rån? Gradindelning och straffvärde. B2678-18 (I) och B2899-18 (II)",
-   "status": "lasa"
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Rån i butik där ägaren slogs till golvet, fick ett flertal slag och sparkar mot huvud och kropp och hotades med att dottern skulle dödas om han inte öppnade kassaskåpet bedömdes som grovt rån (I). Mellanleden och fall II inte lästa.",
+   "handling": "Två män gick in i en liten butik, slog ägaren till golvet, sparkade och slog honom i huvudet och på kroppen, tog struptag och sa att hans dotter skulle dödas om han inte öppnade kassaskåpet. De tog hans klocka, plånbok och halsband och 2 180 kr."
   },
   "nja/2018s922": {
    "namn": "Målsägandebiträdet i hovrätten (NJA 2018 s. 922)",
@@ -1431,7 +1467,10 @@
     "8:6"
    ],
    "rubrik": "En person som körde en annan person till och från en plats där ett försök till rån utfördes har dömts som medhjälpare och inte som gärningsman.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Den som kör gärningsmannen till och från platsen och väntar i bilen under ett rånförsök döms för medhjälp till försök till rån, inte som gärningsman, när inget annat deltagande är visat.",
+   "handling": "En man slet upp bildörren hos en man som just satt sig i sin bil, slet i guldkedjan han bar om halsen, sa att han skulle döda honom och högg honom med kniv i buken och axeln när han gjorde motstånd. En annan man hade kört honom dit och väntade i bilen."
   },
   "nja/2023s9": {
    "namn": "Fentanylstölden (NJA 2023 s. 9)",
@@ -1495,7 +1534,10 @@
     "8:5"
    ],
    "rubrik": "En gärning som uppfyller rekvisiten för rån har med tillämpning av 8 kap. 5 § fjärde stycket brottsbalken bedömts vara av mindre allvarlig art och i stället rubricerats som grov stöld.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "En gärning som uppfyller rekvisiten för rån (jacka som lämnas över efter uttalanden om att skada) bedömdes som mindre allvarlig enligt 8 kap. 5 § fjärde stycket och rubricerades som grov stöld. Ett medgivande under råntvång hindrar inte att tagandet är olovligt. Läst i piloten.",
+   "handling": "Mannen sa till en yngre man att han skulle skada honom om han inte gav honom sin jacka, och fick jackan."
   },
   "nja/2025s3": {
    "namn": "Restaurangdörren (NJA 2025 s. 3)",
@@ -1585,7 +1627,10 @@
     "8:6"
    ],
    "rubrik": "Rån mot värdetransport har bedömts som grovt brott redan på den grunden att vapen - oaktat det inte blivit utrett att de var riktiga eller skarpladdade - använts på ett hänsynslöst sätt mot väktarpersonal. Det stora bytet på 5,3 miljoner kronor har även detta ensamt ansetts konstituera grovt rån. Straffet har - viss annan brottslighet inräknad - bestämts till fängelse sju år.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Rån mot värdetransport där vapen trycks mot en väktares huvud och bytet är 5,3 miljoner kronor är grovt rån, även om det inte är utrett att vapnen var äkta eller laddade.",
+   "handling": "Tre män stoppade en värdetransport, riktade skjutvapen mot väktarna och sa att de skulle skjuta. En av dem tvingade ner en väktare på marken, tog tag i hans hår och tryckte vapnet mot hans huvud. De tog 5,3 miljoner kronor."
   },
   "rh/1993:28": {
    "namn": "RH 1993:28",
@@ -1621,7 +1666,10 @@
     "8:6"
    ],
    "rubrik": "Rån mot ett postkontor har bedömts som grovt brott trots att det inte visats att de vapen som användes var skarpladdade. Andra inslag - planeringen, utrustningen och hänsynslösheten - har avgjort bedömningen. Även fråga om straffmätning.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Planerat rån mot litet postkontor av tre personer med vapen, stulen flyktbil och särskild utrustning bedömdes som grovt rån trots att vapnen inte visats vara skarpladdade: planeringen, utrustningen och hänsynslösheten avgjorde.",
+   "handling": ""
   },
   "rh/1994:37": {
    "namn": "RH 1994:37",
@@ -1866,7 +1914,10 @@
     "8:6"
    ],
    "rubrik": "Rån mot ett postkontor har bedömts som grovt brott trots att det vapen som användes inte var skarpladdat. Andra inslag, såsom planeringen, hänsynslösheten och det utdragna förloppet, har avgjort bedömningen.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Nattligt rån mot postkontor där tio anställda efter hand bands till händer och fötter och tvingades ligga på golvet, en av dem i åttio minuter, och en kniv trycktes mot en kvinnas hals, är grovt rån på grund av hänsynslösheten, trots att vapnet inte var skarpladdat.",
+   "handling": "Två maskerade män tog sig in på ett postkontor på natten. Allteftersom de tio anställda kom till arbetet band männen deras händer och fötter och tvingade dem att ligga på mage på golvet, den första i åttio minuter. En kniv trycktes mot en kvinnas hals."
   },
   "rh/2004:24": {
    "namn": "RH 2004:24",
@@ -1947,7 +1998,10 @@
     "8:12"
    ],
    "rubrik": "Hos en person har påträffats vapen samt en stor mängd ammunition, en batong, handfängsel, tårgas, pepparspray, blyinfattade handskar, skyddsväst och walkie-talkies. Personen har dömts för förberedelse till grovt rån. Åtal för grovt vapenbrott har däremot ogillats då vapeninnehavet ansetts vara konsumerat av brottet förberedelse till grovt rån.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Förvaring i bostaden av flera automatvapen, ammunition, batong, handfängsel, tårgas, skyddsväst och kommunikationsradio med uppsåt att utföra rån är förberedelse till grovt rån. Vapeninnehavet dömdes inte särskilt.",
+   "handling": "Mannen förvarade i sin lägenhet en pistol, ett pumphagelgevär, två automatkarbiner, en kulsprutepistol, ammunition, handfängsel, tårgas, skyddsväst och kommunikationsradio, i avsikt att använda dem vid ett rån."
   },
   "rh/2007:49": {
    "namn": "RH 2007:49",
