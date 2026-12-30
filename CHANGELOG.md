@@ -1,5 +1,15 @@
 # Ändringslogg – Brottskatalog
 
+## 2.9 – 2026-12-30
+
+### Lär dig brotten: brottsbalken 3 kap. (brott mot liv och hälsa)
+- **94 nya handskrivna frågor för 13 brott**, från mord till arbetsmiljöbrott. 53 är typexempel: 32 ur praxis, 3 ur förarbetena och 18 egna exempel som följer av lagtexten.
+- **Läst underlag.** Domstolens egna skäl och domslut är lästa i 51 avgöranden om 3 kap., och 43 av dem åberopas i frågorna. Förarbetena är lästa i original: prop. 2009/10:147 (synnerligen grov misshandel), prop. 2016/17:108 (höjt minimistraff för grov misshandel) och prop. 2025/26:218 (2026 års straffskärpningar). Vad som är läst står i `kallor/blad/brb-3.json`.
+- **Färre än sex typexempel där fler inte går att belägga.** Tio av brotten har mellan två och fem typexempel. Skälet står vid varje brott i `ovning-data-26.js` (`farre`). Regeln att gråzoner aldrig är okej går före regeln om sex typexempel.
+- **Gränsen mellan misshandel och grov misshandel** beläggs bara med praxis från 2018 och framåt eller med fall som klart träffas av lagtexten, eftersom minimistraffet höjdes 2017 utan att förarbetena säger att gränsen är oförändrad.
+- Testet som stoppar brottsnamn i typexemplens frågetext känner nu också igen mord, dråp, vållande, framkallande och arbetsmiljöbrott. Ord inom citattecken ur ett mål räknas inte.
+- `scripts/granskning.mjs` kan skapa en granskningsfil för ett kapitel i taget.
+
 ## 2.8 – 2026-12-30
 
 ### Lär dig brotten: brottsbalken 8 kap. och knivlagen fullt utbyggda

@@ -1,10 +1,10 @@
-/* Brottskatalog 2.8 – frågor till Lär dig brotten: brottsbalken 8 kap. och knivlagen.
+/* Brottskatalog 2.9 – frågor till Lär dig brotten: brottsbalken 3 och 8 kap. och knivlagen.
  *
  * Varje fråga: t = typ (typ, grans, straff, vem, atal, stadie, ovrigt), n = nivå 1–3, q = frågan,
  * a = svarsalternativ som [text eller @brotts-id, förklaring]. Det FÖRSTA alternativet är det rätta; appen blandar ordningen.
  * s = källa som visas under förklaringen. Typexempel har också k = p (praxis), f (förarbeten) eller e (eget exempel ur lagtexten).
  *
- * Frågorna är blindgranskade av en oberoende granskare (ChatGPT) 2026-12-30: 183 av 187 svar stämde med facit. Ett facit var fel
+ * Frågorna om 8 kap. och knivlagen är blindgranskade av en oberoende granskare (ChatGPT) 2026-12-30: 183 av 187 svar stämde med facit. Ett facit var fel
  * (NJA 1994 s. 732, struket), ett eget exempel om självtäkt ströks och ett tjugotal frågetexter förtydligades.
  *
  * Regler för innehållet (scripts/v28_innehall_test.mjs kontrollerar de som går att kontrollera):
@@ -1071,5 +1071,535 @@ add('grovt-knivbrott',[
 // Brott med färre än sex typexempel, och varför. Testet kräver sex för alla andra.
 const farre={'grovt-knivbrott':'Bara NJA 2020 s. 778 visar säkert var gränsen för grovt brott går. I NJA 2026 s. 117 II och IV räckte flera försvårande omständigheter inte. Fler typexempel vore egna gissningar.'};
 
-window.BK_OVNING_DATA26={checked:'2026-12-30',skipAuto:['knivbrott','grovt-knivbrott'],sets,farre,lawHash:{"stold":"12re47o","ringa-stold":"ezxvqs","grov-stold":"1o4zpwa","inbrottsstold":"1lslh8a","ran":"gkb4qv","grovt-ran":"ie2h2q","v03-tillgrepp-av-fortskaffningsmedel":"ki26pu","v04-ringa-tillgrepp-av-fortskaffningsmedel":"18xnk76","v03-grovt-tillgrepp-av-fortskaffningsmedel":"1wsiglq","v03-egenmaktigt-forfarande":"aewgz0","v03-grovt-egenmaktigt-forfarande":"1kdyb8i","v03-sjalvtakt":"znn1wy","v03-olovlig-energiavledning":"3uerkq","v03-grov-olovlig-energiavledning":"1pjowi8","knivbrott":"eztiga","grovt-knivbrott":"1o4fe5a"}};
+
+/* ===== Brottsbalken 3 kap. Brott mot liv och hälsa (2.9) =====
+ * Lagtexten läst hos lagen.nu 2026-12-30 (6, 7 och 9 §§ i lydelse enligt SFS 2026:1318). Enligt prop. 2025/26:218 s. 186 f. är 2026 års
+ * ändringar inte avsedda att påverka gränserna mellan graderna. Gränsen mellan misshandel av normalgraden och grov misshandel
+ * bygger på praxis från 2018 och framåt, eftersom minimistraffet höjdes 2017, eller på fall som klart träffas av lagtexten. */
+const mord='@v03-mord',drap='@v03-drap',bdr='@v03-barnadrap',mh='@misshandel',rmh='@ringa-misshandel',gmh='@grov-misshandel',sgm='@synnerligen-grov-misshandel',
+ vd='@v03-vallande-till-annans-dod',gvd='@v03-grovt-vallande-till-annans-dod',vk='@v03-vallande-till-kroppsskada-eller-sjukdom',gvk='@v03-grovt-vallande-till-kroppsskada-eller-sjukdom',
+ ffa='@v03-framkallande-av-fara-for-annan',amb='@v04-arbetsmiljobrott';
+const ny=(id,qs)=>{sets[id]=(sets[id]||[]).concat(qs);};
+
+ny('v03-mord',[
+{t:'typ',k:'p',n:2,q:'En man går till angrepp mot sin hustru med kniv. Hon får mer än 30 stick- och skärsår över nästan hela kroppen och försöker värja sig så gott hon kan. Förloppet är inte helt kortvarigt. Mannen handlar i hastigt mod, och hans psykiska särdrag har sannolikt haft betydelse. Hur bedömde HD gärningen?',a:[
+ [mord,'HD dömde för mord. Hustrun var skyddslös och närstående och utsattes för dödsångest och svåra lidanden. Att mannen handlade i hastigt mod räckte inte för att brottet skulle anses mindre grovt.'],
+ [drap,'Hastigt mod och psykiska särdrag talade för dråp, men det räckte enligt HD inte mot hennes skyddslöshet, lidandet och att hon var närstående.'],
+ [sgm,'Mannen hade uppsåt att döda. Då är det inte ett misshandelsbrott.'],
+ ['Grov misshandel och vållande till annans död','Den rubriceringen används när uppsåtet inte omfattar döden. Här var det uppsåtligt dödande.']],s:'NJA 1989 s. 97'},
+{t:'typ',k:'p',n:2,q:'En man tar struptag på sin sambo och håller kvar greppet tills hon dör. Det tar några minuter. Hon försöker gripa om hans armar men kan inte göra mycket motstånd, eftersom han ligger över henne. Han handlar i svartsjuka och i hastigt mod. Hur bedömde HD gärningen?',a:[
+ [mord,'HD dömde för mord. Sambon var i en utsatt och skyddslös situation och närstående till mannen. Övriga omständigheter gjorde inte brottet mindre grovt.'],
+ [drap,'Varken det hastiga modet eller svartsjukan räckte för att brottet skulle anses mindre grovt.'],
+ [gmh,'Han dödade henne uppsåtligen. Då är det inte ett misshandelsbrott.'],
+ [vd,'Vållande till annans död gäller oaktsamhet. Här var dödandet uppsåtligt.']],s:'NJA 1994 s. 310'},
+{t:'typ',k:'p',n:3,q:'En man lever under stark press på grund av problem i äktenskapet. Han är utmattad och ur balans och befinner sig enligt den rättspsykiatriska utredningen i en djup kris. En dag hugger han hastigt och utan planering sin hustru till döds med kniv. Hon har inte provocerat honom och är helt skyddslös. Hur bedömde HD gärningen?',a:[
+ [mord,'HD dömde för mord. Mot det som talade i mildrande riktning stod att han handlade utan provokation, att hustrun var helt skyddslös och att hon var närstående. De mildrande omständigheterna hade inte den styrka som krävs för dråp.'],
+ [drap,'Pressen, krisen och det hastiga förloppet talade för dråp, men HD fann att det inte räckte.'],
+ [sgm,'Han hade uppsåt att döda.'],
+ [bdr,'Barnadråp gäller bara en kvinna som dödar sitt barn i samband med födelsen.']],s:'NJA 2002 s. 116'},
+{t:'typ',k:'p',n:3,q:'En man utsätter sin sambo för omfattande trubbigt våld mot i stort sett hela kroppen och huvudet under en beaktansvärd tid. Hon dör av skadorna tillsammans med andra bidragande orsaker. HD finner att mannen insåg risken för att hon skulle dö och var likgiltig inför att det skedde. Hur bedömde HD gärningen?',a:[
+ [mord,'HD dömde för mord. Det räcker att våldet har varit en bidragande orsak till döden, och likgiltighetsuppsåt är uppsåt. Det var ingen impulshandling med hastigt förlopp, så brottet var inte mindre grovt.'],
+ [sgm,'Så dömde hovrätten, men HD ändrade. När uppsåtet omfattar döden är det mord eller dråp.'],
+ [drap,'Våldet var brutalt och utdraget, och han hade slagit henne tidigare. Brottet var inte mindre grovt.'],
+ [gvd,'Vållande gäller oaktsamhet. HD fann att mannen hade likgiltighetsuppsåt till döden.']],s:'NJA 2024 s. 36'},
+{t:'typ',k:'p',n:2,q:'Efter ett bråk går en man fram till en bil där en annan man sitter och skjuter medvetet tre skott med ett avsågat jaktgevär på nära håll in i bilen. Mannen i bilen är helt försvarslös och dör. Beslutet att skjuta fattades först vid bilen. Hur bedömde hovrätten gärningen?',a:[
+ [mord,'Hovrätten dömde för mord. Tre medvetna skott på nära håll visar uppsåt att döda, och han visade särskild råhet mot en försvarslös person. Att uppsåtet uppkom sent gjorde inte brottet mindre grovt.'],
+ [drap,'Att beslutet fattades i stunden räckte inte. Brottet var inte mindre grovt.'],
+ [vd,'Skotten avlossades medvetet på nära håll. Det var inget vådaskott.'],
+ [gmh,'Den som medvetet skjuter tre skott på nära håll mot en människa har uppsåt till att personen dör.']],s:'RH 2000:37'},
+{t:'typ',k:'e',n:1,q:'En man bestämmer sig för att hans tidigare affärspartner ska dö. Under flera veckor kartlägger han partnerns vanor. En kväll väntar han utanför partnerns garage och skjuter honom i huvudet på nära håll. Partnern dör. Vilket brott?',a:[
+ [mord,'Han berövar en annan människa livet med avsikt. Det är mord, och inget gör brottet mindre grovt: gärningen var planerad och riktad mot en intet ont anande person.'],
+ [drap,'Dråp förutsätter att brottet är mindre grovt, till exempel efter en allvarlig provokation. En planerad avrättning är motsatsen.'],
+ [gvd,'Vållande gäller oaktsamhet. Här var dödandet avsiktligt.'],
+ [sgm,'Uppsåtet gällde att döda, inte att skada.']],s:'BrB 3:1–2'},
+{t:'typ',k:'e',n:1,q:'En kvinna vill komma åt sin makes livförsäkring. Under en månad blandar hon gift i hans mat i ökande doser. Han dör. Vilket brott?',a:[
+ [mord,'Hon berövar honom livet med avsikt och efter planering, för egen vinning. Det är mord.'],
+ [drap,'Inget gör brottet mindre grovt. Det var planerat och utfördes för pengar.'],
+ [vd,'Hon ville att han skulle dö. Det är inte oaktsamhet.'],
+ [sgm,'Uppsåtet gällde döden, inte bara skada eller sjukdom.']],s:'BrB 3:1–2'},
+{t:'grans',n:2,q:'En svårt sjuk kvinna vill dö. Hennes mor lägger på hennes begäran fram en dödlig dos tabletter och dryck. Dottern sväljer själv tabletterna av fri vilja och dör. Hur bedömde hovrätten moderns ansvar?',a:[
+ ['Inget brott: det var medhjälp till självmord, som inte är straffbart','Modern hade bara gjort det möjligt för dottern att själv vidta de åtgärder som ledde till döden. Gärningen var så osjälvständig i förhållande till dotterns eget handlande att modern inte hade berövat henne livet.'],
+ ['Dråp','Åtalet för dråp ogillades. Modern hade inte själv berövat dottern livet.'],
+ ['Mord','Det var dottern som själv tog tabletterna av fri vilja.'],
+ ['Vållande till annans död','Hovrätten bedömde gärningen som medhjälp till självmord, som inte är straffbelagd.']],s:'RH 1996:69'},
+{t:'vem',n:3,q:'En man ger en annan i uppdrag att döda en viss person. Utföraren tar fel på person och skjuter ihjäl någon annan. Vad kan uppdragsgivaren dömas för enligt HD?',a:[
+ ['Anstiftan av mord på den som faktiskt dödades','Förväxlingen fritar inte uppdragsgivaren. Han döms för anstiftan av mord på det faktiska offret, men inte dessutom för anstiftan av försök till mord på den han ville få dödad.'],
+ ['Bara stämpling till mord, eftersom fel person dog','Ett mord har begåtts till följd av uppdraget. Då är det anstiftan av mord.'],
+ ['Ingenting, eftersom han inte ville att den personen skulle dö','Förväxlingen saknar betydelse för uppdragsgivarens ansvar.'],
+ ['Anstiftan av mord på offret och anstiftan av försök till mord på den tilltänkte','HD frikände från anstiftan av försök till mord på den tilltänkte.']],s:'NJA 2022 s. 675'},
+{t:'stadie',n:3,q:'En man lägger ut meddelandet ”Söker klivare bra betalt” i flera chattgrupper som är inriktade på kriminalitet. Han har konkreta planer på att få en viss person dödad, men ingen utförare hör av sig. Hur bedömde HD gärningen?',a:[
+ ['Stämpling till mord','Den som söker anstifta någon annan att utföra ett mord begår stämpling. Det gäller också när meddelandet riktas till en krets oidentifierade personer. Faran för att ett mord skulle ske var mer än ringa.'],
+ ['Inget brott, eftersom ingen åtog sig uppdraget','Stämpling kräver inte att någon tackar ja.'],
+ ['Försök till mord','Försök kräver att utförandet av brottet har påbörjats.'],
+ ['Förberedelse till mord','Förberedelse gäller betalning eller befattning med hjälpmedel. Att söka efter en utförare är stämpling.']],s:'NJA 2026 s. 57; BrB 3:11 och 23:2'},
+{t:'stadie',n:1,q:'Vilka förstadier och sidoformer är straffbara vid mord?',a:[
+ ['Försök, förberedelse, stämpling och underlåtenhet att avslöja eller förhindra brottet','3 kap. 11 § nämner alla fyra för mord och dråp.'],
+ ['Bara försök','Också förberedelse, stämpling och underlåtenhet att avslöja eller förhindra brottet är straffbara.'],
+ ['Försök och förberedelse men inte stämpling','Stämpling till mord är straffbar.'],
+ ['Inga, bara fullbordat brott','3 kap. 11 § straffbelägger förstadierna.']],s:'BrB 3:11'},
+{t:'ovrigt',n:2,q:'Vilken av de här omständigheterna nämns INTE i 3 kap. 1 § som skäl för livstids fängelse?',a:[
+ ['Att offret var närstående till gärningspersonen','Det nämns inte i paragrafen. I praxis om gränsen mot dråp har det däremot haft betydelse att offret var närstående och skyddslöst.'],
+ ['Att gärningen föregåtts av noggrann planering','Det nämns i paragrafen.'],
+ ['Att gärningen syftat till att främja eller dölja annan brottslighet','Det nämns i paragrafen.'],
+ ['Att gärningen inneburit svårt lidande för offret','Det nämns i paragrafen.']],s:'BrB 3:1'}
+]);
+
+ny('v03-drap',[
+{t:'typ',k:'p',n:2,q:'Två vänner har tillbringat natten tillsammans och är påverkade av sprit och narkotika. De börjar gräla på gatan. Den ene grips av besinningslöst raseri och hugger den andre flera gånger med kraft i hjärttrakten. Allt går mycket fort. Vännen dör. Hur bedömde HD gärningen?',a:[
+ [drap,'HD dömde för dråp. Dödandet var uppsåtligt, men det skedde i besinningslöst raseri under mycket kort tid och präglades inte av grymhet. När omständigheterna är ovissa ska det lindrigare alternativet väljas.'],
+ [mord,'Antalet hugg talade för mord, men förloppet var mycket kort och utan grymhet.'],
+ [gmh,'Kraftiga hugg i hjärttrakten visar att uppsåtet omfattade döden.'],
+ [gvd,'Dödandet var uppsåtligt.']],s:'NJA 1987 s. 33'},
+{t:'typ',k:'p',n:3,q:'En starkt berusad 19-åring gör sällskap med en äldre man en natt. Mannen tar ett kraftigt grepp om 19-åringens huvud, drar ner honom mot sitt mellangärde och uppmanar honom till en sexuell handling. 19-åringen hamnar i okontrollerat ursinne och dödar mannen med ett mycket stort antal knivhugg på ett par minuter. Hur bedömde HD gärningen?',a:[
+ [drap,'HD dömde för dråp. 19-åringen hade utsatts för en förhållandevis allvarlig provokation, och hela dödandet skedde i stark affekt under helt kort tid.'],
+ [mord,'Det stora antalet hugg gav anledning till viss tvekan, men provokationen, affekten och det korta förloppet gjorde brottet mindre grovt.'],
+ ['Inget brott, det var nödvärn','Knivhuggen gick långt utöver vad som kunde vara försvarligt.'],
+ [sgm,'Dödandet var uppsåtligt.']],s:'NJA 1995 s. 464'},
+{t:'typ',k:'p',n:3,q:'En man fruktar angrepp från kriminella och har olagligt skaffat en pistol för att försvara sig. En natt bryter någon upp hans ytterdörr. Rädd och stressad skjuter han mot den okände genom dörren. Det är polisen som gör en inbrytning, och ingen träffas. Hur bedömde HD gärningen?',a:[
+ ['Försök till dråp','HD dömde för försök till dråp. Han trodde sig vara angripen, men att skjuta med ett livsfarligt vapen mot en okänd angripare var uppenbart oförsvarligt. Situationen var förutsebar för honom, så han kunde inte heller gå fri för att han svårligen kunde besinna sig.'],
+ ['Försök till mord','Omständigheterna, bland annat att han trodde sig vara angripen, gjorde att HD bedömde brottet som försök till dråp.'],
+ ['Inget brott, det var nödvärn','Skottet var uppenbart oförsvarligt.'],
+ [ffa,'Han sköt uppsåtligen mot en människa. Framkallande av fara gäller grov oaktsamhet.']],s:'NJA 2003 s. 670'},
+{t:'ovrigt',n:1,q:'Vad skiljer dråp från mord enligt lagtexten?',a:[
+ ['Dråp är ett uppsåtligt dödande som är mindre grovt med hänsyn till det som föranlett gärningen eller annars','Mord är huvudregeln. Dråp gäller när brottet är att anse som mindre grovt.'],
+ ['Dråp begås av oaktsamhet','Oaktsamt dödande är vållande till annans död. Dråp kräver uppsåt.'],
+ ['Dråp är oplanerat, mord är planerat','Också ett oplanerat dödande är mord om brottet inte är mindre grovt. HD har dömt för mord vid flera dödanden i hastigt mod.'],
+ ['Dråp begås utan vapen','Tillvägagångssättet avgör inte saken i sig.']],s:'BrB 3:1–2; NJA 2002 s. 116'},
+{t:'grans',n:3,q:'I flera avgöranden har HD dömt för mord trots att gärningspersonen handlade i hastigt mod. Vilka omständigheter har då vägt tyngst?',a:[
+ ['Att offret var skyddslöst och närstående till gärningspersonen','Så var det när män dödade sin hustru eller sambo med kniv eller struptag.'],
+ ['Att gärningspersonen var berusad','Berusning har inte varit ett skäl för mord.'],
+ ['Att gärningen begicks utomhus','Platsen har inte avgjort saken.'],
+ ['Att gärningspersonen var tidigare dömd','Tidigare brottslighet avgör inte rubriceringen.']],s:'NJA 1989 s. 97; NJA 1994 s. 310; NJA 2002 s. 116'},
+{t:'stadie',n:2,q:'Är stämpling till dråp straffbar?',a:[
+ ['Ja','3 kap. 11 § straffbelägger försök, förberedelse och stämpling till dråp samt underlåtenhet att avslöja eller förhindra brottet.'],
+ ['Nej, bara försök','Också förberedelse och stämpling är straffbara.'],
+ ['Nej, bara vid mord','Bestämmelsen gäller både mord och dråp.'],
+ ['Bara om brottet fullbordas','Stämpling är ett förstadium och förutsätter inte fullbordan.']],s:'BrB 3:11'}
+]);
+
+ny('v03-barnadrap',[
+{t:'typ',k:'p',n:2,q:'En kvinna har hållit sin graviditet hemlig för alla. Hon föder barnet ensam i sin bostad och berövar det livet i mycket nära anslutning till förlossningen, innan efterbörden har kommit. Hon ringer efter hjälp först när hon själv håller på att förblöda. Hur bedömde hovrätten gärningen?',a:[
+ [bdr,'Hovrätten dömde för barnadråp. Barnet dödades vid födelsen, och kvinnan var dessutom i svårt trångmål efter att ensam ha fött barnet utan att någon visste om graviditeten.'],
+ [mord,'Åtalet gällde mord, men gärningen föll under den särskilda bestämmelsen om barnadråp.'],
+ [drap,'För en kvinna som dödar sitt barn vid födelsen finns den särskilda bestämmelsen i 3 kap. 3 §.'],
+ [vd,'Hon dödade barnet uppsåtligen.']],s:'RH 2004:63'},
+{t:'typ',k:'e',n:2,q:'En 17-årig flicka föder i hemlighet ett barn på en toalett. I panik, medan förlossningen just har avslutats, håller hon för barnets näsa och mun tills det slutar andas. Vilket brott?',a:[
+ [bdr,'En kvinna som dödar sitt barn vid födelsen döms för barnadråp.'],
+ [mord,'Den särskilda bestämmelsen om barnadråp gäller när modern dödar barnet vid födelsen.'],
+ [vd,'Hon handlade uppsåtligen.'],
+ [gmh,'Uppsåtet omfattade att barnet dog.']],s:'BrB 3:3; jfr RH 2004:63'},
+{t:'grans',n:2,q:'En man berövar sitt nyfödda barn livet strax efter förlossningen. Kan han dömas för barnadråp?',a:[
+ ['Nej, bestämmelsen gäller bara en kvinna som dödar sitt eget barn','Fadern döms för mord eller dråp.'],
+ ['Ja, bestämmelsen gäller båda föräldrarna','Lagtexten gäller bara kvinnan som har fött barnet.'],
+ ['Ja, om han var i upprivet sinnestillstånd','Det upprivna sinnestillståndet ska bero på nedkomsten, och bestämmelsen gäller bara modern.'],
+ ['Ja, om barnet var yngre än ett dygn','Barnets ålder avgör inte vem som kan dömas.']],s:'BrB 3:3'},
+{t:'grans',n:2,q:'En kvinna berövar sitt treåriga barn livet under en depression som inte har något samband med någon förlossning. Kan det vara barnadråp?',a:[
+ ['Nej, barnadråp förutsätter att dödandet sker vid födelsen eller medan kvinnan på grund av nedkomsten är i upprivet sinnestillstånd eller svårt trångmål','Utan samband med nedkomsten gäller de vanliga bestämmelserna om mord och dråp.'],
+ ['Ja, eftersom hon är barnets mor','Det räcker inte. Sambandet med nedkomsten krävs.'],
+ ['Ja, eftersom barnet är under sju år','Någon sådan åldersgräns finns inte.'],
+ ['Ja, eftersom hon var deprimerad','Sinnestillståndet ska bero på nedkomsten.']],s:'BrB 3:3'},
+{t:'ovrigt',n:2,q:'Vad menas med ”vid födelsen” i bestämmelsen om barnadråp?',a:[
+ ['Tiden från att förlossningsarbetet börjar till dess att barnet är framfött','Därutöver gäller bestämmelsen tiden efteråt, så länge kvinnan på grund av nedkomsten är i upprivet sinnestillstånd eller svårt trångmål.'],
+ ['Barnets första levnadsår','Någon sådan gräns finns inte.'],
+ ['Tiden på förlossningsavdelningen','Platsen saknar betydelse.'],
+ ['De första tre dygnen','Någon dygnsgräns finns inte.']],s:'RH 2004:63; BrB 3:3'},
+{t:'stadie',n:3,q:'Vilka förstadier till barnadråp är straffbara?',a:[
+ ['Försök och förberedelse','3 kap. 11 § nämner barnadråp bland brotten där försök och förberedelse är straffbara, men inte bland dem där stämpling är det.'],
+ ['Försök, förberedelse och stämpling','Stämpling gäller mord, dråp, grov misshandel och synnerligen grov misshandel.'],
+ ['Bara försök','Också förberedelse är straffbar.'],
+ ['Inga','Försök och förberedelse är straffbara.']],s:'BrB 3:11'}
+]);
+
+ny('misshandel',[
+{t:'typ',k:'p',n:1,q:'I samband med att ett barn ska lämnas över uppstår tumult. En man tar struptag på en annan man och trycker upp honom mot en vägg. Den andre får svårt att andas men inga skador. Hur bedömde HD gärningen?',a:[
+ [mh,'HD dömde för misshandel av normalgraden. Andnöd är ett sådant fysiskt lidande som räknas som smärta i misshandelsbestämmelsen, och gärningen låg med marginal över gränsen för ringa brott.'],
+ [rmh,'Ett struptag med andnöd ligger enligt HD med marginal över det ringa brottet.'],
+ ['Ofredande','När gärningen orsakar smärta, och dit räknas andnöd, är det misshandel.'],
+ [gmh,'Inget i fallet nådde upp till livsfara, svår skada eller särskild hänsynslöshet.']],s:'NJA 2025 s. 1408'},
+{t:'typ',k:'p',n:2,q:'En elev vägrar följa lärarens tillsägelser och fäller grovt stötande kommentarer. När läraren har rest honom från stolen slår han henne avsiktligt med öppen hand över tinningen, mitt under lektionen och inför klassen. Hon får övergående smärta. Hur bedömde hovrätten gärningen?',a:[
+ [mh,'Hovrätten dömde för misshandel av normalgraden. Smärtan var övergående, men slaget riktades mot en lärare under lektion inför klassen och försvårade allvarligt hennes arbete.'],
+ [rmh,'Skadan talade för ringa brott, men omständigheterna gjorde att brottet inte var ringa.'],
+ ['Ofredande','Slaget orsakade smärta. Då är det misshandel.'],
+ ['Inget brott, läraren tog först tag i honom','Att läraren reste honom från stolen gav honom ingen rätt att slå.']],s:'RH 2007:75'},
+{t:'typ',k:'p',n:2,q:'Under en ishockeymatch i kvalet till högsta serien ger en spelare en motståndare en kraftig stöt med klubban i dubbelhandsfattning mot nacken. Stöten har inget direkt samband med spelet, är förbjuden enligt reglerna och kommer helt oväntat. Motståndaren får ont. Hur bedömde HD gärningen?',a:[
+ [mh,'HD dömde för misshandel. Den som deltar i idrott samtycker till visst våld, men en kraftig stöt mot ett oskyddat område utan samband med spelet ligger utanför det som samtycke och social adekvans tillåter.'],
+ ['Inget brott, idrottsutövare har samtyckt till våld i spelet','Samtycket täcker inte en sådan gärning vid sidan av spelet.'],
+ [vk,'Stöten var uppsåtlig.'],
+ [gmh,'Gärningen bedömdes som misshandel av normalgraden.']],s:'NJA 2018 s. 591'},
+{t:'typ',k:'p',n:3,q:'En man tar ett kraftigt struptag på sin sambo och hugger henne flera gånger i armen och benet med en liten, tunn fruktkniv med tio centimeters blad. Angreppet är oprovocerat och skrämmande. Skadorna blir inte särskilt allvarliga, och hans mamma och syster kommer genast till hennes hjälp. Hur bedömde HD gärningen?',a:[
+ [mh,'HD dömde för misshandel av normalgraden. Mannen hade visat hänsynslöshet, men inte en hänsynslöshet som gick klart utöver vad som ligger i att tillfoga skadorna. Det var en allvarlig misshandel men inte grov.'],
+ [gmh,'Så dömde tingsrätten och hovrätten, men HD ändrade. Kniven var liten, skadorna begränsade och hon fick genast hjälp.'],
+ ['Försök till dråp','Uppsåt att döda var inte aktuellt i målet.'],
+ [rmh,'Struptag och knivhugg är långt från ett ringa brott.']],s:'NJA 2023 s. 560 (Fruktkniven)'},
+{t:'typ',k:'e',n:1,q:'Som ett ”skämt” häller en man i hemlighet ett starkt sömnmedel i en kollegas kaffe. Kollegan somnar djupt vid skrivbordet och går inte att väcka på flera timmar. Vilket brott?',a:[
+ [mh,'Den som försätter någon i vanmakt eller något annat sådant tillstånd döms för misshandel, även om ingen skada eller smärta uppstår.'],
+ ['Ofredande','När någon försätts i vanmakt är det misshandel enligt 3 kap. 5 §.'],
+ [ffa,'Här har en effekt inträffat, och den orsakades uppsåtligen.'],
+ ['Inget brott, kollegan fick ingen skada','Vanmakt räcker. Skada eller smärta krävs inte.']],s:'BrB 3:5'},
+{t:'typ',k:'e',n:1,q:'En man ger sin granne flera knytnävsslag i ansiktet och på överkroppen under ett gräl om en parkeringsplats. Grannen får näsblod, en svullen läpp och blåmärken som sitter i en vecka. Vilket brott?',a:[
+ [mh,'Flera knytnävsslag som ger kroppsskada och smärta är misshandel av normalgraden.'],
+ [rmh,'Flera slag i ansiktet med skador som sitter i en vecka är inte ett ringa brott.'],
+ [gmh,'Inget tyder på livsfara, svår kroppsskada eller särskild hänsynslöshet eller råhet.'],
+ ['Ofredande','Gärningen orsakade kroppsskada och smärta.']],s:'BrB 3:5'},
+{t:'grans',n:2,q:'En man ger en annan en kraftig knuff med båda händerna. Den knuffade faller och bryter underarmen. Mannen tänkte inte på risken för en sådan skada, och inget tydde på att den knuffade var särskilt lättskadad. Hur bedömde HD gärningen?',a:[
+ ['Ofredande och vållande till kroppsskada','Knuffen var uppsåtlig och i sig ett ofredande. Armbrottet täcktes inte av uppsåt, eftersom mannen inte ens var medvetet oaktsam i förhållande till skadan. Skadan orsakades av oaktsamhet.'],
+ ['Misshandel','Uppsåtet måste omfatta skadan eller smärtan. Likgiltighetsuppsåt kräver minst insikt om risken.'],
+ ['Grov misshandel','Skadan täcktes inte av uppsåt.'],
+ ['Inget brott','Knuffen var ett ofredande och skadan vållades av oaktsamhet.']],s:'NJA 2005 s. 732'},
+{t:'grans',n:3,q:'En kvinna kastar en ölburk mot en ovän. Burken missar och träffar i stället en okänd person i huvudet. Hur bedömde hovrätten åtalet för misshandel av den som träffades?',a:[
+ ['Åtalet ogillades, eftersom hon inte hade uppsåt att träffa den personen','Hovrätten godtog inte att uppsåtet mot ovännen fördes över på den som råkade träffas.'],
+ ['Hon dömdes för misshandel, eftersom uppsåtet flyttas till den som träffas','Den lösningen avvisades i målet.'],
+ ['Hon dömdes för grov misshandel','Åtalet ogillades.'],
+ ['Hon dömdes för ofredande','Åtalet för misshandel ogillades. Något annat brott prövades inte.']],s:'RH 2001:2'},
+{t:'ovrigt',n:2,q:'Två skolpojkar ger sig frivilligt in i ett slagsmål där båda är lika aktiva. Vad har HD sagt om ansvar för misshandel i en sådan situation?',a:[
+ ['Så länge följderna stannar vid smärta och ringare övergående skador kan ansvar inte komma i fråga, på grund av samtycke','Den som ger sig in i ett sådant bråk är inställd på att i någon utsträckning tillfogas smärta och mindre skador som blåmärken.'],
+ ['Båda döms alltid för misshandel','Samtycke kan fria från ansvar för lindrigare följder.'],
+ ['Ingen kan dömas oavsett hur allvarliga skadorna blir','Samtycket täcker bara smärta och ringare övergående skador.'],
+ ['Bara den som slog först kan dömas','Vem som slog först avgör inte saken när båda deltar frivilligt.']],s:'NJA 1993 s. 553'},
+{t:'ovrigt',n:2,q:'Kan misshandel begås genom att någon låter bli att handla?',a:[
+ ['Ja, om personen har en garantställning, till exempel ansvar för ett barns omvårdnad','HD har slagit fast det i ett fall där ett barn med en smärtsam brännskada inte fick vård. Den åtalade sambon friades, eftersom han inte hade en sådan ställning i förhållande till barnet.'],
+ ['Nej, misshandel kräver alltid en aktiv handling','Underlåtenhet kan räcka när det finns en garantställning.'],
+ ['Ja, alla som ser någon lida är skyldiga att ingripa','Någon allmän skyldighet att ingripa finns inte. Det krävs en garantställning.'],
+ ['Ja, men bara för vårdpersonal','Garantställning kan finnas också för till exempel föräldrar.']],s:'NJA 2013 s. 588'},
+{t:'stadie',n:2,q:'Vilka förstadier till misshandel av normalgraden är straffbara?',a:[
+ ['Försök och förberedelse','3 kap. 11 § gäller försök och förberedelse till misshandel som inte är ringa. Stämpling är straffbar först vid grov misshandel.'],
+ ['Försök, förberedelse och stämpling','Stämpling gäller grov och synnerligen grov misshandel.'],
+ ['Inga','Försök och förberedelse är straffbara när brottet inte är ringa.'],
+ ['Bara förberedelse','Också försök är straffbart.']],s:'BrB 3:11'}
+]);
+
+ny('ringa-misshandel',[
+{t:'typ',k:'p',n:2,q:'En förälder blir arg när den åttaåriga dottern bråkar med sin lillebror och ger henne ett slag över benen med ett skärp. Slaget ger kortvarig och lindrig smärta. Inget tyder på att det är en uppfostringsmetod som används återkommande. Hur bedömde HD gärningen?',a:[
+ [rmh,'HD dömde för ringa misshandel. Det var försvårande att slaget riktades mot ett litet barn i hemmet och gavs med ett skärp, men det var ett enstaka slag med kortvarig och lindrig smärta. Antalet dagsböter sattes högt.'],
+ [mh,'Tingsrätten dömde så, men HD fann vid en samlad bedömning att brottet var ringa.'],
+ ['Inget brott, föräldrar får tillrättavisa sina barn','All kroppslig bestraffning av barn är förbjuden, och slaget var misshandel.'],
+ ['Ofredande','Slaget orsakade smärta.']],s:'NJA 2017 s. 1129'},
+{t:'typ',k:'p',n:2,q:'På en fest där alla är mer eller mindre alkoholpåverkade häller någon en läskedryck över en man. Mannen svarar med ett knytnävsslag i ansiktet. Den som träffas får ett tre centimeter långt sår som sys och en svullnad. Skadan bedöms som lindrig. Hur bedömde HD slaget?',a:[
+ [rmh,'HD dömde för ringa misshandel med hänsyn till den lindriga skadan och omständigheterna i övrigt.'],
+ [mh,'HD fann att straffvärdet inte var högre än att brottet kunde bedömas som ringa.'],
+ ['Inget brott, det var nödvärn','Att få läsk hälld över sig ger inte rätt att slå.'],
+ [vk,'Slaget var uppsåtligt.']],s:'NJA 1996 s. 782'},
+{t:'typ',k:'e',n:1,q:'Under ett gräl på en parkering ger en man en bekant en örfil med öppen hand. Det svider en kort stund men ger ingen skada. Inget mer händer. Vilket brott är utgångspunkten?',a:[
+ [rmh,'Ett enstaka slag med öppen hand mellan vuxna, som bara ger kortvarig smärta och ingen skada, är utgångsvis ett ringa brott.'],
+ [mh,'Våldet och följderna är så begränsade att ringa brott är utgångspunkten.'],
+ ['Inget brott','Slaget orsakade smärta. Då är det misshandel, om än ringa.'],
+ [gmh,'Inget i gärningen är i närheten av ett grovt brott.']],s:'BrB 3:5; jfr NJA 2017 s. 1129 p. 11'},
+{t:'ovrigt',n:2,q:'Vad avgör om en misshandel är ringa?',a:[
+ ['En samlad bedömning av alla omständigheter, där skadan och smärtan är utgångspunkten','Också vem våldet riktas mot, var det sker och om tillhyggen används vägs in.'],
+ ['Bara om det uppstod en synlig skada','Också andra omständigheter än skadan har betydelse.'],
+ ['Bara hur många slag som utdelades','Antalet slag är en av flera omständigheter.'],
+ ['Om målsäganden vill att det ska vara ringa','Målsägandens inställning avgör inte rubriceringen.']],s:'NJA 2017 s. 1129; RH 2007:75'},
+{t:'stadie',n:1,q:'Är försök till ringa misshandel straffbart?',a:[
+ ['Nej','3 kap. 11 § gäller bara försök och förberedelse till misshandel som inte är ringa.'],
+ ['Ja','Försök är straffbart bara när misshandeln inte är ringa.'],
+ ['Ja, om tillhygge används','Lagen gör inget sådant undantag. Däremot kan ett tillhygge göra att brottet inte är ringa.'],
+ ['Ja, mot barn','Lagen gör inget sådant undantag.']],s:'BrB 3:11'}
+]);
+
+ny('grov-misshandel',[
+{t:'typ',k:'p',n:2,q:'Två personer går till en kvinnas lägenhet. När hon står innanför ytterdörren kastar de in en smällare genom brevinkastet. Den exploderar. Yttersta delen av hennes tumme slits sönder, och hon får frakturer, senskador och nedsatt hörsel. Angreppet är helt oprovocerat. Hur bedömde HD gärningen?',a:[
+ [gmh,'HD dömde för grov misshandel. Skadorna var betydande, även om de inte var svåra i lagens mening, och de visade hänsynslöshet och råhet genom ett oprovocerat angrepp i hennes hem med likgiltighet för vad som skulle drabba henne.'],
+ [mh,'Betydande skador tillsammans med hänsynslösheten gjorde brottet grovt.'],
+ [sgm,'Omständigheterna var inte så starkt försvårande.'],
+ [vk,'De kastade in smällaren med uppsåt.']],s:'NJA 2018 s. 574 (Brevinkastet)'},
+{t:'typ',k:'p',n:2,q:'En man sätter sig grensle över en kvinna och tar strupgrepp på henne tills hon hamnar i ett livshotande tillstånd. Sedan släpper han. Det går inte att bevisa att han ville eller räknade med att hon skulle dö. Hur bedömde HD gärningen?',a:[
+ [gmh,'HD dömde för grov misshandel. Uppsåt att döda var inte styrkt, men gärningen var livsfarlig.'],
+ ['Försök till mord','Uppsåt att döda kunde inte styrkas.'],
+ [mh,'En livsfarlig gärning är grov misshandel.'],
+ [ffa,'Strupgreppet var uppsåtligt och orsakade ett livshotande tillstånd.']],s:'NJA 1998 s. 86; BrB 3:6'},
+{t:'typ',k:'p',n:3,q:'En 15-åring hugger en annan person tre gånger med kniv. Åtminstone det tredje hugget innebär typiskt sett en avsevärd risk för att den huggne dör, men han överlever. Det går inte att visa att 15-åringen var likgiltig inför att offret kunde dö. Hur bedömde HD gärningen?',a:[
+ [gmh,'HD dömde för grov misshandel. Hos en 15-åring kunde risken inte utan vidare tas till intäkt för likgiltighet inför döden, så uppsåt att döda var inte styrkt.'],
+ ['Försök till dråp','Uppsåt till döden kunde inte styrkas hos 15-åringen.'],
+ [mh,'Livsfarliga knivhugg gör misshandeln grov.'],
+ [gvk,'Knivhuggen var uppsåtliga.']],s:'NJA 2004 s. 479'},
+{t:'typ',k:'p',n:3,q:'Två män sparkar omkull en man. När han ligger på marken ger de honom ett stort antal kraftiga sparkar mot kropp och huvud. De går därifrån en kort stund, kommer tillbaka och fortsätter sparka. Han får brott på ansiktsskelettet och revbensbrott med blod i lungsäcken. Skadorna på bröstkorgen är livshotande. Hur bedömde HD gärningen?',a:[
+ [gmh,'HD dömde för grov misshandel. Omständigheterna var inte så försvårande att misshandeln var synnerligen grov.'],
+ [sgm,'Så dömde tingsrätten, men hovrätten och HD stannade vid grov misshandel.'],
+ [mh,'Livshotande skador efter sparkar mot huvudet på en liggande person är grov misshandel.'],
+ ['Försök till mord','Åtalet gällde misshandel.']],s:'NJA 2011 s. 89'},
+{t:'typ',k:'p',n:2,q:'En vuxen i hemmet utsätter vid flera tillfällen under några veckor ett litet barn för trubbigt våld mot kroppen och kraftiga överböjningar av lederna. Barnet utsätts med all sannolikhet för stort lidande men får inga bestående men. Hur bedömde hovrätten de allvarligaste gärningarna?',a:[
+ [gmh,'Hovrätten dömde för grov misshandel. Synnerligen grov misshandel är förbehållen de allra allvarligaste fallen, och barnet fick inga bestående men.'],
+ [sgm,'Hovrätten stannade vid grov misshandel.'],
+ [mh,'Våld av det slaget mot ett litet, skyddslöst barn är grov misshandel.'],
+ [rmh,'Upprepat våld mot ett litet barn är aldrig ringa.']],s:'RH 2014:63'},
+{t:'typ',k:'e',n:1,q:'En man slår en annan i huvudet med ett järnrör. Den slagne får skallfraktur och en livshotande hjärnblödning men överlever. Det är utrett att mannen ville skada honom, inte döda honom. Vilket brott är utgångspunkten?',a:[
+ [gmh,'Gärningen var livsfarlig och orsakade en svår kroppsskada. Det är de omständigheter som särskilt ska beaktas för grov misshandel.'],
+ [mh,'Livsfara och svår kroppsskada gör misshandeln grov.'],
+ ['Försök till dråp','Enligt frågan omfattade uppsåtet inte döden.'],
+ [gvk,'Slaget var uppsåtligt.']],s:'BrB 3:6 första stycket'},
+{t:'ovrigt',n:1,q:'Vilka omständigheter ska särskilt beaktas vid bedömningen av om en misshandel är grov?',a:[
+ ['Om gärningen var livsfarlig, om den orsakade svår kroppsskada eller allvarlig sjukdom, eller om gärningspersonen annars visade särskild hänsynslöshet eller råhet','Det är uppräkningen i 3 kap. 6 § första stycket.'],
+ ['Om kroppsskadan är bestående eller gärningen orsakat synnerligt lidande','Det är omständigheterna för synnerligen grov misshandel.'],
+ ['Om gärningspersonen var berusad','Det nämns inte i paragrafen.'],
+ ['Om brottet begicks på allmän plats','Det nämns inte i paragrafen.']],s:'BrB 3:6 första stycket'},
+{t:'ovrigt',n:3,q:'Vad krävs enligt HD för att ”särskild hänsynslöshet eller råhet” ska göra en misshandel grov?',a:[
+ ['Att hänsynslösheten eller råheten går klart utöver vad som ligger i att tillfoga den aktuella skadan','Som exempel har HD nämnt våld i särskilt integritetskränkande former, gemensamt våld mot en ensam person och våld mot den som är skyddslös.'],
+ ['Att ett vapen har använts','Ett tillhygge är varken nödvändigt eller alltid tillräckligt.'],
+ ['Att skadan är bestående','Det hör till synnerligen grov misshandel.'],
+ ['Att gärningen var planerad','Planering är inget krav.']],s:'NJA 2023 s. 560 p. 14–15; NJA 2018 s. 574 p. 22'},
+{t:'stadie',n:2,q:'Vilket förstadium är straffbart vid grov misshandel men inte vid misshandel av normalgraden?',a:[
+ ['Stämpling','Stämpling och underlåtenhet att avslöja eller förhindra brottet gäller grov och synnerligen grov misshandel. Försök och förberedelse gäller också normalgraden.'],
+ ['Försök','Försök är straffbart också vid normalgraden.'],
+ ['Förberedelse','Förberedelse är straffbar också vid normalgraden.'],
+ ['Inget, förstadierna är desamma','Stämpling tillkommer vid grov misshandel.']],s:'BrB 3:11'}
+]);
+
+ny('synnerligen-grov-misshandel',[
+{t:'typ',k:'p',n:2,q:'En man går oprovocerat till angrepp mot en fysiskt mycket svagare kvinna i hennes hem. Under flera timmar tar han strypgrepp tills det svartnar för henne, slår henne med tillhyggen, häller kokhett vatten på hennes underliv och slår ett hyllplan mot henne när hon ligger försvarslös, så att benet bryts. Han frågar varför hon aldrig dör. Hur bedömde HD gärningen?',a:[
+ [sgm,'HD dömde för synnerligen grov misshandel. Gärningen orsakade synnerligt lidande, med mycket svåra smärtor och stark dödsångest under lång tid, och mannen visade synnerlig hänsynslöshet. Det krävdes inte att skadorna var bestående.'],
+ [gmh,'Så dömde tingsrätten och hovrätten, men HD ändrade.'],
+ ['Försök till mord','Uppsåt att döda var inte föremål för prövning i HD.'],
+ [mh,'Våldet var av allra allvarligaste slag.']],s:'NJA 2020 s. 564 (Den utdragna misshandeln)'},
+{t:'typ',k:'p',n:2,q:'En man vill bestraffa en person som inte längre vill vara med i hans mc-gruppering. I en källare skjuter han honom med pistol genom låret och underbenet, vilket ger omfattande medicinska komplikationer. Hur bedömde hovrätten gärningen?',a:[
+ [sgm,'Hovrätten dömde för synnerligen grov misshandel. Gärningen var en bestraffning, präglades av hänsynslöshet och utfördes så att skytten saknade kontroll över vilken skada den skulle ge.'],
+ [gmh,'Hovrätten fann omständigheterna så försvårande att misshandeln var synnerligen grov.'],
+ ['Försök till mord','Hovrätten dömde för synnerligen grov misshandel.'],
+ [gvk,'Skotten avlossades uppsåtligen.']],s:'RH 2012:24'},
+{t:'typ',k:'f',n:2,q:'En man kastar avsiktligt frätande syra i ansiktet på sin tidigare partner för att förstöra hennes syn. Hon blir blind för resten av livet. Vilket brott är utgångspunkten?',a:[
+ [sgm,'Att kroppsskadan är bestående ska särskilt beaktas. Förlust av synen är förarbetenas eget exempel på en bestående svår kroppsskada, och skadan täcks här av uppsåt.'],
+ [gmh,'En uppsåtligt tillfogad livsvarig svår skada för brottet till den synnerligen grova graden.'],
+ [mh,'Skadan är av allra allvarligaste slag.'],
+ [gvk,'Gärningen var uppsåtlig.']],s:'BrB 3:6 andra stycket; prop. 2009/10:147 s. 38'},
+{t:'typ',k:'f',n:3,q:'Tre personer håller en man fången i en lägenhet i ett dygn. För att få honom att berätta var pengar finns bränner de honom med cigaretter, slår honom med kablar och bryter hans fingrar ett i taget. Han har kraftiga smärtor hela tiden och tror att han ska dö. Vilket brott är utgångspunkten när det gäller våldet?',a:[
+ [sgm,'Gärningen har orsakat synnerligt lidande: kraftig och långvarig smärta vid tortyrliknande våld under ett utdraget förlopp, med stark dödsångest. Dessutom misshandlar flera personer en ensam.'],
+ [gmh,'Tortyrliknande våld under lång tid är det förarbetena pekar ut som synnerligen grovt.'],
+ [mh,'Våldet är av allra allvarligaste slag.'],
+ ['Försök till mord','Uppsåt att döda framgår inte.']],s:'BrB 3:6 andra stycket; prop. 2009/10:147 s. 38; jfr NJA 2020 s. 564'},
+{t:'typ',k:'f',n:3,q:'En man stampar upprepade gånger med full kraft på huvudet på en medvetslös man som ligger på marken. Han förstår att stampen kan ge skador för livet. Den liggande mannen får en bestående hjärnskada och behöver vård dygnet runt resten av livet. Vilket brott är utgångspunkten?',a:[
+ [sgm,'Kroppsskadan är bestående, och bestående hjärnskada är ett av förarbetenas exempel. Skadan täcks av uppsåt, och våldet riktades mot en person som inte kunde försvara sig.'],
+ [gmh,'En uppsåtligt tillfogad bestående hjärnskada hör till den synnerligen grova graden.'],
+ [gvk,'Våldet var uppsåtligt.'],
+ [mh,'Skadan är av allra allvarligaste slag.']],s:'BrB 3:6 andra stycket; prop. 2009/10:147 s. 38'},
+{t:'ovrigt',n:2,q:'Vilka omständigheter ska särskilt beaktas vid bedömningen av om en misshandel är synnerligen grov?',a:[
+ ['Om kroppsskadan är bestående, om gärningen har orsakat synnerligt lidande eller om gärningspersonen har visat synnerlig hänsynslöshet','Det är uppräkningen i 3 kap. 6 § andra stycket.'],
+ ['Om gärningen var livsfarlig','Det hör till grov misshandel.'],
+ ['Om brottet begicks av flera personer','Det kan tala för synnerlig hänsynslöshet men står inte i lagtexten.'],
+ ['Om vapen användes','Det nämns inte i paragrafen.']],s:'BrB 3:6 andra stycket'},
+{t:'ovrigt',n:3,q:'Vad menas med att kroppsskadan är ”bestående” i 3 kap. 6 § andra stycket?',a:[
+ ['Att skadan bedöms vara livsvarig, till exempel förlust av synen, kvarstående förlamning eller bestående hjärnskada','Omständigheten ska dessutom täckas av gärningspersonens uppsåt.'],
+ ['Att skadan kräver sjukhusvård','Det räcker inte.'],
+ ['Att skadan syns i mer än en månad','Det krävs att skadan bedöms vara livsvarig.'],
+ ['Att skadan lämnar ärr','Ett ärr är inte i sig en bestående svår kroppsskada.']],s:'Prop. 2009/10:147 s. 38'},
+{t:'grans',n:3,q:'En man ger en kvinna slag mot öronen, sparkar och stampar på henne, slår henne med ett bälte och ger henne kort därefter ett knivhugg. Hennes son är alldeles intill henne, vilket gör det svårt för henne att värja sig. Hur bedömde hovrätten gärningen?',a:[
+ ['Grov misshandel, inte synnerligen grov','Mannen visade hänsynslöshet och råhet utöver vad som ligger i skadorna, men den var inte så kvalificerad att misshandeln var synnerligen grov.'],
+ ['Synnerligen grov misshandel','Hovrätten stannade vid grov misshandel.'],
+ ['Misshandel av normalgraden','Skadorna och hänsynslösheten gjorde brottet grovt.'],
+ ['Försök till dråp','Hovrätten dömde för grov misshandel.']],s:'RH 2014:66'}
+]);
+
+ny('v03-vallande-till-annans-dod',[
+{t:'typ',k:'p',n:2,q:'En man säljer via en webbplats särskilt farliga och svårdoserade preparat som är avsedda för missbruk. Flera köpare tar frivilligt preparaten och dör. Mannen har inte velat att någon ska dö. Hur bedömde HD hans ansvar för dödsfallen?',a:[
+ [vd,'HD dömde för vållande till annans död. Försäljningen var ett otillåtet risktagande, och att köparna själva tog preparaten fritog inte säljaren från ansvar.'],
+ ['Inget brott, köparna tog preparaten frivilligt','Köparnas eget handlande bröt inte säljarens ansvar när preparaten var särskilt farliga och svårdoserade.'],
+ [drap,'Dråp kräver uppsåt till döden.'],
+ [ffa,'Här inträffade dödsfall. Då gäller 3 kap. 7 §.']],s:'NJA 2020 s. 397'},
+{t:'typ',k:'p',n:2,q:'En sjuksköterska ska bereda ett dropp till ett tre månader gammalt barn. Av misstag blandar hon lösningen tio gånger starkare än ordinerat, och barnet dör av förgiftning. Arbetssituationen är inte pressad, och hon har möjlighet att kontrollera beräkningen. Sjukhusets rutiner har allvarliga brister. Hur bedömde HD gärningen?',a:[
+ [vd,'HD dömde för vållande till annans död. Att droppet skulle ges till ett spädbarn krävde särskild noggrannhet, och bristerna i sjukhusets rutiner begränsade inte hennes eget ansvar att kontrollera beredningen.'],
+ ['Inget brott, felet låg i sjukhusets rutiner','Rutinbristerna tog inte bort hennes eget ansvar.'],
+ [gvd,'Åtalet och domen gällde brott av normalgraden.'],
+ [amb,'Arbetsmiljöbrott gäller den som åsidosätter skyldigheter enligt arbetsmiljölagen till skydd för arbetstagare.']],s:'NJA 2006 s. 228'},
+{t:'typ',k:'p',n:2,q:'En man har åtagit sig att sköta snöskottningen på taken till fastigheter vid ett av stadens mest trafikerade gångstråk. Han vet att snö och is kan samlas på ett visst ställe på taket men tar inte bort den och spärrar inte av gångbanan. Ett isblock faller ner och dödar en gångtrafikant. Hur bedömde HD gärningen?',a:[
+ [vd,'HD dömde för vållande till annans död. Den som har tagit på sig ansvaret måste röja taket eller åtminstone spärra av gångbanan. Underlåtenheten var straffbar oaktsamhet, och brottet var inte ringa.'],
+ ['Inget brott, det var en olyckshändelse','Han hade åtagit sig ansvaret och kände till risken.'],
+ [ffa,'En människa dog. Då gäller 3 kap. 7 §.'],
+ [gvd,'HD dömde för brott av normalgraden.']],s:'NJA 2005 s. 372'},
+{t:'typ',k:'p',n:3,q:'En bilförare är mycket trött men fortsätter köra. Han somnar vid ratten och kör på två personer. Den ena dör och den andra skadas mycket allvarligt. Han är nykter och har inte kört fortare än tillåtet. Hur bedömde hovrätten ansvaret för dödsfallet?',a:[
+ [vd,'Hovrätten dömde för vållande till annans död av normalgraden. Oaktsamheten var allvarlig, men den innefattade inte ett medvetet risktagande av allvarligt slag, så brottet var inte grovt.'],
+ [gvd,'Tingsrätten dömde för grovt brott, men hovrätten ändrade.'],
+ ['Inget brott, han somnade','Han borde inte ha fortsatt köra när han var så trött.'],
+ [drap,'Det fanns inget uppsåt.']],s:'RH 2002:13'},
+{t:'typ',k:'e',n:1,q:'En förälder badar sin ettåring i badkaret. Föräldern lämnar barnet ensamt i vattnet i en kvart för att prata i telefon i ett annat rum. Barnet drunknar. Vilket brott?',a:[
+ [vd,'Föräldern orsakar barnets död av oaktsamhet. Att lämna en ettåring ensam i ett badkar är ett tydligt avsteg från den aktsamhet som krävs av den som ansvarar för barnet.'],
+ ['Inget brott, det var en olycka','Den som har ansvaret för ett litet barn får inte lämna det ensamt i vatten.'],
+ [drap,'Det fanns inget uppsåt.'],
+ [ffa,'Barnet dog. Då gäller 3 kap. 7 §.']],s:'BrB 3:7'},
+{t:'grans',n:2,q:'Vad skiljer vållande till annans död från dråp?',a:[
+ ['Vållande begås av oaktsamhet, dråp kräver uppsåt till att någon dör','Uppsåt kan vara avsikt, insikt eller likgiltighet inför att döden inträffar.'],
+ ['Vållande gäller bara trafikolyckor','Bestämmelsen gäller alla oaktsamma dödsfall.'],
+ ['Vållande gäller när offret har medverkat','Det avgör inte gränsen.'],
+ ['Dråp kräver vapen','Tillvägagångssättet avgör inte saken.']],s:'BrB 3:2 och 3:7'},
+{t:'ovrigt',n:3,q:'Flera orsaker har samverkat till ett dödsfall. Vad krävs enligt HD för att den tilltalades handlande ska anses ha orsakat döden?',a:[
+ ['Att handlandet har varit en bidragande orsak','Det krävs inte att handlandet var den enda orsaken eller huvudorsaken.'],
+ ['Att handlandet var den enda orsaken','Det krävs inte.'],
+ ['Att handlandet var huvudorsaken','Det krävs inte.'],
+ ['Att döden inträffade omedelbart','Tidsförloppet avgör inte orsakssambandet.']],s:'NJA 2024 s. 36'},
+{t:'stadie',n:1,q:'Är försök till vållande till annans död straffbart?',a:[
+ ['Nej','3 kap. 11 § nämner inte brottet, och ett oaktsamhetsbrott kan inte försökas.'],
+ ['Ja','Brottet finns inte med i 3 kap. 11 §.'],
+ ['Ja, om brottet hade varit grovt','Inte heller då.'],
+ ['Ja, i trafiken','Någon sådan regel finns inte.']],s:'BrB 3:11'}
+]);
+
+ny('v03-grovt-vallande-till-annans-dod',[
+{t:'typ',k:'p',n:2,q:'En man blir irriterad på ett nästan nyfött barn som inte vill äta och skakar henne kraftigt upp och ner utan att stödja hennes nacke. Barnet dör av hjärnskadorna. Han har inte velat döda henne. Hur bedömde HD ansvaret för dödsfallet?',a:[
+ [gvd,'HD dömde för vållande till annans död, grovt brott. Att behandla ett nästan nyfött barn så var så oförsvarligt att brottet var grovt.'],
+ [vd,'Våldet mot ett spädbarn var så oförsvarligt att brottet var grovt.'],
+ [mord,'Uppsåt att döda fanns inte.'],
+ [bdr,'Barnadråp gäller bara modern och förutsätter uppsåtligt dödande.']],s:'NJA 1992 s. 85'},
+{t:'typ',k:'e',n:1,q:'En kraftigt berusad man kör bil genom ett bostadsområde, tappar kontrollen och kör ihjäl en fotgängare på trottoaren. Vilket brott är utgångspunkten för dödsfallet?',a:[
+ [gvd,'Att gärningspersonen var påverkad av alkohol när det krävdes särskild uppmärksamhet eller skicklighet ska särskilt beaktas för grovt brott.'],
+ [vd,'Alkoholpåverkan vid bilkörning är just en av de omständigheter som talar för grovt brott.'],
+ [drap,'Uppsåt att döda framgår inte.'],
+ [ffa,'En människa dog.']],s:'BrB 3:7 andra stycket 2'},
+{t:'typ',k:'e',n:2,q:'En man kör i 140 km/h på en gata i tätort med 40 km/h, förbi en skola när barnen slutar för dagen, och fortsätter mot rött ljus. Han kör på ett barn på övergångsstället. Barnet dör. Vilket brott är utgångspunkten för dödsfallet?',a:[
+ [gvd,'Körningen innefattade ett medvetet risktagande av allvarligt slag, vilket särskilt ska beaktas för grovt brott.'],
+ [vd,'Ett så medvetet och allvarligt risktagande gör brottet grovt.'],
+ [mord,'Uppsåt att döda framgår inte.'],
+ [ffa,'Ett barn dog. Då gäller 3 kap. 7 §.']],s:'BrB 3:7 andra stycket 1'},
+{t:'ovrigt',n:2,q:'Vilka omständigheter ska särskilt beaktas vid bedömningen av om ett vållande till annans död är grovt?',a:[
+ ['Ett medvetet risktagande av allvarligt slag, eller att gärningspersonen var påverkad av alkohol eller annat medel när särskild uppmärksamhet eller skicklighet krävdes eller annars gjorde sig skyldig till en försummelse av allvarligt slag','Det är uppräkningen i 3 kap. 7 § andra stycket.'],
+ ['Att fler än en person dog','Det nämns inte i paragrafen.'],
+ ['Att offret var ett barn','Det nämns inte i paragrafen.'],
+ ['Att gärningen begicks i trafiken','Det nämns inte i paragrafen.']],s:'BrB 3:7 andra stycket'},
+{t:'ovrigt',n:3,q:'År 2026 höjdes minimistraffet för grovt vållande till annans död från ett till två års fängelse. Var höjningen avsedd att flytta gränsen mellan brott av normalgraden och grovt brott?',a:[
+ ['Nej, den skulle höja straffnivån för de gärningar som redan bedöms som grova','Det sägs uttryckligen i förarbetena.'],
+ ['Ja, färre gärningar ska nu bedömas som grova','Gränsen var inte avsedd att påverkas.'],
+ ['Ja, fler gärningar ska nu bedömas som grova','Gränsen var inte avsedd att påverkas.'],
+ ['Förarbetena säger inget om det','Frågan besvaras i författningskommentaren.']],s:'Prop. 2025/26:218 s. 187'}
+]);
+
+ny('v03-vallande-till-kroppsskada-eller-sjukdom',[
+{t:'typ',k:'p',n:2,q:'En kvinna har tillsyn över två stora hundar, varav den ena är en tung och kraftfull amerikansk bulldogg som är ”valpig och hoppig”. Hon går till tvättstugan utan att låsa ytterdörren. Hundarna får upp dörren, och bulldoggen går till angrepp mot en granne i trapphuset, som får en fraktur i handen och rivskador på armen. Hur bedömde HD gärningen?',a:[
+ [vk,'HD dömde för vållande till kroppsskada. Den som har tillsyn över en hund har garantställning och ett högt aktsamhetskrav, och risken för att hundarna skulle ta sig ut var överhängande.'],
+ ['Inget brott, hunden agerade på egen hand','Den som har tillsynen svarar för oaktsam underlåtenhet.'],
+ [mh,'Hon hade inte uppsåt att skada någon.'],
+ [ffa,'En skada inträffade. Då gäller 3 kap. 8 §.']],s:'NJA 2021 s. 1197'},
+{t:'typ',k:'p',n:2,q:'En man ger en annan en kraftig knuff med båda händerna. Den knuffade faller och bryter underarmen. Mannen tänkte inte på att knuffen kunde ge en sådan skada. Hur bedömde HD ansvaret för armbrottet?',a:[
+ [vk,'HD dömde för vållande till kroppsskada, och för ofredande genom själva knuffen. Skadan täcktes inte av uppsåt men orsakades av oaktsamhet.'],
+ [mh,'För misshandel krävs att uppsåtet omfattar skadan eller smärtan.'],
+ [gmh,'Skadan täcktes inte av uppsåt.'],
+ ['Inget ansvar för skadan','Skadan vållades av oaktsamhet.']],s:'NJA 2005 s. 732'},
+{t:'typ',k:'e',n:1,q:'En cyklist kör i hög fart mot rött ljus över ett övergångsställe medan han tittar i sin telefon. Han kör på en fotgängare, som bryter lårbenet. Vilket brott?',a:[
+ [vk,'Han orsakar av oaktsamhet en kroppsskada som inte är ringa.'],
+ [mh,'Han hade inte uppsåt att skada.'],
+ ['Inget brott, det var en olycka','Att köra mot rött utan uppsikt är oaktsamt.'],
+ [ffa,'En skada inträffade. Då gäller 3 kap. 8 §.']],s:'BrB 3:8'},
+{t:'typ',k:'e',n:1,q:'En man fäller ett stort träd på sin tomt intill en gångväg utan att spärra av eller se sig för. Trädet faller över gångvägen och träffar en joggare, som bryter nyckelbenet. Vilket brott?',a:[
+ [vk,'Han orsakar av oaktsamhet en kroppsskada som inte är ringa.'],
+ ['Inget brott, det skedde på hans egen tomt','Var han stod saknar betydelse. Han orsakade skadan genom oaktsamhet.'],
+ [mh,'Han hade inte uppsåt att skada.'],
+ [ffa,'En skada inträffade.']],s:'BrB 3:8'},
+{t:'typ',k:'e',n:2,q:'En kvinna ställer en tung blomlåda löst på balkongräcket på fjärde våningen, trots att en granne har varnat henne för att den kan blåsa ner. Vid nästa blåst faller lådan och träffar en person på gården, som får hjärnskakning och ett sår som måste sys. Vilket brott?',a:[
+ [vk,'Hon orsakar av oaktsamhet en kroppsskada som inte är ringa. Hon var dessutom varnad.'],
+ ['Inget brott, det var vinden','Hon hade ställt lådan löst trots varningen.'],
+ [mh,'Hon hade inte uppsåt att skada.'],
+ [ffa,'En skada inträffade.']],s:'BrB 3:8'},
+{t:'grans',n:2,q:'En bilist kör oaktsamt omkull en cyklist. Cyklisten får ett svullet knä, skrubbsår och några blåmärken, och behöver ingen vård. Hur bedömde HD åtalet för vållande till kroppsskada?',a:[
+ ['Bilisten frikändes, eftersom kroppsskadan var ringa','Brottet förutsätter en kroppsskada eller sjukdom som inte är ringa. Flera småskador var inte heller sammantagna mer än ringa.'],
+ ['Bilisten dömdes för vållande till kroppsskada','Skadan var ringa, och då är gärningen inte brottslig enligt 3 kap. 8 §.'],
+ ['Bilisten dömdes för ringa misshandel','Det fanns inget uppsåt.'],
+ ['Bilisten dömdes för framkallande av fara för annan','Åtalet gällde vållande till kroppsskada och ogillades.']],s:'NJA 2020 s. 540'},
+{t:'atal',n:2,q:'En vuxen person skadas genom någon annans oaktsamhet. Brottet är vållande till kroppsskada av normalgraden. Vad krävs för att åklagaren ska få väcka åtal?',a:[
+ ['Att målsäganden anger brottet till åtal och att åtal är påkallat ur allmän synpunkt','Båda villkoren gäller när brottet inte är grovt. Angivelse krävs inte om brottet riktar sig mot någon under arton år.'],
+ ['Inget särskilt, brottet hör under allmänt åtal utan inskränkning','För brott som inte är grovt gäller en särskild åtalsregel.'],
+ ['Bara att målsäganden anger brottet','Åtal ska dessutom vara påkallat ur allmän synpunkt.'],
+ ['Målsäganden måste själv väcka åtal','Åklagaren väcker åtal när villkoren är uppfyllda.']],s:'BrB 3:12'},
+{t:'atal',n:3,q:'Ett tolvårigt barn skadas genom en vuxens oaktsamhet. Brottet är vållande till kroppsskada av normalgraden. Krävs angivelse från målsäganden för åtal?',a:[
+ ['Nej, men åtal ska vara påkallat ur allmän synpunkt','Kravet på angivelse gäller inte när brottet riktar sig mot någon som inte har fyllt arton år.'],
+ ['Ja, av vårdnadshavaren','Angivelse krävs inte när målsäganden är under arton år.'],
+ ['Ja, av barnet självt','Angivelse krävs inte när målsäganden är under arton år.'],
+ ['Nej, och åklagaren ska alltid väcka åtal','Åtal ska fortfarande vara påkallat ur allmän synpunkt.']],s:'BrB 3:12'}
+]);
+
+ny('v03-grovt-vallande-till-kroppsskada-eller-sjukdom',[
+{t:'typ',k:'p',n:2,q:'En man tar med sig en laddad pistol till en välbesökt restaurang och riktar den mot två bröder. Sedan går ett skott av genom hans oaktsamhet och träffar den ene i handen. Skadan är ganska lindrig. Hur bedömde HD ansvaret för skottskadan?',a:[
+ [gvk,'HD dömde för vållande till kroppsskada, grovt brott. Skadan orsakades av ett livsfarligt vapen som han tagit med till en plats med många människor och först riktat mot bröderna.'],
+ [vk,'Trots den lindriga skadan gjorde omständigheterna brottet grovt.'],
+ [gmh,'Skottet avlossades av oaktsamhet.'],
+ [ffa,'En skada inträffade.']],s:'NJA 1994 s. 500'},
+{t:'typ',k:'e',n:1,q:'En kraftigt berusad man kör bil, missar en kurva och kör på en cyklist, som får flera frakturer och ligger på sjukhus i veckor. Vilket brott är utgångspunkten för skadorna?',a:[
+ [gvk,'Att gärningspersonen var påverkad av alkohol när det krävdes särskild uppmärksamhet eller skicklighet ska särskilt beaktas för grovt brott.'],
+ [vk,'Alkoholpåverkan vid bilkörning talar för grovt brott.'],
+ [gmh,'Uppsåt att skada framgår inte.'],
+ [ffa,'En skada inträffade.']],s:'BrB 3:8 andra stycket 2'},
+{t:'typ',k:'e',n:2,q:'En man kör i 130 km/h på en gata med 30 km/h utanför en förskola vid hämtningstid och kör på en förälder, som får svåra benskador. Vilket brott är utgångspunkten för skadorna?',a:[
+ [gvk,'Körningen innefattade ett medvetet risktagande av allvarligt slag.'],
+ [vk,'Ett så medvetet och allvarligt risktagande gör brottet grovt.'],
+ [gmh,'Uppsåt att skada framgår inte.'],
+ [ffa,'En skada inträffade.']],s:'BrB 3:8 andra stycket 1'},
+{t:'atal',n:2,q:'Gäller kravet på angivelse från målsäganden när vållande till kroppsskada är grovt?',a:[
+ ['Nej, åtalsregeln i 3 kap. 12 § gäller bara när brottet inte är grovt','Grovt brott hör under allmänt åtal utan inskränkning.'],
+ ['Ja, alltid','Regeln gäller bara brott som inte är grovt.'],
+ ['Ja, om målsäganden är vuxen','Regeln gäller inte grovt brott.'],
+ ['Bara om skadan var lindrig','Skadans svårhet avgör inte åtalsregeln.']],s:'BrB 3:12'}
+]);
+
+ny('v03-framkallande-av-fara-for-annan',[
+{t:'typ',k:'p',n:2,q:'En man som vet att han bär på hiv har under flera år oskyddade samlag med ett stort antal personer utan att berätta om smittan. Ingen smittas. Uppsåt att smitta kan inte styrkas. Vilket brott dömde HD för?',a:[
+ [ffa,'HD dömde för framkallande av fara för annan. Han utsatte av grov oaktsamhet sina partner för fara för allvarlig sjukdom. För försök till grov misshandel hade krävts uppsåt, minst likgiltighet inför att smittan överfördes.'],
+ ['Försök till grov misshandel','Uppsåt till smittoöverföring kunde inte styrkas.'],
+ [vk,'Ingen smittades.'],
+ ['Inget brott, ingen smittades','Brottet kräver bara fara, inte skada.']],s:'NJA 2004 s. 176'},
+{t:'typ',k:'e',n:1,q:'En byggnadsarbetare kastar en tegelsten från en byggnadsställning på femte våningen ner mot en trottoar där människor går, utan att titta efter. Stenen slår ner en halv meter från en fotgängare. Ingen skadas. Vilket brott?',a:[
+ [ffa,'Han utsätter av grov oaktsamhet en annan människa för livsfara. Brottet kräver inte att någon skadas.'],
+ ['Inget brott, ingen skadades','Brottet kräver fara, inte skada.'],
+ [vk,'Ingen skadades. Vållande till kroppsskada kräver en skada.'],
+ ['Försök till misshandel','Uppsåt att träffa någon framgår inte.']],s:'BrB 3:9'},
+{t:'grans',n:2,q:'En man med hiv har oskyddade samlag utan att berätta om smittan. Han har en välinställd behandling, och virusnivåerna i blodet ligger under det mätbara. Hur bedömde HD åtalet för framkallande av fara för annan?',a:[
+ ['Åtalet ogillades, eftersom det inte fanns någon konkret fara för smitta','Med en välinställd behandling var de objektiva förutsättningarna för brottet inte uppfyllda.'],
+ ['Han dömdes, eftersom han inte berättade om smittan','Utan konkret fara är brottet inte begånget.'],
+ ['Han dömdes för försök till grov misshandel','Åtalet ogillades.'],
+ ['Han dömdes för vållande till sjukdom','Ingen smittades, och åtalet ogillades.']],s:'NJA 2018 s. 369'},
+{t:'grans',n:3,q:'En man lägger ut brädor med uppstickande spikar på sin tomt för att försvåra för polisen, och sätter upp en varningsskylt. Polisen kommer i dagsljus och ingen trampar på spikarna. Hur bedömde HD åtalet för framkallande av fara för annan?',a:[
+ ['Åtalet ogillades: faran var konkret, men sannolikheten för svår kroppsskada var så låg att risken inte var beaktansvärd','Brottet kräver livsfara eller fara för svår kroppsskada eller allvarlig sjukdom.'],
+ ['Han dömdes, eftersom någon kunde ha trampat på en spik','Risken för just svår kroppsskada var för låg.'],
+ ['Åtalet ogillades, eftersom ingen skadades','Skada krävs inte. Det avgörande var hur låg risken för svår skada var.'],
+ ['Han dömdes för försök till misshandel','Åtalet gällde framkallande av fara och ogillades.']],s:'NJA 2008 s. 1060'},
+{t:'ovrigt',n:1,q:'Vilken grad av oaktsamhet krävs för framkallande av fara för annan?',a:[
+ ['Grov oaktsamhet','Vanlig oaktsamhet räcker inte för det här brottet, till skillnad från vållande till annans död och vållande till kroppsskada.'],
+ ['Vanlig oaktsamhet','Paragrafen kräver grov oaktsamhet.'],
+ ['Avsikt','Brottet är ett oaktsamhetsbrott.'],
+ ['Ingen, brottet är strikt','Grov oaktsamhet krävs.']],s:'BrB 3:9'},
+{t:'ovrigt',n:2,q:'Vilken fara ska någon ha utsatts för vid framkallande av fara för annan?',a:[
+ ['Livsfara eller fara för svår kroppsskada eller allvarlig sjukdom','Fara för lindrigare skador räcker inte.'],
+ ['Fara för vilken kroppsskada som helst','Faran ska gälla liv, svår kroppsskada eller allvarlig sjukdom.'],
+ ['Fara för egendomsskada','Bestämmelsen skyddar liv och hälsa.'],
+ ['Fara för obehag','Det räcker inte.']],s:'BrB 3:9'}
+]);
+
+ny('v04-arbetsmiljobrott',[
+{t:'typ',k:'p',n:2,q:'Vid lossning av last från ett fartyg dör en stuveriarbetare i en olycka. Bolagets verkställande direktör, som ansvarar för arbetsmiljön, har låtit bli att vidta de åtgärder som behövdes för att förebygga olycksfall. Hur bedömde HD hans ansvar?',a:[
+ [amb,'HD dömde för arbetsmiljöbrott. Han hade av oaktsamhet åsidosatt det som ålåg honom enligt arbetsmiljölagen och därigenom vållat arbetarens död. Brottet var inte ringa.'],
+ [vd,'När dödsfallet orsakas genom att någon åsidosätter sina skyldigheter enligt arbetsmiljölagen heter brottet arbetsmiljöbrott.'],
+ ['Inget brott, bara bolaget kan ansvara','Den som har arbetsmiljöansvaret kan dömas personligen. Bolaget kan därutöver åläggas företagsbot.'],
+ [ffa,'En människa dog.']],s:'NJA 2007 s. 369'},
+{t:'typ',k:'e',n:1,q:'En byggföretagare låter en anställd lägga tak på åtta meters höjd utan fallskydd, trots att föreskrifterna kräver det och den anställde har bett om det. Den anställde faller och dör. Vilket brott?',a:[
+ [amb,'Han har åsidosatt det som ålåg honom enligt arbetsmiljölagen till förebyggande av olycksfall och därigenom av oaktsamhet orsakat den anställdes död.'],
+ [vd,'När gärningen består i att arbetsmiljölagens skyldigheter åsidosätts döms för arbetsmiljöbrott.'],
+ [drap,'Uppsåt att döda framgår inte.'],
+ ['Inget brott, den anställde tog själv risken','Arbetsgivaren ansvarar för att skyddsåtgärderna finns.']],s:'BrB 3:10 och 3:7'},
+{t:'typ',k:'e',n:2,q:'En verkstadsägare kopplar bort skyddsanordningen på en press för att arbetet ska gå fortare och låter en anställd köra maskinen så. Den anställde får handen i pressen och förlorar tre fingrar. Vilket brott?',a:[
+ [amb,'Han har åsidosatt sina skyldigheter enligt arbetsmiljölagen och därigenom orsakat den anställde en kroppsskada som inte är ringa.'],
+ [vk,'När skadan orsakas genom att arbetsmiljölagens skyldigheter åsidosätts döms för arbetsmiljöbrott.'],
+ [mh,'Uppsåt att skada framgår inte.'],
+ ['Inget brott','Arbetsgivaren ansvarar för att skyddsanordningarna används.']],s:'BrB 3:10 och 3:8'},
+{t:'grans',n:3,q:'En värnpliktig drunknar i ett vattenhinder under en militär övning. Övningsledaren har gjort en felbedömning och inte vidtagit tillräckliga säkerhetsåtgärder. Säkerhetsbestämmelserna var svårtolkade. Hur bedömde HD åtalet för arbetsmiljöbrott?',a:[
+ ['Åtalet ogillades, eftersom oaktsamheten inte var av det klandervärda slag som krävs','Inte varje felbedömning är straffbar oaktsamhet. Utan ett brott enligt 3 kap. 7–9 §§ finns inget arbetsmiljöbrott.'],
+ ['Han dömdes för arbetsmiljöbrott','HD ogillade åtalet.'],
+ ['Han dömdes för vållande till annans död','HD fann inte straffbar oaktsamhet.'],
+ ['Åtalet ogillades, eftersom arbetsmiljölagen inte gäller värnpliktiga','Det var inte skälet. Oaktsamheten var inte tillräckligt klandervärd.']],s:'NJA 2004 s. 34'},
+{t:'ovrigt',n:1,q:'Vilka brott kan vara arbetsmiljöbrott när de begås genom att någon åsidosätter sina skyldigheter enligt arbetsmiljölagen?',a:[
+ ['Vållande till annans död, vållande till kroppsskada eller sjukdom och framkallande av fara för annan','3 kap. 10 § hänvisar till 7–9 §§, och straffet bestäms enligt de paragraferna.'],
+ ['Bara vållande till annans död','Också 8 och 9 §§ omfattas.'],
+ ['Misshandel och grov misshandel','Bestämmelsen hänvisar till oaktsamhetsbrotten i 7–9 §§.'],
+ ['Alla brott i 3 kap.','Bestämmelsen hänvisar bara till 7–9 §§.']],s:'BrB 3:10'},
+{t:'ovrigt',n:2,q:'Måste någon ha skadats för att det ska kunna vara arbetsmiljöbrott?',a:[
+ ['Nej, det räcker att någon av grov oaktsamhet har utsatts för livsfara eller fara för svår kroppsskada eller allvarlig sjukdom','3 kap. 10 § omfattar också framkallande av fara för annan enligt 9 §.'],
+ ['Ja, någon måste ha dött','Också kroppsskada och fara omfattas.'],
+ ['Ja, någon måste ha fått en kroppsskada','Också framkallande av fara omfattas.'],
+ ['Nej, varje brist i arbetsmiljön är arbetsmiljöbrott','Det krävs ett brott enligt 7–9 §§.']],s:'BrB 3:10 och 3:9'}
+]);
+
+farre['v03-drap']='Dråp förutsätter en samlad bedömning av om dödandet är mindre grovt. Bara de avgöranden där HD har gjort den bedömningen används som typexempel, egna exempel skulle bli gissningar.';
+farre['v03-barnadrap']='Brottet är mycket ovanligt och det finns ett läst avgörande (RH 2004:63). Fler exempel skulle bara upprepa samma situation.';
+farre['ringa-misshandel']='Gränsen mot misshandel av normalgraden avgörs av en samlad bedömning. Bara två avgöranden och ett eget exempel visar gränsen säkert.';
+farre['synnerligen-grov-misshandel']='Bara två lästa avgöranden och förarbetenas tre exempel visar säkert var gränsen mot grov misshandel går.';
+farre['v03-vallande-till-annans-dod']='Fyra lästa avgöranden och ett eget exempel. Fler egna exempel riskerar att hamna i gränslandet mot grovt brott eller mot ingen straffbar oaktsamhet.';
+farre['v03-grovt-vallande-till-annans-dod']='Ett läst avgörande och två exempel som följer direkt av lagtextens uppräkning.';
+farre['v03-vallande-till-kroppsskada-eller-sjukdom']='Två lästa avgöranden och tre egna exempel med tydlig oaktsamhet och en skada som klart inte är ringa.';
+farre['v03-grovt-vallande-till-kroppsskada-eller-sjukdom']='Ett läst avgörande och två exempel som följer direkt av lagtextens uppräkning.';
+farre['v03-framkallande-av-fara-for-annan']='Kravet på grov oaktsamhet och konkret fara gör egna exempel osäkra. Ett avgörande och ett tydligt eget exempel används.';
+farre['v04-arbetsmiljobrott']='Ett läst avgörande och två egna exempel där skyldigheten enligt arbetsmiljölagen och orsakssambandet är uttryckliga.';
+
+window.BK_OVNING_DATA26={checked:'2026-12-30',skipAuto:['knivbrott','grovt-knivbrott','v04-arbetsmiljobrott'],sets,farre,lawHash:{"stold":"12re47o","ringa-stold":"ezxvqs","grov-stold":"1o4zpwa","inbrottsstold":"1lslh8a","ran":"gkb4qv","grovt-ran":"ie2h2q","v03-tillgrepp-av-fortskaffningsmedel":"ki26pu","v04-ringa-tillgrepp-av-fortskaffningsmedel":"18xnk76","v03-grovt-tillgrepp-av-fortskaffningsmedel":"1wsiglq","v03-egenmaktigt-forfarande":"aewgz0","v03-grovt-egenmaktigt-forfarande":"1kdyb8i","v03-sjalvtakt":"znn1wy","v03-olovlig-energiavledning":"3uerkq","v03-grov-olovlig-energiavledning":"1pjowi8","knivbrott":"eztiga","grovt-knivbrott":"1o4fe5a","v03-mord":"12xkom","v03-drap":"103qnjx","v03-barnadrap":"p31vty","misshandel":"4jx6cq","ringa-misshandel":"nvuoyy","grov-misshandel":"doituk","synnerligen-grov-misshandel":"1tvagkh","v03-vallande-till-annans-dod":"rl7qpf","v03-grovt-vallande-till-annans-dod":"1forh93","v03-vallande-till-kroppsskada-eller-sjukdom":"1x5cm81","v03-grovt-vallande-till-kroppsskada-eller-sjukdom":"1ao36qr","v03-framkallande-av-fara-for-annan":"lzsjb3","v04-arbetsmiljobrott":"9jbmjt"}};
 })();

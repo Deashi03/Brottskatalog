@@ -9,7 +9,7 @@ const last=new Set(),known=new Set();
 const key=s=>s.replace(/\s+/g,' ').replace(/^NJA (\d{4}) s\. (\d+)$/,'nja/$1s$2').replace(/^RH (\d{4}):(\d+)$/,'rh/$1:$2');
 for(const b of blad)for(const[k,v]of Object.entries(b.fall)){known.add(k);if(v.status==='last')last.add(k);}
 // Brottsnamn och deras verbformer får inte stå i ett typexempels frågetext.
-const NAMN=/(?<![a-zåäö])(stöld\w*|stjäl\w*|stal|stulit|stulen|stulna|snatt\w*|rån|rånet|råna\w*|rånar\w*|bankrån\w*|gaturån\w*|inbrott\w*|tillgrep\w*|tillgrip\w*|tillgrepp\w*|egenmäkt\w*|självtäkt\w*|energiavled\w*|misshand\w*|hot|hotet|hota\w*|utpress\w*|bedrägeri\w*|bedra\w*|häleri\w*|olaga|intrång\w*|skadegör\w*|knivbrott\w*|förskingr\w*)(?![a-zåäö])/i;
+const NAMN=/(?<![a-zåäö])(stöld\w*|stjäl\w*|stal|stulit|stulen|stulna|snatt\w*|rån|rånet|råna\w*|rånar\w*|bankrån\w*|gaturån\w*|inbrott\w*|tillgrep\w*|tillgrip\w*|tillgrepp\w*|egenmäkt\w*|självtäkt\w*|energiavled\w*|misshand\w*|hot|hotet|hota\w*|utpress\w*|bedrägeri\w*|bedra\w*|häleri\w*|olaga|intrång\w*|skadegör\w*|knivbrott\w*|förskingr\w*|mord\w*|mörda\w*|dråp\w*|barnadråp\w*|vålla\w*|arbetsmiljöbrott\w*|framkalla\w*)(?![a-zåäö])/i;
 const CASE=/(NJA \d{4} s\. \d+|RH \d{4}:\d+)/g;
 let typ=0,cited=new Set();
 for(const[id,qs]of Object.entries(D.sets)){
@@ -26,7 +26,8 @@ for(const[id,qs]of Object.entries(D.sets)){
   if(q.k==='p'&&!CASE.test(q.s))bad.push(where+': märkt praxis men källan anger inget avgörande');CASE.lastIndex=0;
   if(q.k==='f'&&!/prop\. \d{4}\/\d{2,4}:\d+/i.test(q.s))bad.push(where+': märkt förarbeten men källan anger ingen proposition');
   if(q.k==='e'&&!/BrB \d+:\d+|[Kk]nivlagen \d/.test(q.s))bad.push(where+': eget exempel ska ange lagrummet det följer av');
-  const m=q.q.match(NAMN);if(m)bad.push(where+': brottsnamn eller verbform i frågetexten: '+m[0]);
+  const m=q.q.replace(/”[^”]*”/g,'').match(NAMN);// citat ur målet (t.ex. ett sökord) räknas inte
+  if(m)bad.push(where+': brottsnamn eller verbform i frågetexten: '+m[0]);
  }
 }
 assert.deepEqual(bad,[],'\n'+bad.join('\n'));

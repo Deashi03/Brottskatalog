@@ -5,7 +5,7 @@ import {createRequire} from 'node:module';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const html=fs.readFileSync(path.join(root,'index.html'),'utf8'),sw=fs.readFileSync(path.join(root,'service-worker.js'),'utf8');
 for(const f of ['./ovning-data-26.js','./ovning-26.js'])assert.ok(html.includes('src="'+f+'"')&&sw.includes('"'+f+'"'),f+' laddas och finns offline');
-assert.ok(html.includes("window.BK_RELEASE = '2.8'"));
+assert.ok(html.includes("window.BK_RELEASE = '2.9'"));
 let chromium;try{({chromium}=await import('playwright'));}catch{({chromium}=createRequire('/')('playwright'));}
 const b=await chromium.launch({args:['--no-sandbox']}),p=await b.newPage(),errors=[];
 p.on('pageerror',e=>errors.push(e.message));
@@ -54,14 +54,14 @@ const r=await p.evaluate(()=>{
 });
 await b.close();
 assert.deepEqual(errors,[]);assert.deepEqual(r.bad,[],r.bad.join('\n'));
-assert.equal(r.sets,16);assert.ok(r.hand>=100,'minst 100 handskrivna frågor');assert.equal(r.auto,28);
-assert.ok(r.pass>80&&r.pass<=96);assert.equal(r.crimesInPass,16,'ett pass över allt tar frågor från alla brott');
+assert.equal(r.sets,29);assert.ok(r.hand>=100,'minst 100 handskrivna frågor');assert.equal(r.auto,52);
+assert.ok(r.pass>150&&r.pass<=174,'pass: '+r.pass);assert.equal(r.crimesInPass,29,'ett pass över allt tar frågor från alla brott');
 assert.deepEqual(r.wrongNormal,[],'två typexempel och sex frågor per brott');assert.deepEqual(r.wrongKort,[],'två typexempel och tre frågor per brott');
 assert.ok(r.rotates,'nästa pass tar typexempel som inte har setts');assert.ok(r.due,'en fråga som är dags att repetera kommer före de som nyss gick bra');
-assert.ok(r.tv>=28,'tvångsmedelsfrågor skapas ur korten: '+r.tv);
+assert.ok(r.tv>=45,'tvångsmedelsfrågor skapas ur korten: '+r.tv);
 assert.deepEqual(r.levels,[...r.levels].sort(),'lättast först');
 assert.equal(r.all,r.hand+r.auto+r.tv);assert.equal(r.uniq,r.all);assert.ok(r.one);assert.ok(r.again,'missad fråga kommer tillbaka');
-assert.deepEqual(r.tree,[['BrB',14,'8:14'],['KnivL',2,'']]);
+assert.deepEqual(r.tree,[['BrB',27,'3:13,8:14'],['KnivL',2,'']]);
 assert.ok(r.button.includes('Lär dig brotten'));
 if(r.few.length)console.log('Obs: '+r.few.length+' brott har färre än sex typexempel: '+r.few.join(', '));
 console.log('PASS v26: '+r.hand+' handskrivna, '+r.auto+' skapade om straffskalan och '+r.tv+' om tvångsmedel för '+r.sets+' brott');
