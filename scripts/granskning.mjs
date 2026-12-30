@@ -1,0 +1,36 @@
+// Blind granskning av frågorna i Lär dig brotten med en oberoende granskare (en annan AI-modell).
+//   node scripts/granskning.mjs --skapa <namn> <utmapp>   skriver <namn>-fragor.md (till granskaren) och <namn>-facit.json (stannar här)
+//   node scripts/granskning.mjs --ratta <svar.json> <facit.json>   jämför granskarens svarsfil med facit
+// Granskaren får frågorna utan facit, förklaringar och källor, i blandad ordning och med blandade alternativ.
+import fs from 'node:fs';import path from 'node:path';import {fileURLToPath,pathToFileURL} from 'node:url';import {createRequire} from 'node:module';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),[mode,a1,a2]=process.argv.slice(2);
+const rnd=seed=>()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};
+const shuffle=(xs,r)=>{const a=xs.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+if(mode==='--skapa'){
+ let chromium;try{({chromium}=await import('playwright'));}catch{({chromium}=createRequire('/')('playwright'));}
+ const b=await chromium.launch({args:['--no-sandbox']}),p=await b.newPage();
+ await p.goto(pathToFileURL(path.join(root,'index.html')).href);await p.waitForFunction(()=>window.BK_BOOT17?.ready===true,null,{timeout:60000});
+ const qs=await p.evaluate(()=>{const by=Object.fromEntries(window.BK_APP17.crimes.map(c=>[c.id,c])),out=[];
+  for(const[id,list]of Object.entries(window.BK_OVNING_DATA26.sets))for(const q of list)out.push({crime:id,t:q.t,k:q.k||'',q:q.q,s:q.s,a:q.a.map(x=>[x[0][0]==='@'?by[x[0].slice(1)].title:x[0],x[1]])});
+  return out;});
+ await b.close();
+ const r=rnd(20261230),order=shuffle(qs,r),L='ABCD',facit=[],fragor=[];
+ order.forEach((q,i)=>{const id='F'+String(i+1).padStart(3,'0'),opts=shuffle(q.a.map((x,k)=>({text:x[0],ok:k===0,why:x[1]})),r);
+  fragor.push({id,fraga:q.q,alternativ:Object.fromEntries(opts.map((o,k)=>[L[k],o.text]))});
+  facit.push({id,crime:q.crime,t:q.t,k:q.k,q:q.q,s:q.s,ratt:L[opts.findIndex(o=>o.ok)],alternativ:Object.fromEntries(opts.map((o,k)=>[L[k],o.text])),forklaring:Object.fromEntries(opts.map((o,k)=>[L[k],o.why]))});});
+ const lag=fs.readFileSync(path.join(root,'kallor/granskning/lagtext-brb8-knivlagen.txt'),'utf8').trim();
+ const mall=fs.readFileSync(path.join(root,'kallor/granskning/instruktion.md'),'utf8');
+ const md=mall.replaceAll('{{NAMN}}',a1).replaceAll('{{ANTAL}}',String(fragor.length)).replace('{{LAGTEXT}}',lag).replace('{{FRAGOR}}',JSON.stringify(fragor,null,1));
+ fs.mkdirSync(a2,{recursive:true});fs.writeFileSync(path.join(a2,a1+'-fragor.md'),md);fs.writeFileSync(path.join(a2,a1+'-facit.json'),JSON.stringify({namn:a1,skapad:new Date().toISOString().slice(0,10),facit},null,1));
+ console.log('Skrev '+fragor.length+' frågor: '+path.join(a2,a1+'-fragor.md')+' ('+Math.round(md.length/1024)+' kB)');
+}else if(mode==='--ratta'){
+ const raw=fs.readFileSync(a1,'utf8'),m=raw.match(/\{[\s\S]*\}/);if(!m)throw new Error('Hittar ingen JSON i svarsfilen');
+ const svar=JSON.parse(m[0]),F=JSON.parse(fs.readFileSync(a2,'utf8')).facit,by=Object.fromEntries((svar.svar||[]).map(s=>[s.id,s]));
+ const saknas=F.filter(f=>!by[f.id]).map(f=>f.id),okanda=(svar.svar||[]).filter(s=>!F.some(f=>f.id===s.id)).map(s=>s.id);
+ const fel=[],flaggor=[];let ratt=0;
+ for(const f of F){const s=by[f.id];if(!s)continue;const v=String(s.svar||'').trim().toUpperCase();
+  if(v===f.ratt)ratt++;else fel.push({id:f.id,crime:f.crime,t:f.t,k:f.k,fraga:f.q,facit:f.ratt+': '+f.alternativ[f.ratt],granskaren:v+': '+(f.alternativ[v]||'(inget giltigt svar)'),sakerhet:s.sakerhet,kanner_till:s.kanner_till_avgorandet,kommentar:s.kommentar||'',kalla:f.s});
+  if(v===f.ratt&&((s.flera_forsvarbara||[]).length||s.otydlig||s.gra_zon))flaggor.push({id:f.id,crime:f.crime,fraga:f.q,facit:f.ratt+': '+f.alternativ[f.ratt],flera_forsvarbara:s.flera_forsvarbara||[],otydlig:!!s.otydlig,gra_zon:!!s.gra_zon,kommentar:s.kommentar||''});}
+ console.log(JSON.stringify({fragor:F.length,besvarade:F.length-saknas.length,samma_som_facit:ratt,avviker:fel.length,flaggade_trots_ratt:flaggor.length,saknas,okanda,allmant:svar.allmant||''},null,1));
+ console.log('\n=== AVVIKELSER ===\n'+JSON.stringify(fel,null,1)+'\n\n=== FLAGGADE ===\n'+JSON.stringify(flaggor,null,1));
+}else{console.error('Använd --skapa eller --ratta');process.exit(2);}

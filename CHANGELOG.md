@@ -1,5 +1,24 @@
 # Ändringslogg – Brottskatalog
 
+## 2.8 – 2026-12-30
+
+### Lär dig brotten: brottsbalken 8 kap. och knivlagen fullt utbyggda
+- **186 handskrivna frågor, varav 112 typexempel.** Varje brott har minst sex typexempel, så att ett nytt pass kan ge nya exempel. Undantaget är grovt brott mot knivlagen, som har ett: bara NJA 2020 s. 778 visar säkert var gränsen går med dagens straffskala.
+- **Källmärkning.** Under förklaringen står om typexemplet kommer ur praxis, ur förarbetena eller är ett eget exempel som följer av lagtexten. 44 kommer ur praxis, 27 ur förarbetena och 41 är egna.
+- **Handlingar i stället för brottsnamn.** Frågetexterna beskriver vad personen gjorde, hämtat ur domarnas gärningsbeskrivningar. Ett test stoppar brottsnamn och deras verbformer i typexemplens frågetext.
+- **Läst underlag.** Domstolens egna skäl är lästa i 95 avgöranden om 8 kap. och i knivlagens avgöranden. Förarbetena är lästa i original (bland annat prop. 2016/17:131, 2020/21:52, 2021/22:192 och 2025/26:218). Vad som är läst står i `kallor/blad/`. Ett test kräver att varje åberopat avgörande är antecknat som läst.
+
+### Rättat
+- **NJA 2026 s. 117 III (fickkniven i säkerhetskontrollen).** Förklaringen i 2.6 och 2.7 sa att HD frikände för att fallet var ringa. HD:s skäl var att en så liten fickkniv inte omfattas av förbudet. Utgången var rätt återgiven, skälet var fel.
+
+### Oberoende granskning
+- Frågorna gavs utan facit till ChatGPT, som svarade på alla 187 och flaggade oklarheter. 183 svar stämde med facit.
+- **Ett facit var fel och frågan är struken:** NJA 1994 s. 732 (bankrånen). HD:s majoritet dömde för rån av normalgraden, och frågan återgav de skiljaktigas bedömning.
+- **Ett eget exempel är struket:** borgenären som tar gäldenärens cykel som säkerhet. Det går inte att belägga som självtäkt med NJA 1991 s. 117.
+- **Två avvikelser där facit står kvar:** RH 1999:116 (rån, hovrättens majoritet) och NJA 1986 s. 663 (ringa stöld). Frågorna säger nu att det är domstolens bedömning som efterfrågas.
+- Ett tjugotal frågetexter har fått de uppgifter granskaren saknade, till exempel att lånetiden har gått ut eller att våldet användes för att komma åt egendomen.
+- `scripts/granskning.mjs` skapar granskningsfilen och rättar svarsfilen.
+
 ## 2.7 – 2026-12-30
 
 ### Lär dig brotten: funktioner inför utbyggnaden

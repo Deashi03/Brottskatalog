@@ -1,0 +1,60 @@
+{
+ "lag": "Lag (1988:254) om förbud beträffande knivar och andra farliga föremål",
+ "forklaring": "Avgöranden och förarbeten som frågorna om knivlagen bygger på. status: last = domstolens egna skäl lästa hos lagen.nu.",
+ "kontrollerad": "2026-12-30",
+ "forarbeten": {
+  "prop. 2021/22:192": "Författningskommentaren till 4 § läst (s. 24–26): kvalifikationsgrunderna för grovt brott.",
+  "prop. 1987/88:98 och prop. 1989/90:129": "Lästa genom HD:s återgivning i NJA 2016 s. 30 p. 15–28: typfallen för befogat innehav och ringa fall.",
+  "prop. 1999/2000:27": "Läst genom HD:s återgivning i NJA 2020 s. 778 p. 6 och NJA 2016 s. 30 p. 26."
+ },
+ "fall": {
+  "nja/2026s117": {
+   "namn": "Knivinnehavet I–IV (NJA 2026 s. 117)",
+   "status": "last",
+   "last": "HD:s domskäl i I–IV (inte föredragandens betänkanden)",
+   "slutsats": "I: oaktsamt brott, sju centimeters fällkniv i ryggsäcken vid domstolens säkerhetskontroll, inte ringa. II: tio centimeters fällkniv dold i byxlinningen, narkotikapåverkad, sällskap om åtta: normalgraden, inte grovt. III: knappt fyra centimeters fickkniv som han inte visste om: omfattas inte av förbudet, frikänd. IV: elva centimeters slidkniv i byxlinningen, tydligt narkotikapåverkad: normalgraden. Grovt brott kräver i hög grad försvårande omständigheter (I p. 20). Det skyddsvärda området i en domstol är innanför säkerhetskontrollen (I p. 24–25)."
+  },
+  "nja/2020s778": {
+   "namn": "Knivinnehavet i skolan (NJA 2020 s. 778)",
+   "status": "last",
+   "last": "HD:s domskäl p. 1–21",
+   "slutsats": "Två dolda knivar och ett metallrör i skåpet under lektion, efter bråk dagen innan och sökningar på mord: grovt brott. Äldre än 2022 års straffskala."
+  },
+  "nja/2016s30": {
+   "namn": "Kniven i handväskan (NJA 2016 s. 30)",
+   "status": "last",
+   "last": "HD:s domskäl p. 1–32",
+   "slutsats": "Matlagningskniv hopfälld längst ner i handväskan på väg hem från matlagning hos en vän: befogat innehav. Typfallen ur förarbetena återges i p. 19–28."
+  },
+  "nja/2011s556": {
+   "namn": "Bollträet (NJA 2011 s. 556)",
+   "status": "last",
+   "last": "HD:s domskäl p. 1–14",
+   "slutsats": "Ett 45 centimeter långt bollträ av basebolltyp i bilen på allmän plats, för försvar och trygghet: omfattas av lagen, inte befogat, inte ringa."
+  },
+  "nja/2023s1052": {
+   "namn": "Multiverktyget (NJA 2023 s. 1052)",
+   "status": "last",
+   "last": "HD:s domskäl (lästa i piloten)",
+   "slutsats": "Multiverktyg med litet knivblad i handskfacket på en A-traktor: befogat innehav."
+  },
+  "nja/1998s604": {
+   "namn": "Butterflykniven (NJA 1998 s. 604)",
+   "status": "last",
+   "last": "HD:s domskäl (lästa i piloten)",
+   "slutsats": "Att hålla en butterflykniv några sekunder utanför en nöjesplats på natten är ett innehav, inte befogat och inte ringa."
+  },
+  "rh/2020:42": {
+   "namn": "RH 2020:42",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Tre knivar, narkotikapåverkad, brottsutsatt plats: grovt brott enligt hovrätten 2020. Äldre än NJA 2026 s. 117, där liknande omständigheter gav normalgraden. Används inte."
+  },
+  "rh/1999:117": {
+   "namn": "RH 1999:117",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Butterflykniv som en 59-årig kvinna haft i väskan i åratal för att skära frukt, upptäckt på en flygplats: befogat innehav. Äldre hovrättspraxis, används inte som typexempel."
+  }
+ }
+}
