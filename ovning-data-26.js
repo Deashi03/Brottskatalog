@@ -1601,5 +1601,822 @@ farre['v03-grovt-vallande-till-kroppsskada-eller-sjukdom']='Ett läst avgörande
 farre['v03-framkallande-av-fara-for-annan']='Kravet på grov oaktsamhet och konkret fara gör egna exempel osäkra. Ett avgörande och ett tydligt eget exempel används.';
 farre['v04-arbetsmiljobrott']='Ett läst avgörande och två egna exempel där skyldigheten enligt arbetsmiljölagen och orsakssambandet är uttryckliga.';
 
-window.BK_OVNING_DATA26={checked:'2026-12-30',skipAuto:['knivbrott','grovt-knivbrott','v04-arbetsmiljobrott'],sets,farre,lawHash:{"stold":"12re47o","ringa-stold":"ezxvqs","grov-stold":"1o4zpwa","inbrottsstold":"1lslh8a","ran":"gkb4qv","grovt-ran":"ie2h2q","v03-tillgrepp-av-fortskaffningsmedel":"ki26pu","v04-ringa-tillgrepp-av-fortskaffningsmedel":"18xnk76","v03-grovt-tillgrepp-av-fortskaffningsmedel":"1wsiglq","v03-egenmaktigt-forfarande":"aewgz0","v03-grovt-egenmaktigt-forfarande":"1kdyb8i","v03-sjalvtakt":"znn1wy","v03-olovlig-energiavledning":"3uerkq","v03-grov-olovlig-energiavledning":"1pjowi8","knivbrott":"eztiga","grovt-knivbrott":"1o4fe5a","v03-mord":"12xkom","v03-drap":"103qnjx","v03-barnadrap":"p31vty","misshandel":"4jx6cq","ringa-misshandel":"nvuoyy","grov-misshandel":"doituk","synnerligen-grov-misshandel":"1tvagkh","v03-vallande-till-annans-dod":"rl7qpf","v03-grovt-vallande-till-annans-dod":"1forh93","v03-vallande-till-kroppsskada-eller-sjukdom":"1x5cm81","v03-grovt-vallande-till-kroppsskada-eller-sjukdom":"1ao36qr","v03-framkallande-av-fara-for-annan":"lzsjb3","v04-arbetsmiljobrott":"9jbmjt"}};
+/* ===== 12 kap. Skadegörelsebrott (2.9) =====
+ * Den ringa formen hette åverkan fram till 2017 och heter nu ringa skadegörelse. Åverkan är i dag bara tagande avk naturprodukter (12 kap. 2 a §).
+ * Grov skadegörelse fick minimistraff 2017 och det höjdes 2026. Äldre hovrättspraxis om gränsen mot grovt brott används därför inte som typexempel. */
+const skg='@skadegorelse',rskg='@ringa-skadegorelse',gskg='@grov-skadegorelse',avk='@v03-averkan',tov='@v03-tagande-av-olovlig-vag';
+
+ny('skadegorelse',[
+{t:'typ',k:'p',n:2,q:'En man sparkar sönder glasrutan i entrédörren till ett hyreshus för att komma in. Rutan kostar 560 kronor att byta (1988 års penningvärde), och porten står sedan öppen för obehöriga tills den är lagad. Hur bedömde HD gärningen?',a:[
+ [skg,'HD dömde för brott avk normalgraden. Skadan var inte obetydlig, och den gav fastighetsägaren en olägenhet utöver kostnaden. Vid skadegörelse väger övriga omständigheter ofta tyngre än värdet.'],
+ [rskg,'HD fann att brottet inte var ringa (då kallat åverkan), trots att värdet låg under gränsen mellan snatteri och stöld.'],
+ ['Olaga intrång','Frågan gällde den sönderslagna rutan.'],
+ ['Inget brott, skadan var för liten','Också små skador är brottsliga.']],s:'NJA 1988 s. 351'},
+{t:'typ',k:'p',n:2,q:'En man fäller utan lov tre uppvuxna tallar på grannens villatomt och skadar en fjärde så att den måste tas ner. Träden värderas till drygt 30 000 kronor. Hur bedömde HD gärningen?',a:[
+ [skg,'HD dömde för brott avk normalgraden. Ett värde strax över 30 000 kronor är inte en sak avk stor ekonomisk betydelse, och inget annat talade för grovt brott.'],
+ [gskg,'Värdet var inte stort nog, och inga andra försvårande omständigheter fanns.'],
+ [avk,'Åverkan gäller ringa tagande avk naturprodukter i skog och mark, inte fällning avk träd på en villatomt till det här värdet.'],
+ ['@stold','Han förstörde träden. Han tog dem inte för att tillägna sig dem.']],s:'NJA 2015 s. 199'},
+{t:'typ',k:'p',n:3,q:'Ett fyrtiotal renar har kommit in på en markägares åkrar och gör skada där. Han har vänt sig till renägarna och polisen utan resultat. För att mota bort flocken skjuter han en avk renarna. Han kan få ersättning för skadorna på åkern enligt särskilda regler. Hur bedömde HD gärningen?',a:[
+ [skg,'HD fann att dödandet var till men för renägaren och inte försvarligt som nödhandling, eftersom han kunde få ersättning för skadorna. Påföljden eftergavs dock.'],
+ ['Inget brott, han handlade i nöd','HD fann att det inte var försvarligt att döda renen.'],
+ ['Inget brott, han handlade i nödvärn','Renar på åkern är inte ett sådant angrepp som ger nödvärnsrätt.'],
+ ['@stold','Han tog inte renen.']],s:'NJA 1981 s. 907'},
+{t:'typ',k:'e',n:1,q:'En man blir arg på sin granne och repar med en nyckel lacken längs hela sidan på grannens bil. Omlackeringen kostar 18 000 kronor. Vilket brott?',a:[
+ [skg,'Han skadar annans egendom till men för ägarens rätt. Skadan är varken obetydlig eller så stor att brottet är grovt.'],
+ [rskg,'En skada för 18 000 kronor är inte obetydlig.'],
+ [gskg,'Inget avk det som särskilt talar för grovt brott finns här.'],
+ ['@v03-egenmaktigt-forfarande','Han skadade bilen. Han rubbade inte besittningen.']],s:'BrB 12:1'},
+{t:'typ',k:'e',n:1,q:'En ung man sprejmålar en stor målning över hela långsidan på ett nyputsat flerfamiljshus. Saneringen kostar 25 000 kronor. Vilket brott?',a:[
+ [skg,'Klotter skadar egendomen. Skadan är inte obetydlig.'],
+ [rskg,'En sanering för 25 000 kronor är inte en obetydlig skada.'],
+ ['Inget brott, färgen går att ta bort','Egendomen är skadad även om den går att återställa.'],
+ [tov,'Det brottet gäller färd över mark.']],s:'BrB 12:1'},
+{t:'typ',k:'e',n:2,q:'En kvinna häller i ilska ut ett glas rödvin över sin väns bärbara dator, som slutar fungera. Datorn var värd 14 000 kronor. Vilket brott?',a:[
+ [skg,'Hon förstör annans egendom med uppsåt. Värdet gör att skadan inte är obetydlig.'],
+ [rskg,'Skadan är inte obetydlig.'],
+ ['@v15-olovligt-brkande','Hon använde inte datorn. Hon förstörde den.'],
+ ['Inget brott','Uppsåtlig förstörelse avk annans egendom är brottslig.']],s:'BrB 12:1'},
+{t:'grans',n:3,q:'En man skjuter en katt som han tror är övergiven eller förvildad. Katten har en ägare. Det kan inte visas att han misstänkte att katten tillhörde någon. Hur bedömde HD åtalet?',a:[
+ ['Åtalet ogillades, eftersom uppsåtet måste omfatta att gärningen är till men för någon annans rätt','Den som inte ens misstänker att egendomen har en ägare har inte uppsåt till det rekvisitet.'],
+ ['Han dömdes, eftersom katten faktiskt hade en ägare','Uppsåtet måste täcka att någon annans rätt träds för när.'],
+ ['Han dömdes för ringa brott','Åtalet ogillades helt.'],
+ ['Åtalet ogillades, eftersom djur inte är egendom','Djur är egendom i bestämmelsens mening. Det som saknades var uppsåt.']],s:'NJA 2001 s. 115'},
+{t:'grans',n:3,q:'En jakthund tar sig in i en inhägnad och jagar ägarens två dvärggetter. Ägaren försöker först fånga hunden och skrämma bort den. När det inte går skjuter han hunden. Hur bedömde HD åtalet?',a:[
+ ['Åtalet ogillades, eftersom det var försvarligt att skjuta hunden i den nödsituation som hade uppstått','Han hade först prövat lindrigare sätt att avvärja angreppet.'],
+ ['Han dömdes, eftersom en hund är värd mer än två getter','HD fann handlingen försvarlig.'],
+ ['Han dömdes för ringa brott','Åtalet ogillades.'],
+ ['Åtalet ogillades, eftersom hunden var på hans mark','Det avgörande var nödsituationen, inte var hunden befann sig.']],s:'NJA 1988 s. 495'},
+{t:'ovrigt',n:2,q:'En grupp ungdomar går tillsammans till en föreningslokal, införstådda med att det kan bli bråk. En avk dem kastar en sten genom en ruta, och genast börjar de andra också kasta. En avk dem krossar själv tre rutor. Hur bedömde hovrätten hans ansvar för de övriga rutorna?',a:[
+ ['Han svarade för hela skadan, eftersom gärningen hade begåtts gemensamt och i samförstånd','Det krävdes ingen planering i förväg. Sammanhållningen i gruppen och det omedelbara gemensamma handlandet räckte.'],
+ ['Han svarade bara för de tre rutor han själv krossade','Den som handlar gemensamt och i samförstånd med andra svarar för helheten.'],
+ ['Han kunde inte dömas, eftersom de andra inte var identifierade','Det hindrade inte ansvar.'],
+ ['Han svarade bara som medhjälpare','Han deltog själv i utförandet.']],s:'RH 1996:82'},
+{t:'ovrigt',n:2,q:'Två kamrater tar med en kamera för att filma ”något roligt”. Den ene krossar fönsterrutor på två platser medan den andre filmar. Hur bedömde hovrätten den som filmade?',a:[
+ ['Medhjälp, eftersom han genom att filma styrkte den andre i uppsåtet','Psykiskt främjande räcker för medhjälp. Det krävs inte att brottet annars inte hade begåtts.'],
+ ['Inget ansvar, eftersom han inte krossade något','Den som främjar gärningen med råd eller dåd kan dömas för medhjälp.'],
+ ['Gärningsman, eftersom han var på platsen','Han dömdes som medhjälpare.'],
+ ['Skyddande avk brottsling','Det brottet gäller hjälp efter brottet.']],s:'RH 2005:56'},
+{t:'ovrigt',n:3,q:'En man står passiv och låter motvilligt en bekant ta ett föremål ur hans ryggsäck. Han inser att den bekante ska krossa en butiksruta med det. Hur bedömde hovrätten hans ansvar?',a:[
+ ['Han främjade brottet, men medverkan var så obetydlig att det var ett ringa fall, och han dömdes inte','Enligt 23 kap. 5 § ska det inte dömas till ansvar i ringa fall avk medverkan.'],
+ ['Han dömdes för medhjälp','Hovrätten ogillade åtalet.'],
+ ['Han främjade inte brottet alls','Hovrätten fann att han främjade brottet men att fallet var ringa.'],
+ ['Han dömdes som gärningsman','Han krossade inte rutan.']],s:'RH 2021:20'},
+{t:'stadie',n:2,q:'Vilka förstadier till skadegörelse avk normalgraden är straffbara?',a:[
+ ['Bara försök','Förberedelse och underlåtenhet att avslöja eller förhindra brottet är straffbara bara vid grov skadegörelse.'],
+ ['Försök och förberedelse','Förberedelse är straffbar bara vid grovt brott.'],
+ ['Inga','Försök är straffbart.'],
+ ['Försök, förberedelse och stämpling','Stämpling är inte straffbar för något skadegörelsebrott.']],s:'BrB 12:5'}
+]);
+
+ny('ringa-skadegorelse',[
+{t:'typ',k:'e',n:1,q:'En berusad man sparkar på väg hem omkull en papperskorg avk plast på en busshållplats så att den spricker. En ny kostar 300 kronor. Vilket brott?',a:[
+ [rskg,'Skadan är obetydlig, och inget annat gör gärningen allvarligare.'],
+ [skg,'Skadan är obetydlig och omständigheterna okomplicerade. Då är brottet ringa.'],
+ [avk,'Åverkan gäller tagande avk naturprodukter i skog och mark.'],
+ ['Inget brott','Också en obetydlig skada är brottslig.']],s:'BrB 12:2'},
+{t:'typ',k:'e',n:1,q:'En elev ristar in sina initialer med en passare i en gammal skolbänk avk trä. Skadan värderas till 200 kronor. Vilket brott?',a:[
+ [rskg,'Skadan är obetydlig, och inget annat gör gärningen allvarligare.'],
+ [skg,'En så bagatellartad skada är ringa brott.'],
+ ['Inget brott','Också en obetydlig skada är brottslig.'],
+ [gskg,'Inget talar för grovt brott.']],s:'BrB 12:2'},
+{t:'typ',k:'e',n:2,q:'En man bryter i förbifarten avk vindrutetorkaren på en parkerad bil utan särskild anledning. Ett nytt torkarblad kostar 250 kronor och ägaren byter det själv på en minut. Vilket brott?',a:[
+ [rskg,'Skadan är obetydlig och gärningen oöverlagd. Då kan värdet vara avgörande.'],
+ [skg,'En obetydlig skada utan försvårande omständigheter är ringa brott.'],
+ ['@v03-tillgrepp-av-fortskaffningsmedel','Han tog inte bilen.'],
+ ['Inget brott','Också en obetydlig skada är brottslig.']],s:'BrB 12:2'},
+{t:'grans',n:2,q:'Vad avgör enligt HD om en skadegörelse är ringa?',a:[
+ ['Skadans obetydlighet och övriga omständigheter. Vid helt okomplicerade, oöverlagda fall med enbart ekonomisk skada kan värdegränsen för ringa stöld ge ledning, men oftast avgör övriga omständigheter','Skadegörelse kan vara mer kännbar för den drabbade än ett tillgrepp, och värdegränsen ska därför inte användas schablonmässigt.'],
+ ['Bara skadans värde, med samma gräns som för ringa stöld','HD varnade för att använda värdegränsen schablonmässigt.'],
+ ['Bara om gärningen var planerad','Planering är en avk flera omständigheter.'],
+ ['Bara om målsäganden vill ha ersättning','Det avgör inte rubriceringen.']],s:'NJA 1988 s. 351'},
+{t:'atal',n:2,q:'När får åklagaren väcka åtal för ringa skadegörelse som bara kränker en enskild persons rätt?',a:[
+ ['Bara om åtal avk särskilda skäl är motiverat från allmän synpunkt','Samma regel gäller åverkan och tagande avk olovlig väg.'],
+ ['Alltid','Åtalsrätten är inskränkt när bara enskilds rätt kränks.'],
+ ['Bara om målsäganden anger brottet','Regeln i 12 kap. 6 § kräver särskilda skäl från allmän synpunkt, inte angivelse.'],
+ ['Aldrig, målsäganden får själv väcka åtal','Åklagaren får åtala om särskilda skäl finns.']],s:'BrB 12:6'},
+{t:'stadie',n:1,q:'Är försök till ringa skadegörelse straffbart?',a:[
+ ['Nej','12 kap. 5 § nämner försök till skadegörelse och grov skadegörelse, inte den ringa formen.'],
+ ['Ja','Den ringa formen nämns inte i 12 kap. 5 §.'],
+ ['Ja, om skadan hade blivit synlig','Någon sådan regel finns inte.'],
+ ['Ja, om gärningen sker på allmän plats','Någon sådan regel finns inte.']],s:'BrB 12:5'}
+]);
+
+ny('grov-skadegorelse',[
+{t:'typ',k:'f',n:2,q:'En man kapar nattetid signalkablarna längs en järnväg för att stoppa tågtrafiken. Trafiken står stilla i ett dygn. Gärningen är inte sådan att den utgör sabotage. Hur ska den enligt förarbetena normalt bedömas?',a:[
+ [gskg,'Skadegörelse som drabbar allmänheten genom skador på till exempel järnvägsspår, signalsystem, telefonledningar och vägbanor ska normalt bedömas som grov.'],
+ [skg,'Förarbetena pekar ut just skador på signalsystem som normalt grova.'],
+ [rskg,'Skadan är inte obetydlig.'],
+ [tov,'Det brottet gäller färd över mark.']],s:'Prop. 2016/17:131 s. 55'},
+{t:'typ',k:'e',n:1,q:'En besökare på ett museum skär med en kniv sönder en världsberömd oljemålning från 1600-talet. Vilket brott är utgångspunkten?',a:[
+ [gskg,'Skadan drabbar en sak avk stor kulturell betydelse, vilket särskilt ska beaktas för grovt brott.'],
+ [skg,'Sakens stora kulturella betydelse talar för grovt brott.'],
+ ['@grov-stold','Han tog inte målningen.'],
+ [rskg,'Skadan är inte obetydlig.']],s:'BrB 12:3'},
+{t:'typ',k:'e',n:2,q:'En uppsagd anställd häller med avsikt slipmedel i oljesystemet på företagets tryckpress, som är värd tolv miljoner kronor. Maskinen blir totalförstörd. Vilket brott är utgångspunkten?',a:[
+ [gskg,'Skadan drabbar en sak avk stor ekonomisk betydelse, vilket särskilt ska beaktas för grovt brott.'],
+ [skg,'Det mycket höga värdet talar för grovt brott.'],
+ ['@v15-olovligt-brkande','Han förstörde maskinen.'],
+ ['Sabotage','Sabotage gäller egendom avk avsevärd betydelse för rikets försvar, folkförsörjning, rättsskipning, förvaltning eller allmän ordning och säkerhet.']],s:'BrB 12:3'},
+{t:'ovrigt',n:1,q:'Vilka omständigheter ska särskilt beaktas vid bedömningen avk om en skadegörelse är grov?',a:[
+ ['Betydande fara för någons liv eller hälsa, att skadan drabbat sak avk stor kulturell eller ekonomisk betydelse eller annars är synnerligen kännbar, eller att gärningen varit avk särskilt hänsynslös art','Det är uppräkningen i 12 kap. 3 § andra stycket.'],
+ ['Att gärningen begåtts nattetid','Det nämns inte i paragrafen.'],
+ ['Att gärningsmannen är tidigare dömd','Återfall påverkar straffet, inte rubriceringen.'],
+ ['Att skadan överstiger ett prisbasbelopp','Värdet är en avk flera omständigheter, och lagen anger inget belopp.']],s:'BrB 12:3'},
+{t:'grans',n:3,q:'Någon orsakar avsevärd skada på annans egendom genom en brand, men utan sådan fara för andra människor eller för omfattande förstörelse som krävs för mordbrand. Vilket brott kan det enligt förarbetena i stället bli?',a:[
+ [gskg,'Skada genom brand eller explosion utan den fara som krävs för mordbrand eller allmänfarlig ödeläggelse kan föranleda ansvar för grov skadegörelse.'],
+ ['Mordbrand','Mordbrand kräver fara för annans liv eller hälsa eller för omfattande förstörelse avk annans egendom.'],
+ [rskg,'Skadan är avsevärd.'],
+ ['Inget brott','Uppsåtlig förstörelse avk annans egendom är brottslig.']],s:'Prop. 2016/17:131 s. 55'},
+{t:'ovrigt',n:3,q:'År 2026 höjdes minimistraffet för grov skadegörelse från sex månader till ett år. Var höjningen avsedd att flytta gränsen mot skadegörelse avk normalgraden?',a:[
+ ['Nej, den skulle höja straffnivån för gärningar som redan bedöms som grova','Det sägs uttryckligen i författningskommentaren.'],
+ ['Ja, färre gärningar ska bedömas som grova','Gränsen var inte avsedd att påverkas.'],
+ ['Ja, fler gärningar ska bedömas som grova','Gränsen var inte avsedd att påverkas.'],
+ ['Förarbetena säger inget om det','Frågan besvaras i författningskommentaren.']],s:'Prop. 2025/26:218, författningskommentaren till 12 kap. 3 §'},
+{t:'stadie',n:2,q:'Vilka förstadier till grov skadegörelse är straffbara?',a:[
+ ['Försök, förberedelse och underlåtenhet att avslöja eller förhindra brottet','Stämpling nämns inte i 12 kap. 5 §.'],
+ ['Bara försök','Också förberedelse och underlåtenhet att avslöja eller förhindra brottet är straffbara.'],
+ ['Försök, förberedelse och stämpling','Stämpling är inte straffbar.'],
+ ['Inga','Flera förstadier är straffbara.']],s:'BrB 12:5'}
+]);
+
+ny('v03-averkan',[
+{t:'typ',k:'e',n:1,q:'En man bryter utan lov ett fång björkris från växande träd i en annans skog för att göra en kvast. Vilket brott?',a:[
+ [avk,'Den som från växande träd tar ris, grenar, näver, bark eller liknande döms för åverkan när brottet är ringa.'],
+ ['@ringa-stold','För det som tas från växande träd i skog och mark finns den särskilda bestämmelsen om åverkan.'],
+ [rskg,'Ringa skadegörelse gäller skada på egendom. Här har lagen en särskild bestämmelse om tagande avk naturprodukter.'],
+ ['Inget brott, det omfattas avk allemansrätten','Allemansrätten ger inte rätt att ta ris och grenar från växande träd.']],s:'BrB 12:2 a'},
+{t:'typ',k:'e',n:1,q:'En kvinna sågar strax före jul ner en liten gran i en främmande markägares skog och tar med den hem som julgran. Granen har ett obetydligt värde. Vilket brott?',a:[
+ [avk,'Den som i skog eller mark olovligen tar ett växande träd döms för åverkan när brottet med hänsyn till värdet och övriga omständigheter är ringa.'],
+ ['@ringa-stold','För växande träd i skog och mark gäller den särskilda bestämmelsen om åverkan när brottet är ringa.'],
+ ['@stold','Värdet är obetydligt. Först om brottet inte är ringa kan stöld komma i fråga.'],
+ ['Inget brott','Allemansrätten ger inte rätt att ta växande träd.']],s:'BrB 12:2 a'},
+{t:'typ',k:'e',n:2,q:'En man fyller utan lov två hinkar med grus ur en grusås i en annans skog för att laga sin uppfart. Vilket brott?',a:[
+ [avk,'Den som i skog eller mark olovligen tar sten, grus, torv eller annat som inte är bearbetat döms för åverkan när brottet är ringa.'],
+ ['@ringa-stold','För obearbetat grus i skog och mark gäller bestämmelsen om åverkan när brottet är ringa.'],
+ [tov,'Han tog grus. Brottet gäller inte hur han färdades.'],
+ ['Inget brott','Allemansrätten ger inte rätt att ta grus.']],s:'BrB 12:2 a'},
+{t:'grans',n:2,q:'Vad händer med rubriceringen om någon olovligen tar växande träd i en annans skog till ett värde som gör att brottet inte är ringa?',a:[
+ ['Då kan gärningen i stället bedömas som stöld','Åverkan gäller bara när brottet med hänsyn till det tillgripnas värde och övriga omständigheter är ringa.'],
+ ['Det är åverkan oavsett värde','Bestämmelsen förutsätter att brottet är ringa.'],
+ ['Det blir alltid grov skadegörelse','Tagande för egen räkning bedöms som tillgrepp.'],
+ ['Det blir tagande avk olovlig väg','Det brottet gäller färd över mark.']],s:'BrB 12:2 a och 8:1'},
+{t:'straff',n:1,q:'Vilket straff kan följa på åverkan?',a:[
+ ['Böter','Fängelse finns inte i straffskalan.'],
+ ['Böter eller fängelse i högst sex månader','Det är straffskalan för ringa skadegörelse.'],
+ ['Fängelse i högst ett år','Bara böter kan följa.'],
+ ['Fängelse i högst två år','Det är straffskalan för skadegörelse.']],s:'BrB 12:2 a'}
+]);
+
+ny('v03-tagande-av-olovlig-vag',[
+{t:'typ',k:'e',n:1,q:'En bilist vill slippa en kö och kör utan lov tvärs över en bondes nysådda åker. Vilket brott?',a:[
+ [tov,'Han färdas olovligen på annat än väg över mark som kan skadas avk det.'],
+ [rskg,'För själva färden över mark som kan skadas finns en egen bestämmelse.'],
+ ['Olaga intrång','Olaga intrång gäller kontor, fabriker, byggnader, fartyg och liknande, inte en åker.'],
+ ['Inget brott, det omfattas avk allemansrätten','Allemansrätten ger inte rätt att färdas över mark som kan skadas.']],s:'BrB 12:4'},
+{t:'typ',k:'e',n:1,q:'En ryttare rider utan lov tvärs över en bondes växande vall, trots skyltar om att det inte är tillåtet. Marken är mjuk och kan trampas sönder, men den här gången syns ingen skada. Vilket brott?',a:[
+ [tov,'Den som olovligen och på annat än väg färdas över mark som kan skadas avk det begår brottet. Det krävs inte att någon skada uppstår.'],
+ [rskg,'Ingen skada har uppstått. Bestämmelsen om färden gäller ändå.'],
+ ['Inget brott, det omfattas avk allemansrätten','Allemansrätten ger inte rätt att färdas över mark som kan skadas.'],
+ [avk,'Ryttaren tog ingenting.']],s:'BrB 12:4'},
+{t:'typ',k:'e',n:2,q:'En motocrossförare kör utan lov rakt igenom en nyplanterad granplantering. Vilket brott?',a:[
+ [tov,'Han färdas olovligen på annat än väg över en plantering.'],
+ [avk,'Han tog ingenting ur skogen.'],
+ ['Olaga intrång','Olaga intrång gäller byggnader, inhägnade områden avk visst slag och liknande, inte en plantering.'],
+ ['Inget brott','Färd över plantering utan lov är brottslig.']],s:'BrB 12:4'},
+{t:'grans',n:2,q:'En vandrare går till fots genom en annans skog, långt från hus och tomt, på mark som inte tar skada avk det. Vilket brott?',a:[
+ ['Inget brott','Bestämmelsen gäller tomt, plantering och annan mark som kan skadas. Att gå över mark som inte tar skada är tillåtet enligt allemansrätten.'],
+ [tov,'Marken är varken tomt, plantering eller mark som kan skadas avk färden.'],
+ ['Olaga intrång','En skog är inte ett sådant utrymme som skyddas avk den bestämmelsen.'],
+ [avk,'Vandraren tar ingenting.']],s:'BrB 12:4'},
+{t:'atal',n:2,q:'När får åklagaren väcka åtal för tagande avk olovlig väg som bara kränker en enskild markägares rätt?',a:[
+ ['Bara om åtal avk särskilda skäl är motiverat från allmän synpunkt','Samma regel gäller ringa skadegörelse och åverkan.'],
+ ['Alltid','Åtalsrätten är inskränkt när bara enskilds rätt kränks.'],
+ ['Bara om markägaren anger brottet','Regeln kräver särskilda skäl från allmän synpunkt.'],
+ ['Aldrig','Åklagaren får åtala om särskilda skäl finns.']],s:'BrB 12:6'}
+]);
+
+farre['ringa-skadegorelse']='Det enda lästa avgörandet om gränsen (NJA 1988 s. 351) slutade i brott avk normalgraden. Tre egna exempel med obetydlig skada och okomplicerade omständigheter används.';
+farre['grov-skadegorelse']='Minimistraff infördes 2017 och höjdes 2026. Äldre hovrättspraxis används inte för gränsen, bara förarbetenas exempel och två exempel direkt ur lagtexten.';
+farre['v03-averkan']='Ingen läst praxis om den nya bestämmelsen från 2017. Tre egna exempel som följer avk lagtextens uppräkning.';
+farre['v03-tagande-av-olovlig-vag']='Ingen läst praxis. Tre egna exempel som följer avk lagtexten.';
+
+/* ===== 17 kap. Brott mot allmän verksamhet (2.9) =====
+ * 17 kap. 1–5 §§ skrevs om 2025 (prop. 2024/25:141): hot om brottslig gärning i stället för hot om våld, ingen ringa form,
+ * angrepp mot tjänsteman i stället för förgripelse, nytt brott förolämpning mot tjänsteman, höjda straffskalor.
+ * Äldre praxis används bara där den gäller rekvisit som inte har ändrats. Gränsen mot grovt brott beläggs inte med praxis från före 2025. */
+const vht='@vald-hot-tjansteman',gvht='@grovt-vald-hot-tjansteman',amt='@v05-angrepp-mot-tjansteman',gamt='@v05-grovt-angrepp-mot-tjansteman',fmt='@forolampning-tjansteman',vmo='@valdsamt-motstand',
+ oir='@v03-overgrepp-i-rattssak',goir='@v03-grovt-overgrepp-i-rattssak',sab='@v03-skyddande-av-brottsling',gsab='@v04-grovt-skyddande-av-brottsling',rym='@v04-rymning',grym='@v04-grov-rymning',
+ ffl='@v03-framjande-av-flykt',gffl='@v04-grovt-framjande-av-rymning-eller-flykt',hif='@v15-cover-hindrande-av-forrattning',omb='@v15-cover-overtradelse-av-myndighets-bud',
+ fas='@v03-foregivande-av-allman-stallning',gfas='@v21-foregivande-av-allman-stallning-grovt',ovr='@v05-otillborligt-verkande-vid-rostning',govr='@v05-grovt-otillborligt-verkande-vid-rostning',tofr='@v06-tagande-av-otillborlig-forman-vid-rostning',brh='@v06-brott-mot-rosthemlighet';
+
+ny('vald-hot-tjansteman',[
+{t:'typ',k:'e',n:1,q:'En polis ska omhänderta en berusad man på ett torg. Mannen slår polisen med knuten näve i ansiktet så att läppen spricker. Vilket brott?',a:[
+ [vht,'Han angriper med våld en tjänsteman vid myndighetsutövningen. Slaget ger smärta och skada och är alltså våld på person.'],
+ [vmo,'Våldsamt motstånd gäller bara när gärningen inte är våld eller hot mot tjänsteman. Ett knytnävsslag som ger smärta är våld på person.'],
+ [mh,'När våldet riktas mot en tjänsteman vid myndighetsutövningen tillämpas 17 kap. 1 §.'],
+ [amt,'Angrepp mot tjänsteman gäller i andra fall än våld eller hot.']],s:'BrB 17:1'},
+{t:'typ',k:'e',n:1,q:'En man får avslag på sin ansökan hos Försäkringskassan. Han ringer handläggaren och säger: ”Ändrar du inte beslutet vet jag var du bor, och då bränner jag ner ditt hus.” Handläggaren blir rädd. Vilket brott?',a:[
+ [vht,'Han uttalar ett allvarligt menat besked om en brottslig gärning mot tjänstemannen för att tvinga fram en åtgärd vid myndighetsutövningen. Sedan 2025 räcker hot om brottslig gärning, det behöver inte gälla våld på person.'],
+ [amt,'Angrepp mot tjänsteman gäller i andra fall än dem som avses i 1 §. Det här faller under 1 §.'],
+ ['@v03-olaga-tvang','När gärningen riktas mot en tjänsteman för att tvinga fram en åtgärd vid myndighetsutövningen tillämpas 17 kap. 1 §.'],
+ [fmt,'Uttalandet är inte ett nedsättande omdöme utan ett besked om att ett brott ska begås.']],s:'BrB 17:1; prop. 2024/25:141 s. 110'},
+{t:'typ',k:'p',n:2,q:'En passagerare åker taxi utan att betala resan på 68 kronor. När föraren försöker få betalt sparkar passageraren honom på benet och i bröstet och slår honom med knytnäven i ansiktet. Föraren blir öm och svullen. Hur bedömde HD våldet?',a:[
+ [vht,'HD dömde för våld mot tjänsteman. Taxiförare har enligt särskild föreskrift samma skydd som är förenat med myndighetsutövning (17 kap. 5 §).'],
+ [mh,'Taxiförare har ett särskilt föreskrivet skydd, och då tillämpas 17 kap.'],
+ [vmo,'Det var våld på person, inte bara motvärn.'],
+ ['Inget särskilt brott utöver den obetalda resan','Våldet bedömdes för sig som våld mot tjänsteman.']],s:'NJA 2001 s. 859'},
+{t:'typ',k:'e',n:2,q:'En kvinna dömdes för tre år sedan av en domare som nu har gått i pension. Hon söker upp den pensionerade domaren utanför hans bostad och ger honom en örfil ”för domen”. Vilket brott?',a:[
+ [vht,'Bestämmelsen gäller också den som med våld angriper en tjänsteman som tidigare har utövat myndighet, för vad han eller hon har gjort vid myndighetsutövningen.'],
+ [mh,'Angreppet är en hämnd för myndighetsutövning, och då tillämpas 17 kap. 1 § även mot en tidigare tjänsteman.'],
+ [oir,'Övergrepp i rättssak skyddar den som har anmält, fört talan eller avgett utsaga, inte domaren.'],
+ [amt,'Angrepp mot tjänsteman gäller i andra fall än våld eller hot.']],s:'BrB 17:1'},
+{t:'typ',k:'e',n:2,q:'En sjuksköterska på en akutmottagning ber en anhörig att lämna behandlingsrummet. Den anhörige knuffar henne hårt i bröstet så att hon faller och slår sig. Vilket brott?',a:[
+ [vht,'Bestämmelserna i 1 och 2 §§ gäller också angrepp på utövare av viss samhällsnyttig funktion i tjänsteutövningen, bland annat hälso- och sjukvårdspersonal.'],
+ [mh,'Hälso- och sjukvårdspersonal i tjänsteutövningen skyddas av 17 kap. 1 § genom 5 §.'],
+ [vmo,'Skyddet för samhällsnyttiga funktioner omfattar bara 1 och 2 §§, och här är det våld på person.'],
+ [fmt,'Hon utsattes för våld.']],s:'BrB 17:1 och 17:5'},
+{t:'typ',k:'e',n:2,q:'En ordningsvakt avvisar en gäst från en krog. Gästen vänder sig om och sparkar vakten hårt på smalbenet så att vakten får ont och ett stort blåmärke. Vilket brott?',a:[
+ [vht,'Ordningsvakter har enligt särskild föreskrift samma skydd som är förenat med myndighetsutövning. Sparken ger smärta och är våld på person.'],
+ [mh,'Ordningsvakten är skyddad enligt 17 kap. 5 §, och då tillämpas 17 kap. 1 §.'],
+ [vmo,'En spark som ger smärta är våld på person, och då går 1 § före.'],
+ [amt,'Angrepp mot tjänsteman gäller i andra fall än våld eller hot.']],s:'BrB 17:1 och 17:5'},
+{t:'grans',n:2,q:'En man sparkar en polis på benet vid ett ingripande. Polisens byxor har skydd, och sparken ger bara ett mindre kroppsligt obehag och ingen smärta. Hur bedömde HD åtalet för våld mot tjänsteman?',a:[
+ ['Åtalet ogillades, eftersom det inte var våld på person','Våld mot tjänsteman kräver misshandel eller betvingande av kroppens rörelsefrihet. Utan smärta var det inte misshandel. Motvärnet kan i stället vara våldsamt motstånd.'],
+ ['Han dömdes, eftersom varje spark mot en polis är våld mot tjänsteman','Det krävs våld på person.'],
+ ['Han dömdes för grovt brott','Åtalet ogillades.'],
+ ['Åtalet ogillades, eftersom polisen inte utövade myndighet','Det var inte skälet. Sparken var inte våld på person.']],s:'NJA 2015 s. 668'},
+{t:'grans',n:3,q:'En artist ger ut en raplåt med titeln ”Då ska hon skjutas”, som syftar på en namngiven polis som har agerat mot hans spelningar. Texten är mångtydig, anspelar på en födelsedagsvisa och hör till en genre med hård ton. Hur bedömde HD åtalet för hot mot tjänsteman?',a:[
+ ['Han frikändes, eftersom låten i sitt sammanhang inte måste ses som ett allvarligt menat hot','Yttrandefriheten ska beaktas, och uttrycken kunde ses som metaforer och retoriska överdrifter. Två justitieråd ville döma.'],
+ ['Han dömdes, eftersom titeln enligt ordalagen är ett hot','HD frikände honom från åtalet.'],
+ ['Han dömdes för förolämpning','Åtalet gällde hot mot tjänsteman, och han frikändes.'],
+ ['Han frikändes, eftersom polisen inte utövade myndighet','Kopplingen till myndighetsutövningen fanns. Det som saknades var ett allvarligt menat hot.']],s:'NJA 2021 s. 215'},
+{t:'grans',n:2,q:'En parkeringsvakt anställd av ett privat bolag skriver ut en kontrollavgift på privat mark. Bilägaren angriper vakten på ett sätt som uppfyller rekvisiten för ofredande. Hur bedömde HD frågan om skyddet i 17 kap.?',a:[
+ ['Vakten utövade inte myndighet, och gärningen bedömdes som ofredande','Kontrollavgift på privat mark är privaträttslig. Skyddet i 17 kap. förutsätter myndighetsutövning eller en särskild föreskrift.'],
+ ['Det var förgripelse (nu angrepp) mot tjänsteman','HD fann att vakten inte utövade myndighet.'],
+ ['Det var våld mot tjänsteman','Vakten utövade inte myndighet.'],
+ ['Gärningen var straffri','Den bedömdes som ofredande.']],s:'NJA 2016 s. 880'},
+{t:'ovrigt',n:2,q:'En man skickar hotfulla meddelanden om två socialsekreterare till en tredje person och förstår att denne kommer att föra dem vidare till de två. Hur bedömde hovrätten uppsåtet?',a:[
+ ['Han dömdes för hot mot tjänsteman, eftersom han måste ha förstått att meddelandena skulle vidarebefordras','Ett hot behöver inte framföras direkt till den hotade. Att han var upprörd och senare ångrade sig saknade betydelse.'],
+ ['Han frikändes, eftersom hotet inte framfördes direkt','Det räcker att han förstod att det skulle nå de hotade.'],
+ ['Han frikändes, eftersom han inte menade allvar','Det avgörande är hur hotet framstår, inte om han tänkte fullfölja det.'],
+ ['Han dömdes bara för ofredande','Hovrätten dömde för hot mot tjänsteman.']],s:'RH 2025:30'},
+{t:'ovrigt',n:2,q:'Vad är nytt i 17 kap. 1 § sedan 2025 när det gäller hot?',a:[
+ ['Hot om brottslig gärning omfattas, inte som tidigare bara hot om våld','Också förtäckta hot och hot som rör tjänstemannens anhöriga eller egendom omfattas, om hotet riktas mot tjänstemannen. Hot om en otillbörlig gärning som inte är brottslig faller under 2 §.'],
+ ['Bara hot med vapen omfattas','Det är en av omständigheterna för grovt brott.'],
+ ['Hot omfattas inte längre','Hot omfattas i vidare omfattning än förut.'],
+ ['Hot måste framföras skriftligen','Något sådant krav finns inte.']],s:'Prop. 2024/25:141 s. 110'},
+{t:'stadie',n:2,q:'Vilka förstadier till våld eller hot mot tjänsteman är straffbara?',a:[
+ ['Försök, förberedelse och stämpling','Det framgår av 17 kap. 16 §.'],
+ ['Bara försök','Också förberedelse och stämpling är straffbara.'],
+ ['Inga','Tre förstadier är straffbara.'],
+ ['Bara vid grovt brott','Också normalgraden omfattas.']],s:'BrB 17:16'}
+]);
+
+ny('grovt-vald-hot-tjansteman',[
+{t:'typ',k:'e',n:1,q:'Vid en trafikkontroll drar föraren en kniv och hugger polisen i magen. Polisen får livshotande skador. Vilket brott är utgångspunkten för angreppet på polisen som tjänsteman?',a:[
+ [gvht,'Gärningen har innefattat våld av allvarligt slag, vilket särskilt ska beaktas för grovt brott.'],
+ [vht,'Ett knivhugg med livshotande skador är våld av allvarligt slag.'],
+ [vmo,'Det är våld på person av allvarligt slag.'],
+ [gamt,'Angrepp mot tjänsteman gäller i andra fall än våld eller hot.']],s:'BrB 17:1 andra stycket 1'},
+{t:'typ',k:'e',n:2,q:'En kronofogde ska hämta utmätt egendom. Gäldenären riktar en pistol mot kronofogdens huvud på en meters håll och säger: ”Går du in här så dör du.” Vilket brott är utgångspunkten?',a:[
+ [gvht,'Hotet har påtagligt förstärkts med hjälp av vapen, vilket särskilt ska beaktas för grovt brott.'],
+ [vht,'Ett vapen som riktas mot tjänstemannen på nära håll gör hotet akut, och det talar för grovt brott.'],
+ [amt,'Det är ett hot om brottslig gärning och faller under 1 §.'],
+ [hif,'Det brottet gäller den som bara vägrar en förrättningsman tillträde.']],s:'BrB 17:1 andra stycket 2'},
+{t:'ovrigt',n:3,q:'En man skickar upprepade sms och röstmeddelanden till en socialtjänsthandläggare om att han ska skära halsen av henne, och en bild där han riktar en pistol mot kameran. Hon vet att han har ett våldskapital. Ingen av lagens kvalifikationsgrunder är direkt tillämplig. Hur bedömde HD brottet?',a:[
+ ['Som grovt, efter en helhetsbedömning','Omständigheterna var samlat lika försvårande som i de fall kvalifikationsgrunderna anger, trots att hoten framfördes på distans. Uppräkningen i lagen är inte uttömmande.'],
+ ['Som brott av normalgraden, eftersom ingen kvalifikationsgrund var uppfylld','HD gjorde en helhetsbedömning och fann brottet grovt.'],
+ ['Som grovt, eftersom bilden innebar att hotet påtagligt förstärktes med vapen','HD fann att just den grunden inte var tillämplig när hotet framfördes på distans.'],
+ ['Som angrepp mot tjänsteman','Det var hot om våld och föll under 1 §.']],s:'NJA 2025 s. 992'},
+{t:'ovrigt',n:1,q:'Vilka omständigheter ska särskilt beaktas vid bedömningen av om våld eller hot mot tjänsteman är grovt?',a:[
+ ['Våld av allvarligt slag, hot som påtagligt förstärkts med vapen, sprängämne eller vapenattrapp eller genom anspelning på ett våldskapital eller annars varit av allvarligt slag, eller att gärningen annars varit av särskilt hänsynslös eller farlig art','Det är uppräkningen i 17 kap. 1 § andra stycket.'],
+ ['Att tjänstemannen är polis','Yrket avgör inte graden.'],
+ ['Att gärningen begås på allmän plats','Det nämns inte i paragrafen.'],
+ ['Att gärningsmannen är berusad','Det nämns inte i paragrafen.']],s:'BrB 17:1 andra stycket'},
+{t:'ovrigt',n:3,q:'Vad krävs enligt HD för att en bild på ett vapen ska innebära att ett hot ”påtagligt har förstärkts med hjälp av vapen”?',a:[
+ ['Att vapnet gör att hotet framstår som särskilt akut eller överhängande, eftersom det närmast omedelbart kan verkställas','En bild som skickas på distans uppfyller normalt inte det.'],
+ ['Att vapnet syns på bild','Det räcker inte.'],
+ ['Att vapnet är laddat','Det är inte det avgörande. Också en vapenattrapp kan räcka.'],
+ ['Att vapnet har avfyrats','Något sådant krav finns inte.']],s:'NJA 2025 s. 992'}
+]);
+
+ny('v05-angrepp-mot-tjansteman',[
+{t:'typ',k:'f',n:2,q:'En man är missnöjd med ett beslut av en handläggare på kommunen. För att hämnas filmar han henne, lägger ut filmen på internet tillsammans med hennes hemadress och kränkande kommentarer, och hon mår mycket dåligt av det. Vilket brott pekar förarbetena på?',a:[
+ [amt,'En otillbörlig gärning som görs för att hämnas en åtgärd vid myndighetsutövningen och som medför lidande, skada eller annan olägenhet för tjänstemannen är angrepp mot tjänsteman. Förarbetena nämner just det här exemplet.'],
+ [vht,'Det förekommer varken våld eller besked om en brottslig gärning.'],
+ [fmt,'Förolämpning mot tjänsteman gäller nedsättande uttalanden riktade mot tjänstemannen. Här sprids uppgifter till andra.'],
+ ['Inget brott','Gärningen är otillbörlig, hämnas myndighetsutövning och medför lidande.']],s:'Prop. 2024/25:141 s. 113'},
+{t:'typ',k:'f',n:2,q:'En man har fått sitt körkort återkallat. Under flera veckor krypkör han sakta fram och tillbaka utanför handläggarens privata bostad för att visa sitt missnöje. Handläggaren och familjen blir oroliga och vågar inte gå ut. Vilket brott pekar förarbetena på?',a:[
+ [amt,'Att markera närvaro i tjänstemannens privata sfär för att hämnas ett beslut är en otillbörlig gärning som medför olägenhet. Förarbetena nämner krypkörning utanför bostaden som exempel.'],
+ [vht,'Han har inte använt våld eller uttalat något om en brottslig gärning.'],
+ [fmt,'Han har inte riktat något nedsättande uttalande mot handläggaren.'],
+ ['Inget brott','Gärningen är otillbörlig och medför olägenhet.']],s:'Prop. 2024/25:141 s. 113'},
+{t:'typ',k:'e',n:2,q:'En polis har gripit en man. Mannens bror vill hämnas och sticker hål på alla fyra däcken på polisens privata bil utanför hennes hem. Vilket brott tillämpas för angreppet på henne som tjänsteman?',a:[
+ [amt,'Han angriper tjänstemannen genom en brottslig gärning för att hämnas en åtgärd vid myndighetsutövningen. Då krävs inte att gärningen dessutom medför lidande eller olägenhet.'],
+ [vht,'Gärningen är varken våld på person eller ett besked om kommande brott.'],
+ [vmo,'Han hindrar inte något pågående ingripande.'],
+ [oir,'Övergrepp i rättssak skyddar den som har anmält, fört talan eller avgett utsaga.']],s:'BrB 17:2'},
+{t:'typ',k:'e',n:3,q:'En man är arg på en åklagare som har väckt åtal mot honom. För att hämnas ger han åklagarens tonårige son en örfil på väg hem från skolan. Vilket brott tillämpas för angreppet på åklagaren som tjänsteman?',a:[
+ [amt,'Bestämmelsen omfattar brottsliga gärningar mot tjänstemannens närstående som görs för att hämnas en åtgärd vid myndighetsutövningen. Våld mot en närstående faller under 2 §, inte 1 §. Dessutom döms särskilt för brottet mot sonen.'],
+ [vht,'1 § gäller våld mot tjänstemannen själv. Våld mot en närstående faller under 2 §.'],
+ [oir,'Åklagaren har inte avgett någon utsaga.'],
+ ['Bara brottet mot sonen','Också angreppet på åklagaren som tjänsteman är straffbart.']],s:'BrB 17:2; prop. 2024/25:141 s. 112–113'},
+{t:'grans',n:2,q:'Vad skiljer angrepp mot tjänsteman från våld eller hot mot tjänsteman?',a:[
+ ['Angrepp mot tjänsteman gäller andra gärningar än våld och hot om brottslig gärning mot tjänstemannen: andra brott, brott mot närstående och otillbörliga gärningar som medför lidande, skada eller olägenhet','Bestämmelsen i 2 § är subsidiär till 1 och 3 §§.'],
+ ['Angrepp gäller bara skriftliga hot','Hot om brottslig gärning faller under 1 § oavsett form.'],
+ ['Angrepp gäller bara poliser','Båda bestämmelserna gäller alla som utövar myndighet.'],
+ ['Angrepp kräver att tjänstemannen skadas','Vid en brottslig gärning krävs ingen skada.']],s:'BrB 17:1 och 17:2'},
+{t:'ovrigt',n:2,q:'Brottet i 17 kap. 2 § hette tidigare något annat. Vad?',a:[
+ ['Förgripelse mot tjänsteman','Namnet ändrades 2025 till angrepp mot tjänsteman, och maximistraffet höjdes från sex månader till två år.'],
+ ['Våldsamt motstånd','Det är ett eget brott i 4 §.'],
+ ['Missfirmelse mot tjänsteman','Det brottet finns inte längre.'],
+ ['Tjänstefel','Det är ett brott av tjänstemannen själv.']],s:'Prop. 2024/25:141 s. 112'},
+{t:'stadie',n:3,q:'Är försök till angrepp mot tjänsteman av normalgraden straffbart?',a:[
+ ['Ja, sedan 2025 är försök, förberedelse och stämpling straffbara också vid brott av normalgraden','Det framgår av 17 kap. 16 §.'],
+ ['Nej, bara vid grovt brott','Också normalgraden omfattas sedan 2025.'],
+ ['Nej, aldrig','Förstadierna är straffbara.'],
+ ['Bara försök','Också förberedelse och stämpling.']],s:'BrB 17:16; prop. 2024/25:141 s. 117'}
+]);
+
+ny('v05-grovt-angrepp-mot-tjansteman',[
+{t:'typ',k:'e',n:2,q:'En domare har dömt en gängmedlem. För att hämnas söker två män upp domarens make i parets hem, sparkar honom upprepade gånger i huvudet och bryter hans käke. Vilket brott är utgångspunkten för angreppet på domaren som tjänsteman?',a:[
+ [gamt,'Gärningen har innefattat våld av allvarligt slag mot tjänstemannens närstående, vilket särskilt ska beaktas för grovt brott.'],
+ [amt,'Våld av allvarligt slag mot en närstående talar för grovt brott.'],
+ [gvht,'1 § gäller våld mot tjänstemannen själv.'],
+ [goir,'Domaren har inte avgett någon utsaga.']],s:'BrB 17:2 tredje stycket 1'},
+{t:'typ',k:'e',n:2,q:'En tulltjänsteman har beslagtagit ett parti varor. För att hämnas bryter ägaren sig in i tulltjänstemannens bostad och slår sönder inredningen för 400 000 kronor. Vilket brott är utgångspunkten för angreppet på tulltjänstemannen?',a:[
+ [gamt,'Gärningen har avsett betydande värde och inneburit synnerligen kännbar skada, och den har skett efter inbrott i bostaden. Det ska särskilt beaktas för grovt brott.'],
+ [amt,'Värdet och intrånget i bostaden talar för grovt brott.'],
+ [vht,'Det är varken våld på person eller ett besked om kommande brott.'],
+ [omb,'Det brottet gäller egendom som är föremål för utmätning, beslag och liknande.']],s:'BrB 17:2 tredje stycket 3; prop. 2024/25:141 s. 114'},
+{t:'ovrigt',n:2,q:'När är ett värde enligt förarbetena ”betydande” vid grovt angrepp mot tjänsteman?',a:[
+ ['Värdet bör typiskt sett överstiga ett prisbasbelopp för att ensamt ha betydelse','Också affektionsvärde, skada på husdjur och att gärningen sker efter inbrott i bostaden kan beaktas.'],
+ ['Värdet ska överstiga fem prisbasbelopp','Förarbetena anger ett prisbasbelopp.'],
+ ['Värdet saknar betydelse','Betydande värde är en av kvalifikationsgrunderna.'],
+ ['Värdet ska överstiga 1 500 kronor','Det är gränsen för ringa stöld i butik.']],s:'Prop. 2024/25:141 s. 114'},
+{t:'straff',n:2,q:'Vilken straffskala har grovt angrepp mot tjänsteman?',a:[
+ ['Fängelse i lägst sex månader och högst sex år','Straffskalan skärptes 2025 från fängelse i högst fyra år.'],
+ ['Fängelse i högst fyra år','Det var straffskalan före 2025.'],
+ ['Fängelse i lägst ett år och sex månader och högst åtta år','Det är straffskalan för grovt våld eller hot mot tjänsteman.'],
+ ['Böter eller fängelse i högst två år','Det är straffskalan för brott av normalgraden.']],s:'BrB 17:2'}
+]);
+
+ny('forolampning-tjansteman',[
+{t:'typ',k:'f',n:2,q:'En polis kontrollerar en bilförare. Föraren riktar flera gånger grovt nedsättande ord om polisens hudfärg och ursprung mot honom, utan att det har något samband med smärta eller ett handgemäng. Vilket brott pekar förarbetena på?',a:[
+ [fmt,'Kränkande uttalanden som anspelar på någons etniska ursprung i samband med ett ingripande är ett exempel i förarbetena. De träffar tjänstemannen på ett personligt plan och är ägnade att kränka självkänslan eller värdigheten.'],
+ [vht,'Han har inte använt våld eller uttalat något om en brottslig gärning.'],
+ [amt,'Angrepp mot tjänsteman gäller i andra fall än dem som avses i 1 och 3 §§.'],
+ ['Inget brott, poliser får tåla det','En viss tolerans krävs, men inte mot opåkallade angrepp på ett personligt plan.']],s:'Prop. 2024/25:141 s. 115'},
+{t:'typ',k:'e',n:2,q:'En kvinna får nej på en ansökan hos Migrationsverket. Vid mötet spottar hon på golvet framför handläggaren och kallar henne under flera minuter upprepat för grovt nedsättande könsord, lugnt och med avsikt att såra. Vilket brott?',a:[
+ [fmt,'Hon riktar nedsättande uttalanden och förödmjukande beteende mot en tjänsteman vid myndighetsutövningen, och det är ägnat att kränka självkänslan eller värdigheten.'],
+ [vht,'Det förekommer varken våld eller besked om en brottslig gärning.'],
+ [amt,'Bestämmelsen i 2 § är subsidiär till 3 §.'],
+ ['Förolämpning enligt 5 kap. 3 §','När gärningen riktas mot en tjänsteman vid myndighetsutövningen tillämpas den särskilda bestämmelsen i 17 kap. 3 §.']],s:'BrB 17:3'},
+{t:'grans',n:2,q:'Två poliser bryter upp en mans armar på ryggen för att sätta på handfängsel. I handgemänget kallar han dem ”grisar” och ”svin”. Hur bedömde HD åtalet för förolämpning?',a:[
+ ['Åtalet ogillades, eftersom orden uttalades mer som uttryck för ilska och fysisk smärta än för att skymfa','Förarbetena till 17 kap. 3 § hänvisar till avgörandet: enstaka uttalanden i affekt bör inte vara brott.'],
+ ['Han dömdes, eftersom orden är skällsord','Orden kan vara förolämpande, men inte i den här situationen.'],
+ ['Åtalet ogillades, eftersom poliser inte kan förolämpas','Poliser kan förolämpas. Situationen avgjorde.'],
+ ['Han dömdes för våldsamt motstånd','Frågan gällde bara förolämpning.']],s:'NJA 2004 s. 331'},
+{t:'grans',n:2,q:'Vilken utgångspunkt gäller enligt HD för vad poliser i tjänst ska tåla av den som blir föremål för ett ingripande?',a:[
+ ['En viss tolerans mot att personen uttrycker sina känslor i mindre väl valda ordalag, men det finns en gräns','I målet hade den gränsen överskridits, och mannen dömdes för förolämpning.'],
+ ['Poliser ska tåla allt som sägs','Det finns en gräns.'],
+ ['Poliser ska inte behöva tåla några hårda ord','En viss tolerans förutsätts.'],
+ ['Bara skriftliga uttalanden kan vara brott','Muntliga uttalanden omfattas.']],s:'NJA 1994 s. 557'},
+{t:'atal',n:2,q:'Vilken åtalsregel gäller för förolämpning mot tjänsteman?',a:[
+ ['Allmänt åtal utan särskild åtalsprövning och utan krav på angivelse','Det skiljer brottet från förolämpning enligt 5 kap. 3 §, som i regel bara får åtalas av målsäganden.'],
+ ['Bara målsäganden får väcka åtal','Det gäller förolämpning enligt 5 kap.'],
+ ['Åklagaren får åtala bara efter angivelse','Någon angivelse krävs inte.'],
+ ['Åtal kräver regeringens tillstånd','Något sådant krav finns inte.']],s:'Prop. 2024/25:141 s. 115'},
+{t:'vem',n:3,q:'En elev kallar sin lärare grovt nedsättande saker under en lektion. Kan eleven dömas för förolämpning mot tjänsteman på den grunden att läraren är utbildningspersonal?',a:[
+ ['Nej, skyddet för utövare av samhällsnyttiga funktioner gäller bara 1 och 2 §§','Förolämpning mot tjänsteman i 3 § omfattas inte av 5 § andra stycket. Förolämpning enligt 5 kap. kan komma i fråga.'],
+ ['Ja, lärare har samma skydd som poliser','Skyddet för samhällsnyttiga funktioner omfattar inte 3 §.'],
+ ['Ja, om det sker inför klassen','Det avgör inte saken.'],
+ ['Nej, lärare har inget skydd alls i 17 kap.','De skyddas av 1 och 2 §§.']],s:'BrB 17:5'}
+]);
+
+ny('valdsamt-motstand',[
+{t:'typ',k:'p',n:1,q:'En butikskontrollant, som är väktare, griper en man som just har tagit varor utan att betala. Mannen sliter sig loss ur hennes grepp och springer. Hur bedömde hovrätten gärningen?',a:[
+ [vmo,'Att slita sig loss är att sätta sig till motvärn. Väktaren utförde bevakningstjänst och hade därför skydd enligt 17 kap. 5 § och lagen om bevakningsföretag.'],
+ [vht,'Han angrep henne inte med våld på person. Han satte sig till motvärn.'],
+ ['Inget brott, en butikskontrollant utövar inte myndighet','Väktare har enligt särskild föreskrift samma skydd.'],
+ [rym,'Han var inte intagen, häktad eller tagen i förvar.']],s:'RH 2019:1'},
+{t:'typ',k:'p',n:2,q:'Poliser ska kroppsbesiktiga en 15-åring som är skäligen misstänkt för ringa narkotikabrott. Han sparkar med benen, stretar med armarna och kränger med kroppen. Besiktningen görs i ett trapphus, vilket var fel eftersom den borde ha skett i ett avskilt rum. Hur bedömde HD hans ansvar?',a:[
+ [vmo,'HD dömde för våldsamt motstånd. Det fanns laglig grund för kroppsbesiktningen, och felet i hur den genomfördes gjorde inte motståndet straffritt.'],
+ ['Inget brott, eftersom polisen gjorde fel','Felet medförde inte frihet från ansvar.'],
+ [vht,'Det var motvärn, inte ett angrepp med våld på person.'],
+ [amt,'Våldsamt motstånd är den bestämmelse som träffar motvärn.']],s:'NJA 2025 s. 1321'},
+{t:'typ',k:'e',n:1,q:'En polis ska föra en omhändertagen man till polisbilen. Mannen spjärnar emot med fötterna, håller sig fast i ett räcke och vrider sig ur greppet, utan att slå eller sparka mot polisen. Vilket brott?',a:[
+ [vmo,'Han sätter sig till motvärn för att hindra tjänstemannen vid myndighetsutövningen, utan att angripa med våld på person.'],
+ [vht,'Han angriper inte polisen med våld. Han gör motstånd.'],
+ ['Inget brott','Att med kroppskraft sätta sig till motvärn är straffbart.'],
+ [fmt,'Han har inte sagt något nedsättande.']],s:'BrB 17:4'},
+{t:'typ',k:'e',n:2,q:'En ordningsvakt ska avlägsna en man från en tunnelbanestation. Mannen låser armarna runt en stolpe och sparkar ut i luften för att vakten inte ska komma åt honom, utan att träffa. Vilket brott?',a:[
+ [vmo,'Han försöker med våld hindra den som har skydd enligt 17 kap. 5 §. Ordningsvakter omfattas av 1–4 §§.'],
+ [vht,'Han träffar inte och angriper inte vakten. Han gör motstånd.'],
+ ['Inget brott, en ordningsvakt är inte polis','Ordningsvakter har samma skydd enligt särskild föreskrift.'],
+ [amt,'Motvärn träffas av 4 §.']],s:'BrB 17:4 och 17:5'},
+{t:'grans',n:2,q:'En person som ska gripas lägger sig ner på marken, gör sig tung och vägrar röra sig, utan att spjärna emot eller använda kroppskraft mot poliserna. Vilket brott?',a:[
+ ['Inget brott enligt 17 kap. 4 §','Våldsamt motstånd kräver att någon sätter sig till motvärn eller annars med våld försöker hindra tjänstemannen. Ren passivitet räcker inte.'],
+ [vmo,'Passivitet är inte motvärn eller våld.'],
+ [vht,'Inget våld förekommer.'],
+ [amt,'Passivitet är inte en brottslig eller otillbörlig gärning mot tjänstemannen.']],s:'BrB 17:4'},
+{t:'vem',n:3,q:'En patient spjärnar emot och vrider sig för att hindra en sjuksköterska från att ge en spruta, utan att slå. Kan patienten dömas för våldsamt motstånd på den grunden att sjuksköterskan är hälso- och sjukvårdspersonal?',a:[
+ ['Nej, skyddet för utövare av samhällsnyttiga funktioner gäller bara 1 och 2 §§','Våldsamt motstånd i 4 § omfattas inte av 5 § andra stycket.'],
+ ['Ja, vårdpersonal har samma skydd som poliser','Skyddet omfattar bara våld eller hot och angrepp mot tjänsteman.'],
+ ['Ja, om det sker på ett sjukhus','Platsen avgör inte.'],
+ ['Nej, vårdpersonal har inget skydd alls i 17 kap.','De skyddas av 1 och 2 §§.']],s:'BrB 17:5'},
+{t:'stadie',n:1,q:'Är försök till våldsamt motstånd straffbart?',a:[
+ ['Nej','17 kap. 16 § nämner inte våldsamt motstånd.'],
+ ['Ja','Brottet finns inte med i 17 kap. 16 §.'],
+ ['Ja, om tjänstemannen är polis','Någon sådan regel finns inte.'],
+ ['Bara förberedelse','Inget förstadium är straffbart.']],s:'BrB 17:16'}
+]);
+
+farre['grovt-vald-hot-tjansteman']='Minimistraffet höjdes 2025. Äldre praxis om gränsen (NJA 2024 s. 513) används inte som typexempel, bara två exempel direkt ur lagtexten.';
+farre['v05-angrepp-mot-tjansteman']='Bestämmelsen skrevs om 2025 och saknar praxis. Två exempel ur förarbetena och två som följer av lagtexten.';
+farre['v05-grovt-angrepp-mot-tjansteman']='Kvalifikationsgrunderna infördes 2025 och saknar praxis. Två exempel direkt ur lagtexten.';
+farre['forolampning-tjansteman']='Brottet infördes 2025 och saknar praxis. Ett exempel ur förarbetena och ett eget med upprepade, opåkallade uttalanden.';
+farre['valdsamt-motstand']='Två lästa avgöranden och två egna exempel med tydligt motvärn utan angrepp på person.';
+
+ny('v03-overgrepp-i-rattssak',[
+{t:'typ',k:'p',n:2,q:'En man är misstänkt för att ha slagit sin dotter. Dottern har i polisförhör också berättat om hans alkoholvanor. Han säger till henne att han ska använda våld mot henne om hon inte tar tillbaka uppgifterna om alkoholvanorna, som saknar betydelse för utredningen. Hur bedömde HD gärningen?',a:[
+ [oir,'HD dömde för övergrepp i rättssak. Bestämmelsen skyddar alla uppgifter i en utsaga, inte bara dem som har betydelse för utredningen.'],
+ ['Inget brott, uppgifterna saknade betydelse för utredningen','HD fann att bestämmelsen skyddar samtliga uppgifter i utsagan.'],
+ ['@v03-olaga-tvang','När syftet är att få någon att ändra en utsaga hos en myndighet tillämpas 17 kap. 10 §.'],
+ [vht,'Dottern är inte tjänsteman.']],s:'NJA 2017 s. 966'},
+{t:'typ',k:'p',n:2,q:'En kvinna har blivit slagen av sin sambo och lämnat uppgifter till polisen, som har gripit honom. Samma dag får hon ett sms från sambons vän, som är fastighetsskötare i huset: han ska personligen se till att hon står utan bostad om hon ”sätter dit” sambon. Hur bedömde HD gärningen?',a:[
+ [oir,'HD dömde för övergrepp i rättssak. Beskedet gällde en gärning som medför olägenhet, och det skickades för att hon hade lämnat uppgifter till polisen. Brottet bedömdes som mindre allvarligt, eftersom det var ett enstaka sms på impuls.'],
+ ['Inget brott, det gällde varken våld eller något brottsligt','Också hot om en gärning som medför lidande, skada eller olägenhet omfattas när det gäller den som har avgett utsaga.'],
+ [goir,'Brottet bedömdes tvärtom som mindre allvarligt.'],
+ ['@ofredande','När angreppet görs för att någon har avgett utsaga hos en myndighet tillämpas 17 kap. 10 §.']],s:'HD:s dom den 16 december 2026 i mål B 8708-24'},
+{t:'typ',k:'e',n:1,q:'En man ska vittna i en rättegång om en knivskärning. Dagen före ställer sig den åtalades bror i vägen för honom, tar ett grepp om hans jacka och säger: ”Vittnar du i morgon slår jag sönder dig.” Vilket brott?',a:[
+ [oir,'Han angriper vittnet med våld och hot om våld för att hindra honom från att avlägga vittnesmål.'],
+ ['@v03-olaga-tvang','När syftet är att hindra ett vittnesmål tillämpas den särskilda bestämmelsen i 17 kap. 10 §.'],
+ [sab,'Skyddande av brottsling gäller den som döljer gärningsmannen eller undanröjer bevis, inte den som angriper ett vittne.'],
+ [vht,'Vittnet är inte tjänsteman.']],s:'BrB 17:10'},
+{t:'typ',k:'e',n:1,q:'En kvinna har anmält sin granne för att ha slagit henne. När grannen får veta det söker han upp henne och ger henne ett knytnävsslag i ansiktet ”för anmälan”. Vilket brott tillämpas utöver det för själva slaget?',a:[
+ [oir,'Han angriper henne med våld för att hon har gjort en anmälan. Bestämmelsen gäller både hämnd för en åtgärd och försök att hindra den.'],
+ ['Inget ytterligare brott','Angreppet på grund av anmälan är ett eget brott.'],
+ [amt,'Kvinnan är inte tjänsteman.'],
+ [sab,'Han döljer ingen och undanröjer inga bevis.']],s:'BrB 17:10'},
+{t:'typ',k:'e',n:2,q:'En målsägande ska höras i tingsrätten nästa vecka. Den åtalades vän skickar ett meddelande till henne: ”Säger du ett ord i rätten lägger jag ut dina nakenbilder till hela din släkt.” Vilket brott?',a:[
+ [oir,'Han angriper henne med hot om en gärning som medför lidande, för att hindra henne från att avge en utsaga vid förhör. Det räcker enligt andra meningen i bestämmelsen.'],
+ ['@v03-olaga-tvang','När syftet är att hindra en utsaga inför domstol tillämpas 17 kap. 10 §.'],
+ ['Inget brott, det gällde inte våld','Också hot om annan gärning som medför lidande, skada eller olägenhet omfattas.'],
+ ['@v03-utpressning','Han kräver ingen ekonomisk fördel.']],s:'BrB 17:10'},
+{t:'typ',k:'e',n:2,q:'En butiksägare har vittnat mot en man som dömts för att med kniv ha tvingat till sig dagskassan. När mannen har avtjänat straffet går han in i butiken, välter omkull hyllorna och slår sönder kassan ”för vittnesmålet”. Vilket brott tillämpas utöver det för förstörelsen?',a:[
+ [oir,'Han angriper butiksägaren med en gärning som medför skada, för att butiksägaren har avlagt vittnesmål.'],
+ ['Inget ytterligare brott','Hämnd för ett vittnesmål är ett eget brott.'],
+ [amt,'Butiksägaren är inte tjänsteman.'],
+ [omb,'Det brottet gäller egendom som är föremål för utmätning, beslag och liknande.']],s:'BrB 17:10'},
+{t:'grans',n:3,q:'En man presenterar sig för en borgenär som representant för en känd organisation och erbjuder sig att betala en skuld om en utsaga i en rättegång tas tillbaka. Han uttalar inget hot och anspelar inte på våld. Hur bedömde HD åtalet för övergrepp i rättssak?',a:[
+ ['Han frikändes, eftersom agerandet inte innefattade något angrepp eller hot om angrepp','Ett erbjudande om betalning är inte ett angrepp i bestämmelsens mening.'],
+ ['Han dömdes, eftersom han försökte påverka en utsaga','Det krävs ett angrepp med våld, hot eller annan gärning som medför lidande, skada eller olägenhet.'],
+ ['Han dömdes för grovt brott','Han frikändes från åtalet.'],
+ ['Han dömdes för försök','Han frikändes helt från åtalet i den delen.']],s:'NJA 2012 s. 614'},
+{t:'grans',n:3,q:'En åtalad kallar ett vittne för ”hora” och ”hund” på grund av vittnesmålet, utan hot. Hur bedömde hovrätten åtalet för övergrepp i rättssak?',a:[
+ ['Åtalet ogillades: en förolämpning är inte en sådan annan gärning som medför lidande, skada eller olägenhet','Gärningen var bara förolämpning, som målsäganden själv får åtala.'],
+ ['Han dömdes för övergrepp i rättssak','Hovrätten ogillade åtalet.'],
+ ['Han dömdes för förolämpning','Det gick inte, eftersom förolämpning inte hörde under allmänt åtal.'],
+ ['Han dömdes för ofredande','Åtalet ogillades.']],s:'RH 2021:4'},
+{t:'ovrigt',n:3,q:'En man angriper samma kvinna med våld och tvång vid flera tillfällen med en eller ett par veckors mellanrum under tre månader, varje gång för att få henne att ta tillbaka uppgifter i en våldtäktsdom. Hur bedömde HD antalet brott?',a:[
+ ['Varje gärning var ett särskilt brott','Mellan gärningarna fanns klara tidsmässiga uppehåll, och de ingick inte i en från början sammanhållen brottsplan.'],
+ ['Allt var ett enda brott, eftersom syftet var detsamma','Samma syfte räckte inte.'],
+ ['Allt var ett enda grovt brott','HD dömde för flera brott av normalgraden i stället för ett grovt.'],
+ ['Bara den allvarligaste gärningen var brott','Var och en uppfyllde rekvisiten.']],s:'NJA 2019 s. 747'},
+{t:'grans',n:2,q:'När kan övergrepp i rättssak enligt HD bedömas som mindre allvarligt?',a:[
+ ['Bara i begränsade undantagsfall, för de minst straffvärda fallen','Utgångspunkten är i de flesta fall brott av normalgraden. Särskild hänsyn tas till förbrottets straffvärde och hotets allvar.'],
+ ['Så snart inget våld har använts','Också hot bedöms normalt som brott av normalgraden.'],
+ ['Aldrig','Lagen har en särskild straffskala för mindre allvarliga fall.'],
+ ['När målsäganden inte ändrar sin utsaga','Det avgör inte graden.']],s:'HD:s dom den 16 december 2026 i mål B 8708-24'},
+{t:'stadie',n:2,q:'Vilka förstadier till övergrepp i rättssak är straffbara?',a:[
+ ['Försök, förberedelse och stämpling','Det framgår av 17 kap. 16 §.'],
+ ['Bara försök','Också förberedelse och stämpling.'],
+ ['Inga','Tre förstadier är straffbara.'],
+ ['Bara vid grovt brott','Också normalgraden omfattas.']],s:'BrB 17:16'}
+]);
+
+ny('v03-grovt-overgrepp-i-rattssak',[
+{t:'typ',k:'e',n:1,q:'Ett vittne ska höras i ett mål om grovt narkotikabrott. Två män för in vittnet i en bil, trycker en pistol mot hans tinning och säger att han skjuts om han vittnar. Vilket brott är utgångspunkten?',a:[
+ [goir,'Hotet har påtagligt förstärkts med hjälp av vapen, vilket särskilt ska beaktas för grovt brott.'],
+ [oir,'Ett vapen mot tinningen talar för grovt brott.'],
+ [gvht,'Vittnet är inte tjänsteman.'],
+ [sab,'De angriper ett vittne. De döljer ingen.']],s:'BrB 17:10 tredje stycket 3'},
+{t:'typ',k:'e',n:2,q:'En kvinna har vittnat mot en man som dömts för att ha slagit en annan man svårt. För att hämnas sparkar mannens vänner henne upprepade gånger i huvudet när hon ligger ner. Hon får skallfraktur. Vilket brott är utgångspunkten för angreppet på grund av vittnesmålet?',a:[
+ [goir,'Gärningen har innefattat våld av allvarligt slag, vilket särskilt ska beaktas för grovt brott.'],
+ [oir,'Våld av allvarligt slag talar för grovt brott.'],
+ [gamt,'Kvinnan är inte tjänsteman.'],
+ ['Inget särskilt brott utöver våldet','Angreppet på grund av vittnesmålet är ett eget brott.']],s:'BrB 17:10 tredje stycket 2'},
+{t:'typ',k:'e',n:3,q:'Inför en rättegång mot ledaren för ett kriminellt nätverk söker en man upp det enda vittnet och säger: ”Du vet vilka vi är och vad vi har gjort med andra som har pratat.” Vittnet känner till nätverkets våld. Vilket brott är utgångspunkten?',a:[
+ [goir,'Hotet har påtagligt förstärkts genom anspelning på ett våldskapital, vilket särskilt ska beaktas för grovt brott.'],
+ [oir,'Anspelningen på våldskapitalet talar för grovt brott.'],
+ ['Inget brott, inget uttryckligt våld nämndes','Också förtäckta hot omfattas.'],
+ [gvht,'Vittnet är inte tjänsteman.']],s:'BrB 17:10 tredje stycket 3'},
+{t:'ovrigt',n:1,q:'Vilka omständigheter ska särskilt beaktas vid bedömningen av om övergrepp i rättssak är grovt?',a:[
+ ['Betydande men eller risk för det för det allmänna eller någon enskild, våld av allvarligt slag, hot som påtagligt förstärkts med vapen, sprängämne eller vapenattrapp eller genom anspelning på ett våldskapital, eller att gärningen annars varit särskilt hänsynslös eller farlig','Det är uppräkningen i 17 kap. 10 § tredje stycket.'],
+ ['Att förbrottet har fängelse i straffskalan','Det nämns inte.'],
+ ['Att den angripne är målsägande','Det nämns inte.'],
+ ['Att gärningen sker i en domstolsbyggnad','Det nämns inte.']],s:'BrB 17:10'},
+{t:'straff',n:2,q:'Vilken straffskala har grovt övergrepp i rättssak?',a:[
+ ['Fängelse i lägst två och högst åtta år','Brott av normalgraden har fängelse i lägst sex månader och högst fyra år.'],
+ ['Fängelse i lägst sex månader och högst fyra år','Det är straffskalan för normalgraden.'],
+ ['Fängelse i högst ett år','Det är straffskalan för mindre allvarligt brott.'],
+ ['Fängelse i lägst ett och högst sex år','Det är straffskalan för grovt skyddande av brottsling.']],s:'BrB 17:10'}
+]);
+
+ny('v03-skyddande-av-brottsling',[
+{t:'typ',k:'e',n:1,q:'En man har just knivskurit en annan på en fest. Hans vän, som såg allt, gömmer honom i sin källare i en vecka och säger till polisen att han inte vet var mannen är. Vilket brott?',a:[
+ [sab,'Han döljer den som har begått brott och motverkar att han lagförs.'],
+ [ffl,'Det brottet gäller den som hjälper en frihetsberövad att komma lös.'],
+ ['Medhjälp till knivskärningen','Hjälpen gavs efter brottet. Medhjälp kräver att man främjar själva gärningen.'],
+ [oir,'Han angriper ingen som har anmält eller vittnat.']],s:'BrB 17:11'},
+{t:'typ',k:'e',n:1,q:'En kvinna vet att hennes kollega har kört på en cyklist och smitit. Hon hjälper honom att tvätta bort blodet från bilen och byta den spruckna strålkastaren innan polisen hinner dit. Vilket brott?',a:[
+ [sab,'Hon undanröjer bevis och motverkar att brottet upptäcks.'],
+ ['Inget brott, hon var inte med vid olyckan','Att undanröja bevis efteråt är ett eget brott.'],
+ ['Medhjälp till brottet','Hjälpen gavs efter brottet.'],
+ [omb,'Bilen var inte beslagtagen.']],s:'BrB 17:11'},
+{t:'typ',k:'e',n:2,q:'En man har med pistol tvingat till sig kassan i en butik. En bekant, som vet vad som har hänt, kör honom samma kväll till färjan och betalar biljetten så att han kan lämna landet. Vilket brott?',a:[
+ [sab,'Han hjälper den som har begått brott att komma undan.'],
+ [ffl,'Rånaren var inte frihetsberövad.'],
+ ['Medhjälp till brottet i butiken','Hjälpen gavs efter att brottet var avslutat.'],
+ ['@v03-haleri','Han tar ingen befattning med bytet.']],s:'BrB 17:11'},
+{t:'grans',n:2,q:'En kvinna uppger i polisförhör, som inte hålls under ed, att hon var tillsammans med en misstänkt vid tiden för brottet. Uppgiften är falsk och syftar till att ge honom alibi. Hur bedömde HD åtalet för skyddande av brottsling?',a:[
+ ['Gärningen var inte brottslig','Bestämmelsen gäller åtgärder som gör att polisen inte får tag på gärningsmannen eller att bevis undanröjs. Falska uppgifter som bara påverkar bevisläget är straffbara först om de lämnas under ed.'],
+ ['Hon dömdes för skyddande av brottsling','HD fann att gärningen inte var brott.'],
+ ['Hon dömdes för mened','Förhöret hölls inte under ed.'],
+ ['Hon dömdes för grovt brott','Gärningen var inte brottslig.']],s:'NJA 2019 s. 294'},
+{t:'grans',n:3,q:'En far och en bror följer med i bilen när sonen flyr mot utlandet efter ett mycket allvarligt brott. De är inte drivande och förstör inga bevis. De står honom mycket nära. Hur bedömde HD deras ansvar?',a:[
+ ['Gärningarna var ringa och därmed inte brott','Med hänsyn till det nära släktskapet och att de inte hade vidtagit några aktiva eller avancerade åtgärder var gärningarna straffria enligt 17 kap. 11 § femte stycket.'],
+ ['De dömdes för skyddande av brottsling','HD frikände dem.'],
+ ['De dömdes för grovt brott','HD frikände dem.'],
+ ['Deras närvaro omfattades inte alls av bestämmelsen','Närvaron föll in under bestämmelsen, men gärningarna var ringa.']],s:'NJA 2015 s. 31'},
+{t:'grans',n:3,q:'En man tar emot förseglade paket åt en bekant. Efteråt får han veta att de innehåller narkotika. Han vägrar förvara dem, uppmanar förgäves den bekante att hämta dem och lämnar fyra dagar senare paketen till polisen. Hur bedömde HD hans ansvar?',a:[
+ ['Han frikändes, eftersom han hade rätt till ett skäligt rådrum','Han hade oförskyllt hamnat i en svår situation, och dröjsmålet på fyra dagar ledde inte till ansvar.'],
+ ['Han dömdes för skyddande av brottsling','HD frikände honom.'],
+ ['Han dömdes för narkotikabrott','HD frikände honom.'],
+ ['Han dömdes för häleri','HD frikände honom.']],s:'NJA 2003 s. 361'},
+{t:'vem',n:2,q:'En kvinna hjälper en man att gömma sig. Hon inser inte att han har begått brott, men hon hade skälig anledning att anta det. Vad gäller?',a:[
+ ['Hon kan dömas till böter','Den som inte insåg men hade skälig anledning att anta att den andre var brottslig döms till böter.'],
+ ['Hon kan inte dömas, eftersom uppsåt saknas','Bestämmelsen har en oaktsamhetsvariant.'],
+ ['Hon döms som om hon hade haft uppsåt','Straffet är då bara böter.'],
+ ['Hon döms för medhjälp','Hjälpen gavs efter brottet.']],s:'BrB 17:11 fjärde stycket'},
+{t:'stadie',n:2,q:'Vilka förstadier till skyddande av brottsling är straffbara?',a:[
+ ['Försök, förberedelse och stämpling','Det framgår av 17 kap. 16 §.'],
+ ['Bara försök','Också förberedelse och stämpling.'],
+ ['Inga','Tre förstadier är straffbara.'],
+ ['Bara vid grovt brott','Också normalgraden omfattas.']],s:'BrB 17:16'}
+]);
+
+ny('v04-grovt-skyddande-av-brottsling',[
+{t:'typ',k:'p',n:2,q:'Två personer får veta att en bekant har dödat en man. De diskuterar i flera timmar hur de ska hjälpa honom och hjälper sedan till att skaffa undan liket. Hur bedömde hovrätten gärningen?',a:[
+ [gsab,'Hovrätten dömde för grovt brott. De visste att en människa hade bragts om livet och hjälpte efter överläggning till att undanröja det viktigaste beviset.'],
+ [sab,'Hovrätten ändrade rubriceringen till grovt brott.'],
+ ['Medhjälp till mord','Hjälpen gavs efter att brottet var avslutat.'],
+ ['Brott mot griftefrid','De dömdes för att ha motverkat att brottet upptäcktes.']],s:'RH 1999:49'},
+{t:'typ',k:'e',n:2,q:'Efter en dödsskjutning i en gängkonflikt bränner en man på uppdrag flyktbilen, förstör vapnet och ordnar en lägenhet utomlands åt skytten, som därför inte kan gripas på flera år. Vilket brott är utgångspunkten?',a:[
+ [gsab,'Det har uppkommit betydande men för det allmänna, eftersom utredningen av ett mycket allvarligt brott har försvårats kraftigt, och gärningen har varit av särskilt farlig art.'],
+ [sab,'Omfattningen och följderna talar för grovt brott.'],
+ ['Medhjälp till mord','Hjälpen gavs efter brottet.'],
+ [gffl,'Skytten var inte frihetsberövad.']],s:'BrB 17:11 tredje stycket'},
+{t:'ovrigt',n:1,q:'Vilka omständigheter ska särskilt beaktas vid bedömningen av om skyddande av brottsling är grovt?',a:[
+ ['Att det har uppkommit eller funnits risk för betydande men för det allmänna, eller att gärningen annars har varit av särskilt farlig art','Det är uppräkningen i 17 kap. 11 § tredje stycket.'],
+ ['Att gärningsmannen är släkt med den som skyddas','Släktskap talar tvärtom för att gärningen kan vara ringa.'],
+ ['Att gärningen begås utomlands','Det nämns inte.'],
+ ['Att brottet som skyddas är ett förmögenhetsbrott','Det nämns inte.']],s:'BrB 17:11'}
+]);
+
+ny('v04-rymning',[
+{t:'typ',k:'e',n:1,q:'En man som avtjänar ett fängelsestraff klättrar en natt över anstaltens stängsel och försvinner. Vilket brott?',a:[
+ [rym,'Den som är intagen i kriminalvårdsanstalt och rymmer därifrån döms för rymning. Brottet infördes 2026.'],
+ ['Inget brott, att rymma är inte straffbart','Sedan 2026 är rymning ett brott.'],
+ [ffl,'Det brottet gäller den som hjälper någon annan.'],
+ [vmo,'Han gjorde inget motstånd mot någon tjänsteman.']],s:'BrB 17:12'},
+{t:'typ',k:'e',n:1,q:'En häktad man förs till sjukhus för en undersökning. När kriminalvårdarna tittar bort springer han ut genom en sidodörr och försvinner. Vilket brott?',a:[
+ [rym,'Den som är häktad och rymmer från någon under vars uppsikt han står på grund av frihetsberövandet döms för rymning.'],
+ ['Inget brott, han var inte i häktet','Bestämmelsen gäller också rymning från den som har uppsikt över den frihetsberövade.'],
+ [vmo,'Han använde inget våld och gjorde inget motvärn.'],
+ [omb,'Det brottet gäller egendom, försegling och liknande.']],s:'BrB 17:12'},
+{t:'typ',k:'e',n:2,q:'En man är tagen i förvar enligt utlänningslagen i väntan på utvisning. Han bryter upp ett fönster på förvaret och tar sig ut. Vilket brott?',a:[
+ [rym,'Också den som är tagen i förvar enligt utlänningslagen och rymmer från förvaret omfattas.'],
+ ['Inget brott, förvar är inte ett straff','Bestämmelsen räknar upp förvar enligt utlänningslagen.'],
+ [ffl,'Han hjälpte ingen annan.'],
+ ['@olaga-intrang','Han tog sig ut, inte in.']],s:'BrB 17:12'},
+{t:'grans',n:2,q:'En man är gripen av polis på gatan, men ännu inte häktad, och springer från poliserna. Omfattas han av bestämmelsen om rymning?',a:[
+ ['Nej, bestämmelsen gäller den som är intagen i anstalt eller ungdomshem, intagen i häkte eller arrest i väntan på förpassning dit, häktad eller tagen i förvar enligt utlänningslagstiftningen','En gripen som inte är häktad finns inte med i uppräkningen.'],
+ ['Ja, alla frihetsberövade omfattas','Uppräkningen är begränsad.'],
+ ['Ja, om han är misstänkt för ett allvarligt brott','Det avgör inte.'],
+ ['Ja, om han använder våld','Våld kan vara ett annat brott, men det gör inte gärningen till rymning.']],s:'BrB 17:12'},
+{t:'stadie',n:2,q:'Är försök till rymning straffbart?',a:[
+ ['Ja','Försök till rymning och grov rymning är straffbart enligt 17 kap. 16 §.'],
+ ['Nej','Försök är straffbart.'],
+ ['Bara vid grov rymning','Också normalgraden omfattas.'],
+ ['Bara förberedelse','Det är försök som är straffbart.']],s:'BrB 17:16'}
+]);
+
+ny('v04-grov-rymning',[
+{t:'typ',k:'e',n:2,q:'En intagen har under flera månader planerat sin flykt med hjälp utifrån. En natt spränger medhjälpare anstaltens yttergrind, och han hämtas av en väntande bil med bytta registreringsskyltar. Vilket brott är utgångspunkten för den intagne?',a:[
+ [grym,'Gärningen har föregåtts av noggrann planering och varit organiserad, och den har varit av särskilt farlig art.'],
+ [rym,'Planeringen, organisationen och sprängningen talar för grovt brott.'],
+ [gffl,'Det brottet gäller dem som hjälper honom.'],
+ [vht,'Han angrep ingen tjänsteman.']],s:'BrB 17:12 andra stycket'},
+{t:'ovrigt',n:1,q:'Vilka omständigheter ska särskilt beaktas vid bedömningen av om en rymning är grov?',a:[
+ ['Att gärningen har föregåtts av noggrann planering eller varit organiserad, eller annars har varit av särskilt hänsynslös eller farlig art','Det är uppräkningen i 17 kap. 12 § andra stycket.'],
+ ['Att den intagne avtjänar ett långt straff','Det nämns inte.'],
+ ['Att rymningen sker nattetid','Det nämns inte.'],
+ ['Att den intagne är borta mer än en vecka','Det nämns inte.']],s:'BrB 17:12'}
+]);
+
+ny('v03-framjande-av-flykt',[
+{t:'typ',k:'p',n:2,q:'En kvinna besöker sin häktade fästman och tar med en pistol till häktet för att han med den ska kunna ta sig ut. Hon släpps in i byggnaden men ska kroppsvisiteras, och pistolen når honom aldrig. Hur bedömde HD gärningen?',a:[
+ ['Försök till främjande av flykt','Försökspunkten var nådd, och det var inte uteslutet att brottet kunde fullbordas. Att hon var förlovad med honom gjorde inte gärningen straffri.'],
+ ['Inget brott, hon kom aldrig in med vapnet','Försök är straffbart.'],
+ [sab,'Han var frihetsberövad, och då gäller bestämmelsen om att hjälpa någon att komma lös.'],
+ [rym,'Det brottet begås av den frihetsberövade själv.']],s:'NJA 1990 s. 354'},
+{t:'typ',k:'e',n:1,q:'En man lämnar under ett besök på en anstalt över en bågfil till en intagen vän, som sågar av gallret och tar sig ut. Vilket brott begår besökaren?',a:[
+ [ffl,'Han hjälper den som är intagen att komma lös.'],
+ [rym,'Det brottet begås av den intagne själv.'],
+ [sab,'När den som hjälps är frihetsberövad gäller den särskilda bestämmelsen i 12 a §.'],
+ [omb,'Det brottet gäller egendom, försegling och liknande.']],s:'BrB 17:12 a'},
+{t:'typ',k:'e',n:2,q:'En intagen har avvikit från en anstalt. En bekant, som vet om det, låter honom mot betalning bo gömd i sin sommarstuga i två månader. Vilket brott?',a:[
+ [ffl,'Den som efter att en frihetsberövad har avvikit främjar flykten genom att dölja honom döms för främjande av rymning eller flykt. Om gärningen är ringa är den inte brott.'],
+ [rym,'Det brottet begås av den som själv rymmer.'],
+ ['Inget brott, den bekante hjälpte inte till med själva rymningen','Också den som döljer den som har avvikit omfattas.'],
+ [oir,'Ingen som har anmält eller vittnat angrips.']],s:'BrB 17:12 a'},
+{t:'stadie',n:2,q:'Vilka förstadier till främjande av rymning eller flykt är straffbara?',a:[
+ ['Försök och förberedelse','Stämpling nämns inte för det här brottet i 17 kap. 16 §.'],
+ ['Försök, förberedelse och stämpling','Stämpling är inte straffbar för det här brottet.'],
+ ['Bara försök','Också förberedelse.'],
+ ['Inga','Två förstadier är straffbara.']],s:'BrB 17:16'}
+]);
+
+ny('v04-grovt-framjande-av-rymning-eller-flykt',[
+{t:'typ',k:'e',n:2,q:'En grupp planerar i veckor att frita en dömd man under en sjukhustransport. De tvingar med två bilar transporten av vägen och tar med sig mannen. Vilket brott är utgångspunkten för fritagningen som sådan?',a:[
+ [gffl,'Gärningen har föregåtts av noggrann planering och varit organiserad, och den har varit av särskilt hänsynslös och farlig art.'],
+ [ffl,'Planeringen, organisationen och farligheten talar för grovt brott.'],
+ [grym,'Det brottet begås av den frihetsberövade själv.'],
+ [gsab,'Mannen var frihetsberövad, och då gäller bestämmelsen om fritagning.']],s:'BrB 17:12 a andra stycket'},
+{t:'straff',n:2,q:'Vilken straffskala har grovt främjande av rymning eller flykt?',a:[
+ ['Fängelse i lägst sex månader och högst fyra år','Brott av normalgraden har böter eller fängelse i högst ett år.'],
+ ['Böter eller fängelse i högst ett år','Det är straffskalan för normalgraden.'],
+ ['Fängelse i lägst ett och högst sex år','Det är straffskalan för grovt skyddande av brottsling.'],
+ ['Fängelse i lägst två och högst åtta år','Det är straffskalan för grovt övergrepp i rättssak.']],s:'BrB 17:12 a'}
+]);
+
+ny('v15-cover-overtradelse-av-myndighets-bud',[
+{t:'typ',k:'e',n:1,q:'Kronofogden har utmätt en mans bil och låtit den stå kvar hos honom. Mannen säljer bilen till en granne. Vilket brott enligt 17 kap.?',a:[
+ [omb,'Han förfogar olovligen över egendom som är föremål för utmätning.'],
+ [hif,'Det brottet gäller den som vägrar en förrättningsman tillträde.'],
+ ['Inget brott, bilen var fortfarande hans','Utmätningen innebär ett förbud mot att förfoga över egendomen.'],
+ [amt,'Han angriper inte kronofogden.']],s:'BrB 17:13 första stycket'},
+{t:'typ',k:'e',n:1,q:'Polisen har förseglat dörren till en lägenhet där ett brott har begåtts. En granne bryter förseglingen och går in för att titta. Vilket brott?',a:[
+ [omb,'Han skadar en myndighets försegling och öppnar olovligen det som myndigheten har tillslutit.'],
+ ['@hemfridsbrott','Det särskilda med gärningen är att han bryter myndighetens försegling.'],
+ [sab,'Det framgår inte att han undanröjer bevis för att hjälpa någon.'],
+ [hif,'Det brottet gäller den som vägrar en förrättningsman tillträde.']],s:'BrB 17:13 första stycket'},
+{t:'typ',k:'e',n:2,q:'Polisen har tagit en dator i beslag men lämnat den kvar hos ägaren med förbud att röra den. Ägaren raderar hårddisken. Vilket brott enligt 17 kap. 13 §?',a:[
+ [omb,'Han förfogar olovligen över och skadar egendom som är föremål för beslag.'],
+ [hif,'Det brottet gäller den som vägrar en förrättningsman tillträde.'],
+ ['Inget brott, datorn var hans','Beslaget innebär ett förbud mot att förfoga över egendomen.'],
+ [vmo,'Han gör inget motvärn mot någon tjänsteman.']],s:'BrB 17:13 första stycket'},
+{t:'straff',n:1,q:'Vilket straff kan följa på överträdelse av myndighets bud?',a:[
+ ['Böter eller fängelse i högst ett år','Hindrande av förrättning i samma paragraf har bara böter.'],
+ ['Böter','Det är straffet för hindrande av förrättning.'],
+ ['Fängelse i högst två år','Maximistraffet är ett år.'],
+ ['Böter eller fängelse i högst sex månader','Maximistraffet är ett år.']],s:'BrB 17:13'}
+]);
+
+ny('v15-cover-hindrande-av-forrattning',[
+{t:'typ',k:'e',n:1,q:'En kronofogde kommer till en gäldenärs bostad för en utmätningsförrättning och har rätt att komma in. Gäldenären ställer sig i dörren, låser och vägrar släppa in honom, utan våld. Vilket brott?',a:[
+ [hif,'Den som vägrar ett inträde som en förrättningsman har rätt att kräva döms för hindrande av förrättning.'],
+ [vmo,'Han använder inget våld och sätter sig inte till motvärn.'],
+ [omb,'Det brottet gäller förfogande över utmätt egendom, brutna förseglingar och liknande.'],
+ ['Inget brott','Vägran är straffbar när förrättningsmannen har rätt att komma in.']],s:'BrB 17:13 andra stycket'},
+{t:'typ',k:'e',n:2,q:'En inspektör har enligt lag rätt att få tillträde till en restaurangs kök för tillsyn. Ägaren vägrar öppna dörren till köket och säger att inspektören får komma en annan dag. Han använder inget våld. Vilket brott?',a:[
+ [hif,'Han vägrar ett inträde som förrättningsmannen har rätt att kräva.'],
+ [vmo,'Våldsamt motstånd kräver motvärn eller våld.'],
+ [amt,'Han angriper inte inspektören.'],
+ [omb,'Inget är utmätt, beslagtaget eller förseglat.']],s:'BrB 17:13 andra stycket'},
+{t:'grans',n:2,q:'Vad skiljer hindrande av förrättning från våldsamt motstånd?',a:[
+ ['Hindrande av förrättning är att vägra förrättningsmannen inträde. Våldsamt motstånd kräver motvärn eller annat våld','Den som bara låser dörren begår inte våldsamt motstånd.'],
+ ['Hindrande av förrättning kräver våld','Det är tvärtom.'],
+ ['Våldsamt motstånd gäller bara poliser','Det gäller alla som utövar myndighet.'],
+ ['Det är samma brott','De har olika rekvisit och straffskalor.']],s:'BrB 17:4 och 17:13'}
+]);
+
+ny('v03-foregivande-av-allman-stallning',[
+{t:'typ',k:'e',n:1,q:'En man stoppar en bilist på en landsväg, visar upp en hemgjord bricka, säger att han är polis och kräver att få se körkortet. Han är inte polis. Vilket brott?',a:[
+ [fas,'Han ger sig obehörigen ut för att utöva myndighet.'],
+ ['@bedrageri','Han förmår inte bilisten till någon disposition som innebär ekonomisk skada.'],
+ ['@v03-olaga-tvang','Han använder varken våld eller hot.'],
+ ['Inget brott','Att obehörigen ge sig ut för att utöva myndighet är straffbart.']],s:'BrB 17:15'},
+{t:'typ',k:'e',n:1,q:'En man köper en komplett polisuniform med tjänstetecken på nätet och går omkring i den på stan, så att människor tror att han är polis. Vilket brott?',a:[
+ [fas,'Den som obehörigen bär uniform eller tjänstetecken som ger sken av att han tillhör en kår i det allmännas tjänst döms för brottet.'],
+ ['Inget brott, han utövade ingen myndighet','Också att obehörigen bära uniformen omfattas.'],
+ ['@bedrageri','Ingen förmögenhetsöverföring sker.'],
+ [amt,'Han angriper ingen tjänsteman.']],s:'BrB 17:15'},
+{t:'typ',k:'e',n:2,q:'En kvinna ringer på hos en granne, säger att hon kommer från kronofogden och ska ”inventera” lägenheten inför en utmätning. Hon arbetar inte där och vill bara se sig om. Vilket brott?',a:[
+ [fas,'Hon ger sig obehörigen ut för att utöva myndighet.'],
+ ['@hemfridsbrott','Hon släpps in. Det som är brottsligt är att hon utger sig för att utöva myndighet.'],
+ ['@bedrageri','Ingen förmögenhetsöverföring sker.'],
+ [hif,'Det brottet begås mot en verklig förrättningsman.']],s:'BrB 17:15'},
+{t:'grans',n:2,q:'En skådespelare bär polisuniform under en filminspelning på en gata, med tillstånd och tydligt som en del av inspelningen. Begår han föregivande av allmän ställning?',a:[
+ ['Nej, bärandet är inte obehörigt','Brottet kräver att någon obehörigen bär uniformen eller ger sig ut för att utöva myndighet.'],
+ ['Ja, alla som bär polisuniform utan att vara poliser begår brottet','Det krävs att det sker obehörigen.'],
+ ['Ja, om någon tror att han är polis','Det avgörande är att bärandet inte är obehörigt.'],
+ ['Ja, men det är ringa','Någon ringa form finns inte, och gärningen är inte brottslig.']],s:'BrB 17:15'}
+]);
+
+ny('v21-foregivande-av-allman-stallning-grovt',[
+{t:'typ',k:'e',n:2,q:'En man i polisuniform stoppar vid upprepade tillfällen ensamma bilister nattetid, ”kroppsvisiterar” dem och ”beslagtar” deras telefoner. Flera av dem vågar därefter inte stanna för riktiga poliser. Vilket brott är utgångspunkten för att han uppträder som polis?',a:[
+ [gfas,'Brottet har medfört betydande men för enskilda och för det allmänna, vilket gör det grovt.'],
+ [fas,'Det betydande men som har uppkommit gör brottet grovt.'],
+ [vht,'Han är inte utsatt för något. Han utger sig för att vara tjänsteman.'],
+ [amt,'Han angriper ingen tjänsteman.']],s:'BrB 17:15 andra stycket'},
+{t:'ovrigt',n:1,q:'När är föregivande av allmän ställning grovt?',a:[
+ ['När brottet med hänsyn till att det har medfört betydande men för det allmänna eller för någon enskild eller annars är att anse som grovt','Då är straffet fängelse i högst två år.'],
+ ['När uniformen är äkta','Det nämns inte.'],
+ ['När gärningen sker nattetid','Det nämns inte.'],
+ ['När gärningsmannen har gjort det förut','Det nämns inte.']],s:'BrB 17:15 andra stycket'}
+]);
+
+ny('v05-otillborligt-verkande-vid-rostning',[
+{t:'typ',k:'e',n:1,q:'En man står på valdagen inne i vallokalen, tar valsedlar ur händerna på väljare och byter ut dem mot ett annat partis utan att de märker det. Vilket brott?',a:[
+ [ovr,'Han söker förvanska omröstningens utgång och inverkar otillbörligen på omröstningen.'],
+ [brh,'Han försöker inte ta reda på hur någon röstar.'],
+ [tofr,'Det brottet begås av den som tar emot en förmån för att rösta på visst sätt.'],
+ ['@bedrageri','Ingen förmögenhetsöverföring sker.']],s:'BrB 17:8'},
+{t:'typ',k:'p',n:2,q:'Två personer medverkar vid ett allmänt val som bud och vittnen vid budröstning åt flera väljare, fast förutsättningarna för budröstning enligt vallagen inte är uppfyllda. Med den information de hade måste de ha insett att det inte var tillåtet. Hur bedömde hovrätten gärningen?',a:[
+ [ovr,'Hovrätten dömde för otillbörligt verkande vid röstning. Genom att medverka i det lagstridiga förfarandet hade de sökt otillbörligen inverka på omröstningen.'],
+ [brh,'Det brottet gäller den som obehörigen försöker få veta hur någon har röstat.'],
+ [tofr,'De tog inte emot någon förmån.'],
+ ['Inget brott','Att otillbörligen inverka på omröstningen är straffbart.']],s:'RH 2005:51'},
+{t:'typ',k:'e',n:2,q:'En man betalar 500 kronor var till ett antal väljare för att de ska rösta på ett visst parti i kommunalvalet. Vilket brott begår den som betalar?',a:[
+ [ovr,'Den som köper röster inverkar otillbörligen på omröstningen.'],
+ [tofr,'Det brottet begås av dem som tar emot pengarna.'],
+ ['Givande av muta','Väljarna är inte arbetstagare eller uppdragstagare i förhållande till någon huvudman.'],
+ [brh,'Han försöker inte ta reda på hur någon röstar.']],s:'BrB 17:8'}
+]);
+
+ny('v05-grovt-otillborligt-verkande-vid-rostning',[
+{t:'typ',k:'e',n:2,q:'Tre män ställer sig utanför en vallokal och säger till väljare från ett visst område att de blir nedslagna om de går in och röstar. Flera vänder om. Vilket brott är utgångspunkten?',a:[
+ [govr,'Brottet har förövats med hot om våld, vilket särskilt ska beaktas för grovt brott.'],
+ [ovr,'Hot om våld talar för grovt brott.'],
+ [oir,'Väljarna har inte anmält, fört talan eller avgett utsaga.'],
+ [brh,'De försöker inte ta reda på hur någon röstar.']],s:'BrB 17:8 andra stycket'},
+{t:'typ',k:'e',n:2,q:'En ordförande i en valnämnd använder sin ställning för att i hemlighet lägga undan ett stort antal avgivna röster så att de inte räknas. Vilket brott är utgångspunkten?',a:[
+ [govr,'Brottet har innefattat missbruk av tjänsteställning, vilket särskilt ska beaktas för grovt brott.'],
+ [ovr,'Missbruk av tjänsteställning talar för grovt brott.'],
+ [brh,'Han försöker inte ta reda på hur någon röstar.'],
+ [omb,'Det brottet gäller utmätt egendom, förseglingar och liknande.']],s:'BrB 17:8 andra stycket'}
+]);
+
+ny('v06-tagande-av-otillborlig-forman-vid-rostning',[
+{t:'typ',k:'e',n:1,q:'En väljare tar emot 500 kronor av en kampanjarbetare mot löfte att rösta på ett visst parti i riksdagsvalet. Vilket brott begår väljaren?',a:[
+ [tofr,'Den som tar emot en otillbörlig förmån för att i allmänt ärende rösta på visst sätt begår brottet.'],
+ [ovr,'Det brottet begås av den som betalar.'],
+ ['Tagande av muta','Väljaren är inte arbetstagare eller uppdragstagare. Bestämmelsen gäller när det inte är tagande av muta.'],
+ ['Inget brott','Att ta emot betalning för sin röst är straffbart.']],s:'BrB 17:8 tredje stycket'},
+{t:'typ',k:'e',n:2,q:'En väljare säger till en kandidat i ett kommunalval: ”Ge mig 2 000 kronor så låter jag bli att rösta.” Kandidaten säger nej. Vilket brott begår väljaren?',a:[
+ [tofr,'Redan den som begär en otillbörlig förmån för att inte rösta begår brottet.'],
+ ['Inget brott, inga pengar betalades','Det räcker att begära förmånen.'],
+ ['@v03-utpressning','Han använder inget tvång.'],
+ [ovr,'Det brottet gäller den som påverkar omröstningen.']],s:'BrB 17:8 tredje stycket'}
+]);
+
+ny('v06-brott-mot-rosthemlighet',[
+{t:'typ',k:'e',n:1,q:'En man gömmer en mobilkamera bakom valskärmen i en vallokal för att få veta vilka valsedlar hans grannar väljer. Vilket brott?',a:[
+ [brh,'Han söker obehörigen skaffa sig kännedom om det som ska hållas hemligt om utövningen av rösträtt.'],
+ [ovr,'Han försöker inte påverka omröstningen.'],
+ ['@v03-krankande-fotografering','Det särskilda med gärningen är att han försöker ta reda på hur andra röstar.'],
+ ['Inget brott','Valhemligheten är straffrättsligt skyddad.']],s:'BrB 17:9'},
+{t:'typ',k:'e',n:2,q:'En valförrättare öppnar i hemlighet ett igenklistrat valkuvert för att se hur en känd person har röstat och klistrar sedan igen det. Vilket brott?',a:[
+ [brh,'Hon söker obehörigen skaffa sig kännedom om hur någon har röstat.'],
+ [ovr,'Hon ändrar inte rösten och påverkar inte omröstningen.'],
+ ['@v03-brytande-av-post-eller-telehemlighet','Valkuvertet är inte en försändelse som ett befordringsföretag förmedlar.'],
+ [omb,'Kuvertet är inte förseglat av en myndighet på det sätt som den bestämmelsen avser.']],s:'BrB 17:9'},
+{t:'grans',n:2,q:'Krävs det att gärningsmannen faktiskt får veta hur någon har röstat för att brott mot rösthemlighet ska vara fullbordat?',a:[
+ ['Nej, det räcker att han obehörigen söker skaffa sig kännedom om det','Lagtexten straffbelägger redan försöket att ta reda på det.'],
+ ['Ja','Det räcker att söka skaffa sig kännedom.'],
+ ['Ja, och han måste sprida uppgiften','Något sådant krav finns inte.'],
+ ['Ja, om det gäller ett riksdagsval','Bestämmelsen gör ingen sådan skillnad.']],s:'BrB 17:9'}
+]);
+
+farre['v03-grovt-overgrepp-i-rattssak']='Kvalifikationsgrunderna och straffskalan är från 2022. Inget läst avgörande dömer för grovt brott efter det, så tre exempel direkt ur lagtexten används.';
+farre['v03-skyddande-av-brottsling']='De lästa avgörandena slutar alla i frikännande och används som gränsfrågor. Tre egna exempel som följer av lagtextens uppräkning.';
+farre['v04-grovt-skyddande-av-brottsling']='Ett läst avgörande och ett exempel ur lagtexten.';
+farre['v04-rymning']='Brottet infördes 2026 och saknar praxis. Tre exempel direkt ur lagtextens uppräkning används.';
+farre['v04-grov-rymning']='Brottet infördes 2026 och saknar praxis. Ett exempel ur lagtexten.';
+farre['v03-framjande-av-flykt']='Ett läst avgörande och två exempel ur lagtexten.';
+farre['v04-grovt-framjande-av-rymning-eller-flykt']='Den grova graden infördes 2026 och saknar praxis. Ett exempel ur lagtexten.';
+farre['v15-cover-overtradelse-av-myndighets-bud']='Ingen läst praxis om brottsrubriceringen. Tre exempel direkt ur lagtextens uppräkning.';
+farre['v15-cover-hindrande-av-forrattning']='Ingen läst praxis. Två exempel ur lagtexten.';
+farre['v03-foregivande-av-allman-stallning']='Ingen läst praxis. Tre exempel ur lagtexten.';
+farre['v21-foregivande-av-allman-stallning-grovt']='Ingen läst praxis. Ett exempel ur lagtexten.';
+farre['v05-otillborligt-verkande-vid-rostning']='Ovanligt brott utan läst vägledande praxis. Tre exempel ur lagtexten.';
+farre['v05-grovt-otillborligt-verkande-vid-rostning']='Ovanligt brott. Två exempel direkt ur lagtextens kvalifikationsgrunder.';
+farre['v06-tagande-av-otillborlig-forman-vid-rostning']='Ovanligt brott. Två exempel ur lagtexten.';
+farre['v06-brott-mot-rosthemlighet']='Ovanligt brott. Två exempel ur lagtexten.';
+
+window.BK_OVNING_DATA26={checked:'2026-12-30',skipAuto:['knivbrott','grovt-knivbrott','v04-arbetsmiljobrott'],sets,farre,lawHash:{"stold":"12re47o","ringa-stold":"ezxvqs","grov-stold":"1o4zpwa","inbrottsstold":"1lslh8a","ran":"gkb4qv","grovt-ran":"ie2h2q","v03-tillgrepp-av-fortskaffningsmedel":"ki26pu","v04-ringa-tillgrepp-av-fortskaffningsmedel":"18xnk76","v03-grovt-tillgrepp-av-fortskaffningsmedel":"1wsiglq","v03-egenmaktigt-forfarande":"aewgz0","v03-grovt-egenmaktigt-forfarande":"1kdyb8i","v03-sjalvtakt":"znn1wy","v03-olovlig-energiavledning":"3uerkq","v03-grov-olovlig-energiavledning":"1pjowi8","knivbrott":"eztiga","grovt-knivbrott":"1o4fe5a","v03-mord":"12xkom","v03-drap":"103qnjx","v03-barnadrap":"p31vty","misshandel":"4jx6cq","ringa-misshandel":"nvuoyy","grov-misshandel":"doituk","synnerligen-grov-misshandel":"1tvagkh","v03-vallande-till-annans-dod":"rl7qpf","v03-grovt-vallande-till-annans-dod":"1forh93","v03-vallande-till-kroppsskada-eller-sjukdom":"1x5cm81","v03-grovt-vallande-till-kroppsskada-eller-sjukdom":"1ao36qr","v03-framkallande-av-fara-for-annan":"lzsjb3","v04-arbetsmiljobrott":"9jbmjt","skadegorelse":"otaob1","ringa-skadegorelse":"1042wlx","grov-skadegorelse":"1aq2hxn","v03-averkan":"dnqt41","v03-tagande-av-olovlig-vag":"1yiyvzs","vald-hot-tjansteman":"11slseb","grovt-vald-hot-tjansteman":"1qrsshp","v05-angrepp-mot-tjansteman":"1k2owdx","v05-grovt-angrepp-mot-tjansteman":"wga18","forolampning-tjansteman":"16v0myr","valdsamt-motstand":"1t9h2n7","v03-overgrepp-i-rattssak":"11uixd8","v03-grovt-overgrepp-i-rattssak":"1kgpjon","v03-skyddande-av-brottsling":"mqatc9","v04-grovt-skyddande-av-brottsling":"m1y6u","v04-rymning":"1gixzca","v04-grov-rymning":"11wtik6","v03-framjande-av-flykt":"1y5jom8","v04-grovt-framjande-av-rymning-eller-flykt":"wf3efq","v15-cover-overtradelse-av-myndighets-bud":"15d3mhy","v15-cover-hindrande-av-forrattning":"1at1365","v03-foregivande-av-allman-stallning":"1rybgtp","v21-foregivande-av-allman-stallning-grovt":"1l3glxp","v05-otillborligt-verkande-vid-rostning":"1mnyjbz","v05-grovt-otillborligt-verkande-vid-rostning":"16kz9c1","v06-tagande-av-otillborlig-forman-vid-rostning":"1mnyjbz","v06-brott-mot-rosthemlighet":"t11fbl"}};
 })();

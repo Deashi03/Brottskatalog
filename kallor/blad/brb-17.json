@@ -1,0 +1,860 @@
+{
+ "kapitel": "BrB 17 kap.",
+ "register": "kallor/register-brb.json",
+ "gallrat": "2026-12-30",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till kapitlet. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst och därför inte använt i någon fråga. Bara avgöranden med status last får åberopas i frågorna.",
+ "fall": {
+  "nja/1983s131": {
+   "namn": "NJA 1983 s. 131",
+   "lagrum": [
+    "17:1",
+    "17:4",
+    "17:16"
+   ],
+   "rubrik": "Fråga om utvisning av en för bl a försök till dråp dömd utländsk medborgare, som vistats här i riket sedan han som femtonåring kom hit år 1970. 40 och 41 §§ utlänningslagen.",
+   "status": "olast"
+  },
+  "nja/1984s898": {
+   "namn": "NJA 1984 s. 898",
+   "lagrum": [
+    "17:1",
+    "17:4",
+    "17:16"
+   ],
+   "rubrik": "Val av påföljd för våld mot tjänsteman.",
+   "status": "olast"
+  },
+  "nja/1990s324": {
+   "namn": "NJA 1990 s. 324",
+   "lagrum": [
+    "17:1",
+    "17:5"
+   ],
+   "rubrik": "En butikskontrollant har, som påtryckningsmedel mot en snattare som skulle gripas, omhändertagit snattarens handväska. Fråga om åtgärdens laglighet.",
+   "status": "olast"
+  },
+  "nja/1991s507": {
+   "namn": "NJA 1991 s. 507",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "Bestämmande av påföljd för bl a misshandel med tillämpning av lagen (1989:928) om försöksverksamhet med samhällstjänst.",
+   "status": "olast"
+  },
+  "nja/1992s528": {
+   "namn": "NJA 1992 s. 528",
+   "lagrum": [
+    "17:1",
+    "17:4"
+   ],
+   "rubrik": "Ringa våld mot tjänsteman?",
+   "status": "olast"
+  },
+  "nja/1994s614": {
+   "namn": "NJA 1994 s. 614",
+   "lagrum": [
+    "17:1",
+    "17:2",
+    "17:4"
+   ],
+   "rubrik": "En HIV-smittad man hade fullbordat samlag med en kvinna som inte kände till hans sjukdom. Kvinnan blev inte smittad. Fråga om brottsrubricering och påföljd.",
+   "status": "olast"
+  },
+  "nja/1997s538": {
+   "namn": "NJA 1997 s. 538",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "En kvinna har på grund av alkoholpåverkan i förening med andra omständigheter ansetts befinna sig i ett sådant hjälplöst tillstånd som avses i 6 kap 3 § BrB.",
+   "status": "olast"
+  },
+  "nja/1997s703": {
+   "namn": "NJA 1997 s. 703",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "HovR:n fann med ändring av TR:ns dom att varusmuggling inte skulle anses som grov samt dömde till ansvar för brottet trots att det med denna rubricering förelåg åtalspreskription. Endast den tilltalade överklagade HovR:ns dom. Hinder har inte ansetts föreligga att skärpa brottsrubriceringen. 51 kap 25 § och 55 kap 15 § RB.",
+   "status": "olast"
+  },
+  "nja/1998s310": {
+   "namn": "Sprängladdningen på skolan (NJA 1998 s. 310)",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "Fråga om förutsättningar förelegat för rätt till kränkningsersättning. 1 kap 3 § skadeståndslagen.",
+   "status": "olast"
+  },
+  "nja/1999s275": {
+   "namn": "Aftonbladet-målet (NJA 1999 s. 275)",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "Överlämnande till journalist av fotografier med sikte på offentliggörande som illustrationer till en tidningsartikel har med hänsyn till meddelarfriheten enligt tryckfrihetsförordningen ansetts inte kunna föranleda straff för olaga hot eller hot mot tjänsteman.",
+   "status": "olast"
+  },
+  "nja/1999s541": {
+   "namn": "NJA 1999 s. 541",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "Fråga i mål om ansvar för våld mot tjänsteman huruvida offentlig försvarare skall förordnas med hänsyn till valet av påföljd.",
+   "status": "olast"
+  },
+  "nja/2000s116": {
+   "namn": "NJA 2000 s. 116",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "Fråga om villkorlig dom med samhällstjänst för våld och hot mot tjänsteman.",
+   "status": "olast"
+  },
+  "nja/2000s314": {
+   "namn": "Socialkontorsfallet (NJA 2000 s. 314)",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "Skyddstillsyn i förening med föreskrift om samhällstjänst har i visst fall ansetts vara en tillräckligt ingripande påföljd för en 20-åring som gjort sig skyldig till bl.a. olaga frihetsberövande enligt 4 kap. 2 § första stycket brottsbalken.",
+   "status": "olast"
+  },
+  "nja/2001s859": {
+   "namn": "NJA 2001 s. 859",
+   "lagrum": [
+    "17:1",
+    "17:5"
+   ],
+   "rubrik": "Våld mot taxichaufför har bedömts som våld mot tjänsteman. Påföljden har bestämts till fängelse.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Sparkar och knytnävsslag mot taxiförare som krävde betalt: våld mot tjänsteman genom 17 kap. 5 §."
+  },
+  "nja/2004s231": {
+   "namn": "NJA 2004 s. 231",
+   "lagrum": [
+    "17:1",
+    "17:4"
+   ],
+   "rubrik": "Fråga om en kvinna befunnit sig i ett sådant hjälplöst tillstånd som avses i 6 kap. 3 § BrB.",
+   "status": "olast"
+  },
+  "nja/2004s479": {
+   "namn": "Femtonåringens knivhugg (NJA 2004 s. 479)",
+   "lagrum": [
+    "17:1",
+    "17:4",
+    "17:11"
+   ],
+   "rubrik": "Fråga om uppsåt att döda förelegat hos en femtonåring.",
+   "status": "olast"
+  },
+  "nja/2004s644": {
+   "namn": "NJA 2004 s. 644",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "En hovrätt avvisade en målsägandes överklagande beträffande påföljden i en brottmålsdom, med åberopande av att den påföljden genom en ny, lagakraftvunnen dom undanröjts och ersatts av en annan påföljd. Sedan resning av denna senare dom beviljats såvitt avser påföljdsdelen, har hinder för hovrättens prövning av överklagande inte ansetts föreligga.",
+   "status": "olast"
+  },
+  "nja/2006s388": {
+   "namn": "NJA 2006 s. 388",
+   "lagrum": [
+    "17:1",
+    "17:16"
+   ],
+   "rubrik": "En utlänning, som har återfallit i brott, har utvisats trots att han har en i Sverige bosatt snart 13-årig dotter.",
+   "status": "olast"
+  },
+  "nja/2008s900": {
+   "namn": "Två DVD-filmer (NJA 2008 s. 900)",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "En person har i ett varuhus tillgripit varor till ringa värde och med våld satt sig till motvärn när en butikskontrollant ingripit. Med hänsyn till våldets omfattning har handlandet bedömts som rån och inte annat brott som handlandet innefattat. Även fråga om tillämpning av straffmätningsbestämmelsen i 29 kap. 5 § första stycket 8 BrB.",
+   "status": "olast"
+  },
+  "nja/2011s627": {
+   "namn": "Polisbomberna (NJA 2011 s. 627)",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "Förberedelse till brott. En samling föremål, avsedd att användas vid tillverkning av bomber med vilka brott skulle begås, har ansetts utgöra ett sådant hjälpmedel som avses i 23 kap. 2 § första stycket 2 brottsbalken. Även fråga om gärningsmannens uppsåt.",
+   "status": "olast"
+  },
+  "nja/2015s668": {
+   "namn": "Sparken på benet (NJA 2015 s. 668)",
+   "lagrum": [
+    "17:1",
+    "17:4",
+    "17:5",
+    "17:16"
+   ],
+   "rubrik": "Ansvar för våld mot tjänsteman förutsätter våld på person, dvs. misshandel eller betvingande av kroppens rörelsefrihet.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Spark på polis ben med skydd, bara mindre obehag: inte våld på person, frikänd från våld mot tjänsteman."
+  },
+  "nja/2016s880": {
+   "namn": "NJA 2016 s. 880",
+   "lagrum": [
+    "17:1",
+    "17:2",
+    "17:5"
+   ],
+   "rubrik": "Angrepp på parkeringsvakt som utfärdar kontrollavgift enligt lagen (1984:318) om kontrollavgift vid olovlig parkering utgör inte förgripelse mot tjänsteman. Även fråga om åtalspreskription efter åtalsjustering.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Parkeringsvakt som utfärdar kontrollavgift utövar inte myndighet: inte förgripelse mot tjänsteman, gärningen var ofredande."
+  },
+  "nja/2017s531": {
+   "namn": "Bussen i Östberga (NJA 2017 s. 531)",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "Försök till mordbrand. Fråga om försökspunkten uppnåtts. Också frågor om gradindelning och gränsen mellan medgärningsmannaskap och medhjälp.",
+   "status": "olast"
+  },
+  "nja/2017s683": {
+   "namn": "NJA 2017 s. 683",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "När omständigheterna talar för att ett ombud som överklagar en fällande brottmålsdom för den tilltalades räkning har i uppdrag att göra detta, ska ombudet alltid ges mer än en möjlighet att visa upp rättegångsfullmakt (I-III).",
+   "status": "olast"
+  },
+  "nja/2021s215": {
+   "namn": "Raplåten (NJA 2021 s. 215)",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "Betydelsen av yttrandefrihetsrättsliga aspekter vid prövningen av ett åtal för hot mot tjänsteman. Även fråga om innebörden av rekvisitet hot om våld i 17 kap. 1 § BrB.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Raplåt som syftade på en polis: i sitt sammanhang inte ett allvarligt menat hot, frikänd (två skiljaktiga)."
+  },
+  "nja/2023s114": {
+   "namn": "Påskupploppet i Örebro (NJA 2023 s. 114)",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "Två personer som inför en allmän sammankomst har angripit polisen med bland annat stenkastning har dömts för grovt sabotage mot blåljusverksamhet. De har ansetts straffrättsligt ansvariga enbart för de delar av händelseförloppet som konkret kunnat kopplas till deras eget agerande. Vid bedömningen av gärningarnas allvar har det emellertid tillmätts stor vikt att de vidtogs i ett sammanhang då även ",
+   "status": "olast"
+  },
+  "nja/2023s770": {
+   "namn": "NJA 2023 s. 770",
+   "lagrum": [
+    "17:1",
+    "17:4"
+   ],
+   "rubrik": "Utlämning till Ukraina har - med hänsyn till den rådande krigssituationen och dess verkningar för fängelseförhållandena - ansetts vara oförenlig med artikel 3 i Europakonventionen.",
+   "status": "olast"
+  },
+  "nja/2024s513": {
+   "namn": "Den kastade flaskan (NJA 2024 s. 513)",
+   "lagrum": [
+    "17:1",
+    "17:10"
+   ],
+   "rubrik": "Grovt våld mot tjänsteman?",
+   "status": "last",
+   "last": "domskälen",
+   "slutsats": "Glasflaska kastad i huvudet på polis: grovt våld mot tjänsteman (en skiljaktig). Före 2025 års höjda minimistraff: används inte för gränsen."
+  },
+  "nja/2025s992": {
+   "namn": "Vapenbilden (NJA 2025 s. 992)",
+   "lagrum": [
+    "17:1",
+    "17:4"
+   ],
+   "rubrik": "Ett hot riktat mot en socialtjänsthandläggare har bedömts utgöra grovt hot mot tjänsteman trots att ingen av de kvalifikationsgrunder som finns i 17 kap. 1 § brottsbalken varit direkt tillämplig.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Upprepade dödshot i sms och röstmeddelanden mot socialtjänsthandläggare med bild på pistol: grovt hot mot tjänsteman efter helhetsbedömning, fast ingen kvalifikationsgrund var direkt tillämplig."
+  },
+  "nja/2026s106": {
+   "namn": "Supportrarna på Odenplan (NJA 2026 s. 106)",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "Kränkningsersättning enligt 2 kap. 3 § andra stycket skadeståndslagen. Omständigheterna när en fotbollssupporter uttalade hot mot två ordningsvakter har inte varit sådana att hoten inneburit en allvarlig kränkning.",
+   "status": "olast"
+  },
+  "nja/2026s534": {
+   "namn": "Åtalsunderlåtelse och åtal (NJA 2026 s. 534)",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "Allmänt åtal ska inte väckas för ett brott och åtalsunderlåtelse beslutas för ett annat brott när de två brotten avser samma gärning. Om allmänt åtal ändå väcks för samma gärning som en åtalsunderlåtelse kan åtalet inte prövas och ska avvisas.",
+   "status": "olast"
+  },
+  "rh/1995:64": {
+   "namn": "RH 1995:64",
+   "lagrum": [
+    "17:1",
+    "17:2"
+   ],
+   "rubrik": "Fråga om entledigande av offentlig försvarare som utsatts för hot.",
+   "status": "olast"
+  },
+  "rh/1995:93": {
+   "namn": "RH 1995:93",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "Hot om att låta spränga kronofogdemyndighet i luften har framförts per telefon till en tjänsteman vid kronofogdemyndigheten. Brottet har bedömts som ringa.",
+   "status": "olast"
+  },
+  "rh/2001:11": {
+   "namn": "RH 2001:11",
+   "lagrum": [
+    "17:1",
+    "17:5"
+   ],
+   "rubrik": "Spark mot en taxichaufför har bedömts som våld mot tjänsteman.",
+   "status": "olast"
+  },
+  "rh/2002:5": {
+   "namn": "RH 2002:5",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "Hot om våld mot biljettkontrollant i tunnelbanan har bedömts som ringa brott. Även fråga om skadestånd för kränkning.",
+   "status": "olast"
+  },
+  "rh/2004:90": {
+   "namn": "RH 2004:90",
+   "lagrum": [
+    "17:1",
+    "17:5"
+   ],
+   "rubrik": "En civilklädd väktare på ett varuhus blev i samband med att han skulle gripa en person som strax dessförinnan begått en stöld på varuhuset misshandlad av denne. Då väktarens ingripande skedde under en rast då han inte var i tjänst ansågs väktaren inte åtnjuta något skydd enligt 17 kap. 5 § brottsbalken varför gärningen inte bedömdes som våld mot tjänsteman utan som misshandel.",
+   "status": "olast"
+  },
+  "rh/2007:72": {
+   "namn": "RH 2007:72",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "Fråga om innebörden av vägtrafikregisterförordningens krav på att registreringsskyltar skall vara väl synliga. Även fråga om invändningar om att förordningens bestämmelser är oklara och om en polismans uttalanden i tv.",
+   "status": "olast"
+  },
+  "rh/2008:43": {
+   "namn": "RH 2008:43",
+   "lagrum": [
+    "17:1",
+    "17:2"
+   ],
+   "rubrik": "Trots att målsägandens berättelse framstått som både trovärdig och tillförlitlig har åtal för våld och förgripelse mot tjänsteman ogillats med hänvisning till att det funnits möjlighet för polis och åklagare att säkra annan relevant bevisning, bl.a. övervakningsfilm.",
+   "status": "olast"
+  },
+  "rh/2008:58": {
+   "namn": "RH 2008:58",
+   "lagrum": [
+    "17:1",
+    "17:2",
+    "17:4",
+    "17:5"
+   ],
+   "rubrik": "Butikskontrollant har handlat på ett sätt som ansetts gå utöver rätten enligt bestämmelsen om s.k. envarsgripande i 24 kap. 7 § andra stycket rättegångsbalken. Åtal mot den gripne för våld mot tjänsteman och förgripelse mot tjänsteman har ogillats då våldsutövningen, som denne enligt åklagaren gjort sig skyldig till, inte varit uppenbart oförsvarlig.",
+   "status": "olast"
+  },
+  "rh/2013:61": {
+   "namn": "RH 2013:61",
+   "lagrum": [
+    "17:1",
+    "17:2",
+    "17:5"
+   ],
+   "rubrik": "Att förolämpa en tjänsteman i dennes myndighetsutövning har inte ansetts vara ett sådant handlande som är kriminaliserat som förgripelse mot tjänsteman utan enbart som förolämpning.",
+   "status": "olast"
+  },
+  "rh/2014:18": {
+   "namn": "RH 2014:18",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "Hot om våld har framförts per telefon till tjänsteman vid Kronofogdemyndigheten i nära anslutning till att utmätt gods skulle hämtas. Brotten har inte ansetts ringa.",
+   "status": "olast"
+  },
+  "rh/2015:67": {
+   "namn": "RH 2015:67",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "Våld och hot mot tjänsteman - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2015:68": {
+   "namn": "RH 2015:68",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "Våld och hot mot tjänsteman - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2015:69": {
+   "namn": "RH 2015:69",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "Våld och hot mot tjänsteman - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2015:70": {
+   "namn": "RH 2015:70",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "Våld och hot mot tjänsteman - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2015:71": {
+   "namn": "RH 2015:71",
+   "lagrum": [
+    "17:1"
+   ],
+   "rubrik": "Våld och hot mot tjänsteman - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2017:46": {
+   "namn": "RH 2017:46",
+   "lagrum": [
+    "17:1",
+    "17:4"
+   ],
+   "rubrik": "För ansvar för våldsamt upplopp krävs att en folksamling gått till förenat våld å person som bestått i antingen misshandel eller kroppsligt betvingande.",
+   "status": "olast"
+  },
+  "rh/2025:27": {
+   "namn": "RH 2025:27",
+   "lagrum": [
+    "17:1",
+    "17:5"
+   ],
+   "rubrik": "Fråga om rätt till ersättning för kränkning till väktare i mål angående våld mot tjänsteman.",
+   "status": "olast"
+  },
+  "rh/2025:30": {
+   "namn": "RH 2025:30",
+   "lagrum": [
+    "17:1",
+    "17:5"
+   ],
+   "rubrik": "Fråga om kravet på uppsåt när ett hot mot tjänsteman inte har framförts direkt till den hotade, utan till annan som sedan vidareförmedlat hotet.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Hot om socialsekreterare skickade till tredje person som han förstod skulle vidarebefordra dem: hot mot tjänsteman."
+  },
+  "nja/2004s331": {
+   "namn": "NJA 2004 s. 331",
+   "lagrum": [
+    "17:2",
+    "17:4"
+   ],
+   "rubrik": "Skällsord som en person yttrat till polismän i en ingripandesituation har ansetts inte utgöra förolämpning.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "\"Grisar\" och \"svin\" under handgemäng vid handfängsel: uttryck för ilska och smärta, inte förolämpning."
+  },
+  "nja/2004s757": {
+   "namn": "Bilderna i skolan (NJA 2004 s. 757)",
+   "lagrum": [
+    "17:2"
+   ],
+   "rubrik": "Fråga huruvida, sedan åtal väckts för sexuellt ofredande, domstolen - med hänsyn till bestämmelserna om åtalsprövning och angivelse av målsäganden - ägt pröva om den tilltalade gjort sig skyldig till förtalsbrott.",
+   "status": "olast"
+  },
+  "nja/2012s614": {
+   "namn": "NJA 2012 s. 614",
+   "lagrum": [
+    "17:2",
+    "17:10"
+   ],
+   "rubrik": "En person har presenterat sig som representant för en viss organisation och erbjudit sig att betala en skuld i utbyte mot att en utsaga i en rättegång togs tillbaka. Beteendet har inte ansetts innebära övergrepp i rättssak.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Erbjudande om betalning mot att utsaga togs tillbaka, utan hot: inget angrepp, frikänd från övergrepp i rättssak."
+  },
+  "rh/2021:4": {
+   "namn": "RH 2021:4",
+   "lagrum": [
+    "17:2",
+    "17:10"
+   ],
+   "rubrik": "Att kalla ett vittne \"hora\" eller \"hund\" har inte ansetts vara ett sådant handlande som är kriminaliserat som övergrepp i rättssak utan enbart som förolämpning.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Kallade vittne \"hora\" och \"hund\": inte annan gärning som medför lidande, åtalet för övergrepp i rättssak ogillat."
+  },
+  "nja/1986s736": {
+   "namn": "NJA 1986 s. 736",
+   "lagrum": [
+    "17:4"
+   ],
+   "rubrik": "Frågor i mål om ansvar å den som vid en rad tillfällen förvärvat narkotika för omedelbar konsumtion, huruvida straffbart innehav uppkommit och, om så var fallet, huruvida förvärven skulle bedömas vart för sig såsom narkotikaförseelse eller tillsammans som ett narkotikabrott. 1 och 2 §§ narkotikastrafflagen (1968:64) i dess lydelse närmast före d 1 juli 1983 och d 1 mars 1985.",
+   "status": "olast"
+  },
+  "nja/1992s532": {
+   "namn": "NJA 1992 s. 532",
+   "lagrum": [
+    "17:4"
+   ],
+   "rubrik": "I mål om åtal för rån har målsäganden, på vars uppgifter åtalet helt byggde, inte kunnat delges kallelse till huvudförhandling vare sig i TR:n eller i HovR:n. HovR:n har då tillåtit åklagaren att åberopa uppteckning av polisförhör med målsäganden som bevisning, vilket lett till fällande dom, Förfarandet har, med hänsyn till vissa avgöranden av den europeiska domstolen för de mänskliga rättighetern",
+   "status": "olast"
+  },
+  "nja/1996s577": {
+   "namn": "De otillåtna märkena (NJA 1996 s. 577)",
+   "lagrum": [
+    "17:4"
+   ],
+   "rubrik": "En person, som bland människor på allmän plats burit vissa märken på sin klädsel med anknytning till nationalsocialistiska rörelser, har dömts för hets mot folkgrupp.",
+   "status": "olast"
+  },
+  "nja/1996s741": {
+   "namn": "NJA 1996 s. 741",
+   "lagrum": [
+    "17:4"
+   ],
+   "rubrik": "Skyddstillsyn med föreskrift om samhällstjänst har ådömts 19-åring för misshandelsbrott av normalgraden.",
+   "status": "olast"
+  },
+  "nja/1997s172": {
+   "namn": "NJA 1997 s. 172",
+   "lagrum": [
+    "17:4"
+   ],
+   "rubrik": "Fråga om utvisning på grund av narkotikabrott när den dömde har familj i Sverige.",
+   "status": "olast"
+  },
+  "nja/2009s308": {
+   "namn": "NJA 2009 s. 308",
+   "lagrum": [
+    "17:4"
+   ],
+   "rubrik": "Hovrätten har i strid med tilltrosbestämmelsen i 51 kap. 23 § rättegångsbalken fällt den tilltalade till ansvar. Felet, att hovrätten ändrat tingsrättens bevisvärdering utan att beviset tagits upp på nytt, har avhjälpts i Högsta domstolen.",
+   "status": "olast"
+  },
+  "nja/2014s60": {
+   "namn": "NJA 2014 s. 60",
+   "lagrum": [
+    "17:4"
+   ],
+   "rubrik": "I mål om våldsamt motstånd har, med hänsyn till utredningen om brottet, skäl ansetts föreligga att förordna offentlig försvarare.",
+   "status": "olast"
+  },
+  "nja/2017s45": {
+   "namn": "0,34 gram heroin (NJA 2017 s. 45)",
+   "lagrum": [
+    "17:4"
+   ],
+   "rubrik": "Påföljden för innehav i överlåtelsesyfte av 0,34 gram heroin har bestämts till skyddstillsyn med samhällstjänst.",
+   "status": "olast"
+  },
+  "nja/2020s1078": {
+   "namn": "Vittnet vid gripandet (NJA 2020 s. 1078)",
+   "lagrum": [
+    "17:4"
+   ],
+   "rubrik": "Tillstånd till prövning i hovrätt när ny bevisning åberopas i ett brottmål.",
+   "status": "olast"
+  },
+  "nja/2025s1024": {
+   "namn": "Ringa stöld-gränsen II (NJA 2025 s. 1024)",
+   "lagrum": [
+    "17:4",
+    "17:5"
+   ],
+   "rubrik": "Värdegränsen mellan stöld och ringa stöld vid butikstillgrepp går vid 1 500 kr.",
+   "status": "olast"
+  },
+  "nja/2025s1321": {
+   "namn": "Kroppsbesiktningen i trapphuset (NJA 2025 s. 1321)",
+   "lagrum": [
+    "17:4"
+   ],
+   "rubrik": "Den omständigheten att det var fel av polisen att genomföra en kroppsbesiktning i ett trapphus har inte medfört frihet från ansvar för våldsamt motstånd. Även fråga om påföljdseftergift.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "15-åring sparkade, stretade och krängde vid kroppsbesiktning som felaktigt gjordes i ett trapphus: våldsamt motstånd ändå."
+  },
+  "rh/2009:93": {
+   "namn": "RH 2009:93",
+   "lagrum": [
+    "17:4"
+   ],
+   "rubrik": "Luftfartssabotage. Fråga om innebörden av rekvisitet \"åtgärd som är ägnad att framkalla fara för ett luftfartygs säkerhet under flygning\". Även fråga om tillämpning av 51 kap. 23 a § rättegångsbalken och 2 kap. 5 § andra stycket brottsbalken.",
+   "status": "olast"
+  },
+  "rh/2019:1": {
+   "namn": "RH 2019:1",
+   "lagrum": [
+    "17:4",
+    "17:5"
+   ],
+   "rubrik": "En person har satt sig till motvärn mot en butikskontrollant när denne skulle genomföra ett envarsgripande efter en ringa stöld. Butikskontrollanten har ansetts omfattad av skydd enligt 17 kap. 5 § brottsbalken och 7 § lagen (1974:191) om bevakningsföretag vid gripandet.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Slet sig loss från butikskontrollant (väktare) vid envarsgripande: våldsamt motstånd, väktaren skyddad enligt 17 kap. 5 §."
+  },
+  "nja/1994s557": {
+   "namn": "NJA 1994 s. 557",
+   "lagrum": [
+    "17:5"
+   ],
+   "rubrik": "En person har, i samband med att han blivit föremål för polisingripande, yttrat sig på ett sätt som medfört ansvar för förolämpning.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Viss tolerans krävs av poliser, men gränsen var överskriden: förolämpning."
+  },
+  "rh/1994:37": {
+   "namn": "RH 1994:37",
+   "lagrum": [
+    "17:5"
+   ],
+   "rubrik": "En väktare har hos en kund till det bevakningsföretag i vilket han var anställd tillgripit ett mindre penningbelopp och viss egendom. Hovrätten har bedömt gärningen som stöld och bestämt påföljden till villkorlig dom och böter.",
+   "status": "olast"
+  },
+  "rh/2009:20": {
+   "namn": "RH 2009:20",
+   "lagrum": [
+    "17:5"
+   ],
+   "rubrik": "Sedan en gärningsman tagit ett par skor från en butik har han lämnat butiken gående. En väktare som observerade stölden avvaktade förstärkning i cirka tio minuter innan ett gripande skedde. Under denna tid hade väktaren oavbrutet gärningsmannen inom synhåll vilket uteslöt risken för att fel person skulle gripas. Den kollega till väktaren som grep gärningsmannen har haft rätt att göra ett s.k. enva",
+   "status": "olast"
+  },
+  "rh/2024:15": {
+   "namn": "RH 2024:15",
+   "lagrum": [
+    "17:5"
+   ],
+   "rubrik": "Två ingripande poliser har tillerkänts skadestånd i form av kränkningsersättning då gärningen som de utsatts för har gått utöver vad de utifrån en objektiv bedömning kan anses ha haft beredskap för.",
+   "status": "olast"
+  },
+  "rh/2005:51": {
+   "namn": "RH 2005:51",
+   "lagrum": [
+    "17:8"
+   ],
+   "rubrik": "Två personer har medverkat som bud och vittnen vid budröstning trots att förutsättningar härför inte förelegat enligt vallagen (1997:157). Fråga om ansvar för otillbörligt verkande vid röstning. Även fråga om ansvar för osant intygande.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Bud och vittnen vid budröstning utan förutsättningar: otillbörligt verkande vid röstning."
+  },
+  "hd/B8708-24/2026-12-16": {
+   "namn": "B 8708-24",
+   "lagrum": [
+    "17:10"
+   ],
+   "rubrik": "Ett enstaka sms med hot om att göra målsäganden bostadslös har bedömts som övergrepp i rättssak, mindre allvarligt brott. Även fråga om påföljdsval.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Ett sms med besked om att göra målsäganden bostadslös för att hon lämnat uppgifter till polisen: övergrepp i rättssak, mindre allvarligt brott (en skiljaktig ville döma för normalgraden)."
+  },
+  "nja/2011s466": {
+   "namn": "Det grova överfallsrånet (NJA 2011 s. 466)",
+   "lagrum": [
+    "17:10"
+   ],
+   "rubrik": "En person rånades på gatan av tre personer och tvingades därefter till sitt hem där han hölls frihetsberövad under hotfulla och förnedrande former medan bostaden genomsöktes varefter han bands och låstes in i en garderob. Brottet har bedömts som grovt rån.",
+   "status": "olast"
+  },
+  "nja/2017s966": {
+   "namn": "NJA 2017 s. 966",
+   "lagrum": [
+    "17:10"
+   ],
+   "rubrik": "Straffbestämmelsen om övergrepp i rättssak har ansetts omfatta samtliga uppgifter i en utsaga och inte enbart sådana som har betydelse för utredningen",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Övergrepp i rättssak skyddar alla uppgifter i en utsaga, inte bara dem av betydelse för utredningen: dömd."
+  },
+  "nja/2019s747": {
+   "namn": "Upprepade övergrepp i rättssak (NJA 2019 s. 747)",
+   "lagrum": [
+    "17:10"
+   ],
+   "rubrik": "Upprepade fall av övergrepp i rättssak begångna mot samma målsägande under en tremånadersperiod. Varje gärning har ansetts vara ett särskilt brott enligt normalgraden. Fråga också om brottslighetens straffvärde.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Upprepade angrepp med våld och tvång under tre månader: varje gärning ett särskilt brott av normalgraden, inte ett grovt."
+  },
+  "nja/2021/not/14": {
+   "namn": "NJA 2021 not 14",
+   "lagrum": [
+    "17:10"
+   ],
+   "rubrik": "Ansökan av Amerikas förenta stater om prövning enligt 18 § lagen (1957:668) om utlämning för brott.",
+   "status": "olast"
+  },
+  "nja/2024s137": {
+   "namn": "Misshandeln vid parkeringsplatsen (NJA 2024 s. 137)",
+   "lagrum": [
+    "17:10"
+   ],
+   "rubrik": "Tolkning av begreppet annan gärning i 30 kap. 3 § rättegångsbalken vid medverkan till misshandel",
+   "status": "olast"
+  },
+  "rh/2005:12": {
+   "namn": "RH 2005:12",
+   "lagrum": [
+    "17:10"
+   ],
+   "rubrik": "Övergrepp i rättssak har bedömts som ringa brott.",
+   "status": "olast"
+  },
+  "nja/1990s175": {
+   "namn": "NJA 1990 s. 175",
+   "lagrum": [
+    "17:11",
+    "17:12"
+   ],
+   "rubrik": "Straffrihetsregeln i 17 kap 11 § 3 st BrB.",
+   "status": "last",
+   "last": "domskälen",
+   "slutsats": "Bror hjälpte i stundens ingivelse: ringa, åtalet ogillat (två skiljaktiga). Inte använd."
+  },
+  "nja/1996s176": {
+   "namn": "NJA 1996 s. 176",
+   "lagrum": [
+    "17:11"
+   ],
+   "rubrik": "Beviskravet i mål om våldtäkt. Tillika fråga om skyddande av brottsling. 6 kap 1 § och 17 kap 11 § BrB.",
+   "status": "olast"
+  },
+  "nja/2003s361": {
+   "namn": "NJA 2003 s. 361",
+   "lagrum": [
+    "17:11"
+   ],
+   "rubrik": "A., som för B:s räkning mottagit förseglade paket, får efter mottagandet reda på att de innehåller narkotika och överlämnar fyra dagar senare paketen till polisen efter att först ha tillkännagett för B. att han vägrar att förvara paketen och förgäves ha anmodat denne att hämta dem. Fråga om ansvar för A. för förvaring eller innehav av narkotika.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Lämnade paket med narkotika till polisen efter fyra dagar: skäligt rådrum, frikänd."
+  },
+  "nja/2006s103": {
+   "namn": "Penninghäleri vid bilköp (NJA 2006 s. 103)",
+   "lagrum": [
+    "17:11"
+   ],
+   "rubrik": "Penninghäleri?",
+   "status": "olast"
+  },
+  "nja/2015s31": {
+   "namn": "NJA 2015 s. 31",
+   "lagrum": [
+    "17:11"
+   ],
+   "rubrik": "Skyddande av brottsling. Räckvidden av straffbestämmelsen i 17 kap. 11 § brottsbalken och innebörden av ansvarsfrihetsregeln i paragrafens femte stycke.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Far och bror följde med under flyktförsök utan att vara aktiva: ringa, straffritt."
+  },
+  "nja/2019s294": {
+   "namn": "Alibit (NJA 2019 s. 294)",
+   "lagrum": [
+    "17:11",
+    "17:12"
+   ],
+   "rubrik": "Det utgör inte skyddande av brottsling att i polisförhör lämna falska uppgifter till förmån för någon som har gjort sig skyldig till ett brott, när uppgifterna endast kan påverka bevisläget mot den personen.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Falskt alibi i polisförhör utan ed: inte skyddande av brottsling."
+  },
+  "rh/1999:49": {
+   "namn": "RH 1999:49",
+   "lagrum": [
+    "17:11"
+   ],
+   "rubrik": "Två personer som efter ett mord har hjälpt gärningsmannen att skaffa undan liket har dömts för skyddande av brottsling, grovt brott.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Hjälpte efter överläggning en mördare att skaffa undan liket: grovt skyddande av brottsling."
+  },
+  "rh/1999:86": {
+   "namn": "RH 1999:86",
+   "lagrum": [
+    "17:11"
+   ],
+   "rubrik": "Frågor om nödvärn, brottsrubricering och straffmätning vid uppsåtligt dödande. Även fråga om underlåtenhet att avslöja brott och om skyddande av brottsling.",
+   "status": "olast"
+  },
+  "nja/1990s354": {
+   "namn": "Flickvännens fritagningsförsök (NJA 1990 s. 354)",
+   "lagrum": [
+    "17:12",
+    "17:16"
+   ],
+   "rubrik": "I anledning av åtal för försök till främjande av flykt uppkommer frågor om dels huruvida den s k försökspunkten uppnåtts, dels huruvida faran för brottets fullbordande var utesluten på grund av tillfälliga omständigheter. (17 kap 12 § och 23 kap 1 § BrB.)",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Tog med pistol till häktad fästman, stoppades vid visitation: försök till främjande av flykt."
+  },
+  "rh/1998:90": {
+   "namn": "RH 1998:90",
+   "lagrum": [
+    "17:12"
+   ],
+   "rubrik": "Rätt enligt 24 kap. 7 § andra stycket rättegångsbalken för envar att gripa den som påträffas på bar gärning eller flyende fot har inte ansetts föreligga för någon som inte sett brottet förövas och som inte heller kunnat utpeka en enskild gärningsman. Den som under sådana förhållanden hjälper den gripne att komma loss har ansetts ha rätt till nödvärn.",
+   "status": "olast"
+  },
+  "rh/2001:52": {
+   "namn": "RH 2001:52",
+   "lagrum": [
+    "17:12"
+   ],
+   "rubrik": "Åtal för medhjälp till främjande av flykt ogillat på grund av att det inte visats att den gärning som medhjälpen avsåg för medhjälparen varit i tillräcklig mån konkretiserad.",
+   "status": "olast"
+  },
+  "nja/1988s567": {
+   "namn": "NJA 1988 s. 567",
+   "lagrum": [
+    "17:13"
+   ],
+   "rubrik": "Sedan två fastigheter tagits i anspråk genom betalningssäkring, har fastigheterna genom bodelning tillagts gäldenärens och hans avlidna hustrus barn. Fråga om dessa äger erhålla lagfart på fastigheterna utan hinder av förfogandeförbudet i 11 § lagen (1978:880) om betalningssäkring för skatter, tullar och avgifter.",
+   "status": "olast"
+  },
+  "nja/1997s275": {
+   "namn": "NJA 1997 s. 275",
+   "lagrum": [
+    "17:13"
+   ],
+   "rubrik": "Trailer med last har tullförseglats i Danmark av dansk tullmyndighet och härefter förts in i Sverige, varvid förseglingen har granskats och godkänts av svensk tullmyndighet. Förseglingen har härefter brutits i Sverige utan medverkan av någon myndighet. Åtgärden har bedömts som överträdelse av myndighets bud enligt 17 kap 13 § BrB.",
+   "status": "olast"
+  },
+  "nja/2010s454": {
+   "namn": "NJA 2010 s. 454",
+   "lagrum": [
+    "17:13"
+   ],
+   "rubrik": "Förmånsrätt för kvarstadsfordran enligt 16 kap. 15 § andra stycket utsökningsbalken har ansetts gälla i kvarstadsgäldenärens konkurs trots att kvarstaden hävts efter konkursbeslutet.",
+   "status": "olast"
+  },
+  "nja/2023s956": {
+   "namn": "Den avklippta fotbojan (NJA 2023 s. 956)",
+   "lagrum": [
+    "17:13"
+   ],
+   "rubrik": "En person åtalades för hindrande av elektronisk övervakning avseende ett utvidgat kontaktförbud. Han hade i Norge avlägsnat den elektroniska utrustningen och därmed hindrat att den elektroniska övervakningen i Sverige kunde fortgå. Den brottsliga effekten har ansetts inträffa i Sverige och svensk domstol har därför varit behörig att döma över brottet.",
+   "status": "last",
+   "last": "domskälen",
+   "slutsats": "Klippte av fotboja i Norge: hindrande av elektronisk övervakning. Hör inte till 17 kap."
+  },
+  "rh/1994:138": {
+   "namn": "RH 1994:138",
+   "lagrum": [
+    "17:13"
+   ],
+   "rubrik": "Talan enligt 15 kap. 3 § rättegångsbalken om förbud vid vite att avverka skog på utmätt fastighet har lämnats utan bifall, eftersom avverkning på utmätt fastighet är belagd med straffansvar och vite inte utan särskilt lagstöd får föreläggas när straff är utsatt.",
+   "status": "olast"
+  },
+  "rh/2012:62": {
+   "namn": "RH 2012:62",
+   "lagrum": [
+    "17:16"
+   ],
+   "rubrik": "Åklagaren har i sin plädering alternativt yrkat att den tilltalade ska dömas för försök till ett åtalat brott men har inte i anledning av detta velat justera gärningsbeskrivningen. Att i sådant fall genom tolkning av gärningsbeskrivningen ändå pröva frågan om ansvar för försöksbrottet har inte ansetts kunna ske.",
+   "status": "olast"
+  }
+ },
+ "forarbeten": {
+  "prop. 2024/25:141": "Författningskommentaren till 17 kap. 1–6 och 16 §§ läst (s. 110–117): hot om brottslig gärning, angrepp mot tjänsteman och dess exempel, förolämpning mot tjänsteman, samhällsnyttiga funktioner, förstadier."
+ }
+}

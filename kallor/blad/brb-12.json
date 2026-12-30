@@ -1,0 +1,404 @@
+{
+ "kapitel": "BrB 12 kap.",
+ "register": "kallor/register-brb.json",
+ "gallrat": "2026-12-30",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till kapitlet. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst och därför inte använt i någon fråga. Bara avgöranden med status last får åberopas i frågorna.",
+ "fall": {
+  "nja/1981s335": {
+   "namn": "NJA 1981 s. 335",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Fråga om påföljd för nittonårig yngling, som gjort sig skyldig till svår och omfattande brottslighet.",
+   "status": "olast"
+  },
+  "nja/1981s907": {
+   "namn": "NJA 1981 s. 907",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Markägare har, sedan ett fyrtiotal renar kommit in på hans åkrar och åstadkommit skada på dessa, nedskjutit en ren i syfte att mota bort renarna. Nödsituation? Tillika fråga om påföljdseftergift.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Markägare sköt en ren för att mota bort renar från åkrarna: skadegörelse, varken nödvärn eller försvarlig nödhandling. Påföljden eftergavs."
+  },
+  "nja/1983s131": {
+   "namn": "NJA 1983 s. 131",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Fråga om utvisning av en för bl a försök till dråp dömd utländsk medborgare, som vistats här i riket sedan han som femtonåring kom hit år 1970. 40 och 41 §§ utlänningslagen.",
+   "status": "olast"
+  },
+  "nja/1984s918": {
+   "namn": "NJA 1984 s. 918",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Tillämpning av bestämmelserna i andra och tredje meningen av 51 kap 25 § RB.",
+   "status": "olast"
+  },
+  "nja/1987s520": {
+   "namn": "NJA 1987 s. 520",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "19-åring, som är omhändertagen enligt lagen (1980:621) med särskilda bestämmelser om vård av unga och inskriven i yrkesskola, har medan han var 18 år i samband med rymningar från skolan begått ett mycket stort antal brott, däribland ett rån. Fråga om påföljden bör bestämmas till fängelse eller överlämnande för vård inom socialtjänsten. 26 kap 4 § 2 st BrB.",
+   "status": "olast"
+  },
+  "nja/1988s351": {
+   "namn": "NJA 1988 s. 351",
+   "lagrum": [
+    "12:1",
+    "12:2",
+    "12:6"
+   ],
+   "rubrik": "Skadegörelse eller åverkan?",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Glasruta i entrédörr för 560 kr sönderslagen för att komma in, porten stod sedan öppen: skadegörelse, inte den ringa formen (då åverkan). Värdegränsen för ringa stöld ger ledning bara i helt okomplicerade fall."
+  },
+  "nja/1988s495": {
+   "namn": "NJA 1988 s. 495",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Sedan en jakthund tagit sig in i en inhägnad och där angripit ett par dvärggetter, avvärjde getternas ägare angreppet genom att döda hunden. Omständigheterna har ansetts ej vara sådana att han kunde gå fri från ansvar för skadegörelse enligt bestämmelserna om nöd och nödexcess. Han har ålagts att utge jämkat skadestånd till hundens ägare.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Jakthund som jagade dvärggetter i inhägnad sköts efter andra försök: försvarlig nödhandling, åtalet ogillades (skiljaktig mening fanns)."
+  },
+  "nja/1990s175": {
+   "namn": "NJA 1990 s. 175",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Straffrihetsregeln i 17 kap 11 § 3 st BrB.",
+   "status": "olast"
+  },
+  "nja/1990s315": {
+   "namn": "Inbrottet på Fredsgatan (NJA 1990 s. 315)",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Fråga om brottsrubricering och påföljd när någon genom inbrott trängt in i annans bostadslägenhet.",
+   "status": "olast"
+  },
+  "nja/1990s319": {
+   "namn": "NJA 1990 s. 319",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Bilförare, som avsiktligt kört på annans bil, har dömts för obehörigt avvikande från trafikolycksplats.",
+   "status": "olast"
+  },
+  "nja/1994s102": {
+   "namn": "Körningen i Kisa (NJA 1994 s. 102)",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Fråga om påföljd för grovt rattfylleri.",
+   "status": "olast"
+  },
+  "nja/1995s84": {
+   "namn": "Skrantahallen (NJA 1995 s. 84)",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Bestämmelsen om olaga intrång har ansetts inte vara tillämplig då en person, som av affärsinnehavare förbjudits att besöka hans affärslokal, trots förbudet gått in i lokalen.",
+   "status": "olast"
+  },
+  "nja/1996s418": {
+   "namn": "NJA 1996 s. 418",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Sexuellt utnyttjande eller sexuellt ofredande? 6 kap 3 § 1 st och 7 § 3 st BrB.",
+   "status": "olast"
+  },
+  "nja/1997s538": {
+   "namn": "NJA 1997 s. 538",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "En kvinna har på grund av alkoholpåverkan i förening med andra omständigheter ansetts befinna sig i ett sådant hjälplöst tillstånd som avses i 6 kap 3 § BrB.",
+   "status": "olast"
+  },
+  "nja/2000s432": {
+   "namn": "NJA 2000 s. 432",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Fråga om straffmätning för skadegörelse.",
+   "status": "olast"
+  },
+  "nja/2001s115": {
+   "namn": "NJA 2001 s. 115",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Frågor om aktsamhetskravet i 7 § lagen (1943:459) om tillsyn över hundar och katter och om uppsåt till skadegörelse vid dödande av katt. Riksåklagaren godtog den tilltalades yrkande om frikännande dom och förklarade sig inte kunna bidra med ytterligare utredning. Förutsättningar för att avgöra målet utan huvudförhandling ansågs föreligga. 55 kap. 11 § och 51 kap. 13 § andra stycket rättegångsbalke",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Katt skjuten i tron att den var övergiven: uppsåtet måste omfatta men för annans rätt, åtalet ogillades."
+  },
+  "nja/2001s614": {
+   "namn": "NJA 2001 s. 614",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Reformatio in pejus. Sedan en tingsrätt dömt en tilltalad till fängelse och därvid meddelat förordnande om förverkande av villkorligt medgiven frihet, har hovrätten upphävt förverkandebeslutet. Fråga om längden på det fängelsestraff som hovrätten ägt döma ut.",
+   "status": "olast"
+  },
+  "nja/2002s198": {
+   "namn": "Göteborgskravallerna I (NJA 2002 s. 198)",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Fråga om påföljdsval och straffmätning för våldsamt upplopp.",
+   "status": "olast"
+  },
+  "nja/2003s400": {
+   "namn": "NJA 2003 s. 400",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Tillstånd till prövning i hovrätt beträffande ett skadeståndsanspråk i ett brottmål har meddelats när tingsrättens dom grundats på tilltron till målsägandens uppgifter utan stödbevisning och den tilltalade åberopar ny bevisning som väcker tvivel om riktigheten av tingsrättens avgörande (ändringsdispens). Jfr NJA 1997 s. 41.",
+   "status": "olast"
+  },
+  "nja/2004s97": {
+   "namn": "Det närstående paret I (NJA 2004 s. 97)",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Närståendebegreppets tillämpning vid fråga om grov fridskränkning av man mot kvinna i ett parförhållande.",
+   "status": "olast"
+  },
+  "nja/2009s149": {
+   "namn": "NJA 2009 s. 149",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Mordbrand - fråga om uppsåt (likgiltighetsuppsåt) hos två femtonåringar.",
+   "status": "olast"
+  },
+  "nja/2009s590": {
+   "namn": "Gipsväggen (NJA 2009 s. 590)",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Granskningsdispens i mål om skadegörelse.",
+   "status": "olast"
+  },
+  "nja/2015s199": {
+   "namn": "NJA 2015 s. 199",
+   "lagrum": [
+    "12:1",
+    "12:3"
+   ],
+   "rubrik": "En person har olovligen avverkat fyra uppvuxna tallar på en annan persons villafastighet. Gärningen har bedömts som skadegörelse av normalgraden och påföljden har bestämts till böter. Vid en beräkning av skadeståndet har det inte ansetts möjligt att återanskaffa likvärdiga träd. Skadeståndet har därför, utöver vedvärdet, bestämts med utgångspunkt i en uppskattning av fastighetens minskade försäljn",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Fyra uppvuxna tallar på grannens villatomt fällda, värde drygt 30 000 kr: skadegörelse av normalgraden, inte grov."
+  },
+  "nja/2016s95": {
+   "namn": "Förarprovet (NJA 2016 s. 95)",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Missbruk av urkund i samband med förarprov. Gradindelning, straffvärde och brottslighetens art.",
+   "status": "olast"
+  },
+  "nja/2017/not/16": {
+   "namn": "NJA 2017 not 16",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Ansökan av Republiken Serbien om prövning enligt 18 § lagen (1957:668) om utlämning för brott.",
+   "status": "olast"
+  },
+  "nja/2019s492": {
+   "namn": "Kvantumbranden (NJA 2019 s. 492)",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Mordbrand. Rubricering och straffvärdebedömning.",
+   "status": "olast"
+  },
+  "nja/2020s564": {
+   "namn": "Den utdragna misshandeln (NJA 2020 s. 564)",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Rubricering och straffvärde vid synnerligen grov misshandel. Även fråga om beaktande av återfall i brott vid straffmätningen.",
+   "status": "olast"
+  },
+  "nja/2025s1061": {
+   "namn": "Den olämpliga delgivningen (NJA 2025 s. 1061)",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Det har utgjort ett grovt rättegångsfel att använda förenklad delgivning i ett mål när det förflutit mer än ett år sedan domstolen kommunicerade med parten.",
+   "status": "olast"
+  },
+  "nja/2025s3": {
+   "namn": "Restaurangdörren (NJA 2025 s. 3)",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Fråga om ett olaga intrång som har skett genom inbrott ska bedömas som grovt.",
+   "status": "olast"
+  },
+  "rh/1994:27": {
+   "namn": "RH 1994:27",
+   "lagrum": [
+    "12:1",
+    "12:2",
+    "12:6"
+   ],
+   "rubrik": "Åtal har ogillats av hovrätt med tillämpning av 51 kap. 23 a § rättegångsbalken, trots att vad som hade förekommit vid tingsrätten inte i sig kunde anses falla under de i paragrafen angivna förutsättningarna för en sådan prövning. Även fråga om gränsdragningen mellan skadegörelse och åverkan.",
+   "status": "last",
+   "last": "domskälen",
+   "slutsats": "Krossad ruta för 804 kr 1994: åverkan (nu ringa skadegörelse), åtalet ogillades av processuella skäl. Inte använd."
+  },
+  "rh/1996:82": {
+   "namn": "RH 1996:82",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Åtal för skadegörelse - bestående i att en 15-årig yngling och hans gängkamrater krossat bl.a. fönsterrutor på sina antagonisters föreningslokal - har bifallits enär gärningen ansågs ha utförts gemensamt och i samförstånd; detta trots att det inte kunnat utrönas vilka de övriga ynglingarna var. Tillika fråga om jämkning av skadestånd.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Gäng krossade rutor på föreningslokal: gemensamt och i samförstånd, var och en svarar för hela skadan."
+  },
+  "rh/1997:54": {
+   "namn": "RH 1997:54",
+   "lagrum": [
+    "12:1",
+    "12:3"
+   ],
+   "rubrik": "Ungdomar har på kyrkogårdar haft omkull eller sönderbrutit gravvårdar m.m. samt klottrat på gravvårdar och kyrkobyggnader. Klottret har bestått av ord eller symboler som kan sättas i samband med satanism. Grov skadegörelse, skadegörelse eller brott mot griftefrid?",
+   "status": "last",
+   "last": "domskälen",
+   "slutsats": "Omkullvälta gravvårdar och klotter på kyrkogårdar: grov skadegörelse i två fall. Äldre straffskala: används inte för gränsen."
+  },
+  "rh/1999:47": {
+   "namn": "RH 1999:47",
+   "lagrum": [
+    "12:1",
+    "12:3"
+   ],
+   "rubrik": "Upprepade fall av klotter har bedömts som grov skadegörelse.",
+   "status": "last",
+   "last": "domskälen",
+   "slutsats": "Upprepat klotter för 75 000 kr: grov skadegörelse. Äldre straffskala: används inte för gränsen."
+  },
+  "rh/2005:56": {
+   "namn": "RH 2005:56",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "En yngling har filmat en kamrat som krossade fönsterrutor. Förfarandet har ansetts utgöra medhjälp till skadegörelse.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Filmade kamrat som krossade rutor: medhjälp till skadegörelse genom psykiskt främjande (två skiljaktiga)."
+  },
+  "rh/2011:40": {
+   "namn": "RH 2011:40",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Fråga om skadegörelse som begåtts nattetid och riktat sig mot målsägandens hem inneburit att en sådan allvarlig kränkning uppkommit som ger rätt till skadestånd.",
+   "status": "olast"
+  },
+  "rh/2012:17": {
+   "namn": "RH 2012:17",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Ett försök till tillgrepp av en butiksvara värd 149 kr har, trots att verktyg använts för att avlägsna ett varularm, inte bedömts som försök till stöld.",
+   "status": "olast"
+  },
+  "rh/2019:33": {
+   "namn": "RH 2019:33",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Åtal för bl.a. vårdslöshet i trafik har ogillats på den grunden att det inte var bevisat att den tilltalade vid gärningstillfället kunde kontrollera sitt handlande på ett sådant sätt som krävs för straffrättsligt ansvar.",
+   "status": "olast"
+  },
+  "rh/2021:20": {
+   "namn": "RH 2021:20",
+   "lagrum": [
+    "12:1"
+   ],
+   "rubrik": "Främjande av ett skadegörelsebrott har bedömts som sådan ringa medverkan som inte medför ansvar för brott.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Lät passivt och motvilligt gärningsmannen ta ett föremål ur ryggsäcken: främjande men ringa fall enligt 23 kap. 5 §, inget ansvar."
+  },
+  "nja/2025s897": {
+   "namn": "Meteoriten (NJA 2025 s. 897)",
+   "lagrum": [
+    "12:2 a"
+   ],
+   "rubrik": "Bättre rätt till meteorit. Särskilt frågan om en meteorit ska anses utgöra en del av den fasta egendom som den fallit ned på eller om den ska anses som lös egendom.",
+   "status": "olast"
+  },
+  "nja/1992s357": {
+   "namn": "NJA 1992 s. 357",
+   "lagrum": [
+    "12:3"
+   ],
+   "rubrik": "Grovt rån?",
+   "status": "olast"
+  },
+  "nja/2019s47": {
+   "namn": "Utvisningsverkställighet I-III (NJA 2019 s. 47)",
+   "lagrum": [
+    "12:3",
+    "12:5"
+   ],
+   "rubrik": "Utvisning på grund av brott. Domstolens prövning av verkställighetshinder (I-III) Målnummer B 1415-18 (I), B 2017-18 (II), B 4781-18 (III)",
+   "status": "olast"
+  },
+  "nja/2020s652": {
+   "namn": "Bassängen (NJA 2020 s. 652)",
+   "lagrum": [
+    "12:3"
+   ],
+   "rubrik": "Avgörande av mål i hovrätten utan huvudförhandling. Särskilt om utrymmet att avgöra ett brottmål på handlingarna när också ett enskilt anspråk ska prövas och en part har begärt förhandling.",
+   "status": "olast"
+  },
+  "nja/2026s265": {
+   "namn": "”Skotten i Jordbro” (I) och ”Den översvämmade skolan” (II) (NJA 2026 s. 265)",
+   "lagrum": [
+    "12:3"
+   ],
+   "rubrik": "Frågor om barns skadeståndsansvar för brottsliga gärningar (I och II).",
+   "status": "olast"
+  },
+  "rh/1996:10": {
+   "namn": "RH 1996:10",
+   "lagrum": [
+    "12:3"
+   ],
+   "rubrik": "Fråga om påföljd för grov skadegörelse.",
+   "status": "last",
+   "last": "domskälen",
+   "slutsats": "Totalförstört hem, 138 000 kr: grov skadegörelse (rubriceringen prövades inte av hovrätten). Används inte."
+  },
+  "nja/1986s637": {
+   "namn": "Vitlaven (NJA 1986 s. 637)",
+   "lagrum": [
+    "12:6"
+   ],
+   "rubrik": "Olovligt tagande av vitlav har med hänsyn till värdet och övriga omständigheter ansetts utgöra stöld. 8 kap 1 § BrB; jfr 12 kap 2 § 2 st samma balk.",
+   "status": "olast"
+  }
+ },
+ "forarbeten": {
+  "prop. 2016/17:131": "Avsnitt 7.1.4 läst (s. 54–55): gränsen mellan ringa skadegörelse och skadegörelse, exempel på grov skadegörelse (brand utan allmänfara, skador på järnvägsspår, signalsystem, telefonledningar och vägbanor).",
+  "prop. 2025/26:218": "Avsnitt 5.4.10 och författningskommentaren till 12 kap. 3 § lästa: minimistraffet höjt till ett år, gränsen mot normalgraden inte avsedd att påverkas."
+ }
+}
