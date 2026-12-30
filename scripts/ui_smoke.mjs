@@ -23,7 +23,7 @@ try{
   // 1.9.1: listan får aldrig bli bredare än skärmen, även med långa lagrum på de nya korten.
   await page.waitForSelector('.crime-card');
   assert.equal(await page.evaluate(()=>{const l=document.querySelector('.crime-list');return l.scrollWidth<=l.clientWidth+1&&[...document.querySelectorAll('.crime-card')].every(c=>c.getBoundingClientRect().right<=innerWidth);}),true,'Hela kortlistan ryms i iPhone-bredd');
-  assert.equal((await page.locator('.bk03-brand span').innerText()).trim(),'2.4','Search header must display current release 2.4');
+  assert.equal((await page.locator('.bk03-brand span').innerText()).trim(),'2.5','Search header must display current release 2.5');
   assert.equal(await page.evaluate(()=>window.BK_DATA.crimes.length),1557,'The V1.5 full database must be loaded');
 
   const custodyAudit=await page.evaluate(()=>{
@@ -65,7 +65,7 @@ try{
   assert.ok(navGeometry.navBottom<=navGeometry.viewport+2,'Navigation must remain inside mobile viewport');
   assert.ok(navGeometry.lastCardBottom<=navGeometry.navTop+1,'Last result cannot be hidden underneath navigation');
   await page.locator('.app-shell.nav-layout > main.page').evaluate(el=>el.scrollTop=0);
-  for(const name of ['sparat','mer','sok']){
+  for(const name of ['lagar','sparat','mer','sok']){
     await page.locator('[data-tab="'+name+'"]').click();
     assert.ok(await page.locator('.app-shell.nav-layout > main.page').count(),
       'Tab '+name+' must use an independent content viewport');
@@ -93,7 +93,7 @@ try{
     ['Hemfridsbrott','Fråga om angivelse','BrB 4:11','grova graden hör under allmänt åtal'],
     ['Ofredande','Allmänt åtal – angivelseregel utanför allmän plats','BrB 4:11','bostad'],
     ['Förolämpning','Enskilt åtal','BrB 5:5','Förolämpning mot tjänsteman'],
-    ['Vållande till kroppsskada eller sjukdom','Angivelse krävs','BrB 3:12','under 18 år'],
+    ['Vållande till kroppsskada eller sjukdom','Angivelse och allmänt intresse krävs','BrB 3:12','under 18 år'],
     ['Grovt fordringsbedrägeri','Allmänt åtal – angivelseregel vid närstående','BrB 9:12','Sambo'],
     ['Förberedelse genom anbringande av tekniskt hjälpmedel','Allmänt åtal – angivelseregel i vissa fall','BrB 4:11','Vill du att brottet ska åtalas'],
     ['Grovt tagande av muta','Allmänt åtal – angivelseregel vid närstående','BrB 10:10','Sambo'],
@@ -177,7 +177,8 @@ try{
     ['Grov kapning','Försök','Fängelse 1 mån','18 år eller livstid'],
     ['Grov penningförfalskning','Försök','Fängelse 1 mån','8 år'],
     ['Grovt vapenbrott','Förberedelse','Böter','Under 7 år'],
-    ['Synnerligen grovt vapenbrott','Stämpling','Fängelse 1 mån','Under 10 år']
+    // 2.5: BrB 23:2 utesluter inte böter vid förberedelse och stämpling, oavsett grundbrottets minimum.
+    ['Synnerligen grovt vapenbrott','Stämpling','Böter','Under 10 år']
   ]){
     await page.goto(url+'#sok',{waitUntil:'networkidle'});await search.fill(parent);await wait();
     await page.locator('.crime-card').filter({has:page.getByText(T(parent),{exact:true})}).click();
@@ -594,7 +595,7 @@ try{
   assert.ok(fraudPanel.includes('grov oaktsamhet'),'Alternative fault form for the company alternative is shown');
   await page.goto(url+'#mer',{waitUntil:'networkidle'});
   const settings=await page.locator('body').innerText();
-  assert.ok(settings.includes('Version 2.4 · publicerad 2026-12-21'),'Published version must be visible in settings');
+  assert.ok(settings.includes('Version 2.5 · publicerad 2026-12-30'),'Published version must be visible in settings');
   assert.ok(settings.includes('Grunddata:'),'Source dataset age must be shown in settings');
   assert.ok(settings.includes('LAGKONTROLL'),'Source checker in settings');
   assert.deepEqual(errors,[],'No JS page errors');

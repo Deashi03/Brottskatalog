@@ -64,11 +64,11 @@ T En person kör skoter in i ett skyltat forskningsområde med störningsskydd o
 
 LAW S1962-120 | Lagen (1962:120) om straff i vissa fall för oriktigt ursprungsintyg m.m. | 1962:120 | Lagen om oriktigt ursprungsintyg
 
-@ v21-oriktigt-ursprungsintyg | Brott mot lagen om straff för oriktigt ursprungsintyg | 1 § första stycket | 1
+@ v21-oriktigt-ursprungsintyg | Brott mot lagen om straff för oriktigt ursprungsintyg | 1 § första stycket | 1,4
 PEN 0 | 1 | Böter eller fängelse i högst ett år | B–F 1 år
 C Ekonomisk brottslighet
 A ursprungsintyg;falskt ursprungsintyg;tullförmån;ursprungsland;förmånstull;EUR.1
-Q plain
+Q villkor | Åklagaren får åtala bara efter medgivande av Tullverket (4 §). Utred som vanligt.
 O En oriktig uppgift som är ägnad att leda till förmånsbehandling enligt handelsöverenskommelser som EU har ingått eller enligt EU:s rättsakter.
 G Gärningspersonen gör minst ett av:
   | Lämnar den oriktiga uppgiften i ett ursprungsintyg eller en annan handling som åberopas som bevis för att få förmånsbehandling.
@@ -78,22 +78,22 @@ S Uppsåt.
 U Brottet är ringa.
 T Ett exportföretag anger i ett ursprungsintyg att varorna är tillverkade i Sverige fast de kommer från ett land utanför EU, för att köparen ska få lägre tull.
 
-@ v21-oriktigt-ursprungsintyg-grovt | Brott mot lagen om straff för oriktigt ursprungsintyg, grovt brott | 1 § första stycket | 1
+@ v21-oriktigt-ursprungsintyg-grovt | Brott mot lagen om straff för oriktigt ursprungsintyg, grovt brott | 1 § första stycket | 1,4
 PEN 0 | 2 | Fängelse i högst två år | F 2 år
 C Ekonomisk brottslighet
 A grovt oriktigt ursprungsintyg;falskt ursprungsintyg;tullförmån
-Q plain
+Q villkor | Åklagaren får åtala bara efter medgivande av Tullverket (4 §). Utred som vanligt.
 B v21-oriktigt-ursprungsintyg
 R grovt*
 - Gärningen har avsett betydande värden.
 - Gärningen har ingått i ett systematiskt eller omfattande förfarande.
 T Ett företag utfärdar under flera år hundratals oriktiga ursprungsintyg för varor till mycket stora värden.
 
-@ v21-oriktigt-ursprungsintyg-grov-oaktsamhet | Brott mot lagen om straff för oriktigt ursprungsintyg (grov oaktsamhet) | 1 § andra stycket | 1
+@ v21-oriktigt-ursprungsintyg-grov-oaktsamhet | Brott mot lagen om straff för oriktigt ursprungsintyg (grov oaktsamhet) | 1 § andra stycket | 1,4
 PEN 0 | 0 | Böter | Böter
 C Ekonomisk brottslighet
 A ursprungsintyg;oaktsamt ursprungsintyg;tullförmån;ursprungsland
-Q plain
+Q villkor | Åklagaren får åtala bara efter medgivande av Tullverket (4 §). Utred som vanligt.
 O En oriktig uppgift som är ägnad att leda till förmånsbehandling enligt handelsöverenskommelser som EU har ingått eller enligt EU:s rättsakter.
 G Gärningspersonen gör minst ett av:
   | Lämnar den oriktiga uppgiften i ett ursprungsintyg eller en annan handling som åberopas som bevis för att få förmånsbehandling.
@@ -620,11 +620,12 @@ PEN 0 | 0 | Böter | Böter
 C Vapen och explosiva varor
 A vapenhandlare förteckning;vapenhandlare lokal;lämna ut vapen utan att kontrollera licens;vapenreparatör;låna ut vapen
 Q plain
+N Kraven i 8 kap. gäller vapentillverkare, vapenhandlare och vapenmäklare (19:1 första punkten). För vapenmäklare gäller det bland annat förmedlingsförteckningarna.
 G Gärningspersonen gör minst ett av:
   | Påbörjar verksamhet som vapentillverkare eller vapenhandlare innan Polismyndigheten har godkänt lokalerna för tillverkning eller förvaring av vapnen.
   | Förvärvar som vapentillverkare eller vapenhandlare skjutvapen utan skriftlig rekvisition, eller kontrollerar inte att en överlåtare utan tillverknings- eller handlartillstånd har tillstånd att inneha vapnet, eller lämnar inte överlåtarens tillståndsbevis till Polismyndigheten inom en månad.
   | För inte inköpsförteckning och försäljningsförteckning över mottagna, sålda och utlämnade skjutvapen.
-  | Bevarar inte förteckningarna i tio år, lämnar dem inte till Polismyndigheten när rörelsen läggs ner eller håller dem inte tillgängliga för Polismyndigheten.
+  | Bevarar inte inköps-, försäljnings- eller förmedlingsförteckningarna i tio år, lämnar dem inte till Polismyndigheten när rörelsen läggs ner eller håller dem inte tillgängliga för Polismyndigheten.
   | Lämnar inte som vapentillverkare eller vapenhandlare begärda upplysningar till Polismyndigheten om tillverkade, inköpta och sålda vapen och om vapenlagret.
   | För inte reparationsförteckning över skjutvapen som har tagits emot för reparation, översyn, ändring eller ombyggnad, bevarar den inte eller håller den inte tillgänglig för Polismyndigheten.
   | Lämnar som överlåtare ett skjutvapen till förvärvaren utan att först ha kontrollerat förvärvarens bevis om förvärvstillstånd.

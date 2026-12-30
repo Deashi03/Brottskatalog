@@ -26,6 +26,11 @@ const byId=id=>(window.BK_APP17&&window.BK_APP17.crimes||[]).find(x=>x.id===id)|
 
 /* RåR 2006:3 avsnitt 4.5: brott där offentlig försvarare normalt inte behövs (om den unge inte är frihetsberövad). */
 const NO_DEFENDER=new Set(['ringa-stold','olovlig-korning','grov-olovlig-korning','ringa-narkotikabrott-bruk','ringa-narkotikabrott-innehav','v09-ringa-narkotikasmuggling','v06-missbruk-av-urkund']);
+/* RåR 2006:3 avsnitt 4.5.3 – förbehåll för när försvarare normalt inte behövs. Visas under frågan om försvarare. */
+const TRIM='Gäller inte om fordonet är trimmat så att en annan behörighet krävs. Svara då ja.';
+const DRUG60='Gäller bara eget bruk eller innehav för eget bruk där straffvärdet inte väntas överstiga 60 dagsböter. Svara annars ja.';
+const DEF_CAVEAT={'olovlig-korning':TRIM,'grov-olovlig-korning':TRIM,'ringa-narkotikabrott-bruk':DRUG60,'ringa-narkotikabrott-innehav':DRUG60,'v09-ringa-narkotikasmuggling':DRUG60,
+ 'v06-missbruk-av-urkund':'Gäller bara lånad legitimation för att komma in på en nöjeslokal med åldersgräns. Svara annars ja.'};
 /* LuL 36 b §: provtagning vid misstanke om eget bruk av narkotika. */
 const DRUG_USE=new Set(['ringa-narkotikabrott-bruk']);
 
@@ -186,7 +191,7 @@ function facts(c,k,ask){
  f.interview=ask('interview',Q.interview);
  f.talk=f.interview==='nu';
  if(vux){
-  f.needDef=!(k.noDefender&&!f.held)||ask('wantDef',Q.wantDef);
+  f.needDef=!(k.noDefender&&!f.held)||ask('wantDef',DEF_CAVEAT[k.id]?{...Q.wantDef,hint:Q.wantDef.hint+' '+DEF_CAVEAT[k.id]}:Q.wantDef);
   if(f.needDef){
    f.defReq=ask('defReq',Q.defReq);
    f.defHere=f.talk&&f.defReq?ask('defHere',Q.defHere):false;

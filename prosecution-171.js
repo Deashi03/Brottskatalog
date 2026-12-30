@@ -7,7 +7,7 @@
 (()=>{'use strict';
 const HOW='Fråga: ”Vill du att brottet ska åtalas?” Ja = angivelse. Muntligt räcker – skriv in det i anmälan.';
 const NO='Ta ändå upp anmälan. Åklagaren kan åtala om det finns allmänt intresse.';
-const CLOSE='Sambo, make/maka, förälder, barn, syskon, svåger/svägerska eller liknande närstående.';
+const CLOSE='Sambo och andra som inte bara tillfälligt bodde ihop med gärningspersonen (även inneboende och rumskamrat), make eller maka, släktingar i rakt upp- och nedstigande led och svågerlag (till exempel föräldrar, far- och morföräldrar, barn, barnbarn, svärföräldrar och styvbarn), syskon, svåger och svägerska samt andra som är närstående på liknande sätt.';
 const WANT={label:'Om målsäganden inte vill medverka',text:'Brottet utreds ändå. Åklagaren beslutar om åtal oavsett vad målsäganden vill.'};
 const green=(law,extra)=>({tone:'green',status:'Allmänt åtal',short:'Ingen angivelse krävs.',
  more:extra?[WANT,{label:'Bra att veta',text:extra}]:[WANT],law});
@@ -32,9 +32,10 @@ const RULES={
   more:[{label:'Hur',text:HOW},{label:'Säger nej',text:NO},{label:'Obs',text:'Om regeln gäller den grova graden är inte slutligt klarlagt. Fråga hellre en gång för mycket.'}],law:'BrB:4:11'},
  technical:{tone:'yellow',status:'Allmänt åtal – angivelseregel i vissa fall',short:'Brottet hör under allmänt åtal. Gäller förberedelsen kränkande fotografering eller avlyssning utanför allmän plats: fråga om angivelse.',
   more:[{label:'Hur',text:HOW},{label:'Säger nej',text:NO}],law:'BrB:4:11'},
- body:{tone:'yellow',status:'Angivelse krävs',short:'Åtal kräver angivelse från målsäganden. Fråga om angivelse.',
-  more:[{label:'Undantag',text:'Är målsäganden under 18 år kan åklagaren åtala utan angivelse.'},{label:'Hur',text:HOW},
-   {label:'Säger nej',text:'Då kan åtal bara väckas om målsäganden är under 18 år. Dokumentera svaret.'}],law:'BrB:3:12'},
+ body:{tone:'yellow',status:'Angivelse och allmänt intresse krävs',short:'Åtal kräver både angivelse från målsäganden och att det finns ett allmänt intresse. Fråga om angivelse.',
+  more:[{label:'Två villkor',text:'Båda måste vara uppfyllda: målsäganden anger brottet, och det finns ett allmänt intresse av åtal. Åklagaren bedömer det senare. Villkoren gäller inte grovt brott.'},
+   {label:'Under 18 år',text:'Riktar sig brottet mot någon under 18 år krävs ingen angivelse. Det ska fortfarande finnas ett allmänt intresse av åtal.'},{label:'Hur',text:HOW},
+   {label:'Säger nej',text:'Då kan åtal bara väckas om målsäganden är under 18 år och det finns ett allmänt intresse. Dokumentera svaret.'}],law:'BrB:3:12'},
  secrecy:{tone:'yellow',status:'Allmänt åtal – angivelseregel vid skydd för enskild',short:'Brottet hör under allmänt åtal. Skyddar tystnadsplikten en enskild person: fråga om angivelse.',
   more:[{label:'Hur',text:HOW},{label:'Säger nej',text:NO}],law:'BrB:20:5'},
  defamation:{tone:'yellow',status:'Enskilt åtal',short:'Målsäganden kan själv väcka åtal vid tingsrätten – eller ange brottet så att åklagaren kan åtala.',

@@ -72,14 +72,15 @@ U Fallet är ringa.
 U Gärningen kan ge straff enligt brottsbalken.
 T En person säljer receptbelagda potensmedel och antibiotika via sociala medier.
 
-@ v20-olovlig-lakemedelshandel-grovt | Brott mot lagen om handel med läkemedel, grovt brott (handel utan tillstånd) | 9:1 fjärde stycket | 9:1
+@ v20-olovlig-lakemedelshandel-grovt | Brott mot lagen om handel med läkemedel, skärpt straffskala (handel utan tillstånd) | 9:1 fjärde stycket | 9:1
 PEN 0 | 2 | Fängelse i högst två år | F 2 år
 C Narkotika och alkohol
 A grov olovlig läkemedelsförsäljning
 Q plain
+N Lagen kallar inte gärningen grovt brott. Fjärde stycket ger en strängare straffskala för uppsåtliga gärningar som begåtts yrkesmässigt, avsett betydande mängd eller värde eller annars varit av särskilt farlig art.
 B v20-olovlig-lakemedelshandel
 S Gärningen har begåtts uppsåtligen.
-R grovt
+R skarpt
 - Gärningen har begåtts yrkesmässigt.
 - Gärningen har avsett betydande mängd eller värde.
 - Gärningen har annars varit av särskilt farlig art.

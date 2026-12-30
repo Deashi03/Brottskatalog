@@ -44,7 +44,7 @@ const expect={
  'Ofredande':['yellow','Allmänt åtal – angivelseregel utanför allmän plats','BrB:4:11'],
  'Förolämpning':['yellow','Enskilt åtal','BrB:5:5'],
  'Förtal':['yellow','Enskilt åtal','BrB:5:5'],
- 'Vållande till kroppsskada eller sjukdom':['yellow','Angivelse krävs','BrB:3:12'],
+ 'Vållande till kroppsskada eller sjukdom':['yellow','Angivelse och allmänt intresse krävs','BrB:3:12'],
  'Grovt olaga tvång':['yellow','Allmänt åtal – angivelseregel vid vissa hot','BrB:4:11'],
  'Ringa skadegörelse':['green','Allmänt åtal','BrB:12:6'],
  'Tagande av muta':['green','Allmänt åtal','BrB:10:10'],

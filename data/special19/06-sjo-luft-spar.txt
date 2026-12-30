@@ -73,7 +73,7 @@ A sjöräddning;hjälpplikt till sjöss;kollision fartyg
 Q plain
 K Gärningspersonen är befälhavare.
 G Befälhavaren försummar att bistå någon som är i sjönöd, att agera när fara hotar sjötrafiken, eller att fullgöra skyldigheterna efter en kollision med ett annat fartyg.
-S Uppsåt eller oaktsamhet. Lagen anger ingen skuldform, men bestämmelsen avser försummelse.
+S Lagen anger ingen skuldform. Utgångspunkten är då att uppsåt krävs. Ordet ”försummar” kan tala för att även oaktsamhet räcker, men det är en tolkningsfråga som åklagaren får ta ställning till.
 T En befälhavare ser nödraketer men fortsätter färden utan att undersöka eller larma.
 
 @ v19-sjol-befalhavare-fara | Brott mot sjölagen (befälhavare som överger fartyget eller försummar det i fara) | 20:6 | 20:6
@@ -85,7 +85,7 @@ K Gärningspersonen är befälhavare.
 G Befälhavaren gör minst ett av:
   | Avviker från tjänsten och överger fartyget (högst ett års fängelse).
   | Försummar sina skyldigheter som god sjöman när fartyget är i fara (högst två års fängelse).
-S Uppsåt eller oaktsamhet. Lagen anger ingen skuldform, men bestämmelsen avser försummelse.
+S Lagen anger ingen skuldform. Utgångspunkten är då att uppsåt krävs. Ordet ”försummar” kan tala för att även oaktsamhet räcker, men det är en tolkningsfråga som åklagaren får ta ställning till.
 T En befälhavare lämnar fartyget i en livbåt när det börjar ta in vatten, utan att se till att passagerarna kommer i säkerhet.
 
 @ v19-sjol-sjovardighet | Brott mot sjölagen (sjövärdighet) | 20:1 | 20:1
@@ -98,7 +98,7 @@ G Gärningspersonen gör minst ett av:
   | Befälhavaren försummar att se till att fartyget är sjövärdigt (högst sex månaders fängelse).
   | Redaren försummar att avhjälpa ett fel eller en brist i sjövärdigheten som redaren känt till eller borde ha känt till (högst sex månaders fängelse).
   | Redaren underlåter att hindra fartyget från att gå till sjöss trots att resan på grund av bristen kan bli förenad med allvarlig fara för de ombordvarande (högst två års fängelse).
-S Uppsåt eller oaktsamhet. Lagen anger ingen skuldform, men bestämmelsen avser försummelse.
+S Lagen anger ingen skuldform. Utgångspunkten är då att uppsåt krävs. Ordet ”försummar” kan tala för att även oaktsamhet räcker, men det är en tolkningsfråga som åklagaren får ta ställning till.
 T Ett passagerarfartyg går ut med kända fel på länspumparna och utan fungerande räddningsflottar.
 
 LAW LFL | Luftfartslagen (2010:500) | 2010:500 | LFL

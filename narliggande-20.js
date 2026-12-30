@@ -30,7 +30,7 @@ const GROUPS=[
   ['v03-vallande-till-kroppsskada-eller-sjukdom','Orsakar skadan av oaktsamhet, inte med uppsåt.'],
   ['v03-framkallande-av-fara-for-annan','Utsätter någon för livsfara eller fara för svår skada av grov oaktsamhet, utan att skada behöver uppstå.'],
   ['v03-olaga-tvang','Tvingar någon att göra, tåla eller underlåta något genom våld eller hot.'],
-  ['vald-hot-tjansteman','Våldet eller hotet riktas mot någon i hans eller hennes myndighetsutövning.'],
+  ['vald-hot-tjansteman','Våldet eller hotet riktas mot en tjänsteman i myndighetsutövningen, eller för att tvinga fram, hindra eller hämnas en åtgärd i den.'],
   ['ran','Våldet används för att stjäla.']]},
  {name:'Dödligt våld',items:[
   ['v03-mord','Berövar någon livet med uppsåt.'],
@@ -66,9 +66,9 @@ const GROUPS=[
   ['v03-sabotage','Skadar egendom av betydelse för försvar, folkförsörjning, ordning eller samfärdsel.'],
   ['v19-nedskrapning','Skräpar ned på en plats som allmänheten har tillträde till eller insyn till.']]},
  {name:'Brott mot tjänsteman',items:[
-  ['vald-hot-tjansteman','Våld eller hot om våld mot någon i myndighetsutövning.'],
+  ['vald-hot-tjansteman','Angriper en tjänsteman med våld eller hot om brottslig gärning, i myndighetsutövningen eller för att tvinga fram, hindra eller hämnas en åtgärd.'],
   ['forolampning-tjansteman','Förolämpar en tjänsteman i eller för myndighetsutövningen.'],
-  ['valdsamt-motstand','Sätter sig till motvärn eller försöker hindra tjänstemannen, utan våld eller hot mot personen.'],
+  ['valdsamt-motstand','Sätter sig till motvärn eller försöker annars med våld hindra tjänstemannen, utan att det är ett angrepp på tjänstemannen enligt 17:1.'],
   ['v03-ohorsamhet-mot-ordningsmakten','Lyder inte en befallning från polisman vid en folksamling som stör ordningen.'],
   ['v15-cover-hindrande-av-forrattning','Vägrar tillträde eller hindrar en förrättning utan våld eller motstånd.'],
   ['v04-sabotage-mot-blaljusverksamhet','Angriper eller hindrar polis, räddningstjänst eller ambulanssjukvård i deras verksamhet.'],
@@ -125,7 +125,7 @@ const GROUPS=[
   ['v03-valdtakt-mot-barn','Samlag eller jämförlig handling med barn under 15 år. Frivillighet saknar betydelse.'],
   ['v03-sexuellt-overgrepp-mot-barn','Annan sexuell handling med barn under 15 år.'],
   ['v04-kontakt-for-att-traffa-ett-barn-i-sexuellt-syfte','Föreslår eller stämmer träff med barn under 15 år i sexuellt syfte.'],
-  ['v03-kop-av-sexuell-tjanst','Skaffar sig en tillfällig sexuell förbindelse mot ersättning.'],
+  ['v03-kop-av-sexuell-tjanst','Förmår en person att mot ersättning företa eller tåla en sexuell handling, i huvudsakligt syfte att delta i eller förevisas handlingen.'],
   ['v03-krankande-fotografering','Fotograferar eller filmar någon i hemlighet i bostad, på toalett eller i omklädningsrum.']]},
  {name:'Frihetsberövande och tvång',items:[
   ['v03-manniskorov','För bort eller spärrar in någon med uppsåt att skada, tvinga till tjänst eller utöva utpressning.'],

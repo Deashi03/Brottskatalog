@@ -99,10 +99,38 @@ const ALIAS={
 };
 const TITLE={'v09-olovlig-inforsel-eller-utforsel':'Olovlig införsel eller olovlig utförsel'};
 const EMPTY_NOTE=/^(Straffskala enligt brottsbalkens konsoliderade bestämmelse\.|Straffskalans grad enligt aktuell paragraf\.|Böter eller fängelse enligt angiven straffskala\.|Straffskala enligt (Lag|Skattebrottslag|Bidragsbrottslag)[^.]*\.|(Böter – f|F)ängelse [^.]*)$/;
+/* 2.5: förberedelse och stämpling visas på ett sätt (BrB 23:2). Straffet ska sättas under det högsta straffet för fullbordat
+ * brott och får sättas under det lägsta. Över två år bara om fullbordat brott kan ge sex år eller mer. Kan fullbordat brott ge
+ * livstid är det högsta tidsbestämda straffet gränsen. Lagen gör ingen skillnad i fråga om böter efter grundbrottets minimum. */
+function stagePenalty(c){
+ if(c.stageStatus!=='punishable'||!['forberedelse','stampling'].includes(c.stageType))return;
+ const M=Number(c.stageParentMax);if(!(M>0)||/villkor/i.test(c.penaltyShort||''))return;
+ const life=!!c.stageParentLife,cap=!life&&M>2&&M<6,under=!life&&!cap;
+ const max=cap?2:M;
+ c.penalty=under?'Böter eller fängelse under '+yr(M):'Böter eller fängelse i högst '+yr(max)+(life?' (under livstid)':'');
+ c.penaltyShort='B–F '+(under?'< ':'')+yrShort(max);
+ c.penaltyRange={min:0,max,fines:true,life:false};
+ c.stagePenaltyLower='Böter';c.stagePenaltyUpper=under?'Under '+yrShort(M):yrShort(max);
+ const fix=t=>String(t||'').replace('När fullbordat brott har minimistraff minst sex år är lägsta tidsbestämda fängelsestraff en månad.','Straffet får sättas under det lägsta straffet för fullbordat brott, och böter kan förekomma.');
+ if(c.penaltyNote)c.penaltyNote=fix(c.penaltyNote);if(c.stageExplanation)c.stageExplanation=fix(c.stageExplanation);
+}
+/* 2.5: straffskärpningsreglerna i BrB 18:2 och 19:11 har två nivåer som beror på grundbrottets straffskala. Båda visas. */
+const TWO_LEVEL={
+ 'v21-forgripelse-mot-konungen':['BrB 18:2','fyra år','sex år','fyra år'],
+ 'v21-krankning-av-frammande-makt':['BrB 19:11','två år','fyra år','två år']};
+function twoLevel(c){
+ const t=TWO_LEVEL[c.id];if(!t)return;
+ c.conditionalPenalty=true;
+ c.penaltyAlternatives15=[
+  {when:'Grundbrottet kan annars ge fängelse i högst sex månader',scale:'Fängelse i högst '+t[1],source:t[0]},
+  {when:'Grundbrottet kan annars ge fängelse i mer än sex månader men högst '+t[3],scale:'Fängelse i högst '+t[2],source:t[0]}];
+ c.penaltyNote='Straffskalan beror på vilken straffskala grundbrottet har. Brottet rubriceras som grundbrottet med hänvisning till '+t[0]+'.';
+}
 function apply(c){
+ twoLevel(c);
  if(c.id==='v15-cover-hindrande-av-forrattning'){c.penalty='Böter';c.penaltyShort='Böter';c.penaltyNote='';}
  if(TITLE[c.id]&&c.title!==TITLE[c.id]){(c.aliases=c.aliases||[]).push(c.title);c.title=TITLE[c.id];}
- penalty(c);ref(c);
+ penalty(c);stagePenalty(c);ref(c);
  if(CAT[c.category])c.category=CAT[c.category];
  const add=ALIAS[c.id]||(c.stageType?null:null);
  if(add){c.aliases=Array.isArray(c.aliases)?c.aliases:[];for(const a of add)if(!c.aliases.includes(a))c.aliases.push(a);}

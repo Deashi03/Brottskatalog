@@ -1,5 +1,34 @@
 # Ändringslogg – Brottskatalog
 
+## 2.5 – 2026-12-30
+
+### Ny flik: Lagar
+- **Alla 1 112 brott ordnade efter de 320 lagar och förordningar de finns i.** Fliken ligger bredvid Sök i bottenmenyn.
+- **Kapitelvy** för de tio författningar där straffbestämmelserna finns i flera kapitel, till exempel brottsbalken, ordningslagen och socialtjänstlagen. Övriga går direkt till rubriceringarna, i paragrafordning. Har författningen bara ett brott öppnas kortet direkt.
+- **Viktigast** överst, därefter alla författningar från A till Ö med bokstavsregister. ”Lagen om” räknas inte i sorteringen.
+- **Sök** på lagens namn, förkortning, SFS-nummer, kapitel eller brott. Träffarna visas lag för lag. I lagar med kapitelvy går det att söka inom lagen. Lagtexten genomsöks inte.
+- **Filter** på samma områden som på startsidan.
+- Tillbaka från ett brott leder till samma ställe i listan.
+
+### Kontroller
+- `scripts/v25_test.mjs` prövar att varje brott finns i precis en författning, i rätt kapitel och under rätt SFS-nummer. `scripts/v25_ui_test.mjs` prövar fliken i iPhone-bredd.
+- Lagnamn och kapitelrubriker byggs ur Lagboken med `scripts/build_lagar_25.mjs`.
+
+### Rättelser från faktagranskningen av 2.4
+- **Åtalsregler som saknades:** brott mot Konungen eller konungahuset (BrB 18:8) och mot främmande makt (BrB 19:16) kräver regeringens förordnande, oriktigt ursprungsintyg kräver Tullverkets medgivande, och upphovsrättslagen 57 a § åtalas bara om det är motiverat från allmän synpunkt. Aggressionsbrott utomlands och ringa fall enligt utlänningslagen 20:1 a visar nu sitt åtalsvillkor.
+- **Vållande till kroppsskada eller sjukdom:** åtal kräver både angivelse och allmänt intresse. Kretsen närstående i angivelsereglerna är utskriven enligt lagen.
+- **Förstadier:** försök och förberedelse till brott mot fiskeföreskrifter är straffbara. Förberedelse och stämpling visar ”högst 2 år” i stället för ”under 2 år” när fullbordat brott kan ge mer än två men mindre än sex år, och alla förberedelse- och stämplingskort visas på samma sätt (BrB 23:2).
+- **Folkbokföringsbrott** följer lydelsen från den 1 december 2026. Nytt kort: främjande av oriktig folkbokföring (42 a §).
+- **Barnfridsbrott, ringa brott:** exemplet med ringa skadegörelse är utbytt, eftersom det brottet inte räknas upp i BrB 4:3.
+- **Preskription:** oskuldsingrepp räknas inte längre till brotten där tiden löper från 18-årsdagen (BrB 35:6 gäller bara könsstympning).
+- **Femton grader och brott som saknade kort**, till exempel våldtäkt som är mindre grovt brott, ringa barnpornografibrott, mordbrand som är mindre allvarligt brott och uppror vid ringa fara. Där lagen inte anger vad som avgör graden står källan efter varje grund: proposition med sida, rättsfall eller Åklagarmyndighetens vägledning. Där ingen ledning har hittats står det.
+- **Brott mot Konungen och mot främmande makt** visar båda nivåerna i straffskalan.
+- **Mindre rättelser:** fyndförseelse hänvisar till olovligt förfogande, närliggande brott beskriver våldsamt motstånd, våld eller hot mot tjänsteman och köp av sexuell handling enligt gällande lag, undantag för ringa fall är tillagda på tre kort, Estonialagens undantag och vapenförordningens krets är rättade, och trasig avstavning i lagtexten på sexton kort är lagad.
+- **Ung misstänkt:** frågan om försvarare visar riktlinjens förbehåll för trimmat fordon, narkotika för eget bruk och lånad legitimation.
+
+### Inte ändrat
+- Lagändringarna som träder i kraft den 1 januari 2027 (avsnitt 1.5 i granskningen) och källorna för fördjupningstexter som bygger på föreläsningsanteckningar (D2) ingår inte. Sökningen (D3) är oförändrad.
+
 ## 2.4 – 2026-12-21
 
 ### Ung misstänkt är omgjort från grunden
