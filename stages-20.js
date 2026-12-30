@@ -17,10 +17,13 @@ function make(c){
  const out=[];
  for(const [slug,prefix,word,para,code] of STAGES){
   const ok=permit.has(code);
-  const hasFine=code==='F'?p.min<2:p.min<6;
+  // BrB 23:2: straffet får sättas under lägsta gränsen för fullbordat brott. Lagen utesluter inte böter vid förberedelse och stämpling.
+  const hasFine=code==='F'?p.min<2:true;
   const min=hasFine?0:1/12;
   const max=code==='F'?p.max:(p.max>=6?p.max:Math.min(p.max,2));
-  const strict=code!=='F'&&!p.life;
+  // Kan fullbordat brott ge mer än två men mindre än sex år är gränsen högst två år, inte under två år (BrB 23:2).
+  const capped=code!=='F'&&p.max>2&&p.max<6;
+  const strict=code!=='F'&&!p.life&&!capped;
   const maxLabel=(p.life&&code==='F')?duration(p.max)+' / livstid':duration(max);
   const limitNote=code==='F'
    ?(p.min>=2?'Böter är uteslutna enligt BrB 23:1. Lägsta fängelsestraff är en månad.':'Straffet är högst detsamma som för fullbordat brott. Böter kan ingå (BrB 23:1).')
@@ -29,7 +32,7 @@ function make(c){
    :(c.stageSource?'Bestämmelsen om förstadier ('+src+') nämner inte '+word+' till detta brott. '+word.charAt(0).toUpperCase()+word.slice(1)+' är därför inte straffbart.'
     :'Lagen har ingen bestämmelse som straffbelägger '+word+' till detta brott. '+word.charAt(0).toUpperCase()+word.slice(1)+' är straffbart bara när det är särskilt föreskrivet (BrB 23:'+para+').')
    +' En annan rubricering kan ändå bli aktuell.';
-  const penalty=ok?(code==='F'?(hasFine?'Böter':'Fängelse 1 mån')+' – högst '+maxLabel:(strict?'Böter eller fängelse, lägre än '+duration(p.max)+(p.max<6?' och högst 2 år':''):'Böter eller fängelse högst '+duration(max))):'Saknar straffskala – ej kriminaliserat';
+  const penalty=ok?(code==='F'?(hasFine?'Böter':'Fängelse 1 mån')+' – högst '+maxLabel:(strict?'Böter eller fängelse under '+duration(p.max):'Böter eller fängelse i högst '+duration(max))):'Saknar straffskala – ej kriminaliserat';
   const short=ok?(hasFine?'B–F ':'F ')+(code==='F'&&!hasFine?'1 mån–':'')+(strict?'< ':'')+maxLabel:'Ej straffbart';
   out.push({
    id:'stadium-20-'+slug+'-'+c.id,title:prefix+' '+lower(c.title),ref:(c.ref||'')+'; '+(c.stageSource?src+'; ':'')+'BrB 23:'+para,

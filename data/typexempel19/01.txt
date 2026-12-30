@@ -71,7 +71,7 @@ T En person som inte accepterar att ett förhållande är slut skickar hotfulla 
 T En man misshandlar sin sambo i köket medan deras gemensamma sexåriga barn står i dörröppningen och ser på.
 V Det räcker att barnet hör misshandeln från ett annat rum. Även det är att bevittna.
 @ v05-ringa-barnfridsbrott
-T En pappa slår sönder en tallrik i ilska mot mamman när deras barn ser på.
+T En mamma ger pappan en lätt örfil under ett gräl medan deras barn ser på. Misshandeln bedöms som ringa.
 @ v05-grovt-barnfridsbrott
 T Ett barn ser när den ena föräldern försöker strypa den andra.
 @ v15-family-aktenskapstvang

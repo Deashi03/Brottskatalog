@@ -154,7 +154,7 @@ function classify(c){
  if(/^BrB\b/.test(ref))return {cls:'ej',row:'Brottet finns inte i bilagan till ÅFS 2005:9.'};
  const tull=/^SmuglL/.test(ref)?'Tullverket kan leda förundersökningen om smugglingsbrott (ÅFS 2013:3). Svaret här gäller när Polismyndigheten leder.':undefined;
  if(Number.isFinite(max(c))&&max(c)<=0.5)return {cls:'enkel',row:'Övrig specialstraffrätt: straffet kan inte bli svårare än fängelse sex månader.',note:tull};
- if(/^(KnivL|LBE)/.test(ref))return {cls:'ej',row:'Den grova brottsformen infördes efter bilagan och straffet kan bli svårare än fängelse sex månader.'};
+ if(/^(KnivL|LBE)/.test(ref)&&/grov/i.test(c.title||''))return {cls:'ej',row:'Den grova brottsformen infördes efter bilagan och straffet kan bli svårare än fängelse sex månader.'};
  return {cls:'ej',row:'Brottet eller brottsformen finns inte i bilagan och straffet kan bli svårare än fängelse sex månader.',note:tull};
 }
 

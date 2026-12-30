@@ -19,8 +19,14 @@ for f in sorted(glob.glob(os.path.join(ROOT,'data/special19/*.txt'))):
     elif line.startswith('@ '):
       p=[x.strip() for x in line[2:].split('|')]
       for s in p[3].split(','):need[law].add(s.strip())
+# 2.5: avstavningar från radbrytningar i källtexten lagas, så att ord inte visas med bindestreck och mellanslag mitt i.
+JOIN=["Social- styrelsens","undervis- ningen","registrerings- anmälan","bostadsför- medling","total- försvarsmyndighet","gärnings- mannens","myn- digheten","före- skrivs","an- vändning","för- växlingsbar","förord- ning","kärnämnes- kontrollförordning","inspek- tionen","per- sonuppgifter","lik- ställs","själv- ständigt","under- sökningsledaren","kontroll- tjänsteman","skyl- dighet"]
+KEEP=["icke- karantänskadegörare","EU- karantänskadegörare","EU- förordningar","EU- direktiv","EU- bestämmelser","OECD- beslutet","IMO- identifikationsnummer","SOLAS- konvention","PEPP- distributören","LED- lampor","hifi- utrustning","GPS- mottagare","U-space- luftrum","vitro- diagnostik","F- skuldsanering"]
 def norm(block):
-  return re.sub(r'[ \t]*\n[ \t]*',' ',block.strip())
+  t=re.sub(r'[ \t]*\n[ \t]*',' ',block.strip())
+  for w in JOIN:t=t.replace(w,w.replace('- ',''))
+  for w in KEEP:t=t.replace(w,w.replace('- ','-'))
+  return t
 def sections(text,chaptered=True):
   """Returnerar {nyckel:[(status,text)]} där nyckel är 'kap:par' eller 'par'."""
   body=text.split('Källa: Regeringskansliet / Lagrummet',1)[-1]

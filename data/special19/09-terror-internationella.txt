@@ -9,7 +9,7 @@ Q plain
 ST FPS | TerrL 11 § | Ett terroristbrott som inte fullbordas bara därför att gärningen inte allvarligt kan skada ett land eller en mellanstatlig organisation bedöms som försök.
 N Försök, förberedelse och stämpling samt underlåtenhet att avslöja eller förhindra terroristbrott är straffbara (11 §).
 G Gärningspersonen begår eller försöker begå ett uppsåtligt brott, till exempel mord, mordbrand eller allmänfarlig ödeläggelse.
-F Gärningen kan allvarligt skada ett land eller en mellanstatlig organisation.
+G Gärningen är sådan att den allvarligt kan skada ett land eller en mellanstatlig organisation. Någon skada behöver inte ha uppstått.
 S Avsikt att minst ett av:
   | Injaga allvarlig fruktan hos en befolkning eller en del av en befolkning.
   | Otillbörligen tvinga ett offentligt organ eller en mellanstatlig organisation att vidta eller avstå från att vidta en åtgärd.
@@ -274,7 +274,7 @@ T En officer beordrar avrättning av ett tiotal civila fångar.
 PEN 4 | 18 | Fängelse lägst fyra och högst arton år eller på livstid | F 4–18 år / livstid
 C Rikets säkerhet
 A anfallskrig;aggression
-Q internationella
+Q villkor | Har brottet begåtts utanför Sverige får åtal väckas bara efter förordnande av regeringen (17 § andra stycket). För brott i Sverige krävs inget förordnande. Utred som vanligt.
 ST FPS | IntBrL 16 §
 N Åtal för aggressionsbrott som har begåtts utanför Sverige får väckas endast efter förordnande av regeringen (17 §).
 K Gärningspersonen kan utöva kontroll eller styra över en stats politiska eller militära handlande.

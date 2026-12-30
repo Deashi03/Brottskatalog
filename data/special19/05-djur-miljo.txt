@@ -70,6 +70,7 @@ PEN 0 | 2 | Böter eller fängelse i högst två år | B–F 2 år
 C Djur och natur
 A vanvård av djur;svälta djur;djurförbud;överge katt;misskötsel av djur;hund i varm bil
 Q plain
+N Har brottet begåtts med uppsåt och avsett en förpliktelse av väsentlig betydelse från djurskyddssynpunkt är straffet fängelse i högst två år, utan böter i straffskalan (10:1 andra stycket).
 N Djurplågeri enligt BrB 16:13 gäller när någon uppsåtligen eller av grov oaktsamhet, genom misshandel, överansträngning, vanvård eller på annat sätt, otillbörligt utsätter ett djur för lidande.
 G Gärningspersonen bryter mot minst en av djurskyddslagens grundläggande skyldigheter, till exempel:
   | Ger inte djuret tillräcklig tillsyn eller tillräckligt med foder och vatten.

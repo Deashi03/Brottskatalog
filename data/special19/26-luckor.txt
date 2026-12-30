@@ -70,6 +70,7 @@ PEN 0 | 1 | Böter eller fängelse i högst ett år | B–F 1 år
 C Vapen och explosiva varor
 A vårdslös hantering fyrverkerier;gasol vårdslöst;bensin förvaring;skjuta raketer mot människor;aktsamhetskravet
 Q plain
+FU enkel|Lag (2010:1011) om brandfarliga och explosiva varor
 K Gärningspersonen hanterar, överför, importerar eller exporterar brandfarliga eller explosiva varor.
 G Gärningspersonen vidtar inte de åtgärder och försiktighetsmått som behövs för att hindra olyckor och skador genom brand eller explosion eller för att förebygga obehörigt förfarande med varorna.
 S Uppsåt eller grov oaktsamhet.
@@ -129,7 +130,7 @@ LAW UpphL | Lagen (1960:729) om upphovsrätt till litterära och konstnärliga v
 PEN 0 | 0.5 | Böter eller fängelse i högst sex månader | B–F 6 mån
 C Förmögenhet
 A crack;piratkopiering hjälpmedel;kopieringsskydd;modchip
-Q plain
+Q upphovsratt
 O Ett hjälpmedel som bara är avsett för att underlätta olovligt borttagande eller kringgående av ett kopieringsskydd för datorprogram.
 G Gärningspersonen säljer eller hyr ut hjälpmedlet, eller innehar det för försäljning, uthyrning eller annat förvärvssyfte.
 S Uppsåt till samtliga rekvisit. Lagen anger ingen skuldform. Utgångspunkten är då att uppsåt krävs.
@@ -145,7 +146,7 @@ A prejning;stannar inte för kustbevakningen;vägrar visitering fartyg
 Q plain
 K Gärningspersonen är befälhavare på fartyget.
 G Gärningspersonen försummar vad befälhavaren ska göra när fartyget prejas eller ska visiteras, till exempel att stanna och visa skeppshandlingarna.
-S Uppsåt till samtliga rekvisit. Lagen anger ingen skuldform. Utgångspunkten är då att uppsåt krävs.
+S Lagen anger ingen skuldform. Utgångspunkten är då att uppsåt krävs. Ordet ”försummar” kan tala för att även oaktsamhet räcker, men det är en tolkningsfråga som åklagaren får ta ställning till.
 T En befälhavare fortsätter i full fart trots att Kustbevakningen prejar fartyget för kontroll.
 
 @ v20-sjol-forsakringsplikt | Brott mot sjölagen (försäkringsplikt) | 20:13–14 a | 20:13,20:14,20:14a
@@ -159,7 +160,7 @@ G Gärningspersonen gör minst ett av:
   | Låter som redare, befälhavare eller den som handhar driften fartyget användas för sjöfart trots insikt om, eller trots att han eller hon borde ha insett, att försäkringsskyldigheten inte är fullgjord.
   | Åsidosätter som transportör skyldigheten att ha försäkring för passagerarbefordran.
 S Uppsåt eller oaktsamhet.
-N En befälhavare som inte medför försäkringsbevis eller certifikat ombord döms till böter.
+N En befälhavare som inte medför försäkringsbevis eller certifikat ombord döms till böter. Gäller det ett bevis enligt 20:13 andra stycket eller 20:14 a tredje stycket döms befälhavaren inte till ansvar i ringa fall.
 T Ett rederi låter ett lastfartyg gå i trafik utan ansvarsförsäkring.
 
 @ v20-sjol-befalhavarens-forsummelser | Brott mot sjölagen (rapporter, skeppshandlingar och dagbok) | 20:10–11 | 20:10,20:11
@@ -174,7 +175,7 @@ G Gärningspersonen gör minst ett av:
   | Gör som befälhavare eller redare inte anmälan om sjöförklaring.
   | Försummar skyldigheten att föra dagbok eller lämnar oriktig eller vilseledande uppgift i dagboken.
   | Vägrar som befälhavare eller redare obehörigen någon att ta del av dagboken.
-S Uppsåt. För oriktiga uppgifter räcker oaktsamhet.
+S Lagen anger ingen skuldform för försummelserna. Utgångspunkten är då att uppsåt krävs. Ordet ”försummar” kan tala för att även oaktsamhet räcker, men det är en tolkningsfråga som åklagaren får ta ställning till. För oriktiga uppgifter räcker oaktsamhet enligt lagtexten.
 T En befälhavare rapporterar inte en grundstötning till Transportstyrelsen.
 
 LAW LFL | Luftfartslagen (2010:500) | 2010:500 | LFL

@@ -769,6 +769,8 @@ jobs:
         run: node scripts/v24_test.mjs
       - name: Verify 2.5 offences by statute (every offence once, chapter view, search)
         run: node scripts/v25_test.mjs
+      - name: Verify 2.5 corrections from the fact check (prosecution rules, stage scales, missing grades with sources)
+        run: node scripts/v25_rattelser_test.mjs
       - name: Scoped V1.5 release candidate checks
         run: node scripts/v15_scoped_release_gate.mjs --release
       - name: Full catalog integration and statutes test
