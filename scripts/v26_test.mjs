@@ -5,7 +5,7 @@ import {createRequire} from 'node:module';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const html=fs.readFileSync(path.join(root,'index.html'),'utf8'),sw=fs.readFileSync(path.join(root,'service-worker.js'),'utf8');
 for(const f of ['./ovning-data-26.js','./ovning-26.js'])assert.ok(html.includes('src="'+f+'"')&&sw.includes('"'+f+'"'),f+' laddas och finns offline');
-assert.ok(html.includes("window.BK_RELEASE = '2.7'"));
+assert.ok(html.includes("window.BK_RELEASE = '2.8'"));
 let chromium;try{({chromium}=await import('playwright'));}catch{({chromium}=createRequire('/')('playwright'));}
 const b=await chromium.launch({args:['--no-sandbox']}),p=await b.newPage(),errors=[];
 p.on('pageerror',e=>errors.push(e.message));

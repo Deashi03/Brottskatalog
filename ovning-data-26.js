@@ -4,6 +4,9 @@
  * a = svarsalternativ som [text eller @brotts-id, förklaring]. Det FÖRSTA alternativet är det rätta; appen blandar ordningen.
  * s = källa som visas under förklaringen. Typexempel har också k = p (praxis), f (förarbeten) eller e (eget exempel ur lagtexten).
  *
+ * Frågorna är blindgranskade av en oberoende granskare (ChatGPT) 2026-12-30: 183 av 187 svar stämde med facit. Ett facit var fel
+ * (NJA 1994 s. 732, struket), ett eget exempel om självtäkt ströks och ett tjugotal frågetexter förtydligades.
+ *
  * Regler för innehållet (scripts/v28_innehall_test.mjs kontrollerar de som går att kontrollera):
  *  – Rätt svar ska följa direkt av lagtexten, av förarbetena eller av ett avgörande. Inga egna bedömningar i gråzoner.
  *  – Ett typexempels frågetext beskriver vad personen gjorde, hämtat ur avgörandets gärningsbeskrivning när det finns ett.
@@ -150,7 +153,7 @@ sets['grov-stold']=[
  ['Ja, omständigheterna är bindande','De ska ”särskilt beaktas”. De är inte rekvisit som automatiskt ger grovt brott.'],
  ['Ja, om två omständigheter finns','Det finns ingen sådan regel. Bedömningen är samlad.'],
  ['Nej, uppräkningen saknar betydelse','Rubriceringen tar sin utgångspunkt i de uppräknade omständigheterna.']],s:'NJA 2024 s. 12 p. 8; NJA 2016 s. 1143 p. 16–17'},
-{t:'grans',n:2,q:'Före 2021 var intrång i bostad en omständighet som talade för grov stöld. Vad gäller i dag för en stöld efter intrång i en bostad?',a:[
+{t:'grans',n:2,q:'Före 2021 var intrång i bostad en omständighet som talade för grov stöld. Vad gäller i dag som huvudregel för en stöld efter intrång i en bostad?',a:[
  ['Den är ett eget brott: inbrottsstöld','Sedan 2021 finns inbrottsstöld i 8 kap. 4 a §, och intrång i bostad togs samtidigt bort ur uppräkningen i 4 §.'],
  ['Den är fortfarande grov stöld','Den omständigheten flyttades 2021 till den nya bestämmelsen om inbrottsstöld.'],
  ['Den är stöld och hemfridsbrott','Hemfridsbrottet konsumeras normalt av inbrottsstölden.'],
@@ -243,7 +246,7 @@ sets['ran']=[
  [up,'Hotet gäller omedelbart våld och innebär trängande fara. Då är det rån.'],
  [st,'Kortet tas genom hot om omedelbart våld, vilket gör gärningen till rån.'],
  [be,'Bedrägeri kan bli aktuellt för uttagen, men att tvinga till sig kortet är rån.']],s:'BrB 8:5 första stycket 3'},
-{t:'typ',k:'e',n:2,q:'En person häller i hemlighet sömnmedel i en mans drink. När mannen har somnat tar personen hans plånbok och klocka. Vilket brott?',a:[
+{t:'typ',k:'e',n:2,q:'För att kunna ta en mans värdesaker häller en person i hemlighet sömnmedel i hans drink. När mannen har somnat tar personen hans plånbok och klocka. Vilket brott?',a:[
  [ran,'Att försätta någon i vanmakt eller liknande tillstånd anses lika med våld. Stöld som genomförs så är rån.'],
  [gs,'Sakerna bars visserligen på kroppen, men drogningen räknas som våld och gör gärningen till rån.'],
  [st,'Drogningen likställs med våld på person.'],
@@ -268,7 +271,7 @@ sets['ran']=[
  ['Värdet på det som togs','Värdet kan vägas in men är inte utgångspunkten.'],
  ['Om gärningspersonen är tidigare dömd','Det påverkar påföljden, inte rubriceringen.'],
  ['Om brottet skedde inomhus eller utomhus','Platsen kan ha betydelse men är inte utgångspunkten.']],s:'NJA 2025 s. 187 p. 12'},
-{t:'stadie',n:2,q:'Vilket förstadium är straffbart vid rån men inte vid grov stöld?',a:[
+{t:'stadie',n:2,q:'Vilken av de här ansvarsformerna i 8 kap. 12 § gäller vid rån men inte vid grov stöld?',a:[
  ['Underlåtenhet att avslöja eller förhindra brottet','8 kap. 12 § nämner det bara för rån och grovt rån. Försök, förberedelse och stämpling är straffbara vid båda brotten.'],
  ['Stämpling','Stämpling är straffbar både vid grov stöld och vid rån.'],
  ['Förberedelse','Förberedelse är straffbar vid båda.'],
@@ -287,7 +290,7 @@ sets['grovt-ran']=[
  [ran,'Händelsen slutade inte på gatan. Det som följde i bostaden gjorde brottet grovt.'],
  [up,'Våldet och hoten var omedelbara, och det är rån och inte utpressning.'],
  [ot,'Tvånget användes för att ta mannens egendom, och gärningen är därför rån.']],s:'NJA 2011 s. 466 (Det grova överfallsrånet)'},
-{t:'typ',k:'e',n:2,q:'En man slår en väktare upprepade gånger i huvudet med ett järnrör tills väktaren förlorar medvetandet. Sedan tar mannen väktarens värdeväska. Vilket brott är utgångspunkten?',a:[
+{t:'typ',k:'e',n:2,q:'För att komma åt en väktares värdeväska slår en man väktaren upprepade gånger i huvudet med ett järnrör tills väktaren förlorar medvetandet. Sedan tar mannen väskan för att behålla innehållet. Vilket brott är utgångspunkten?',a:[
  [gr,'Upprepade slag i huvudet med ett järnrör är våld med risk för livet. Att våldet har varit livsfarligt är den första omständigheten som särskilt ska beaktas enligt 8 kap. 6 §.'],
  [ran,'Livsfarligt våld talar för grovt rån.'],
  ['Grov misshandel och stöld','Våldet användes för att genomföra tillgreppet. Då är det rån, och här grovt rån.'],
@@ -394,7 +397,7 @@ sets['v03-egenmaktigt-forfarande']=[
  [sj,'Självtäkt kräver att åtgärden vidtas för att själv ta sig rätt. Han hävdar ingen rätt, han vill bara jäklas.'],
  [st,'Han tar ingenting.'],
  [sk,'Ingenting skadas eller förstörs.']],s:'BrB 8:8 första stycket andra meningen'},
-{t:'typ',k:'e',n:3,q:'A har lånat B:s gräsklippare med lov. När B kommer för att hämta hem den säger A att han slår B om B rör den. B går därifrån utan gräsklipparen. Vilket brott enligt 8 kap.?',a:[
+{t:'typ',k:'e',n:3,q:'A har lånat B:s gräsklippare med lov över en vecka. När veckan har gått och B kommer för att hämta hem den säger A att han slår B om B rör den. B går därifrån utan gräsklipparen. Vilket brott enligt 8 kap.?',a:[
  [ef,'Den som med våld eller hot om våld hindrar någon annan att utöva sin rätt att ta något döms för egenmäktigt förfarande. Det är paragrafens tredje form.'],
  [ran,'Motvärnsfallet av rån kräver att någon har begått stöld och anträffats på bar gärning. A hade lånat gräsklipparen med lov.'],
  [sj,'A har ingen egen rätt som han försöker ta sig.'],
@@ -430,12 +433,12 @@ sets['v03-grovt-egenmaktigt-forfarande']=[
 
 // ============================== 8 kap. 9 § Självtäkt ==============================
 sets['v03-sjalvtakt']=[
-{t:'typ',k:'e',n:1,q:'En hyresvärd anser att hyresgästen ska flytta och byter därför själv lås på lägenheten medan hyresgästen är på jobbet, i stället för att vända sig till Kronofogden. Vilket brott?',a:[
- [sj,'Hyresvärden rubbar hyresgästens besittning för att själv ta sig rätt. Det är självtäkt.'],
+{t:'typ',k:'e',n:1,q:'Ett hyresavtal har sagts upp och hyrestiden har gått ut, men hyresgästen bor kvar i lägenheten. Hyresvärden, som har rätt att få tillbaka lägenheten, byter själv lås medan hyresgästen är på jobbet, i stället för att vända sig till Kronofogden. Vilket brott?',a:[
+ [sj,'Hyresvärden har rätt att få tillbaka lägenheten men rubbar hyresgästens besittning för att själv ta sig den rätten. HD bedömde på samma sätt en fastighetsägare som tog tillbaka mark efter att arrendet hade upphört (NJA 1984 s. 315).'],
  [ef,'Åtgärden är i sig egenmäktigt förfarande, men syftet att själv ta sig rätt gör att det bedöms som självtäkt.'],
  [hf,'Det avgörande här är besittningsrubbningen i syfte att ta sig rätt.'],
- ['Inget brott, det är hyresvärdens hus','Äganderätten ger inte rätt att själv avhysa någon. Det ska ske genom Kronofogden.']],s:'BrB 8:9'},
-{t:'typ',k:'e',n:2,q:'En bilfirma har sålt en bil på avbetalning med förbehåll om återtaganderätt. När köparen slutar betala hämtar firman själv bilen på köparens uppfart en natt. Vilket brott?',a:[
+ ['Inget brott, det är hyresvärdens hus','Äganderätten ger inte rätt att själv avhysa någon. Det ska ske genom Kronofogden.']],s:'BrB 8:8–9; jfr NJA 1984 s. 315'},
+{t:'typ',k:'e',n:2,q:'En bilfirma har sålt en bil på avbetalning med förbehåll om återtaganderätt. Köparen slutar betala, och firman har enligt avtalet rätt att ta tillbaka bilen. Köparen vägrar lämna den. Firman hämtar då själv bilen på köparens uppfart en natt, i stället för att begära handräckning hos Kronofogden. Vilket brott?',a:[
  [sj,'Firman tar bilen ur köparens besittning för att själv ta sig rätt, i stället för att begära handräckning.'],
  [st,'Firman tar inte bilen för att tillägna sig något den saknar rätt till. Den vill göra sin återtaganderätt gällande.'],
  [tf,'Syftet är inte att olovligen bruka bilen utan att ta sig rätt.'],
@@ -505,7 +508,7 @@ sets['knivbrott']=[
  ['Nej, några sekunder är inget innehav','HD bedömde även den korta befattningen som ett innehav.'],
  ['Nej, kniven var inte hans','Äganderätten saknar betydelse. Förbudet gäller innehav.'],
  ['Nej, det är ett ringa fall','Med hänsyn till knivens art och till tid och plats var fallet inte ringa.']],s:'NJA 1998 s. 604 (Butterflykniven)'},
-{t:'typ',k:'p',n:2,q:'En 16-åring har ett multiverktyg med ett litet knivblad undanstoppat i handskfacket på sin A-traktor, för att kunna laga fordonet. Har han begått brott mot knivlagen?',a:[
+{t:'typ',k:'p',n:2,q:'En 16-åring har ett multiverktyg med ett litet knivblad undanstoppat i handskfacket på sin A-traktor, som han kör på allmän väg, för att kunna laga fordonet. Har han begått brott mot knivlagen?',a:[
  ['Nej, innehavet är befogat','HD frikände. Kniven var liten, en del av ett verktyg med naturlig användning för fordonet, och inget talade för någon påtaglig risk att den skulle användas som vapen. Åldern ändrade inte bedömningen.'],
  ['Ja, knivar får aldrig finnas i fordon på allmän plats','Förbudet gäller inte befogade innehav, och för fordon ska bedömningen vara mycket nyanserad.'],
  ['Ja, eftersom han är under 18 år','Åldern ledde inte till någon annan bedömning.'],
@@ -530,7 +533,7 @@ sets['knivbrott']=[
  ['Inget brott, ringa fall','Det blev utgången för den som omedvetet hade en kniv med knappt fyra centimeters blad. Här var kniven större och oaktsamheten tydligare.'],
  ['Uppsåtligt brott mot knivlagen','Han hade glömt kniven. Det bedömdes som oaktsamhet.'],
  ['Inget brott, eftersom han inte hade uppsåt','Också oaktsamma innehav är straffbara.']],s:'NJA 2026 s. 117 I (Knivinnehavet I–IV)'},
-{t:'ovrigt',n:1,q:'Var gäller knivlagens förbud mot att inneha knivar INTE?',a:[
+{t:'ovrigt',n:1,q:'Var gäller förbudet i 1 § första stycket knivlagen mot att inneha knivar INTE?',a:[
  ['I den egna bostaden','Förbudet gäller allmän plats, skolområde för grundskola eller gymnasium och fordon på allmän plats.'],
  ['På allmän plats','Där gäller förbudet.'],
  ['Inom skolområde där grundskole- eller gymnasieundervisning bedrivs','Där gäller förbudet.'],
@@ -582,7 +585,7 @@ sets['grovt-knivbrott']=[
  ['Alla knivar med blad över sex centimeter','Det finns ingen sådan längdgräns.'],
  ['Bara skjutvapen','Skjutvapen omfattas av vapenlagen.'],
  ['Alla knivar som bärs dolda','Hur kniven bärs hör till punkten om särskilt farlig art, inte till föremålets beskaffenhet.']],s:'Prop. 2021/22:192 s. 25, återgiven i NJA 2026 s. 117 II p. 17'},
-{t:'ovrigt',n:3,q:'Krävs det konkret fara för att punkten om ”sammanhang där föremålet kan befaras komma till användning” ska vara tillämplig?',a:[
+{t:'ovrigt',n:3,q:'Enligt 4 § tredje stycket 1 knivlagen ska det särskilt beaktas om föremålet har innehafts ”i ett sammanhang där det kan befaras komma till användning” vid brott mot liv eller hälsa. Krävs det konkret fara?',a:[
  ['Nej, det räcker att föremålet innehas i ett sammanhang där det typiskt sett finns en sådan fara','Det kan vara platser där kriminell verksamhet bedrivs, där alkohol eller narkotika brukas eller där många människor vistas.'],
  ['Ja, någon måste ha blivit hotad','Hot krävs inte.'],
  ['Ja, polisen måste ha sett kniven dras','Det krävs inte.'],
@@ -651,9 +654,9 @@ add('ringa-stold',[
  [st,'Illojaliteten mot arbetsgivaren räckte inte för att göra tillgreppet till stöld av normalgraden.'],
  ['Trolöshet mot huvudman','Det brottet kräver en förtroendeställning. Den anställde hade ingen sådan.'],
  [be,'Ingen vilseleddes.']],s:'RH 2019:49'},
-{t:'typ',k:'p',n:3,q:'En man klättrar en kväll in på ett inhägnat skrotområde och monterar bort lyktor värda högst 200 kr från en bil som han själv nyss har sålt dit som skrot. Vilket brott?',a:[
+{t:'typ',k:'p',n:3,q:'En man klättrar en kväll in på ett inhägnat skrotområde och monterar bort lyktor värda högst 200 kr från en bil som han själv nyss har sålt dit som skrot. Hur bedömde HD det han gjorde?',a:[
  [rs,'HD dömde för snatteri, i dag ringa stöld. Värdet var lågt, det låga värdet var ingen tillfällighet och omständigheterna var vid en samlad bedömning inte försvårande, trots att området var inhägnat och det var mörkt.'],
- [st,'Inhägnaden och mörkret räckte inte för att göra gärningen till stöld av normalgraden.'],
+ [st,'Så dömde hovrätten, men HD ändrade. Inhägnaden och mörkret räckte inte för att göra gärningen till stöld av normalgraden.'],
  [sj,'Han hade sålt bilen och hade ingen rätt till lyktorna som han kunde ta sig.'],
  [ef,'Han tog lyktorna för att behålla dem.']],s:'NJA 1986 s. 663'},
 {t:'typ',k:'e',n:1,q:'En kund tar en smörgås för 45 kr ur kyldisken i en livsmedelsbutik, äter upp den inne i butiken och går ut förbi kassorna utan att betala. Vilket brott?',a:[
@@ -750,8 +753,8 @@ add('ran',[
  ['Olaga hot och ringa stöld','Hotet användes för att komma åt och få med sig egendom. Då är det ett enda brott, rån.'],
  [rs,'Värdet var lågt, men hotet med rörtången gör gärningen till rån.'],
  [up,'Hotet gällde omedelbart våld med ett tillhygge.']],s:'RH 2009:81'},
-{t:'typ',k:'p',n:2,q:'En man tar två träningsoveraller och en keps i en sportbutik och går ut utan att betala. Utanför butiken vill en butikskontrollant ta tillbaka varorna. Mannen ger honom tre knytnävsslag i ansiktet och på kroppen. Vilket brott?',a:[
- [ran,'Hovrätten dömde för rån. Våldet användes mot den som ville ta tillbaka varorna, och gärningen var inte av mindre allvarlig art. HD har bedömt ett liknande fall på samma sätt (NJA 2008 s. 900).'],
+{t:'typ',k:'p',n:2,q:'En man tar två träningsoveraller och en keps i en sportbutik och går ut utan att betala. Varornas värde ligger klart över den gräns där ett butikstillgrepp ses som ringa. Utanför butiken vill en butikskontrollant ta tillbaka varorna, vilket mannen förstår. Under ett längre handgemäng ger mannen honom vid olika tillfällen tre knytnävsslag i ansiktet och på kroppen. Hur bedömde hovrätten gärningen?',a:[
+ [ran,'Hovrätten dömde för rån. Våldet användes mot den som ville ta tillbaka varorna, det var upprepat och delvis riktat mot ansiktet, och gärningen var inte av mindre allvarlig art. En ledamot ville döma för stöld och misshandel. HD har bedömt ett liknande fall på samma sätt (NJA 2008 s. 900).'],
  ['Stöld och misshandel','Våldet användes på bar gärning för att behålla varorna. Då är det motvärnsfallet av rån.'],
  [st,'Slagen mot kontrollanten gör gärningen till rån.'],
  [gr,'Tre knytnävsslag är allvarligt nog för rån men långt från det som krävs för grovt rån.']],s:'RH 1999:116; NJA 2008 s. 900; BrB 8:5 andra stycket'},
@@ -778,12 +781,7 @@ add('grovt-ran',[
  [ran,'Det blev rubriceringen för den som inte kände till kniven. För mannen med kniven var brottet grovt.'],
  [ib,'Tillgrepp efter intrång i en bostad är inbrottsstöld, men knivhotet mot den boende gör gärningen till rån.'],
  [up,'Hotet gällde omedelbart våld.']],s:'NJA 1992 s. 357; BrB 8:6 andra stycket 2'},
-{t:'typ',k:'p',n:2,q:'Beväpnade, maskerade män går in på en bank, riktar vapen mot personal och kunder, tvingar personalen att öppna kassavalvet och tar omkring en miljon kronor. Allt är väl planlagt. Vilket brott?',a:[
- [gr,'HD bedömde bankrånen som grova vid en samlad bedömning: brutaliteten, den ångest och skräck som personal och kunder utsattes för och de betydande värdena.'],
- [ran,'Vapenhot mot flera personer, planeringen och bytets storlek gjorde tillsammans brottet grovt.'],
- [gs,'Hot med vapen mot personer gör gärningen till rån.'],
- [up,'Hotet gällde omedelbart våld.']],s:'NJA 1994 s. 732'},
-{t:'typ',k:'p',n:3,q:'Två maskerade män tar sig in på ett postkontor på natten. Allteftersom de tio anställda kommer till arbetet binder männen deras händer och fötter och tvingar dem att ligga på mage på golvet, den första i åttio minuter. En kniv trycks mot en kvinnas hals. Skjutvapnet de har med sig är inte skarpladdat. Vilket brott?',a:[
+{t:'typ',k:'p',n:3,q:'Två maskerade män tar sig in på ett postkontor på natten. Allteftersom de tio anställda kommer till arbetet binder männen deras händer och fötter och tvingar dem att ligga på mage på golvet, den första i åttio minuter. En kniv trycks mot en kvinnas hals och en pistol hålls mot en anställds tinning. Männen tar omkring 400 000 kr från posten och de anställdas telefoner och pengar. Pistolen är inte skarpladdad. Hur bedömde hovrätten brottet?',a:[
  [gr,'Hovrätten dömde för grovt rån på grund av hänsynslösheten, trots att vapnet inte var skarpladdat.'],
  [ran,'Att vapnet inte var skarpladdat avgjorde inte saken. Behandlingen av de anställda gjorde brottet grovt.'],
  ['Olaga frihetsberövande och stöld','Tvånget användes för att genomföra tillgreppet. Då är det rån, och här grovt rån.'],
@@ -816,7 +814,7 @@ add('v03-tillgrepp-av-fortskaffningsmedel',[
  [st,'Han ställer tillbaka motorcykeln och hade inte uppsåt att tillägna sig den.'],
  [rtf,'HD har bedömt ett mycket kortvarigt brukande av en moped med lågt värde som ringa (NJA 2021 s. 1102). En hel helgs körning med en motorcykel är något annat.'],
  [ef,'För motordrivna fortskaffningsmedel finns en egen bestämmelse i 8 kap. 7 §.']],s:'BrB 8:7 första stycket; jfr NJA 2021 s. 1102 p. 10–11'},
-{t:'typ',k:'e',n:2,q:'En man har slutat på ett åkeri och lämnat tillbaka nycklarna. En kväll går han in på åkeriets gård, tar en av lastbilarna med en reservnyckel som han har behållit, kör den till en annan stad och lämnar den där. Vilket brott?',a:[
+{t:'typ',k:'e',n:2,q:'En man har slutat på ett åkeri och lämnat tillbaka nycklarna. En kväll går han in på åkeriets gård, tar en av lastbilarna med en reservnyckel som han har behållit, kör den till en annan stad och lämnar den där. Han tänkte aldrig behålla den. Vilket brott?',a:[
  [tf,'Han tar och brukar olovligen lastbilen utan uppsåt att tillägna sig den.'],
  [ob,'Olovligt brukande gäller den som har saken i sin besittning. Han hade slutat och hade inte längre hand om lastbilen.'],
  [st,'Han lämnar lastbilen och hade inte uppsåt att tillägna sig den.'],
@@ -839,7 +837,7 @@ add('v04-ringa-tillgrepp-av-fortskaffningsmedel',[
  [tf,'Omständigheterna är så lindriga att ringa brott är utgångspunkten.'],
  [ef,'En snöskoter är ett motordrivet fortskaffningsmedel, och då gäller 8 kap. 7 §.'],
  [st,'Han hade inte uppsåt att tillägna sig skotern.']],s:'BrB 8:7 första stycket; NJA 2021 s. 1102 p. 10–13'},
-{t:'typ',k:'e',n:3,q:'En kvinna kliver en sommarkväll ner i en gammal eka med en liten utombordsmotor som ligger olåst vid en brygga. På impuls startar hon motorn, kör omkring 100 meter längs stranden och förtöjer ekan på samma plats igen. Inget skadas. Vilket brott är utgångspunkten?',a:[
+{t:'typ',k:'e',n:3,q:'En kvinna kliver en sommarkväll ner i en gammal eka med lågt värde och en liten utombordsmotor, som ligger olåst vid en brygga. På impuls startar hon motorn, kör omkring 100 meter längs stranden och förtöjer ekan på samma plats igen. Inget skadas och ingen annan finns på vattnet. Vilket brott är utgångspunkten?',a:[
  [rtf,'En motorbåt är ett motordrivet fortskaffningsmedel. Brukandet var mycket kort, det var en impuls, värdet var lågt och inget skadades, vilket enligt HD talar för ringa brott.'],
  [ef,'Det hade gällt en roddbåt utan motor. En båt med motor omfattas av 8 kap. 7 § (NJA 2024 s. 542).'],
  [tf,'Omständigheterna är så lindriga att ringa brott är utgångspunkten.'],
@@ -882,7 +880,7 @@ add('v03-grovt-tillgrepp-av-fortskaffningsmedel',[
  [ran,'Rån i stöldfallet kräver uppsåt att tillägna sig det som tas.'],
  [rtf,'Mopedens låga värde hjälper inte när den tas med knivhot.'],
  [tf,'Knivhotet gör att grovt brott är utgångspunkten.']],s:'BrB 8:7 andra stycket; prop. 2016/17:131 s. 92'},
-{t:'typ',k:'e',n:2,q:'Två män hoppar ombord på en motorbåt i en gästhamn, knuffar ägaren i vattnet och kör ut med båten. Några timmar senare lämnar de den vid en annan brygga. De tänkte aldrig behålla den. Vilket brott är utgångspunkten?',a:[
+{t:'typ',k:'e',n:2,q:'Två män hoppar ombord på en motorbåt i en gästhamn, slår ägaren i ansiktet med knytnävarna, kastar honom över bord och kör ut med båten. Några timmar senare lämnar de den vid en annan brygga. De tänkte aldrig behålla den. Vilket brott är utgångspunkten?',a:[
  [gtf,'Gärningen innefattar våld mot ägaren, vilket särskilt ska beaktas enligt 8 kap. 7 § andra stycket.'],
  [ran,'Rån i stöldfallet kräver uppsåt att tillägna sig det som tas. De ville bara bruka båten.'],
  [tf,'Våldet mot ägaren gör att grovt brott är utgångspunkten.'],
@@ -951,17 +949,17 @@ add('v03-grovt-egenmaktigt-forfarande',[
 ]);
 
 add('v03-sjalvtakt',[
-{t:'typ',k:'e',n:2,q:'En man har lånat ut 4 000 kr till en bekant som inte betalar tillbaka. Mannen tar den bekantes cykel utanför hans port och låser in den i sitt eget förråd. Han säger att den bekante får tillbaka cykeln när skulden är betald. Vilket brott?',a:[
- [sj,'Han tar cykeln olovligen för att på egen hand driva in sin fordran, i stället för att vända sig till Kronofogden. En åtgärd enligt 8 § som vidtas för att själv ta sig rätt är självtäkt.'],
- [st,'Han tar cykeln som säkerhet och tänker lämna tillbaka den. Uppsåt att tillägna sig den saknas.'],
- [ef,'Syftet att själv ta sig rätt gör gärningen till självtäkt.'],
- [up,'Han tvingar inte den bekante genom våld eller hot.']],s:'BrB 8:8–9'},
-{t:'typ',k:'e',n:2,q:'En kvinna har lånat ut sin borrmaskin till en granne, som trots flera påminnelser inte lämnar tillbaka den. Hon bryter upp hänglåset till grannens förråd och tar tillbaka borrmaskinen. Vilket brott?',a:[
+{t:'typ',k:'e',n:2,q:'En kvinna har lånat ut sin borrmaskin till en granne över en helg. Grannen lämnar trots flera påminnelser inte tillbaka den. Hon bryter upp hänglåset till grannens förråd och tar tillbaka borrmaskinen. Vilket brott?',a:[
  [sj,'Borrmaskinen är hennes, men grannen hade den i sin besittning. Den som bryter ett lås och tar tillbaka sin sak på egen hand, i stället för att begära hjälp av myndigheterna, tar sig själv rätt.'],
  [st,'Man kan inte stjäla sin egen sak.'],
  [ef,'Syftet att själv ta sig rätt gör gärningen till självtäkt.'],
  [ib,'Ett förråd är inte en bostad, och hon tar inte någon annans egendom.']],s:'BrB 8:8–9'},
-{t:'typ',k:'e',n:2,q:'En maskinuthyrare har hyrt ut en minigrävare till en kund som har slutat betala hyran. Uthyraren åker till kundens tomt, lastar grävaren på en trailer och tar hem den utan att kunden vet om det. Vilket brott?',a:[
+{t:'typ',k:'e',n:2,q:'En man har lånat ut sin utombordsmotor till en bekant över sommaren. När sommaren är slut vägrar den bekante att lämna tillbaka den. Mannen går in i den bekantes olåsta båthus, lyfter av motorn från den bekantes båt och tar hem den. Vilket brott?',a:[
+ [sj,'Lånetiden var slut och mannen hade rätt att få tillbaka motorn, men den bekante hade den i sin besittning. Den som då tar saken på egen hand, i stället för att vända sig till Kronofogden, tar sig själv rätt.'],
+ [st,'Man kan inte stjäla sin egen sak.'],
+ [ef,'Åtgärden är i sig en sådan som avses i 8 §, men syftet att själv ta sig rätt gör den till självtäkt, som har en lindrigare straffskala.'],
+ ['Inget brott, det är hans motor','Äganderätten ger ingen rätt att på egen hand rubba någon annans besittning.']],s:'BrB 8:8–9; jfr NJA 1991 s. 117'},
+{t:'typ',k:'e',n:2,q:'En maskinuthyrare har hyrt ut en minigrävare. Hyrestiden har gått ut, men kunden lämnar inte tillbaka grävaren trots krav. Uthyraren åker till kundens tomt, lastar grävaren på en trailer och tar hem den utan att kunden vet om det. Vilket brott?',a:[
  [sj,'Kunden hade grävaren i sin besittning. Uthyraren hade rätt att få tillbaka den men tog sig den rätten själv i stället för att vända sig till Kronofogden.'],
  [tf,'Grävaren är uthyrarens egen. Tillgrepp av fortskaffningsmedel gäller fordon som tillhör någon annan.'],
  [st,'Man kan inte stjäla sin egen sak.'],

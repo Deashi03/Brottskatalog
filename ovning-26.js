@@ -1,4 +1,4 @@
-/* Brottskatalog 2.7 – Lär dig brotten: övningsfrågor per brottsrubricering.
+/* Brottskatalog 2.8 – Lär dig brotten: övningsfrågor per brottsrubricering.
  * Frågorna ligger i ovning-data-26.js (handskrivna, med en förklaring till varje svarsalternativ).
  * Frågor om straffskalan skapas här ur brottskortens egna uppgifter, så att de aldrig kan avvika från kortet.
  * Frågor om tvångsmedel skapas på samma sätt ur brottskortets straffskala och appens tvångsmedelslista (RB 23–28 kap.).
@@ -271,5 +271,5 @@ function init(all,lagar,help,root){
 }
 /** Knappen till höger om rubriken Viktigast i fliken Lagar. */
 const button=()=>Object.keys(D.sets).length?'<button type="button" class="ova26-open" data-ova-open>Lär dig brotten</button>':'';
-window.BK_OVNING26={release:'2.7',SRC,init,render,button,tree,questionsFor,autoQuestions,tvangQuestions,buildSession,hash,fx,KIND,get state(){return S;}};
+window.BK_OVNING26={release:'2.8',SRC,init,render,button,tree,questionsFor,autoQuestions,tvangQuestions,buildSession,hash,fx,KIND,get state(){return S;}};
 })();
