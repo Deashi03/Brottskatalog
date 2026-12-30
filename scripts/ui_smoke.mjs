@@ -93,7 +93,7 @@ try{
     ['Hemfridsbrott','Fråga om angivelse','BrB 4:11','grova graden hör under allmänt åtal'],
     ['Ofredande','Allmänt åtal – angivelseregel utanför allmän plats','BrB 4:11','bostad'],
     ['Förolämpning','Enskilt åtal','BrB 5:5','Förolämpning mot tjänsteman'],
-    ['Vållande till kroppsskada eller sjukdom','Angivelse krävs','BrB 3:12','under 18 år'],
+    ['Vållande till kroppsskada eller sjukdom','Angivelse och allmänt intresse krävs','BrB 3:12','under 18 år'],
     ['Grovt fordringsbedrägeri','Allmänt åtal – angivelseregel vid närstående','BrB 9:12','Sambo'],
     ['Förberedelse genom anbringande av tekniskt hjälpmedel','Allmänt åtal – angivelseregel i vissa fall','BrB 4:11','Vill du att brottet ska åtalas'],
     ['Grovt tagande av muta','Allmänt åtal – angivelseregel vid närstående','BrB 10:10','Sambo'],
@@ -177,7 +177,8 @@ try{
     ['Grov kapning','Försök','Fängelse 1 mån','18 år eller livstid'],
     ['Grov penningförfalskning','Försök','Fängelse 1 mån','8 år'],
     ['Grovt vapenbrott','Förberedelse','Böter','Under 7 år'],
-    ['Synnerligen grovt vapenbrott','Stämpling','Fängelse 1 mån','Under 10 år']
+    // 2.5: BrB 23:2 utesluter inte böter vid förberedelse och stämpling, oavsett grundbrottets minimum.
+    ['Synnerligen grovt vapenbrott','Stämpling','Böter','Under 10 år']
   ]){
     await page.goto(url+'#sok',{waitUntil:'networkidle'});await search.fill(parent);await wait();
     await page.locator('.crime-card').filter({has:page.getByText(T(parent),{exact:true})}).click();

@@ -32,7 +32,7 @@ S Uppsåt till gärningen och till att barnet bevittnar den.
 @ v05-ringa-barnfridsbrott | Ringa barnfridsbrott | BrB 4:3
 B v05-barnfridsbrott
 R ringa*
-- Den bevittnade gärningen har varit av lindrig art, till exempel ringa skadegörelse.
+- Den bevittnade gärningen har varit av lindrig art, till exempel ett ofredande eller en misshandel som är ringa. Ringa skadegörelse (BrB 12:2) hör inte till de brott som räknas upp i 4:3.
 - Övriga omständigheter, till exempel hur barnet uppfattade gärningen.
 
 @ v05-grovt-barnfridsbrott | Grovt barnfridsbrott | BrB 4:3

@@ -39,6 +39,7 @@ G Gärningspersonen förmår ett barn att företa eller tåla en sexuell handlin
 G Det sker mot ersättning, som har lämnats eller utlovats av gärningspersonen eller någon annan.
 O Barnet är under 18 år.
 S Uppsåt till handlingen och ersättningen. När det gäller barnets ålder räcker oaktsamhet (BrB 6:13).
+U Gärningen är våldtäkt mot barn eller ett annat allvarligare brott i 6 kap. Sedan den 1 juli 2025 kan samlag eller en jämförlig handling mot ersättning med ett barn på 15–17 år vara våldtäkt mot barn, om gärningspersonen otillbörligt utnyttjar att barnet har nedsatt förmåga att värna sin sexuella integritet (BrB 6:4 andra stycket 2).
 
 @ v04-kontakt-for-att-traffa-ett-barn-i-sexuellt-syfte | Kontakt för att träffa ett barn i sexuellt syfte | BrB 6:10 a
 G Gärningspersonen föreslår en träff eller stämmer träff med barnet.

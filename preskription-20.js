@@ -10,18 +10,19 @@ const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;'
 const NEVER=new Set(['v03-drap','v03-valdtakt-mot-barn','v03-grov-valdtakt-mot-barn']);
 /* 35:10 – preskriberas inte om brottet begåtts mot någon under 18 år. */
 const NEVER_IF_CHILD=new Set(['v03-valdtakt','v03-grov-valdtakt','v19-konsstympning','v19-konsstympning-grovt']);
-/* 35:6 – tiden räknas från målsägandens 18-årsdag när brottet begåtts mot någon under 18 år. */
-const CHILD_START=new Set(['v03-valdtakt','v03-grov-valdtakt','v03-oaktsam-valdtakt','v03-sexuellt-overgrepp','v03-grovt-sexuellt-overgrepp',
+/* 35:6 – tiden räknas från målsägandens 18-årsdag när brottet begåtts mot någon under 18 år.
+ * Punkt 15 avser bara 2 § lagen (1982:316), alltså könsstympning. Oskuldsingrepp (3 §) omfattas inte. */
+const CHILD_START=new Set(['v03-valdtakt','v21-valdtakt-mindre-grovt','v03-grov-valdtakt','v21-sexuellt-overgrepp-mindre-grovt','v21-sexuellt-overgrepp-mot-barn-mindre-grovt','v21-utnyttjande-av-barn-kop-mindre-grovt','v03-oaktsam-valdtakt','v03-sexuellt-overgrepp','v03-grovt-sexuellt-overgrepp',
  'v03-oaktsamt-sexuellt-overgrepp','v03-sexuellt-utnyttjande-av-barn','v03-sexuellt-overgrepp-mot-barn','v04-grovt-sexuellt-overgrepp-mot-barn',
  'v03-utnyttjande-av-barn-for-sexuell-posering','v04-grovt-utnyttjande-av-barn-for-sexuell-posering','v04-utnyttjande-av-barn-genom-kop-av-sexuell-handling',
  'v04-sexuellt-ofredande-mot-barn','v04-grovt-sexuellt-ofredande-mot-barn','v03-sexuellt-ofredande','v04-grovt-sexuellt-ofredande',
- 'v03-koppleri','v03-grovt-koppleri','v19-konsstympning','v19-konsstympning-mindre-grovt','v19-konsstympning-grovt','v19-oskuldsingrepp',
+ 'v03-koppleri','v03-grovt-koppleri','v19-konsstympning','v19-konsstympning-mindre-grovt','v19-konsstympning-grovt',
  'v03-barnpornografibrott','v03-grovt-barnpornografibrott']);
 /* 35:6 första stycket 16 – försök omfattas bara för vissa av brotten. */
-const CHILD_START_ATTEMPT=new Set(['v03-valdtakt','v03-grov-valdtakt','v03-sexuellt-overgrepp','v03-grovt-sexuellt-overgrepp',
+const CHILD_START_ATTEMPT=new Set(['v03-valdtakt','v21-valdtakt-mindre-grovt','v03-grov-valdtakt','v21-sexuellt-overgrepp-mindre-grovt','v21-sexuellt-overgrepp-mot-barn-mindre-grovt','v21-utnyttjande-av-barn-kop-mindre-grovt','v03-sexuellt-overgrepp','v03-grovt-sexuellt-overgrepp',
  'v03-sexuellt-utnyttjande-av-barn','v03-sexuellt-overgrepp-mot-barn','v04-grovt-sexuellt-overgrepp-mot-barn',
  'v03-utnyttjande-av-barn-for-sexuell-posering','v04-grovt-utnyttjande-av-barn-for-sexuell-posering','v04-utnyttjande-av-barn-genom-kop-av-sexuell-handling',
- 'v03-koppleri','v03-grovt-koppleri','v19-konsstympning','v19-konsstympning-mindre-grovt','v19-konsstympning-grovt','v19-oskuldsingrepp',
+ 'v03-koppleri','v03-grovt-koppleri','v19-konsstympning','v19-konsstympning-mindre-grovt','v19-konsstympning-grovt',
  'v03-barnpornografibrott','v03-grovt-barnpornografibrott']);
 const FRID=new Set(['v03-grov-fridskrankning','v03-grov-kvinnofridskrankning','v15-hedersfortryck']);
 /* Skattebrottslagen 14 § – minst fem år för brott enligt 3 och 5–8 §§. */

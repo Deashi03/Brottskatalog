@@ -1,10 +1,10 @@
 LAW BrB | Brottsbalken | 1962:700 | BrB
 
-@ v21-forgripelse-mot-konungen | Brott mot Konungen eller konungahuset (straffskärpning) | 18:2 | 18:2
-PEN 0 | 6 | Fängelse i högst fyra eller sex år | F 4 eller 6 år
+@ v21-forgripelse-mot-konungen | Brott mot Konungen eller konungahuset (straffskärpning) | 18:2 | 18:2,18:8
+PEN 0 | 6 | Fängelse i högst fyra år eller, om grundbrottet kan ge mer än sex månaders fängelse, i högst sex år | F 4 eller 6 år
 C Rikets säkerhet
 A brott mot kungen;kungahuset;majestätsbrott;misshandel av kungen;förgripelse mot konungen
-Q plain
+Q villkor | Åklagaren får åtala bara efter regeringens förordnande, om inte någon har avlidit till följd av gärningen. Det gäller också försök, förberedelse, stämpling och underlåtenhet att avslöja gärningen (BrB 18:8). Utred som vanligt.
 N Bestämmelsen är en straffskärpningsregel. Brottet rubriceras som grundbrottet, till exempel misshandel eller olaga hot, med hänvisning till BrB 18:2.
 N Fängelse i högst fyra år om grundbrottet annars kan ge fängelse i högst sex månader. Fängelse i högst sex år om grundbrottet annars kan ge fängelse i mer än sex månader men högst fyra år.
 G Gärningspersonen begår ett brott enligt 3, 4 eller 5 kap. brottsbalken, till exempel misshandel, olaga hot, ofredande eller förtal.
@@ -12,11 +12,11 @@ O Gärningen innebär en förgripelse mot Konungen, en annan medlem av konungahu
 S Uppsåt till samtliga rekvisit, även till vem gärningen riktas mot. Lagen anger ingen skuldform. Utgångspunkten är då att uppsåt krävs.
 T En person kastar en tårta i ansiktet på en medlem av kungahuset vid ett officiellt besök.
 
-@ v21-krankning-av-frammande-makt | Brott mot främmande makts statsöverhuvud eller representation (straffskärpning) | 19:11 | 19:11
-PEN 0 | 4 | Fängelse i högst två eller fyra år | F 2 eller 4 år
+@ v21-krankning-av-frammande-makt | Brott mot främmande makts statsöverhuvud eller representation (straffskärpning) | 19:11 | 19:11,19:16
+PEN 0 | 4 | Fängelse i högst två år eller, om grundbrottet kan ge mer än sex månaders fängelse, i högst fyra år | F 2 eller 4 år
 C Rikets säkerhet
 A ambassad intrång;angrepp på ambassadör;statsbesök;skadegörelse ambassad;diplomat
-Q plain
+Q villkor | Åklagaren får åtala bara efter förordnande av regeringen eller den som regeringen har bemyndigat. Det gäller också försök, förberedelse, stämpling och underlåtenhet att avslöja gärningen (BrB 19:16 andra stycket). Utred som vanligt.
 N Bestämmelsen är en straffskärpningsregel. Brottet rubriceras som grundbrottet med hänvisning till BrB 19:11.
 N Fängelse i högst två år om grundbrottet annars kan ge fängelse i högst sex månader. Fängelse i högst fyra år om grundbrottet annars kan ge fängelse i mer än sex månader men högst två år.
 G Gärningspersonen gör minst ett av:
@@ -50,7 +50,7 @@ G Gärningspersonen rapporterar inte till tillsynsmyndigheten minst ett av:
   | En olycka där minst en person har avlidit eller minst fem har skadats allvarligt.
   | En olycka med omfattande skador på fordonet, spåranläggningen, annan egendom eller miljön.
   | En allvarlig fara för en sådan olycka, eller en händelse som tyder på ett väsentligt fel eller en väsentlig säkerhetsbrist.
-S Uppsåt till samtliga rekvisit. Lagen anger ingen skuldform. Utgångspunkten är då att uppsåt krävs.
+S Lagen anger ingen skuldform. Utgångspunkten är då att uppsåt krävs. Ordet ”försummar” kan tala för att även oaktsamhet räcker, men det är en tolkningsfråga som åklagaren får ta ställning till.
 T Ett spårvägsbolag anmäler inte till Transportstyrelsen att två spårvagnar har varit nära att kollidera på grund av ett växelfel.
 
 LAW LBE | Lagen (2010:1011) om brandfarliga och explosiva varor | 2010:1011 | LBE

@@ -1,0 +1,250 @@
+# 2.5: grader och brott som saknade kort enligt faktagranskningen (avsnitt 1.4), med kvalifikationsgrunder (avsnitt 1.8).
+# Där lagen inte anger några omständigheter står källan (proposition eller rättsfall) efter varje grund.
+LAW BrB | Brottsbalken | 1962:700 | BrB
+X 6:15,6:14,4:10,3:11,13:12,15:15,16:17,17:16,18:7
+
+@ v21-valdtakt-mindre-grovt | Våldtäkt, mindre grovt brott | 6:1 andra stycket | 6:1
+PEN 0.5 | 4 | Fängelse i lägst sex månader och högst fyra år | F 6 mån–4 år
+C Sexualbrott
+A mindre grov våldtäkt;våldtäkt mindre grovt
+Q plain
+ST FPS | BrB 6:15
+N Lagen anger inga omständigheter för graden. Grunderna nedan kommer från förarbeten och praxis, och källan står efter varje grund.
+N Graden tillämpas restriktivt. Den är avsedd för undantagsfall där omständigheterna klart avviker från det normala (prop. 2004/05:45 s. 138).
+N Försök, förberedelse och stämpling är straffbara, eftersom gärningen rubriceras som våldtäkt (BrB 6:15).
+B v03-valdtakt
+R mindre*
+- Förarbeten: Bara i undantagsfall där omständigheterna klart avviker från det normala, efter en helhetsbedömning. Våldets eller hotets art ska inte ensamt styra (prop. 2004/05:45 s. 138).
+- Förarbeten: Exempel är samlag med en sovande person där könsdelarna bara kommer i beröring med varandra, utan förödmjukande inslag, och där gärningspersonen slutar när personen vaknar och säger nej (prop. 2004/05:45 s. 138).
+- Förarbeten: Efter 2018 kan graden bli aktuell i fler fall, till exempel när en beroendeställning har utnyttjats. Det beror på kränkningen och på vilken beroendeställning det gäller. Tillämpningen ska fortfarande vara restriktiv (prop. 2017/18:177 s. 83–84).
+- Förarbeten: Höjningen av minimistraffet till sex månader år 2022 ändrade inte gränsen mellan graderna (prop. 2021/22:231 s. 85).
+- Praxis: Utgå från hur allvarlig kränkningen av den sexuella integriteten är. Väg in hur länge handlingen pågick, om den innebar smärta eller skada, om våld eller hot förekom, om den hade förödmjukande eller förnedrande inslag, om den innefattade flera sexuella inslag, parternas relation och hur gärningspersonen agerade när målsäganden visade att umgänget var oönskat (NJA 2025 s. 818 p. 14 och 20–21).
+- Praxis: Mindre grovt var fingrar i underlivet på en sovande person under ett kort förlopp som avbröts direkt när hon vaknade, utan våld och utan förnedrande inslag (NJA 2008 s. 482 I).
+- Praxis: Inte mindre grovt var en kortvarig penetration med fingrar som utfördes med våld och hot i förödmjukande syfte (NJA 2013 s. 548).
+T En man för in fingrarna i underlivet på en sovande bekant. Hon vaknar efter några sekunder och säger ifrån, och han slutar genast.
+
+@ v21-sexuellt-overgrepp-mindre-grovt | Sexuellt övergrepp, mindre grovt brott | 6:2 andra stycket | 6:2
+PEN 0 | 1 | Fängelse i högst ett år | F 1 år
+C Sexualbrott
+A mindre grovt sexuellt övergrepp
+Q plain
+ST F | BrB 6:15 första stycket
+N Lagen anger inga omständigheter för graden. Grunderna nedan kommer från förarbetena och från Åklagarmyndighetens vägledning, och källan står efter varje grund.
+N Något avgörande från Högsta domstolen om just den här graden har inte hittats vid granskningen.
+B v03-sexuellt-overgrepp
+R mindre*
+- Förarbeten: Bara i undantagsfall, efter en bedömning av samtliga omständigheter (prop. 2021/22:231 s. 86).
+- Förarbeten: Exempel är helt kortvariga sexuella beröringar som ändå är sexuella handlingar och där sex månaders fängelse framstår som för högt (prop. 2021/22:231 s. 86).
+- Åklagarmyndighetens vägledning: Samma restriktiva syn som för mindre grov våldtäkt (RäV 2024:9 avsnitt 3.2). Det är en riktlinje för åklagare och inte en rättsregel.
+T En man tar under några sekunder en sovande kvinna på brösten innanför tröjan och slutar genast när hon vaknar.
+
+@ v21-sexuellt-overgrepp-mot-barn-mindre-grovt | Sexuellt övergrepp mot barn, mindre grovt brott | 6:6 andra stycket | 6:6,6:14
+PEN 0 | 1 | Fängelse i högst ett år | F 1 år
+C Sexualbrott
+A mindre grovt sexuellt övergrepp mot barn
+Q plain
+ST F | BrB 6:15 första stycket
+N Lagen anger inga omständigheter för graden. Grunderna nedan kommer från förarbeten och praxis, och källan står efter varje grund.
+N Ansvarsfrihetsregeln i BrB 6:14 gäller bara den här graden av brottet, och bara när barnet är under 15 år (prop. 2021/22:231 s. 59).
+B v03-sexuellt-overgrepp-mot-barn
+U Barnet är under 15 år och det är uppenbart att gärningen inte har inneburit något övergrepp, med hänsyn till den ringa skillnaden i ålder och utveckling och omständigheterna i övrigt (BrB 6:14).
+R mindre*
+- Förarbeten: Graden ska tillämpas med restriktivitet (prop. 2021/22:231 s. 89).
+- Förarbeten: Exempel är liten åldersskillnad utan att ansvarsfrihetsregeln i 6:14 är tillämplig, eller ett barn nära åldersgränsen där handlingen har varit helt frivillig och ömsesidig med hänsyn till barnets ålder och mognad (prop. 2021/22:231 s. 57–58 och 89).
+- Praxis: Prövningen är enligt Åklagarmyndigheten densamma som för sexuellt utnyttjande av barn. Där saknas i princip utrymme för den lindrigare graden när barnet är 12 år eller yngre (NJA 2012 s. 564), och ett påtvingat samlag kan aldrig vara mindre grovt (NJA 2015 s. 948 p. 5). Uppgifterna är hämtade ur RäV 2024:9 avsnitt 5.3.2.
+T En 16-åring och en 14-åring som är ett par smeker varandras könsorgan. Det sker helt frivilligt och ömsesidigt, men omständigheterna räcker inte för ansvarsfrihet enligt 6:14.
+
+@ v21-utnyttjande-av-barn-kop-mindre-grovt | Utnyttjande av barn genom köp av sexuell handling, mindre grovt brott | 6:9 andra stycket | 6:9
+PEN 0 | 1 | Fängelse i högst ett år | F 1 år
+C Sexualbrott
+A mindre grovt sexköp av barn;köp av sexuell handling av barn mindre grovt
+Q plain
+ST F | BrB 6:15 första stycket
+N Lagen anger inga omständigheter för graden. Grunderna nedan kommer från förarbetena, och källan står efter varje grund.
+N Något vägledande avgörande om graden har inte hittats vid granskningen.
+B v04-utnyttjande-av-barn-genom-kop-av-sexuell-handling
+R mindre*
+- Förarbeten: Bara i undantagsfall (prop. 2021/22:231 s. 65 och 90).
+- Förarbeten: Exempel är att ersättning har förekommit men barnet är nära 18 år, åldersskillnaden är liten och omständigheterna även i övrigt ger ett lågt straffvärde (prop. 2021/22:231 s. 65 och 90).
+T En 18-åring ger sin 17-åriga partner en biobiljett som tack för en sexuell handling. De är jämnåriga och ingenting tyder på att den yngre har utnyttjats.
+
+@ v21-manniskohandel-mindre-grovt | Människohandel, mindre grovt brott | 4:1 a fjärde stycket | 4:1a
+PEN 0.5 | 4 | Fängelse i lägst sex månader och högst fyra år | F 6 mån–4 år
+C Frid
+A mindre grov människohandel;trafficking mindre grovt
+Q plain
+ST FPS | BrB 4:10
+N Lagen anger inga omständigheter för graden. Grunderna nedan kommer från förarbetena, och källan står efter varje grund.
+N Något vägledande avgörande om gradindelningen har inte hittats vid granskningen.
+B v03-manniskohandel
+R mindre*
+- Förarbeten: Risken för att exploateringen faktiskt skulle ske var liten (prop. 2001/02:124 s. 30 och 37).
+- Förarbeten: Arten och omfattningen av den exploatering som avsågs (prop. 2001/02:124 s. 30 och 37, upprepat i prop. 2017/18:123 s. 31).
+- Förarbeten: Hur mycket fysiskt eller psykiskt lidande eller kränkning som intrånget i offrets frihet har inneburit (prop. 2001/02:124 s. 30 och 37, upprepat i prop. 2017/18:123 s. 31).
+T En man förmår genom vilseledande en vuxen bekant att följa med till en annan stad för att hon ska tigga åt honom. Planen är så lös att risken för att exploateringen skulle bli av var liten.
+
+@ v21-manniskorov-mindre-grovt | Människorov, mindre grovt brott | 4:1 andra stycket | 4:1
+PEN 0 | 6 | Fängelse i högst sex år | F 6 år
+C Frid
+A mindre grovt människorov;kidnappning mindre grovt
+Q plain
+ST FPS | BrB 4:10
+N Lagen anger inga omständigheter för graden och förarbetena ger ingen ledning. Lagrådet konstaterade bara att gärningen emellanåt kan vara mindre grov (prop. 1962:10 s. B 418).
+N Högsta domstolen hade 2019 inte uttalat sig om gränsen. Det som står nedan är riksåklagarens beskrivning av hovrättspraxis och inte prejudikat.
+B v03-manniskorov
+R mindre*
+- Riksåklagaren: Graden gäller undantagsfall med tydligt förmildrande omständigheter (riksåklagarens svarsskrivelse ÅM 2019/1369).
+- Riksåklagaren: Hovrätter har godtagit ett relativt kortvarigt frihetsberövande, ibland tillsammans med ett mindre allvarligt hot, som skäl (riksåklagarens svarsskrivelse ÅM 2019/1369).
+- Riksåklagaren: Ett frihetsberövande på omkring åtta timmar med våld, hot och förnedrande behandling ansågs inte mindre grovt (riksåklagarens svarsskrivelse ÅM 2019/1369, som återger hovrättens dom).
+T Två män tvingar in en skuldsatt bekant i en bil för att pressa honom på pengar, kör runt med honom i en halvtimme och släpper sedan av honom oskadd.
+
+@ v21-vallande-till-annans-dod-ringa | Vållande till annans död, ringa brott | 3:7 första stycket | 3:7
+PEN 0 | 0 | Böter | Böter
+C Person
+A ringa vållande till annans död
+Q plain
+FU villkor|3 kap. vållande till annans död i samband med trafikolycka|Skedde det i samband med en trafikolycka?|ja
+ST - | BrB 3:11
+N Varken lagen eller förarbetena anger några omständigheter för ringa brott. Omständigheterna i 3:7 andra stycket gäller bara grovt brott.
+N Det är en helhetsbedömning av hur allvarlig oaktsamheten var. Någon lista med kriterier finns inte.
+B v03-vallande-till-annans-dod
+R ringa*
+- Praxis: Högsta domstolen bedömde ett vållande i trafiken som ringa utan närmare motivering. Den avlidne hade själv kommit över i fel körbana, och omständigheterna beskrevs som avsevärt mildrande (NJA 1987 s. 187).
+- Slutsats av rättsfallet: Graden avser fall där oaktsamheten är förhållandevis lindrig. Det är en slutsats av avgörandet och inte ett uttalande av domstolen.
+T En bilist håller något för hög fart för väglaget och hinner inte väja när en mötande bil plötsligt kommer över i fel körfält. Föraren i den mötande bilen avlider.
+
+@ v21-mordbrand-mindre-allvarligt | Mordbrand, mindre allvarligt brott | 13:1 andra stycket | 13:1
+PEN 1 | 3 | Fängelse i lägst ett och högst tre år | F 1–3 år
+C Allmänfarliga
+A mindre allvarlig mordbrand
+Q plain
+ST FPS | BrB 13:12
+N Lagen anger inga omständigheter för graden. Grunderna nedan kommer från förarbeten och praxis, och källan står efter varje grund.
+B v03-mordbrand
+R ringa*
+- Förarbeten: Graden är avsedd för fall där brottet bara avser fara för egendom (prop. 1992/93:141 s. 42–43).
+- Förarbeten: Fall med fara för någons liv eller hälsa har ytterst sällan ett straffvärde under två år (prop. 1992/93:141 s. 42–43).
+- Praxis: Gradindelningen beror inte på om faran har förverkligats (NJA 2019 s. 492 p. 11). Avgörandet gällde gränsen mot grov mordbrand och ger inga egna kriterier för den lindrigare graden.
+T En person tänder eld på en fristående lada på en åker. Det finns risk att elden sprider sig till grannens maskinhall, men inga människor finns i närheten.
+
+@ v21-allmanfarlig-odelaggelse-mindre-allvarligt | Allmänfarlig ödeläggelse, mindre allvarligt brott | 13:3 andra stycket | 13:3
+PEN 1 | 3 | Fängelse i lägst ett och högst tre år | F 1–3 år
+C Allmänfarliga
+A mindre allvarlig allmänfarlig ödeläggelse;sprängning mindre allvarligt
+Q plain
+ST FPS | BrB 13:12
+N Lagen anger inga omständigheter för graden. Förarbetena har inga egna exempel, så ledningen hämtas från mordbrand.
+N Något vägledande avgörande om graden har inte hittats vid granskningen.
+B v03-allmanfarlig-odelaggelse
+R ringa*
+- Förarbeten: Graden infördes för att straffskalorna skulle vara desamma som för mordbrand, eftersom brotten liknar varandra (prop. 1992/93:141 s. 43).
+- Förarbeten, om mordbrand: Graden är avsedd för fall där brottet bara avser fara för egendom (prop. 1992/93:141 s. 42–43).
+T En person spränger en hemgjord laddning vid en obemannad transformatorstation nattetid. Det finns fara för omfattande skador på anläggningen, men inga människor finns i närheten.
+
+@ v21-mened-mindre-allvarligt | Mened, mindre allvarligt brott | 15:1 första stycket | 15:1
+PEN 0 | 1 | Fängelse i högst ett år | F 1 år
+C Rättsväsende
+A mindre allvarlig mened;ringa mened
+Q plain
+ST - | BrB 15:15
+N Lagen säger bara att brottet ska vara mindre allvarligt med hänsyn till omständigheterna. Förarbetena ger inga exempel.
+N Graden ersatte år 2026 det som tidigare hette ringa mened. Gränsen mot normalgraden är inte avsedd att ändras, så bedömningen följer äldre praxis om ringa mened (prop. 2025/26:218 s. 106–107 och 199).
+N Förberedelse och stämpling är inte straffbara för den här graden (BrB 15:15).
+N Något vägledande avgörande om gränsen har inte hittats vid granskningen.
+B v03-mened
+R ringa*
+- Förarbeten: Bedömningen ska göras med hänsyn till omständigheterna och följa det som tidigare gällde för ringa mened (prop. 2025/26:218 s. 106–107 och 199).
+T Ett vittne ljuger under ed om en detalj som saknar betydelse för utgången i målet.
+
+@ v21-uppvigling-grovt | Uppvigling, grovt brott | 16:5 fjärde stycket | 16:5
+PEN 0 | 6 | Fängelse i högst sex år | F 6 år
+C Allmän ordning
+A grov uppvigling
+Q plain
+ST - | BrB 16:17
+N Lagen ger ett exempel: att gärningspersonen har sökt förleda till allvarligt brott. Orden ”eller annars” visar att också andra skäl kan räcka.
+N Förarbetena ger inga ytterligare omständigheter (prop. 1970:125 s. 55). År 2026 höjdes maximistraffet från fyra till sex år utan att gränsen berördes (prop. 2025/26:218 s. 200).
+N Något vägledande avgörande om graden har inte hittats vid granskningen.
+B v03-uppvigling
+R grovt
+- Gärningspersonen har sökt förleda till allvarligt brott.
+- Brottet är annars att anse som grovt.
+T En person uppmanar i en direktsändning tusentals följare att samma kväll bränna ner en namngiven persons hus.
+
+@ v21-barnpornografibrott-ringa | Barnpornografibrott, ringa brott | 16:10 a andra stycket | 16:10a
+PEN 0 | 0.5 | Böter eller fängelse i högst sex månader | B–F 6 mån
+C Sexualbrott
+A ringa barnpornografibrott;barnporr ringa;innehav av enstaka bild
+Q plain
+ST - | BrB 16:17
+N Lagen anger inga omständigheter för ringa brott. Omständigheterna i paragrafen gäller grovt brott. Grunderna nedan kommer från förarbeten, praxis och Åklagarmyndighetens metodstöd, och källan står efter varje grund.
+N Försök är inte straffbart vid ringa brott. Hänvisningen i BrB 16:17 till 10 a § första stycket omfattar inte ringa brott (prop. 2009/10:70, författningskommentaren till 16:17).
+B v03-barnpornografibrott
+R ringa*
+- Förarbeten: Graden är i första hand avsedd för innehav. Ett innehav av normalt slag, till exempel ett begränsat antal filmer eller tidningar, kan väntas vara ringa (prop. 1997/98:43 s. 94).
+- Förarbeten: Exempel är en turist med en enstaka tidskrift eller film i bagaget, eller den som framställer och sparar en enstaka bild i sin dator (prop. 1997/98:43 s. 94).
+- Praxis: Samtliga omständigheter vägs samman. Störst betydelse har materialets karaktär, framför allt hur grova och hänsynslösa övergrepp som skildras, och därefter mängden material och hur det har hanterats. Finns en omständighet som talar för grovt brott är utrymmet för ringa brott mycket begränsat (NJA 2025 s. 943 I–III p. 15–18).
+- Praxis: Ringa var när en 16-åring utan förvarning fick en cirka 20 sekunder lång film med särskilt hänsynslöst innehåll, sparade den för att prata med kompisar och raderade den kort därefter (NJA 2025 s. 943 I).
+- Praxis: Inte ringa var tre filmer och 56 bilder där minst en film var särskilt hänsynslös (NJA 2025 s. 943 II), 315 bilder (RH 2013:49) och egen framställning av 21 bilder (RH 2009:78).
+- Åklagarmyndighetens metodstöd: Tumregel för ringa brott är ett innehav av högst omkring 100–200 poseringsbilder som inte är särskilt hänsynslösa. Filmer talar emot ringa brott, och materialet får inte ha spridits fritt (metodstöd om barnpornografibrott, 2026, avsnitt 3.3.2.1). Det är en riktlinje för åklagare och inte en rättsregel.
+T En 16-åring får utan förvarning en kort film i en gruppchatt, sparar den för att visa en kompis och raderar den strax därefter.
+
+@ v21-foregivande-av-allman-stallning-grovt | Föregivande av allmän ställning, grovt brott | 17:15 andra stycket | 17:15
+PEN 0 | 2 | Fängelse i högst två år | F 2 år
+C Allmän verksamhet
+A grovt föregivande av allmän ställning;falsk polis;låtsas vara polis grovt
+Q plain
+FU enkel|17 kap. föregivande av allmän ställning
+ST - | BrB 17:16
+N Lagen ger ett exempel: att brottet har medfört betydande men för det allmänna eller för någon enskild. Ordet ”eljest” visar att också andra skäl kan räcka.
+N Den strängare skalan infördes för fall där handlingen, till exempel att i polisuniform ge sig ut för att vara polis, medför avsevärt men trots att det inte är fråga om verklig myndighetsutövning (prop. 1975:78 avsnitt 13.3).
+N Något vägledande avgörande om graden har inte hittats vid granskningen.
+B v03-foregivande-av-allman-stallning
+R grovt
+- Brottet har medfört betydande men för det allmänna eller för någon enskild.
+- Brottet är annars att anse som grovt.
+T En man i polisuniform stoppar bilister på en landsväg och tar deras körkort och plånböcker ”i beslag”.
+
+@ v21-uppror-ringa-fara | Uppror vid ringa fara | 18:1 | 18:1
+PEN 4 | 10 | Fängelse i lägst fyra och högst tio år | F 4–10 år
+C Rikets säkerhet
+A uppror ringa fara;uppror lindrigare straffskala
+Q plain
+ST FPS | BrB 18:7
+N Grunden står i lagen: straffskalan gäller när faran för att uppsåtet skulle förverkligas var ringa. Några ytterligare omständigheter ur förarbeten behövs inte.
+B v05-uppror
+F Faran för att uppsåtet skulle förverkligas var ringa.
+T En liten grupp utan vapen och utan stöd försöker ta sig in i riksdagshuset för att tvinga fram regeringens avgång och stoppas genast av vakterna.
+
+LAW TBL | Lagen (1951:649) om straff för vissa trafikbrott | 1951:649 | TBL
+
+@ v21-olovlig-korning-foreskrift | Olovlig körning (åsidosatt föreskrift om rätten att föra fordonet) | 3 § andra stycket | 3
+PEN 0 | 0 | Böter | Böter
+C Trafik
+A körkortsvillkor;kör utan glasögon;alkolås villkor;övningskörning utan handledare;fel behörighet villkor
+Q plain
+FU enkel|Lag (1951:649) om straff för vissa trafikbrott
+N Bestämmelsen är ingen grad av olovlig körning i första stycket utan en egen gärning. Den gäller den som har rätt att föra fordonet men bryter mot en föreskrift som är knuten till den rätten.
+N Motsvarande gäller förare av traktor, moped klass II, snöskoter, terränghjuling, motorredskap och spårvagn (3 § fjärde stycket).
+O Ett körkortspliktigt fordon.
+G Gärningspersonen för fordonet och åsidosätter en föreskrift som har meddelats i fråga om rätten att föra fordonet, till exempel ett villkor i körkortet.
+S Uppsåt eller oaktsamhet.
+T En förare som enligt körkortet bara får köra med glasögon kör bil utan dem.
+V En person övningskör utan att en godkänd handledare sitter bredvid.
+
+LAW FbfL | Folkbokföringslagen (1991:481) | 1991:481 | FbfL
+
+@ v21-framjande-av-oriktig-folkbokforing | Främjande av oriktig folkbokföring | 42 a § | 42a
+PEN 0 | 2 | Fängelse i högst två år | F 2 år
+C Bidragsbrott
+A adressförmedling;sälja adress;falsk folkbokföring hjälp;skenskrivning mot betalning;upplåta adress
+Q plain
+N Brottet infördes den 1 december 2026 (SFS 2026:1450). Gärningar före det datumet kan inte bedömas enligt 42 a §.
+N Rekvisiten står i lagen. Det är ett eget brott och ingen grad av folkbokföringsbrott.
+G Gärningspersonen främjar genom en handling att en oriktig uppgift kan läggas till grund för ett beslut om folkbokföring.
+G Handlingen främjar detta i väsentlig mån.
+S Syfte att minst ett av:
+  | Bereda sig själv eller någon annan vinning.
+  | Möjliggöra annan brottslighet än brott enligt folkbokföringslagen.
+S Uppsåt till samtliga rekvisit.
+T En lägenhetsinnehavare tar betalt för att låta tio personer som aldrig har bott där anmäla hans adress som sin bostad.

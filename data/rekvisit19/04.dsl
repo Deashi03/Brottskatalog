@@ -60,7 +60,7 @@ U Personen är under 18 år. Då är det utnyttjande av barn genom köp av sexue
 
 @ v03-koppleri | Koppleri | BrB 6:12 första och andra stycket
 ## Främjande eller utnyttjande
-G Gärningspersonen främjar eller på ett otillbörligt sätt ekonomiskt utnyttjar att en person mot ersättning företar eller tålar sexuella handlingar.
+G Gärningspersonen främjar eller på ett otillbörligt sätt ekonomiskt utnyttjar att en person mot ersättning företar eller tål sexuella handlingar.
 S Uppsåt till samtliga rekvisit.
 ## Upplåtelse av lägenhet
 K Gärningspersonen har med nyttjanderätt upplåtit en lägenhet, till exempel som hyresvärd.

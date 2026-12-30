@@ -86,6 +86,7 @@ G Gärningspersonen gör minst ett av:
   | Bryter mot föreskrifter eller villkor för försäljningen.
   | För inte anteckningar om försäljningen eller lämnar oriktig uppgift i dem.
 S Uppsåt eller oaktsamhet.
+U Fallet är ringa.
 N Lagen straffbelägger bara yrkesmässig försäljning. Innehav av dyrkar kan i stället vara förberedelse till stöld.
 T En nätbutik säljer dyrkset till privatpersoner utan tillstånd från Polismyndigheten.
 
@@ -129,6 +130,8 @@ Q plain
 O Ett förbud mot eldning utomhus som regeringen, länsstyrelsen eller kommunen har meddelat.
 G Gärningspersonen eldar utomhus i strid med förbudet.
 S Uppsåt eller oaktsamhet.
+U Fallet är ringa.
+U Gärningen kan ge ansvar enligt brottsbalken.
 N Om elden sprider sig kan allmänfarlig vårdslöshet eller mordbrand bli aktuellt.
 T En person tänder en engångsgrill i skogen trots att kommunen har meddelat eldningsförbud.
 
@@ -154,6 +157,7 @@ PEN 0 | 1 | Böter eller fängelse i högst ett år | B–F 1 år
 C Djur och natur
 A fredningstid;minimimått;otillåtet redskap;fiske under förbudstid;fiskeförbud;hummerfiske
 Q plain
+ST FP | Fiskelagen 40 § fjärde stycket | Försök och förberedelse är straffbara bara vid brott mot föreskrifter enligt 40 § första stycket, inte vid brott mot EU:s förordningar enligt andra stycket.
 G Gärningspersonen gör minst ett av:
   | Bryter mot föreskrifter om fisket, till exempel om fredningstider, minimimått, redskap eller fångstbegränsningar (uppsåt eller oaktsamhet).
   | Bryter mot EU:s förordningar om den gemensamma fiskeripolitiken genom otillåtet fiske eller otillåten hantering av fångst (uppsåt eller grov oaktsamhet).
@@ -161,6 +165,7 @@ S Uppsåt eller oaktsamhet. För brott mot EU-förordningarna krävs uppsåt ell
 U Gärningen är ringa.
 U Överträdelsen kan leda till sanktionsavgift.
 N Brott i Sveriges ekonomiska zon ger bara böter (41 §).
+N Försök och förberedelse till brott mot fiskeföreskrifterna i första stycket är straffbara (40 § fjärde stycket och BrB 23 kap.). Det gäller inte brott mot EU:s förordningar i andra stycket.
 T En person fiskar hummer med fler tinor än tillåtet och före premiären.
 
 @ v20-grovt-brott-mot-fiskelagen | Brott mot fiskelagen, grovt brott | 40 a § | 37,40,40a
@@ -227,5 +232,5 @@ Q plain
 ST F | Estonialagen 3 §
 G Gärningspersonen bedriver dykning eller annan undervattensverksamhet i vraket efter Estonia eller i det skyddade området runt vraket.
 S Uppsåt.
-U Verksamheten avser att utreda förlisningen, täcka över eller skydda vraket eller förhindra förorening, och bedrivs av eller med tillstånd av behörig myndighet.
+U Verksamheten avser att utreda förlisningen, täcka över eller skydda vraket eller förhindra förorening, och bedrivs av en myndighet i Estland, Finland eller Sverige eller på uppdrag av en sådan myndighet.
 T En dokumentärfilmare skickar ner en undervattensrobot till vraket utan tillstånd.

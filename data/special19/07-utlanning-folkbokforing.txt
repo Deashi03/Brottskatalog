@@ -4,7 +4,7 @@ LAW UtlL | Utlänningslagen (2005:716) | 2005:716 | UtlL
 PEN 0 | 1 | Fängelse i högst ett år | F 1 år
 C Utlänningsbrott
 A anmälningsplikt;områdesbegränsning;uppsikt utlänning;bryta mot anmälningsplikt
-Q plain
+Q villkor | I ringa fall får åtal väckas bara om det är motiverat från allmän synpunkt (20:1 a andra stycket). Annars allmänt åtal.
 FU enkel|Utlänningslagen (2005:716), ej 20 kap. 7–9 §§
 N Är brottet ringa döms till böter. I ringa fall får åklagaren åtala bara om det är motiverat från allmän synpunkt.
 K Gärningspersonen är en utlänning som har ålagts anmälningsskyldighet eller en områdesbegränsning enligt 9 a kap. utlänningslagen.
@@ -198,13 +198,14 @@ PEN 0 | 0.5 | Böter eller fängelse i högst sex månader | B–F 6 mån
 C Bidragsbrott
 A felaktig folkbokföring;skenskrivning;fel adress;inte anmäla flytt;falsk adress
 Q plain
-N Den 1 december 2026 ändras 42 § och ett nytt brott införs: främjande av oriktig folkbokföring (42 a §, fängelse i högst två år). Kontrollera gärningsdagen.
+N Paragrafen ändrades den 1 december 2026 (SFS 2026:1450). För gärningar före det datumet gällde bara att det i ringa fall inte skulle dömas till ansvar. Samma dag infördes brottet främjande av oriktig folkbokföring (42 a §). Kontrollera gärningsdagen.
 G Gärningspersonen gör minst ett av:
   | Lämnar en oriktig uppgift som läggs till grund för beslut om folkbokföring.
   | Fullgör inte sin skyldighet att anmäla flyttning eller annan ändring till Skatteverket.
 F Den oriktiga uppgiften innebär fara i bevishänseende.
 S Uppsåt till samtliga rekvisit. Lagen anger ingen skuldform. Utgångspunkten är då att uppsåt krävs.
-U Fallet är ringa.
+U En försening vid anmälan om flyttning har varit av mindre betydelse.
+U Gärningen är med hänsyn till omständigheterna i övrigt att anse som ringa.
 T En person anmäler att hon har flyttat till en kompis lägenhet för att barnen ska få gå i en viss skola, men bor kvar på den gamla adressen.
 
 @ v19-grovt-folkbokforingsbrott | Grovt folkbokföringsbrott | 42 § andra stycket | 42

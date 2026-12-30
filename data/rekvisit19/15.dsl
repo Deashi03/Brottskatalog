@@ -94,4 +94,4 @@ R grovt
 @ v15-yndo-rseelse | Fyndförseelse | BrB 10:8
 G Gärningspersonen fullgör inte sin skyldighet enligt lag att anmäla hittegods, eller någon annans sak som han eller hon av misstag eller tillfällighet fått i sin besittning.
 S Uppsåt.
-U Gärningspersonen hade uppsåt att tillägna sig godset. Då är det förskingring eller annat brott i BrB 10 kap.
+U Gärningspersonen hade uppsåt att tillägna sig godset. Då gäller i stället olovligt förfogande (BrB 10:4), enligt 10:8 andra meningen.
