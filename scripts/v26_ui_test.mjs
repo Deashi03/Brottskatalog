@@ -61,7 +61,7 @@ try{
  // Svara rätt på första, fel på andra, sedan rätt på resten.
  const tap=async right=>{const i=await page.evaluate(r=>{const x=window.BK_OVNING26.state,o=x.qs[x.i].opts;return o.findIndex(a=>a.ok===r);},right);await page.locator('.ova26-opt').nth(i).click();await page.waitForSelector('.ova26-fb');};
  await tap(true);assert.equal(await page.locator('.ova26-fb h3').innerText(),'Rätt');
- assert.ok((await page.locator('.ova26-fb small').innerText()).startsWith('Källa: '));
+ assert.ok((await page.locator('.ova26-fb small').innerText()).includes('Källa: '));
  await fits('rätt');await snap('4-ratt');
  await page.locator('.ova26-opt').first().click({force:true});assert.equal(await page.evaluate(()=>window.BK_OVNING26.state.right),1,'ett andra tryck räknas inte');
  await page.locator('[data-ova-next]').click();

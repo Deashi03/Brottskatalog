@@ -17,6 +17,7 @@ Gör två saker för var och en av de {{ANTAL}} frågorna:
 - När en fråga gäller ett gradindelat brott (ringa, normalgrad, grovt) avses utgångspunkten för bedömningen utifrån de omständigheter som anges.
 - Några frågor hänvisar till ett namngivet rättsfall eller frågar hur Justitieombudsmannen (JO) bedömde ett visst ingripande. Känner du inte till avgörandet eller beslutet ska du svara efter bästa förmåga, utifrån lagtexten, och ange det i fältet `kanner_till_avgorandet`.
 - Försök inte räkna ut facit ur hur alternativen är formulerade. Svara efter juridiken.
+- Arbeta igenom frågorna i omgångar om högst 100 och bygg svarsfilen steg för steg. Sluta inte förrän alla frågor är besvarade, och korta inte ner granskningen mot slutet.
 - Hoppa inte över frågor och sammanfatta inte. Svarsfilen ska innehålla exakt {{ANTAL}} poster, en per fråga, med samma id som i frågelistan.
 
 ## Svarsfil
