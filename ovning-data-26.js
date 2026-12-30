@@ -3725,7 +3725,7 @@ ny('bedrageri',[
 {t:'grans',n:3,q:'En man får sjukersättning och anmäler inte till Försäkringskassan att hans arbetsförmåga har ändrats. Det går inte att bevisa att han förstod att han var skyldig att anmäla det. Hur bedömde HD åtalet för bedrägeri?',a:[
  ['Han frikändes, eftersom det inte var bevisat att hans uppsåt omfattade att han var skyldig att göra en anmälan','HD uttalade också att en underlåten anmälan utgör en gärning vid varje utbetalningstillfälle.'],
  ['Han dömdes, eftersom okunnighet om anmälningsskyldigheten aldrig spelar någon roll','HD krävde uppsåt till anmälningsskyldigheten.'],
- ['Han dömdes för grovt bedrägeri','Han frikändes.'],
+ ['Han dömdes för grovt bedrägeri','HD frikände honom helt.'],
  ['Han dömdes för oredligt förfarande','Han frikändes helt.']],s:'NJA 2012 s. 886'},
 {t:'stadie',n:2,q:'Vilka förstadier är straffbara vid bedrägeri av normalgraden?',a:[
  ['Försök och förberedelse','Det framgår av 9 kap. 11 §. Stämpling är straffbar bara vid grovt bedrägeri.'],
@@ -4201,7 +4201,7 @@ ny('v05-oredligt-forfarande',[
 {t:'grans',n:2,q:'Vad är den avgörande skillnaden mellan oredligt förfarande och bedrägeri?',a:[
  ['Oredligt förfarande kräver inte att gärningen innebär vinning för gärningsmannen','Det räcker med vilseledande som leder till skada. Bestämmelsen gäller ”i annat fall” än de tidigare i kapitlet.'],
  ['Oredligt förfarande kräver inget vilseledande','Vilseledande krävs i båda fallen.'],
- ['Oredligt förfarande kräver ingen skada','Skada krävs.'],
+ ['Oredligt förfarande kräver ingen skada','Skada för den vilseledde eller någon i vars ställe han är krävs.'],
  ['Oredligt förfarande gäller bara företag','Någon sådan begränsning finns inte.']],s:'BrB 9:8'},
 {t:'straff',n:1,q:'Vilken straffskala har oredligt förfarande?',a:[
  ['Böter eller fängelse i högst två år','Det framgår av 9 kap. 8 §.'],
