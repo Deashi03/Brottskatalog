@@ -18,7 +18,7 @@ try{
  await page.locator('[data-ova-open]').click();await page.waitForSelector('.ova26-tree');
  assert.equal(await page.locator('.lag25-title').innerText(),'Lär dig brotten');
  assert.equal(await page.locator('.ova26-law').count(),2);
- assert.equal(await page.locator('[data-ova-start]').isDisabled(),true,'inget valt: start är avstängd');
+ assert.equal(await page.locator('.ova26-bar .ova26-start').isDisabled(),true,'inget valt: start är avstängd');
  // Hela lagen med ett tryck.
  await page.locator('.ova26-law').nth(1).locator('.ova26-check').first().click();
  assert.match(await page.locator('.ova26-len span').innerText(),/^2 brott · \d+ frågor$/);
@@ -33,8 +33,30 @@ try{
  assert.match(await page.locator('.ova26-len span').innerText(),/^15 brott/);
  assert.equal(await page.locator('.ova26-row.sub .ova26-check').getAttribute('aria-checked'),'mixed');
  await page.locator('.ova26-row.leaf .ova26-check').first().click();
- await page.locator('[data-ova-size="10"]').click();
+ // 2.7: Avmarkera alla i det öppnade kapitlet, välj två brott och markera sedan alla igen.
+ await page.locator('.ova26-leaves [data-ova-set][data-on="0"]').click();
+ assert.match(await page.locator('.ova26-len span').innerText(),/^2 brott/,'bara knivlagen är kvar');
+ await page.locator('.ova26-row.leaf .ova26-check').nth(1).click();await page.locator('.ova26-row.leaf .ova26-check').nth(4).click();
+ assert.match(await page.locator('.ova26-len span').innerText(),/^4 brott/);
+ await page.locator('.ova26-leaves [data-ova-set][data-on="1"]').click();
+ assert.match(await page.locator('.ova26-len span').innerText(),/^16 brott/);
+ await page.locator('.ova26-law').nth(1).locator('.ova26-check').first().click();
+ await page.locator('.ova26-leaves [data-ova-set][data-on="0"]').click();
+ await page.locator('.ova26-row.leaf .ova26-check').nth(0).click();await page.locator('.ova26-row.leaf .ova26-check').nth(1).click();
+ await page.locator('[data-ova-size="normal"]').click();
+ assert.equal(await page.locator('.ova26-len span').innerText(),'2 brott · 12 frågor');
+ // 2.7: Läs in dig visar de valda korten före övningen.
+ await page.locator('.ova26-bar .ova26-start').click();await page.waitForSelector('.ova26-read');
+ assert.equal(await page.locator('.lag25-title').innerText(),'Läs in dig');
+ assert.equal(await page.locator('.ova26-read').count(),2);
+ assert.ok((await page.locator('.ova26-read').first().innerText()).includes('LAGTEXT'));
+ await fits('läs in dig');await snap('2b-las-in-dig');
  await page.locator('[data-ova-start]').click();await page.waitForSelector('.ova26-opt');
+ // 2.7: minst två typexempel per brott, och raden högst upp ligger utanför den rullande ytan.
+ const plan=await page.evaluate(()=>{const S=window.BK_OVNING26.state,by={};S.qs.forEach(x=>{const k=x.q.crime;by[k]=by[k]||{typ:0,tvang:0,n:0};by[k].n++;if(x.q.t==='typ')by[k].typ++;if(x.q.t==='tvang')by[k].tvang++;});
+  const top=document.querySelector('.ova26-top');return {by:Object.values(by),outside:top.parentElement.id==='app'&&!top.closest('main'),emoji:/\p{Extended_Pictographic}/u.test(top.textContent),svg:!!top.querySelector('[data-ova-sound] svg')};});
+ assert.equal(plan.by.length,2);assert.ok(plan.by.every(x=>x.typ>=2&&x.tvang>=1&&x.n===6),'två typexempel och en tvångsmedelsfråga per brott: '+JSON.stringify(plan.by));
+ assert.ok(plan.outside&&!plan.emoji&&plan.svg,'fast överkant med ritad ikon');
  assert.equal(await page.locator('.ova26-opt').count(),4);await fits('fråga');await snap('3-fraga');
  // Svara rätt på första, fel på andra, sedan rätt på resten.
  const tap=async right=>{const i=await page.evaluate(r=>{const x=window.BK_OVNING26.state,o=x.qs[x.i].opts;return o.findIndex(a=>a.ok===r);},right);await page.locator('.ova26-opt').nth(i).click();await page.waitForSelector('.ova26-fb');};
@@ -48,15 +70,15 @@ try{
  await page.locator('[data-ova-allwhy]').click();assert.equal(await page.locator('.ova26-why').count(),2,'förklaring till de två övriga alternativen');
  await page.locator('[data-ova-flag]').click();assert.equal(await page.locator('[data-ova-flag]').innerText(),'Flaggad');
  await fits('fel');await snap('5-fel');
- for(let i=2;i<10;i++){await page.locator('[data-ova-next]').click();await tap(true);}
+ for(let i=2;i<12;i++){await page.locator('[data-ova-next]').click();await tap(true);}
  await page.locator('[data-ova-next]').click();await page.waitForSelector('.ova26-score');
- assert.equal(await page.locator('.ova26-score strong').innerText(),'9 av 10');
+ assert.equal(await page.locator('.ova26-score strong').innerText(),'11 av 12');
  assert.equal(await page.locator('.ova26-missed > div').count(),1);await fits('resultat');await snap('6-resultat');
  await page.locator('[data-ova-retry]').click();await page.waitForSelector('.ova26-opt');
  assert.equal(await page.evaluate(()=>window.BK_OVNING26.state.qs.length),1);
  await page.locator('[data-ova-go="#ova"]').first().click();await page.waitForSelector('.ova26-tree');
  assert.equal(await page.locator('.ova26-flags b').innerText(),'1 flaggad fråga');
- assert.match(await page.locator('.ova26-len span').innerText(),/^16 brott/,'valet finns kvar');
+ assert.match(await page.locator('.ova26-len span').innerText(),/^2 brott/,'valet finns kvar');
  // Laddas sidan om mitt i ett pass kommer man till väljaren, inte till en tom sida.
  await page.goto(url+'#ova/pass');await page.waitForFunction(()=>window.BK_BOOT17?.ready===true,null,{timeout:60000});await page.waitForSelector('.ova26-tree');
  await page.locator('[data-ova-go="#lagar"]').click();await page.waitForSelector('.lag25-row');
