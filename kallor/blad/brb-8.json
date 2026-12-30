@@ -73,7 +73,10 @@
     "8:4"
    ],
    "rubrik": "Inbrottsstöld i bostad har i visst fall med hänsyn till omständigheterna ej bedömts som grov stöld.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Inbrott i bebodd lägenhet genom krossad ruta där bara en flaska punsch togs bedömdes som stöld, inte grov stöld. Historik: stöld efter intrång i bostad är sedan 2021 inbrottsstöld (8 kap. 4 a §), med undantag för mindre allvarliga fall.",
+   "handling": "Kvinnan slog sönder en fönsterruta, tog sig in i en lägenhet och tog en flaska punsch."
   },
   "nja/1982s17": {
    "namn": "NJA 1982 s. 17",
@@ -117,7 +120,10 @@
     "8:4"
    ],
    "rubrik": "En fabriksarbetare har under flera år tillgripit varor på sin arbetsplats. Värdet av det tillgripna, sammanlagt drygt 25 000 kr, har ansetts ligga klart under gränsen för vad som ensamt bör föranleda att en stöld bedöms som grov.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Tillgrepp på den egna arbetsplatsen under flera år av golv- och väggkork för sammanlagt drygt 25 000 kr (1982) dömdes som stöld, inte grov stöld: värdet låg klart under vad som ensamt gör brottet grovt och tillvägagångssättet visade varken större förslagenhet eller hänsynslöshet. Lagtexten nämner sedan 2026 systematik uttryckligen (SFS 2026:1318): äldre gränsfall, används inte som typexempel.",
+   "handling": "En fabriksarbetare tog under fem år omkring 300 kvadratmeter golv- och väggkork från fabriken där han arbetade."
   },
   "nja/1983s131": {
    "namn": "NJA 1983 s. 131",
@@ -185,7 +191,10 @@
     "8:12"
    ],
    "rubrik": "Genom att använda fotokopior av tiokronorssedlar har en bilförare kunnat tillägna sig bensin ur en bensinautomat. Gärningen har bedömts som stöld.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Den som matar en bensinautomat med fotokopior av sedlar och tankar tar olovligen bensinen: stöld, inte bedrägeri. Systematiska tillgrepp på ett i viss mån förslaget sätt är stöld även när värdet varje gång är begränsat.",
+   "handling": "Bilföraren matade bensinautomaten med fotokopior av tiokronorssedlar, sammanlagt 52 kopior vid flera tillfällen, och tankade bensin för 520 kr."
   },
   "nja/1984s918": {
    "namn": "NJA 1984 s. 918",
@@ -202,7 +211,10 @@
     "8:2"
    ],
    "rubrik": "Förare av en personbil har tankat bensin på en bemannad bensinstation och avvikit utan att betala. Gärningen har bedömts som snatteri.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Tankning av bensin för drygt 100 kr på bemannad station utan att betala är snatteri (ringa stöld) när tillgreppet är enstaka och inte förberett. Personalen kunde hålla uppsikt över pumparna, så egendomen var inte obevakad.",
+   "handling": "Föraren tankade bensin för drygt 100 kr på en bemannad bensinstation och körde därifrån utan att betala."
   },
   "nja/1985s444": {
    "namn": "NJA 1985 s. 444",
@@ -211,7 +223,10 @@
     "8:4"
    ],
    "rubrik": "En serie stölder och hälerier har bedömts som grova brott på grund av att gärningsmannen därigenom deltog i systematisk brottslig verksamhet av allvarlig art. Undantag har dock gjorts för två häleribrott som begicks avsevärd tid före de andra brotten och inte framstod som led i den systematiska brottsligheten.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "En serie stölder och hälerier under omkring ett år bedömdes som grova eftersom de var led i systematisk brottslig verksamhet av allvarlig art, som avsåg egendom till stort värde. Brott långt före serien undantogs.",
+   "handling": "Mannen deltog under ett år i sex stölder och tog emot och sålde stöldgods från två andra som begick ett mycket stort antal stölder."
   },
   "nja/1985s521": {
    "namn": "NJA 1985 s. 521",
@@ -256,7 +271,10 @@
     "8:11"
    ],
    "rubrik": "Olovligt tagande av vitlav har med hänsyn till värdet och övriga omständigheter ansetts utgöra stöld. 8 kap 1 § BrB; jfr 12 kap 2 § 2 st samma balk.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Plockning av vitlav på annans mark i stor omfattning och till betydande värde är stöld och inte åverkan (8 kap. 11 § jfr 12 kap. 2 § andra stycket). Plockning i ringa omfattning är straffri.",
+   "handling": "Två personer plockade under en vecka, med hjälp av andra, 1 300 lådor vitlav på en skogsfastighet som tillhörde någon annan, för att sälja den."
   },
   "nja/1986s663": {
    "namn": "NJA 1986 s. 663",
@@ -265,7 +283,10 @@
     "8:2"
    ],
    "rubrik": "Stöld eller snatteri? 8 kap 1 § eller 2 § BrB.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Tillgrepp av föremål värda högst 200 kr på ett inhägnat område efter mörkrets inbrott är snatteri när det låga värdet inte är en tillfällighet och omständigheterna vid en samlad bedömning inte är försvårande.",
+   "handling": "Mannen tog sig in på ett inhägnat skrotområde på kvällen och monterade bort lyktor, värda högst 200 kr, från en bil han själv nyss hade sålt som skrot."
   },
   "nja/1987s473": {
    "namn": "NJA 1987 s. 473",
@@ -415,7 +436,10 @@
     "8:2"
    ],
    "rubrik": "Stöld eller snatteri?",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Vid butikstillgrepp avgör värdet när inga andra omständigheter talar för annat. Gränsen sattes då till omkring 800 kr. Historik, gränsen är i dag 1 500 kr (NJA 2025 s. 1024).",
+   "handling": "Varor för 716 kr togs i ett varuhus."
   },
   "nja/1990s9": {
    "namn": "NJA 1990 s. 9",
@@ -599,7 +623,10 @@
     "8:2"
    ],
    "rubrik": "Fråga om värdegränsen mellan stöld och snatteri vid butikstillgrepp.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Kläder för 928 kr var stöld när gränsen låg vid omkring 800 kr. Att gärningen var en impulshandling är vanligt vid butikstillgrepp och inte påtagligt förmildrande. Historik för beloppet.",
+   "handling": "Kläder för 928 kr togs i en butik."
   },
   "nja/1994s732": {
    "namn": "NJA 1994 s. 732",
@@ -635,7 +662,10 @@
     "8:1"
    ],
    "rubrik": "Tillgrepp på dansrestaurang ur obevakad handväska har bedömts som stöld.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Pengar som tas ur obevakade handväskor på en dansrestaurang är i regel stöld oavsett beloppet, eftersom situationen utnyttjas och intrånget i väskägarens integritet inte är obetydligt.",
+   "handling": "Mannen tog 40 kr ur en handväska och 100 kr ur en annan medan ägarna dansade och väskorna stod kvar vid bordet."
   },
   "nja/1995s625": {
    "namn": "NJA 1995 s. 625",
@@ -685,7 +715,10 @@
     "8:8"
    ],
    "rubrik": "En renägare som utan iakttagande av reglerna om renmärkning i 83 § 1 och 2 st rennäringslagen (1971:437) märkt en vuxen omärkt ren har dömts för stöld.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Den som märker en omärkt vuxen ren som tillhör samebyn med ett eget renmärke tar olovligen renen: stöld.",
+   "handling": "Renägaren märkte en omärkt treårig ren, som tillhörde samebyn, med sin hustrus renmärke."
   },
   "nja/1997s266": {
    "namn": "NJA 1997 s. 266",
@@ -821,7 +854,10 @@
     "8:4"
    ],
    "rubrik": "Stöld som begåtts efter intrång i bostad har med hänsyn till omständigheterna inte bedömts som grov stöld.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Väska som tas i hallen innanför en öppen ytterdörr, som impulshandling, efter en helt kort stund i huset och till ringa värde, var stöld av normalgraden. Historik: prövas i dag mot 8 kap. 4 a § och undantaget för mindre allvarlig art.",
+   "handling": "Mannen cyklade förbi en villa där ytterdörren stod öppen, klev in i hallen och tog en väska som stod innanför tröskeln."
   },
   "nja/2003s229": {
    "namn": "NJA 2003 s. 229",
@@ -846,7 +882,10 @@
     "8:2"
    ],
    "rubrik": "Straffmätning vid upprepade fall av grovt rattfylleri. Även fråga om värdegränsen mellan stöld och snatteri vid butikstillgrepp. (Jfr NJA 1990 s. 743 och NJA 1994 s. 699)",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Värdegränsen låg kvar vid 800 kr. Historik för beloppet.",
+   "handling": "Matvaror för 932 kr togs i en lågprisbutik."
   },
   "nja/2003s591": {
    "namn": "NJA 2003 s. 591",
@@ -939,7 +978,10 @@
     "8:2"
    ],
    "rubrik": "Två ungdomar har under några timmar tillgripit varor i olika butiker i ett köpcentrum. Gärningarna har bedömts som snatteri i de fall där värdet på varor som tillgripits i en butik legat under den vid butikstillgrepp tillämpade värdegränsen mellan stöld och snatteri.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Varje fullbordat butikstillgrepp är ett eget brott även om flera butiker i samma köpcentrum besöks under några timmar, och värdena läggs inte ihop. Att tillgreppet ingår i en serie räcker inte för stöld. Stöld under värdegränsen kräver särskilda försvårande omständigheter, som noga planlagd verksamhet eller särskilt utformade hjälpmedel.",
+   "handling": "Två ungdomar tog under fyra timmar varor i flera butiker i ett köpcentrum, i de flesta butikerna för mellan 19 och 598 kr."
   },
   "nja/2006s535": {
    "namn": "Akallarånet (NJA 2006 s. 535)",
@@ -1059,7 +1101,10 @@
     "8:2"
    ],
    "rubrik": "Fråga om värdegränsen mellan stöld och snatteri vid butikstillgrepp (jfr NJA 1990 s. 743 och NJA 1994 s. 699).",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Värdegränsen höjdes till 1 000 kr. Nästa höjning när 800 kr i 1990 års penningvärde motsvarar mer än 1 250 kr. Historik.",
+   "handling": ""
   },
   "nja/2010s281": {
    "namn": "NJA 2010 s. 281",
@@ -1195,7 +1240,10 @@
     "8:4"
    ],
    "rubrik": "Grov stöld? Fråga om rubricering av ett stort antal stölder av handbagage på tåg. - Även fråga om tillämpning av 51 kap. 23 a § rättegångsbalken vid justering av gärningsbeskrivningen i högre rätt.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "23 stölder av handbagage från hyllan ovanför sittande tågresenärer under tre månader dömdes som stöld, inte grov stöld. Praxis är återhållsam med att göra brott grova på grund av systematik. Avgörandet är äldre än 2017 års tillägg om sak i någons omedelbara närhet och 2026 års tillägg om systematik: används inte som typexempel för graden.",
+   "handling": "Mannen tog vid 23 tillfällen väskor från bagagehyllan ovanför eller snett ovanför resenärer som satt på sina platser i tåget och inte märkte något."
   },
   "nja/2016s702": {
    "namn": "Vildsvinet (NJA 2016 s. 702)",
@@ -1302,7 +1350,10 @@
     "8:2"
    ],
    "rubrik": "Värdegränsen mellan stöld och ringa stöld vid butikstillgrepp går vid 1 250 kr.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Värdegränsen vid butikstillgrepp höjdes till 1 250 kr. Varor för 1 142 kr var ringa stöld. Historik, gränsen är i dag 1 500 kr.",
+   "handling": "Varor för 1 142 kr togs i en lågprisbutik."
   },
   "nja/2020s1078": {
    "namn": "Vittnet vid gripandet (NJA 2020 s. 1078)",
@@ -1343,7 +1394,10 @@
     "8:4"
    ],
    "rubrik": "Grov stöld genom tillgrepp av sak som någon hade i sin omedelbara närhet har ansetts inte vara av sådan art att fängelse normalt ska väljas som påföljd.",
-   "status": "lasa"
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "En ryggsäck som tas på ett kafé när ägaren har den i sin omedelbara närhet dömdes som grov stöld av hovrätten. HD prövade bara påföljden: sådan grov stöld är inte ett artbrott. Rubriceringen följer av lagtexten i 8 kap. 4 § andra stycket.",
+   "handling": "Två personer tog en ryggsäck med id-kort, kontokort och kläder som en kafégäst hade bredvid sig."
   },
   "nja/2022/not/18": {
    "namn": "NJA 2022 not 18",
@@ -1466,7 +1520,10 @@
     "8:12"
    ],
    "rubrik": "En person har på ett varuhus försökt tillgripa en kavaj, värd 598 kr, och därvid i ett provrum med sax försökt ta bort larmanordningen. Tillgreppsförsöket har med hänsyn till tillvägagångssättet bedömts som försök till stöld.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Försök att ta en kavaj för 598 kr (under dåvarande värdegräns) efter att i provrum ha försökt bända bort larmbrickan med medhavd sax är försök till stöld, eftersom tillvägagångssättet är förslaget. Försök till ringa stöld är inte straffbart.",
+   "handling": "Kvinnan tog med sig en kavaj in i provrummet, tog fram en sax hon hade med sig och försökte bända loss larmbrickan. En expedit öppnade dörren innan hon hann klart."
   },
   "rh/1993:125": {
    "namn": "RH 1993:125",
@@ -1499,7 +1556,10 @@
     "8:4"
    ],
    "rubrik": "Grov stöld?",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Rymling som i kyla lyfter ur ett fönster, går in i ett boningshus för att värma sig och tar gods för knappt 2 000 kr dömdes för stöld, inte grov stöld. Historik, prövas i dag mot 8 kap. 4 a §.",
+   "handling": "Två genomblöta män på flykt lyfte ur ett fönster, gick in i ett hus, värmde sig i en säng och tog saker för knappt 2 000 kr."
   },
   "rh/1993:147": {
    "namn": "RH 1993:147",
@@ -1561,7 +1621,10 @@
     "8:4"
    ],
    "rubrik": "En väktare har hos en kund till det bevakningsföretag i vilket han var anställd tillgripit ett mindre penningbelopp och viss egendom. Hovrätten har bedömt gärningen som stöld och bestämt påföljden till villkorlig dom och böter.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "En väktare med förmansställning som med huvudnyckel och kodkort går in hos bevakningsföretagets kund en natt och tar 2 700 kr och viss egendom dömdes för stöld av normalgraden, trots grovt åsidosatt förtroende, eftersom det var ett enda tillfälle. Äldre hovrättspraxis: gränsfall, används inte som typexempel.",
+   "handling": "En väktare skaffade sig huvudnyckel och kodkort till en kunds larmade lokaler, gick in på natten, bröt upp ett nyckelskåp och tog 2 700 kr ur ett låst skåp i köket."
   },
   "rh/1994:38": {
    "namn": "RH 1994:38",
@@ -1578,7 +1641,10 @@
     "8:2"
    ],
    "rubrik": "Tillgrepp på apotek av narkotiskt preparat, värde ca 100 kr, har inte ansetts utgöra snatteri. - Även fråga om återbetalning av försvararkostnad i hovrätten för tilltalad som dömts till åtta månaders fängelse jämte förverkande av villkorligt medgiven frihet om drygt en månad och som uppbär pension.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "En förpackning narkotikaklassat läkemedel värd omkring 100 kr som tas i ett apoteksutrymme dit allmänheten normalt inte har tillträde är stöld, inte snatteri.",
+   "handling": "Mannen släpptes in i ett utrymme på apoteket som inte är öppet för kunder och tog där en förpackning lugnande, narkotikaklassade tabletter värd omkring 100 kr."
   },
   "rh/1995:121": {
    "namn": "RH 1995:121",
@@ -1595,7 +1661,10 @@
     "8:4"
    ],
    "rubrik": "Tillgrepp av väska, som hängde på den stol på vilken målsäganden satt, har bedömts som stöld av normalgraden.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "En handväska som tas från stolsryggen där ägaren sitter, utan att hon märker det, bedömdes som stöld av normalgraden. Äldre hovrättspraxis med två skiljaktiga. Lagtexten nämner numera uttryckligen sak i någons omedelbara närhet (jfr NJA 2021 s. 740): används inte som typexempel.",
+   "handling": "Mannen tog en handväska som hängde på stolen där ägaren satt och åt frukost på ett hotell. Hon märkte inget förrän en väktare sa till."
   },
   "rh/1995:129": {
    "namn": "RH 1995:129",
@@ -1619,7 +1688,10 @@
     "8:4"
    ],
    "rubrik": "Tillgrepp i olåst villa av egendom, värd omkring 1 500 kr, har bedömts som grov stöld.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Cd-spelare och en flaska vodka som tas i en olåst villa bedömdes som grov stöld. Historik, prövas i dag mot 8 kap. 4 a §.",
+   "handling": "Två personer gick in i en olåst villa på eftermiddagen och tog en cd-spelare och en flaska vodka."
   },
   "rh/1995:68": {
    "namn": "RH 1995:68",
@@ -1628,7 +1700,10 @@
     "8:2"
    ],
    "rubrik": "Tillgrepp i sjukhus av egendom av ringa värde har bedömts som snatteri.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Tre tillgrepp på sjukhus av handsprit och en tavla, värda 18 till 100 kr, är snatteri (ringa stöld). Att egendomen måste lämnas obevakad och att det var flera tillgrepp avgjorde inte rubriceringen.",
+   "handling": "Mannen tog vid tre besök på ett sjukhus pumpflaskor med handsprit för 54 kr, en flaska för 18 kr och en tavla för 100 kr."
   },
   "rh/1996:127": {
    "namn": "RH 1996:127",
@@ -1669,7 +1744,10 @@
     "8:4"
    ],
    "rubrik": "Inbrott i läkemedelsförråd, där bl.a. en mindre mängd narkotikaklassad medicin samt ett större antal sprutor stals, har bedömts som grov stöld.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Inbrott i ett sjukhus läkemedelsförråd där narkotikaklassad medicin och sprutor tas bedömdes som grov stöld: gärningen är typiskt sett farlig. Jämför RH 2014:17.",
+   "handling": "Mannen bröt sig in på en ögonmottagning och tog narkotikaklassad medicin och ett stort antal sprutor ur läkemedelsförrådet."
   },
   "rh/1998:101": {
    "namn": "RH 1998:101",
@@ -1678,7 +1756,10 @@
     "8:2"
    ],
    "rubrik": "Sex på varandra följande tillgrepp respektive försök till tillgrepp i butiker har bedömts som stöld respektive försök till stöld trots att gärningarna i flertalet fall avsett varor för belopp understigande 800 kr.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Sex tillgrepp i följd i olika butiker, där varorna lagrades i en förvaringsbox mellan tillgreppen och en larmbricka togs bort, är stöld trots att varje vara var värd under värdegränsen. Hovrättspraxis, äldre än NJA 2006 s. 524.",
+   "handling": "Mannen gick från butik till butik, letade efter varor utan larmbricka, lade det han tagit i en förvaringsbox mellan tillgreppen och tog bort larmbrickan från en tröja."
   },
   "rh/1998:30": {
    "namn": "RH 1998:30",
@@ -1686,7 +1767,10 @@
     "8:1"
    ],
    "rubrik": "Inbrottsstöld i bostad har i visst fall med hänsyn till omständigheterna ej bedömts som grov stöld.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Son som bryter upp balkongdörren till föräldrahemmet, där han tidigare bott, och tar cd-skivor och 300 kr dömdes för stöld, inte grov stöld: integritetskränkningen var betydligt mindre än normalt. Historik, prövas i dag mot 8 kap. 4 a §.",
+   "handling": "Mannen klättrade via balkongen till sin mors lägenhet på tredje våningen, bröt upp balkongdörren och tog 45 cd-skivor, en väska och 300 kr."
   },
   "rh/1999:116": {
    "namn": "RH 1999:116",
@@ -1718,7 +1802,10 @@
     "8:1"
    ],
    "rubrik": "Tillgrepp av bensin vid två tillfällen för sammanlagt 300 kr har med hänsyn till omständigheterna vid brotten bedömts som stöld. Att bensinen har befunnits tillhöra en annan person än den som angetts i åklagarens gärningsbeskrivning har inte ansetts utgöra något hinder mot att fälla den tilltalade till ansvar för tillgreppen.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Den som tankar bensin som en annan kund just har betalat för i sedelautomaten begår stöld från stationsinnehavaren, som har bensinen i sin besittning. Trots lågt värde (200 och 100 kr) var brotten inte ringa med hänsyn till omständigheterna.",
+   "handling": "En kund betalade 200 kr i sedelautomaten. Innan kunden hann tanka tog mannen den betalda bensinen genom att tanka sin egen bil från pumpen."
   },
   "rh/2000:52": {
    "namn": "RH 2000:52",
@@ -1743,7 +1830,10 @@
     "8:1"
    ],
    "rubrik": "Tillgrepp vid fyra tillfällen av pengar ur en gemensamhetskassa på en arbetsplats har, främst med hänsyn till att gärningsmannen svikit det förtroende som visats honom, bedömts som stöld trots att gärningarna i flertalet fall avsett småbelopp.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Fyra tillgrepp ur gemensamma kassor på arbetsplatsen, 480 kr och tre gånger 30 till 40 kr, bedömdes vart och ett som stöld, främst för att gärningsmannen svek arbetskamraternas förtroende och handlade systematiskt. Jämför RH 2019:49 där ett enstaka tillgrepp på arbetsplatsen var ringa stöld.",
+   "handling": "Mannen tog 480 kr ur en skrivbordslåda och vid tre tillfällen 30 till 40 kr ur kaffekassan på sin arbetsplats."
   },
   "rh/2003:21": {
    "namn": "RH 2003:21",
@@ -1752,7 +1842,10 @@
     "8:2"
    ],
    "rubrik": "I mål om stöld har gärningsmannens uppsåt rörande stöldgodsets värde omfattat ett avsevärt lägre belopp än det åklagaren angett. Då detta haft betydelse vid bedömningen av gärningens svårhet, har gärningen rubricerats som snatteri.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Rubriceringen kräver uppsåt även till de omständigheter som avgör graden. Den som tror att det tillgripna är värt betydligt mindre än värdegränsen döms för snatteri (ringa stöld) även om det faktiska värdet ligger över.",
+   "handling": "Mannen tog en datormus och tomma spelfodral i en butik. Fodralen var värda över tusen kronor, men han trodde att de var värda 20 till 30 kr styck."
   },
   "rh/2003:27": {
    "namn": "RH 2003:27",
@@ -1786,7 +1879,10 @@
     "8:1"
    ],
    "rubrik": "En person har tagit ut pengar i en uttagsautomat men av förbiseende lämnat kvar sedlarna i automaten. En annan person har tagit sedlarna. Hur bör denna gärning bedömas?",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Sedlar som en annan kund glömt kvar i uttagsautomaten är inte i kundens eller bankens besittning. De är hittegods. Att ta dem är inte stöld. Utan styrkt tillägnelseuppsåt dömdes för fyndförseelse, annars hade det varit olovligt förfogande.",
+   "handling": "Mannen kom fram till en uttagsautomat där två femhundrakronorssedlar satt kvar efter förra kunden, stoppade dem på sig och gick."
   },
   "rh/2005:7": {
    "namn": "RH 2005:7",
@@ -1862,7 +1958,10 @@
     "8:2"
    ],
    "rubrik": "Tillgrepp har bedömts som snatteri trots att det avsett egendom som hade lämnats utan tillsyn.",
-   "status": "lasa"
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Tio säckar jord för 250 kr från en avfallsstation bedömdes som snatteri trots att egendomen lämnats utan tillsyn. Hovrättens skäl inte lästa. Referatet hos lagen.nu saknar hovrättens skäl i den hämtade texten: läses om från sidan.",
+   "handling": "Tre personer cyklade till en avfallsstation med en kundvagn och lastade tio säckar jord värda 250 kr."
   },
   "rh/2009:81": {
    "namn": "RH 2009:81",
@@ -1896,7 +1995,10 @@
     "8:12"
    ],
    "rubrik": "Ett försök till tillgrepp av en butiksvara värd 149 kr har, trots att verktyg använts för att avlägsna ett varularm, inte bedömts som försök till stöld.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Försök att ta ett linne för 149 kr efter försök att klippa bort varularmet med sekatör hade som fullbordat varit snatteri, och försök till det är inte straffbart. Hon dömdes för skadegörelse för hålet i linnet. Att larm tas bort gör inte automatiskt gärningen särskilt förslagen. Drar åt annat håll än RH 1993:117 och RH 2013:62 vid lågt värde: larmborttagning med enkelt verktyg används inte som typexempel för stöld.",
+   "handling": "Kvinnan försökte klippa bort varularmet från ett linne för 149 kr med en sekatör."
   },
   "rh/2012:51": {
    "namn": "RH 2012:51",
@@ -1913,7 +2015,10 @@
     "8:2"
    ],
    "rubrik": "Tillgrepp av egendom med mycket lågt värde har bedömts som stöld när en preparerad jacka använts.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Smink för 69 kr som stoppas i en jackficka fodrad med aluminiumfolie för att butikslarmet inte ska lösa ut är stöld. Hjälpmedlet är speciellt utformat och visar planering (jfr NJA 2006 s. 524). Två ledamöter skiljaktiga.",
+   "handling": "Kvinnan lade smink för 69 kr i en innerficka som hon hade klätt med aluminiumfolie så att butikslarmet inte skulle lösa ut."
   },
   "rh/2013:62": {
    "namn": "RH 2013:62",
@@ -1922,7 +2027,10 @@
     "8:2"
    ],
    "rubrik": "Tillgrepp av skor värda knappt 700 kr har bedömts som stöld med hänsyn till att tillgreppet skett med en avbitartång med vilken varularm till skorna avlägsnats.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Skor för 699 kr som tas sedan larmet klippts bort med medhavd avbitartång bedömdes som stöld, med särskilt beaktande av att värdet inte var obetydligt. En ledamot skiljaktig. Jämför RH 2012:17: gränsfall, används inte som typexempel.",
+   "handling": "Mannen klippte bort larmet från ett par skor för 699 kr med en avbitartång som han hade med sig och gick ut med skorna."
   },
   "rh/2014:15": {
    "namn": "RH 2014:15",
@@ -1940,7 +2048,10 @@
     "8:4"
    ],
    "rubrik": "En sjuksköterska som varit ansvarig för läkemedelsförrådet på sin arbetsplats har tillgripit två ampuller morfin ur förrådet. Hon har åtalats för grov stöld. Hovrätten har inte ansett att stölden ska bedömmas som grov trots att tillgreppet avsåg narkotika och att hon missbrukat en särskilt anförtrodd arbetsuppgift. Även fråga om risken för indragen legitimation ska påverka påföljdsbestämningen.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Sjuksköterska med ansvar för läkemedelsförrådet som vid två tillfällen tar en ampull morfin dömdes för stöld av normalgraden vid en helhetsbedömning: värdet var mycket lågt. Jämför RH 1997:126 (inbrott i läkemedelsförråd, grov stöld).",
+   "handling": "Sjuksköterskan tog vid två tillfällen en ampull morfin ur läkemedelsförrådet som hon själv ansvarade för."
   },
   "rh/2014:29": {
    "namn": "RH 2014:29",
@@ -1998,7 +2109,10 @@
     "8:2"
    ],
    "rubrik": "En anställd har på arbetsplatsen tillgripit egendom till ett värde om 90 kr. Gärningen har, trots att agerandet har varit illojalt mot arbetsgivaren, bedömts som ringa stöld.",
-   "status": "lasa"
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Hörlurar för 90 kr som en anställd tar på arbetsplatsen är ringa stöld när den anställde inte har någon särskild förtroendeställning och gärningen inte är planerad eller förslagen. Illojalitet mot arbetsgivaren räcker inte ensam.",
+   "handling": "En butiksanställd tog ett par hörlurar för 90 kr i butiken där han arbetade."
   },
   "rh/2021:17": {
    "namn": "RH 2021:17",
