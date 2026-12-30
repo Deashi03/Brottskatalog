@@ -56,6 +56,8 @@ function tvangQuestions(c){
  return out;
 }
 const cache={};
+/** Varifrån ett typexempel kommer. Visas efter svaret, så att det syns vad som är praxis och vad som är eget. */
+const SRC={p:'Typexempel ur praxis',f:'Typexempel ur förarbetena',e:'Eget typexempel som följer av lagtexten'};
 function questionsFor(id){
  if(cache[id])return cache[id];
  const c=byId[id];if(!c||!D.sets[id])return [];
@@ -212,7 +214,7 @@ function sessionView(){
   return '<button type="button" class="ova26-opt '+cls+'" data-ova-answer="'+i+'"'+(done?' aria-disabled="true"':'')+'><span>'+esc(o.text)+'</span>'+(done&&o.ok?H.ic('check-circle'):done&&i===S.chosen?H.ic('x'):'')+'</button>'+
    (done&&S.all&&i!==S.chosen&&!o.ok?'<p class="ova26-why">'+esc(o.why)+'</p>':'');}).join('');
  const fb=!done?'':'<div class="ova26-fb '+(pick.ok?'ok':'bad')+'" role="status"><h3>'+(pick.ok?'Rätt':'Fel')+'</h3><p>'+esc(pick.why)+'</p>'+
-  (pick.ok?'':'<p><b>Rätt svar: '+esc(right.text)+'.</b> '+esc(right.why)+'</p>')+(q.s?'<small>Källa: '+esc(q.s)+'</small>':'')+'</div>'+
+  (pick.ok?'':'<p><b>Rätt svar: '+esc(right.text)+'.</b> '+esc(right.why)+'</p>')+(q.s?'<small>'+(SRC[q.k]?SRC[q.k]+'. ':'')+'Källa: '+esc(q.s)+'</small>':'')+'</div>'+
   '<div class="ova26-after">'+(S.all?'':'<button type="button" data-ova-allwhy>Visa alla förklaringar</button>')+'<button type="button" data-ova-flag="'+esc(q.id)+'">'+(read('flags',[]).some(f=>f.id===q.id)?'Flaggad':'Flagga frågan')+'</button></div>';
  return '<header class="ova26-top"><button type="button" class="icon-button" data-ova-go="#ova" aria-label="Avsluta övningen">'+H.ic('x')+'</button><div class="ova26-progress" role="progressbar" aria-valuemin="0" aria-valuemax="'+S.qs.length+'" aria-valuenow="'+(S.i+(done?1:0))+'"><i style="width:'+Math.round((S.i+(done?1:0))/S.qs.length*100)+'%"></i></div><span>'+(S.i+1)+'/'+S.qs.length+'</span>'+
   '<button type="button" class="icon-button" data-ova-sound aria-pressed="'+soundOn()+'" aria-label="Ljud">'+SPEAKER(soundOn())+'</button></header><main class="page ova26 pass">'+
@@ -269,5 +271,5 @@ function init(all,lagar,help,root){
 }
 /** Knappen till höger om rubriken Viktigast i fliken Lagar. */
 const button=()=>Object.keys(D.sets).length?'<button type="button" class="ova26-open" data-ova-open>Lär dig brotten</button>':'';
-window.BK_OVNING26={release:'2.7',init,render,button,tree,questionsFor,autoQuestions,tvangQuestions,buildSession,hash,fx,KIND,get state(){return S;}};
+window.BK_OVNING26={release:'2.7',SRC,init,render,button,tree,questionsFor,autoQuestions,tvangQuestions,buildSession,hash,fx,KIND,get state(){return S;}};
 })();
