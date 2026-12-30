@@ -893,3 +893,5 @@ jobs:
         run: node scripts/ovning26_hash.mjs --check
       - name: Verify 2.6 practice mode on iPhone
         run: node scripts/v26_ui_test.mjs
+      - name: Verify 2.7 source registers (case law, JO decisions and bills per section)
+        run: python3 scripts/kallregister.py --check

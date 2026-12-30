@@ -1,5 +1,22 @@
 # Ändringslogg – Brottskatalog
 
+## 2.7 – 2026-12-30
+
+### Lär dig brotten: funktioner inför utbyggnaden
+- **Läs in dig.** Efter valet visas de valda brottskorten i kort form: lagtext, rekvisit, straffskala och närliggande brott. Starta övning finns hela tiden i nederkanten.
+- **Minst två typexempel per brott i varje pass.** Passet byggs per brott och längden väljs som Kort (tre frågor per brott), Normal (sex) eller Allt. Nästa pass tar de typexempel som inte har visats.
+- **Repetition över tid.** En fråga som gick bra kommer tillbaka efter 1, 3, 7, 16 och 35 dagar. Frågor som senast blev fel kommer alltid först.
+- **Avmarkera alla och Markera alla** i varje öppnad lag och i varje öppnat kapitel.
+- **Fast överkant i passet.** Raden med kryss, förlopp och ljud låg i den rullande ytan och saknade marginal mot telefonens statusfält. Den ligger nu utanför den rullande ytan, under statusfältet, med egen bakgrund. Högtalaren är en ritad ikon.
+- **Frågor om tvångsmedel.** Två frågor per brott skapas ur brottskortets straffskala och appens tvångsmedelslista (RB 23–28 kap.): vilken åtgärd som är utesluten redan av straffskalan, och vilken som inte hindras av den. 30 frågor för de 16 brotten. Frågorna prövar bara straffskalans gräns, och förklaringen säger att övriga villkor prövas för sig. Gränserna i RB 23:8, 23:8 a, 23:9 a, 27:3, 28:1, 28:2 a, 28:3, 28:11, 28:12 och 28:12 a är lästa mot lagtexten hos riksdagen 2026-12-30.
+
+### Källregister
+- `kallor/register-brb.json` och `kallor/register-rb.json` listar per paragraf alla rättsfall, JO-beslut och propositioner som lagen.nu knyter till paragrafen: 2 185 rättsfall för brottsbalken, varav 235 för 8 kap., och 448 JO-beslut för RB 23–28 kap. Registret byggs av `scripts/kallregister.py` och säger vad som finns att läsa, inte vad som är läst. Det redovisas i källblad per kapitel.
+
+### Inte gjort
+- Sex typexempel per brott, omskrivning av frågetexter som nämner brottets namn, fler kapitel, knappen Öva tvångsmedel och frågor ur JO-beslut. De kommer kapitel för kapitel enligt planen.
+- Överkanten är inte provad på en iPhone.
+
 ## 2.6 – 2026-12-30
 
 ### Nytt: Lär dig brotten (pilot)

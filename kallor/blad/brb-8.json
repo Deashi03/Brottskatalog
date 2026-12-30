@@ -1,0 +1,2326 @@
+{
+ "kapitel": "BrB 8 kap.",
+ "register": "kallor/register-brb.json",
+ "gallrat": "2026-12-30",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till 8 kap. Gallringen är gjord på referatrubriken. status: last = domstolens egna skäl lästa; delvis = början och slutet av skälen lästa men inte mellanleden, eller bara underrättens text: får inte ensamt bära en fråga; ej = rör påföljd, utvisning, process eller annat lagrum och används inte. handling = vad gärningsmannen konkret gjorde, till frågetexterna.",
+ "fall": {
+  "hfd/2016:8": {
+   "namn": "HFD 2016 ref. 8",
+   "lagrum": [
+    "8:1",
+    "8:2"
+   ],
+   "rubrik": "Fråga om undantag från personuppgiftslagens förbud för enskilda att behandla personuppgifter om lagöverträdelser som innefattar brott.",
+   "status": "ej"
+  },
+  "nja/1981s1129": {
+   "namn": "NJA 1981 s. 1129",
+   "lagrum": [
+    "8:8"
+   ],
+   "rubrik": "Åklagare, som i stämningsansökningen angavs företräda målsäganden, förde vid TR talan om ansvar å tilltalad för egenmäktigt förfarande, alternativt brott mot naturvårdslagen, bestående i att den tilltalade uppsatt ett stängsel och därigenom avstängt såväl grannen som allmänheten från tillträde till visst strandområde. Stämningsansökningen upptog också ett särskilt yrkande om förpliktande av den ti",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Resningsärende om vite. Gärningen (taggtrådsstängsel ner till havet som stänger av grannen och allmänheten från strandområde) dömdes av tingsrätten som egenmäktigt förfarande. HD prövade inte rubriceringen: används inte som källa.",
+   "handling": ""
+  },
+  "nja/1981s273": {
+   "namn": "Rånet i lägenheten (NJA 1981 s. 273)",
+   "lagrum": [
+    "8:1",
+    "8:5"
+   ],
+   "rubrik": "Rån? Fråga bl a om tillämpning av 8 kap 5 § 2 st BrB.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Den som i en lägenhet, tillsammans med två andra storvuxna män, trycker ner en man i sängen, tar tag i hans skjorta vid halsen och måttar ett slag, så att mannen lämnar ifrån sig plånboken, begår rån: hotet framstod för den instängde mannen som trängande fara. Inte mindre allvarlig art.",
+   "handling": "Mannen följde med en ny bekant till en lägenhet. Där kom en storvuxen man in i sovrummet, knuffade ner honom i sängen, tog tag i hans skjorta vid halsen och måttade ett slag. Två andra storvuxna män fanns i lägenheten. Han lämnade ifrån sig plånboken."
+  },
+  "nja/1981s327": {
+   "namn": "NJA 1981 s. 327",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Fråga om utvisning på grund av brott. Tillika spörsmål om tillämpning av 34 kap 6 § 1 st BrB.",
+   "status": "ej"
+  },
+  "nja/1981s335": {
+   "namn": "NJA 1981 s. 335",
+   "lagrum": [
+    "8:1",
+    "8:4",
+    "8:5",
+    "8:6"
+   ],
+   "rubrik": "Fråga om påföljd för nittonårig yngling, som gjort sig skyldig till svår och omfattande brottslighet.",
+   "status": "ej"
+  },
+  "nja/1981s426": {
+   "namn": "NJA 1981 s. 426",
+   "lagrum": [
+    "8:1",
+    "8:4"
+   ],
+   "rubrik": "Fråga om utvisning av finländsk medborgare, som varit bosatt i Sverige sedan mer än fyra år. 41 § utlänningslagen (1980:376).",
+   "status": "ej"
+  },
+  "nja/1981s807": {
+   "namn": "Inbrottet och försvararkostnaden (NJA 1981 s. 807)",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Sedan tilltalad fullföljt talan till HovR:n med yrkande om frikännande från ansvar för medhjälp till stöld, har HovR:n utan hans begäran förordnat offentlig försvarare för honom. Vid målets avgörande i HovR:n har den tilltalade förpliktats. att till statsverket återbetala försvararkostnad. Yrkande i HD om befrielse från sådan återbetalningsskyldighet har lämnats utan bifall, då det ansetts befogat",
+   "status": "ej"
+  },
+  "nja/1982s102": {
+   "namn": "NJA 1982 s. 102",
+   "lagrum": [
+    "8:1",
+    "8:4"
+   ],
+   "rubrik": "Inbrottsstöld i bostad har i visst fall med hänsyn till omständigheterna ej bedömts som grov stöld.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Inbrott i bebodd lägenhet genom krossad ruta där bara en flaska punsch togs bedömdes som stöld, inte grov stöld. Historik: stöld efter intrång i bostad är sedan 2021 inbrottsstöld (8 kap. 4 a §), med undantag för mindre allvarliga fall.",
+   "handling": "Kvinnan slog sönder en fönsterruta, tog sig in i en lägenhet och tog en flaska punsch."
+  },
+  "nja/1982s17": {
+   "namn": "NJA 1982 s. 17",
+   "lagrum": [
+    "8:1",
+    "8:4"
+   ],
+   "rubrik": "Fråga om val av påföljd för grov stöld, särskilt med avseende på möjligheten att förena skyddstillsyn med fängelse. 1 kap 7 §, 27 kap 2 §, 28 kap 2 och 3 §§ BrB.",
+   "status": "ej"
+  },
+  "nja/1982s59": {
+   "namn": "NJA 1982 s. 59",
+   "lagrum": [
+    "8:1",
+    "8:8"
+   ],
+   "rubrik": "En bil har använts som hjälpmedel vid tillgreppsbrott. Det finns inte någon särskild anledning räkna med att bilen skall komma till brottslig användning i fortsättningen. Föreligger särskilda skäl enligt 36 kap 2 § BrB att förklara bilen förverkad?",
+   "status": "ej"
+  },
+  "nja/1982s621": {
+   "namn": "Rädda Voxnadalen (NJA 1982 s. 621)",
+   "lagrum": [
+    "8:8"
+   ],
+   "rubrik": "I syfte att skapa politisk opinion mot tilltänkt förvaring i urberget av radioaktivt avfall från kärnkraftsindustrin hindrade en grupp personer tillhörande en s k aktionsgrupp, \"Rädda Voxnadalen\", genom att sätta sig på en transportväg ett arbetsfordon från att komma fram till platsen för provborrningar, som ägde rum på enskild person tillhörig fastighet med fastighetsägarens medgivande och i övri",
+   "status": "last",
+   "last": "HD:s domskäl (början och slutet)",
+   "slutsats": "Den som tillsammans med andra spärrar en väg på någon annans arbetsplats så att arbetsfordon inte kommer fram gör olovligen intrång i besittningen till fast egendom: egenmäktigt förfarande. Nöd godtogs inte.",
+   "handling": "Ett tjugotal personer satte sig i dubbla led över transportvägen till en provborrningsplats och vägrade flytta sig när arbetsfordonet skulle fram, även efter polisens tillsägelse."
+  },
+  "nja/1982s645": {
+   "namn": "NJA 1982 s. 645",
+   "lagrum": [
+    "8:4"
+   ],
+   "rubrik": "Villkorlig dom har av hänsyn till allmän laglydnad inte ansetts kunna komma i fråga som påföljd för tilltalad, vilken systematiskt under lång tid på sin arbetsplats förövat grova stölder och grova bedrägerier mot arbetsgivaren.",
+   "status": "ej"
+  },
+  "nja/1982s719": {
+   "namn": "NJA 1982 s. 719",
+   "lagrum": [
+    "8:1",
+    "8:2",
+    "8:4"
+   ],
+   "rubrik": "En fabriksarbetare har under flera år tillgripit varor på sin arbetsplats. Värdet av det tillgripna, sammanlagt drygt 25 000 kr, har ansetts ligga klart under gränsen för vad som ensamt bör föranleda att en stöld bedöms som grov.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Tillgrepp på den egna arbetsplatsen under flera år av golv- och väggkork för sammanlagt drygt 25 000 kr (1982) dömdes som stöld, inte grov stöld: värdet låg klart under vad som ensamt gör brottet grovt och tillvägagångssättet visade varken större förslagenhet eller hänsynslöshet. Lagtexten nämner sedan 2026 systematik uttryckligen (SFS 2026:1318): äldre gränsfall, används inte som typexempel.",
+   "handling": "En fabriksarbetare tog under fem år omkring 300 kvadratmeter golv- och väggkork från fabriken där han arbetade."
+  },
+  "nja/1983s131": {
+   "namn": "NJA 1983 s. 131",
+   "lagrum": [
+    "8:2"
+   ],
+   "rubrik": "Fråga om utvisning av en för bl a försök till dråp dömd utländsk medborgare, som vistats här i riket sedan han som femtonåring kom hit år 1970. 40 och 41 §§ utlänningslagen.",
+   "status": "ej"
+  },
+  "nja/1983s286": {
+   "namn": "NJA 1983 s. 286",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Fråga om tillämpning av lagen (1974:1065) om visst stöldgods m m.",
+   "status": "ej"
+  },
+  "nja/1983s662": {
+   "namn": "Skåneterminalen (NJA 1983 s. 662)",
+   "lagrum": [
+    "8:8"
+   ],
+   "rubrik": "Strejkande arbetstagare, som befann sig på sin arbetsplats (en inhägnad hamnterminal), utnyttjade sin vistelse där för att störa arbetsgivarföretagets verksamhet genom åtgärder som innefattade egenmäktigt förfarande. De anmanades därefter av en arbetsgivarrepresentant att avlägsna sig, men de kvarstannade likväl på arbetsplatsen. Genom kvarstannandet har de ansetts ha gjort sig skyldiga till olaga",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Rör olaga intrång (4 kap. 6 §): strejkande som stör verksamheten med egenmäktiga åtgärder och stannar kvar trots tillsägelse. Hör till 4 kap.",
+   "handling": ""
+  },
+  "nja/1984s266": {
+   "namn": "NJA 1984 s. 266",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Fråga om olaga vapeninnehav avseende vapendelar.",
+   "status": "ej"
+  },
+  "nja/1984s315": {
+   "namn": "NJA 1984 s. 315",
+   "lagrum": [
+    "8:8",
+    "8:9"
+   ],
+   "rubrik": "Resningsärende. Ägaren av en utarrenderad jordbruksfastighet har, sedan arrendet upphört men medan arrendatorn alltjämt brukade fastigheten, utan arrendatorns medgivande plöjt upp ett område och vidtagit vissa andra åtgärder på fastigheten. Fastighetsägaren har ansetts härigenom ha gjort sig skyldig till självtäkt 8 kap 9 § och 11 § 2 st BrB.",
+   "status": "last",
+   "last": "HD:s beslut i resningsärende",
+   "slutsats": "Fastighetsägare som har rätt att få tillbaka en utarrenderad gård men på egen hand plöjer upp mark medan arrendatorn ännu brukar den rubbar arrendatorns besittning: självtäkt (8 kap. 9 §). Läst i piloten bara i rubrik, nu i HD:s skäl.",
+   "handling": "Arrendet hade upphört men arrendatorn brukade fortfarande marken. Ägaren, som hade rätt att få tillbaka gården, körde själv ut och plöjde upp ett område utan att fråga arrendatorn."
+  },
+  "nja/1984s512": {
+   "namn": "NJA 1984 s. 512",
+   "lagrum": [
+    "8:10"
+   ],
+   "rubrik": "En elabonnent, som har gjort ingrepp i två elmätare och därmed åstadkommit att mätarna registrerat en mindre strömförbrukning än den verkliga, har dömts för olovlig kraftavledning.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Abonnent som gör ingrepp i elmätaren så att den visar lägre förbrukning döms för olovlig kraftavledning (i dag olovlig energiavledning, 8 kap. 10 §), även om gärningen också kunde ses som stöld eller bedrägeri.",
+   "handling": "En elabonnent gjorde ingrepp i sina två elmätare så att de registrerade mindre el än han förbrukade, under drygt två år."
+  },
+  "nja/1984s751": {
+   "namn": "Biltillgreppet i Lidköping (NJA 1984 s. 751)",
+   "lagrum": [
+    "8:1",
+    "8:4",
+    "8:7"
+   ],
+   "rubrik": "Tillgrepp av fortskaffningsmedel. Gärningsmannen har klättrat över ett nätstängsel kring en industritomt, tillgripit en personbil värd närmare 100 000 kr och fört ut den genom att forcera stängslet, med skador på bilen som följd. Brottet har vid en allsidig bedömning av samtliga omständigheter ansetts inte böra betecknas som grovt.",
+   "status": "last",
+   "last": "HD:s domskäl (början och slutsats; ett stycke om 1975 års reform avkortat i utdraget)",
+   "slutsats": "Ledning för när tillgrepp av fortskaffningsmedel är grovt hämtas från reglerna om grov stöld och rån; särskilt avses fall som med stölduppsåt hade varit rån, eller mycket värdefull egendom. En ny bil värd närmare 100 000 kr (1984) som togs på impuls från inhägnad tomt och kördes ut genom stängslet var inte grovt brott. Värdet har mindre betydelse än vid stöld (NJA 2021 s. 1102 p. 11).",
+   "handling": "Mannen klättrade på natten över stängslet till en bilfirmas område, där en bil stod med nyckeln i. Han körde den rakt igenom nätstängslet och körde omkring i två dygn tills polisen stoppade honom i en annan stad."
+  },
+  "nja/1984s889": {
+   "namn": "NJA 1984 s. 889",
+   "lagrum": [
+    "8:1",
+    "8:12"
+   ],
+   "rubrik": "Genom att använda fotokopior av tiokronorssedlar har en bilförare kunnat tillägna sig bensin ur en bensinautomat. Gärningen har bedömts som stöld.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Den som matar en bensinautomat med fotokopior av sedlar och tankar tar olovligen bensinen: stöld, inte bedrägeri. Systematiska tillgrepp på ett i viss mån förslaget sätt är stöld även när värdet varje gång är begränsat.",
+   "handling": "Bilföraren matade bensinautomaten med fotokopior av tiokronorssedlar, sammanlagt 52 kopior vid flera tillfällen, och tankade bensin för 520 kr."
+  },
+  "nja/1984s918": {
+   "namn": "NJA 1984 s. 918",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "Tillämpning av bestämmelserna i andra och tredje meningen av 51 kap 25 § RB.",
+   "status": "ej"
+  },
+  "nja/1985s384": {
+   "namn": "NJA 1985 s. 384",
+   "lagrum": [
+    "8:1",
+    "8:2"
+   ],
+   "rubrik": "Förare av en personbil har tankat bensin på en bemannad bensinstation och avvikit utan att betala. Gärningen har bedömts som snatteri.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Tankning av bensin för drygt 100 kr på bemannad station utan att betala är snatteri (ringa stöld) när tillgreppet är enstaka och inte förberett. Personalen kunde hålla uppsikt över pumparna, så egendomen var inte obevakad.",
+   "handling": "Föraren tankade bensin för drygt 100 kr på en bemannad bensinstation och körde därifrån utan att betala."
+  },
+  "nja/1985s444": {
+   "namn": "NJA 1985 s. 444",
+   "lagrum": [
+    "8:1",
+    "8:4"
+   ],
+   "rubrik": "En serie stölder och hälerier har bedömts som grova brott på grund av att gärningsmannen därigenom deltog i systematisk brottslig verksamhet av allvarlig art. Undantag har dock gjorts för två häleribrott som begicks avsevärd tid före de andra brotten och inte framstod som led i den systematiska brottsligheten.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "En serie stölder och hälerier under omkring ett år bedömdes som grova eftersom de var led i systematisk brottslig verksamhet av allvarlig art, som avsåg egendom till stort värde. Brott långt före serien undantogs.",
+   "handling": "Mannen deltog under ett år i sex stölder och tog emot och sålde stöldgods från två andra som begick ett mycket stort antal stölder."
+  },
+  "nja/1985s521": {
+   "namn": "NJA 1985 s. 521",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "Fråga om rån varit av så kvalificerat slag att utvisning bör ske. 40 § 2 st utlänningslagen (1980:376).",
+   "status": "ej"
+  },
+  "nja/1985s544": {
+   "namn": "De tomma resväskorna (NJA 1985 s. 544)",
+   "lagrum": [
+    "8:4",
+    "8:7",
+    "8:12"
+   ],
+   "rubrik": "I anledning av åtal för försök till grov stöld uppkommer fråga om faran för brottets fullbordande var utesluten på grund av tillfälliga omständigheter (23 kap 1 § BrB). Tillika fråga om viss av polisen använd spaningsmetod kunde utgöra grund för strafflindring.",
+   "status": "ej"
+  },
+  "nja/1985s822": {
+   "namn": "NJA 1985 s. 822",
+   "lagrum": [
+    "8:1",
+    "8:4"
+   ],
+   "rubrik": "Fråga, om åtal för tillgreppsbrott var styrkt.",
+   "status": "ej"
+  },
+  "nja/1986s414": {
+   "namn": "NJA 1986 s. 414",
+   "lagrum": [
+    "8:1",
+    "8:12"
+   ],
+   "rubrik": "Våldtäkt enligt 6 kap 1 § 1 st eller 2 st BrB?",
+   "status": "ej"
+  },
+  "nja/1986s637": {
+   "namn": "Vitlaven (NJA 1986 s. 637)",
+   "lagrum": [
+    "8:1",
+    "8:11"
+   ],
+   "rubrik": "Olovligt tagande av vitlav har med hänsyn till värdet och övriga omständigheter ansetts utgöra stöld. 8 kap 1 § BrB; jfr 12 kap 2 § 2 st samma balk.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Plockning av vitlav på annans mark i stor omfattning och till betydande värde är stöld och inte åverkan (8 kap. 11 § jfr 12 kap. 2 § andra stycket). Plockning i ringa omfattning är straffri.",
+   "handling": "Två personer plockade under en vecka, med hjälp av andra, 1 300 lådor vitlav på en skogsfastighet som tillhörde någon annan, för att sälja den."
+  },
+  "nja/1986s663": {
+   "namn": "NJA 1986 s. 663",
+   "lagrum": [
+    "8:1",
+    "8:2"
+   ],
+   "rubrik": "Stöld eller snatteri? 8 kap 1 § eller 2 § BrB.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Tillgrepp av föremål värda högst 200 kr på ett inhägnat område efter mörkrets inbrott är snatteri när det låga värdet inte är en tillfällighet och omständigheterna vid en samlad bedömning inte är försvårande.",
+   "handling": "Mannen tog sig in på ett inhägnat skrotområde på kvällen och monterade bort lyktor, värda högst 200 kr, från en bil han själv nyss hade sålt som skrot."
+  },
+  "nja/1987s473": {
+   "namn": "NJA 1987 s. 473",
+   "lagrum": [
+    "8:7"
+   ],
+   "rubrik": "En styrman på ett utländskt fartyg, som befann sig utanför svenskt sjöterritorium, har under vapenhot tagit fartyget i besittning och fört det till svensk hamn. Under färden har de övriga besättningsmännen hållits inlåsta i olika utrymmen på fartyget. Styrmannen har dömts för olaga frihetsberövande, till grepp av fortskaffningsmedel, grovt brott, och, såvitt gäller befattningen med vapnet (en gasp",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Styrman som under pistolhot tar ett lastfartyg i besittning, låser in besättningen och själv för fartyget till en svensk hamn: grovt tillgrepp av fortskaffningsmedel (vapenhotet och fartygets storlek) och olaga frihetsberövande.",
+   "handling": "Styrmannen på ett lastfartyg hotade besättningen med pistol, låste in dem i olika utrymmen ombord och förde själv fartyget under fyra till fem timmar till en hamn i ett annat land."
+  },
+  "nja/1987s520": {
+   "namn": "NJA 1987 s. 520",
+   "lagrum": [
+    "8:1",
+    "8:4",
+    "8:5",
+    "8:7",
+    "8:12"
+   ],
+   "rubrik": "19-åring, som är omhändertagen enligt lagen (1980:621) med särskilda bestämmelser om vård av unga och inskriven i yrkesskola, har medan han var 18 år i samband med rymningar från skolan begått ett mycket stort antal brott, däribland ett rån. Fråga om påföljden bör bestämmas till fängelse eller överlämnande för vård inom socialtjänsten. 26 kap 4 § 2 st BrB.",
+   "status": "ej"
+  },
+  "nja/1988s321": {
+   "namn": "NJA 1988 s. 321",
+   "lagrum": [
+    "8:5",
+    "8:6"
+   ],
+   "rubrik": "Grovt rån?",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Rån mot kassörska med en sönderslagen glasflaska tryckt mot halsen, 630 kr, var inte grovt rån: impulshandling, viss valhänthet, inga allvarliga skador, många personer i butiken. Äldre praxis om graden: används som gränsexempel bara med försiktighet.",
+   "handling": "Mannen ställde sig vid kassan i en livsmedelsbutik strax före stängning, tryckte en sönderslagen läskflaska mot kassörskans hals så att tröjan skars sönder, och tog omkring 630 kr ur kassalådan. När hon grep om flaskan släppte han den och sprang."
+  },
+  "nja/1988s657": {
+   "namn": "NJA 1988 s. 657",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Fråga huruvida brott mot vapenlagen var att anse som ringa brott.",
+   "status": "ej"
+  },
+  "nja/1988s92": {
+   "namn": "NJA 1988 s. 92",
+   "lagrum": [
+    "8:2"
+   ],
+   "rubrik": "Fråga huruvida huvudförhandling i hovrätt varit uppenbart obehövlig. 51 kap 21 § 3 st RB.",
+   "status": "ej"
+  },
+  "nja/1989s829": {
+   "namn": "NJA 1989 s. 829",
+   "lagrum": [
+    "8:5",
+    "8:6"
+   ],
+   "rubrik": "Grovt rån?",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Planerat rån mot ensambetjänat postkontor med pistol, där kassörskan lades på golvet och fick händerna bakbundna, 97 667 kr, bedömdes inte som grovt rån, med hänvisning till den återhållsamhet som då präglade praxis. Äldre praxis, jämför NJA 1994 s. 732 och NJA 2018 s. 767: används inte som typexempel.",
+   "handling": "Två förklädda män gick in på ett postkontor med en anställd. Den ene höll vakt vid dörren med en luftpistol. Den andre riktade en pistol mot kassörskan, hoppade över disken, lade henne på golvet, band hennes händer på ryggen och tog 97 667 kr."
+  },
+  "nja/1989s862": {
+   "namn": "NJA 1989 s. 862",
+   "lagrum": [
+    "8:1",
+    "8:12"
+   ],
+   "rubrik": "Fråga vid åtal för sakhäleri avseende pengar om beviskravet beträffande förbrottet. Tilltalad, som överklagat HovR:ns fällande dom i skuldfrågan, har avlidit efter huvudförhandlingen i HD men innan HD meddelat dom i målet. Skuldfrågan har prövats genom domen utan att den tilltalades anhöriga beretts tillfälle att yttra sig.",
+   "status": "ej"
+  },
+  "nja/1989s870": {
+   "namn": "NJA 1989 s. 870",
+   "lagrum": [
+    "8:5",
+    "8:12"
+   ],
+   "rubrik": "Fråga om påföljd för två ynglingar, som gjort sig skyldiga till försök till rån när de var 17 respektive 18 år gamla.",
+   "status": "ej"
+  },
+  "nja/1990s159": {
+   "namn": "NJA 1990 s. 159",
+   "lagrum": [
+    "8:1",
+    "8:7",
+    "8:12"
+   ],
+   "rubrik": "En 17-åring, som har varit omhändertagen inom socialtjänsten och inskriven vid en yrkesskola, har i samband med rymningar från skolan begått ett stort antal brott, huvudsakligen förmögenhetsbrott. Synnerliga skäl har ansetts föreligga att bestämma påföljden till fängelse.",
+   "status": "ej"
+  },
+  "nja/1990s210": {
+   "namn": "Knivbråket i Härnösand (NJA 1990 s. 210)",
+   "lagrum": [
+    "8:2"
+   ],
+   "rubrik": "Nödvärn? Nödvärnsexcess? 24 kap 1 och 5 §§ BrB.",
+   "status": "ej"
+  },
+  "nja/1990s273": {
+   "namn": "NJA 1990 s. 273",
+   "lagrum": [
+    "8:6"
+   ],
+   "rubrik": "Fråga huruvida beslut om förhör Vid belgisk domstol med medmisstänkt Var förenligt med lagen (1946:817) om bevisupptagning Vid utländsk domstol.",
+   "status": "ej"
+  },
+  "nja/1990s293": {
+   "namn": "NJA 1990 s. 293",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Fråga om utvisning på grund av brott.",
+   "status": "ej"
+  },
+  "nja/1990s315": {
+   "namn": "Inbrottet på Fredsgatan (NJA 1990 s. 315)",
+   "lagrum": [
+    "8:8"
+   ],
+   "rubrik": "Fråga om brottsrubricering och påföljd när någon genom inbrott trängt in i annans bostadslägenhet.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Den som krossar en ruta och går in i någon annans lägenhet döms för hemfridsbrott (grovt), inte också för egenmäktigt förfarande och skadegörelse: vid konkurrens döms som regel för ett av brotten. Hör till 4 kap.",
+   "handling": ""
+  },
+  "nja/1990s324": {
+   "namn": "NJA 1990 s. 324",
+   "lagrum": [
+    "8:2"
+   ],
+   "rubrik": "En butikskontrollant har, som påtryckningsmedel mot en snattare som skulle gripas, omhändertagit snattarens handväska. Fråga om åtgärdens laglighet.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Envarsgripande: en butikskontrollant som griper en person på bar gärning för snatteri får som påtryckningsmedel ta hand om den gripnas handväska, när det är försvarligt. Den gripna har då inte rätt till nödvärn. Används i tvångsmedelsdelen (RB 24 kap. 7 § andra stycket).",
+   "handling": "En butikskontrollant visade sin legitimation för en kvinna som hade tagit varor utan att betala. När kvinnan försökte gå tog kontrollanten hennes handväska för att få henne att stanna tills polisen kom. Kvinnan slog då kontrollanten."
+  },
+  "nja/1990s578": {
+   "namn": "NJA 1990 s. 578",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "Fråga om påföljd för en 17-åring som gjort sig skyldig till rån.",
+   "status": "ej"
+  },
+  "nja/1990s622": {
+   "namn": "NJA 1990 s. 622",
+   "lagrum": [
+    "8:1",
+    "8:4",
+    "8:5",
+    "8:12"
+   ],
+   "rubrik": "Fråga om påföljd för två ynglingar som har gjort sig skyldiga till ett stort antal brott, bl a flera rån och försök till rån, när de var 16 år.",
+   "status": "ej"
+  },
+  "nja/1990s743": {
+   "namn": "Snatterigränsen (NJA 1990 s. 743)",
+   "lagrum": [
+    "8:1",
+    "8:2"
+   ],
+   "rubrik": "Stöld eller snatteri?",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Vid butikstillgrepp avgör värdet när inga andra omständigheter talar för annat. Gränsen sattes då till omkring 800 kr. Historik, gränsen är i dag 1 500 kr (NJA 2025 s. 1024).",
+   "handling": "Varor för 716 kr togs i ett varuhus."
+  },
+  "nja/1990s9": {
+   "namn": "NJA 1990 s. 9",
+   "lagrum": [
+    "8:1",
+    "8:7"
+   ],
+   "rubrik": "Tillgrepp av fortskaffningsmedel har ansetts inte kunna utgöra för brott till häleri. 9 kap 6 §, 8 kap 7 § och 10 kap 7 § 1 st BrB. (Begränsad prövning enligt 54 kap 11 a § RB.)",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Tillgrepp av fortskaffningsmedel kan inte vara förbrott till häleri. HD dömde i enlighet med betänkandet, som inte lästs: används inte.",
+   "handling": ""
+  },
+  "nja/1991s117": {
+   "namn": "NJA 1991 s. 117",
+   "lagrum": [
+    "8:1",
+    "8:8",
+    "8:9"
+   ],
+   "rubrik": "Fråga om rättsvillfarelse beträffande äganderätten vid stöld. Tillika fråga om gränsdragningen mellan egenmäktigt förfarande och självtäkt.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Den som tror att saken är hennes egen kan inte dömas för stöld, av vilken orsak hon än tror det. Att ta ner och föra bort skylten från bolaget som hade den rubbar olovligen bolagets besittning: egenmäktigt förfarande. Självtäkt kräver att hon på grund av någon särskild omständighet trodde sig ha rätt att just då få skylten i sin besittning. En ledamot skiljaktig.",
+   "handling": "Kvinnan monterade ner och förde bort en restaurangs vägskylt, värd minst 10 000 kr, som hon var övertygad om var hennes egen trots att en domstol hade slagit fast att den tillhörde bolaget."
+  },
+  "nja/1991s444": {
+   "namn": "Gaturånet (NJA 1991 s. 444)",
+   "lagrum": [
+    "8:1",
+    "8:5"
+   ],
+   "rubrik": "Fråga om påföljd - fängelse, skyddstillsyn jämte fängelse eller skyddstillsyn med föreskrift om samhällstjänst - för yngling som gjort sig skyldig till rån när han var 18 år gammal.",
+   "status": "ej"
+  },
+  "nja/1991s56": {
+   "namn": "NJA 1991 s. 56",
+   "lagrum": [
+    "8:4",
+    "8:12"
+   ],
+   "rubrik": "Bevisvärdering i mål om ansvar för misshandel och vållande till annans död.",
+   "status": "ej"
+  },
+  "nja/1991s766": {
+   "namn": "NJA 1991 s. 766",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Synnerliga skäl för utvisning har ansetts föreligga i fråga om utlänning som gjort sig skyldig till två mordförsök. 4 kap 10 § 2 st utlänningslagen (1989:529). Vidare fråga om skadestånd för lidande samt sveda och värk.",
+   "status": "ej"
+  },
+  "nja/1992s26": {
+   "namn": "NJA 1992 s. 26",
+   "lagrum": [
+    "8:6",
+    "8:7"
+   ],
+   "rubrik": "Två män har trängt sig in i en villa och under vapenhot tvingat den som bodde där att lämna ifrån sig nycklarna till en bil, som männen därefter tagit och brukat. Fråga om den straffrättsliga bedömningen av förfarandet.",
+   "status": "last",
+   "last": "HD:s domskäl (majoriteten)",
+   "slutsats": "Att med råntvång ta en sak för att bruka den, utan uppsåt att tillägna sig den, är inte rån. Bilnycklar som tvingas fram under hot med skarpladdat vapen i bostaden, varefter bilen tas och brukas: grovt olaga tvång och tillgrepp av fortskaffningsmedel (inte grovt, eftersom tvånget redan beaktats). En ledamot skiljaktig i motiveringen.",
+   "handling": "Två män trängde in i en villa, riktade ett skarpladdat vapen mot kvinnan som bodde där, knuffade henne och tvingade henne att lämna ifrån sig bilnycklarna. De körde därifrån i hennes bil, som de bara ville ha för att ta sig från platsen."
+  },
+  "nja/1992s357": {
+   "namn": "NJA 1992 s. 357",
+   "lagrum": [
+    "8:5",
+    "8:6"
+   ],
+   "rubrik": "Grovt rån?",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Rån i bostaden mot en blind man: den som hotade med kniv dömdes för grovt rån (hänsynslöst utnyttjande av skyddslös ställning), medan medgärningsmannen, vars uppsåt inte omfattade kniven, dömdes för rån.",
+   "handling": "Två män trängde sig in hos en blind man, den ene hotade honom med kniv, och de tog föremål och kontanter för omkring 20 000 kr. Den andre höll fast honom när han försökte lämna lägenheten."
+  },
+  "nja/1992s474": {
+   "namn": "NJA 1992 s. 474",
+   "lagrum": [
+    "8:1",
+    "8:4",
+    "8:7"
+   ],
+   "rubrik": "Två män har dömts som gärningsmän för dråp genom knivhugg - mot invändningar om nödvärn och bristande uppsåt att döda - fastän det inte kunnat fastställas vem av dem som utdelat det dödande knivhugget och inte heller att den ene alls använt kniv.",
+   "status": "ej"
+  },
+  "nja/1992s532": {
+   "namn": "NJA 1992 s. 532",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "I mål om åtal för rån har målsäganden, på vars uppgifter åtalet helt byggde, inte kunnat delges kallelse till huvudförhandling vare sig i TR:n eller i HovR:n. HovR:n har då tillåtit åklagaren att åberopa uppteckning av polisförhör med målsäganden som bevisning, vilket lett till fällande dom, Förfarandet har, med hänsyn till vissa avgöranden av den europeiska domstolen för de mänskliga rättighetern",
+   "status": "ej"
+  },
+  "nja/1992s541": {
+   "namn": "NJA 1992 s. 541",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Ersättning för lidande på grund av grov misshandel.",
+   "status": "ej"
+  },
+  "nja/1993s13": {
+   "namn": "Bolagets obehöriga nyttjande (NJA 1993 s. 13)",
+   "lagrum": [
+    "8:8"
+   ],
+   "rubrik": "Efter det att ett lokalhyresavtal hade upphört kvarstannade en underhyresgäst i lokalerna utan stöd i något avtal med fastighetsägaren. Underhyresgästens faktiska nyttjande har ansetts grunda skyldighet att utge ersättning till fastighetsägaren motsvarande skälig hyra för lokalerna. Eftersom fastighetsägarens talan om ersättning grundat sig på det obehöriga nyttjandet har talan bifallits på denna ",
+   "status": "ej"
+  },
+  "nja/1993s456": {
+   "namn": "NJA 1993 s. 456",
+   "lagrum": [
+    "8:1",
+    "8:5",
+    "8:7"
+   ],
+   "rubrik": "Fråga om påföljd för en yngling som gjort sig skyldig till bl a tre rån när han var 16 år.",
+   "status": "ej"
+  },
+  "nja/1993s480": {
+   "namn": "NJA 1993 s. 480",
+   "lagrum": [
+    "8:1",
+    "8:8"
+   ],
+   "rubrik": "Tillgrepp av pass har ansetts inte utgöra stöld utan egenmäktigt förfarande.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Att ta någon annans pass överför inget förmögenhetsvärde och innebär inte sådan skada som stöld kräver. Gärningen är egenmäktigt förfarande.",
+   "handling": "Mannen tog en bekants pass i dennes lägenhet och använde det några dagar senare i passkontrollen på en flygplats."
+  },
+  "nja/1993s718": {
+   "namn": "NJA 1993 s. 718",
+   "lagrum": [
+    "8:1",
+    "8:2"
+   ],
+   "rubrik": "Fråga om ett rattfylleribrott är att bedöma som grovt rattfylleri på den grunden att framförandet av fordonet inneburit en påtaglig fara för trafiksäkerheten. 4 a § lagen (1951:649) om straff för vissa trafikbrott.",
+   "status": "ej"
+  },
+  "nja/1994s153": {
+   "namn": "NJA 1994 s. 153",
+   "lagrum": [
+    "8:1",
+    "8:5"
+   ],
+   "rubrik": "Skyddstillsyn i förening med fängelse har ansetts vara en tillräckligt ingripande påföljd för ynglingar, 18 och 19 år gamla, som gjort sig skyldiga till gaturån.",
+   "status": "ej"
+  },
+  "nja/1994s48": {
+   "namn": "NJA 1994 s. 48",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Efter det att A tillsammans med annan brutit sig in i B:s bil och där tillgripit viss egendom började B förfölja A, slog omkull honom och hotade honom med en dragen dykarkniv. Under tumultet fick A en knivskada i ansiktet. Sedan B tagit ifrån A stulen egendom, tvingades A att med B gå till en telefonkiosk, varifrån polis tillkallades. B höll därvid kniven mot A:s strupe. Vid prövning av åtal mot B",
+   "status": "ej"
+  },
+  "nja/1994s515": {
+   "namn": "NJA 1994 s. 515",
+   "lagrum": [
+    "8:8"
+   ],
+   "rubrik": "När tilltalad fällts till ansvar i HovR efter frikännande dom i TR har HovR:n oavsett yrkande ansetts kunna upphäva TR:ns beslut om ersättning av allmänna medel till den tilltalade jämlikt 31 kap 2 § RB.",
+   "status": "ej"
+  },
+  "nja/1994s518": {
+   "namn": "Häktad i annans namn (NJA 1994 s. 518)",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "En person som misstänkts för brott har vid polisförhör uppgivit en annan persons identitet samtidigt som han förnekat brott. Har han härigenom gjort sig skyldig till falsk tillvitelse? 15 kap 7 § 1 st BrB.",
+   "status": "ej"
+  },
+  "nja/1994s614": {
+   "namn": "NJA 1994 s. 614",
+   "lagrum": [
+    "8:8"
+   ],
+   "rubrik": "En HIV-smittad man hade fullbordat samlag med en kvinna som inte kände till hans sjukdom. Kvinnan blev inte smittad. Fråga om brottsrubricering och påföljd.",
+   "status": "ej"
+  },
+  "nja/1994s678": {
+   "namn": "NJA 1994 s. 678",
+   "lagrum": [
+    "8:6",
+    "8:12"
+   ],
+   "rubrik": "Fråga om domare varit jävig enligt 4 kap 13 § 10 RB.",
+   "status": "ej"
+  },
+  "nja/1994s699": {
+   "namn": "NJA 1994 s. 699",
+   "lagrum": [
+    "8:1",
+    "8:2"
+   ],
+   "rubrik": "Fråga om värdegränsen mellan stöld och snatteri vid butikstillgrepp.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Kläder för 928 kr var stöld när gränsen låg vid omkring 800 kr. Att gärningen var en impulshandling är vanligt vid butikstillgrepp och inte påtagligt förmildrande. Historik för beloppet.",
+   "handling": "Kläder för 928 kr togs i en butik."
+  },
+  "nja/1994s732": {
+   "namn": "NJA 1994 s. 732",
+   "lagrum": [
+    "8:5",
+    "8:6",
+    "8:7"
+   ],
+   "rubrik": "Grovt rån?",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Två väl planlagda bankrån med vapenhot mot personal och kunder, där rånarna tog sig in i kassavalven och bytet blev omkring en miljon kronor per rån, var grova rån vid en samlad bedömning: brutalitet, ångest och skräck hos personal och kunder, betydande värden.",
+   "handling": "Beväpnade, maskerade män gick in på en bank, riktade vapen mot personal och kunder, tvingade personalen att öppna kassavalvet och tog omkring en miljon kronor."
+  },
+  "nja/1995s392": {
+   "namn": "Provturen (NJA 1995 s. 392)",
+   "lagrum": [
+    "8:1",
+    "8:7"
+   ],
+   "rubrik": "Ägare till motorcykel, som överlämnat denna till annan för provkörning, har med hänsyn till omständigheterna inte ansetts ha frånhänt sig besittningen till motorcykeln.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Den som låter en spekulant provköra en motorcykel på en sträcka av 300 meter, som han kan övervaka, under 5 till 10 minuter har inte lämnat ifrån sig besittningen. Spekulanten som kör iväg begår ett tillgreppsbrott. Försäkringsmål, men besittningsbedömningen är densamma.",
+   "handling": "En spekulant fick provköra säljarens motorcykel på en 300 meter lång sträcka där säljaren stod och såg på. I stället för att vända körde han därifrån och kom inte tillbaka."
+  },
+  "nja/1995s405": {
+   "namn": "Getingerånet (NJA 1995 s. 405)",
+   "lagrum": [
+    "8:5",
+    "8:12"
+   ],
+   "rubrik": "Försök till rån?",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Försökspunkten för rån är inte nådd när gärningsmännen med vapen, overaller och rånarluvor färdas i tillgripen bil till banken, väntar strax intill och åker tillbaka utan att ha lämnat bilen. Gärningen är förberedelse till rån (befattning med vapnet som hjälpmedel).",
+   "handling": "Tre män planerade ett bankrån, tog en bil och åkte i den till banken med en automatkarbin, overaller, handskar och rånarluvor. De väntade strax intill banken men åkte tillbaka utan att ha öppnat bildörren."
+  },
+  "nja/1995s561": {
+   "namn": "NJA 1995 s. 561",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Tillgrepp på dansrestaurang ur obevakad handväska har bedömts som stöld.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Pengar som tas ur obevakade handväskor på en dansrestaurang är i regel stöld oavsett beloppet, eftersom situationen utnyttjas och intrånget i väskägarens integritet inte är obetydligt.",
+   "handling": "Mannen tog 40 kr ur en handväska och 100 kr ur en annan medan ägarna dansade och väskorna stod kvar vid bordet."
+  },
+  "nja/1995s625": {
+   "namn": "NJA 1995 s. 625",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Fråga om förordnande av offentlig försvarare i HovR:n, då TR:n dömt för stöld till villkorlig dom och utvisning och domen överklagats endast beträffande beslutet om utvisning.",
+   "status": "ej"
+  },
+  "nja/1995s84": {
+   "namn": "Skrantahallen (NJA 1995 s. 84)",
+   "lagrum": [
+    "8:1",
+    "8:2"
+   ],
+   "rubrik": "Bestämmelsen om olaga intrång har ansetts inte vara tillämplig då en person, som av affärsinnehavare förbjudits att besöka hans affärslokal, trots förbudet gått in i lokalen.",
+   "status": "ej"
+  },
+  "nja/1996s195": {
+   "namn": "Dagsbotsjämkning (NJA 1996 s. 195)",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Fråga om särskilda skäl har förelegat för jämkning av dagsbotsbelopp jämlikt 25 kap 2 § 2 st BrB.",
+   "status": "ej"
+  },
+  "nja/1996s93": {
+   "namn": "NJA 1996 s. 93",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Fråga i mål angående ansvar för tillverkning av brandbomber i syfte att föröva grov misshandel om gärningen var fri från straff på grund av att bomberna var avsedda att användas endast i en nödvärnssituation. - Även spörsmål om faran för brottets fullbordan var ringa.",
+   "status": "ej"
+  },
+  "nja/1997s158": {
+   "namn": "NJA 1997 s. 158",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Fråga om utvisning för brott av gärningsman med flyktingförklaring. 4 kap 10 § 3 st utlänningslagen (1989:529).",
+   "status": "ej"
+  },
+  "nja/1997s256": {
+   "namn": "NJA 1997 s. 256",
+   "lagrum": [
+    "8:1",
+    "8:8"
+   ],
+   "rubrik": "En renägare som utan iakttagande av reglerna om renmärkning i 83 § 1 och 2 st rennäringslagen (1971:437) märkt en vuxen omärkt ren har dömts för stöld.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Den som märker en omärkt vuxen ren som tillhör samebyn med ett eget renmärke tar olovligen renen: stöld.",
+   "handling": "Renägaren märkte en omärkt treårig ren, som tillhörde samebyn, med sin hustrus renmärke."
+  },
+  "nja/1997s266": {
+   "namn": "NJA 1997 s. 266",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Fråga, vid tillämpning av 4 kap 7 § utlänningslagen (1989:529), om innebörden av rekvisitet risk för fortsatt brottslighet.",
+   "status": "ej"
+  },
+  "nja/1997s507": {
+   "namn": "Utpressningen i Östersund (NJA 1997 s. 507)",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "Rån eller utpressning?",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "HD ändrade rubriceringen från rån till utpressning: hot med vapen och kniv i bostaden för att få betalt, där pengarna betalades via bud två dagar senare. Utpressningen var inte grov. Mellanleden i skälen (varför inte rån) lästa i piloten: vinningen kom inte i omedelbart samband med hotet.",
+   "handling": "En maskerad man trängde in i en mans bostad, riktade ett vapen och lyfte en kniv mot honom, låste in honom på övervåningen och krävde 35 000 kr. Två dagar senare lämnade ett bud 17 500 kr till den som skickat mannen."
+  },
+  "nja/1997s538": {
+   "namn": "NJA 1997 s. 538",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "En kvinna har på grund av alkoholpåverkan i förening med andra omständigheter ansetts befinna sig i ett sådant hjälplöst tillstånd som avses i 6 kap 3 § BrB.",
+   "status": "ej"
+  },
+  "nja/1998s501": {
+   "namn": "NJA 1998 s. 501",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "I mål om utvisning har bl a förhållandena i utlänningens hemland (Somalia) ansetts böra leda till att det av humanitära skäl ej förordnades om utvisning.",
+   "status": "ej"
+  },
+  "nja/1998s713": {
+   "namn": "NJA 1998 s. 713",
+   "lagrum": [
+    "8:1",
+    "8:7",
+    "8:12"
+   ],
+   "rubrik": "Reformatio in pejus? Tillika fråga om beaktande av tidigare brottslighet enligt bestämmelsen i 29 kap 4 § BrB.",
+   "status": "ej"
+  },
+  "nja/1999s25": {
+   "namn": "NJA 1999 s. 25",
+   "lagrum": [
+    "8:5",
+    "8:6"
+   ],
+   "rubrik": "Fråga om rånbrott skall anses som grovt samt om påföljd för brottet. Även fråga om åklagaren i högre rätt får justera gärningsbeskrivningen till den tilltalades nackdel efter överklagande enbart i fråga om brottsrubricering och påföljd.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Rån där HD inte frångick hovrättens bedömning att brottet inte var grovt. Mellanleden i skälen inte lästa: används inte.",
+   "handling": ""
+  },
+  "nja/1999s362": {
+   "namn": "NJA 1999 s. 362",
+   "lagrum": [
+    "8:8"
+   ],
+   "rubrik": "Tilltalad, som i HovR:n dömts till åtta månaders fängelse för bl a försök till grov misshandel, har överklagat domen vad gäller ansvar, påföljd och skadestånd. Fråga om HovR:n med stöd av 51 kap 21 § sista stycket RB kunnat avgöra målet trots att den tilltalade inställt sig endast genom ombud.",
+   "status": "ej"
+  },
+  "nja/1999s531": {
+   "namn": "NJA 1999 s. 531",
+   "lagrum": [
+    "8:4"
+   ],
+   "rubrik": "Fråga om påföljden för mord.",
+   "status": "ej"
+  },
+  "nja/2000s302": {
+   "namn": "NJA 2000 s. 302",
+   "lagrum": [
+    "8:8"
+   ],
+   "rubrik": "Fråga om ansvarsbefrielse på grund av nöd, när enskilda personer sökt hindra skogsavverkning på ett område för vilket länsstyrelsen två dagar senare utfärdat ett avverkningsförbud.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Den som kedjar fast sig vid en skogsmaskin hindrar ägaren att använda den och rubbar besittningen: egenmäktigt förfarande. Nöd förelåg inte.",
+   "handling": "Två personer kedjade fast sig vid en skogsmaskin i ett avverkningsområde så att skogsbolaget inte kunde använda den."
+  },
+  "nja/2000s421": {
+   "namn": "Skånerånen (NJA 2000 s. 421)",
+   "lagrum": [
+    "8:5",
+    "8:12"
+   ],
+   "rubrik": "Fråga om straffbestämning för lagöverträdare under 21 år.",
+   "status": "ej"
+  },
+  "nja/2000s521": {
+   "namn": "De presumerade psykiska besvären (NJA 2000 s. 521)",
+   "lagrum": [
+    "8:6"
+   ],
+   "rubrik": "Psykiska besvär, ersättningsgilla som sveda och värk, har med hänsyn till omständigheterna presumerats uppkomma hos vuxna syskon, vilka ej sammanbodde med den som bragts om livet genom uppsåtligt brott.",
+   "status": "ej"
+  },
+  "nja/2001s172": {
+   "namn": "NJA 2001 s. 172",
+   "lagrum": [
+    "8:2"
+   ],
+   "rubrik": "Fråga när det föreligger fullbordat brott mot 9 § lagen (1994:1565) om privatinförsel i dess lydelse enligt SFS 1998:508.",
+   "status": "ej"
+  },
+  "nja/2001s225": {
+   "namn": "NJA 2001 s. 225",
+   "lagrum": [
+    "8:4"
+   ],
+   "rubrik": "Bestämmande av påföljd för 18-åring som återfallit i brott när han var 17 år. Synnerliga skäl för att döma till sluten ungdomsvård?",
+   "status": "ej"
+  },
+  "nja/2002s270": {
+   "namn": "NJA 2002 s. 270",
+   "lagrum": [
+    "8:1",
+    "8:5",
+    "8:6",
+    "8:7"
+   ],
+   "rubrik": "En tjugoåring har gjort sig skyldig till bl.a. grovt rån, olaga frihetsberövande och grov våldtäkt. Rånet har bedömts som grovt med hänsyn till att det har begåtts mot en taxiförare med hjälp av ett laddat vapen. Även fråga om påföljd för den samlade brottsligheten.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Rån mot taxiförare under yrkesutövning ska enligt förarbetena i regel bedömas som grovt rån (NJA II 1962 s. 208). Laddad gaspistol riktad mot föraren på en undanskymd plats, taxikassa på omkring 3 000 kr, inga fysiska skador: grovt rån, främst därför att vapenhot riktades mot en person i en så utsatt yrkesgrupp.",
+   "handling": "Två män beställde en taxiresa till en undanskymd plats. Där riktade den som satt bredvid föraren en laddad gaspistol mot henne, sa att hon skulle överleva om hon höll sig lugn, och tog taxikassan på omkring 3 000 kr."
+  },
+  "nja/2002s396": {
+   "namn": "NJA 2002 s. 396",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "Om utlämning skall ske av en svensk medborgare till en medlemsstat i Europeiska unionen med stöd av 3 § första stycket 2 utlämningslagen, dvs. för lagföring avseende gärning som motsvarar brott för vilket det enligt svensk lag är föreskrivet fängelse i mer än fyra år, har hinder ansetts föreligga mot att bevilja utlämning enligt 4 § andra stycket samma lag också för andra brott. - Även fråga om be",
+   "status": "ej"
+  },
+  "nja/2003s121": {
+   "namn": "Den öppna dörren (NJA 2003 s. 121)",
+   "lagrum": [
+    "8:1",
+    "8:4"
+   ],
+   "rubrik": "Stöld som begåtts efter intrång i bostad har med hänsyn till omständigheterna inte bedömts som grov stöld.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Väska som tas i hallen innanför en öppen ytterdörr, som impulshandling, efter en helt kort stund i huset och till ringa värde, var stöld av normalgraden. Historik: prövas i dag mot 8 kap. 4 a § och undantaget för mindre allvarlig art.",
+   "handling": "Mannen cyklade förbi en villa där ytterdörren stod öppen, klev in i hallen och tog en väska som stod innanför tröskeln."
+  },
+  "nja/2003s229": {
+   "namn": "NJA 2003 s. 229",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Grov misshandel?",
+   "status": "ej"
+  },
+  "nja/2003s400": {
+   "namn": "NJA 2003 s. 400",
+   "lagrum": [
+    "8:7"
+   ],
+   "rubrik": "Tillstånd till prövning i hovrätt beträffande ett skadeståndsanspråk i ett brottmål har meddelats när tingsrättens dom grundats på tilltron till målsägandens uppgifter utan stödbevisning och den tilltalade åberopar ny bevisning som väcker tvivel om riktigheten av tingsrättens avgörande (ändringsdispens). Jfr NJA 1997 s. 41.",
+   "status": "ej"
+  },
+  "nja/2003s495": {
+   "namn": "NJA 2003 s. 495",
+   "lagrum": [
+    "8:1",
+    "8:2"
+   ],
+   "rubrik": "Straffmätning vid upprepade fall av grovt rattfylleri. Även fråga om värdegränsen mellan stöld och snatteri vid butikstillgrepp. (Jfr NJA 1990 s. 743 och NJA 1994 s. 699)",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Värdegränsen låg kvar vid 800 kr. Historik för beloppet.",
+   "handling": "Matvaror för 932 kr togs i en lågprisbutik."
+  },
+  "nja/2003s591": {
+   "namn": "NJA 2003 s. 591",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "Fråga i brottmål om bevisvärdet av resultatet av DNA-analys.",
+   "status": "ej"
+  },
+  "nja/2004s231": {
+   "namn": "NJA 2004 s. 231",
+   "lagrum": [
+    "8:1",
+    "8:2"
+   ],
+   "rubrik": "Fråga om en kvinna befunnit sig i ett sådant hjälplöst tillstånd som avses i 6 kap. 3 § BrB.",
+   "status": "ej"
+  },
+  "nja/2004s97": {
+   "namn": "Det närstående paret I (NJA 2004 s. 97)",
+   "lagrum": [
+    "8:8"
+   ],
+   "rubrik": "Närståendebegreppets tillämpning vid fråga om grov fridskränkning av man mot kvinna i ett parförhållande.",
+   "status": "ej"
+  },
+  "nja/2005s661": {
+   "namn": "Stölden i fraktterminalen (NJA 2005 s. 661)",
+   "lagrum": [
+    "8:4"
+   ],
+   "rubrik": "Ett avskedande från en anställning skall beaktas vid straffmätningen även när brottet begåtts i anställningen.",
+   "status": "ej"
+  },
+  "nja/2005s690": {
+   "namn": "Synnerliga skäl för fängelse? (NJA 2005 s. 690)",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Synnerliga skäl har inte ansetts föreligga att döma en tilltalad, som vid gärningstillfällena var 17 år, till fängelse för grov misshandel och stöld.",
+   "status": "ej"
+  },
+  "nja/2005s758": {
+   "namn": "NJA 2005 s. 758",
+   "lagrum": [
+    "8:2"
+   ],
+   "rubrik": "En person under 18 år har lånat ett effektbegränsat vapen, en s.k. soft air gun, och använt det i ett rum i familjens bostad utan att någon av hans föräldrar var närvarande i rummet. Han har dömts för vapenbrott eftersom långivaren inte haft sådan kontroll över vapnets innehav och användning som kravet på uppsikt i 3 kap. 3 § c) vapenlagen innebär.",
+   "status": "ej"
+  },
+  "nja/2005s878": {
+   "namn": "NJA 2005 s. 878",
+   "lagrum": [
+    "8:7"
+   ],
+   "rubrik": "Fråga om straffbestämning för lagöverträdare under 18 år.",
+   "status": "ej"
+  },
+  "nja/2006s131": {
+   "namn": "Stölden på Arlanda (NJA 2006 s. 131)",
+   "lagrum": [
+    "8:4",
+    "8:12"
+   ],
+   "rubrik": "En tilltalads skyldighet att till staten återbetala kostnaden för hans offentliga försvar har jämkats dels med hänsyn till att han delvis frikänts och att huvudförhandlingen blivit väsentligen förlängd av att åtal även fördes mot andra, dels med hänsyn till hans ekonomiska förhållanden. Dessutom frågor om återbetalningsskyldighet för rättegångskostnader i hovrätten.",
+   "status": "ej"
+  },
+  "nja/2006s375": {
+   "namn": "NJA 2006 s. 375",
+   "lagrum": [
+    "8:1",
+    "8:2"
+   ],
+   "rubrik": "Tidigare ostraffad gärningsman, som gjort sig skyldig till flera tillgreppsbrott, har utvisats på grund av återfallsrisk.",
+   "status": "ej"
+  },
+  "nja/2006s388": {
+   "namn": "NJA 2006 s. 388",
+   "lagrum": [
+    "8:2",
+    "8:4"
+   ],
+   "rubrik": "En utlänning, som har återfallit i brott, har utvisats trots att han har en i Sverige bosatt snart 13-årig dotter.",
+   "status": "ej"
+  },
+  "nja/2006s524": {
+   "namn": "Tillgreppen i köpcentret (NJA 2006 s. 524)",
+   "lagrum": [
+    "8:1",
+    "8:2"
+   ],
+   "rubrik": "Två ungdomar har under några timmar tillgripit varor i olika butiker i ett köpcentrum. Gärningarna har bedömts som snatteri i de fall där värdet på varor som tillgripits i en butik legat under den vid butikstillgrepp tillämpade värdegränsen mellan stöld och snatteri.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Varje fullbordat butikstillgrepp är ett eget brott även om flera butiker i samma köpcentrum besöks under några timmar, och värdena läggs inte ihop. Att tillgreppet ingår i en serie räcker inte för stöld. Stöld under värdegränsen kräver särskilda försvårande omständigheter, som noga planlagd verksamhet eller särskilt utformade hjälpmedel.",
+   "handling": "Två ungdomar tog under fyra timmar varor i flera butiker i ett köpcentrum, i de flesta butikerna för mellan 19 och 598 kr."
+  },
+  "nja/2006s535": {
+   "namn": "Akallarånet (NJA 2006 s. 535)",
+   "lagrum": [
+    "8:5",
+    "8:6"
+   ],
+   "rubrik": "Två personer, som åtalats för grovt rån tillsammans och i samråd med andra personer, har ansetts inte kunna fällas till ansvar som gärningsmän när det inte varit utrett att de deltagit vid själva genomförandet av rånet och det inte funnits underlag för slutsatsen att någon av dem haft en sådan ställning i förhållande till andra medverkande att han ändå kunnat betraktas som gärningsman enligt princ",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Medverkan: den som inte visats ha deltagit vid själva genomförandet av ett rån kan inte dömas som gärningsman bara för att han deltagit i planeringen, om det inte finns underlag för att han ändå intagit en sådan ställning. Rör ansvarsformen, inte rubriceringen.",
+   "handling": ""
+  },
+  "nja/2006s577": {
+   "namn": "Vakthållningen (NJA 2006 s. 577)",
+   "lagrum": [
+    "8:4"
+   ],
+   "rubrik": "Fråga om visst handlande utgjort medhjälp till grov stöld och, när detta ansetts vara förhållandet, om det varit fråga om ett ringa fall som inte bör föranleda ansvar.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Den som tar emot det uppbrutna fönstret och sedan står vakt vid vägen under ett bostadsinbrott döms för medhjälp till grov stöld. Det var inte ett ringa fall. Rubriceringen av huvudbrottet är historik (i dag 8 kap. 4 a §).",
+   "handling": ""
+  },
+  "nja/2007s266": {
+   "namn": "NJA 2007 s. 266",
+   "lagrum": [
+    "8:1",
+    "8:5"
+   ],
+   "rubrik": "Fråga om rättspsykiatrisk vård skall förenas med föreskrift om särskild utskrivningsprövning.",
+   "status": "ej"
+  },
+  "nja/2007s345": {
+   "namn": "NJA 2007 s. 345",
+   "lagrum": [
+    "8:1",
+    "8:8"
+   ],
+   "rubrik": "Tillgrepp av registreringsskylt till bil har ansetts inte utgöra stöld.",
+   "status": "last",
+   "last": "HD:s beslut",
+   "slutsats": "Registreringsskyltar till en bil är offentliga kontrollmärken utan fristående marknadsvärde. Att ta dem är inte stöld utan egenmäktigt förfarande. Läst i piloten.",
+   "handling": "Kvinnan skruvade loss registreringsskyltarna från en parkerad bil och tog dem med sig."
+  },
+  "nja/2007s400": {
+   "namn": "NJA 2007 s. 400",
+   "lagrum": [
+    "8:8"
+   ],
+   "rubrik": "En person har trots ett enligt 1989 års utlänningslag i brottmålsdom meddelat förbud att återvända till riket återvänt hit vid två tillfällen. Vid det första tillfället gällde fortfarande 1989 års lag (I = B 2740-06). Vid det andra tillfället hade en ny utlänningslag (2005:716) trätt i kraft (II = B 5037-06). Åtal för brott mot utlänningslagen har ogillats i båda fallen.",
+   "status": "ej"
+  },
+  "nja/2007s533": {
+   "namn": "NJA 2007 s. 533",
+   "lagrum": [
+    "8:1",
+    "8:2"
+   ],
+   "rubrik": "Fråga om tidigare ostraffad gärningsman, som gjort sig skyldig till flera tillgreppsbrott, skall utvisas på grund av återfallsrisk. (Jfr NJA 2006 s. 375.)",
+   "status": "ej"
+  },
+  "nja/2008s1010": {
+   "namn": "NJA 2008 s. 1010",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "En person som gjort sig skyldig till ett olaga hot samtidigt som han gjort sig skyldig till misshandel av den hotade har dömts för misshandel och olaga hot i brottskonkurrens. Även fråga om det olaga hotet skall bedömas som grovt brott.",
+   "status": "ej"
+  },
+  "nja/2008s359": {
+   "namn": "Skärtorsdagsdomen (NJA 2008 s. 359)",
+   "lagrum": [
+    "8:1",
+    "8:4"
+   ],
+   "rubrik": "Skyddstillsyn i förening med föreskrift om samhällstjänst har ansetts vara tillräckligt ingripande påföljd för två 21-åringar som gjort sig skyldiga till en serie om drygt trettio stölder varav en grov stöld. Frågor om bl.a. straffvärdet för flerfaldig brottslighet samt betydelsen av frivillig angivelse och avhjälpande av skadliga verkningar av brotten.",
+   "status": "ej"
+  },
+  "nja/2008s81": {
+   "namn": "NJA 2008 s. 81",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "Fråga om tillämpning av bestämmelsen i 24 kap. 4 § rättegångsbalken om att häktning i vissa fall endast får ske om det är uppenbart att betryggande övervakning inte kan ordnas.",
+   "status": "ej"
+  },
+  "nja/2008s900": {
+   "namn": "Två DVD-filmer (NJA 2008 s. 900)",
+   "lagrum": [
+    "8:2",
+    "8:5"
+   ],
+   "rubrik": "En person har i ett varuhus tillgripit varor till ringa värde och med våld satt sig till motvärn när en butikskontrollant ingripit. Med hänsyn till våldets omfattning har handlandet bedömts som rån och inte annat brott som handlandet innefattat. Även fråga om tillämpning av straffmätningsbestämmelsen i 29 kap. 5 § första stycket 8 BrB.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Två dvd-filmer för 118 kr följt av flera knytnävsslag mot butikskontrollantens ansikte och huvud och ett knä i magen, när han ville återta varorna, är rån (motvärnsfallet). Våldets omfattning gör att gärningen inte är av mindre allvarlig art trots det låga värdet. Läst i piloten.",
+   "handling": "Mannen tog två dvd-filmer för 118 kr i ett varuhus. När butikskontrollanten utanför kassorna ville ta tillbaka dem gav mannen honom flera knytnävsslag i ansiktet och mot huvudet och knäade honom i magen."
+  },
+  "nja/2009s121": {
+   "namn": "Ungdomsvård och ungdomstjänst (NJA 2009 s. 121)",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "Fråga vid val av påföljd om ungdomsvård skall förenas med ungdomstjänst och om antalet timmar ungdomstjänst när påföljden utgör en tilläggspåföljd.",
+   "status": "ej"
+  },
+  "nja/2009s485": {
+   "namn": "NJA 2009 s. 485",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "Frågor om straffvärde och straffmätning vid tillämpning av 34 kap. 3 § andra stycket brottsbalken för brott som begåtts före den tidigare domen (I) eller innan denna börjat verkställas (II och III) (I= B 5060-08, II= B 4144-08, III= B 3676-08)",
+   "status": "ej"
+  },
+  "nja/2009s559": {
+   "namn": "Fickstölden (NJA 2009 s. 559)",
+   "lagrum": [
+    "8:4",
+    "8:12"
+   ],
+   "rubrik": "Frågor om påföljd och utvisning vid fickstöld.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Att tillgreppet avser en sak som någon bar på sig ska särskilt beaktas eftersom fickstöld vanligen visar företagsamhet och övad skicklighet. Uppräkningen är inte bindande eller uttömmande, men en samlad bedömning ledde till grov stöld och försök till grov stöld. Fickstöld som är grov stöld är ett artbrott med presumtion för fängelse.",
+   "handling": "Två personer ställde sig tätt intill en 83-årig kvinna i en galleria och tog plånboken ur handväskan hon bar. De försökte också ta pengar eller bankkort ur en äldre mans ficka."
+  },
+  "nja/2009s586": {
+   "namn": "NJA 2009 s. 586",
+   "lagrum": [
+    "8:1",
+    "8:2"
+   ],
+   "rubrik": "Fråga om värdegränsen mellan stöld och snatteri vid butikstillgrepp (jfr NJA 1990 s. 743 och NJA 1994 s. 699).",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Värdegränsen höjdes till 1 000 kr. Nästa höjning när 800 kr i 1990 års penningvärde motsvarar mer än 1 250 kr. Historik.",
+   "handling": ""
+  },
+  "nja/2010s281": {
+   "namn": "NJA 2010 s. 281",
+   "lagrum": [
+    "8:4"
+   ],
+   "rubrik": "Kravet på prövningstillstånd i hovrätt har ansetts inte omfatta ett fall där den tilltalade i tingsrätten dels dömts till böter för vissa brott, dels frikänts för andra brott, som haft strängare straff än fängelse sex månader i straffskalan, och tingsrättens dom överklagats av åklagaren i den frikännande delen och av den tilltalade i den fällande delen.",
+   "status": "ej"
+  },
+  "nja/2011s3": {
+   "namn": "Bostadsinbrott och kränkning (NJA 2011 s. 3)",
+   "lagrum": [
+    "8:4"
+   ],
+   "rubrik": "Kränkningsersättning vid bostadsinbrott.",
+   "status": "ej"
+  },
+  "nja/2011s466": {
+   "namn": "Det grova överfallsrånet (NJA 2011 s. 466)",
+   "lagrum": [
+    "8:5",
+    "8:6"
+   ],
+   "rubrik": "En person rånades på gatan av tre personer och tvingades därefter till sitt hem där han hölls frihetsberövad under hotfulla och förnedrande former medan bostaden genomsöktes varefter han bands och låstes in i en garderob. Brottet har bedömts som grovt rån.",
+   "status": "last",
+   "last": "HD:s domskäl p. 1–8",
+   "slutsats": "Uppräkningen i 8 kap. 6 § är inte uttömmande och en helhetsbedömning görs. Grovt rån: mannen rånades på gatan av tre personer, fördes under hot till sitt hem, hölls kvar bortåt en timme under förnedrande former (på knä på toaletten med handduk över huvudet, strypgrepp, hot om att hugga av fingrar), bands, fick munnen tilltäppt och låstes in i en garderob. Metodiskt, inte impulsstyrt.",
+   "handling": "Tre personer drog bakifrån ner en man på gatan, höll för hans mun och gick igenom hans fickor. De höll i honom hela vägen hem till honom, lät honom stå på knä på toaletten med en handduk över huvudet medan de sökte igenom lägenheten, tog strypgrepp på honom, band honom till händer och fötter, stoppade en handduk i munnen på honom och låste in honom i en garderob. Det pågick i närmare en timme."
+  },
+  "nja/2011s576": {
+   "namn": "Byggnadsställningarna (NJA 2011 s. 576)",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Bestämmande av skadeståndets belopp när utredningsunderlaget varit ofullständigt.",
+   "status": "ej"
+  },
+  "nja/2011s611": {
+   "namn": "Lastbilssläpet (NJA 2011 s. 611)",
+   "lagrum": [
+    "8:1",
+    "8:2",
+    "8:12"
+   ],
+   "rubrik": "Fråga om ansvar för allmänfarlig vårdslöshet när åklagaren i mål om åtal för mordbrand åberopat straffbestämmelsen i 13 kap. 6 § brottsbalken om allmänfarlig vårdslöshet först sedan preskriptionstiden för ansvar enligt första stycket, men inte för grovt brott enligt andra stycket, gått ut.",
+   "status": "ej"
+  },
+  "nja/2011s77": {
+   "namn": "NJA 2011 s. 77",
+   "lagrum": [
+    "8:7"
+   ],
+   "rubrik": "Rattfylleri. Fråga om den som har fört en moped, vars motor inte har varit i gång, ska anses ha fört ett motordrivet fordon i trafikbrottslagens mening.",
+   "status": "ej"
+  },
+  "nja/2011s89": {
+   "namn": "Synnerligen grov misshandel? (NJA 2011 s. 89)",
+   "lagrum": [
+    "8:1",
+    "8:4"
+   ],
+   "rubrik": "Synnerligen grov misshandel? Gradindelning och straffvärdebedömning vid misshandel.",
+   "status": "ej"
+  },
+  "nja/2012/not/3": {
+   "namn": "NJA 2012 not 3",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Framställning om utlämning till Makedonien av A.Z., medborgare i Makedonien.",
+   "status": "ej"
+  },
+  "nja/2012s16": {
+   "namn": "NJA 2012 s. 16",
+   "lagrum": [
+    "8:2"
+   ],
+   "rubrik": "Antalet dagsböter har med tillämpning av 29 kap. 7 § första stycket brottsbalken satts ned då en person vid 18 års ålder gjort sig skyldig till snatteri.",
+   "status": "ej"
+  },
+  "nja/2013s397": {
+   "namn": "Tejpningen (NJA 2013 s. 397)",
+   "lagrum": [
+    "8:2"
+   ],
+   "rubrik": "Några gymnasieelever har i skolans lokaler bundit en annan elev med tejp till händer och fötter så att han inte har kunnat röra sig. De har därefter bl.a. duschat och flera gånger knuffat omkull honom och sedan släpat runt honom i skolans allmänna utrymmen. Detta har orsakat en lindrig kroppsskada och en övergående smärta. Hela händelseförloppet har bedömts som ofredande och inte som misshandel. A",
+   "status": "ej"
+  },
+  "nja/2013s467": {
+   "namn": "NJA 2013 s. 467",
+   "lagrum": [
+    "8:10"
+   ],
+   "rubrik": "Preskription av olovlig kraftavledning.",
+   "status": "ej"
+  },
+  "nja/2013s654": {
+   "namn": "Pälshäleriet (NJA 2013 s. 654)",
+   "lagrum": [
+    "8:1",
+    "8:2",
+    "8:4"
+   ],
+   "rubrik": "Påföljdsval och straffmätning vid förmögenhetsbrott (grovt häleri).",
+   "status": "ej"
+  },
+  "nja/2014s415": {
+   "namn": "Butiksstölden på Datavägen (NJA 2014 s. 415)",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "En EES-medborgare får utvisas endast om det sker av hänsyn till allmän ordning och säkerhet. Detta betyder att utvisning får ske bara om medborgarens personliga beteende utgör ett verkligt och tillräckligt allvarligt hot som påverkar ett av samhällets grundläggande intressen och som går utöver den störning av ordningen i samhället som varje lagöverträdelse innebär.",
+   "status": "ej"
+  },
+  "nja/2015s405": {
+   "namn": "Stöldförsöket på Bauhaus (NJA 2015 s. 405)",
+   "lagrum": [
+    "8:1",
+    "8:12"
+   ],
+   "rubrik": "Ett gärningspåstående om att den tilltalade har gjort sig skyldig till fullbordad stöld har ansetts innefatta ett påstående om även försök till stöld. Eftersom den tilltalade i förväg hade fått reda på att bestämmelserna om försök till stöld skulle kunna vara tillämpliga och beretts möjlighet att anpassa sitt försvar efter detta har det inte funnits något hinder för domstolen att döma för försök t",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Processfråga: ett åtal för fullbordad stöld innefattar också försök till stöld. Den tilltalade dömdes för försök till stöld av varor för 1 156 kr. Rör inte gränsen mellan försök och fullbordan närmare.",
+   "handling": ""
+  },
+  "nja/2015s668": {
+   "namn": "Sparken på benet (NJA 2015 s. 668)",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "Ansvar för våld mot tjänsteman förutsätter våld på person, dvs. misshandel eller betvingande av kroppens rörelsefrihet.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Våld på person kräver misshandel eller betvingande av kroppens rörelsefrihet. En spark på benet som bara ger mindre kroppsligt obehag är inte våld på person. Rör 17 kap. 1 § men begreppet är detsamma i 8 kap. 5 §.",
+   "handling": ""
+  },
+  "nja/2016s1143": {
+   "namn": "Bagagestölderna (NJA 2016 s. 1143)",
+   "lagrum": [
+    "8:1",
+    "8:4"
+   ],
+   "rubrik": "Grov stöld? Fråga om rubricering av ett stort antal stölder av handbagage på tåg. - Även fråga om tillämpning av 51 kap. 23 a § rättegångsbalken vid justering av gärningsbeskrivningen i högre rätt.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "23 stölder av handbagage från hyllan ovanför sittande tågresenärer under tre månader dömdes som stöld, inte grov stöld. Praxis är återhållsam med att göra brott grova på grund av systematik. Avgörandet är äldre än 2017 års tillägg om sak i någons omedelbara närhet och 2026 års tillägg om systematik: används inte som typexempel för graden.",
+   "handling": "Mannen tog vid 23 tillfällen väskor från bagagehyllan ovanför eller snett ovanför resenärer som satt på sina platser i tåget och inte märkte något."
+  },
+  "nja/2016s702": {
+   "namn": "Vildsvinet (NJA 2016 s. 702)",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "När en straffbestämmelse föreskriver ansvar för den som underlåter att fullgöra något, t.ex. en anmälningsskyldighet, krävs subjektiv täckning i förhållande till att det förelåg en skyldighet att handla.",
+   "status": "ej"
+  },
+  "nja/2016s763": {
+   "namn": "Knivhugget mot mopedisten (NJA 2016 s. 763)",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Likgiltighetsuppsåt.",
+   "status": "ej"
+  },
+  "nja/2016s819": {
+   "namn": "NJA 2016 s. 819",
+   "lagrum": [
+    "8:4"
+   ],
+   "rubrik": "Två män har var för sig, men i en följd, genomfört samlag och jämförliga sexuella handlingar med en målsägande som har befunnit sig i en särskilt utsatt situation. Genom att fler än en person på detta sätt har förgripit sig på målsäganden och med hänsyn till omständigheterna i övrigt har våldtäkten bedömts som grov.",
+   "status": "ej"
+  },
+  "nja/2017s531": {
+   "namn": "Bussen i Östberga (NJA 2017 s. 531)",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "Försök till mordbrand. Fråga om försökspunkten uppnåtts. Också frågor om gradindelning och gränsen mellan medgärningsmannaskap och medhjälp.",
+   "status": "ej"
+  },
+  "nja/2017s683": {
+   "namn": "NJA 2017 s. 683",
+   "lagrum": [
+    "8:2"
+   ],
+   "rubrik": "När omständigheterna talar för att ett ombud som överklagar en fällande brottmålsdom för den tilltalades räkning har i uppdrag att göra detta, ska ombudet alltid ges mer än en möjlighet att visa upp rättegångsfullmakt (I-III).",
+   "status": "ej"
+  },
+  "nja/2018s767": {
+   "namn": "Rånet i guldsmedsbutiken (NJA 2018 s. 767)",
+   "lagrum": [
+    "8:5",
+    "8:6"
+   ],
+   "rubrik": "Grovt rån? Gradindelning och straffvärde. B2678-18 (I) och B2899-18 (II)",
+   "status": "last",
+   "last": "HD:s domskäl, I och II",
+   "slutsats": "Gradindelning vid rån. I (liten butik, två mot en ensam ägare, slag och sparkar över hela kroppen, grepp om halsen, slag i huvudet med startpistol som också avfyrades, hot mot dottern): rån av normalgraden, våldet var inte livsfarligt och ingen synnerlig råhet. Rån med vapenattrapp är inte grovt bara därför. II (guldsmedsbutik, fyra maskerade, skarpladdad pistol som riktades mot flera och mantlades bland folk, långt driven planering, cirka 380 000 kr): grovt rån vid en helhetsbedömning, ingen av omständigheterna ensam räckte. Rån mot bank med skarpladdat vapen är i regel grovt (NJA 1972 s. 323, p. 9). Bankpersonal och taxiförare har ansetts vara i utsatt ställning (p. 16).",
+   "handling": "II: Fyra maskerade personer, tre i likadana kläder, kom till en guldsmedsbutik i centrum med en flyktbil som skaffats i förväg. En vaktade dörren med en stor kniv. Inne i butiken slog en ägaren med en kofot, och en annan riktade en skarpladdad pistol mot flera personer, gjorde mantelrörelser med den och slog sönder montrar med den. De tog smycken för omkring 380 000 kr. I: Två män slog ner ägaren till en liten butik, sparkade och slog honom över hela kroppen, tog grepp om hans hals, slog honom i huvudet med en startpistol, avfyrade den mot honom och sa att hans dotter skulle dödas om han inte öppnade kassaskåpet."
+  },
+  "nja/2018s922": {
+   "namn": "Målsägandebiträdet i hovrätten (NJA 2018 s. 922)",
+   "lagrum": [
+    "8:5",
+    "8:6"
+   ],
+   "rubrik": "Förordnande av målsägandebiträde i högre rätt i ett mål om våldtäkt.",
+   "status": "ej"
+  },
+  "nja/2019/not/10": {
+   "namn": "NJA 2019 not 10",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Ansökan av Justitieministeriet i Republiken Serbien om prövning enligt 18 § lagen (1957:668) om utlämning för brott.",
+   "status": "ej"
+  },
+  "nja/2019s438": {
+   "namn": "NJA 2019 s. 438",
+   "lagrum": [
+    "8:6"
+   ],
+   "rubrik": "Synnerliga skäl för prövningstillstånd när det finns grund för resning till men för den tilltalade.",
+   "status": "ej"
+  },
+  "nja/2019s47": {
+   "namn": "Utvisningsverkställighet I-III (NJA 2019 s. 47)",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "Utvisning på grund av brott. Domstolens prövning av verkställighetshinder (I-III) Målnummer B 1415-18 (I), B 2017-18 (II), B 4781-18 (III)",
+   "status": "ej"
+  },
+  "nja/2019s522": {
+   "namn": "Den accessoriska utlämningen (NJA 2019 s. 522)",
+   "lagrum": [
+    "8:2"
+   ],
+   "rubrik": "I ett ärende om utlämning för såväl straffverkställighet som lagföring har den återstående straffverkställighetstiden understigit fyra månader. Utlämning för straffverkställighet har likväl ansetts kunna ske, om den som begäran avser samtidigt utlämnas för lagföring av annan gärning. Även fråga huruvida utlämning för lagföring kan ske när utredningen om gärningen enbart utgörs av en utländsk domst",
+   "status": "ej"
+  },
+  "nja/2019s845": {
+   "namn": "Porschen och pantavtalet (NJA 2019 s. 845)",
+   "lagrum": [
+    "8:4"
+   ],
+   "rubrik": "Prövningen av ett enskilt anspråk i anledning av brott när åtalet har ogillats. Även frågor om bevisbörda och beviskrav när det har invänts att underskriften på ett avtal är förfalskad.",
+   "status": "ej"
+  },
+  "nja/2019s951": {
+   "namn": "Ringa stöld-gränsen I (NJA 2019 s. 951)",
+   "lagrum": [
+    "8:1",
+    "8:2"
+   ],
+   "rubrik": "Värdegränsen mellan stöld och ringa stöld vid butikstillgrepp går vid 1 250 kr.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Värdegränsen vid butikstillgrepp höjdes till 1 250 kr. Varor för 1 142 kr var ringa stöld. Historik, gränsen är i dag 1 500 kr.",
+   "handling": "Varor för 1 142 kr togs i en lågprisbutik."
+  },
+  "nja/2020s1078": {
+   "namn": "Vittnet vid gripandet (NJA 2020 s. 1078)",
+   "lagrum": [
+    "8:2"
+   ],
+   "rubrik": "Tillstånd till prövning i hovrätt när ny bevisning åberopas i ett brottmål.",
+   "status": "ej"
+  },
+  "nja/2021s1038": {
+   "namn": "Eget uppträdande och kränkningsersättning (I-II) (NJA 2021 s. 1038)",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "T 4558-21 (I) och T 6358-20 (II) Kränkningsersättning. Betydelsen av ett medvetet risktagande hos den skadelidande för rätten till ersättning och för ersättningens storlek (I). Bestämning av ersättningens storlek när den skadelidande har provocerat fram kränkningen (II).",
+   "status": "ej"
+  },
+  "nja/2021s1102": {
+   "namn": "Mopedtillgreppet i Västervik (NJA 2021 s. 1102)",
+   "lagrum": [
+    "8:7"
+   ],
+   "rubrik": "Ett tillgrepp av en moped har vid en samlad bedömning ansetts utgöra ett ringa fall av tillgrepp av fortskaffningsmedel",
+   "status": "last",
+   "last": "HD:s domskäl p. 1–16",
+   "slutsats": "Ringa tillgrepp av fortskaffningsmedel bedöms i en helhetsbedömning: hur kortvarigt brukandet var, skador och risk för skador, syfte och förslagenhet, och fordonets värde (begränsat värde talar för ringa; ett värdefullare fordon bara undantagsvis). Två ungdomar som på impuls tog en olåst äldre moped med begränsat värde och åkte omkring 200 meter tills polisen stoppade dem, utan skador: ringa brott.",
+   "handling": "Två ungdomar fick syn på en olåst äldre moped med lågt värde, satte sig på den och åkte ungefär 200 meter innan polisen stoppade dem. Inget skadades."
+  },
+  "nja/2021s215": {
+   "namn": "Raplåten (NJA 2021 s. 215)",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "Betydelsen av yttrandefrihetsrättsliga aspekter vid prövningen av ett åtal för hot mot tjänsteman. Även fråga om innebörden av rekvisitet hot om våld i 17 kap. 1 § BrB.",
+   "status": "ej"
+  },
+  "nja/2021s740": {
+   "namn": "Kaféstölden (NJA 2021 s. 740)",
+   "lagrum": [
+    "8:1",
+    "8:4"
+   ],
+   "rubrik": "Grov stöld genom tillgrepp av sak som någon hade i sin omedelbara närhet har ansetts inte vara av sådan art att fängelse normalt ska väljas som påföljd.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "En ryggsäck som tas på ett kafé när ägaren har den i sin omedelbara närhet dömdes som grov stöld av hovrätten. HD prövade bara påföljden: sådan grov stöld är inte ett artbrott. Rubriceringen följer av lagtexten i 8 kap. 4 § andra stycket.",
+   "handling": "Två personer tog en ryggsäck med id-kort, kontokort och kläder som en kafégäst hade bredvid sig."
+  },
+  "nja/2022/not/18": {
+   "namn": "NJA 2022 not 18",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "Ansökan av Republiken Serbien om prövning enligt 18 § lagen (1957:668) om utlämning för brott.",
+   "status": "ej"
+  },
+  "nja/2022s714": {
+   "namn": "Videokonferensen som inte blev av (NJA 2022 s. 714)",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Ersättning till en offentlig försvarare vid resa från den ort där försvararen har sin verksamhet till hovrätten på en annan ort. Försvararen, som hade kallats till huvudförhandling i rättssalen i hovrätten, erbjöds av hovrätten att delta vid förhandlingen via videolänk men tackade nej och infann sig i rättssalen. Han har tillerkänts ersättning för tidsspillan och utlägg på grund av sin inställelse",
+   "status": "ej"
+  },
+  "nja/2023s540": {
+   "namn": "Chauffören och rånförsöket (NJA 2023 s. 540)",
+   "lagrum": [
+    "8:5",
+    "8:6"
+   ],
+   "rubrik": "En person som körde en annan person till och från en plats där ett försök till rån utfördes har dömts som medhjälpare och inte som gärningsman.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Den som kör gärningsmannen till och från platsen och väntar i bilen under ett rånförsök döms för medhjälp till försök till rån, inte som gärningsman, när inget annat deltagande är visat.",
+   "handling": "En man slet upp bildörren hos en man som just satt sig i sin bil, slet i guldkedjan han bar om halsen, sa att han skulle döda honom och högg honom med kniv i buken och axeln när han gjorde motstånd. En annan man hade kört honom dit och väntade i bilen."
+  },
+  "nja/2023s9": {
+   "namn": "Fentanylstölden (NJA 2023 s. 9)",
+   "lagrum": [
+    "8:1",
+    "8:4"
+   ],
+   "rubrik": "En narkossköterska har dömts till sex månaders fängelse för att hon på arbetet stulit och innehaft narkotikaklassade läkemedel. Vid straffmätningen har beaktats bl.a. att hon förlorat sin anställning och varit underkastad prövotid enligt patientsäkerhetslagen",
+   "status": "ej"
+  },
+  "nja/2024s12": {
+   "namn": "Pianobäraren (NJA 2024 s. 12)",
+   "lagrum": [
+    "8:1",
+    "8:4",
+    "8:4 a"
+   ],
+   "rubrik": "Fråga om en stöld i en bostad som gärningsmannen släppts in i ska bedömas som grov stöld.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Den som släppts in i en bostad som bärhjälp och i hallen tar en plånbok ur ägarens jacka döms för stöld, inte grov stöld och inte inbrottsstöld (inget intrång). Plånboken var inte i ägarens omedelbara närhet. Läst i piloten.",
+   "handling": "Mannen hade släppts in i en villa för att hjälpa till att bära ett piano. Medan säljaren var i ett annat rum sökte han igenom säljarens jacka i hallen och tog plånboken med 870 kr och bankkort."
+  },
+  "nja/2024s293": {
+   "namn": "Kontraktsvård och frihetsberövande (NJA 2024 s. 293)",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "Påföljden har bestämts till skyddstillsyn med kontraktsvård när det alternativa fängelsestraffet uppgått till två år och fyra månader. Vid påföljdsvalet har hänsyn tagits till frihetsberövande som den tilltalade varit föremål för i målet.",
+   "status": "ej"
+  },
+  "nja/2024s335": {
+   "namn": "Vinkelslipen (NJA 2024 s. 335)",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Olaga hot. Ett hot med en vinkelslip har inte bedömts vara så akut eller överhängande som krävs för att det ska anses påtagligt ha förstärkts med hjälp av vapen. Inte heller har brottet vid en helhetsbedömning ansetts vara grovt.",
+   "status": "ej"
+  },
+  "nja/2024s542": {
+   "namn": "Båten i Umeälven (NJA 2024 s. 542)",
+   "lagrum": [
+    "8:1",
+    "8:7",
+    "8:8"
+   ],
+   "rubrik": "Ett brukande vid tillgrepp av fortskaffningsmedel förutsätter att fortskaffningsmedlet används för förflyttning. Det krävs däremot inte att motorn används.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Att bruka ett motordrivet fortskaffningsmedel är att använda det för förflyttning, oavsett om motorn används. Den som går ombord på någon annans motorbåt, lossar förtöjningarna och låter båten driva med strömmen begår tillgrepp av fortskaffningsmedel. Läst i piloten.",
+   "handling": "Två personer gick ombord på en motorbåt vid en gästbrygga, lossade förtöjningarna och lät båten driva nedför älven utan att starta motorn. Efter en stund lämnade de båten."
+  },
+  "nja/2025s1024": {
+   "namn": "Ringa stöld-gränsen II (NJA 2025 s. 1024)",
+   "lagrum": [
+    "8:1",
+    "8:2"
+   ],
+   "rubrik": "Värdegränsen mellan stöld och ringa stöld vid butikstillgrepp går vid 1 500 kr.",
+   "status": "last",
+   "last": "HD:s domskäl (läst i piloten)",
+   "slutsats": "Värdegränsen mellan stöld och ringa stöld vid butikstillgrepp är 1 500 kr. Nästa höjning när 800 kr i december 1990 motsvarar mer än 2 000 kr.",
+   "handling": "Varor för strax under 1 500 kr togs i en butik."
+  },
+  "nja/2025s187": {
+   "namn": "Jackan (NJA 2025 s. 187)",
+   "lagrum": [
+    "8:1",
+    "8:4",
+    "8:5"
+   ],
+   "rubrik": "En gärning som uppfyller rekvisiten för rån har med tillämpning av 8 kap. 5 § fjärde stycket brottsbalken bedömts vara av mindre allvarlig art och i stället rubricerats som grov stöld.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "En gärning som uppfyller rekvisiten för rån (jacka som lämnas över efter uttalanden om att skada) bedömdes som mindre allvarlig enligt 8 kap. 5 § fjärde stycket och rubricerades som grov stöld. Ett medgivande under råntvång hindrar inte att tagandet är olovligt. Läst i piloten.",
+   "handling": "Mannen sa till en yngre man att han skulle skada honom om han inte gav honom sin jacka, och fick jackan."
+  },
+  "nja/2025s3": {
+   "namn": "Restaurangdörren (NJA 2025 s. 3)",
+   "lagrum": [
+    "8:4 a",
+    "8:8"
+   ],
+   "rubrik": "Fråga om ett olaga intrång som har skett genom inbrott ska bedömas som grovt.",
+   "status": "last",
+   "last": "HD:s domskäl",
+   "slutsats": "Rör 4 kap. 6 §: olaga intrång i en restaurang genom att skruva loss ett låsvred bedömdes inte som grovt. Hör till 4 kap., används där.",
+   "handling": ""
+  },
+  "nja/2025s62": {
+   "namn": "Utlämning och reseförbud (NJA 2025 s. 62)",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Tvångsmedel vid utlämning för brott. Reseförbud och anmälningsskyldighet har ansetts tillräckligt i förhållande till risken för att den som begärs utlämnad ska undandra sig utlämningsförfarandet.",
+   "status": "ej"
+  },
+  "nja/2026s185": {
+   "namn": "EES-medborgaren (NJA 2026 s. 185)",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Förutsättningar för att utvisa en EES-medborgare som vid upprepade tillfällen har dömts för mindre allvarliga förmögenhetsbrott har ansetts föreligga.",
+   "status": "ej"
+  },
+  "rh/1993:117": {
+   "namn": "RH 1993:117",
+   "lagrum": [
+    "8:1",
+    "8:12"
+   ],
+   "rubrik": "En person har på ett varuhus försökt tillgripa en kavaj, värd 598 kr, och därvid i ett provrum med sax försökt ta bort larmanordningen. Tillgreppsförsöket har med hänsyn till tillvägagångssättet bedömts som försök till stöld.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Försök att ta en kavaj för 598 kr (under dåvarande värdegräns) efter att i provrum ha försökt bända bort larmbrickan med medhavd sax är försök till stöld, eftersom tillvägagångssättet är förslaget. Försök till ringa stöld är inte straffbart.",
+   "handling": "Kvinnan tog med sig en kavaj in i provrummet, tog fram en sax hon hade med sig och försökte bända loss larmbrickan. En expedit öppnade dörren innan hon hann klart."
+  },
+  "rh/1993:125": {
+   "namn": "RH 1993:125",
+   "lagrum": [
+    "8:2"
+   ],
+   "rubrik": "Påföljden för snatteri i butik avseende vara värd 69 kr har bestämts till penningböter.",
+   "status": "ej"
+  },
+  "rh/1993:126": {
+   "namn": "RH 1993:126",
+   "lagrum": [
+    "8:2"
+   ],
+   "rubrik": "Påföljden för snatteri i butik avseende vara värd 53 kr har bestämts till penningböter.",
+   "status": "ej"
+  },
+  "rh/1993:127": {
+   "namn": "RH 1993:127",
+   "lagrum": [
+    "8:8"
+   ],
+   "rubrik": "Fråga om samhällstjänst som påföljd för misshandelsbrott.",
+   "status": "ej"
+  },
+  "rh/1993:13": {
+   "namn": "RH 1993:13",
+   "lagrum": [
+    "8:1",
+    "8:4"
+   ],
+   "rubrik": "Grov stöld?",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Rymling som i kyla lyfter ur ett fönster, går in i ett boningshus för att värma sig och tar gods för knappt 2 000 kr dömdes för stöld, inte grov stöld. Historik, prövas i dag mot 8 kap. 4 a §.",
+   "handling": "Två genomblöta män på flykt lyfte ur ett fönster, gick in i ett hus, värmde sig i en säng och tog saker för knappt 2 000 kr."
+  },
+  "rh/1993:147": {
+   "namn": "RH 1993:147",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "För den som begått två rån vid 16 års ålder har påföljden bestämts till skyddstillsyn med samhällstjänst 100 timmar.",
+   "status": "ej"
+  },
+  "rh/1993:23": {
+   "namn": "RH 1993:23",
+   "lagrum": [
+    "8:5",
+    "8:6"
+   ],
+   "rubrik": "Rån mot värdetransport har bedömts som grovt brott redan på den grunden att vapen - oaktat det inte blivit utrett att de var riktiga eller skarpladdade - använts på ett hänsynslöst sätt mot väktarpersonal. Det stora bytet på 5,3 miljoner kronor har även detta ensamt ansetts konstituera grovt rån. Straffet har - viss annan brottslighet inräknad - bestämts till fängelse sju år.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Rån mot värdetransport där vapen trycks mot en väktares huvud och bytet är 5,3 miljoner kronor är grovt rån, även om det inte är utrett att vapnen var äkta eller laddade.",
+   "handling": "Tre män stoppade en värdetransport, riktade skjutvapen mot väktarna och sa att de skulle skjuta. En av dem tvingade ner en väktare på marken, tog tag i hans hår och tryckte vapnet mot hans huvud. De tog 5,3 miljoner kronor."
+  },
+  "rh/1993:28": {
+   "namn": "RH 1993:28",
+   "lagrum": [
+    "8:4"
+   ],
+   "rubrik": "Påföljd för grov stöld genom väskryckning.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Handväska som rycks från en kvinna som bär den och sitter på en bänk är grov stöld (väskryckning), även när väskan är värd 350 kr. Hovrätten prövade påföljden.",
+   "handling": "Mannen ryckte handväskan från en kvinna som satt på en bänk utanför ett hotell och sprang därifrån."
+  },
+  "rh/1993:75": {
+   "namn": "RH 1993:75",
+   "lagrum": [
+    "8:1",
+    "8:7",
+    "8:8",
+    "8:12"
+   ],
+   "rubrik": "Påföljden för ett betydande antal tillgreppsbrott begångna av en 17-åring har efter att denne fyllt 18 år bestämts så att tidigare ådömd skyddstillsyn skulle avse även de aktuella brotten samt förenas med samhällstjänst.",
+   "status": "ej"
+  },
+  "rh/1994:133": {
+   "namn": "RH 1994:133",
+   "lagrum": [
+    "8:7"
+   ],
+   "rubrik": "En person som fått sig anvisad en stulen bil har gjort sig skyldig till tillgrepp när han tagit bilen i sin besittning. Tillika fråga om förverkande av villkorligt medgiven frihet när senare brottslighet framstår som lindrigare än den tidigare.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Den som får en redan stulen bil anvisad, startar den genom att vrida ihop sladdarna och kör den en kort sträcka tar och brukar själv olovligen bilen: tillgrepp av fortskaffningsmedel, inte ringa. Han kan inte härleda någon rätt från den som anvisade bilen.",
+   "handling": "Mannen fick av en bekant veta var en uppbruten bil stod och erbjöds köpa den för 1 500 kr. Han åkte dit, startade bilen genom att vrida ihop tändkablarna och körde den några meter innan polisen kom."
+  },
+  "rh/1994:139": {
+   "namn": "RH 1994:139",
+   "lagrum": [
+    "8:5",
+    "8:6"
+   ],
+   "rubrik": "Rån mot ett postkontor har bedömts som grovt brott trots att det inte visats att de vapen som användes var skarpladdade. Andra inslag - planeringen, utrustningen och hänsynslösheten - har avgjort bedömningen. Även fråga om straffmätning.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Planerat rån mot litet postkontor av tre personer med vapen, stulen flyktbil och särskild utrustning bedömdes som grovt rån trots att vapnen inte visats vara skarpladdade: planeringen, utrustningen och hänsynslösheten avgjorde.",
+   "handling": ""
+  },
+  "rh/1994:37": {
+   "namn": "RH 1994:37",
+   "lagrum": [
+    "8:1",
+    "8:4"
+   ],
+   "rubrik": "En väktare har hos en kund till det bevakningsföretag i vilket han var anställd tillgripit ett mindre penningbelopp och viss egendom. Hovrätten har bedömt gärningen som stöld och bestämt påföljden till villkorlig dom och böter.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "En väktare med förmansställning som med huvudnyckel och kodkort går in hos bevakningsföretagets kund en natt och tar 2 700 kr och viss egendom dömdes för stöld av normalgraden, trots grovt åsidosatt förtroende, eftersom det var ett enda tillfälle. Äldre hovrättspraxis: gränsfall, används inte som typexempel.",
+   "handling": "En väktare skaffade sig huvudnyckel och kodkort till en kunds larmade lokaler, gick in på natten, bröt upp ett nyckelskåp och tog 2 700 kr ur ett låst skåp i köket."
+  },
+  "rh/1994:38": {
+   "namn": "RH 1994:38",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "Val av skyddstillsyn med föreskrift om samhällstjänst som påföljd vid rån.",
+   "status": "ej"
+  },
+  "rh/1995:117": {
+   "namn": "RH 1995:117",
+   "lagrum": [
+    "8:1",
+    "8:2"
+   ],
+   "rubrik": "Tillgrepp på apotek av narkotiskt preparat, värde ca 100 kr, har inte ansetts utgöra snatteri. - Även fråga om återbetalning av försvararkostnad i hovrätten för tilltalad som dömts till åtta månaders fängelse jämte förverkande av villkorligt medgiven frihet om drygt en månad och som uppbär pension.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "En förpackning narkotikaklassat läkemedel värd omkring 100 kr som tas i ett apoteksutrymme dit allmänheten normalt inte har tillträde är stöld, inte snatteri.",
+   "handling": "Mannen släpptes in i ett utrymme på apoteket som inte är öppet för kunder och tog där en förpackning lugnande, narkotikaklassade tabletter värd omkring 100 kr."
+  },
+  "rh/1995:121": {
+   "namn": "RH 1995:121",
+   "lagrum": [
+    "8:2"
+   ],
+   "rubrik": "Fråga om påföljdseftergift enligt 29 kap. 6 § brottsbalken.",
+   "status": "ej"
+  },
+  "rh/1995:125": {
+   "namn": "RH 1995:125",
+   "lagrum": [
+    "8:1",
+    "8:4"
+   ],
+   "rubrik": "Tillgrepp av väska, som hängde på den stol på vilken målsäganden satt, har bedömts som stöld av normalgraden.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "En handväska som tas från stolsryggen där ägaren sitter, utan att hon märker det, bedömdes som stöld av normalgraden. Äldre hovrättspraxis med två skiljaktiga. Lagtexten nämner numera uttryckligen sak i någons omedelbara närhet (jfr NJA 2021 s. 740): används inte som typexempel.",
+   "handling": "Mannen tog en handväska som hängde på stolen där ägaren satt och åt frukost på ett hotell. Hon märkte inget förrän en väktare sa till."
+  },
+  "rh/1995:129": {
+   "namn": "RH 1995:129",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Uttag har gjorts med bankomatkort under tid då kortets ägare deltagit i en gymnastiklektion. Eliminationsbevisning mot för stöld åtalad klasskamrat, som inte deltagit i gymnastiklektionen, har bedömts otillräcklig.",
+   "status": "ej"
+  },
+  "rh/1995:40": {
+   "namn": "RH 1995:40",
+   "lagrum": [
+    "8:8"
+   ],
+   "rubrik": "Fråga om ansvar för egenmäktigt förfarande vad gäller fastighet. En fastighet med därpå uppfört bostadshus och ett större uthus ägdes gemensamt av mannen och kvinnan i ett samboförhållande. I uthuset och omkring denna byggnad förvarade mannen virke och annat material till en av honom på en annan fastighet bedriven rörelse. Mannen fortsatte detta nyttjande av fastigheten även sedan samboförhållande",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Sambo som ställer en container och lägger upp virke på den gemensamt ägda fastigheten: så begränsade besittningsintrång att de inte medför ansvar för egenmäktigt förfarande. Hovrättspraxis om nedre gränsen: används inte som typexempel.",
+   "handling": ""
+  },
+  "rh/1995:67": {
+   "namn": "RH 1995:67",
+   "lagrum": [
+    "8:4"
+   ],
+   "rubrik": "Tillgrepp i olåst villa av egendom, värd omkring 1 500 kr, har bedömts som grov stöld.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Cd-spelare och en flaska vodka som tas i en olåst villa bedömdes som grov stöld. Historik, prövas i dag mot 8 kap. 4 a §.",
+   "handling": "Två personer gick in i en olåst villa på eftermiddagen och tog en cd-spelare och en flaska vodka."
+  },
+  "rh/1995:68": {
+   "namn": "RH 1995:68",
+   "lagrum": [
+    "8:1",
+    "8:2"
+   ],
+   "rubrik": "Tillgrepp i sjukhus av egendom av ringa värde har bedömts som snatteri.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Tre tillgrepp på sjukhus av handsprit och en tavla, värda 18 till 100 kr, är snatteri (ringa stöld). Att egendomen måste lämnas obevakad och att det var flera tillgrepp avgjorde inte rubriceringen.",
+   "handling": "Mannen tog vid tre besök på ett sjukhus pumpflaskor med handsprit för 54 kr, en flaska för 18 kr och en tavla för 100 kr."
+  },
+  "rh/1996:127": {
+   "namn": "RH 1996:127",
+   "lagrum": [
+    "8:2"
+   ],
+   "rubrik": "Åtgärd efter det att brottet fullbordats har inte ansetts kunna kvalificera detta som stöld i stället för snatteri.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Varor för 198 kr: att larmet tas bort först efter att tillgreppet har fullbordats kan inte göra brottet till stöld i stället för snatteri.",
+   "handling": "Kvinnan gick ut genom kassan med varor för 198 kr utan att betala och tog därefter bort larmbrickorna för att dölja tillgreppet."
+  },
+  "rh/1996:2": {
+   "namn": "RH 1996:2",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Påföljden för grov förskingring och stöld avseende nästan en halv miljon kr har bestämts till fängelse.",
+   "status": "ej"
+  },
+  "rh/1996:90": {
+   "namn": "RH 1996:90",
+   "lagrum": [
+    "8:2"
+   ],
+   "rubrik": "Påföljden för snatteri i butik av en vara värd 86 kr har bestämts till dagsböter, ej penningböter.",
+   "status": "ej"
+  },
+  "rh/1997:121": {
+   "namn": "RH 1997:121",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "En guldsmed rånades i sin butik. I försäkringstvist med anledning av rånet ansågs ett villkor om inbrottsförsäkring, som gav rätt till högre ersättning än ett villkor om rånförsäkring, tillämpligt oavsett om även villkoret om rånförsäkring var tillämpligt.",
+   "status": "ej"
+  },
+  "rh/1997:126": {
+   "namn": "RH 1997:126",
+   "lagrum": [
+    "8:1",
+    "8:4"
+   ],
+   "rubrik": "Inbrott i läkemedelsförråd, där bl.a. en mindre mängd narkotikaklassad medicin samt ett större antal sprutor stals, har bedömts som grov stöld.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Inbrott i ett sjukhus läkemedelsförråd där narkotikaklassad medicin och sprutor tas bedömdes som grov stöld: gärningen är typiskt sett farlig. Jämför RH 2014:17.",
+   "handling": "Mannen bröt sig in på en ögonmottagning och tog narkotikaklassad medicin och ett stort antal sprutor ur läkemedelsförrådet."
+  },
+  "rh/1998:101": {
+   "namn": "RH 1998:101",
+   "lagrum": [
+    "8:1",
+    "8:2"
+   ],
+   "rubrik": "Sex på varandra följande tillgrepp respektive försök till tillgrepp i butiker har bedömts som stöld respektive försök till stöld trots att gärningarna i flertalet fall avsett varor för belopp understigande 800 kr.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Sex tillgrepp i följd i olika butiker, där varorna lagrades i en förvaringsbox mellan tillgreppen och en larmbricka togs bort, är stöld trots att varje vara var värd under värdegränsen. Hovrättspraxis, äldre än NJA 2006 s. 524.",
+   "handling": "Mannen gick från butik till butik, letade efter varor utan larmbricka, lade det han tagit i en förvaringsbox mellan tillgreppen och tog bort larmbrickan från en tröja."
+  },
+  "rh/1998:30": {
+   "namn": "RH 1998:30",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Inbrottsstöld i bostad har i visst fall med hänsyn till omständigheterna ej bedömts som grov stöld.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Son som bryter upp balkongdörren till föräldrahemmet, där han tidigare bott, och tar cd-skivor och 300 kr dömdes för stöld, inte grov stöld: integritetskränkningen var betydligt mindre än normalt. Historik, prövas i dag mot 8 kap. 4 a §.",
+   "handling": "Mannen klättrade via balkongen till sin mors lägenhet på tredje våningen, bröt upp balkongdörren och tog 45 cd-skivor, en väska och 300 kr."
+  },
+  "rh/1999:116": {
+   "namn": "RH 1999:116",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "Gärning har rubricerats som rån (motvärnsfallet), när butikstillgrepp följts av våld mot butikskontrollant som velat återta godset.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Butikstillgrepp över värdegränsen följt av tre knytnävsslag mot butikskontrollanten som ville återta varorna utanför butiken är rån (motvärnsfallet), inte av mindre allvarlig art. Jämför NJA 2008 s. 900.",
+   "handling": "Mannen tog två träningsoveraller och en keps för 1 397 kr i en sportbutik. När butikskontrollanten utanför butiken ville ta tillbaka varorna gav mannen honom tre knytnävsslag i ansiktet och på kroppen."
+  },
+  "rh/1999:4": {
+   "namn": "RH 1999:4",
+   "lagrum": [
+    "8:7"
+   ],
+   "rubrik": "En person tvingade till sig en bil genom att hota föraren med att sparka honom, om denne inte lämnade bilen. Handlandet bedömdes som olaga tvång och tillgrepp av fortskaffningsmedel, vilka brott inte var grova.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Passagerare som tar bilnycklarna, hotar föraren med att sparka honom om han inte lämnar bilen och sedan kör iväg döms för olaga tvång och tillgrepp av fortskaffningsmedel. Inget av brotten var grovt.",
+   "handling": "Passageraren tog bilnycklarna när bilen stannat, sa att han skulle sparka föraren om denne inte genast klev ur, och körde sedan bilen till en annan stad."
+  },
+  "rh/1999:72": {
+   "namn": "RH 1999:72",
+   "lagrum": [
+    "8:4"
+   ],
+   "rubrik": "Påföljden för tilltalade som trängt sig in hos ensamboende åldringar i deras hem för att stjäla har av hovrätten bestämts till ett års fängelse.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Två personer som tar sig in hos över 90 år gamla ensamboende kvinnor för att stjäla dömdes för grov stöld och försök till grov stöld. Historik: prövas i dag mot 8 kap. 4 a §.",
+   "handling": "Två kvinnor ringde på hos en 89-årig kvinna. Den ena föste in henne i köket och sa åt henne att sitta ner medan den andra smög in i sovrummet för att leta efter värdesaker."
+  },
+  "rh/2000:33": {
+   "namn": "RH 2000:33",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Tillgrepp av bensin vid två tillfällen för sammanlagt 300 kr har med hänsyn till omständigheterna vid brotten bedömts som stöld. Att bensinen har befunnits tillhöra en annan person än den som angetts i åklagarens gärningsbeskrivning har inte ansetts utgöra något hinder mot att fälla den tilltalade till ansvar för tillgreppen.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Den som tankar bensin som en annan kund just har betalat för i sedelautomaten begår stöld från stationsinnehavaren, som har bensinen i sin besittning. Trots lågt värde (200 och 100 kr) var brotten inte ringa med hänsyn till omständigheterna.",
+   "handling": "En kund betalade 200 kr i sedelautomaten. Innan kunden hann tanka tog mannen den betalda bensinen genom att tanka sin egen bil från pumpen."
+  },
+  "rh/2000:52": {
+   "namn": "RH 2000:52",
+   "lagrum": [
+    "8:4",
+    "8:8"
+   ],
+   "rubrik": "Vid tillgrepp i förening med våld, begånget under rus, har tillägnelseuppsåt inte ansetts föreligga, och gärningen har bedömts som egenmäktigt förfarande, grovt brott. Påföljden har, utan hinder av bestämmelsen i 51 kap. 25 § rättegångsbalken, ansetts kunna ändras från skyddstillsyn med föreskrift om nykterhetsvårdande behandling till villkorlig dom jämte ett med hänsyn till ådömd skadeståndsskyld",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Den som i rus tror att sedlarna i någon annans hand är hennes egna har inte tillägnelseuppsåt (jfr NJA 1973 s. 590), men tillgreppet är olovligt. Egenmäktigt förfarande, grovt eftersom gärningen var förenad med inte obetydligt våld. Våldsbrottet gick upp i det grova brottet.",
+   "handling": "En berusad kvinna trodde att en annan kvinna vid bankomaten hade tagit hennes pengar. Hon slet sedlarna, 1 900 kr, ur den andra kvinnans hand, tog ett hårt grepp om hennes axel och hals och vred om hennes fingrar."
+  },
+  "rh/2000:67": {
+   "namn": "RH 2000:67",
+   "lagrum": [
+    "8:8"
+   ],
+   "rubrik": "En person, A, ansågs företräda innehavaren av enskild fiskerätt och härigenom ha behörighet enligt 47 § fiskelagen (1993:787) att ta i beslag bl.a. fiskeredskap hos den som ertappades med att olovligen fiska i det aktuella vattnet. Eftersom A i ett visst fall inte hade för avsikt att följa regleringen i fiskelagen av beslag - i fråga om anmälningsskyldighet gentemot polis eller åklagare -ansågs A:",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Den som tar fiskespö och rulle från en person som fiskar olovligt, utan avsikt att anmäla beslaget till polis eller åklagare, gör inget beslag enligt fiskelagen utan tar sakerna olovligen: egenmäktigt förfarande.",
+   "handling": "En man som företrädde fiskerättsägaren tog fiskespö och rulle från en person som fiskade utan fiskekort, och behöll dem utan att anmäla saken till polisen."
+  },
+  "rh/2000:92": {
+   "namn": "RH 2000:92",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Tillgrepp vid fyra tillfällen av pengar ur en gemensamhetskassa på en arbetsplats har, främst med hänsyn till att gärningsmannen svikit det förtroende som visats honom, bedömts som stöld trots att gärningarna i flertalet fall avsett småbelopp.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Fyra tillgrepp ur gemensamma kassor på arbetsplatsen, 480 kr och tre gånger 30 till 40 kr, bedömdes vart och ett som stöld, främst för att gärningsmannen svek arbetskamraternas förtroende och handlade systematiskt. Jämför RH 2019:49 där ett enstaka tillgrepp på arbetsplatsen var ringa stöld.",
+   "handling": "Mannen tog 480 kr ur en skrivbordslåda och vid tre tillfällen 30 till 40 kr ur kaffekassan på sin arbetsplats."
+  },
+  "rh/2003:21": {
+   "namn": "RH 2003:21",
+   "lagrum": [
+    "8:1",
+    "8:2"
+   ],
+   "rubrik": "I mål om stöld har gärningsmannens uppsåt rörande stöldgodsets värde omfattat ett avsevärt lägre belopp än det åklagaren angett. Då detta haft betydelse vid bedömningen av gärningens svårhet, har gärningen rubricerats som snatteri.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Rubriceringen kräver uppsåt även till de omständigheter som avgör graden. Den som tror att det tillgripna är värt betydligt mindre än värdegränsen döms för snatteri (ringa stöld) även om det faktiska värdet ligger över.",
+   "handling": "Mannen tog en datormus och tomma spelfodral i en butik. Fodralen var värda över tusen kronor, men han trodde att de var värda 20 till 30 kr styck."
+  },
+  "rh/2003:27": {
+   "namn": "RH 2003:27",
+   "lagrum": [
+    "8:5",
+    "8:6"
+   ],
+   "rubrik": "Rån mot ett postkontor har bedömts som grovt brott trots att det vapen som användes inte var skarpladdat. Andra inslag, såsom planeringen, hänsynslösheten och det utdragna förloppet, har avgjort bedömningen.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Nattligt rån mot postkontor där tio anställda efter hand bands till händer och fötter och tvingades ligga på golvet, en av dem i åttio minuter, och en kniv trycktes mot en kvinnas hals, är grovt rån på grund av hänsynslösheten, trots att vapnet inte var skarpladdat.",
+   "handling": "Två maskerade män tog sig in på ett postkontor på natten. Allteftersom de tio anställda kom till arbetet band männen deras händer och fötter och tvingade dem att ligga på mage på golvet, den första i åttio minuter. En kniv trycktes mot en kvinnas hals."
+  },
+  "rh/2004:24": {
+   "namn": "RH 2004:24",
+   "lagrum": [
+    "8:8"
+   ],
+   "rubrik": "Allmän plats för vilken lokala trafikföreskrifter utfärdats hade enligt ett arrendeavtal upplåtits för parkering för endast vissa taxibolags bilar. Förare av taxibil som parkerat på området och som inte var ansluten till något av de bolag som omfattades av avtalet har dömts för egenmäktigt förfarande.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Taxiförare som trots polismans tillsägelse och skyltar ställer upp bilen i en fil som andra taxibolag arrenderar rubbar deras besittning: egenmäktigt förfarande. Att bara köra igenom området är inte straffbart.",
+   "handling": "En taxiförare ställde sin bil i en taxifil som tre andra bolag hyrde, trots skyltar och trots att en polis just sagt åt honom att inte göra det."
+  },
+  "rh/2004:75": {
+   "namn": "RH 2004:75",
+   "lagrum": [
+    "8:1",
+    "8:12"
+   ],
+   "rubrik": "Åtal för stöld avseende tillgrepp på ett varuhus av en borrmaskin har inte bifallits då stöldbrottet inte befunnits fullbordat. Frågan om huruvida personen i stället gjort sig skyldig till försök till stöld har ansetts kunna komma under bedömande utan att åtalet justerades.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Borrmaskin för 2 519 kr som förts ut på varuhusets inhägnade utomhusavdelning men inte från varuhusets område: stölden var inte fullbordad, och gärningen var försök till stöld.",
+   "handling": "Mannen bar en borrmaskin för 2 519 kr från verktygsavdelningen till trädgårdsavdelningen utomhus och lade den vid stängslet, för att hämta den från utsidan senare."
+  },
+  "rh/2005:67": {
+   "namn": "RH 2005:67",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "En person har tagit ut pengar i en uttagsautomat men av förbiseende lämnat kvar sedlarna i automaten. En annan person har tagit sedlarna. Hur bör denna gärning bedömas?",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Sedlar som en annan kund glömt kvar i uttagsautomaten är inte i kundens eller bankens besittning. De är hittegods. Att ta dem är inte stöld. Utan styrkt tillägnelseuppsåt dömdes för fyndförseelse, annars hade det varit olovligt förfogande.",
+   "handling": "Mannen kom fram till en uttagsautomat där två femhundrakronorssedlar satt kvar efter förra kunden, stoppade dem på sig och gick."
+  },
+  "rh/2005:7": {
+   "namn": "RH 2005:7",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Tilltalad har överklagat en fällande brottmålsdom endast beträffande påföljden. Fråga om hovrätten skall ingå i prövning av skuldfrågan. 51 kap. 23 a § rättegångsbalken.",
+   "status": "ej"
+  },
+  "rh/2006:26": {
+   "namn": "RH 2006:26",
+   "lagrum": [
+    "8:1",
+    "8:5"
+   ],
+   "rubrik": "Den tilltalade är åtalad för rån enligt det s.k. motvärnsfallet då han utövat våld mot en person som han tidigare hade bestulit. Vid detta våld hade den tilltalade inte längre det tillgripna godset i sin omedelbara besittning. Våldet har inte bedömts som rån utan som misshandel.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Motvärnsrån kräver att våldet används för att behålla det tillgripna. Den som har gömt undan godset och några minuter senare slår den bestulne, som kommit efter, döms för stöld och misshandel och inte för rån.",
+   "handling": "Mannen tog plånbok och telefon från en man på gatan, försvann runt ett hörn och gömde pengarna. När den bestulne några minuter senare kom ifatt honom och krävde tillbaka pengarna skallade mannen honom och slog honom i ansiktet."
+  },
+  "rh/2006:31": {
+   "namn": "RH 2006:31",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "Hovrätten fördubblade av tingsrätten utdömt fängelsestraff för rån vid 13 tillfällen, försök till rån vid två tillfällen samt häleri och bestämde påföljden till fängelse sex år.",
+   "status": "ej"
+  },
+  "rh/2006:64": {
+   "namn": "RH 2006:64",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Fängelsestraffets längd har för en artonåring som skall dömas för grovt narkotikabrott reducerats inte bara med hänsyn till hans ungdom utan även med hänsyn till att hans befattning med narkotikan varit begränsad, av inte särskilt kvalificerad art och motiverats av rädsla.",
+   "status": "ej"
+  },
+  "rh/2007:10": {
+   "namn": "RH 2007:10",
+   "lagrum": [
+    "8:2"
+   ],
+   "rubrik": "Tillgrepp i en självbetjäningsaffär med kassaspärr har inte ansetts som fullbordat snatteri när ingripande skett innan hela kassaområdet har passerats.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "I en självbetjäningsbutik är tillgreppet fullbordat först när hela kassaområdet har passerats. Den som stoppas dessförinnan har inte fullbordat brottet, och försök till ringa stöld är inte straffbart.",
+   "handling": "Mannen stoppade en grillad kyckling och ett korvpaket innanför jackan och stoppades av personalen i höjd med den enda öppna kassan, innan han hade gått förbi kassaområdet."
+  },
+  "rh/2007:35": {
+   "namn": "RH 2007:35",
+   "lagrum": [
+    "8:6",
+    "8:12"
+   ],
+   "rubrik": "Hos en person har påträffats vapen samt en stor mängd ammunition, en batong, handfängsel, tårgas, pepparspray, blyinfattade handskar, skyddsväst och walkie-talkies. Personen har dömts för förberedelse till grovt rån. Åtal för grovt vapenbrott har däremot ogillats då vapeninnehavet ansetts vara konsumerat av brottet förberedelse till grovt rån.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Förvaring i bostaden av flera automatvapen, ammunition, batong, handfängsel, tårgas, skyddsväst och kommunikationsradio med uppsåt att utföra rån är förberedelse till grovt rån. Vapeninnehavet dömdes inte särskilt.",
+   "handling": "Mannen förvarade i sin lägenhet en pistol, ett pumphagelgevär, två automatkarbiner, en kulsprutepistol, ammunition, handfängsel, tårgas, skyddsväst och kommunikationsradio, i avsikt att använda dem vid ett rån."
+  },
+  "rh/2007:49": {
+   "namn": "RH 2007:49",
+   "lagrum": [
+    "8:2"
+   ],
+   "rubrik": "I en butik utan kassaspärr eller larmbåge har en gärningsman tillgripit en vara och hejdats av en anställd i dörröppningen. Fråga om snatteribrottet har fullbordats eller ej.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "I en butik utan kassaspärr och larmbåge är tillgreppet fullbordat först när varan har förts ut ur butiken. Den som hejdas mitt i dörröppningen har inte fullbordat brottet.",
+   "handling": "Kvinnan stoppade ett par örhängen för 69 kr i fickan och hejdades av en anställd mitt i dörröppningen på väg ut."
+  },
+  "rh/2007:62": {
+   "namn": "RH 2007:62",
+   "lagrum": [
+    "8:5",
+    "8:12"
+   ],
+   "rubrik": "Fråga huruvida försökspunkten vid rån har passerats.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Försökspunkten för rån var inte nådd när en man med kolsyrepistol började gå över gatan mot en kvinna, efter att gruppen sagt att de skulle råna henne, men vände på vägen. Åtalet för försök till rån ogillades.",
+   "handling": "Tre unga män med en kolsyrepistol stod i en gångtunnel, fick syn på en kvinna och sa att de skulle ta hennes väska. En av dem började gå över gatan mot henne men vände och gick åt ett annat håll."
+  },
+  "rh/2008:73": {
+   "namn": "RH 2008:73",
+   "lagrum": [
+    "8:1",
+    "8:2"
+   ],
+   "rubrik": "Tillgrepp har bedömts som snatteri trots att det avsett egendom som hade lämnats utan tillsyn.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Tio säckar jord för 250 kr från en avfallsstation bedömdes som snatteri trots att egendomen lämnats utan tillsyn. Hovrättens skäl inte lästa. Referatet hos lagen.nu saknar hovrättens skäl i den hämtade texten: läses om från sidan.",
+   "handling": "Tre personer cyklade till en avfallsstation med en kundvagn och lastade tio säckar jord värda 250 kr."
+  },
+  "rh/2009:81": {
+   "namn": "RH 2009:81",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "En maskerad man har, genom att hota en snabbköpskassörska med en rörtång, försökt att komma över kontanter och, när han inte lyckats med detta, tillgripit varor till ett värde av 61 kr. Han har därefter hotat butiksföreståndaren med rörtången och därigenom hindrat denne från att återta varorna. Gärningen har bedömts som rån.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Maskerad man som höjer en rörtång mot kassörskan för att få kontanter, i stället tar varor för 61 kr och sedan hotar butiksföreståndaren med rörtången för att komma ut med varorna dömdes för rån, inte olaga hot och snatteri.",
+   "handling": "En maskerad man höjde en rörtång mot kassörskan och krävde 500 kr. När han inte fick några pengar tog han varor för 61 kr och höjde rörtången mot butiksföreståndaren som försökte hindra honom i dörren."
+  },
+  "rh/2010:78": {
+   "namn": "RH 2010:78",
+   "lagrum": [
+    "8:1",
+    "8:5"
+   ],
+   "rubrik": "En tilltalad som tillgripit en telefon från en person i samband med att han tillsammans med tre medtilltalade misshandlat denne har inte dömts för rån utan för grov misshandel och stöld i brottskonkurrens.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Telefon som tas i samband med en gruppmisshandel: hovrätten dömde för grov misshandel och stöld i stället för rån, eftersom våldet före tillgreppet bestraffades genom misshandelsbrottet. Konkurrensfråga i hovrättspraxis: används inte som typexempel.",
+   "handling": "Fyra personer slog och sparkade en man, även när han låg ner, och en av dem tog hans mobiltelefon."
+  },
+  "rh/2011:35": {
+   "namn": "RH 2011:35",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "Identifikationsbevisning - i form av målsägandenas utpekanden av den tilltalade med hjälp av ett fotografi från Facebook på internet - har ansetts inte kunna leda till fällande dom.",
+   "status": "ej"
+  },
+  "rh/2012:17": {
+   "namn": "RH 2012:17",
+   "lagrum": [
+    "8:1",
+    "8:12"
+   ],
+   "rubrik": "Ett försök till tillgrepp av en butiksvara värd 149 kr har, trots att verktyg använts för att avlägsna ett varularm, inte bedömts som försök till stöld.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Försök att ta ett linne för 149 kr efter försök att klippa bort varularmet med sekatör hade som fullbordat varit snatteri, och försök till det är inte straffbart. Hon dömdes för skadegörelse för hålet i linnet. Att larm tas bort gör inte automatiskt gärningen särskilt förslagen. Drar åt annat håll än RH 1993:117 och RH 2013:62 vid lågt värde: larmborttagning med enkelt verktyg används inte som typexempel för stöld.",
+   "handling": "Kvinnan försökte klippa bort varularmet från ett linne för 149 kr med en sekatör."
+  },
+  "rh/2012:51": {
+   "namn": "RH 2012:51",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "I mål om rån med ett straffvärdet motsvarande två års fängelse har beaktats att den tilltalade frivilligt angett sig vilket medfört att straffet bestämts till ett års fängelse.",
+   "status": "ej"
+  },
+  "rh/2013:36": {
+   "namn": "RH 2013:36",
+   "lagrum": [
+    "8:1",
+    "8:2"
+   ],
+   "rubrik": "Tillgrepp av egendom med mycket lågt värde har bedömts som stöld när en preparerad jacka använts.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Smink för 69 kr som stoppas i en jackficka fodrad med aluminiumfolie för att butikslarmet inte ska lösa ut är stöld. Hjälpmedlet är speciellt utformat och visar planering (jfr NJA 2006 s. 524). Två ledamöter skiljaktiga.",
+   "handling": "Kvinnan lade smink för 69 kr i en innerficka som hon hade klätt med aluminiumfolie så att butikslarmet inte skulle lösa ut."
+  },
+  "rh/2013:62": {
+   "namn": "RH 2013:62",
+   "lagrum": [
+    "8:1",
+    "8:2"
+   ],
+   "rubrik": "Tillgrepp av skor värda knappt 700 kr har bedömts som stöld med hänsyn till att tillgreppet skett med en avbitartång med vilken varularm till skorna avlägsnats.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Skor för 699 kr som tas sedan larmet klippts bort med medhavd avbitartång bedömdes som stöld, med särskilt beaktande av att värdet inte var obetydligt. En ledamot skiljaktig. Jämför RH 2012:17: gränsfall, används inte som typexempel.",
+   "handling": "Mannen klippte bort larmet från ett par skor för 699 kr med en avbitartång som han hade med sig och gick ut med skorna."
+  },
+  "rh/2014:15": {
+   "namn": "RH 2014:15",
+   "lagrum": [
+    "8:5",
+    "8:6"
+   ],
+   "rubrik": "Allmän åklagare har till tingsrätt anmält fråga om förordnande av målsägandebiträde. Sedan tingsrätten beslutat att inte utse sådant biträde, har åklagaren ansetts ha talerätt vid överklagande av beslutet.",
+   "status": "ej"
+  },
+  "rh/2014:17": {
+   "namn": "RH 2014:17",
+   "lagrum": [
+    "8:1",
+    "8:4"
+   ],
+   "rubrik": "En sjuksköterska som varit ansvarig för läkemedelsförrådet på sin arbetsplats har tillgripit två ampuller morfin ur förrådet. Hon har åtalats för grov stöld. Hovrätten har inte ansett att stölden ska bedömmas som grov trots att tillgreppet avsåg narkotika och att hon missbrukat en särskilt anförtrodd arbetsuppgift. Även fråga om risken för indragen legitimation ska påverka påföljdsbestämningen.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Sjuksköterska med ansvar för läkemedelsförrådet som vid två tillfällen tar en ampull morfin dömdes för stöld av normalgraden vid en helhetsbedömning: värdet var mycket lågt. Jämför RH 1997:126 (inbrott i läkemedelsförråd, grov stöld).",
+   "handling": "Sjuksköterskan tog vid två tillfällen en ampull morfin ur läkemedelsförrådet som hon själv ansvarade för."
+  },
+  "rh/2014:29": {
+   "namn": "RH 2014:29",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "En person som utfört ett rån under sådant tvång att han befunnit sig i en nödsituation har, bl.a. med hänsyn till att han ingått i en kriminell gruppering, inte ansetts kunna gå fri från straffansvar enligt bestämmelserna om nöd m.m.",
+   "status": "ej"
+  },
+  "rh/2014:49": {
+   "namn": "RH 2014:49",
+   "lagrum": [
+    "8:1"
+   ],
+   "rubrik": "Ett försäkringsbolag, för vilket åklagaren i tingsrätten fört talan om enskilt anspråk, har först i hovrätten, dit målet överklagats endast i skadeståndsdelen, åberopat viss bevisning. Hovrätten har ansett att försäkringsbolaget har haft giltig ursäkt för att först i hovrätten åberopa bevisningen och har meddelat prövningstillstånd.",
+   "status": "ej"
+  },
+  "rh/2014:65": {
+   "namn": "RH 2014:65",
+   "lagrum": [
+    "8:6"
+   ],
+   "rubrik": "Synnerligen grov misshandel - summariska referat.",
+   "status": "ej"
+  },
+  "rh/2015:47": {
+   "namn": "RH 2015:47",
+   "lagrum": [
+    "8:7",
+    "8:12"
+   ],
+   "rubrik": "Det är fortfarande möjligt att döma för försök till tillgrepp av fortskaffningsmedel när försöket sker utan nyckel eller datorutrustning och avser personbilar.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Försök att starta en bil med tång och skruvmejsel är försök till tillgrepp av fortskaffningsmedel även om bilen har elektronisk startspärr: faran för fullbordan var utesluten bara på grund av tillfälliga omständigheter.",
+   "handling": "Två män tog sig in i en parkerad bil och försökte starta den med tång och skruvmejsel. Bilen hade elektronisk startspärr och gick inte att starta."
+  },
+  "rh/2016:43": {
+   "namn": "RH 2016:43",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "Motvärnsfallet av rån. Fråga om målsägandes åtgärd för återtagande av tillgripen egendom har skett på bar gärning. Även fråga om tilltalads ålder och om utvisning.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Bar gärning i motvärnsfallet omfattar ett kortvarigt, sammanhängande förföljande från brottsplatsen. Den som hinns upp med den tillgripna jackan på sig och slår ägaren med flera knytnävsslag mot huvudet begår rån.",
+   "handling": "Mannen tog en jacka med plånbok och nycklar på en bar och gick. Ägaren fick strax veta åt vilket håll han gått, hann ifatt honom på gatan med jackan på sig och ville ha den tillbaka. Mannen gav honom då flera knytnävsslag mot huvudet."
+  },
+  "rh/2017:46": {
+   "namn": "RH 2017:46",
+   "lagrum": [
+    "8:5"
+   ],
+   "rubrik": "För ansvar för våldsamt upplopp krävs att en folksamling gått till förenat våld å person som bestått i antingen misshandel eller kroppsligt betvingande.",
+   "status": "ej"
+  },
+  "rh/2019:49": {
+   "namn": "RH 2019:49",
+   "lagrum": [
+    "8:1",
+    "8:2"
+   ],
+   "rubrik": "En anställd har på arbetsplatsen tillgripit egendom till ett värde om 90 kr. Gärningen har, trots att agerandet har varit illojalt mot arbetsgivaren, bedömts som ringa stöld.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Hörlurar för 90 kr som en anställd tar på arbetsplatsen är ringa stöld när den anställde inte har någon särskild förtroendeställning och gärningen inte är planerad eller förslagen. Illojalitet mot arbetsgivaren räcker inte ensam.",
+   "handling": "En butiksanställd tog ett par hörlurar för 90 kr i butiken där han arbetade."
+  },
+  "rh/2021:17": {
+   "namn": "RH 2021:17",
+   "lagrum": [
+    "8:4 a"
+   ],
+   "rubrik": "Tilltalad som trängt sig in i en äldre persons rum i ett serviceboende och tagit sex stycken oskrapade trisslotter till ett värde av 180 kr har dömts för inbrottsstöld. Fråga om rubricering och straffmätning.",
+   "status": "last",
+   "last": "hovrättens skäl",
+   "slutsats": "Den som tränger sig in i en äldre persons rum på ett serviceboende och tar sex trisslotter för 180 kr döms för inbrottsstöld. Det låga värdet gör inte gärningen mindre allvarlig.",
+   "handling": "Mannen gick in i en äldre mans rum på ett serviceboende och tog sex oskrapade skraplotter värda 180 kr."
+  },
+  "rh/2022:15": {
+   "namn": "RH 2022:15",
+   "lagrum": [
+    "8:4"
+   ],
+   "rubrik": "Klagan över domvilla. Sedan tingsrätten dömt en person för olaga intrång har fråga uppkommit om särskild åtalsprövning kan göras efter det att ordinarie preskriptionstid löpt ut och konsekvenserna av att prövningen inte gjorts inom den aktuella fristen. Även fråga om målsäganden angett brottet till åtal.",
+   "status": "ej"
+  }
+ }
+}
