@@ -79,7 +79,7 @@ sets['stold']=[
  ['Försök, förberedelse och stämpling','Stämpling till stöld av normalgraden är inte straffbar. Det gäller bara grov stöld, inbrottsstöld, rån och grovt rån.'],
  ['Bara försök','Även förberedelse till stöld är straffbar enligt 8 kap. 12 §.'],
  ['Inga förstadier','Både försök och förberedelse till stöld är straffbara. Det är ringa stöld som saknar straffbara förstadier.']],s:'BrB 8:12'},
-{t:'atal',n:2,q:'En man stjäl sin brors klocka. Vad gäller för åtal?',a:[
+{t:'atal',n:2,q:'Under ett besök hos sin bror tar en man broderns klocka från ett bord och behåller den. Brottet är stöld av normalgraden. Vad gäller för åtal?',a:[
  ['Åklagaren får väcka åtal bara om brodern har angett brottet eller åtal är påkallat ur allmän synpunkt','Stöld mot syskon och andra närstående omfattas av åtalsbegränsningen i 8 kap. 13 §.'],
  ['Åklagaren får väcka åtal utan särskilda förutsättningar, eftersom stöld hör under allmänt åtal','Så är det normalt, men när brottet riktas mot en närstående gäller åtalsbegränsningen i 8 kap. 13 §.'],
  ['Åklagaren får väcka åtal bara om brodern har angett brottet och åtal dessutom är påkallat ur allmän synpunkt','Villkoren är alternativa. Det räcker med ett av dem.'],
@@ -340,7 +340,7 @@ sets['v03-tillgrepp-av-fortskaffningsmedel']=[
  ['Bara mamman själv får väcka åtal, eftersom de bor tillsammans','Åklagaren får väcka åtal om mamman anger brottet eller om åtal är påkallat ur allmän synpunkt.']],s:'BrB 8:13'}
 ];
 sets['v04-ringa-tillgrepp-av-fortskaffningsmedel']=[
-{t:'typ',k:'p',n:2,q:'Två ungdomar tar på impuls en olåst äldre moped med lågt värde och åker ungefär 200 meter innan polisen stoppar dem. Inga skador uppstår. Hur ska gärningen bedömas?',a:[
+{t:'typ',k:'p',n:2,q:'Två ungdomar tar på impuls en olåst äldre moped med lågt värde för en kort tur och hinner åka ungefär 200 meter innan polisen stoppar dem. Inga skador uppstår. Hur ska gärningen bedömas?',a:[
  ['Tillgrepp av fortskaffningsmedel, ringa brott','Vid en samlad bedömning var brottet ringa: kort sträcka, begränsat värde, inga skador och en impulshandling.'],
  [tf,'Hovrätten dömde för normalgraden, men HD ändrade till ringa brott.'],
  [ef,'En moped är motordriven, så 8 kap. 7 § gäller.'],
@@ -1377,7 +1377,7 @@ ny('v03-vallande-till-annans-dod',[
 ]);
 
 ny('v03-grovt-vallande-till-annans-dod',[
-{t:'typ',k:'p',n:2,q:'En man blir irriterad på ett nästan nyfött barn som inte vill äta och skakar henne kraftigt upp och ner utan att stödja hennes nacke. Barnet dör av hjärnskadorna. Han har inte velat döda henne. Hur ska ansvaret för dödsfallet bedömas?',a:[
+{t:'typ',k:'p',n:2,q:'En man blir irriterad på ett nästan nyfött barn som inte vill äta och skakar henne kraftigt upp och ner utan att stödja hennes nacke. Barnet dör av hjärnskadorna. Uppsåt till att hon skulle dö kan inte visas, inte heller i form av likgiltighet. Hur ska ansvaret för dödsfallet bedömas?',a:[
  [gvd,'HD dömde för vållande till annans död, grovt brott. Att behandla ett nästan nyfött barn så var så oförsvarligt att brottet var grovt.'],
  [vd,'Våldet mot ett spädbarn var så oförsvarligt att brottet var grovt.'],
  [mord,'Uppsåt att döda fanns inte.'],
@@ -1781,7 +1781,7 @@ ny('vald-hot-tjansteman',[
  [mh,'Hälso- och sjukvårdspersonal i tjänsteutövningen skyddas av 17 kap. 1 § genom 5 §.'],
  [vmo,'Skyddet för samhällsnyttiga funktioner omfattar bara 1 och 2 §§, och här är det våld på person.'],
  [fmt,'Hon utsattes för våld.']],s:'BrB 17:1 och 17:5'},
-{t:'typ',k:'e',n:2,q:'En ordningsvakt som tjänstgör på en krog avvisar en gäst därifrån. Gästen vänder sig om och sparkar vakten hårt på smalbenet så att vakten får ont och ett stort blåmärke. Vilket brott?',a:[
+{t:'typ',k:'e',n:2,q:'En ordningsvakt som tjänstgör på en krog avvisar med stöd av sitt förordnande en gäst därifrån. Gästen blir arg över det, vänder sig om och sparkar vakten hårt på smalbenet så att vakten får ont och ett stort blåmärke. Vilket brott?',a:[
  [vht,'Ordningsvakter har enligt särskild föreskrift samma skydd som är förenat med myndighetsutövning. Sparken ger smärta och är våld på person.'],
  [mh,'Ordningsvakten är skyddad enligt 17 kap. 5 §, och då tillämpas 17 kap. 1 §.'],
  [vmo,'En spark som ger smärta är våld på person, och då går 1 § före.'],
@@ -2890,7 +2890,7 @@ ny('v03-olaga-tvang',[
  ['Alltid','Det krävs att tvånget är otillbörligt.'],
  ['Aldrig, det är tillåtet att anmäla brott','Att använda en anmälan som påtryckning kan vara olaga tvång när det är otillbörligt.'],
  ['Bara om anmälan är falsk','Lagtexten kräver inte att anmälan är falsk, utan att tvånget är otillbörligt.']],s:'BrB 4:4'},
-{t:'grans',n:3,q:'En man säger till en bilförare att han sparkar honom om han inte lämnar bilen. Föraren kliver ur, och mannen kör i väg med bilen. De två hade umgåtts före händelsen. Hur ska gärningen bedömas?',a:[
+{t:'grans',n:3,q:'En man säger till en bilförare att han sparkar honom om han inte lämnar bilen. Föraren kliver ur, och mannen kör i väg med bilen för att använda den en stund, utan tanke på att behålla den. De två hade umgåtts före händelsen. Hur ska gärningen bedömas?',a:[
  ['Olaga tvång och tillgrepp av fortskaffningsmedel','Inget av brotten var grovt. Hovrätten fann att tvånget var av förhållandevis mindre allvarlig karaktär.'],
  ['@ran','Hovrätten dömde inte för rån. Tvånget var av förhållandevis mindre allvarlig karaktär, och det som togs var ett fordon som brukades.'],
  ['@v03-grovt-olaga-tvang','Hovrätten fann att tvånget inte var grovt.'],
@@ -2983,7 +2983,7 @@ ny('v03-olaga-hot',[
  ['Inget olaga hot, eftersom meddelandet inte riktades mot någon bestämd person','HD fann att alla på en viss skola är en avgränsad krets av enskilda personer, inte en anonym allmänhet.'],
  [K4.goho,'HD dömde för brott av normalgraden.'],
  ['@v03-uppvigling','Han uppmanade inte andra att begå brott. Meddelandet var riktat mot dem som fanns på skolan.']],s:'NJA 2020 s. 510'},
-{t:'typ',k:'p',n:2,q:'En man uttalar att han ska skada en person och går samtidigt mot honom med en påslagen vinkelslip som han håller i ansiktshöjd. Han gör inget utfall med verktyget. Hur ska gärningen bedömas?',a:[
+{t:'typ',k:'p',n:2,q:'En man uttalar att han ska skada en person och går samtidigt mot honom med en påslagen vinkelslip som han håller i ansiktshöjd. Han gör inget utfall med verktyget, avståndet är hela tiden flera meter och den andre kan dra sig undan. Hur ska gärningen bedömas?',a:[
  [K4.oho,'HD dömde för olaga hot av normalgraden. Vinkelslipen var visserligen att se som ett vapen, men situationen var inte så akut eller överhängande att hotet påtagligt hade förstärkts med hjälp av vapen, och brottet var inte heller annars grovt.'],
  [K4.goho,'HD fann att kvalifikationsgrunden om vapen inte var uppfylld och att brottet inte heller vid en helhetsbedömning var grovt.'],
  ['Inget brott, eftersom den utsatte hade erfarenhet som polis och inte blev rädd','HD uttalade att den utsattes vana vid sådana situationer inte påverkar bedömningen av om uttalandet var ägnat att framkalla allvarlig rädsla.'],
@@ -3120,7 +3120,7 @@ ny('v03-olovlig-identitetsanvandning',[
 farre['v03-olovlig-identitetsanvandning']='Ingen läst praxis om rubriceringen. Två egna exempel där varje rekvisit anges uttryckligen.';
 
 ny('v03-olaga-integritetsintrang',[
-{t:'typ',k:'p',n:2,q:'En person lägger ut en bild för sina omkring 500 följare på Instagram. Bilden visar en 17-åring som hänger över en toalettstol efter att ha kräkts, påtagligt berusad. 17-åringen har inte gått med på det. Hur ska gärningen bedömas?',a:[
+{t:'typ',k:'p',n:2,q:'En person lägger ut en bild för sina omkring 500 följare på Instagram. Bilden visar en 17-åring som hänger över en toalettstol efter att ha kräkts, påtagligt berusad. 17-åringen går lätt att känna igen på bilden och har inte gått med på det. Hur ska gärningen bedömas?',a:[
  [K4.oii,'HD fann att bilden visade någon i en mycket utsatt situation, att den hade spritts och att spridningen var ägnad att medföra allvarlig skada. Personen dömdes för olaga integritetsintrång.'],
  ['@v03-fortal','HD dömde för olaga integritetsintrång, som gäller spridning av bild på någon i en mycket utsatt situation.'],
  [K4.kfo,'Det brottet gäller själva bildupptagningen på vissa platser. Här gällde frågan spridningen.'],
@@ -3354,7 +3354,7 @@ ny('v15-oaktsam-uppmaning-till-sjalvmord',[
 farre['v15-oaktsam-uppmaning-till-sjalvmord']='Brottet infördes 2021 och saknar läst praxis. Ett eget exempel där oaktsamheten anges uttryckligen.';
 
 ny('psykiskt-vald',[
-{t:'typ',k:'f',n:2,q:'Under ett års tid säger en man nästan dagligen till sin flickvän att hon är värdelös och ful. Han kräver att få gå igenom hennes mobil varje kväll, har lagt in en spårningsapp i den, bestämmer vilka hon får träffa och säger att han annars berättar hennes mest privata hemligheter för hennes familj. Hon rättar sig efter honom och slutar träffa sina vänner. Inget av detta är var för sig våld eller ett besked om brott mot henne. Vilket brott utgör hans samlade beteende?',a:[
+{t:'typ',k:'f',n:2,q:'Under ett års tid säger en man nästan dagligen till sin flickvän att hon är värdelös och ful. Han kräver att få gå igenom hennes mobil varje kväll, har lagt in en spårningsapp i den och bestämmer vilka hon får träffa. Hon rättar sig efter honom och slutar träffa sina vänner. Inget av detta är var för sig våld eller ett besked om brott mot henne. Vilket brott utgör hans samlade beteende?',a:[
  [K4.psv,'Han utsätter henne upprepat för kränkningar i form av nedsättande uttalanden, otillbörligt hot, otillbörligt tvång och otillbörlig övervakning, som sammantagna är ägnade att allvarligt skada hennes självkänsla. Förarbetena nämner just sådana exempel.'],
  [K4.gkfk,'Fridskränkningsbrotten kräver att varje gärning är ett brott i sig. Psykiskt våld omfattar också kränkningar som inte är brott var för sig.'],
  [K4.ofo,'Olaga förföljelse förutsätter att de enskilda gärningarna är brott som räknas upp i 4 kap. 4 b §.'],
@@ -3577,7 +3577,7 @@ ny('bedrageri',[
  ['Inget brott, eftersom det inte går att visa vad priset annars hade blivit','HD fann att frågan om bostadsrättens marknadsvärde saknar betydelse. Att den ordnade budgivningen sattes ur spel var i sig en ekonomisk skada för köparna.'],
  [K9.orf,'Oredligt förfarande gäller när vinning saknas. Här innebar gärningen vinning för säljarna.'],
  [K9.svi,'Svindleri gäller vilseledande uppgifter som sprids bland allmänheten för att påverka priset. Här vilseleddes bestämda köpare i en enskild affär.']],s:'NJA 2016 s. 39'},
-{t:'typ',k:'p',n:2,q:'Banken har av misstag fört in ett för högt saldo i en kunds bankbok. Kunden vet om felet. Han går till banken, visar upp bankboken och tar ut mer pengar än han har på kontot. Hur ska gärningen bedömas?',a:[
+{t:'typ',k:'p',n:2,q:'Banken har av misstag fört in ett för högt saldo i en kunds bankbok. Kunden vet om felet. Han går till banken, visar upp bankboken och tar ut 20 000 kronor mer än han har på kontot. Hur ska gärningen bedömas?',a:[
  [K9.bed,'HD dömde för bedrägeri. Genom att visa upp bankboken vid uttaget vilseledde han banken om sitt tillgodohavande.'],
  ['Inget brott, felet var bankens','Han utnyttjade felet genom att aktivt visa upp bankboken för att få ut pengarna.'],
  ['@v03-olovligt-forfogande','Han hade inte pengarna i sin besittning. Han fick banken att betala ut dem genom vilseledande.'],
@@ -3793,7 +3793,7 @@ ny('v03-utpressning',[
  ['@v03-olaga-integritetsintrang','Han har inte spridit bilderna. Han har använt dem för att tvinga fram en betalning.'],
  ['@v03-olaga-tvang','När tvånget leder till en förmögenhetsöverföring med vinning och skada är det utpressning.'],
  [K9.ock,'Ocker gäller avtal där någons trångmål utnyttjas, inte tvång.']],s:'BrB 9:4'},
-{t:'typ',k:'p',n:3,q:'En medlem i en känd mc-klubb kommer oanmäld hem till en privatperson, klädd i en jacka med klubbens emblem, och kräver 500 000 kronor inom en månad. Han har ingen rätt till pengarna. Vid det besöket säger han inget om vad som annars händer. Två månader senare kommer han tillbaka, och ännu senare uttalas också muntliga hotelser. Någon betalning sker aldrig. Hur ska redan de första besöken bedömas?',a:[
+{t:'typ',k:'p',n:3,q:'En medlem i en mc-klubb som är allmänt känd för våld kommer oanmäld hem till en privatperson, klädd i en jacka med klubbens emblem, och kräver 500 000 kronor inom en månad. Han har ingen rätt till pengarna. Vid det besöket säger han inget om vad som annars händer. Två månader senare kommer han tillbaka, och ännu senare uttalas också muntliga hotelser. Någon betalning sker aldrig. Hur ska redan de första besöken bedömas?',a:[
  ['Försök till utpressning','Hovrätten fann att klädseln och de oanmälda besöken förmedlade ett sådant besked om brottslig gärning som kan vara olaga tvång, och att det fanns fara för att brottet skulle fullbordas.'],
  ['Inget brott vid de första besöken, eftersom inget uttryckligt uttalades då','Hovrätten fann att budskapet förmedlades redan genom klädseln och de oanmälda besöken i hemmet.'],
  [K9.utp,'Ingen betalning skedde, så brottet fullbordades inte.'],
@@ -3908,7 +3908,7 @@ ny('v03-haleri',[
  [K9.hfs,'Han vet att cykeln kommer från ett brott och betalar en bråkdel av värdet. Det är inte ett ringa fall eller bara oaktsamhet.'],
  ['Medhjälp till det brott som den bekante begick','Det brottet var redan avslutat. Den som därefter tar befattning med godset döms för häleri.'],
  ['@v03-olovligt-forfogande','Det brottet gäller den som har något i sin besittning med skyldighet mot ägaren. Här tar han emot tjuvgods.']],s:'BrB 9:6'},
-{t:'typ',k:'e',n:2,q:'En kvinna vet att hennes sambo har kommit över 400 000 kronor genom att lura äldre personer. Hon låter honom betala en utlandsresa för 30 000 kronor åt henne med pengarna. Själv har hon inte deltagit i hans brott. Vilket brott begår hon?',a:[
+{t:'typ',k:'e',n:2,q:'En kvinna vet att hennes sambo har kommit över 400 000 kronor genom att lura äldre personer. Hon låter honom ge henne en utlandsresa för 30 000 kronor, betald med pengarna, utan att hon ger något i gengäld. Själv har hon inte deltagit i hans brott. Vilket brott begår hon?',a:[
  [K9.hal,'Hon bereder sig otillbörlig vinning av någon annans brottsliga förvärv. Det är häleri enligt 9 kap. 6 § första stycket 2.'],
  ['Medhjälp till sambons brott','Hon har inte främjat hans brott. Hon har i efterhand dragit nytta av utbytet.'],
  ['Inget brott, hon har inte själv lurat någon','Att bereda sig otillbörlig vinning av annans brottsliga förvärv är häleri.'],
@@ -4582,7 +4582,7 @@ ny('v03-sexuellt-ofredande',[
  ['Inget brott, eftersom hon inte märkte något','HD fann att ansvar kan komma i fråga även när den angripna inte uppfattar gärningen medan den pågår.'],
  [K6.so,'Åtalet och domen gällde sexuellt ofredande. Någon sexuell handling i den mening som avses i 2 § var det inte fråga om.'],
  ['@ofredande','Handlandet hade en tydlig sexuell inriktning, och då tillämpas 6 kap. 10 §.']],s:'NJA 2017 s. 393'},
-{t:'typ',k:'p',n:2,q:'En man går fram till en flicka under arton år på en allmän plats och frågar om han får betala för sex. Hon säger tydligt nej. Han fortsätter ändå, upprepar frågan flera gånger och är närgången för att få henne att ändra sig. Hur ska gärningen bedömas?',a:[
+{t:'typ',k:'p',n:2,q:'En man går fram till en sextonårig flicka på en allmän plats och frågar om han får betala för sex. Hon säger tydligt nej. Han fortsätter ändå, upprepar frågan flera gånger och är närgången för att få henne att ändra sig. Hur ska gärningen bedömas?',a:[
  [K6.sof,'HD fann att handlandet hade en klar sexuell inriktning och att han, genom att upprepat och närgånget framhärda trots hennes nej, ofredade henne på ett sätt som var ägnat att kränka hennes sexuella integritet.'],
  ['Inget brott, det är tillåtet att fråga','Tingsrätten och hovrätten frikände, men HD fann att det upprepade och närgångna framhärdandet efter hennes nej var straffbart.'],
  ['@ofredande','Handlandet hade en klar sexuell inriktning, och då tillämpas 6 kap. 10 §.'],
@@ -4942,7 +4942,7 @@ te(3,'En pappa övertalar sin 16-åriga dotter att följa med från Sverige, dä
  [K4.arb,'Äktenskapsresebrott gäller den som har fyllt arton år och kräver tvång, utnyttjande eller vilseledande.'],
  [K4.bab,'Något äktenskap har ännu inte ingåtts. Det är resan i det syftet som är brottet.']],'BrB 4:4 d')]);
 ny('v15-hedersfortryck',[
-te(2,'En 19-årig man har berättat för familjen att han är homosexuell. Under åtta månader säger hans två bröder tillsammans vid upprepade tillfällen att de ska döda honom, slår honom vid fem och låser in honom i hans rum under flera helger. De säger varje gång att han har dragit skam över släkten och att familjens heder måste återupprättas. Gärningarna bryter ned hans självkänsla.',K4.hed,'Gärningarna var brott enligt 3 och 4 kap., ett motiv var att återupprätta familjens heder, och de var led i en upprepad kränkning som var ägnad att allvarligt skada självkänslan.',[
+te(2,'En 19-årig man har berättat för familjen att han är homosexuell. Under åtta månader säger hans två bröder tillsammans vid upprepade tillfällen att de ska döda honom, slår honom vid fem tillfällen och låser in honom i hans rum under flera helger. De säger varje gång att han har dragit skam över släkten och att familjens heder måste återupprättas. Gärningarna bryter ned hans självkänsla.',K4.hed,'Gärningarna var brott enligt 3 och 4 kap., ett motiv var att återupprätta familjens heder, och de var led i en upprepad kränkning som var ägnad att allvarligt skada självkänslan.',[
  [K4.gfk,'När ett motiv har varit att bevara eller återupprätta familjens heder finns den särskilda bestämmelsen om hedersförtryck.'],
  [K4.ofo,'Gärningarna var ägnade att allvarligt skada hans självkänsla och hade hedersmotiv. Då är det hedersförtryck.'],
  [K4.ofb,'Inlåsningarna är en av flera gärningar som tillsammans utgör hedersförtrycket.']],'BrB 4:4 e'),
@@ -5308,7 +5308,7 @@ te(3,'En man tar över ett skuldebrev på 200 000 kronor från en bekant. Han ve
  [K9.utp,'Det var den bekante som tvingade fram skuldebrevet. Mannen hävdade fordran i efterhand.'],
  [K9.okp,'Ockerpantning gäller den som tar emot en falsk eller oriktig handling som påtryckningsmedel vid krav.'],
  ['Inget brott, eftersom han bara kräver in en skuld','Fordran har kommit till genom brott, och den som vet det och ändå kräver betalt döms för häleri.']],'BrB 9:6'),
-te(1,'En man vet att en bekant natten innan har tagit en bil från en bilfirma utan lov för att behålla den. Han hjälper den bekante genom att byta registreringsskyltar på bilen och gömma den i sin lada, så att den bekante ska kunna sälja den senare.',K9.hal,'Han tog befattning med något som var frånhänt annan genom brott, på ett sätt som var ägnat att försvåra ett återställande.',[
+te(1,'En man vet att en bekant natten innan har tagit en bil från en bilfirma utan lov för att behålla den. Han hjälper den bekante genom att byta registreringsskyltar på bilen och gömma den i sin lada, så att den bekante ska kunna sälja den senare. Frågan gäller hans befattning med bilen.',K9.hal,'Han tog befattning med något som var frånhänt annan genom brott, på ett sätt som var ägnat att försvåra ett återställande.',[
  [K9.hfs,'Han visste att bilen kom från ett brott, och värdet är inte ringa.'],
  ['Medhjälp till det brott som den bekante begick','Det brottet var redan avslutat. Den som i efterhand tar befattning med godset döms för häleri.'],
  ['@v03-skyddande-av-brottsling','Han gömde godset, inte gärningsmannen.']],'BrB 9:6'),
@@ -5518,7 +5518,7 @@ te(2,'En intagen på en anstalt trycker ett vasst tillhygge mot en kriminalvård
 // HD:s dom i NJA 2025 s. 326. Frågan låg först under brott av normalgraden med ett facit som byggde på den skiljaktiga meningen.
 // Rättad efter den oberoende granskningen av 2.9: majoriteten dömde för grovt barnfridsbrott.
 ny('v05-grovt-barnfridsbrott',[
-{t:'typ',k:'p',n:2,q:'En man låter ett femårigt barn röra vid hans könsorgan flera gånger. Barnets nioåriga syskon är i rummet och ser vad som händer. Båda barnen är närstående till mannen. Gärningen mot femåringen bedöms som grovt sexuellt övergrepp mot barn. Hur ska gärningen mot nioåringen i den del som gäller att barnet fick se den bedömas?',a:[
+{t:'typ',k:'p',n:2,q:'En man låter ett femårigt barn röra vid hans könsorgan flera gånger. Barnets nioåriga syskon är i rummet och ser vad som händer, vilket mannen vet. Båda barnen är närstående till mannen. Gärningen mot femåringen bedöms som grovt sexuellt övergrepp mot barn. Hur ska gärningen mot nioåringen i den del som gäller att barnet fick se den bedömas?',a:[
  [K4.gbfb,'HD:s majoritet dömde för grovt barnfridsbrott. Ett grovt sexuellt övergrepp mot barn av det här slaget har ett högt straffvärde och är ett brott av mycket allvarlig art. Ett justitieråd var skiljaktigt och ville stanna vid normalgraden.'],
  [K4.bfb,'Det var bara det skiljaktiga justitierådet som stannade vid normalgraden. Majoriteten fann att den bevittnade gärningen var av mycket allvarlig art och dömde för grovt brott.'],
  ['Inget brott mot nioåringen, barnfridsbrott gäller bara våld mellan vuxna','Också sexualbrott enligt 6 kap. finns i uppräkningen, och offret för grundbrottet kan vara ett barn.'],
@@ -5577,7 +5577,7 @@ kv('grovt-knivbrott','KnivL 4 § tredje stycket','ett brott mot knivlagen är gr
  [['Föremålet har innehafts inom ett skolområde','Skolområden nämns i själva förbudet i 1 §, inte bland de omständigheter som räknas upp i 4 § tredje stycket.'],['Den som innehade föremålet var under 21 år','Åldern har betydelse för förbudet att överlåta knivar till den som är under 21 år, inte för om brottet är grovt.'],'aterfall']);
 kv('grov-misshandel','BrB 3:6','en misshandel är grov',['liv','svar','raa'],['best','lid','flera','sys']);
 kv('synnerligen-grov-misshandel','BrB 3:6','en misshandel är synnerligen grov',['best','lid',U('Gärningsmannen har visat synnerlig hänsynslöshet','3 kap. 6 § andra stycket')],['liv','svar','flera']);
-kv('v03-grovt-vallande-till-annans-dod','BrB 3:7','ett vållande till annans död är grovt',[U('Gärningen har innefattat ett medvetet risktagande av allvarligt slag','3 kap. 7 §'),U('Gärningsmannen har varit påverkad av alkohol eller något annat medel när det krävdes särskild uppmärksamhet eller skicklighet','3 kap. 7 §'),U('Gärningsmannen har på annat sätt gjort sig skyldig till en försummelse av allvarligt slag','3 kap. 7 §')],
+kv('v03-grovt-vallande-till-annans-dod','BrB 3:7','ett vållande till annans död är grovt',[U('Gärningen har innefattat ett medvetet risktagande av allvarligt slag','3 kap. 7 §'),U('Gärningsmannen har varit påverkad av alkohol eller något annat medel när det krävdes särskild uppmärksamhet eller skicklighet','3 kap. 7 §'),U('Gärningsmannen har, när det krävdes särskild uppmärksamhet eller skicklighet, annars gjort sig skyldig till en försummelse av allvarligt slag','3 kap. 7 §')],
  [['Fler än en person har dött','Antalet döda nämns inte i 3 kap. 7 §. Det kan ändå få betydelse för straffvärdet.'],['Gärningsmannen har lämnat platsen utan att hjälpa den skadade','Det nämns inte i 3 kap. 7 §. Att lämna en trafikolycksplats kan vara ett eget brott enligt trafikbrottslagen.'],'aterfall']);
 const fh=p=>U('Gärningen har på annat sätt varit av särskilt hänsynslös eller farlig art',p);
 kv('grovt-vald-hot-tjansteman','BrB 17:1','våld eller hot mot tjänsteman är grovt',['valdA','hotV','hotK','hotA',fh('17 kap. 1 §')],['men','plan','flera']);
@@ -5840,11 +5840,11 @@ rk('v03-krankande-fotografering',1,'Var ska den som fotograferas i hemlighet bef
  [['På en allmän badstrand','En badstrand är inte ett sådant utrymme som anges i 4 kap. 6 a §. Gärningen kan vara ofredande eller sexuellt ofredande.'],
   ['I matsalen på en restaurang','En restaurang är inte ett sådant utrymme som anges i 4 kap. 6 a §.'],
   ['I trädgården utanför sin bostad','Bestämmelsen gäller den som är inomhus i en bostad.']]);
-rk('ran',2,'På vilka sätt kan ett rån begås enligt lagtexten? I alla fallen används våld på person eller hot som innebär eller framstår som trängande fara.','8 kap. 5 §',
- ['Gärningsmannen begår stöld med sådant våld eller hot','Gärningsmannen tvingar någon till en handling som innebär vinning för gärningsmannen och skada för den tvingade','Gärningsmannen tar eller tvingar till sig ett betalningsverktyg med avsikt att använda det för vinning','Gärningsmannen har begått stöld, anträffas på bar gärning och sätter sig till motvärn mot den som vill ta tillbaka det tillgripna'],
- [['Gärningsmannen tvingar någon att betala genom att hota med våld om en vecka','Ett sådant hot innebär inte trängande fara. Gärningen är utpressning enligt 9 kap. 4 §.'],
-  ['Gärningsmannen tvingar någon att betala genom att hota med att avslöja en hemlighet','Ett hot om menligt meddelande är olaga tvång, och gärningen är utpressning enligt 9 kap. 4 §.'],
-  ['Gärningsmannen tar en plånbok ur fickan på någon som sover på en parkbänk','Ingen har utsatts för våld eller hot, och gärningsmannen har inte försatt personen i vanmakt. Gärningen är stöld.']]);
+rk('ran',2,'Vilka av följande gärningar är rån enligt lagtexten?','8 kap. 5 §',
+ ['Att begå stöld med våld på person','Att med hot som innebär trängande fara tvinga någon till en handling som innebär vinning för gärningsmannen och skada för den tvingade','Att med våld på person ta ett betalningsverktyg med avsikt att använda det för vinning','Att efter en stöld, när man anträffas på bar gärning, med våld på person sätta sig till motvärn mot den som vill ta tillbaka det tillgripna'],
+ [['Att tvinga någon att betala genom att hota med våld om en vecka','Ett sådant hot innebär inte trängande fara. Gärningen är utpressning enligt 9 kap. 4 §.'],
+  ['Att tvinga någon att betala genom att hota med att avslöja en hemlighet','Ett hot om menligt meddelande är olaga tvång, och gärningen är utpressning enligt 9 kap. 4 §.'],
+  ['Att ta en plånbok ur fickan på någon som sover på en parkbänk','Ingen har utsatts för våld eller hot, och gärningsmannen har inte försatt personen i vanmakt. Gärningen är stöld.']]);
 rk('stold',1,'Vilka rekvisit har stöld enligt lagtexten?','8 kap. 1 §',
  ['Någon tar något olovligen','Det som tas tillhör någon annan','Gärningsmannen har uppsåt att tillägna sig det','Tillgreppet innebär skada'],
  [['Det som tas har ett värde över en viss gräns','Något lägsta värde finns inte. Värdet har betydelse för om brottet är ringa.'],
@@ -5895,7 +5895,7 @@ rk('v03-skyddande-av-brottsling',2,'Vilka handlingar är skyddande av brottsling
   ['Att vägra svara på polisens frågor om brottet','Att tiga är inte att motverka att brottet upptäcks på det sätt som 17 kap. 11 § avser.'],
   ['Att ta hand om det som har stulits för att sälja det','Det är häleri enligt 9 kap. 6 §.']]);
 rk('v04-rymning',2,'Vilka frihetsberövade kan begå brottet rymning?','17 kap. 12 §',
- ['Den som är intagen i kriminalvårdsanstalt eller i ett särskilt ungdomshem','Den som är intagen i häkte eller polisarrest i avvaktan på förpassning till anstalt eller ungdomshem','Den som är häktad på grund av misstanke om brott','Den som är tagen i förvar enligt utlänningslagen'],
+ ['Den som är intagen i kriminalvårdsanstalt eller i ett särskilt ungdomshem för sluten ungdomsvård','Den som är intagen i häkte eller polisarrest i avvaktan på förpassning till anstalt eller ungdomshem','Den som är häktad på grund av misstanke om brott','Den som är tagen i förvar enligt utlänningslagen'],
  [['Den som är gripen men varken anhållen eller häktad','Gripna räknas inte upp i 17 kap. 12 §.'],
   ['Den som är anhållen','Anhållna räknas inte upp i 17 kap. 12 §.'],
   ['Den som är omhändertagen för berusning','Det räknas inte upp i 17 kap. 12 §.']]);
@@ -5949,7 +5949,7 @@ te(2,'En man häller i hemlighet sömnmedel i sin sambos te. Hon somnar djupt in
  ['@v03-framkallande-av-fara-for-annan','Inget sägs om livsfara eller fara för svår kroppsskada. Gärningen är misshandel redan genom att hon försattes i vanmakt.'],
  ['Inget brott, eftersom hon varken fick smärta eller skada','Misshandel kan också bestå i att försätta någon i vanmakt eller något annat sådant tillstånd.']],'BrB 3:5')]);
 ny('ran',[
-te(2,'På en bar häller en man i hemlighet ett bedövande medel i en annan gästs glas. När gästen har blivit utslagen tar mannen hans plånbok och klocka.','@ran','Enligt 8 kap. 5 § tredje stycket anses det lika med våld att försätta någon i vanmakt eller annat sådant tillstånd. En stöld som begås på det sättet är därför rån.',[
+te(2,'På en bar häller en man i hemlighet ett bedövande medel i en annan gästs glas för att kunna ta hans värdesaker. När gästen har blivit utslagen tar mannen hans plånbok och klocka.','@ran','Enligt 8 kap. 5 § tredje stycket anses det lika med våld att försätta någon i vanmakt eller annat sådant tillstånd. En stöld som begås på det sättet är därför rån.',[
  ['@stold','Mannen försatte själv gästen i vanmakt för att kunna ta sakerna, och det anses lika med våld.'],
  ['@grov-stold','Sakerna togs från någons person, men eftersom mannen försatte gästen i vanmakt är gärningen rån.'],
  ['@misshandel','Att försätta någon i vanmakt är misshandel, men när det görs för att stjäla är gärningen rån.']],'BrB 8:5')]);
@@ -5959,7 +5959,7 @@ te(2,'En man säger till en bekant: ”Skriver du inte över bilen på mig berä
  ['@v03-olaga-hot','Olaga hot kräver hot om brottslig gärning. Att berätta om en otrohet är inte brottsligt.'],
  ['@bedrageri','Den bekante blev inte vilseledd utan tvingad.']],'BrB 9:4 och 4:4')]);
 ny('v03-olaga-tvang',[
-te(2,'En kvinna säger till ordföranden i en förening: ”Lämnar du inte styrelsen berättar jag för alla medlemmar att du är dömd för rattfylleri.” Domen har inget med föreningen att göra. Ordföranden avgår dagen efter.','@v03-olaga-tvang','Den som genom hot att lämna ett menligt meddelande om någon tvingar personen att göra något döms för olaga tvång, om tvånget är otillbörligt. Här finns inget samband mellan uppgiften och kravet.',[
+te(2,'En kvinna säger till ordföranden i en förening: ”Lämnar du inte styrelsen berättar jag för alla medlemmar att du är dömd för rattfylleri.” Domen har inget med föreningen att göra. Av det skälet avgår ordföranden dagen efter.','@v03-olaga-tvang','Den som genom hot att lämna ett menligt meddelande om någon tvingar personen att göra något döms för olaga tvång, om tvånget är otillbörligt. Här finns inget samband mellan uppgiften och kravet.',[
  ['@v03-olaga-hot','Olaga hot kräver hot om brottslig gärning. Här hotar hon med att sprida en uppgift.'],
  ['@v03-utpressning','Utpressning kräver att tvånget leder till vinning för gärningsmannen och skada för den tvingade.'],
  ['@ofredande','Hon tvingar ordföranden att avgå genom ett hot om menligt meddelande. Det är olaga tvång.']],'BrB 4:4')]);
@@ -5968,6 +5968,11 @@ te(3,'En man tar i smyg ett gammalt, repigt passfoto ur sin före detta sambos p
  ['@stold','Tillgreppet innebär ingen ekonomisk skada, och då är det inte stöld.'],
  ['@ringa-stold','Också ringa stöld kräver att tillgreppet innebär ekonomisk skada.'],
  ['Inget brott, eftersom fotot saknar värde','Ett olovligt tillgrepp utan ekonomisk skada är egenmäktigt förfarande.']],'BrB 8:8 och 8:1')]);
+
+// ---------- Strukna efter den oberoende granskningen av 2.11 ----------
+// Granskaren fann ett annat svar försvarbart eller att rättsläget har ändrats sedan avgörandet. Frågorna tas bort ur alla pass.
+const STRUKNA211=["En man vill ha betalt av en affärsbekant och ger en okänd pe", "En man följer efter en kvinna som går hem genom en park. Han", "En förälder badar sin ettåring i badkaret. Föräldern lämnar ", "En kvinna kliver en sommarkväll ner i en gammal eka med lågt", "En man kapar nattetid signalkablarna längs en järnväg för at", "I en gruppchatt skriver en man till en annan deltagare: ”Gå ", "Två vänner har tillbringat natten tillsammans och är påverka", "En starkt berusad 19-åring gör sällskap med en äldre man en ", "På en fest där alla är mer eller mindre alkoholpåverkade häl", "En gymnasieelev grips under en lektion. I bältet har han en ", "Någon går in i en främmande lägenhet genom en olåst dörr och", "Två poliser bryter upp en mans armar på ryggen för att sätta", "Sex eller sju ungdomar i ett gäng bestämmer sig hemma hos en", "En man slår sin sambo med knuten hand i ansiktet så att hon ", "En elev vägrar följa lärarens tillsägelser och fäller grovt ", "En man som vet att han bär på hiv har under flera år oskydda", "En man misstänks för att ha använt narkotika och blir enligt", "Vilka omständigheter har betydelse för om ett människorov är", "Vad är en utgångspunkt för bedömningen av om ett barnfridsbr"];
+for(const id of Object.keys(sets))sets[id]=sets[id].filter(q=>!STRUKNA211.some(p=>q.q.startsWith(p)));
 
 // ---------- Skäl för färre än sex typexempel, efter utbyggnaden ----------
 farre['v03-manniskoexploatering']='Fyra typexempel: de lästa avgöranden och förarbetsuttalanden som finns, och egna exempel som följer direkt av lagtextens rekvisit. Fler egna exempel skulle kräva en bedömning av grad eller av omständigheter som lagtexten inte avgör.';
@@ -6399,5 +6404,8 @@ const TV=[
  ['Åtgärden kräver alltid att den misstänkte samtycker','Tvångsmedel bygger inte på samtycke.']],s:'RB 28:3 a och 28:13'}
 ];
 
+for(let i=TV.length-1;i>=0;i--)if(STRUKNA211.some(p=>TV[i].q.startsWith(p)))TV.splice(i,1);
+const SKAL211=' Ett typexempel ströks efter den oberoende granskningen av 2.11, eftersom ett annat svar var försvarbart.';
+for(const id of ['v04-ringa-tillgrepp-av-fortskaffningsmedel','v03-vallande-till-annans-dod','v05-barnfridsbrott','v03-valdtakt'])farre[id]=(farre[id]||'Fem typexempel.')+SKAL211;
 window.BK_OVNING_DATA26={tvang:TV,checked:'2026-12-30',skipAuto:['knivbrott','grovt-knivbrott','v04-arbetsmiljobrott'],sets,farre,lawHash:{"stold":"12re47o","ringa-stold":"ezxvqs","grov-stold":"1o4zpwa","inbrottsstold":"1lslh8a","ran":"gkb4qv","grovt-ran":"ie2h2q","v03-tillgrepp-av-fortskaffningsmedel":"ki26pu","v04-ringa-tillgrepp-av-fortskaffningsmedel":"18xnk76","v03-grovt-tillgrepp-av-fortskaffningsmedel":"1wsiglq","v03-egenmaktigt-forfarande":"aewgz0","v03-grovt-egenmaktigt-forfarande":"1kdyb8i","v03-sjalvtakt":"znn1wy","v03-olovlig-energiavledning":"3uerkq","v03-grov-olovlig-energiavledning":"1pjowi8","knivbrott":"eztiga","grovt-knivbrott":"1o4fe5a","v03-mord":"12xkom","v03-drap":"103qnjx","v03-barnadrap":"p31vty","misshandel":"4jx6cq","ringa-misshandel":"nvuoyy","grov-misshandel":"doituk","synnerligen-grov-misshandel":"1tvagkh","v03-vallande-till-annans-dod":"rl7qpf","v03-grovt-vallande-till-annans-dod":"1forh93","v03-vallande-till-kroppsskada-eller-sjukdom":"1x5cm81","v03-grovt-vallande-till-kroppsskada-eller-sjukdom":"1ao36qr","v03-framkallande-av-fara-for-annan":"lzsjb3","v04-arbetsmiljobrott":"9jbmjt","skadegorelse":"otaob1","ringa-skadegorelse":"1042wlx","grov-skadegorelse":"1aq2hxn","v03-averkan":"dnqt41","v03-tagande-av-olovlig-vag":"1yiyvzs","vald-hot-tjansteman":"11slseb","grovt-vald-hot-tjansteman":"1qrsshp","v05-angrepp-mot-tjansteman":"1k2owdx","v05-grovt-angrepp-mot-tjansteman":"wga18","forolampning-tjansteman":"16v0myr","valdsamt-motstand":"1t9h2n7","v03-overgrepp-i-rattssak":"11uixd8","v03-grovt-overgrepp-i-rattssak":"1kgpjon","v03-skyddande-av-brottsling":"mqatc9","v04-grovt-skyddande-av-brottsling":"m1y6u","v04-rymning":"1gixzca","v04-grov-rymning":"11wtik6","v03-framjande-av-flykt":"1y5jom8","v04-grovt-framjande-av-rymning-eller-flykt":"wf3efq","v15-cover-overtradelse-av-myndighets-bud":"15d3mhy","v15-cover-hindrande-av-forrattning":"1at1365","v03-foregivande-av-allman-stallning":"1rybgtp","v21-foregivande-av-allman-stallning-grovt":"1l3glxp","v05-otillborligt-verkande-vid-rostning":"1mnyjbz","v05-grovt-otillborligt-verkande-vid-rostning":"16kz9c1","v06-tagande-av-otillborlig-forman-vid-rostning":"1mnyjbz","v06-brott-mot-rosthemlighet":"t11fbl","v03-manniskorov":"1khe4qa","v21-manniskorov-mindre-grovt":"1bb5eyc","v03-manniskohandel":"2azynu","v21-manniskohandel-mindre-grovt":"ugt2xi","v03-manniskoexploatering":"1t7kj4y","v04-grov-manniskoexploatering":"1o52iq8","v03-olaga-frihetsberovande":"qto98o","v15-olaga-frihetsberovande-mindre-grovt":"gevhww","v05-barnfridsbrott":"1se291g","v05-grovt-barnfridsbrott":"nxui4o","v05-ringa-barnfridsbrott":"hgh5ok","v03-grov-fridskrankning":"1lv504b","v03-grov-kvinnofridskrankning":"1lv504b","v03-olaga-forfoljelse":"9wnwu9","v15-family-aktenskapstvang":"11ma1f4","v15-family-barnaktenskapsbrott":"11ma1f4","v15-family-aktenskapsresebrott":"9d37v1","v15-family-aktenskapsresebrott-mot-barn":"9d37v1","v15-hedersfortryck":"1ip86ms","v03-olaga-tvang":"1juubgc","v03-grovt-olaga-tvang":"1cgf46h","v15-oskuldskontroll":"1919bqz","v15-intygande-av-sexuell-oskuld":"gh3rph","v03-olaga-hot":"11b8pnw","v03-grovt-olaga-hot":"skndef","v03-krankande-fotografering":"ip1cts","v03-olovlig-identitetsanvandning":"17n32yy","v03-olaga-integritetsintrang":"1wcj09b","v03-grovt-olaga-integritetsintrang":"5w2mhn","hemfridsbrott":"1igo4ky","grovt-hemfridsbrott":"bmzqyv","olaga-intrang":"1igo4ky","grovt-olaga-intrang":"bmzqyv","v15-uppmaning-till-sjalvmord":"1kbd8pp","v15-oaktsam-uppmaning-till-sjalvmord":"a2vtbx","psykiskt-vald":"4bxcxy","ofredande":"yfnzb1","v03-brytande-av-post-eller-telehemlighet":"oi7pjv","v03-intrang-i-forvar":"9n1fw","v03-olovlig-avlyssning":"15mh0fx","v15-brb4-9b":"1rh5e0w","v03-dataintrang":"1pir9ke","v03-grovt-dataintrang":"w8kcv1","bedrageri":"1n9dvm9","ringa-bedrageri":"wb3gqg","grovt-bedrageri":"29iy9v","v04-grovt-fordringsbedrageri":"2ehi9v","v05-olovlig-befattning-med-betalningsverktyg":"1yzd9nq","v05-grov-olovlig-befattning-med-betalningsverktyg":"meel3n","v04-foretagskapning":"n4e9ux","v03-utpressning":"1d9vou9","v04-ringa-utpressning":"1knvv4w","v03-grov-utpressning":"r2ai07","v03-ocker":"1qs45u4","v04-grovt-ocker":"1selgc9","v03-haleri":"1sini0s","v03-grovt-haleri":"xgfytc","v03-haleriforseelse":"1o67k5v","v04-utforselhaleri":"6z3roy","v04-grovt-utforselhaleri":"fagxme","v05-oredligt-forfarande":"d2098x","v05-svindleri":"140egj0","v05-ringa-svindleri":"v9my24","v05-grovt-svindleri":"5ffnzk","v05-ockerpantning":"9wc7s5","v03-valdtakt":"t3ar6n","v21-valdtakt-mindre-grovt":"1bz522t","v03-grov-valdtakt":"7rcrim","v03-oaktsam-valdtakt":"1lcvrx4","v03-sexuellt-overgrepp":"sdwdv3","v21-sexuellt-overgrepp-mindre-grovt":"1xnksg4","v03-grovt-sexuellt-overgrepp":"1w9uv61","v03-oaktsamt-sexuellt-overgrepp":"13mp1c3","v03-valdtakt-mot-barn":"swewmw","v03-grov-valdtakt-mot-barn":"1g5rev","v03-sexuellt-utnyttjande-av-barn":"1avxo8z","v03-sexuellt-overgrepp-mot-barn":"f3mlxb","v21-sexuellt-overgrepp-mot-barn-mindre-grovt":"1awrwtq","v04-grovt-sexuellt-overgrepp-mot-barn":"l2ihj9","v15-family-samlag-med-avkomling":"zsnaxu","v15-family-samlag-med-syskon":"zsmj7l","v03-utnyttjande-av-barn-for-sexuell-posering":"9mo0vt","v04-grovt-utnyttjande-av-barn-for-sexuell-posering":"1c74vd3","v04-utnyttjande-av-barn-genom-kop-av-sexuell-handling":"mfuuun","v21-utnyttjande-av-barn-kop-mindre-grovt":"15bjsua","v03-sexuellt-ofredande":"61s14p","v04-grovt-sexuellt-ofredande":"ul10tp","v04-sexuellt-ofredande-mot-barn":"1kpirb6","v04-grovt-sexuellt-ofredande-mot-barn":"ul10tp","v04-kontakt-for-att-traffa-ett-barn-i-sexuellt-syfte":"153nm0m","v03-kop-av-sexuell-tjanst":"117qsaq","v03-koppleri":"11nq54b","v03-grovt-koppleri":"yk0449"}};
 })();
