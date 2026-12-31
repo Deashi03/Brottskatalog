@@ -9,7 +9,7 @@ const LS='brottskatalog.ova26.';
 const read=(k,f)=>{try{const v=localStorage.getItem(LS+k);return v===null?f:JSON.parse(v);}catch{return f;}};
 const write=(k,v)=>{try{localStorage.setItem(LS+k,JSON.stringify(v));}catch{}};
 const hash=s=>{let h=5381;for(let i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))>>>0;return h.toString(36);};
-const KIND={typ:'Typexempel',grans:'Gränsdragning',straff:'Straffskala',vem:'Ansvar',atal:'Åtal',tvang:'Tvångsmedel',stadie:'Försök och förberedelse',ovrigt:'Kunskap'};
+const KIND={typ:'Typexempel',grans:'Gränsdragning',straff:'Straffskala',vem:'Ansvar',atal:'Åtal',tvang:'Tvångsmedel',stadie:'Försök och förberedelse',ovrigt:'Kunskap',rekv:'Rekvisit'};
 let crimes=[],byId={},G=null;
 
 // ---------- Frågor ----------
@@ -77,17 +77,21 @@ function tree(){
  * Inom varje grupp kommer de som senast blev fel först, sedan nya, sedan de som är dags att repetera. Lättast först i passet. */
 const PLAN={kort:{typ:2,tvang:0,rest:1},normal:{typ:2,tvang:.25,rest:3},allt:null};
 const DAYS=[1,3,7,16,35];
+const STRAFF_PER=20;
 function buildSession(ids,mode,stats,rnd=Math.random,now=Date.now()){
- const plan=PLAN[mode]===undefined?PLAN.normal:PLAN[mode],pick=[],tv=[];
+ const plan=PLAN[mode]===undefined?PLAN.normal:PLAN[mode],pick=[],tv=[],sk=[];
  const prio=q=>{const s=stats[q.id];if(!s)return 1;if(!s[2])return 0;const due=s[3]+DAYS[Math.min(Math.max(s[0],1),DAYS.length)-1]*864e5;return now>=due?2:3+(due-now)/864e5;};
  for(const id of ids){
   const all=questionsFor(id).map(q=>({q,p:prio(q),r:rnd()})).sort((a,b)=>a.p-b.p||a.q.n-b.q.n||a.r-b.r);
-  if(!plan){pick.push(...all);continue;}
+  sk.push(...all.filter(x=>x.q.t==='straff'));
+  if(!plan){pick.push(...all.filter(x=>x.q.t!=='straff'));continue;}
   const took=new Set(),take=(f,n)=>{for(const x of all){if(n<=0)break;if(!took.has(x)&&f(x.q)){took.add(x);n--;}}};
-  take(q=>q.t==='typ',plan.typ);take(q=>q.t!=='tvang',plan.rest+plan.typ-took.size);
+  take(q=>q.t==='typ',plan.typ);if(plan.rest>1)take(q=>q.t==='rekv',1);take(q=>q.t!=='tvang'&&q.t!=='straff',plan.rest+plan.typ-took.size);
   pick.push(...took);tv.push(...all.filter(x=>x.q.t==='tvang'));
  }
  if(plan&&plan.tvang&&tv.length)pick.push(...tv.sort((a,b)=>a.p-b.p||a.r-b.r).slice(0,Math.max(1,Math.round(ids.length*plan.tvang))));
+ // Högst en fråga om straffskalan per tjugo frågor i passet. Tyngdpunkten ligger på rubricering och rekvisit.
+ pick.push(...sk.sort((a,b)=>a.p-b.p||a.r-b.r).slice(0,Math.floor(pick.length/(STRAFF_PER-1))));
  return pick.sort((a,b)=>a.q.n-b.q.n||a.r-b.r).map(x=>x.q);
 }
 /** Öva tvångsmedel: fristående frågor om rättegångsbalken 23–28 kap. och JO-beslut, utan koppling till ett visst brott. */

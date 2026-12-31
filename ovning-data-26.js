@@ -502,11 +502,13 @@ sets['knivbrott']=[
  ['Inget brott, ringa fall','Det blev utgången för den som omedvetet hade en kniv med knappt fyra centimeters blad. Här var kniven större och oaktsamheten tydligare.'],
  ['Uppsåtligt brott mot knivlagen','Han hade glömt kniven. Det bedömdes som oaktsamhet.'],
  ['Inget brott, eftersom han inte hade uppsåt','Också oaktsamma innehav är straffbara.']],s:'NJA 2026 s. 117 I (Knivinnehavet I–IV)'},
-{t:'ovrigt',n:1,q:'Var gäller förbudet i 1 § första stycket knivlagen mot att inneha knivar INTE?',a:[
- ['I den egna bostaden','Förbudet gäller allmän plats, skolområde för grundskola eller gymnasium och fordon på allmän plats.'],
- ['På allmän plats','Där gäller förbudet.'],
- ['Inom skolområde där grundskole- eller gymnasieundervisning bedrivs','Där gäller förbudet.'],
- ['I fordon på allmän plats','Där gäller förbudet.']],s:'Knivlagen 1 § första stycket'},
+{t:'ovrigt',m:1,n:1,q:'På vilka av följande platser gäller förbudet i 1 § första stycket knivlagen mot att inneha knivar?',a:[
+ ['På allmän plats','Det anges i 1 § första stycket.',1],
+ ['Inom skolområde där grundskole- eller gymnasieundervisning bedrivs','Det anges i 1 § första stycket.',1],
+ ['I fordon på allmän plats','Det anges i 1 § första stycket.',1],
+ ['I den egna bostaden','Förbudet gäller på allmän plats, inom skolområde där grundskole- eller gymnasieundervisning bedrivs och i fordon på allmän plats.',0],
+ ['I en annan persons bostad','Förbudet gäller på allmän plats, inom skolområde där grundskole- eller gymnasieundervisning bedrivs och i fordon på allmän plats.',0],
+ ['På en inhägnad arbetsplats dit allmänheten inte har tillträde','Förbudet gäller på allmän plats, inom skolområde där grundskole- eller gymnasieundervisning bedrivs och i fordon på allmän plats.',0]],s:'Knivlagen 1 § första stycket'},
 {t:'vem',n:2,q:'En 19-åring förvarar en springkniv i en byrålåda hemma. Är det brott mot knivlagen?',a:[
  ['Ja, den som är under 21 år får inte inneha springknivar','Förbudet i 1 § tredje stycket gäller oavsett plats.'],
  ['Nej, förbudet i knivlagen gäller bara på allmän plats','Det gäller knivar i allmänhet. För springknivar finns ett eget förbud för den som är under 21 år.'],
@@ -1680,7 +1682,7 @@ ny('grov-skadegorelse',[
  ['Försök, förberedelse och underlåtenhet att avslöja eller förhindra brottet','Stämpling nämns inte i 12 kap. 5 §.'],
  ['Försök, förberedelse och stämpling, men inte underlåtenhet att avslöja eller förhindra brottet','Det är tvärtom: stämpling är inte straffbar, men underlåtenhet att avslöja eller förhindra brottet är det.'],
  ['Bara försök, eftersom förberedelse inte är straffbar vid brott mot egendom','Också förberedelse och underlåtenhet att avslöja eller förhindra brottet är straffbara.'],
- ['Inga, eftersom förstadier till skadegörelse inte är straffbara','Det gäller normalgraden. Vid grovt brott är försök, förberedelse och underlåtenhet att avslöja eller förhindra brottet straffbara.']],s:'BrB 12:5'}
+ ['Inga, eftersom förstadier till skadegörelse inte är straffbara','Vid grov skadegörelse är försök, förberedelse och underlåtenhet att avslöja eller förhindra brottet straffbara. Också försök till skadegörelse av normalgraden är straffbart.']],s:'BrB 12:5'}
 ]);
 
 ny('v03-averkan',[
@@ -2370,7 +2372,7 @@ ny('v03-manniskorov',[
  ['Människorov','Hovrätten ansåg att uppsåtet inte motsvarade vad lagen menar med att tvinga någon till tjänst.'],
  ['Människohandel','Det var inte åtalat som människohandel, och hovrätten dömde för olaga frihetsberövande och olaga tvång.'],
  ['Enbart olaga tvång','Mannen hade också förts bort och hållits kvar, vilket bedömdes som olaga frihetsberövande.']],s:'RH 2014:38'},
-{t:'straff',n:1,q:'Vilken straffskala har människorov som inte är mindre grovt?',a:[
+{t:'straff',n:1,q:'Vilken straffskala har människorov av normalgraden?',a:[
  ['Fängelse på viss tid, lägst fyra och högst arton år, eller på livstid','Det framgår av 4 kap. 1 § första stycket.'],
  ['Fängelse i lägst ett och högst tio år','Det är straffskalan för olaga frihetsberövande.'],
  ['Fängelse i lägst två och högst tio år','Det är straffskalan för människohandel.'],
@@ -2436,7 +2438,7 @@ ny('v03-manniskohandel',[
  ['Nej, det krävs uppsåt till åldern','För åldern räcker oaktsamhet enligt andra stycket.'],
  ['Nej, regeln gäller bara barn under femton år','Gränsen är arton år.'],
  ['Ja, ansvaret är strikt och gäller oavsett vad han kunde förstå','Det krävs åtminstone oaktsamhet i fråga om åldern.']],s:'BrB 4:1 a'},
-{t:'straff',n:1,q:'Vilken straffskala har människohandel som inte är mindre grov?',a:[
+{t:'straff',n:1,q:'Vilken straffskala har människohandel av normalgraden?',a:[
  ['Fängelse i lägst två och högst tio år','Det framgår av 4 kap. 1 a § första stycket.'],
  ['Fängelse i lägst fyra och högst arton år, eller på livstid','Det är straffskalan för människorov.'],
  ['Fängelse i högst fyra år','Det är straffskalan för människoexploatering.'],
@@ -2482,12 +2484,12 @@ ny('v03-manniskoexploatering',[
  ['Det krävs inget otillbörligt medel alls mot vuxna','Mot vuxna krävs olaga tvång, vilseledande eller utnyttjande av beroendeställning, skyddslöshet eller svår situation.'],
  ['Det räcker med oaktsamhet i alla delar','Oaktsamhet räcker bara i fråga om att offret är under arton år.'],
  ['Det finns ingen skillnad','Vid människohandel ska utnyttjandet av utsatt belägenhet allvarligt begränsa personens alternativ.']],s:'prop. 2017/18:123 s. 59'},
-{t:'straff',n:1,q:'Vilken straffskala har människoexploatering som inte är grov?',a:[
+{t:'straff',n:1,q:'Vilken straffskala har människoexploatering av normalgraden?',a:[
  ['Fängelse i högst fyra år','Det framgår av 4 kap. 1 b § första stycket.'],
  ['Böter eller fängelse i högst två år','Böter ingår inte i straffskalan.'],
  ['Fängelse i lägst två och högst tio år','Det är straffskalan för grov människoexploatering.'],
  ['Fängelse i lägst sex månader och högst fyra år','Det är straffskalan för mindre grov människohandel.']],s:'BrB 4:1 b'},
-{t:'stadie',n:2,q:'Vilka förstadier är straffbara vid människoexploatering som inte är grov?',a:[
+{t:'stadie',n:2,q:'Vilka förstadier är straffbara vid människoexploatering av normalgraden?',a:[
  ['Försök, förberedelse och stämpling','Det framgår av 4 kap. 10 § andra meningen.'],
  ['Försök, förberedelse, stämpling och underlåtenhet att avslöja eller förhindra brottet','Underlåtenhet att avslöja eller förhindra brottet gäller den grova graden.'],
  ['Bara försök','Också förberedelse och stämpling är straffbart.'],
@@ -2538,7 +2540,7 @@ ny('v03-olaga-frihetsberovande',[
  ['Nej, vårdpersonal kan inte begå olaga frihetsberövande','Bestämmelsen gäller alla. HD fann att åtgärden objektivt var ett otillåtet frihetsberövande.'],
  ['Ja, eftersom hon inte kunde lämna sitt rum','Objektivt var det ett otillåtet frihetsberövande, men HD frikände honom på grund av bristande uppsåt.'],
  ['Nej, eftersom en fåtölj inte är något lås','Att stänga in någon i ett rum på det sättet är enligt HD ett frihetsberövande. Skälet till frikännandet var bristande uppsåt.']],s:'NJA 2018 s. 1051'},
-{t:'straff',n:1,q:'Vilken straffskala har olaga frihetsberövande som inte är mindre grovt?',a:[
+{t:'straff',n:1,q:'Vilken straffskala har olaga frihetsberövande av normalgraden?',a:[
  ['Fängelse i lägst ett och högst tio år','Det framgår av 4 kap. 2 § första stycket.'],
  ['Böter eller fängelse i högst två år','Det är straffskalan för mindre grovt brott.'],
  ['Fängelse i lägst fyra och högst arton år','Det är straffskalan för människorov.'],
@@ -2898,7 +2900,7 @@ ny('v03-olaga-tvang',[
  ['När den utsatte är närstående till gärningsmannen','Åtalsregeln gäller när tvånget utövas genom hot att åtala eller ange någon för brott eller att lämna menligt meddelande om någon.'],
  ['När tvånget inte har lett till någon ekonomisk skada','Åtalsregeln gäller när tvånget utövas genom hot att åtala eller ange någon för brott eller att lämna menligt meddelande om någon.'],
  ['När den utsatte har fyllt arton år och inte själv anmäler brottet','Åtalsregeln gäller när tvånget utövas genom hot att åtala eller ange någon för brott eller att lämna menligt meddelande om någon.']],s:'BrB 4:11'},
-{t:'straff',n:1,q:'Vilken straffskala har olaga tvång som inte är grovt?',a:[
+{t:'straff',n:1,q:'Vilken straffskala har olaga tvång av normalgraden?',a:[
  ['Böter eller fängelse i högst två år','Det framgår av 4 kap. 4 § första stycket.'],
  ['Fängelse i lägst ett och högst sex år','Det är straffskalan för grovt olaga tvång.'],
  ['Böter eller fängelse i högst ett år','Straffmaximum är två år.'],
@@ -3016,7 +3018,7 @@ ny('v03-olaga-hot',[
  ['Nej, bara för misshandel, eftersom hotet ingår i den','HD dömde för båda brotten.'],
  ['Nej, bara för olaga hot, eftersom misshandeln ingår i det','HD dömde för båda brotten.'],
  ['Ja, men bara om gärningarna sker vid olika tillfällen','I HD:s fall skedde de vid samma tillfälle.']],s:'NJA 2008 s. 1010'},
-{t:'straff',n:1,q:'Vilken straffskala har olaga hot som inte är grovt?',a:[
+{t:'straff',n:1,q:'Vilken straffskala har olaga hot av normalgraden?',a:[
  ['Böter eller fängelse i högst två år','Det framgår av 4 kap. 5 § första stycket.'],
  ['Böter eller fängelse i högst ett år','Straffmaximum är två år.'],
  ['Fängelse i lägst ett och högst fyra år','Det är straffskalan för grovt olaga hot.'],
@@ -3148,7 +3150,7 @@ ny('v03-olaga-integritetsintrang',[
  ['Bara om målsäganden anger brottet till åtal och åtal dessutom är påkallat från allmän synpunkt','Villkoren är alternativa. Det räcker med ett av dem.'],
  ['Bara om åtal av särskilda skäl är påkallat från allmän synpunkt, oavsett om brottet har angetts','Det räcker att målsäganden anger brottet till åtal eller att åtal är påkallat från allmän synpunkt.'],
  ['Utan särskilda förutsättningar, eftersom brottet hör under allmänt åtal','För det här brottet gäller en särskild åtalsregel: angivelse eller att åtal är påkallat från allmän synpunkt.']],s:'BrB 4:11'},
-{t:'straff',n:1,q:'Vilken straffskala har olaga integritetsintrång som inte är grovt?',a:[
+{t:'straff',n:1,q:'Vilken straffskala har olaga integritetsintrång av normalgraden?',a:[
  ['Böter eller fängelse i högst två år','Det framgår av 4 kap. 6 c §.'],
  ['Böter eller fängelse i högst ett år','Straffmaximum är två år.'],
  ['Fängelse i lägst sex månader och högst sex år','Det är straffskalan för grovt brott.'],
@@ -3204,12 +3206,12 @@ ny('hemfridsbrott',[
  ['Nej, hemfridsbrott kan inte begås i en bostad man själv äger','Hemfridsskyddet gäller i princip oberoende av äganderätten.'],
  ['Nej, makar kan inte begå hemfridsbrott mot varandra','Det gäller så länge bostaden är gemensam, men inte när den ena har fått rätten att bo kvar.'],
  ['Ja, men bara om han bryter sig in','Det räcker att han olovligen tränger in eller stannar kvar.']],s:'RH 2009:33'},
-{t:'atal',n:2,q:'När får åklagare väcka åtal för hemfridsbrott som inte är grovt?',a:[
+{t:'atal',n:2,q:'När får åklagare väcka åtal för hemfridsbrott av normalgraden?',a:[
  ['Om målsäganden anger brottet till åtal eller om åtal är påkallat från allmän synpunkt','Det framgår av 4 kap. 11 §.'],
  ['Bara om målsäganden anger brottet till åtal och åtal dessutom är påkallat från allmän synpunkt','Villkoren är alternativa. Det räcker med ett av dem.'],
  ['Bara om åtal av särskilda skäl är påkallat från allmän synpunkt, oavsett om brottet har angetts','Det räcker att målsäganden anger brottet till åtal eller att åtal är påkallat från allmän synpunkt.'],
  ['Utan särskilda förutsättningar, eftersom brottet hör under allmänt åtal','För det här brottet gäller en särskild åtalsregel: angivelse eller att åtal är påkallat från allmän synpunkt.']],s:'BrB 4:11'},
-{t:'straff',n:1,q:'Vilken straffskala har hemfridsbrott som inte är grovt?',a:[
+{t:'straff',n:1,q:'Vilken straffskala har hemfridsbrott av normalgraden?',a:[
  ['Böter eller fängelse i högst ett år','Det framgår av 4 kap. 6 § första stycket. Fängelse infördes i straffskalan 2022.'],
  ['Böter','Det var straffskalan före 2022.'],
  ['Böter eller fängelse i högst två år','Straffmaximum är ett år.'],
@@ -3265,12 +3267,12 @@ ny('olaga-intrang',[
  ['Att gärningsmannen ska ha brutit ett lås eller tagit sig förbi en spärr','Obehörigen betyder att förfaranden med samtycke, med stöd i lag eller sedvana eller som efter en intresseavvägning inte bör vara straffbara faller utanför.'],
  ['Att gärningsmannen ska ha haft ett brottsligt syfte med att gå in','Obehörigen betyder att förfaranden med samtycke, med stöd i lag eller sedvana eller som efter en intresseavvägning inte bör vara straffbara faller utanför.'],
  ['Att platsen ska vara skyltad med förbud mot tillträde','Obehörigen betyder att förfaranden med samtycke, med stöd i lag eller sedvana eller som efter en intresseavvägning inte bör vara straffbara faller utanför.']],s:'prop. 2021/22:194 s. 41'},
-{t:'atal',n:2,q:'När får åklagare väcka åtal för olaga intrång som inte är grovt?',a:[
+{t:'atal',n:2,q:'När får åklagare väcka åtal för olaga intrång av normalgraden?',a:[
  ['Om målsäganden anger brottet till åtal eller om åtal är påkallat från allmän synpunkt','Det framgår av 4 kap. 11 §.'],
  ['Bara om målsäganden anger brottet till åtal och åtal dessutom är påkallat från allmän synpunkt','Villkoren är alternativa. Det räcker med ett av dem.'],
  ['Bara om åtal av särskilda skäl är påkallat från allmän synpunkt, oavsett om brottet har angetts','Det räcker att målsäganden anger brottet till åtal eller att åtal är påkallat från allmän synpunkt.'],
  ['Utan särskilda förutsättningar, eftersom brottet hör under allmänt åtal','För det här brottet gäller en särskild åtalsregel: angivelse eller att åtal är påkallat från allmän synpunkt.']],s:'BrB 4:11'},
-{t:'straff',n:1,q:'Vilken straffskala har olaga intrång som inte är grovt?',a:[
+{t:'straff',n:1,q:'Vilken straffskala har olaga intrång av normalgraden?',a:[
  ['Böter eller fängelse i högst ett år','Det framgår av 4 kap. 6 § andra stycket.'],
  ['Böter','Det var straffskalan före 2022.'],
  ['Böter eller fängelse i högst sex månader','Straffmaximum är ett år.'],
@@ -3545,7 +3547,7 @@ ny('v03-dataintrang',[
  ['Alltid, oavsett hur allvarligt det fullbordade brottet hade varit','Förstadier till gärningar som hade varit ringa är undantagna.'],
  ['Bara när brottet, om det hade fullbordats, skulle ha varit grovt','Det räcker att brottet inte skulle ha varit att anse som ringa.'],
  ['Aldrig, eftersom dataintrång är fullbordat redan genom intrånget','Försök och förberedelse är straffbara om brottet inte skulle ha varit ringa.']],s:'BrB 4:10'},
-{t:'straff',n:1,q:'Vilken straffskala har dataintrång som inte är grovt?',a:[
+{t:'straff',n:1,q:'Vilken straffskala har dataintrång av normalgraden?',a:[
  ['Böter eller fängelse i högst två år','Det framgår av 4 kap. 9 c § första stycket.'],
  ['Böter eller fängelse i högst sex månader','Straffmaximum är två år.'],
  ['Fängelse i lägst ett och högst åtta år','Det är straffskalan för grovt dataintrång.'],
@@ -3732,7 +3734,7 @@ ny('v05-olovlig-befattning-med-betalningsverktyg',[
  ['Försök, förberedelse och stämpling','Stämpling nämns inte för det här brottet.'],
  ['Bara försök','Också förberedelse är straffbar.'],
  ['Inga','Försök och förberedelse är straffbart.']],s:'BrB 9:11'},
-{t:'straff',n:1,q:'Vilken straffskala har olovlig befattning med betalningsverktyg som inte är grov?',a:[
+{t:'straff',n:1,q:'Vilken straffskala har olovlig befattning med betalningsverktyg av normalgraden?',a:[
  ['Böter eller fängelse i högst två år','Det framgår av 9 kap. 3 c § första stycket.'],
  ['Fängelse i högst två år','Också böter ingår i straffskalan.'],
  ['Böter eller fängelse i högst sex månader','Straffmaximum är två år.'],
@@ -3880,7 +3882,7 @@ ny('v03-ocker',[
  ['Ålder, sjukdom, fattigdom eller ensamhet','Lagtexten anger trångmål, oförstånd, lättsinne eller beroendeställning.'],
  ['Villfarelse, rädsla, okunnighet eller brådska','Villfarelse hör till bedrägeri och rädsla till utpressning.'],
  ['Skuld, missbruk, spelberoende eller arbetslöshet','De kan innebära trångmål men är inte lagens rekvisit.']],s:'BrB 9:5'},
-{t:'straff',n:1,q:'Vilken straffskala har ocker som inte är grovt?',a:[
+{t:'straff',n:1,q:'Vilken straffskala har ocker av normalgraden?',a:[
  ['Böter eller fängelse i högst två år','Det framgår av 9 kap. 5 § första stycket.'],
  ['Fängelse i högst två år','Också böter ingår i straffskalan.'],
  ['Böter eller fängelse i högst sex månader','Straffmaximum är två år.'],
@@ -5774,6 +5776,198 @@ ibq(2,'En hantverkare tar emot ett förskott på 20 000 kronor för att bygga en
  ['@bedrageri','Han vilseledde inte kunden, eftersom han avsåg att utföra arbetet när han tog emot förskottet.'],
  ['@ringa-bedrageri','Det finns inget vilseledande, och beloppet är dessutom inte ringa.'],
  ['@v05-oredligt-forfarande','Också oredligt förfarande kräver ett uppsåtligt vilseledande.']],'BrB 9:1')]);
+
+// ---------- Rekvisit: vad lagtexten kräver, som flervalsfrågor (2.11) ----------
+// Rätta alternativ är hämtade ordagrant ur lagtexten. Felaktiga alternativ hör till andra brott eller finns inte i bestämmelsen.
+const rk=(id,n,q,ref,T,F)=>ny(id,[{t:'rekv',m:1,n,q,a:[...T.map(x=>[x,'Det anges i '+ref+'.',1]),...F.map(x=>[x[0],x[1],0])],s:'BrB '+ref.replace(/^(\d+) kap\. (.+?) §.*$/,'$1:$2')}]);
+const EJ=ref=>'Det anges inte i '+ref+'.';
+rk('v03-manniskohandel',2,'Vilka otillbörliga medel anger bestämmelsen om människohandel, när offret har fyllt arton år?','4 kap. 1 a §',
+ ['Olaga tvång','Vilseledande','Utnyttjande av någons utsatta belägenhet som allvarligt begränsar personens alternativ','Annat sådant otillbörligt medel som allvarligt begränsar personens alternativ'],
+ [['Ett löfte om ersättning som sedan infrias','Ett löfte som hålls är inget otillbörligt medel. Ett falskt löfte kan däremot vara ett vilseledande.'],
+  ['Övertalning utan tvång, vilseledande eller utnyttjande','Övertalning räcker inte. Medlet ska vara otillbörligt på det sätt som 4 kap. 1 a § anger.'],
+  ['Utnyttjande av någons lättsinne','Lättsinne är ett rekvisit för ocker i 9 kap. 5 §, inte för människohandel.']]);
+rk('v03-manniskohandel',2,'För vilka ändamål ska personen exploateras enligt bestämmelsen om människohandel?','4 kap. 1 a §',
+ ['Sexuella ändamål','Avlägsnande av organ','Krigstjänst','Tvångsarbete','Annan verksamhet i en situation som innebär nödläge för den utsatte'],
+ [['Arbete utan arbetstillstånd',EJ('4 kap. 1 a §')+' Att arbeta utan tillstånd är inte i sig ett nödläge.'],
+  ['Arbete till lägre lön än vad som är vanligt i branschen',EJ('4 kap. 1 a §')+' Uppenbart orimliga villkor hör till människoexploatering i 1 b §.'],
+  ['Adoption',EJ('4 kap. 1 a §')]]);
+rk('v03-manniskohandel',1,'Vilka handlingar, så kallade handelsåtgärder, anger bestämmelsen om människohandel?','4 kap. 1 a §',
+ ['Rekryterar en person','Transporterar en person','Överför en person','Inhyser en person','Tar emot en person'],
+ [['Spärrar in en person','Att spärra in någon hör till människorov och olaga frihetsberövande i 4 kap. 1 och 2 §§.'],
+  ['Anställer en person',EJ('4 kap. 1 a §')+' En anställning kan däremot vara ett led i att rekrytera eller ta emot personen.'],
+  ['Betalar en persons resa',EJ('4 kap. 1 a §')+' Det avgörande är om personen rekryteras, transporteras, överförs, inhyses eller tas emot.']]);
+rk('v03-manniskoexploatering',2,'Vad ska personen exploateras i för att det ska vara människoexploatering?','4 kap. 1 b §',
+ ['Tvångsarbete','Arbete under uppenbart orimliga villkor','Tiggeri'],
+ [['Sexuella ändamål','Det är ett ändamål vid människohandel enligt 4 kap. 1 a §.'],
+  ['Avlägsnande av organ','Det är ett ändamål vid människohandel enligt 4 kap. 1 a §.'],
+  ['Krigstjänst','Det är ett ändamål vid människohandel enligt 4 kap. 1 a §.'],
+  ['Arbete utan arbetstillstånd',EJ('4 kap. 1 b §')]]);
+rk('v03-manniskoexploatering',2,'Vilka medel anger bestämmelsen om människoexploatering, när offret har fyllt arton år?','4 kap. 1 b §',
+ ['Olaga tvång','Vilseledande','Utnyttjande av någons beroendeställning','Utnyttjande av någons skyddslöshet','Utnyttjande av någons svåra situation'],
+ [['Utnyttjande av någons lättsinne','Lättsinne är ett rekvisit för ocker i 9 kap. 5 §.'],
+  ['Ett löfte om hög lön som sedan betalas ut','Ett löfte som hålls är inget otillbörligt medel.']]);
+rk('v03-manniskorov',2,'Vilket uppsåt ska gärningsmannen ha för att ett bortförande eller en inspärrning ska vara människorov?','4 kap. 1 §',
+ ['Att skada personen till liv eller hälsa','Att tvinga personen till tjänst','Att öva utpressning'],
+ [['Att tvinga personen att ingå äktenskap',EJ('4 kap. 1 §')+' Utan ett sådant uppsåt som anges där kan gärningen vara olaga frihetsberövande.'],
+  ['Att hindra personen från att vittna',EJ('4 kap. 1 §')+' Utan ett sådant uppsåt som anges där kan gärningen vara olaga frihetsberövande.'],
+  ['Att hålla ett barn borta från den andra vårdnadshavaren',EJ('4 kap. 1 §')+' Utan ett sådant uppsåt som anges där kan gärningen vara ett annat brott.']]);
+rk('misshandel',1,'Vad kan en misshandel bestå i enligt lagtexten?','3 kap. 5 §',
+ ['Att tillfoga någon kroppsskada','Att tillfoga någon sjukdom','Att tillfoga någon smärta','Att försätta någon i vanmakt eller något annat sådant tillstånd'],
+ [['Att framkalla allvarlig rädsla hos någon','Rädsla är inte en följd som anges i 3 kap. 5 §. Hot bedöms enligt 4 kap. 5 §.'],
+  ['Att förödmjuka någon inför andra',EJ('3 kap. 5 §')+' Det kan vara förolämpning eller ofredande.'],
+  ['Att skada någons kläder','Skada på egendom är skadegörelse enligt 12 kap. 1 §.'],
+  ['Att beröra någon mot dennes vilja utan att det gör ont',EJ('3 kap. 5 §')+' Det kan vara ofredande.']]);
+rk('v03-olaga-tvang',2,'Med vilka medel kan ett olaga tvång utövas enligt lagtexten?','4 kap. 4 §',
+ ['Misshandel eller annat våld','Hot om brottslig gärning','Hot att åtala eller ange någon för brott, om tvånget är otillbörligt','Hot att lämna menligt meddelande om någon, om tvånget är otillbörligt'],
+ [['Ihärdig övertalning',EJ('4 kap. 4 §')],
+  ['Löfte om belöning',EJ('4 kap. 4 §')],
+  ['Vilseledande','Vilseledande är medlet vid bedrägeri, inte vid olaga tvång.']]);
+rk('v03-olaga-hot',1,'Ett olaga hot ska vara ägnat att framkalla allvarlig rädsla för egen eller annans säkerhet. Säkerhet till vad, enligt lagtexten?','4 kap. 5 §',
+ ['Person','Egendom','Frihet','Frid'],
+ [['Anseende','Anseende räknas inte upp i 4 kap. 5 §. Hot om att sprida nedsättande uppgifter kan i stället vara olaga tvång, om någon tvingas till något.'],
+  ['Anställning','Anställning räknas inte upp i 4 kap. 5 §. Hotet ska dessutom avse en brottslig gärning.']]);
+rk('psykiskt-vald',2,'Vilka former av kränkningar anger bestämmelsen om psykiskt våld?','4 kap. 7 b §',
+ ['Beskyllning','Nedsättande uttalande','Förödmjukande beteende','Otillbörligt hot','Otillbörligt tvång','Otillbörlig övervakning'],
+ [['Slag och sparkar','Fysiskt våld är misshandel enligt 3 kap. 5 § och räknas inte upp i 4 kap. 7 b §.'],
+  ['Skada på personens egendom','Det är skadegörelse enligt 12 kap. 1 § och räknas inte upp i 4 kap. 7 b §.']]);
+rk('v03-olaga-integritetsintrang',2,'Vilka slags bilder eller uppgifter omfattas av bestämmelsen om olaga integritetsintrång?','4 kap. 6 c §',
+ ['Bild på eller annan uppgift om någons sexualliv','Bild på eller annan uppgift om någons hälsotillstånd','Bild på eller annan uppgift om att någon har utsatts för ett brott som innefattar ett angrepp mot person, frihet eller frid','Bild på någon som befinner sig i en mycket utsatt situation','Bild på någons helt eller delvis nakna kropp'],
+ [['Uppgift om någons ekonomi',EJ('4 kap. 6 c §')],
+  ['Uppgift om någons politiska åsikter',EJ('4 kap. 6 c §')],
+  ['Uppgift om att någon har dömts för brott',EJ('4 kap. 6 c §')+' Det kan däremot vara förtal.']]);
+rk('v03-krankande-fotografering',1,'Var ska den som fotograferas i hemlighet befinna sig för att det ska vara kränkande fotografering?','4 kap. 6 a §',
+ ['Inomhus i en bostad','På en toalett','I ett omklädningsrum'],
+ [['På en allmän badstrand','En badstrand är inte ett sådant utrymme som anges i 4 kap. 6 a §. Gärningen kan vara ofredande eller sexuellt ofredande.'],
+  ['I matsalen på en restaurang','En restaurang är inte ett sådant utrymme som anges i 4 kap. 6 a §.'],
+  ['I trädgården utanför sin bostad','Bestämmelsen gäller den som är inomhus i en bostad.']]);
+rk('ran',2,'På vilka sätt kan ett rån begås enligt lagtexten? I alla fallen används våld på person eller hot som innebär eller framstår som trängande fara.','8 kap. 5 §',
+ ['Gärningsmannen begår stöld med sådant våld eller hot','Gärningsmannen tvingar någon till en handling som innebär vinning för gärningsmannen och skada för den tvingade','Gärningsmannen tar eller tvingar till sig ett betalningsverktyg med avsikt att använda det för vinning','Gärningsmannen har begått stöld, anträffas på bar gärning och sätter sig till motvärn mot den som vill ta tillbaka det tillgripna'],
+ [['Gärningsmannen tvingar någon att betala genom att hota med våld om en vecka','Ett sådant hot innebär inte trängande fara. Gärningen är utpressning enligt 9 kap. 4 §.'],
+  ['Gärningsmannen tvingar någon att betala genom att hota med att avslöja en hemlighet','Ett hot om menligt meddelande är olaga tvång, och gärningen är utpressning enligt 9 kap. 4 §.'],
+  ['Gärningsmannen tar en plånbok ur fickan på någon som sover på en parkbänk','Ingen har utsatts för våld eller hot, och gärningsmannen har inte försatt personen i vanmakt. Gärningen är stöld.']]);
+rk('stold',1,'Vilka rekvisit har stöld enligt lagtexten?','8 kap. 1 §',
+ ['Någon tar något olovligen','Det som tas tillhör någon annan','Gärningsmannen har uppsåt att tillägna sig det','Tillgreppet innebär skada'],
+ [['Det som tas har ett värde över en viss gräns','Något lägsta värde finns inte. Värdet har betydelse för om brottet är ringa.'],
+  ['Tillgreppet sker i hemlighet','Det krävs inte. Också ett öppet tillgrepp är stöld.'],
+  ['Våld eller hot används','Då kan gärningen vara rån enligt 8 kap. 5 §.'],
+  ['Gärningsmannen tar sig in i ett låst utrymme','Det krävs inte. Intrång i bostad gör brottet till inbrottsstöld enligt 4 a §.']]);
+rk('bedrageri',1,'Vilka rekvisit har bedrägeri enligt första stycket i bestämmelsen?','9 kap. 1 §',
+ ['Ett vilseledande','Någon förmås till en handling eller underlåtenhet','Vinning för gärningsmannen','Skada för den vilseledde eller någon i vars ställe denne är'],
+ [['Olaga tvång','Tvång är medlet vid utpressning enligt 9 kap. 4 §.'],
+  ['Utnyttjande av någons trångmål eller oförstånd','Det är rekvisit för ocker enligt 9 kap. 5 §.'],
+  ['Att gärningsmannen har fått ett förtroendeuppdrag',EJ('9 kap. 1 §')+' Missbruk av förtroendeställning hör till trolöshet mot huvudman.']]);
+rk('v03-ocker',2,'Vad hos den andra parten ska gärningsmannen utnyttja för att det ska vara ocker enligt första stycket?','9 kap. 5 §',
+ ['Trångmål','Oförstånd','Lättsinne','Beroendeställning'],
+ [['En villfarelse som gärningsmannen själv har framkallat','Den som vilseleder någon begår bedrägeri enligt 9 kap. 1 §.'],
+  ['Rädsla för ett hot som gärningsmannen har uttalat','Den som tvingar fram en förmån genom hot begår utpressning enligt 9 kap. 4 §.']]);
+rk('v03-valdtakt',2,'Lagtexten anger att en person aldrig kan anses delta frivilligt om gärningsmannen otillbörligt utnyttjar att personen befinner sig i en särskilt utsatt situation. Vilka orsaker till en sådan situation räknar lagtexten upp?','6 kap. 1 §',
+ ['Medvetslöshet','Sömn','Allvarlig rädsla','Berusning eller annan drogpåverkan','Psykisk störning'],
+ [['Att personen är under arton år','Åldern räknas inte upp i 6 kap. 1 §. För barn finns särskilda bestämmelser i 4–6 §§.'],
+  ['Att personen är gift med någon annan',EJ('6 kap. 1 §')],
+  ['Att personen har ångrat sig efteråt','Frivilligheten bedöms vid gärningen. Ånger i efterhand räknas inte upp i 6 kap. 1 §.']]);
+rk('v03-valdtakt',2,'Lagtexten anger att en person aldrig kan anses delta frivilligt om deltagandet är en följd av vissa medel. Vilka?','6 kap. 1 §',
+ ['Misshandel eller annat våld','Hot om brottslig gärning','Hot om att åtala eller ange någon annan för brott','Hot om att lämna ett menligt meddelande om någon annan'],
+ [['Löfte om betalning','Det räknas inte upp i 6 kap. 1 §. Ersättning för en sexuell handling bedöms enligt 9 och 11 §§.'],
+  ['Upprepad övertalning','Det räknas inte upp i 6 kap. 1 §. Om deltagandet är frivilligt får då bedömas efter omständigheterna.'],
+  ['Löfte om en fortsatt relation','Det räknas inte upp i 6 kap. 1 §. Om deltagandet är frivilligt får då bedömas efter omständigheterna.']]);
+rk('v03-valdtakt-mot-barn',3,'När gäller bestämmelsen om våldtäkt mot barn också ett barn som har fyllt femton men inte arton år?','6 kap. 4 §',
+ ['När barnet är avkomling till gärningsmannen','När barnet står under fostran av eller har ett liknande förhållande till gärningsmannen','När gärningsmannen ska svara för barnets vård eller tillsyn på grund av en myndighets beslut','När gärningsmannen otillbörligt utnyttjar att barnet har en nedsatt förmåga att värna sin sexuella integritet'],
+ [['När gärningsmannen är mer än fem år äldre än barnet','Någon sådan åldersregel finns inte i 6 kap. 4 §.'],
+  ['När barnet har fått ersättning för handlingen','Det bedöms som utnyttjande av barn genom köp av sexuell handling enligt 6 kap. 9 §.']]);
+rk('v03-sexuellt-ofredande',1,'Vilka handlingar mot en vuxen är sexuellt ofredande enligt lagtexten?','6 kap. 10 §',
+ ['Att blotta sig för någon på ett sätt som är ägnat att väcka obehag','Att genom ord eller handlande ofreda någon på ett sätt som är ägnat att kränka personens sexuella integritet'],
+ [['Att genomföra en sexuell handling med någon som inte deltar frivilligt','Det är sexuellt övergrepp eller våldtäkt enligt 6 kap. 1 och 2 §§.'],
+  ['Att betala någon för en sexuell handling','Det är köp av sexuell handling enligt 6 kap. 11 §.'],
+  ['Att i hemlighet filma någon i ett omklädningsrum','Det är kränkande fotografering enligt 4 kap. 6 a §.'],
+  ['Att sprida en nakenbild på någon utan samtycke','Det är olaga integritetsintrång enligt 4 kap. 6 c §.']]);
+rk('vald-hot-tjansteman',2,'I vilka situationer är ett angrepp med våld eller hot om brottslig gärning mot en tjänsteman brottet våld eller hot mot tjänsteman?','17 kap. 1 §',
+ ['Vid tjänstemannens myndighetsutövning','För att tvinga fram en åtgärd vid myndighetsutövningen','För att hindra en åtgärd vid myndighetsutövningen','För att hämnas för en åtgärd vid myndighetsutövningen','Mot en tidigare tjänsteman för vad han eller hon har gjort vid myndighetsutövningen'],
+ [['På grund av en privat tvist med tjänstemannen','Angreppet ska ha samband med myndighetsutövningen. Annars bedöms det som till exempel misshandel eller olaga hot.'],
+  ['När tjänstemannen är ledig, utan något samband med tjänsten','Angreppet ska ha samband med myndighetsutövningen.']]);
+rk('vald-hot-tjansteman',2,'Vilka yrkesgrupper skyddas som utövare av viss samhällsnyttig funktion mot våld, hot och angrepp enligt 17 kap. 1 och 2 §§?','17 kap. 5 §',
+ ['Hälso- och sjukvårdspersonal','Socialtjänstpersonal','Räddningstjänstpersonal','Utbildningspersonal inom skolväsendet och högskolan'],
+ [['Butikspersonal',EJ('17 kap. 5 §')],
+  ['Journalister',EJ('17 kap. 5 §')],
+  ['Taxiförare',EJ('17 kap. 5 §')]]);
+rk('v03-skyddande-av-brottsling',2,'Vilka handlingar är skyddande av brottsling enligt lagtexten?','17 kap. 11 §',
+ ['Att dölja den som har begått brott','Att hjälpa den som har begått brott att komma undan','Att undanröja bevis','Att på annat liknande sätt motverka att brottet upptäcks eller att någon lagförs för det'],
+ [['Att låta bli att anmäla ett brott som man känner till','Ren passivitet räknas inte upp i 17 kap. 11 §.'],
+  ['Att vägra svara på polisens frågor om brottet','Att tiga är inte att motverka att brottet upptäcks på det sätt som 17 kap. 11 § avser.'],
+  ['Att ta hand om det som har stulits för att sälja det','Det är häleri enligt 9 kap. 6 §.']]);
+rk('v04-rymning',2,'Vilka frihetsberövade kan begå brottet rymning?','17 kap. 12 §',
+ ['Den som är intagen i kriminalvårdsanstalt eller i ett särskilt ungdomshem','Den som är intagen i häkte eller polisarrest i avvaktan på förpassning till anstalt eller ungdomshem','Den som är häktad på grund av misstanke om brott','Den som är tagen i förvar enligt utlänningslagen'],
+ [['Den som är gripen men varken anhållen eller häktad','Gripna räknas inte upp i 17 kap. 12 §.'],
+  ['Den som är anhållen','Anhållna räknas inte upp i 17 kap. 12 §.'],
+  ['Den som är omhändertagen för berusning','Det räknas inte upp i 17 kap. 12 §.']]);
+rk('hemfridsbrott',1,'Var kan ett hemfridsbrott begås enligt lagtexten?','4 kap. 6 §',
+ ['I någon annans bostad','I ett annat liknande boende','I en trädgård som tillhör bostaden','På en gårdsplan som tillhör bostaden'],
+ [['I trapphuset i ett flerfamiljshus','Gemensamma utrymmen i flerfamiljshus skyddas av bestämmelsen om olaga intrång i andra stycket.'],
+  ['På ett kontor','Intrång i andra byggnader än bostäder är olaga intrång enligt andra stycket.'],
+  ['På ett fartyg som inte är någons bostad','Det är olaga intrång enligt andra stycket.']]);
+rk('v03-tagande-av-olovlig-vag',1,'Över vilken mark ska någon olovligen ha färdats, på annat än väg, för att det ska vara tagande av olovlig väg?','12 kap. 4 §',
+ ['Tomt','Plantering','Annan mark som kan skadas av färden'],
+ [['En enskild väg som ägaren har stängt för trafik','Brottet gäller färd på annat än väg.'],
+  ['Skogsmark som inte kan skadas av färden','Marken ska vara tomt, plantering eller annan mark som kan skadas av färden.'],
+  ['En allmän parkeringsplats','Det är varken tomt, plantering eller mark som kan skadas av färden.']]);
+rk('v03-dataintrang',2,'Vilka olovliga åtgärder med en uppgift som är avsedd för automatiserad behandling är dataintrång?','4 kap. 9 c §',
+ ['Att bereda sig tillgång till uppgiften','Att ändra uppgiften','Att utplåna uppgiften','Att blockera uppgiften','Att föra in uppgiften i register','Att genom någon annan liknande åtgärd allvarligt störa eller hindra användningen av uppgiften'],
+ [['Att berätta för någon annan om en uppgift som man har haft rätt att ta del av','Det räknas inte upp i 4 kap. 9 c §. Det kan vara brott mot tystnadsplikt.'],
+  ['Att köpa en begagnad dator där den förre ägarens filer ligger kvar','Det räknas inte upp i 4 kap. 9 c §. Brottet kräver en olovlig åtgärd med uppgiften.']]);
+rk('v03-grov-fridskrankning',2,'Vilka rekvisit har grov fridskränkning enligt lagtexten?','4 kap. 4 a §',
+ ['Gärningarna begås mot en närstående eller tidigare närstående person','Gärningarna är brott enligt 3–6 eller 12 kap. brottsbalken eller 24 § lagen om kontaktförbud, eller straffbara förstadier till sådana brott','Var och en av gärningarna har utgjort led i en upprepad kränkning av personens integritet','Gärningarna har varit ägnade att allvarligt skada personens självkänsla'],
+ [['Gärningarna har begåtts i en gemensam bostad',EJ('4 kap. 4 a §')],
+  ['Minst en av gärningarna är ett grovt brott',EJ('4 kap. 4 a §')],
+  ['Gärningsmannen är en man och den utsatta en kvinna','Det gäller grov kvinnofridskränkning enligt andra stycket.']]);
+rk('v03-olaga-forfoljelse',2,'Vilka av följande brott kan ingå i en olaga förföljelse enligt lagtexten?','4 kap. 4 b §',
+ ['Misshandel','Olaga hot','Ofredande','Hemfridsbrott','Skadegörelse'],
+ [['Stöld','Stöld räknas inte upp i 4 kap. 4 b §.'],
+  ['Bedrägeri','Bedrägeri räknas inte upp i 4 kap. 4 b §.'],
+  ['Våldtäkt','Våldtäkt räknas inte upp i 4 kap. 4 b §. Av sexualbrotten nämns bara sexuellt ofredande.']]);
+rk('v05-barnfridsbrott',2,'Vilka av följande brott kan ett barnfridsbrott avse, när barnet har bevittnat gärningen?','4 kap. 3 §',
+ ['Misshandel','Olaga hot','Våldtäkt','Skadegörelse','Ofredande'],
+ [['Förolämpning','Förolämpning räknas inte upp i 4 kap. 3 §.'],
+  ['Stöld','Stöld räknas inte upp i 4 kap. 3 §.'],
+  ['Ringa skadegörelse','Av skadegörelsebrotten räknas bara skadegörelse och grov skadegörelse upp i 4 kap. 3 §.']]);
+rk('ringa-bedrageri',1,'Vad räknar lagtexten upp som sådant man kan tillgodogöra sig utan att göra rätt för sig, så att det är ringa bedrägeri enligt andra stycket?','9 kap. 2 §',
+ ['Husrum','Förtäring','Transport','Tillträde till föreställning'],
+ [['Varor som tas från en hylla i en butik','Att ta varor utan att betala är ett tillgrepp och bedöms som stöld eller ringa stöld.'],
+  ['Ett lån från en bank','Ett lån tillhandahålls inte under förutsättning av kontant betalning. Den som lurar till sig ett lån begår bedrägeri enligt 1 §.']]);
+rk('v03-egenmaktigt-forfarande',2,'Vilka handlingar är egenmäktigt förfarande enligt lagtexten?','8 kap. 8 §',
+ ['Att, i annat fall än som anges i kapitlet, olovligen ta och bruka eller på annat sätt tillgripa något','Att utan tillgrepp olovligen rubba någons besittning, till exempel genom att fästa eller bryta ett lås, så att skada eller olägenhet uppstår','Att med våld eller hot om våld hindra någon från att utöva sin rätt att hålla kvar eller ta något'],
+ [['Att ta något med uppsåt att tillägna sig det, så att ägaren lider skada','Det är stöld enligt 8 kap. 1 §.'],
+  ['Att vägra lämna tillbaka något som man har lånat','Den som redan har saken i sin besittning tillgriper den inte. Gärningen kan vara olovligt förfogande.'],
+  ['Att förstöra någon annans sak','Det är skadegörelse enligt 12 kap. 1 §.']]);
+rk('v03-overgrepp-i-rattssak',2,'Vilka åtgärder skyddas mot angrepp med våld eller hot om våld genom bestämmelsen om övergrepp i rättssak?','17 kap. 10 §',
+ ['Att någon har gjort en anmälan','Att någon har fört talan','Att någon har avlagt vittnesmål','Att någon annars har avgett utsaga vid förhör hos en domstol eller annan myndighet'],
+ [['Att någon har kritiserat en dom i sociala medier',EJ('17 kap. 10 §')+' Angreppet kan vara ett annat brott, till exempel olaga hot.'],
+  ['Att någon har vägrat betala en privat skuld',EJ('17 kap. 10 §')+' Angreppet kan vara ett annat brott, till exempel utpressning.']]);
+
+// ---------- Begrepp i rekvisiten: vanmakt, menligt meddelande och skada (2.11) ----------
+ny('misshandel',[
+te(2,'En man häller i hemlighet sömnmedel i sin sambos te. Hon somnar djupt inom en halvtimme och vaknar efter tio timmar, utan smärta och utan men.','@misshandel','Att försätta någon i vanmakt eller något annat sådant tillstånd är misshandel enligt 3 kap. 5 §, också när ingen smärta eller skada uppstår.',[
+ ['@ofredande','Att försätta någon i vanmakt anges uttryckligen som misshandel i 3 kap. 5 §.'],
+ ['@v03-framkallande-av-fara-for-annan','Inget sägs om livsfara eller fara för svår kroppsskada. Gärningen är misshandel redan genom att hon försattes i vanmakt.'],
+ ['Inget brott, eftersom hon varken fick smärta eller skada','Misshandel kan också bestå i att försätta någon i vanmakt eller något annat sådant tillstånd.']],'BrB 3:5')]);
+ny('ran',[
+te(2,'På en bar häller en man i hemlighet ett bedövande medel i en annan gästs glas. När gästen har blivit utslagen tar mannen hans plånbok och klocka.','@ran','Enligt 8 kap. 5 § tredje stycket anses det lika med våld att försätta någon i vanmakt eller annat sådant tillstånd. En stöld som begås på det sättet är därför rån.',[
+ ['@stold','Mannen försatte själv gästen i vanmakt för att kunna ta sakerna, och det anses lika med våld.'],
+ ['@grov-stold','Sakerna togs från någons person, men eftersom mannen försatte gästen i vanmakt är gärningen rån.'],
+ ['@misshandel','Att försätta någon i vanmakt är misshandel, men när det görs för att stjäla är gärningen rån.']],'BrB 8:5')]);
+ny('v03-utpressning',[
+te(2,'En man säger till en bekant: ”Skriver du inte över bilen på mig berättar jag för din fru om din otrohet.” Mannen har inget anspråk på bilen. Den bekante skriver över bilen på honom.','@v03-utpressning','Ett hot att lämna ett menligt meddelande om någon är olaga tvång när tvånget är otillbörligt. När tvånget leder till vinning för gärningsmannen och skada för den tvingade är gärningen utpressning enligt 9 kap. 4 §.',[
+ ['@v03-olaga-tvang','Medlet är olaga tvång, men eftersom tvånget ledde till vinning och skada är brottet utpressning.'],
+ ['@v03-olaga-hot','Olaga hot kräver hot om brottslig gärning. Att berätta om en otrohet är inte brottsligt.'],
+ ['@bedrageri','Den bekante blev inte vilseledd utan tvingad.']],'BrB 9:4 och 4:4')]);
+ny('v03-olaga-tvang',[
+te(2,'En kvinna säger till ordföranden i en förening: ”Lämnar du inte styrelsen berättar jag för alla medlemmar att du är dömd för rattfylleri.” Domen har inget med föreningen att göra. Ordföranden avgår dagen efter.','@v03-olaga-tvang','Den som genom hot att lämna ett menligt meddelande om någon tvingar personen att göra något döms för olaga tvång, om tvånget är otillbörligt. Här finns inget samband mellan uppgiften och kravet.',[
+ ['@v03-olaga-hot','Olaga hot kräver hot om brottslig gärning. Här hotar hon med att sprida en uppgift.'],
+ ['@v03-utpressning','Utpressning kräver att tvånget leder till vinning för gärningsmannen och skada för den tvingade.'],
+ ['@ofredande','Hon tvingar ordföranden att avgå genom ett hot om menligt meddelande. Det är olaga tvång.']],'BrB 4:4')]);
+ny('v03-egenmaktigt-forfarande',[
+te(3,'En man tar i smyg ett gammalt, repigt passfoto ur sin före detta sambos plånbok och behåller det. Fotot saknar helt ekonomiskt värde.','@v03-egenmaktigt-forfarande','Stöld kräver att tillgreppet innebär skada, alltså en ekonomisk skada. När det som tas saknar ekonomiskt värde är det olovliga tillgreppet egenmäktigt förfarande.',[
+ ['@stold','Tillgreppet innebär ingen ekonomisk skada, och då är det inte stöld.'],
+ ['@ringa-stold','Också ringa stöld kräver att tillgreppet innebär ekonomisk skada.'],
+ ['Inget brott, eftersom fotot saknar värde','Ett olovligt tillgrepp utan ekonomisk skada är egenmäktigt förfarande.']],'BrB 8:8 och 8:1')]);
 
 // ---------- Skäl för färre än sex typexempel, efter utbyggnaden ----------
 farre['v03-manniskoexploatering']='Fyra typexempel: de lästa avgöranden och förarbetsuttalanden som finns, och egna exempel som följer direkt av lagtextens rekvisit. Fler egna exempel skulle kräva en bedömning av grad eller av omständigheter som lagtexten inte avgör.';
