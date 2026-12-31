@@ -1722,11 +1722,15 @@ ny('grov-skadegorelse',[
  [skg,'Det mycket höga värdet talar för grovt brott.'],
  ['@v15-olovligt-brkande','Han förstörde maskinen.'],
  ['Sabotage','Sabotage gäller egendom av avsevärd betydelse för rikets försvar, folkförsörjning, rättsskipning, förvaltning eller allmän ordning och säkerhet.']],s:'BrB 12:3'},
-{t:'ovrigt',n:1,q:'Vilka omständigheter ska särskilt beaktas vid bedömningen av om en skadegörelse är grov?',a:[
- ['Betydande fara för någons liv eller hälsa, att skadan drabbat sak av stor kulturell eller ekonomisk betydelse eller annars är synnerligen kännbar, eller att gärningen varit av särskilt hänsynslös art','Det är uppräkningen i 12 kap. 3 § andra stycket.'],
- ['Att gärningen begåtts nattetid','Det nämns inte i paragrafen.'],
- ['Att gärningsmannen är tidigare dömd','Återfall påverkar straffet, inte rubriceringen.'],
- ['Att skadan överstiger ett prisbasbelopp','Värdet är en av flera omständigheter, och lagen anger inget belopp.']],s:'BrB 12:3'},
+{t:'ovrigt',m:1,n:2,q:'Vilka av följande omständigheter ska enligt lagtexten särskilt beaktas vid bedömningen av om en skadegörelse är grov?',a:[
+ ['Gärningen har medfört betydande fara för någons liv eller hälsa','Det är den första omständigheten i 12 kap. 3 § andra stycket.',1],
+ ['Skadan har drabbat en sak av stor kulturell betydelse','Sak av stor kulturell eller ekonomisk betydelse nämns i 12 kap. 3 § andra stycket.',1],
+ ['Skadan har drabbat en sak av stor ekonomisk betydelse','Sak av stor kulturell eller ekonomisk betydelse nämns i 12 kap. 3 § andra stycket.',1],
+ ['Skadan är på annat sätt synnerligen kännbar','Lagtexten nämner att skadan ”annars är synnerligen kännbar”. Det tar sikte på hur hårt skadan drabbar den enskilde.',1],
+ ['Gärningen har varit av särskilt hänsynslös art','Det är den sista omständigheten i 12 kap. 3 § andra stycket.',1],
+ ['Gärningen har ingått i en brottslighet som utövats systematiskt','Det är en omständighet som räknas upp vid bland annat grovt bedrägeri, men den står inte i 12 kap. 3 §. Den kan ändå vägas in i helhetsbedömningen.',0],
+ ['Gärningen har begåtts efter intrång i någons bostad','Intrång i bostad är avgörande för inbrottsstöld i 8 kap. Det står inte i 12 kap. 3 §.',0],
+ ['Motivet har varit att kränka någon på grund av till exempel hudfärg eller trosbekännelse','Ett sådant motiv är en försvårande omständighet vid bedömningen av straffvärdet enligt 29 kap. 2 §. Det avgör inte rubriceringen enligt 12 kap. 3 §.',0]],s:'BrB 12:3'},
 {t:'grans',n:3,q:'Någon orsakar avsevärd skada på annans egendom genom en brand, men utan sådan fara för andra människor eller för omfattande förstörelse som krävs för mordbrand. Vilket brott kan det enligt förarbetena i stället bli?',a:[
  [gskg,'Skada genom brand eller explosion utan den fara som krävs för mordbrand eller allmänfarlig ödeläggelse kan föranleda ansvar för grov skadegörelse.'],
  ['Mordbrand','Mordbrand kräver fara för annans liv eller hälsa eller för omfattande förstörelse av annans egendom.'],

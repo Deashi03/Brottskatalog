@@ -62,7 +62,7 @@ const SRC={p:'Typexempel ur praxis',f:'Typexempel ur förarbetena',e:'Eget typex
 function questionsFor(id){
  if(cache[id])return cache[id];
  const c=byId[id];if(!c||!D.sets[id])return [];
- return cache[id]=D.sets[id].concat(autoQuestions(c),tvangQuestions(c)).map(q=>({...q,crime:id,id:id+':'+(q.auto?'auto'+q.auto:hash(q.q))}));
+ return cache[id]=D.sets[id].concat(autoQuestions(c)).map(q=>({...q,crime:id,id:id+':'+(q.auto?'auto'+q.auto:hash(q.q))}));
 }
 /** Lagar, kapitel och brott som har frågor, i samma ordning som fliken Lagar. */
 function tree(){
@@ -72,20 +72,22 @@ function tree(){
   return {law:l,crimes:cs,chapters};
  }).filter(Boolean);
 }
-/** Väljer frågor per brott: minst två typexempel, en fråga om tvångsmedel och sedan övriga frågor.
+/** Väljer frågor per brott: minst två typexempel och sedan övriga frågor. Frågor om tvångsmedel är få:
+ * högst en per fyra valda brott i Normal, inga i Kort, alla i Allt.
  * Inom varje grupp kommer de som senast blev fel först, sedan nya, sedan de som är dags att repetera. Lättast först i passet. */
-const PLAN={kort:{typ:2,tvang:0,rest:1},normal:{typ:2,tvang:1,rest:3},allt:null};
+const PLAN={kort:{typ:2,tvang:0,rest:1},normal:{typ:2,tvang:.25,rest:3},allt:null};
 const DAYS=[1,3,7,16,35];
 function buildSession(ids,mode,stats,rnd=Math.random,now=Date.now()){
- const plan=PLAN[mode]===undefined?PLAN.normal:PLAN[mode],pick=[];
+ const plan=PLAN[mode]===undefined?PLAN.normal:PLAN[mode],pick=[],tv=[];
  const prio=q=>{const s=stats[q.id];if(!s)return 1;if(!s[2])return 0;const due=s[3]+DAYS[Math.min(Math.max(s[0],1),DAYS.length)-1]*864e5;return now>=due?2:3+(due-now)/864e5;};
  for(const id of ids){
   const all=questionsFor(id).map(q=>({q,p:prio(q),r:rnd()})).sort((a,b)=>a.p-b.p||a.q.n-b.q.n||a.r-b.r);
   if(!plan){pick.push(...all);continue;}
   const took=new Set(),take=(f,n)=>{for(const x of all){if(n<=0)break;if(!took.has(x)&&f(x.q)){took.add(x);n--;}}};
-  take(q=>q.t==='typ',plan.typ);take(q=>q.t==='tvang',plan.tvang);take(q=>q.t!=='tvang',plan.rest+plan.typ+plan.tvang-took.size);take(()=>true,plan.rest+plan.typ+plan.tvang-took.size);
-  pick.push(...took);
+  take(q=>q.t==='typ',plan.typ);take(q=>q.t!=='tvang',plan.rest+plan.typ-took.size);
+  pick.push(...took);tv.push(...all.filter(x=>x.q.t==='tvang'));
  }
+ if(plan&&plan.tvang&&tv.length)pick.push(...tv.sort((a,b)=>a.p-b.p||a.r-b.r).slice(0,Math.max(1,Math.round(ids.length*plan.tvang))));
  return pick.sort((a,b)=>a.q.n-b.q.n||a.r-b.r).map(x=>x.q);
 }
 /** Öva tvångsmedel: fristående frågor om rättegångsbalken 23–28 kap. och JO-beslut, utan koppling till ett visst brott. */
@@ -210,32 +212,39 @@ function readView(){
    (c.law?'<h3>Lagtext</h3><p class="law">'+esc(c.law)+'</p>':'')+
    ((c.elements||[]).length?'<h3>Rekvisit</h3><ul>'+c.elements.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'')+
    (rel.length?'<h3>Närliggande brott</h3><p>'+esc(rel.join(', '))+'</p>':'')+
-   '<button type="button" data-ova-go="#brott/'+esc(c.id)+'">Öppna hela kortet</button></article>';}).join('');
+   '<button type="button" data-open="'+esc(c.id)+'">Öppna hela kortet</button></article>';}).join('');
  return '<main class="page ova26"><div class="detail-header"><button type="button" class="back-button" data-ova-go="#ova">'+H.ic('arrow-left')+' Välj brott</button></div>'+
   '<h1 class="lag25-title">Läs in dig</h1><p class="lag25-sub">'+ids.length+' brott. Läs korten och starta när du är redo.</p>'+cards+
   '</main><div class="ova26-bar"><button type="button" class="ova26-start" data-ova-start>Starta övning</button></div>';
 }
+/** En fråga med m:1 är en flervalsfråga: varje alternativ har ett tredje fält som säger om det stämmer, och alla rätta ska markeras. */
+const optsOf=q=>shuffle(q.a.map((a,i)=>({text:label(a[0]),why:a[1],ok:q.m?!!a[2]:i===0})));
+const rightText=q=>q.m?q.a.filter(a=>a[2]).map(a=>label(a[0])).join('; '):label(q.a[0][0]);
 function start(qs){
- S={qs:qs.map(q=>({q,opts:shuffle(q.a.map((a,i)=>({text:label(a[0]),why:a[1],ok:i===0})))})),i:0,chosen:null,all:false,right:0,streak:0,missed:[]};
+ S={qs:qs.map(q=>({q,opts:optsOf(q)})),n:qs.length,i:0,chosen:null,marks:new Set(),all:false,right:0,streak:0,missed:[]};
  if(location.hash!=='#ova/pass')location.hash='#ova/pass';else render();
 }
 function sessionView(){
- const x=S.qs[S.i],q=x.q,c=byId[q.crime],done=S.chosen!==null,pick=done?x.opts[S.chosen]:null,right=x.opts.find(o=>o.ok);
- const opts=x.opts.map((o,i)=>{const cls=!done?'':o.ok?'ok':i===S.chosen?'bad':'dim';
-  return '<button type="button" class="ova26-opt '+cls+'" data-ova-answer="'+i+'"'+(done?' aria-disabled="true"':'')+'><span>'+esc(o.text)+'</span>'+(done&&o.ok?H.ic('check-circle'):done&&i===S.chosen?H.ic('x'):'')+'</button>'+
-   (done&&S.all&&i!==S.chosen&&!o.ok?'<p class="ova26-why">'+esc(o.why)+'</p>':'');}).join('');
- const fb=!done?'':'<div class="ova26-fb '+(pick.ok?'ok':'bad')+'" role="status"><h3>'+(pick.ok?'Rätt':'Fel')+'</h3><p>'+esc(pick.why)+'</p>'+
-  (pick.ok?'':'<p><b>Rätt svar: '+esc(right.text)+'.</b> '+esc(right.why)+'</p>')+(q.s?'<small>'+(SRC[q.k]?SRC[q.k]+'. ':'')+'Källa: '+esc(q.s)+'</small>':'')+'</div>'+
-  '<div class="ova26-after">'+(S.all?'':'<button type="button" data-ova-allwhy>Visa alla förklaringar</button>')+'<button type="button" data-ova-flag="'+esc(q.id)+'">'+(read('flags',[]).some(f=>f.id===q.id)?'Flaggad':'Flagga frågan')+'</button></div>';
+ const x=S.qs[S.i],q=x.q,c=byId[q.crime],done=S.chosen!==null,multi=!!q.m;
+ const good=done&&(multi?x.opts.every((o,i)=>o.ok===S.marks.has(i)):x.opts[S.chosen].ok),pick=done&&!multi?x.opts[S.chosen]:null,right=x.opts.find(o=>o.ok);
+ const opts=x.opts.map((o,i)=>{const on=multi?S.marks.has(i):i===S.chosen,cls=!done?(on?'sel':''):o.ok?(multi&&!on?'ok miss':'ok'):on?'bad':'dim';
+  return '<button type="button" class="ova26-opt '+(multi?'multi ':'')+cls+'" data-ova-answer="'+i+'"'+(multi?' role="checkbox" aria-checked="'+on+'"':'')+(done?' aria-disabled="true"':'')+'>'+(multi?'<i class="box">'+(on?H.ic('check','sm'):'')+'</i>':'')+'<span>'+esc(o.text)+'</span>'+(done&&o.ok?H.ic('check-circle'):done&&on?H.ic('x'):'')+'</button>'+
+   (done&&(multi||(S.all&&i!==S.chosen&&!o.ok))?'<p class="ova26-why">'+(multi?'<b>'+(o.ok?'Stämmer. ':'Stämmer inte. ')+'</b>':'')+esc(o.why)+'</p>':'');}).join('');
+ const fb=!done?'':'<div class="ova26-fb '+(good?'ok':'bad')+'" role="status"><h3>'+(good?'Rätt':'Fel')+'</h3>'+
+  (multi?'<p>'+(good?'Du markerade alla som stämmer och inget annat.':'De alternativ som stämmer har en bock. Förklaringen står under varje alternativ.')+'</p>'
+   :'<p>'+esc(pick.why)+'</p>'+(pick.ok?'':'<p><b>Rätt svar: '+esc(right.text)+'.</b> '+esc(right.why)+'</p>'))+(q.s?'<small>'+(SRC[q.k]?SRC[q.k]+'. ':'')+'Källa: '+esc(q.s)+'</small>':'')+'</div>'+
+  '<div class="ova26-after">'+(S.all||multi?'':'<button type="button" data-ova-allwhy>Visa alla förklaringar</button>')+'<button type="button" data-ova-flag="'+esc(q.id)+'">'+(read('flags',[]).some(f=>f.id===q.id)?'Flaggad':'Flagga frågan')+'</button></div>';
+ const last=S.i+1>=S.qs.length;
  return '<header class="ova26-top"><button type="button" class="icon-button" data-ova-go="#ova" aria-label="Avsluta övningen">'+H.ic('x')+'</button><div class="ova26-progress" role="progressbar" aria-valuemin="0" aria-valuemax="'+S.qs.length+'" aria-valuenow="'+(S.i+(done?1:0))+'"><i style="width:'+Math.round((S.i+(done?1:0))/S.qs.length*100)+'%"></i></div><span>'+(S.i+1)+'/'+S.qs.length+'</span>'+
   '<button type="button" class="icon-button" data-ova-sound aria-pressed="'+soundOn()+'" aria-label="Ljud">'+SPEAKER(soundOn())+'</button></header><main class="page ova26 pass">'+
-  '<div class="ova26-card"><div class="kicker">'+esc(KIND[q.t]||'Fråga')+(q.t==='typ'||q.t==='grans'?'':' · '+esc(c?c.title:q.g))+'</div><h2>'+esc(q.q)+'</h2><div class="ova26-opts">'+opts+'</div>'+fb+'</div></main>'+
-  (done?'<div class="ova26-bar"><button type="button" class="ova26-start" data-ova-next>'+(S.i+1<S.qs.length?'Nästa':'Visa resultat')+'</button></div>':'');
+  '<div class="ova26-card"><div class="kicker">'+(x.again?'Repetition · ':'')+esc(KIND[q.t]||'Fråga')+(q.t==='typ'||q.t==='grans'?'':' · '+esc(c?c.title:q.g))+'</div><h2>'+esc(q.q)+'</h2>'+(multi?'<p class="ova26-hint">Flera alternativ kan stämma. Markera alla som stämmer.</p>':'')+'<div class="ova26-opts">'+opts+'</div>'+fb+'</div></main>'+
+  (done?'<div class="ova26-bar"><button type="button" class="ova26-start" data-ova-next>'+(!last?'Nästa':'Visa resultat')+'</button></div>'
+   :multi?'<div class="ova26-bar"><button type="button" class="ova26-start" data-ova-submit '+(S.marks.size?'':'disabled')+'>Svara</button></div>':'');
 }
 function resultView(){
- const n=S.qs.length,all=S.right===n;
+ const n=S.n,all=S.right===n;
  return '<main class="page ova26 result"><div class="ova26-score'+(all?' all':'')+'"><strong>'+S.right+' av '+n+'</strong><span>'+(all?'Alla rätt':S.right/n>=.8?'Bra jobbat':'Fortsätt öva')+'</span></div>'+
-  (S.missed.length?'<div class="section-heading"><h2>Att repetera</h2><span>'+S.missed.length+'</span></div><div class="ova26-missed">'+S.missed.map(q=>'<div><b>'+esc(qTitle(q))+'</b><p>'+esc(q.q)+'</p><p class="ans">'+esc(label(q.a[0][0]))+'. '+esc(q.a[0][1])+'</p></div>').join('')+'</div>':'')+
+  (S.missed.length?'<div class="section-heading"><h2>Att repetera</h2><span>'+S.missed.length+'</span></div><div class="ova26-missed">'+S.missed.map(q=>'<div><b>'+esc(qTitle(q))+'</b><p>'+esc(q.q)+'</p><p class="ans">'+esc(rightText(q))+'.'+(q.m?'':' '+esc(q.a[0][1]))+'</p></div>').join('')+'</div>':'')+
   '</main><div class="ova26-bar">'+(S.missed.length?'<button type="button" class="ova26-start ghost" data-ova-retry>Öva på de jag missade</button>':'')+'<button type="button" class="ova26-start" data-ova-go="#ova">Klar</button></div>';
 }
 function render(){
@@ -244,20 +253,27 @@ function render(){
  if((pass&&!S)||(las&&!chosen().length)){location.replace('#ova');return;}
  app.className='app-shell nav-layout ova26-shell';
  app.innerHTML=las?readView():!pass?picker():S.i>=S.qs.length?resultView():sessionView();
+ if(las&&lasY){const m=app.querySelector('main');if(m)m.scrollTop=lasY;lasY=0;}
 }
+/** Ett fel svar gör att frågan kommer tillbaka sist i passet, tills den har besvarats rätt. Resultatet räknar första försöket. */
 function answer(i){
  const x=S.qs[S.i];if(S.chosen!==null)return;
- S.chosen=i;const ok=x.opts[i].ok,st=stats(),s=st[x.q.id]||[0,0,0,0];
+ if(x.q.m&&i!==-1){S.marks.has(i)?S.marks.delete(i):S.marks.add(i);const m=app.querySelector('main'),y=m.scrollTop;render();app.querySelector('main').scrollTop=y;return;}
+ if(x.q.m&&!S.marks.size)return;
+ S.chosen=x.q.m?-1:i;const ok=x.q.m?x.opts.every((o,k)=>o.ok===S.marks.has(k)):x.opts[i].ok,st=stats(),s=st[x.q.id]||[0,0,0,0];
  unlock();
- if(ok){S.right++;S.streak++;s[0]++;s[2]=1;fx.correct(S.streak);}else{S.streak=0;s[1]++;s[2]=0;S.missed.push(x.q);fx.wrong();}
- s[3]=Date.now();st[x.q.id]=s;write('stats',st);
+ if(ok){S.streak++;if(!x.again){S.right++;s[0]++;s[2]=1;}fx.correct(S.streak);}
+ else{S.streak=0;if(!x.again){s[1]++;s[2]=0;S.missed.push(x.q);}S.qs.push({q:x.q,opts:optsOf(x.q),again:true});fx.wrong();}
+ if(!x.again){s[3]=Date.now();st[x.q.id]=s;write('stats',st);}
  render();
- const el=app.querySelector(ok?'.ova26-opt.ok':'.ova26-opt.bad');if(el)el.classList.add(ok?'pop':'shake');
- app.querySelector('.ova26-fb')?.scrollIntoView({block:'nearest',behavior:'smooth'});
+ const el=app.querySelector(ok?'.ova26-opt.ok':'.ova26-opt.bad,.ova26-opt.miss');if(el)el.classList.add(ok?'pop':'shake');
+ if(!x.q.m)app.querySelector('.ova26-fb')?.scrollIntoView({block:'nearest',behavior:'smooth'});
 }
+let lasY=0;
 function click(e){
  if(e.target.closest('[data-ova-open]')){location.hash='#ova';return;}
- const t=e.target.closest('[data-ova-go],[data-ova-pick],[data-ova-all],[data-ova-toggle],[data-ova-set],[data-ova-size],[data-ova-start],[data-ova-tvang],[data-ova-answer],[data-ova-next],[data-ova-allwhy],[data-ova-flag],[data-ova-sound],[data-ova-retry],[data-ova-copy],[data-ova-clear]');
+ if(location.hash==='#ova/las'&&e.target.closest('[data-open]')){lasY=app.querySelector('main')?.scrollTop||0;return;}
+ const t=e.target.closest('[data-ova-go],[data-ova-pick],[data-ova-all],[data-ova-toggle],[data-ova-set],[data-ova-size],[data-ova-start],[data-ova-tvang],[data-ova-answer],[data-ova-submit],[data-ova-next],[data-ova-allwhy],[data-ova-flag],[data-ova-sound],[data-ova-retry],[data-ova-copy],[data-ova-clear]');
  if(!t||!location.hash.startsWith('#ova'))return;
  const d=t.dataset,keep=()=>{const m=app.querySelector('main'),y=m?m.scrollTop:0;render();const n=app.querySelector('main');if(n)n.scrollTop=y;};
  if('ovaGo' in d){if(d.ovaGo==='#ova')S=null;location.hash=d.ovaGo;}
@@ -269,7 +285,8 @@ function click(e){
  else if('ovaStart' in d){unlock();const ids=chosen();if(ids.length)start(buildSession(ids,mode,stats()));}
  else if('ovaTvang' in d){unlock();start(buildTvang(mode,stats()));}
  else if('ovaAnswer' in d)answer(+d.ovaAnswer);
- else if('ovaNext' in d){S.i++;S.chosen=null;S.all=false;render();app.querySelector('main').scrollTop=0;if(S.i>=S.qs.length){unlock();fx.done();if(S.right===S.qs.length)app.querySelector('.ova26-score')?.classList.add('burst');}}
+ else if('ovaSubmit' in d)answer(-1);
+ else if('ovaNext' in d){S.i++;S.chosen=null;S.marks=new Set();S.all=false;render();app.querySelector('main').scrollTop=0;if(S.i>=S.qs.length){unlock();fx.done();if(S.right===S.n)app.querySelector('.ova26-score')?.classList.add('burst');}}
  else if('ovaAllwhy' in d){S.all=true;keep();}
  else if('ovaFlag' in d){const f=read('flags',[]),q=S.qs[S.i].q,at=f.findIndex(x=>x.id===q.id);at>=0?f.splice(at,1):f.push({id:q.id,q:q.q,brott:qTitle(q)});write('flags',f);keep();}
  else if('ovaSound' in d){write('sound',!soundOn());keep();}
@@ -283,5 +300,5 @@ function init(all,lagar,help,root){
 }
 /** Knappen till höger om rubriken Viktigast i fliken Lagar. */
 const button=()=>Object.keys(D.sets).length?'<button type="button" class="ova26-open" data-ova-open>Lär dig brotten</button>':'';
-window.BK_OVNING26={release:'2.9',SRC,init,render,button,tree,questionsFor,autoQuestions,tvangQuestions,buildSession,buildTvang,tvangAll,hash,fx,KIND,get state(){return S;}};
+window.BK_OVNING26={release:'2.10',SRC,init,render,button,tree,questionsFor,autoQuestions,tvangQuestions,buildSession,buildTvang,tvangAll,start,hash,fx,KIND,get state(){return S;}};
 })();
