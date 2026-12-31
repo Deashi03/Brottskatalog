@@ -1,5 +1,14 @@
 # Ändringslogg – Brottskatalog
 
+## 2.10 – 2026-12-31
+
+### Lär dig brotten: passen
+- **Tillbaka från ett brottskort leder till Läs in dig.** Den som öppnar hela kortet från Läs in dig och trycker på Tillbaka kommer till samma ställe bland de valda brotten, inte till startsidan.
+- **Fel svar kommer tillbaka innan passet avslutas.** En fråga som blev fel läggs sist i passet och kommer igen tills den har besvarats rätt. Resultatet räknar första försöket, och frågan kommer också först i nästa pass.
+- **Flervalsfrågor.** Frågor om vad lagtexten räknar upp, till exempel vad som särskilt ska beaktas för grovt brott, kan nu ha sex till åtta alternativ där alla som stämmer ska markeras. Varje alternativ får sin egen förklaring. Den första är frågan om grov skadegörelse. Övriga frågor görs om i nästa steg.
+- **Färre frågor om tvångsmedel i brottspassen.** De frågor som skapades ur straffskalan (”vilken åtgärd är utesluten på grund av straffskalan”) är borttagna. Brottspassen får i stället högst en tvångsmedelsfråga per fyra valda brott i Normal och ingen i Kort, och de skrivs som situationer för en polis. Knappen Öva tvångsmedel finns kvar.
+- Ett pass i Normal har nu fem frågor per brott i stället för sex.
+
 ## 2.9 – 2026-12-31
 
 ### Öva tvångsmedel

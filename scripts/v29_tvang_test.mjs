@@ -61,6 +61,10 @@ try{
   assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true,'ryms i bredd');
   await p.locator('[data-ova-next]').click();
  }
+ // 2.10: de tio frågor som blev fel kommer tillbaka innan passet avslutas. Svara rätt på dem.
+ for(let i=0;i<10;i++){assert.match(await p.locator('.ova26-card .kicker').innerText(),/^REPETITION/i);
+  const k=await p.evaluate(()=>{const s=window.BK_OVNING26.state;return s.qs[s.i].opts.findIndex(o=>o.ok);});
+  await p.locator('.ova26-opt').nth(k).click();await p.waitForSelector('.ova26-fb');await p.locator('[data-ova-next]').click();}
  await p.waitForSelector('.ova26-missed');
  assert.equal(await p.locator('.ova26-missed > div').count(),10);
  assert.match(await p.locator('.ova26-missed b').first().innerText(),/^RB \d+(–\d+)? kap\.$/);
