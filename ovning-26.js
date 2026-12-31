@@ -198,7 +198,7 @@ function picker(){
  const flags=read('flags',[]);
  return '<main class="page ova26"><div class="detail-header"><button type="button" class="back-button" data-ova-go="#lagar">'+H.ic('arrow-left')+' Lagar</button></div>'+
   '<h1 class="lag25-title">Lär dig brotten</h1><p class="lag25-sub">Välj hela lagar, kapitel eller enskilda brott. Bocka i rutan för att välja allt under en rad, eller tryck på namnet för att öppna den.</p>'+
-  (tvangAll().length?'<button type="button" class="ova26-tvang" data-ova-tvang><b>Öva tvångsmedel</b><small>'+tvangAll().length+' frågor om rättegångsbalken 23–28 kap. och JO-beslut. Startar direkt med vald längd.</small></button>':'')+
+  (tvangAll().length?'<button type="button" class="ova26-tvang" data-ova-tvang><b>Öva tvångsmedel</b><small>'+tvangAll().length+' frågor om rättegångsbalken 23–28 kap., många som situationer ur JO-beslut. Startar direkt med vald längd.</small></button>':'')+
   '<div class="ova26-tree">'+rows+'</div>'+
   '<p class="ova26-note">Frågor finns för de lagar och kapitel som visas här. Frågorna är kontrollerade mot lagtext, förarbeten och praxis den '+esc(D.checked)+'.</p>'+
   (flags.length?'<div class="ova26-flags"><b>'+flags.length+(flags.length===1?' flaggad fråga':' flaggade frågor')+'</b><button type="button" data-ova-copy>Kopiera listan</button><button type="button" data-ova-clear>Töm</button></div>':'')+
@@ -300,5 +300,5 @@ function init(all,lagar,help,root){
 }
 /** Knappen till höger om rubriken Viktigast i fliken Lagar. */
 const button=()=>Object.keys(D.sets).length?'<button type="button" class="ova26-open" data-ova-open>Lär dig brotten</button>':'';
-window.BK_OVNING26={release:'2.10',SRC,init,render,button,tree,questionsFor,autoQuestions,tvangQuestions,buildSession,buildTvang,tvangAll,start,hash,fx,KIND,get state(){return S;}};
+window.BK_OVNING26={release:'2.11',SRC,init,render,button,tree,questionsFor,autoQuestions,tvangQuestions,buildSession,buildTvang,tvangAll,start,hash,fx,KIND,get state(){return S;}};
 })();

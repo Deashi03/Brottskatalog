@@ -1,5 +1,19 @@
 # Ändringslogg – Brottskatalog
 
+## 2.11 – 2026-12-31
+
+### Lär dig brotten: frågorna är omgjorda
+- **Ingen fråga kräver att man har läst ett visst avgörande.** Omkring 200 frågor frågade vad HD, en hovrätt eller förarbetena hade kommit fram till. De frågar nu efter rättsläget (”Hur ska gärningen bedömas?”, ”Kan han dömas för …?”), och frågetexten ger de uppgifter som behövs. Avgörandet anges i förklaringen till svaret. Svarsalternativ som ”Åtalet ogillades” och ”Han dömdes för …” är ersatta med rättsliga svar.
+- **Frågan om stenkastningen mot föreningslokalen (RH 1996:82) är omskriven.** Den anger nu hur gänget kom till platsen, vad som hände, hur många rutor som krossades och vem frågan gäller.
+- **Kvalifikationsgrunder är flervalsfrågor.** 37 frågor om vad lagtexten räknar upp för grovt brott har sex till åtta alternativ, där alla som stämmer ska markeras. De felaktiga alternativen är omständigheter som räknas upp för andra brott. En fråga om mindre grov våldtäkt har samma form.
+- **Rätt svar avslöjas inte längre av sin längd.** I omkring 150 frågor var det rätta alternativet mycket längre eller mer nyanserat än de andra. De felaktiga alternativen är omskrivna så att de är tänkbara, och långa rätta svar är kortade med resten flyttat till förklaringen.
+- **”Inget brott” är oftare rätt svar.** Frikännande avgöranden frågar nu hur gärningen ska bedömas, och tolv nya situationer har ”Inget brott” som rätt svar, till exempel nödvärn, tillgrepp av misstag, passivt motstånd och ett lagligt envarsgripande.
+- **Tvångsmedel som situationer för en polis.** 14 nya frågor i brottspassen beskriver vad en polis ser och frågar vad som får göras: gripa, ta med till förhör, kroppsvisitera, ta i beslag, göra husrannsakan, hämta till förhör eller häkta. Svaren bygger på brottskortets straffskala och rättegångsbalken 23, 24, 27 och 28 kap.
+- **Öva tvångsmedel.** De 23 frågorna ur JO-beslut frågar inte längre vad JO uttalade utan hur ingripandet ska bedömas. JO-beslutet anges i förklaringen.
+- **Struket som gråzon eller föråldrat:** tio frågor, bland annat om uppsåt när ett kast träffar fel person (RH 2001:2), om sammanläggning av bidragsutbetalningar och om onani jämförd med samlag (NJA 2008 s. 482), där senare lagändringar gör svaret osäkert.
+- Ett nytt typexempel för häleri ersätter det som flyttades till grovt häleri.
+- `scripts/granskning.mjs` klarar flervalsfrågor och kan ta ut bara de frågor som är nya eller ändrade sedan en tidigare granskning.
+
 ## 2.10 – 2026-12-31
 
 ### Lär dig brotten: passen

@@ -5,7 +5,7 @@ import {createRequire} from 'node:module';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const html=fs.readFileSync(path.join(root,'index.html'),'utf8'),sw=fs.readFileSync(path.join(root,'service-worker.js'),'utf8');
 for(const f of ['./ovning-data-26.js','./ovning-26.js'])assert.ok(html.includes('src="'+f+'"')&&sw.includes('"'+f+'"'),f+' laddas och finns offline');
-assert.ok(html.includes("window.BK_RELEASE = '2.10'"));
+assert.ok(html.includes("window.BK_RELEASE = '2.11'"));
 let chromium;try{({chromium}=await import('playwright'));}catch{({chromium}=createRequire('/')('playwright'));}
 const b=await chromium.launch({args:['--no-sandbox']}),p=await b.newPage(),errors=[];
 p.on('pageerror',e=>errors.push(e.message));
@@ -44,7 +44,7 @@ const r=await p.evaluate(()=>{
  const seen1=O.buildSession(['ran'],'kort',{}).filter(q=>q.t==='typ'),st={};seen1.forEach(q=>st[q.id]=[1,0,1,Date.now()]);
  const seen2=O.buildSession(['ran'],'kort',st).filter(q=>q.t==='typ');
  // En fråga som senast blev fel kommer först i nästa pass.
- const target=O.questionsFor('ran').at(-3),again=O.buildSession(['ran'],'kort',{[target.id]:[0,1,0,1]});
+ const target=O.questionsFor('ran').filter(q=>q.t!=='tvang').at(-3),again=O.buildSession(['ran'],'kort',{[target.id]:[0,1,0,1]});
  const old=O.questionsFor('stold').find(q=>q.t==='ovrigt'||q.t==='vem'||q.t==='grans'),stAll={};O.questionsFor('stold').forEach(q=>stAll[q.id]=[1,0,1,Date.now()]);stAll[old.id]=[1,0,1,Date.now()-2*864e5];
  const due=O.buildSession(['stold'],'kort',stAll);
  return {bad,hand,auto,tv,tvPass:pass.filter(q=>q.t==='tvang').length,tvKort:kort.filter(q=>q.t==='tvang').length,wrongNormal:per(pass,5),wrongKort:per(kort,3),few,rotates:seen2.every(q=>!seen1.some(x=>x.id===q.id)),due:due.some(q=>q.id===old.id),sets:ids.length,pass:pass.length,crimesInPass:new Set(pass.map(q=>q.crime)).size,levels:pass.map(q=>q.n),all:all.length,uniq:new Set(all.map(q=>q.id)).size,

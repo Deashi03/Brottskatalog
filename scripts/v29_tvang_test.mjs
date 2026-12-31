@@ -25,7 +25,8 @@ for(const q of T){
  const jo=[...JSON.stringify(q).matchAll(/JO dnr (\d+-\d{4})/g)].map(m=>m[1]);
  if(q.k==='jo'){
   if(!/JO dnr \d+-\d{4}/.test(q.s))bad.push(where+': märkt JO men källan anger inget diarienummer');
-  if(!/JO/.test(q.q))bad.push(where+': en JO-fråga ska fråga efter vad JO uttalade eller bedömde');
+  if(/JO/.test(q.q)||q.a.some(x=>/\bJO\b/.test(x[0])))bad.push(where+': frågan och svarsalternativen får inte kräva att man har läst JO-beslutet');
+  if(!/JO/.test(q.a[0][1]))bad.push(where+': JO-beslutet ska anges i förklaringen till det rätta svaret');
  }else if(q.k!==undefined||jo.length)bad.push(where+': JO-beslut får bara åberopas i frågor märkta k:jo');
  for(const d of jo){const f=blad['jo/'+d];if(!f)bad.push(where+': JO dnr '+d+' finns inte i källbladet');else if(f.status!=='last')bad.push(where+': JO dnr '+d+' är inte antecknat som läst');}
 }
