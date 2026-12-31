@@ -75,10 +75,10 @@ G Gärningspersonen gör minst ett av:
   | Skiljer obehörigen barnet från den som har vårdnaden.
   | Skiljer som gemensam vårdnadshavare, utan beaktansvärt skäl, egenmäktigt barnet från den andra vårdnadshavaren.
   | Bemäktigar sig obehörigen barnet och tar sig själv rätt, när han eller hon ska ha vårdnaden.
-  | Skiljer obehörigen barnet från den som vårdar det med stöd av LVU, eller för bort eller undanhåller barnet på ett sätt som är ägnat att hindra att vård enligt LVU påbörjas.
+  | Skiljer obehörigen barnet från den som vårdar det med stöd av lagen om omhändertagande för vård av barn och unga, eller för bort eller undanhåller barnet på ett sätt som är ägnat att hindra att vård enligt den lagen påbörjas.
 S Uppsåt till samtliga rekvisit.
 U Gärningen är ett brott mot frihet, till exempel olaga frihetsberövande.
-U Gärningen är främjande av flykt (gäller när barnet skiljs från den som vårdar det med stöd av LVU).
+U Gärningen är främjande av flykt (gäller när barnet skiljs från den som vårdar det med stöd av lagen om omhändertagande för vård av barn och unga).
 
 @ v05-grov-egenmaktighet-med-barn | Grov egenmäktighet med barn | BrB 7:4 tredje stycket
 B v05-egenmaktighet-med-barn

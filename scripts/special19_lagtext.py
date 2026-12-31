@@ -1,11 +1,12 @@
 """Hämtar ordagrann paragraftext för de nya brottskorten i 1.9 till data/special19/lagtext.json.
-Kör: python3 -I scripts/special19_lagtext.py <katalog med sfs-ÅÅÅÅ-NNN.text från data.riksdagen.se>
-Endast lydelser som gäller i dag tas med (en version märkt "Träder i kraft" med ett framtida datum hoppas över,
-en version märkt "Upphör att gälla" med ett framtida datum används)."""
+Kör: python3 -I scripts/special19_lagtext.py <katalog med sfs-ÅÅÅÅ-NNN.text från data.riksdagen.se> [ÅÅÅÅ-MM-DD]
+Med ett datum hämtas de lydelser som gäller den dagen, så att lagändringar kan läggas in före ikraftträdandet.
+Endast lydelser som gäller den dagen (annars i dag) tas med (en version märkt "Träder i kraft" med ett framtida datum hoppas över,
+en version märkt "Upphör att gälla" eller "Ny beteckning" används tills det datumet har kommit)."""
 import sys,os,re,json,glob,datetime
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC=sys.argv[1]
-TODAY=datetime.date.today().isoformat()
+TODAY=sys.argv[2] if len(sys.argv)>2 else datetime.date.today().isoformat()
 laws={};need={}
 for f in sorted(glob.glob(os.path.join(ROOT,'data/special19/*.txt'))):
   law=None
@@ -20,16 +21,20 @@ for f in sorted(glob.glob(os.path.join(ROOT,'data/special19/*.txt'))):
       p=[x.strip() for x in line[2:].split('|')]
       for s in p[3].split(','):need[law].add(s.strip())
 # 2.5: avstavningar från radbrytningar i källtexten lagas, så att ord inte visas med bindestreck och mellanslag mitt i.
-JOIN=["Social- styrelsens","undervis- ningen","registrerings- anmälan","bostadsför- medling","total- försvarsmyndighet","gärnings- mannens","myn- digheten","före- skrivs","an- vändning","för- växlingsbar","förord- ning","kärnämnes- kontrollförordning","inspek- tionen","per- sonuppgifter","lik- ställs","själv- ständigt","under- sökningsledaren","kontroll- tjänsteman","skyl- dighet"]
+JOIN=["Social- styrelsens","undervis- ningen","registrerings- anmälan","bostadsför- medling","total- försvarsmyndighet","gärnings- mannens","myn- digheten","före- skrivs","an- vändning","för- växlingsbar","förord- ning","kärnämnes- kontrollförordning","inspek- tionen","per- sonuppgifter","lik- ställs","själv- ständigt","under- sökningsledaren","kontroll- tjänsteman","skyl- dighet","otillbör- ligt","ställ- företrädare"]
 KEEP=["icke- karantänskadegörare","EU- karantänskadegörare","EU- förordningar","EU- direktiv","EU- bestämmelser","OECD- beslutet","IMO- identifikationsnummer","SOLAS- konvention","PEPP- distributören","LED- lampor","hifi- utrustning","GPS- mottagare","U-space- luftrum","vitro- diagnostik","F- skuldsanering"]
 def norm(block):
   t=re.sub(r'[ \t]*\n[ \t]*',' ',block.strip())
   for w in JOIN:t=t.replace(w,w.replace('- ',''))
   for w in KEEP:t=t.replace(w,w.replace('- ','-'))
+  t=t.replace('bort-tagning','borttagning')
   return t
 def sections(text,chaptered=True):
   """Returnerar {nyckel:[(status,text)]} där nyckel är 'kap:par' eller 'par'."""
   body=text.split('Källa: Regeringskansliet / Lagrummet',1)[-1]
+  # Grundlagar som trycks om ligger två gånger i texten: den äldre lydelsen först, sedan omtrycket med sitt ikraftträdandedatum.
+  om=re.search(r'(?m)^/Omtryck träder i kraft I:(\d{4}-\d{2}-\d{2})/\s*$',body)
+  if om:body=body[om.end():] if om.group(1)<=TODAY else body[:om.start()]
   body=body.split('\nÖvergångsbestämmelser',1)[0]
   lines=body.split('\n');out={};chap=None;cur=None;buf=[]
   head=re.compile(r'^(\d+ (?:[a-z] )?)§ ')
@@ -47,6 +52,8 @@ def sections(text,chaptered=True):
     m=re.match(r'^(\S+ (?:[a-z] )?§) /Träder i kraft I:([^/]+)/',t)
     if m:
       d=m.group(2).strip();status='future' if (not re.match(r'\d{4}-\d{2}-\d{2}',d) or d>TODAY) else 'now'
+    u=re.match(r'^\S+ (?:[a-z] )?§ (?:/[^/]+/ ?)*?/(?:Upphör att gälla|Ny beteckning[^/]*?) U:(\d{4}-\d{2}-\d{2})',t)
+    if u and u.group(1)<=TODAY:status='past'
     t=re.sub(r'^(\S+ (?:[a-z] )?§) (?:/[^/]+/ ?)+',r'\1 ',t)
     out.setdefault(cur,[]).append((status,t))
   prev=''

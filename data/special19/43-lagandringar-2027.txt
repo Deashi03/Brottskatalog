@@ -1,0 +1,93 @@
+# Lagändringar som gäller från den 1 januari 2027 (2.12). Rekvisiten för BrB 4:1 c följer prop. 2025/26:313 s. 82–84.
+LAW BrB | Brottsbalken | 1962:700 | BrB
+
+@ v27-olaga-nyttjande-av-tjanst | Olaga nyttjande av tjänst | 4:1 c | 4:1c,4:1a,4:1b
+PEN 0 | 4 | Fängelse i högst fyra år | F 4 år
+C Frid
+A utnyttja offer för människohandel;köpa tjänst av exploaterad person;trafficking kund;arbetskraftsexploatering kund;svart städning;nagelsalong;biltvätt
+Q plain
+ST F | BrB 4:10
+G Gärningspersonen nyttjar en tjänst. Det krävs ett aktivt handlande, typiskt sett att gärningspersonen anlitar någon och själv drar nytta av tjänsten. Betalning är inget krav.
+O Den som utför tjänsten är utsatt för människohandel (BrB 4:1 a) eller människoexploatering (BrB 4:1 b). Det krävs inte att någon har dömts för det brottet.
+O Tjänsten utförs som en följd av det brottet. Skulle tjänsten ha utförts även om människohandeln eller exploateringen upphörde räcker det inte.
+F Utförandet av tjänsten har påbörjats. Tjänsten behöver inte ha slutförts.
+S Uppsåt till att den som utför tjänsten är utsatt för människohandel eller människoexploatering och till att tjänsten utförs som en följd av det. Det räcker med likgiltighetsuppsåt.
+U Gärningen är människohandel eller människoexploatering (BrB 4:1 a eller 1 b).
+N Brottet infördes den 1 januari 2027 (SFS 2026:1976). Gärningar före den dagen kan inte bestraffas enligt bestämmelsen.
+N Samtycke från den som utför tjänsten fritar inte från ansvar (prop. 2025/26:313 s. 83).
+N Tecken som kan ha betydelse för uppsåtet är till exempel skador eller rädsla, ett uppseendeväckande lågt pris, att personen sover i arbetslokalen, inte får röra sig fritt eller har fått sitt pass taget (prop. 2025/26:313 s. 39 och 83).
+N Är tjänsten en sexuell handling och den som utför den utsatt för människohandel för sexuella ändamål, bör olaga nyttjande av tjänst normalt tillämpas i stället för köp av sexuell handling. Våldtäkt och andra strängare sexualbrott går normalt före (prop. 2025/26:313 avsnitt 6.2).
+T En man anlitar en städfirma. Han ser att kvinnan som städar är rädd och har blåmärken, och hon berättar att chefen har tagit hennes pass och tvingar henne att arbeta. Han låter henne städa hos honom varje vecka.
+V En kund får däcken bytta till ett mycket lågt pris. Han har fått veta att mekanikern sover i verkstaden, inte får lämna den och tvingas arbeta för att betala av en skuld till ägaren.
+
+LAW S2026-1600 | Lagen (2026:1600) om omhändertagande för vård av barn och unga | 2026:1600 | Lagen om omhändertagande för vård av barn och unga
+
+@ v20-lvu-utreseforbud | Brott mot lagen om omhändertagande för vård av barn och unga (utreseförbud) | 21:2 | 21:2
+PEN 0 | 2 | Fängelse i högst två år | F 2 år
+C Person
+A LVU;utreseförbud;föra ut barn;könsstympning utomlands;barnäktenskap utomlands;uppfostringsresa
+Q plain
+ST F | Lagen (2026:1600) om omhändertagande för vård av barn och unga 21:2
+N Bestämmelsen fanns till och med den 31 december 2026 i 45 § LVU (1990:52), med samma innehåll. Beslut enligt LVU gäller som beslut enligt den nya lagen.
+O Ett utreseförbud eller tillfälligt utreseförbud gäller för barnet.
+G Gärningspersonen för ut barnet ur Sverige.
+S Uppsåt till samtliga rekvisit. Lagen anger ingen skuldform. Utgångspunkten är då att uppsåt krävs.
+T En förälder tar med sin dotter på ett flyg ut ur landet trots att socialnämnden har ansökt om och fått ett utreseförbud för flickan.
+
+@ v20-lvu-flyttningsforbud | Brott mot lagen om omhändertagande för vård av barn och unga (flyttningsförbud) | 21:1 | 21:1
+PEN 0 | 0 | Böter | Böter
+C Person
+A LVU;flyttningsförbud;hämta barn från familjehem
+Q villkor | Allmänt åtal får väckas bara efter medgivande av socialnämnden eller Socialstyrelsen.
+N Bestämmelsen fanns till och med den 31 december 2026 i 44 § LVU (1990:52), med samma innehåll. Beslut enligt LVU gäller som beslut enligt den nya lagen.
+O Ett flyttningsförbud eller tillfälligt flyttningsförbud gäller för barnet.
+G Gärningspersonen överträder förbudet, till exempel genom att ta barnet från familjehemmet.
+S Uppsåt till samtliga rekvisit. Lagen anger ingen skuldform. Utgångspunkten är då att uppsåt krävs.
+T En förälder hämtar sitt barn från familjehemmet och tar hem det trots flyttningsförbud.
+
+LAW S2026-1283 | Lagen (2026:1283) om elektriska ledningar | 2026:1283 | Lagen om elektriska ledningar
+
+@ v21-ellagen-natkoncession | Brott mot lagen om elektriska ledningar (nätkoncession) | 12:1 första stycket | 12:1,2:1,2:2,4:2
+PEN 0 | 1 | Böter eller fängelse i högst ett år | B–F 1 år
+C Allmänfarliga
+A ellagen;kraftledning utan tillstånd;nätkoncession;bygga elledning;starkströmsledning;transformatorstation
+Q plain
+G Gärningspersonen gör minst ett av:
+  | Bygger eller använder en starkströmsledning utan nätkoncession. Till byggandet räknas även schaktning, skogsavverkning och liknande åtgärder för att bereda plats för ledningen.
+  | Börjar bygga en transformator- eller kopplingsstation som ska anslutas till nya ledningar som kräver nätkoncession för linje, innan det finns nätkoncession för att bygga minst en av ledningarna.
+  | Bryter mot ett villkor som nätkoncessionen har förenats med.
+S Uppsåt eller oaktsamhet.
+U Gärningen är ringa.
+U Gärningen kan ge straff enligt brottsbalken.
+U Gärningen omfattas av ett vitesföreläggande som gärningspersonen har överträtt.
+N Bestämmelsen fanns till och med den 31 december 2026 i 13 kap. 1 § ellagen (1997:857).
+T Ett vindkraftsbolag avverkar skog och bygger en högspänningsledning från vindkraftsparken till stamnätet utan att ha fått nätkoncession.
+
+@ v21-ellagen-ledning-ur-bruk-driftsakerhet | Brott mot lagen om elektriska ledningar (ledning ur bruk) | 12:1 andra stycket | 12:1,4:14
+PEN 0 | 0 | Böter | Böter
+C Allmänfarliga
+A ellagen;kraftledning ur bruk;nätkoncession linje
+Q plain
+K Gärningspersonen är nätkoncessionshavare.
+G Gärningspersonen har en ledning som omfattas av nätkoncession för linje ur bruk under en sammanhängande period som är längre än tre år utan tillstånd.
+S Uppsåt eller oaktsamhet.
+U Gärningen är ringa.
+U Gärningen kan ge straff enligt brottsbalken.
+U Gärningen omfattas av ett vitesföreläggande som gärningspersonen har överträtt.
+N Bestämmelsen fanns till och med den 31 december 2026 i 13 kap. 1 § ellagen (1997:857).
+T Ett elnätsföretag kopplar ur en kraftledning och låter den stå oanvänd i fem år utan att ansöka om tillstånd.
+
+LAW S2026-1281 | Elmarknadslagen (2026:1281) | 2026:1281 | Elmarknadslagen
+
+@ v27-elmarknadslagen-driftsakerhet | Brott mot elmarknadslagen (driftsäkerhet) | 20:1 | 20:1,3:17
+PEN 0 | 0 | Böter | Böter
+C Allmänfarliga
+A ellagen;driftsäkerhet elsystemet;elnät besiktning;elmarknadslagen
+Q plain
+G Gärningspersonen bryter mot föreskrifter om kontroll, provning, besiktning eller andra krav för att säkerställa driftsäkerheten hos det nationella elsystemet.
+S Uppsåt eller oaktsamhet.
+U Gärningen är ringa.
+U Gärningen kan ge straff enligt brottsbalken.
+U Gärningen omfattas av ett vitesföreläggande som gärningspersonen har överträtt.
+N Bestämmelsen fanns till och med den 31 december 2026 i 13 kap. 1 § ellagen (1997:857).
+T Ett elnätsföretag struntar i en föreskriven besiktning av en anläggning som har betydelse för driftsäkerheten i elsystemet.

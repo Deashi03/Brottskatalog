@@ -354,39 +354,6 @@ S Uppsåt eller oaktsamhet.
 U Gärningen omfattas av ett vitesföreläggande som gärningspersonen har åsidosatt.
 T Ett elnätsföretag bygger om en stor transformatorstation som försörjer en hel stad utan att först anmäla ombyggnaden till elberedskapsmyndigheten.
 
-LAW S1997-857 | Ellagen (1997:857) | 1997:857 | Ellagen
-
-@ v21-ellagen-natkoncession | Brott mot ellagen (nätkoncession) | 13:1 första stycket | 13:1,2:1,2:3
-PEN 0 | 1 | Böter eller fängelse i högst ett år | B–F 1 år
-C Allmänfarliga
-A kraftledning utan tillstånd;nätkoncession;bygga elledning;starkströmsledning;transformatorstation
-Q plain
-G Gärningspersonen gör minst ett av:
-  | Bygger eller använder en starkströmsledning utan nätkoncession. Till byggandet räknas även schaktning, skogsavverkning och liknande åtgärder för att bereda plats för ledningen.
-  | Börjar bygga en transformator- eller kopplingsstation som ska anslutas till nya ledningar som kräver nätkoncession för linje, innan det finns nätkoncession för att bygga minst en av ledningarna.
-  | Bryter mot ett villkor som nätkoncessionen har förenats med.
-S Uppsåt eller oaktsamhet.
-U Fallet är ringa.
-U Gärningen kan ge straff enligt brottsbalken.
-U Gärningen omfattas av ett vitesföreläggande som gärningspersonen har åsidosatt.
-N Ellagen upphör att gälla den 1 januari 2027 och ersätts då av nya lagar.
-T Ett vindkraftsbolag avverkar skog och bygger en högspänningsledning från vindkraftsparken till stamnätet utan att ha fått nätkoncession.
-
-@ v21-ellagen-ledning-ur-bruk-driftsakerhet | Brott mot ellagen (ledning ur bruk och driftsäkerhet) | 13:1 andra stycket | 13:1,2:47
-PEN 0 | 0 | Böter | Böter
-C Allmänfarliga
-A kraftledning ur bruk;driftsäkerhet elsystemet;elnät besiktning;nätkoncession linje
-Q plain
-G Gärningspersonen gör minst ett av:
-  | Har som nätkoncessionshavare en ledning som omfattas av nätkoncession för linje ur bruk under en sammanhängande period som är längre än tre år utan tillstånd.
-  | Bryter mot föreskrifter om kontroll, provning, besiktning eller andra krav för att säkerställa driftsäkerheten hos det nationella elsystemet.
-S Uppsåt eller oaktsamhet.
-U Fallet är ringa.
-U Gärningen kan ge straff enligt brottsbalken.
-U Gärningen omfattas av ett vitesföreläggande som gärningspersonen har åsidosatt.
-N Ellagen upphör att gälla den 1 januari 2027 och ersätts då av nya lagar.
-T Ett elnätsföretag kopplar ur en kraftledning och låter den stå oanvänd i fem år utan att ansöka om tillstånd.
-
 LAW S2005-403 | Naturgaslagen (2005:403) | 2005:403 | Naturgaslagen
 
 @ v21-naturgaslagen-koncession | Brott mot naturgaslagen (koncession) | 12:1 | 12:1,2:1,2:2,2:3
