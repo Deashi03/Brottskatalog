@@ -1,6 +1,6 @@
 # Brottskatalog 2.13 (31 december 2026)
 
-2.13 bygger ut Lär dig brotten till hela brottsbalkens brottskatalog: 5, 7, 10, 11, 13–16 och 18–22 kap. har kommit till, och alla grundbrott har nu en flervalsfråga om rekvisiten. Lär dig brotten har nu 1 435 handskrivna frågor för 314 brott, varav 280 flervalsfrågor och 689 typexempel. Typexemplen i de nya kapitlen är egna och följer direkt av lagtexten, eftersom ingen praxis är läst för dem. Se [CHANGELOG.md](CHANGELOG.md).
+2.13 bygger ut Lär dig brotten till hela brottsbalkens brottskatalog: 5, 7, 10, 11, 13–16 och 18–22 kap. har kommit till, och alla grundbrott har nu en flervalsfråga om rekvisiten. Lär dig brotten har nu 1 451 handskrivna frågor för 314 brott, varav 280 flervalsfrågor och 703 typexempel. För de nya kapitlen är 23 avgöranden från Högsta domstolen lästa i sin helhet, och 17 frågor bygger på dem. Övriga typexempel i de nya kapitlen är egna och följer direkt av lagtexten. Se [CHANGELOG.md](CHANGELOG.md).
 
 2.12 lägger in lagändringarna från den 1 januari 2027: det nya brottet olaga nyttjande av tjänst (BrB 4:1 c) med övningsfrågor, de nya lagarna som ersätter LVU och ellagen, och nya lydelser i abortlagen, lagen om totalförsvarsplikt och miljöbalken. Lär dig brotten hade då 1 084 handskrivna frågor för 150 brott. Se [CHANGELOG.md](CHANGELOG.md).
 

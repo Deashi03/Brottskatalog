@@ -1,0 +1,18 @@
+{
+ "kapitel": "BrB 22 kap.",
+ "register": "kallor/register-brb.json",
+ "gallrat": "2026-12-31",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till kapitlet. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst och därför inte använt i någon fråga. Bara avgöranden med status last får åberopas i frågorna.",
+ "fall": {
+  "nja/2011s907": {
+   "namn": "NJA 2011 s. 907",
+   "lagrum": [
+    "22:1"
+   ],
+   "rubrik": "Enligt 3 § godtrosförvärvslagen består ägarens rätt till egendom som har frånhänts honom genom bl.a. stöld även om den har förvärvats i god tro. Om ett godtrosförvärv har skett före ikraftträdandet av bestämmelsen, har dock ägarens rätt gått förlorad.",
+   "status": "olast"
+  }
+ },
+ "forarbeten": {},
+ "anm": "Inga förarbeten är lästa för kapitlet."
+}

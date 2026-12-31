@@ -1,0 +1,954 @@
+{
+ "kapitel": "BrB 11 kap.",
+ "register": "kallor/register-brb.json",
+ "gallrat": "2026-12-31",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till kapitlet. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst och därför inte använt i någon fråga. Bara avgöranden med status last får åberopas i frågorna.",
+ "fall": {
+  "hd/B10233-25/2026-12-17": {
+   "namn": "B 10233-25",
+   "lagrum": [
+    "11:1"
+   ],
+   "rubrik": "Oredlighet mot borgenärer. En man åtalades och krävdes på ett mycket stort skadestånd. Sedan tingsrätten ogillat åtalet och skadeståndsyrkandet har han, före hovrättens prövning, gett bort egendom till ett betydande värde. Påtaglig fara för obestånd har ansetts föreligga vid gåvotidpunkten.",
+   "status": "olast"
+  },
+  "nja/1989s570": {
+   "namn": "NJA 1989 s. 570",
+   "lagrum": [
+    "11:1",
+    "11:2"
+   ],
+   "rubrik": "En konkursgäldenär har, i fråga om ett belopp som ingick i konkursboet, dels använt en del därav dels behållit återstoden en viss tid. Fråga, vid åtal för oredlighet mot borgenärer bestående i att gäldenären undandragit eller undanhållit konkursförvaltningen nämnda belopp, om betydelsen av att han inte förtigit tillgången i konkursen och att han efter uppmaning lämnat från sig den behållna delen a",
+   "status": "olast"
+  },
+  "nja/1994s336": {
+   "namn": "NJA 1994 s. 336",
+   "lagrum": [
+    "11:1",
+    "11:2",
+    "11:5"
+   ],
+   "rubrik": "Bolag, som fortlöpande betalat förfallande skulder, har vid tillämpning av 11 kap 1 och 2 §§ BrB inte ansetts vara på obestånd trots att betalningsförmågan var en följd av bolagets felaktiga bokföring. Det förhållandet att åklagaren till grund för yrkande om ansvar för grov oredlighet mot borgenärer enbart påstått att bolag varit på obestånd har ansetts utgöra hinder för prövning av om det föreleg",
+   "status": "olast"
+  },
+  "nja/1998s767": {
+   "namn": "NJA 1998 s. 767",
+   "lagrum": [
+    "11:1",
+    "11:2",
+    "11:4"
+   ],
+   "rubrik": "En gäldenär som fört ut tillgång av betydande värde från Sverige har åtalats för oredlighet mot borgenärer enligt 11 kap 1 § 3 st BrB. Fråga om konkurs var förestående.",
+   "status": "olast"
+  },
+  "nja/2007s413": {
+   "namn": "Nya Vitala (NJA 2007 s. 413)",
+   "lagrum": [
+    "11:1",
+    "11:4"
+   ],
+   "rubrik": "Inkråmet och firman har överlåtits från ett aktiebolag till ett annat, vilka haft en gemensam representant. Det överlåtande bolagets rådighet över tillgångarna har ändå ansetts avskuren, och detta har ansetts vara tillräckligt för att ge det förvärvande bolaget skydd mot överlåtarens borgenärer.",
+   "status": "olast"
+  },
+  "nja/2008s848": {
+   "namn": "NJA 2008 s. 848",
+   "lagrum": [
+    "11:1",
+    "11:2",
+    "11:3",
+    "11:5"
+   ],
+   "rubrik": "Resningsärende. I ärendet uppkommer frågor a) om resningsansökningen kan tas upp till prövning utan hinder av att en tidigare resningsansökan avseende samma dom har avslagits; i det nya ärendet påstår sökanden att den rättstillämpning som ligger till grund för domen uppenbart strider mot lag i ett hänseende som han åberopat även i det första ärendet, b) om riskfyllda affärstransaktioner kan utgöra",
+   "status": "olast"
+  },
+  "nja/2010s577": {
+   "namn": "NJA 2010 s. 577",
+   "lagrum": [
+    "11:1",
+    "11:2",
+    "11:3"
+   ],
+   "rubrik": "När resning beviljats på den grunden att domstols rättstillämpning uppenbart strider mot lag har huvudregeln ansetts vara att domstolens bedömning också betraktas som så uppenbart oriktig att fel eller försummelse föreligger i den mening som avses i 3 kap. 2 § skadeståndslagen.",
+   "status": "olast"
+  },
+  "nja/2012s1038": {
+   "namn": "De kompensatoriska rättsmedlen I (NJA 2012 s. 1038)",
+   "lagrum": [
+    "11:1"
+   ],
+   "rubrik": "Kompensatoriskt rättsmedel vid överträdelse av artikel 6.1 i Europakonventionen. I=B 1982-11. Påföljdslindring. II=T 5644-11. Skadestånd när kraven för att påföljdslindring ska godtas som tillräckligt kompensatoriskt rättsmedel inte är uppfyllda.",
+   "status": "olast"
+  },
+  "nja/2012s247": {
+   "namn": "Vildvittra (NJA 2012 s. 247)",
+   "lagrum": [
+    "11:1",
+    "11:5"
+   ],
+   "rubrik": "Rubricering av och påföljd för bokföringsbrott. Även fråga om tillämpning av 29 kap. 3 § brottsbalken.",
+   "status": "olast"
+  },
+  "nja/2013s822": {
+   "namn": "NJA 2013 s. 822",
+   "lagrum": [
+    "11:1",
+    "11:4"
+   ],
+   "rubrik": "Ägaren av ett aktiebolag har före bolagets konkurs betalat ut upparbetad marknadsmässig lön till sig själv. Förfarandet har inte ansetts innefatta ett sådant avhändande som avses i 11 kap. 1 § brottsbalken (oredlighet mot borgenärer) utan har i stället bedömts som otillbörligt gynnande av borgenär enligt 11 kap. 4 § brottsbalken.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Ägare tog ut upparbetad marknadsmässig lön ur bolag på obestånd månaden före konkurs. Inget avhändande enligt 11 kap. 1 §: inte oredlighet mot borgenärer. Betalning av förfallen skuld till ställföreträdaren själv i otillbörligt syfte: otillbörligt gynnande av borgenär."
+  },
+  "nja/2017s405": {
+   "namn": "Skuldsaneringsgäldenärens död (NJA 2017 s. 405)",
+   "lagrum": [
+    "11:1"
+   ],
+   "rubrik": "Omprövning av ett beslut om skuldsanering. Gäldenärens död har inte ansetts inverka på betalningsplanen, men medför att en omprövning av skuldsaneringsbeslutet inte kan ske.",
+   "status": "olast"
+  },
+  "nja/2018s1151": {
+   "namn": "Sönernas edgång (NJA 2018 s. 1151)",
+   "lagrum": [
+    "11:1",
+    "11:2"
+   ],
+   "rubrik": "Edgångsskyldighet enligt 6 kap. 3 § och 5 § konkurslagen för gäldenären och annan omfattar bara bouppteckningens uppgifter om tillgångar, skulder och räkenskapsmaterial med tillägg och ändringar. Skyldigheten kan inte användas i utredningssyfte.",
+   "status": "olast"
+  },
+  "nja/2023s55": {
+   "namn": "NJA 2023 s. 55",
+   "lagrum": [
+    "11:1"
+   ],
+   "rubrik": "Fråga om hur längden på ett näringsförbud på grund av brott ska bestämmas.",
+   "status": "olast"
+  },
+  "rh/2018:25": {
+   "namn": "RH 2018:25",
+   "lagrum": [
+    "11:1",
+    "11:2",
+    "11:3"
+   ],
+   "rubrik": "En tidigare konkursgäldenär åtalades för att ha undanhållit och förtigit behållning på ett utländskt bankkonto för konkursförvaltningen och vid edgångssammanträdet. Omständigheterna har inte ansetts vara sådana att den tilltalade var befriad från ansvar enligt ansvarsfrihetsregeln i 11 kap. 2 § tredje stycket andra ledet brottsbalken. Även fråga om förhållandet mellan straffbestämmelserna om oredl",
+   "status": "olast"
+  },
+  "nja/1991s491": {
+   "namn": "NJA 1991 s. 491",
+   "lagrum": [
+    "11:2"
+   ],
+   "rubrik": "Vägran av en konkursgäldenär att medverka till att ett belopp i utlandet fördes över till konkursförvaltningen i Sverige har inte ansetts kunna föranleda ansvar för oredlighet mot borgenärer enligt 11 kap 1 § 3 st BrB.",
+   "status": "olast"
+  },
+  "rh/1995:102": {
+   "namn": "RH 1995:102",
+   "lagrum": [
+    "11:2",
+    "11:6"
+   ],
+   "rubrik": "Frågor om rekvisiten för grov oredlighet mot borgenärer (skalbolagsaffärer) samt om straffvärdet på sådant brott.",
+   "status": "olast"
+  },
+  "nja/1983s163": {
+   "namn": "NJA 1983 s. 163",
+   "lagrum": [
+    "11:3",
+    "11:5"
+   ],
+   "rubrik": "Fråga om bestämmande av straff för gärningar som har föranlett näringsförbud.",
+   "status": "olast"
+  },
+  "nja/1984s520": {
+   "namn": "NJA 1984 s. 520",
+   "lagrum": [
+    "11:3",
+    "11:5"
+   ],
+   "rubrik": "En tilltalad, som av HovR:n dömts för vårdslös skatteuppgift jämte andra brott till gemensam påföljd och ålagts näringsförbud, har i sin revisionsinlaga yrkat frikännande från ansvar för vissa av brotten samt i vart fall ändring av påföljden. HD har meddelat prövningstillstånd i frågan om ansvar för vårdslös skatteuppgift samt påföljden. Sedan den tilltalade vid huvudförhandlingen yrkat frikännand",
+   "status": "olast"
+  },
+  "nja/2006s420": {
+   "namn": "NJA 2006 s. 420",
+   "lagrum": [
+    "11:3"
+   ],
+   "rubrik": "En konkursförvaltare som väcker talan om s.k. bristtäckning enligt aktiebolagslagen har inte någon generell skyldighet att vid skadeståndsansvar tillse att svaranden vid ogillande av talan kan få ersättning för sina av domstol utdömda rättegångskostnader.",
+   "status": "olast"
+  },
+  "nja/1985s13": {
+   "namn": "NJA 1985 s. 13",
+   "lagrum": [
+    "11:4"
+   ],
+   "rubrik": "Aktiebolag har underlåtit att inbetala innehållna skattebelopp. Talan mot verkställande direktören om ansvar och betalningsskyldighet enligt uppbördslagen har ogillats, enär han ansetts inte ha av grov oaktsamhet underlåtit att göra inbetalningarna.",
+   "status": "olast"
+  },
+  "nja/1986s779": {
+   "namn": "Blom Rosa (NJA 1986 s. 779)",
+   "lagrum": [
+    "11:4",
+    "11:5",
+    "11:7"
+   ],
+   "rubrik": "Fråga om ansvar för mannamån mot borgenärer och bokföringsbrott. Tillika fråga, när den tilltalade befunnits skyldig till mannamån mot borgenärer, om påföljd och näringsförbud.",
+   "status": "olast"
+  },
+  "nja/1989s705": {
+   "namn": "NJA 1989 s. 705",
+   "lagrum": [
+    "11:4"
+   ],
+   "rubrik": "I samband med att ett aktiebolag inställde sina betalningar träffades avtal om att medel som inflöt vid försäljning av egendom och betalning för fordringar som omfattades av företagsinteckning skulle ske till ett i Ackordscentralens namn öppnat bankkonto med viss befogenhet för Ackordscentralen att ta ut medel för bolagets räkning. Fråga, sedan bolaget försatts i konkurs, (I) om innehavare av före",
+   "status": "olast"
+  },
+  "nja/1997s401": {
+   "namn": "NJA 1997 s. 401",
+   "lagrum": [
+    "11:4"
+   ],
+   "rubrik": "I en koncern med ett för koncernbolagen gemensamt likvidkonto lät ställföreträdaren för ett dotterbolag som var på obestånd två fakturor från moderbolaget gå i avräkning mot dotterbolagets fordringar på moderbolaget. Mannamån mot borgenärer? 11 kap 4 § 1 st andra meningen BrB.",
+   "status": "olast"
+  },
+  "nja/1999s793": {
+   "namn": "NJA 1999 s. 793",
+   "lagrum": [
+    "11:4"
+   ],
+   "rubrik": "Banken A har överfört ett belopp från företaget B:s konto i banken C till företaget D:s konto hos A samt krediterat sistnämnda konto med beloppet. Sedan C därefter vägrat att godta överföringen, har A debiterat D:s konto med beloppet samt vägrat att utbetala detta till D. Frågor om bl a betydelsen av kontots kreditering, A:s möjlighet att rätta denna och relevansen av bristande förutsättningar på ",
+   "status": "olast"
+  },
+  "rh/1996:99": {
+   "namn": "RH 1996:99",
+   "lagrum": [
+    "11:4"
+   ],
+   "rubrik": "Ställföreträdaren för ett bolag har strax innan bolaget försattes i konkurs betalat en leverantörsskuld som var förfallen till betalning och därigenom befriats från ett personligt borgensåtagande gentemot borgenären. Fråga i målet om ställföreträdaren handlat i sådant otillbörligt syfte som avses i 11 kap. 4 § första stycket andra meningen brottsbalken.",
+   "status": "olast"
+  },
+  "hfd/2014/not/7": {
+   "namn": "HFD 2014 not 7",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Skäl att inhämta förhandsavgörande av EU-domstolen förelåg inte / Eftersom det inte fanns någon osäkerhet om EU-rättens tillämpningsområde och innebörd i fråga om överträdelse av förbudet mot dubbelbestraffning / Skäl att bevilja resning förelåg inte när de oriktiga uppgifter som låg till grund för ogillat åtal för bl.a. grovt skattebrott inte var desamma som de som låg till grund för beslut om sk",
+   "status": "olast"
+  },
+  "nja/1983s205": {
+   "namn": "NJA 1983 s. 205",
+   "lagrum": [
+    "11:5",
+    "11:7"
+   ],
+   "rubrik": "Fråga om val av påföljd för bokföringsbrott.",
+   "status": "olast"
+  },
+  "nja/1983s479": {
+   "namn": "NJA 1983 s. 479",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Åtal för försvårande av skattekontroll enligt 10 § skattebrottslagen (1971:69). Fråga dels om konkurrens mellan nämnda bestämmelse och straffbestämmelser i brottsbalken dels om utgångspunkten för beräkning av preskriptionstiden vid försvårande av skattekontroll.",
+   "status": "olast"
+  },
+  "nja/1984s710": {
+   "namn": "NJA 1984 s. 710",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Fråga om val av påföljd för bokföringsbrott.",
+   "status": "olast"
+  },
+  "nja/1985s774": {
+   "namn": "NJA 1985 s. 774",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "I mål om ansvar för mened har ansetts att den tilltalade, då han i det tidigare målet hördes som vittne, inte hade rätt enligt 36 kap 6 § RB att vägra yttra sig på den grunden att han kunde röja att han begått brottslig handling, när ansvaret för handlingen var preskriberat. Vittnet har ansetts kunna gå fri från straff för mened på grund av bestämmelserna i 15 kap 4 § BrB endast om fallet objektiv",
+   "status": "olast"
+  },
+  "nja/1986s652": {
+   "namn": "NJA 1986 s. 652",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Val av påföljd för försvårande av skattekontroll och bokföringsbrott. 10 § skattebrottslagen (1971:69) och 11 kap 5 § BrB.",
+   "status": "olast"
+  },
+  "nja/1987s130": {
+   "namn": "NJA 1987 s. 130",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Val av påföljd för försvårande av skattekontroll och bokföringsbrott. 10 § skattebrottslagen och 11 kap 5 § BrB.",
+   "status": "olast"
+  },
+  "nja/1988s248": {
+   "namn": "NJA 1988 s. 248",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Fråga om påföljd för grova skattebedrägeribrott och bokföringsbrott.",
+   "status": "olast"
+  },
+  "nja/1988s383": {
+   "namn": "NJA 1988 s. 383",
+   "lagrum": [
+    "11:5",
+    "11:7"
+   ],
+   "rubrik": "Revisor, som vid utförandet av sitt uppdrag varit oaktsam och avgett s k rena revisionsberättelser, har fällts till ansvar för medhjälp till bokföringsbrott som begåtts under följande räkenskapsår.",
+   "status": "olast"
+  },
+  "nja/1988s481": {
+   "namn": "Eda Bil (NJA 1988 s. 481)",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Fråga huruvida bokföringsbrott var att anse som grovt. Tillika fråga om val av påföljd för bokföringsbrott och försvårande av skattekontroll.",
+   "status": "olast"
+  },
+  "nja/1989s464": {
+   "namn": "NJA 1989 s. 464",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Fråga om påföljd för grovt skattebedrägeri m m.",
+   "status": "olast"
+  },
+  "nja/1993s687": {
+   "namn": "Bredäng Städ (NJA 1993 s. 687)",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "En person upprättade osanna fakturor som användes i bokföringen för ett bolag. Brottsligheten har bedömts som medhjälp till bokföringsbrott som är att anse som grovt. Tillika fråga om påföljd för brottsligheten.",
+   "status": "olast"
+  },
+  "nja/1993s740": {
+   "namn": "Prokuristens ansvar (NJA 1993 s. 740)",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Fråga om ansvar och betalningsskyldighet för prokurist enligt 81 § och 77 a § uppbördslagen.",
+   "status": "olast"
+  },
+  "nja/1996s384": {
+   "namn": "NJA 1996 s. 384",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Av bokföringen framgick inte att ett aktiebolag belastats med rörelsefrämmande kostnader. Bokföringsbrott har ansett föreligga. Med hänsyn till att det varit fråga om uppsåtliga och systematiska förfaranden i syfte att dölja transaktionernas verkliga natur har brottet ansetts vara grovt.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Bara slutet läst: grovt bokföringsbrott."
+  },
+  "nja/1998s283": {
+   "namn": "NJA 1998 s. 283",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Vid val av påföljd för skattebedrägeri har beaktats att lång tid förflutit sedan brottet begicks.",
+   "status": "olast"
+  },
+  "nja/1998s300": {
+   "namn": "NJA 1998 s. 300",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Fråga om påföljd för bokföringsbrott. 11 kap 5 § BrB.",
+   "status": "olast"
+  },
+  "nja/1999s647": {
+   "namn": "Ett eller flera bokföringsbrott I (NJA 1999 s. 647)",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "En näringsidkare har dömts till fängelse sex månader för bokföringsbrott, grovt brott, begånget under åren 1995 och 1996. Det har ansetts påkallat från allmän synpunkt - även utan tillämpning av presumtionsregeln i 3 § 2 st lagen (1986:436) om näringsförbud - att näringsidkaren meddelas näringsförbud. Fråga även om brottsligheten skall anses ha utgjort ett eller flera brott samt om den nämnda pres",
+   "status": "olast"
+  },
+  "nja/1999s769": {
+   "namn": "NJA 1999 s. 769",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Fråga om påföljd för artbrottslighet (bokföringsbrott, grovt brott, och skattebedrägeri) med ett straffvärde av fängelse tio månader.",
+   "status": "olast"
+  },
+  "nja/2000s195": {
+   "namn": "NJA 2000 s. 195",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Vid bokföringsbrott med ett straffvärde om fängelse sex månader har ansetts att det krävs alldeles särskilda skäl för att gå ifrån presumtionen för fängelse och i stället döma till villkorlig dom med föreskrift om samhällstjänst. - Även frågor om tillämpning av 51 kap. 23 a § rättegångsbalken och om reformatio in pejus.",
+   "status": "olast"
+  },
+  "nja/2000s622": {
+   "namn": "NJA 2000 s. 622",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Skattskyldig har jämlikt 5 kap. taxeringslagen (1990:324) påförts skattetillägg. Fråga om han därefter kan ådömas påföljd för skattebedrägeri.",
+   "status": "olast"
+  },
+  "nja/2001s397": {
+   "namn": "NJA 2001 s. 397",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Fråga om påföljd för artbrottslighet (bokföringsbrott) med ett straffvärde av fängelse en månad.",
+   "status": "olast"
+  },
+  "nja/2001s618": {
+   "namn": "NJA 2001 s. 618",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Fråga om påföljd för artbrottslighet (bokföringsbrott) med ett straffvärde av fängelse två månader. Även fråga om tid för samhällstjänst. (Jfr NJA 2001 s. 397 resp. NJA 2000 s. 256)",
+   "status": "olast"
+  },
+  "nja/2003s550": {
+   "namn": "NJA 2003 s. 550",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Fråga om styrelseledamot med ansvar för de administrativa uppgifterna i ett aktiebolag av oaktsamhet åsidosatt bolagets bokföringsskyldighet genom att underlåta att utöva tillsyn och kontroll över att bokföringsarbetet utfördes på ett korrekt sätt. 11 kap. 5 § brottsbalken.",
+   "status": "olast"
+  },
+  "nja/2004s519": {
+   "namn": "Café Draken (NJA 2004 s. 519)",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Fråga om bokföringsskyldighet förelegat för viss illegal spelverksamhet.",
+   "status": "olast"
+  },
+  "nja/2004s618": {
+   "namn": "Årsredovisningen i Stjärnsmäll (NJA 2004 s. 618)",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Underlåtenhet att inom föreskriven tid upprätta årsredovisningar för ett aktiebolag har ansetts utgöra bokföringsbrott. Även fråga om brotten varit att anse som ringa.",
+   "status": "olast"
+  },
+  "nja/2004s692": {
+   "namn": "Bosse Sanering (NJA 2004 s. 692)",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Frågor om förutsättningar och beviskrav för s.k. frivillig rättelse enligt 12 § skattebrottslagen (1971:69). Tillika fråga om påföljdsbestämning sedan tilltalad till följd av nöjdförklaring undergått större delen av ett av hovrätt bestämt fängelsestraff.",
+   "status": "olast"
+  },
+  "nja/2005s252": {
+   "namn": "Taxirörelsens bokföring (NJA 2005 s. 252)",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Underlåtenhet att bevara verifikationer avseende varje enskilt köruppdrag i taxirörelse har stått i strid med bokföringslagen, men har inte ansetts medföra att rörelsens förlopp inte i huvudsak kunnat bedömas med ledning av bokföringen. Åtal för bokföringsbrott har därför ogillats.",
+   "status": "olast"
+  },
+  "nja/2005s523": {
+   "namn": "NJA 2005 s. 523",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Vissa föremål som införts till landet och saluhållits här har ansetts omfattade av införselförbudet i 1 § förordningen (1990:415) om tillstånd till införsel av vissa farliga föremål och saluhållandeförbudet i 2 § lagen (1988:254) om förbud beträffande knivar och andra farliga föremål (gatustridsvapen).",
+   "status": "olast"
+  },
+  "nja/2005s833": {
+   "namn": "NJA 2005 s. 833",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Osant intygande enligt 15 kap. 11 § brottsbalken som skett mot vederlag har ansetts kunna utgöra förbrott till penninghäleri.",
+   "status": "olast"
+  },
+  "nja/2006s627": {
+   "namn": "NJA 2006 s. 627",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Fråga om underlåtenhet att skriva ner en fordran eller att göra en reservation för kreditförlust utgör bokföringsbrott.",
+   "status": "olast"
+  },
+  "nja/2007s180": {
+   "namn": "NJA 2007 s. 180",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Fråga om bedrägeri- och bokföringsbrott har begåtts under påverkan av allvarlig psykisk störning.",
+   "status": "olast"
+  },
+  "nja/2007s227": {
+   "namn": "NJA 2007 s. 227",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Bestämmelsen i 8 § smugglingslagen om \"tull, skatt eller annan avgift\" har befunnits tillämplig i fråga om en i EG-förordningen nr (EEG) 1470/2001 föreskriven antidumpningstull. Det har ansetts förenligt med regeringsformens bestämmelser om normgivning och med legalitetsprincipen att straffbestämmelsen såvitt gäller tullplikten fått sitt innehåll utfyllt av föreskrifter i en EG-förordning. Undandr",
+   "status": "olast"
+  },
+  "nja/2007s451": {
+   "namn": "NJA 2007 s. 451",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Fråga om bokföringsbrott skall bedömas som ringa.",
+   "status": "olast"
+  },
+  "nja/2007s929": {
+   "namn": "Medhjälpen till skattebrottet (NJA 2007 s. 929)",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Uppsåtskravet vid medhjälp till skattebrott.",
+   "status": "olast"
+  },
+  "nja/2008s1066": {
+   "namn": "NJA 2008 s. 1066",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Prövningstillstånd i hovrätt har meddelats, när tingsrätten dömt för oaktsam medhjälp till bokföringsbrott trots att åtalet avsåg uppsåtlig medverkan till brottet med ett delvis annat påstått händelseförlopp.",
+   "status": "olast"
+  },
+  "nja/2008s697": {
+   "namn": "NJA 2008 s. 697",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Fråga om en person som åtagit sig uppdrag att utföra viss bokföring åt en företagare har främjat bokföringsbrott och försvårande av skattekontroll genom att föra in uppgifter i bokföringen på grundval av ett bristfälligt underlag.",
+   "status": "olast"
+  },
+  "nja/2009s3": {
+   "namn": "NJA 2009 s. 3",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "En revisor har avgett s.k. ren revisionsberättelse. Fråga om detta har kunnat innebära medverkan till bokföringsbrott avseende årsredovisningen för det granskade räkenskapsåret.",
+   "status": "olast"
+  },
+  "nja/2010s168": {
+   "namn": "NJA 2010 s. 168",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Fråga om det svenska systemet med dubbla sanktioner (skattetillägg och brottspåföljd) och två förfaranden för oriktiga uppgifter i skatteförfarandet är förenligt med det i artikel 4 i det sjunde tilläggsprotokollet till Europakonventionen upptagna förbudet mot dubbla förfaranden (ne bis in idem). (I=B 5498-09 och II= 2509-09)",
+   "status": "olast"
+  },
+  "nja/2010s306": {
+   "namn": "NJA 2010 s. 306",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "En förutsättning för ansvar för skattebrott enligt 2 § skattebrottslagen (1971:69) har, trots lagtextens utformning, ansetts vara att den tilltalade haft uppsåt till skatteundandragande (eget eller annans).",
+   "status": "olast"
+  },
+  "nja/2012/not/7": {
+   "namn": "NJA 2012 not 7",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "S.L. mot Riksåklagaren angående bokföringsbrott.",
+   "status": "olast"
+  },
+  "nja/2012s764": {
+   "namn": "NJA 2012 s. 764",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Kan en faktisk ledare för en ideell förening som bedriver bokföringspliktig verksamhet åläggas näringsförbud enligt 4 § andra stycket lagen (1986:436) om näringsförbud?",
+   "status": "olast"
+  },
+  "nja/2012s826": {
+   "namn": "Företagsboten och fängelsestraffet (NJA 2012 s. 826)",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "1. En person har tagit ut pengar från ett bolags konto och förmedlat dessa vidare till bolagets ledning, som underlät att bokföra transaktionerna. Personen har inte genom sitt förfarande ansetts främja bokföringsbrottet.2. När ett brott som kan ligga till grund för ett beslut om företagsbot har begåtts av en enskild näringsidkare och föranleder fängelse bör den straffrättsliga påföljden kunna ges ",
+   "status": "olast"
+  },
+  "nja/2013s502": {
+   "namn": "Juniavgörandet (NJA 2013 s. 502)",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Ne bis in idem. Det svenska systemet vid oriktiga uppgifter i skatteförfarandet med dubbla sanktioner (skattetillägg och brottspåföljd) i två olika förfaranden mot en och samma person är oförenligt med rätten att inte bli lagförd eller straffad två gånger för samma brott enligt artikel 4 i Europakonventionens sjunde tilläggsprotokoll och artikel 50 i Europeiska unionens stadga om de grundläggande ",
+   "status": "olast"
+  },
+  "nja/2014s873": {
+   "namn": "NJA 2014 s. 873",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Ett handelsbolag har påförts skattetillägg. Skatteverkets övervägande om personlig betalningsskyldighet för bolagsmännen avseende skattetillägget har ansetts inte utgöra hinder mot att bolagsmännen åtalas för skattebrott.",
+   "status": "olast"
+  },
+  "nja/2015s811": {
+   "namn": "Z Service (NJA 2015 s. 811)",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Underlåtenhet att bokföra olagliga affärshändelser. För frågan om bokföringsbrott förekommit saknar det betydelse om affärshändelserna företagits som en integrerad del i en annars laglig näringsverksamhet liksom om det har bedrivits annan näringsverksamhet.",
+   "status": "olast"
+  },
+  "nja/2016s169": {
+   "namn": "NJA 2016 s. 169",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Bokföringsbrott förutsätter åsidosättande av \"bokföringsskyldighet enligt bokföringslagen\" (11 kap. 5 § brottsbalken). Ett utländskt bolag, som ansetts etablerat i Sverige och därmed bokföringsskyldigt enligt filiallagen, har åsidosatt sin bokföringsskyldighet. Eftersom bolaget inte har varit bokföringsskyldigt enligt bokföringslagen utan enligt annan lag, har åsidosättandet ansetts inte vara stra",
+   "status": "olast"
+  },
+  "nja/2016s540": {
+   "namn": "NJA 2016 s. 540",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Två personer har i stor omfattning bedrivit olaglig förmedling av bostadslägenheter. Frågor om straffvärde och brottslighetens art vid brott mot 12 kap. 65 a § jordabalken. Även fråga om bestämmande av gemensam påföljd för flera brott när det finns ett påtagligt samband mellan brotten.",
+   "status": "olast"
+  },
+  "nja/2016s763": {
+   "namn": "Knivhugget mot mopedisten (NJA 2016 s. 763)",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Likgiltighetsuppsåt.",
+   "status": "olast"
+  },
+  "nja/2016s891": {
+   "namn": "NJA 2016 s. 891",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Det åligger allmän domstol att självständigt ta ställning till frågor om skattskyldighet även om saken har prövats inom ramen för en skatteprocess. Vid prövning av åtal för grovt skattebrott har fara för skatteundandragande förelegat, trots att förutsättningarna för eftertaxering inte var uppfyllda avseende de aktuella beloppen.",
+   "status": "olast"
+  },
+  "nja/2017s690": {
+   "namn": "Kompanjonens ansvar (NJA 2017 s. 690)",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Bokföringsbrott och försvårande av skattekontroll. Fråga om en hälftendelägare i ett fåmansaktiebolag har varit faktisk företrädare för bolaget.",
+   "status": "olast"
+  },
+  "nja/2018s77": {
+   "namn": "De försenade årsredovisningarna (NJA 2018 s. 77)",
+   "lagrum": [
+    "11:5",
+    "11:8"
+   ],
+   "rubrik": "Fråga om när underlåtenhet att upprätta årsredovisning i aktiebolag i rätt tid ska bedömas som bokföringsbrott av normalgraden respektive som ringa bokföringsbrott (I-III). Målnr B 1384-17 (I), B 1555-17 (II), B 5604-16 (III)",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "De försenade årsredovisningarna: bara slutet av III läst."
+  },
+  "nja/2019s480": {
+   "namn": "Den ofrivillige bilägaren (NJA 2019 s. 480)",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Parkeringsanmärkning. Tillämpning av 4 § lagen om felparkeringsavgift. 1. Den som sålt ett fordon till en köpare med falsk identitet, och som fått full betalning, har ansetts inte frånhänts fordonet genom brott. 2. Det förhållandet att säljaren - när den felaktiga registreringen av köparen tagits bort - har återregistrerats i vägtrafikregistret, har inte ansetts medföra att säljaren är att anse so",
+   "status": "olast"
+  },
+  "nja/2020s497": {
+   "namn": "Toppbyggs verifikationer (NJA 2020 s. 497)",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Bokföringsbrott. Ett antal verifikationer i form av fakturor har varit så bristfälliga att de inte har medgett en bedömning av de bakomliggande affärshändelserna. Bokföringen har därför ansetts så bristfällig att rörelsens förlopp, ekonomiska resultat eller ställning inte i huvudsak kunnat bedömas. Åsidosättandet har avsett ett mycket betydande belopp och brottet har därför ansetts vara grovt.",
+   "status": "olast"
+  },
+  "nja/2020s734": {
+   "namn": "Skattetillägg och billighetsskäl (NJA 2020 s. 734)",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Det förhållandet att skattetillägg tas ut för en viss gärning ska - med tillämpning av 29 kap. 5 § första stycket 8 BrB - beaktas vid bestämmande av påföljd för samma gärning.",
+   "status": "olast"
+  },
+  "nja/2021s99": {
+   "namn": "Det otillåtna preparatet (NJA 2021 s. 99)",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "En person som yrkesmässigt sålt ett läkemedel, trots att tillstånd saknats, har inom ramen för ett brottmål ansetts vara såväl mervärdesskatte- och inkomstskatteskyldig som bokföringsskyldig för verksamheten.",
+   "status": "olast"
+  },
+  "nja/2022s562": {
+   "namn": "Ett eller flera bokföringsbrott II (NJA 2022 s. 562)",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Bokföringsbrott. Åsidosättande av bokföringsskyldighet som avser upprättande av årsredovisning utgör en egen brottsenhet vid sidan av bokföringsbrott beträffande den löpande bokföringen.",
+   "status": "olast"
+  },
+  "nja/2023s523": {
+   "namn": "Promessas bokföring (NJA 2023 s. 523)",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Vid bedömning av rättskraftens omfattning har underlåtenhet att upprätta en årsredovisning ansetts inte avse samma gärning som underlåtenhet att löpande bokföra affärshändelser eller att bevara räkenskapsinformation.",
+   "status": "olast"
+  },
+  "nja/2025s1114": {
+   "namn": "Bilbesiktarens mutbrott (NJA 2025 s. 1114)",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Tagande av muta i samband med bilbesiktning har bedömts som grovt brott.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Besiktningstekniker tog vid 13 tillfällen emot 500–4 000 kr för att godkänna bilar som inte besiktats. Myndighetsutövning med självständig beslutanderätt av betydelse för trafiksäkerheten = särskilt ansvarsfull ställning; viss systematik: grovt tagande av muta trots låga belopp."
+  },
+  "nja/2026s3": {
+   "namn": "Tandvårdsbedrägerierna (NJA 2026 s. 3)",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Försäkringskassan har vilseletts att betala ut tandvårdsbidrag för tandvård som aldrig utförts. Det har utgjort ett åsidosättande av bokföringsskyldigheten att bokföra de brottsligt åtkomna medlen som intäkter.",
+   "status": "olast"
+  },
+  "nja/2026s526": {
+   "namn": "Pärmen (NJA 2026 s. 526)",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Fråga om resning när nya omständigheter gör det sannolikt att den tilltalade, efter justering av åtalet, i stället skulle ha dömts enligt ett alternativt brottsrekvisit i samma straffbestämmelse.",
+   "status": "olast"
+  },
+  "rh/1994:141": {
+   "namn": "RH 1994:141",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Brottsrubricering och påföljd i mål om bokföringsbrott. - Referat nr 1 av totalt 18 hovrättsdomar som meddelats under år 1994 (referat RH 1994:141-158). Domarna har antingen vunnit laga kraft eller också har prövningstillstånd inte meddelats. I referaten har angivits den gärning som funnits styrkt, hovrättens rubricering och den av hovrätten bestämda påföljden. I den mån hovrätten angett särskilda",
+   "status": "olast"
+  },
+  "rh/1994:142": {
+   "namn": "RH 1994:142",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Brottsrubricering och påföljd i mål om bokföringsbrott. - Referat nr 2 av totalt 18 hovrättsdomar som meddelats under år 1994 (referat RH 1994:141-158). Domarna har antingen vunnit laga kraft eller också har prövningstillstånd inte meddelats. I referaten har angivits den gärning som funnits styrkt, hovrättens rubricering och den av hovrätten bestämda påföljden. I den mån hovrätten angett särskilda",
+   "status": "olast"
+  },
+  "rh/1994:143": {
+   "namn": "RH 1994:143",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Brottsrubricering och påföljd i mål om bokföringsbrott. - Referat nr 3 av totalt 18 hovrättsdomar som meddelats under år 1994 (referat RH 1994:141-158). Domarna har antingen vunnit laga kraft eller också har prövningstillstånd inte meddelats. I referaten har angivits den gärning som funnits styrkt, hovrättens rubricering och den av hovrätten bestämda påföljden. I den mån hovrätten angett särskilda",
+   "status": "olast"
+  },
+  "rh/1994:144": {
+   "namn": "RH 1994:144",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Brottsrubricering och påföljd i mål om bokföringsbrott. - Referat nr 4 av totalt 18 hovrättsdomar som meddelats under år 1994 (referat RH 1994:141-158). Domarna har antingen vunnit laga kraft eller också har prövningstillstånd inte meddelats. I referaten har angivits den gärning som funnits styrkt, hovrättens rubricering och den av hovrätten bestämda påföljden. I den mån hovrätten angett särskilda",
+   "status": "olast"
+  },
+  "rh/1994:145": {
+   "namn": "RH 1994:145",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Brottsrubricering och påföljd i mål om bokföringsbrott. - Referat nr 5 av totalt 18 hovrättsdomar som meddelats under år 1994 (referat RH 1994:141-158). Domarna har antingen vunnit laga kraft eller också har prövningstillstånd inte meddelats. I referaten har angivits den gärning som funnits styrkt, hovrättens rubricering och den av hovrätten bestämda påföljden. I den mån hovrätten angett särskilda",
+   "status": "olast"
+  },
+  "rh/1994:146": {
+   "namn": "RH 1994:146",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Brottsrubricering och påföljd i mål om bokföringsbrott. - Referat nr 6 av totalt 18 hovrättsdomar som meddelats under år 1994 (referat RH 1994:141-158). Domarna har antingen vunnit laga kraft eller också har prövningstillstånd inte meddelats. I referaten har angivits den gärning som funnits styrkt, hovrättens rubricering och den av hovrätten bestämda påföljden. I den mån hovrätten angett särskilda",
+   "status": "olast"
+  },
+  "rh/1994:147": {
+   "namn": "RH 1994:147",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Brottsrubricering och påföljd i mål om bokföringsbrott. - Referat nr 7 av totalt 18 hovrättsdomar som meddelats under år 1994 (referat RH 1994:141-158). Domarna har antingen vunnit laga kraft eller också har prövningstillstånd inte meddelats. I referaten har angivits den gärning som funnits styrkt, hovrättens rubricering och den av hovrätten bestämda påföljden. I den mån hovrätten angett särskilda",
+   "status": "olast"
+  },
+  "rh/1994:148": {
+   "namn": "RH 1994:148",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Brottsrubricering och påföljd i mål om bokföringsbrott. - Referat nr 8 av totalt 18 hovrättsdomar som meddelats under år 1994 (referat RH 1994:141-158). Domarna har antingen vunnit laga kraft eller också har prövningstillstånd inte meddelats. I referaten har angivits den gärning som funnits styrkt, hovrättens rubricering och den av hovrätten bestämda påföljden. I den mån hovrätten angett särskilda",
+   "status": "olast"
+  },
+  "rh/1994:149": {
+   "namn": "RH 1994:149",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Brottsrubricering och påföljd i mål om bokföringsbrott. - Referat nr 9 av totalt 18 hovrättsdomar som meddelats under år 1994 (referat RH 1994:141-158). Domarna har antingen vunnit laga kraft eller också har prövningstillstånd inte meddelats. I referaten har angivits den gärning som funnits styrkt, hovrättens rubricering och den av hovrätten bestämda påföljden. I den mån hovrätten angett särskilda",
+   "status": "olast"
+  },
+  "rh/1994:150": {
+   "namn": "RH 1994:150",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Brottsrubricering och påföljd i mål om bokföringsbrott. - Referat nr 10 av totalt 18 hovrättsdomar som meddelats under år 1994 (referat RH 1994:141-158). Domarna har antingen vunnit laga kraft eller också har prövningstillstånd inte meddelats. I referaten har angivits den gärning som funnits styrkt, hovrättens rubricering och den av hovrätten bestämda påföljden. I den mån hovrätten angett särskild",
+   "status": "olast"
+  },
+  "rh/1994:151": {
+   "namn": "RH 1994:151",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Brottsrubricering och påföljd i mål om bokföringsbrott. - Referat nr 11 av totalt 18 hovrättsdomar som meddelats under år 1994 (referat RH 1994:141-158). Domarna har antingen vunnit laga kraft eller också har prövningstillstånd inte meddelats. I referaten har angivits den gärning som funnits styrkt, hovrättens rubricering och den av hovrätten bestämda påföljden. I den mån hovrätten angett särskild",
+   "status": "olast"
+  },
+  "rh/1994:152": {
+   "namn": "RH 1994:152",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Brottsrubricering och påföljd i mål om bokföringsbrott. - Referat nr 12 av totalt 18 hovrättsdomar som meddelats under år 1994 (referat RH 1994:141-158). Domarna har antingen vunnit laga kraft eller också har prövningstillstånd inte meddelats. I referaten har angivits den gärning som funnits styrkt, hovrättens rubricering och den av hovrätten bestämda påföljden. I den mån hovrätten angett särskild",
+   "status": "olast"
+  },
+  "rh/1994:153": {
+   "namn": "RH 1994:153",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Brottsrubricering och påföljd i mål om bokföringsbrott. - Referat nr 13 av totalt 18 hovrättsdomar som meddelats under år 1994 (referat RH 1994:141-158). Domarna har antingen vunnit laga kraft eller också har prövningstillstånd inte meddelats. I referaten har angivits den gärning som funnits styrkt, hovrättens rubricering och den av hovrätten bestämda påföljden. I den mån hovrätten angett särskild",
+   "status": "olast"
+  },
+  "rh/1994:154": {
+   "namn": "RH 1994:154",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Brottsrubricering och påföljd i mål om bokföringsbrott. - Referat nr 14 av totalt 18 hovrättsdomar som meddelats under år 1994 (referat RH 1994:141-158). Domarna har antingen vunnit laga kraft eller också har prövningstillstånd inte meddelats. I referaten har angivits den gärning som funnits styrkt, hovrättens rubricering och den av hovrätten bestämda påföljden. I den mån hovrätten angett särskild",
+   "status": "olast"
+  },
+  "rh/1994:155": {
+   "namn": "RH 1994:155",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Brottsrubricering och påföljd i mål om bokföringsbrott. - Referat nr 15 av totalt 18 hovrättsdomar som meddelats under år 1994 (referat RH 1994:141-158). Domarna har antingen vunnit laga kraft eller också har prövningstillstånd inte meddelats. I referaten har angivits den gärning som funnits styrkt, hovrättens rubricering och den av hovrätten bestämda påföljden. I den mån hovrätten angett särskild",
+   "status": "olast"
+  },
+  "rh/1994:156": {
+   "namn": "RH 1994:156",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Brottsrubricering och påföljd i mål om bokföringsbrott. - Referat nr 16 av totalt 18 hovrättsdomar som meddelats under år 1994 (referat RH 1994:141-158). Domarna har antingen vunnit laga kraft eller också har prövningstillstånd inte meddelats. I referaten har angivits den gärning som funnits styrkt, hovrättens rubricering och den av hovrätten bestämda påföljden. I den mån hovrätten angett särskild",
+   "status": "olast"
+  },
+  "rh/1994:157": {
+   "namn": "RH 1994:157",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Brottsrubricering och påföljd i mål om bokföringsbrott. - Referat nr 17 av totalt 18 hovrättsdomar som meddelats under år 1994 (referat RH 1994:141-158). Domarna har antingen vunnit laga kraft eller också har prövningstillstånd inte meddelats. I referaten har angivits den gärning som funnits styrkt, hovrättens rubricering och den av hovrätten bestämda påföljden. I den mån hovrätten angett särskild",
+   "status": "olast"
+  },
+  "rh/1994:158": {
+   "namn": "RH 1994:158",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Brottsrubricering och påföljd i mål om bokföringsbrott. - Referat nr 18 av totalt 18 hovrättsdomar som meddelats under år 1994 (referat RH 1994:141-158). Domarna har antingen vunnit laga kraft eller också har prövningstillstånd inte meddelats. I referaten har angivits den gärning som funnits styrkt, hovrättens rubricering och den av hovrätten bestämda påföljden. I den mån hovrätten angett särskild",
+   "status": "olast"
+  },
+  "rh/1995:111": {
+   "namn": "RH 1995:111",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Månadsvisa sammanställningar från bank (transaktionsredovisningar), där huvuddelen av ett aktiebolags affärshändelser fanns redovisade, har inte fritagit från ansvar för bokföringsbrott när grundbokföring saknats.",
+   "status": "olast"
+  },
+  "rh/1996:76": {
+   "namn": "RH 1996:76",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Fråga om eget uttag i aktiebolag kan vara att anse som förskingring. Vidare fråga om möjlighet förelåg för hovrätten att, oaktat innehållet i 51 kap. 23 a § rättegångsbalken, beakta preskription till undvikande av att påföljd oriktigt ådömdes.",
+   "status": "olast"
+  },
+  "rh/2003:39": {
+   "namn": "RH 2003:39",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "I ett företag saknades grundbokföring och huvudbokföring helt för en period om ca 16 månader. Hovrätten, som biföll åtal för bokföringsbrott, konstaterade att ingen bokföring över huvud hade upprättats, varför den tilltalade inte kunde freda sig med att det med ledning av det räkenskapsmaterial som hade bevarats, bl.a. samtliga verifikationer, gick att i efterhand upprätta bokföring.",
+   "status": "olast"
+  },
+  "rh/2007:22": {
+   "namn": "RH 2007:22",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Hovrätten har dömt till ansvar för bokföringsbrott bestående i underlåtenhet att bokföra affärshändelser i bolag vilka inte haft någon legal verksamhet alls, utan endast syftat till att möjliggöra utställandet av osanna fakturor för genomförande av brottsligt upplägg.",
+   "status": "olast"
+  },
+  "rh/2007:56": {
+   "namn": "RH 2007:56",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "En person som mot ersättning åtagit sig att vara ensam styrelseledamot i ett aktiebolag med omfattande verksamhet och vars huvudsakliga deltagande i bolagets verksamhet inskränkt sig till att han undertecknat bolagets skattedeklarationer har dömts för bokföringsbrott, försvårande av skattekontroll och vårdslös skatteuppgift.",
+   "status": "olast"
+  },
+  "rh/2008:24": {
+   "namn": "RH 2008:24",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "I mål om bokföringsbrott och försvårande av skattekontroll har ett flertal frågor prövats, bl.a. tillämpningen av det s.k. huvudsakskriteriet i 11 kap. 5 § första stycket brottsbalken och brottens svårhetsgrad. Även frågor om val av påföljd, straffmätning och näringsförbud har behandlats.",
+   "status": "olast"
+  },
+  "rh/2008:88": {
+   "namn": "RH 2008:88",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Fråga om försäljning via Internet varit sådan att den är att anse som näringsverksamhet i bokföringslagens bemärkelse.",
+   "status": "olast"
+  },
+  "rh/2009:54": {
+   "namn": "RH 2009:54",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Underlåtenhet att upprätta årsredovisning i ett sedan många år vilande aktiebolag har, eftersom det inte funnits någon krets av intressenter som ur borgenärsperspektiv eller av andra skäl haft anledning att ta del av årsredovisningen, ej föranlett ansvar för bokföringsbrott.",
+   "status": "olast"
+  },
+  "rh/2009:94": {
+   "namn": "RH 2009:94",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "Underlåtenhet att i aktiebolag inom föreskriven tid upprätta årsredovisningar avseende två räkenskapsår har bedömts som två separata bokföringsbrott. Brotten har, trots att verksamheten i bolaget varit av blygsam omfattning, bedömts som icke ringa med hänsyn till att rörelsen var nystartad, snart fått ekonomiska svårigheter och förseningen upprepats.",
+   "status": "olast"
+  },
+  "rh/2013:11": {
+   "namn": "RH 2013:11",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "I mål om bokföringsbrott har bl.a. tillämpningen av det s.k. huvudsakskriteriet i 11 kap. 5 § brottsbalken och brottets svårighetsgrad prövats.",
+   "status": "olast"
+  },
+  "rh/2020:36": {
+   "namn": "RH 2020:36",
+   "lagrum": [
+    "11:5"
+   ],
+   "rubrik": "En enskild persons handel med bitcoin har vid prövning av åtal för skattebrott ansetts utgöra näringsverksamhet.",
+   "status": "olast"
+  }
+ },
+ "forarbeten": {},
+ "anm": "Inga förarbeten är lästa för kapitlet."
+}

@@ -1,0 +1,557 @@
+{
+ "kapitel": "BrB 10 kap.",
+ "register": "kallor/register-brb.json",
+ "gallrat": "2026-12-31",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till kapitlet. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst och därför inte använt i någon fråga. Bara avgöranden med status last får åberopas i frågorna.",
+ "fall": {
+  "nja/1982s511": {
+   "namn": "NJA 1982 s. 511",
+   "lagrum": [
+    "10:1"
+   ],
+   "rubrik": "En sjuttonårig narkotikaberoende yngling, som efter att ha vistats på yrkesskola beretts plats på behandlingshemmet Hasselakollektivet, har som påföljd för bl a allvarlig narkotikabrottslighet överlämnats för vård inom socialtjänsten. 31 kap 1 § BrB.",
+   "status": "olast"
+  },
+  "nja/1984s520": {
+   "namn": "NJA 1984 s. 520",
+   "lagrum": [
+    "10:1",
+    "10:4"
+   ],
+   "rubrik": "En tilltalad, som av HovR:n dömts för vårdslös skatteuppgift jämte andra brott till gemensam påföljd och ålagts näringsförbud, har i sin revisionsinlaga yrkat frikännande från ansvar för vissa av brotten samt i vart fall ändring av påföljden. HD har meddelat prövningstillstånd i frågan om ansvar för vårdslös skatteuppgift samt påföljden. Sedan den tilltalade vid huvudförhandlingen yrkat frikännand",
+   "status": "olast"
+  },
+  "nja/1985s747": {
+   "namn": "NJA 1985 s. 747",
+   "lagrum": [
+    "10:1",
+    "10:3"
+   ],
+   "rubrik": "En åkare som har utfört transporter åt ett transportföretag har från företagets kunder mottagit lastpallar som han sedan underlåtit att redovisa till företaget. Fråga har uppkommit om han fått hand om pallarna under sådana omständigheter att förutsättningarna för förskingringsbrott enligt 10 kap 1 § BrB är uppfyllda.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Bara slutet läst: åtalet ogillat på bevisskäl."
+  },
+  "nja/1998s583": {
+   "namn": "NJA 1998 s. 583",
+   "lagrum": [
+    "10:1",
+    "10:3"
+   ],
+   "rubrik": "Fråga vilken betydelse en borgensförbindelse har för straffansvar och skadeståndsskyldighet för förskingringsbrott, när borgensåtagandet avsett också annan betalningsskyldighet än den som gällt de medel som den åtalade haft att redovisa för.",
+   "status": "olast"
+  },
+  "nja/2007s413": {
+   "namn": "Nya Vitala (NJA 2007 s. 413)",
+   "lagrum": [
+    "10:1",
+    "10:4",
+    "10:5"
+   ],
+   "rubrik": "Inkråmet och firman har överlåtits från ett aktiebolag till ett annat, vilka haft en gemensam representant. Det överlåtande bolagets rådighet över tillgångarna har ändå ansetts avskuren, och detta har ansetts vara tillräckligt för att ge det förvärvande bolaget skydd mot överlåtarens borgenärer.",
+   "status": "olast"
+  },
+  "nja/2007s599": {
+   "namn": "Gulliver (NJA 2007 s. 599)",
+   "lagrum": [
+    "10:1",
+    "10:4"
+   ],
+   "rubrik": "Fråga i konkurs om resebyrå varit redovisningsskyldig mot flygbolag för mottagna biljettintäkter och om flygbolagen haft separationsrätt till utestående fordringar mot flygbolagens kunder. Jfr NJA 1999 s. 812",
+   "status": "olast"
+  },
+  "nja/2008s392": {
+   "namn": "Royal (NJA 2008 s. 392)",
+   "lagrum": [
+    "10:1"
+   ],
+   "rubrik": "Ett avtal om upplåtelse av bostadsrätt har inte bundit bostadsrättsföreningen, varför erlagd insats och upplåtelseavgift skulle återgå. Föreningen har ansetts skyldig att utge avkastningsränta enligt 2 § första stycket räntelagen (1975:635) oberoende av om föreningen varit i ond tro om grunden för återgång och om det varit betalarna som föranlett återgången. Bestämmelsen i 3 § andra stycket räntel",
+   "status": "olast"
+  },
+  "nja/2008s684": {
+   "namn": "NJA 2008 s. 684",
+   "lagrum": [
+    "10:1"
+   ],
+   "rubrik": "Ett företag sålde lösöre till ett finansbolag och överlämnade lösöret till en finansbolagets leasetagare, som var ett helägt dotterbolag till säljaren och som hade säljarens ägare som styrelseledamot och firmatecknare. Säljaren har ansetts ha blivit i tillräcklig grad avskuren från sin rådighet över leasingobjektet, så att finansbolaget fått skydd mot säljarens konkursborgenärer.",
+   "status": "olast"
+  },
+  "nja/2011s524": {
+   "namn": "NJA 2011 s. 524",
+   "lagrum": [
+    "10:1",
+    "10:3",
+    "10:4",
+    "10:5"
+   ],
+   "rubrik": "En anställd som hade behörighet att göra betalningar för sin arbetsgivare genom uttag från dennes bankkonto har från kontot fört över medel till eget bankkonto för att finansiera spel. Förskingring?",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Anställd med behörighet (bankdosa) att göra uttag från arbetsgivarens konto förde över 15,5 mnkr till eget konto. En fullmakt innebär inte sådan rådighetsövergång som förskingring kräver: inte förskingring. Återförvisat för prövning av trolöshet mot huvudman."
+  },
+  "nja/2022s311": {
+   "namn": "Den kinesiska investeringen (NJA 2022 s. 311)",
+   "lagrum": [
+    "10:1"
+   ],
+   "rubrik": "Ett bolag tog, i anslutning till ett avtal mellan två parter, på den ena partens uppdrag emot medel från den andra parten. Avtalet fullföljdes inte. Fråga om den part som betalningen har härrört från kan kräva bolaget på återbetalning.",
+   "status": "olast"
+  },
+  "rh/1993:96": {
+   "namn": "RH 1993:96",
+   "lagrum": [
+    "10:1"
+   ],
+   "rubrik": "Fråga om villkorlig dom för förskingring skall förenas med böter när den tilltalade i domen ålagts att utge ett relativt högt skadestånd.",
+   "status": "olast"
+  },
+  "rh/1996:76": {
+   "namn": "RH 1996:76",
+   "lagrum": [
+    "10:1"
+   ],
+   "rubrik": "Fråga om eget uttag i aktiebolag kan vara att anse som förskingring. Vidare fråga om möjlighet förelåg för hovrätten att, oaktat innehållet i 51 kap. 23 a § rättegångsbalken, beakta preskription till undvikande av att påföljd oriktigt ådömdes.",
+   "status": "olast"
+  },
+  "rh/2002:77": {
+   "namn": "RH 2002:77",
+   "lagrum": [
+    "10:1",
+    "10:9"
+   ],
+   "rubrik": "Brott mot alkohollagen (1994:1738). - Referat nr 6 av totalt 13 hovrättsdomar som har meddelats under 2002 (referat RH 2002:72-84). Under år 2002 har hovrätterna för summariska referat skickat in domar som avser brott mot alkohollagen och domar där påföljden bestämts till sluten ungdomsvård. Redovisningen upptar inte alla domar inom de angivna ämnesområdena utan får närmast ses som en exemplifieri",
+   "status": "olast"
+  },
+  "rh/2007:73": {
+   "namn": "RH 2007:73",
+   "lagrum": [
+    "10:1"
+   ],
+   "rubrik": "Förskott på ersättning till likvidator har godtagits som en civilrättsligt giltig kvittning av likvidatorns arvodesfordran mot likvidationsbolagets redovisningsfordran. Kvittningen har inte kunnat återvinnas i likvidationsbolagets därpå följande konkurs.",
+   "status": "olast"
+  },
+  "nja/1992s470": {
+   "namn": "NJA 1992 s. 470",
+   "lagrum": [
+    "10:3"
+   ],
+   "rubrik": "Fråga om påföljd för grov förskingring.",
+   "status": "olast"
+  },
+  "nja/1997s652": {
+   "namn": "NJA 1997 s. 652",
+   "lagrum": [
+    "10:3"
+   ],
+   "rubrik": "Fråga om påföljd för grov förskingring.",
+   "status": "olast"
+  },
+  "nja/2003s414": {
+   "namn": "Fondmäklaren på Alfred Berg (NJA 2003 s. 414)",
+   "lagrum": [
+    "10:3",
+    "10:5"
+   ],
+   "rubrik": "Fråga vid påföljdsbestämning i brottmål om särskild gottgörelse för att rättegång inte hållits inom skälig tid. (jfr NJA 2003 s. 217)",
+   "status": "olast"
+  },
+  "nja/2019s611": {
+   "namn": "NJA 2019 s. 611",
+   "lagrum": [
+    "10:3"
+   ],
+   "rubrik": "Utlämning för lagföring. Hinder mot utlämning till Kina har ansetts föreligga enligt 7 § utlämningslagen. En utlämning till Kina har också ansetts vara oförenlig med artiklarna 2, 3 och 6 i Europakonventionen.",
+   "status": "olast"
+  },
+  "rh/1996:2": {
+   "namn": "RH 1996:2",
+   "lagrum": [
+    "10:3"
+   ],
+   "rubrik": "Påföljden för grov förskingring och stöld avseende nästan en halv miljon kr har bestämts till fängelse.",
+   "status": "olast"
+  },
+  "rh/1996:42": {
+   "namn": "RH 1996:42",
+   "lagrum": [
+    "10:3"
+   ],
+   "rubrik": "Straffvärde och påföljd vid grov förskingring.",
+   "status": "olast"
+  },
+  "rh/1996:60": {
+   "namn": "RH 1996:60",
+   "lagrum": [
+    "10:3"
+   ],
+   "rubrik": "Tingsrätten dömde en banktjänsteman för grov förskingring till villkorlig dom. Hovrätten ändrade påföljden till fängelse.",
+   "status": "olast"
+  },
+  "nja/1985s58": {
+   "namn": "NJA 1985 s. 58",
+   "lagrum": [
+    "10:4",
+    "10:8"
+   ],
+   "rubrik": "Sedan gamla handskrifter, som stulits ur ett landsarkiv, upphittats av A och av denne sålts till B, som därefter utbjudit dem till försäljning, väcks åtal mot A för olovligt förfogande och mot B för medhjälp därtill och häleri, alternativt häleriförseelse. Fråga om den straffrättsliga bedömningen av B:s befattning med handskrifterna.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Bara slutet läst."
+  },
+  "nja/1992s763": {
+   "namn": "NJA 1992 s. 763",
+   "lagrum": [
+    "10:4"
+   ],
+   "rubrik": "Sedan ett belopp av misstag satts in på ett postgirokonto som innehades av en förening, har en person genom vilseledande förmått företrädare för föreningen att ta ut pengar från kontot och överlämna dem till honom, varefter han tillägnat sig pengarna. Förfarandet har bedömts som grovt bedrägeri.",
+   "status": "last",
+   "last": "domskälen",
+   "slutsats": "Belopp felaktigt insatt på förenings konto; den som lurade föreningens företrädare att ta ut och lämna över pengarna dömdes för grovt bedrägeri."
+  },
+  "nja/1994s480": {
+   "namn": "NJA 1994 s. 480",
+   "lagrum": [
+    "10:4"
+   ],
+   "rubrik": "Olovligt förfogande? Tillämpningen av straffrättens legalitetsprincip.",
+   "status": "olast"
+  },
+  "nja/1994s732": {
+   "namn": "NJA 1994 s. 732",
+   "lagrum": [
+    "10:4",
+    "10:7"
+   ],
+   "rubrik": "Grovt rån?",
+   "status": "olast"
+  },
+  "nja/2000s78": {
+   "namn": "NJA 2000 s. 78",
+   "lagrum": [
+    "10:4"
+   ],
+   "rubrik": "En konkursborgenär har förklarat sig kvitta en fordran enligt ett efterställt förlagsbevis mot en skuld enligt en av konkursborgenären utställd revers, som konkursgäldenären hade pantsatt före konkursen. Fråga huruvida konkursförvaltaren haft behörighet att godta kvittningsförklaringen med bindande verkan för panthavarna och konkursboet.",
+   "status": "olast"
+  },
+  "nja/2001s292": {
+   "namn": "NJA 2001 s. 292",
+   "lagrum": [
+    "10:4"
+   ],
+   "rubrik": "Sedan fastighetsköpare deponerat en handpenning hos fastighetsmäklare, har mäklaren - trots att köparen hävt köpet - redovisat handpenningen till säljaren. Fråga huruvida mäklaren är skyldig att betala handpenningbeloppet till köparen, fastän tvist råder mellan köparen och säljaren om hävningsrätten och oavsett om redovisningen till säljaren orsakat köparen skada.",
+   "status": "olast"
+  },
+  "nja/2001s362": {
+   "namn": "NJA 2001 s. 362",
+   "lagrum": [
+    "10:4",
+    "10:7"
+   ],
+   "rubrik": "Anställds kopiering av kunddatabas, som utgjort företagshemlighet men som den anställde haft lovlig tillgång till i sitt arbete, har inte ansetts vara företagsspioneri och ej heller olovligt förfogande.",
+   "status": "olast"
+  },
+  "rh/1995:80": {
+   "namn": "RH 1995:80",
+   "lagrum": [
+    "10:4",
+    "10:8"
+   ],
+   "rubrik": "Cykel, som tillgripits från ägaren och därefter övergivits, har anträffats och omhändertagits av person, som insett att cykeln var stulen. Åtal för häleri alt. häleriförseelse har ogillats då cykeln bedömts utgöra hittegods varför omhändertagandet av den varit tillåtligt enligt hittegodslagens regler. - Då det i målet inte heller styrkts att den tilltalade gjort sig skyldig till olovligt förfogand",
+   "status": "olast"
+  },
+  "rh/1996:17": {
+   "namn": "RH 1996:17",
+   "lagrum": [
+    "10:4"
+   ],
+   "rubrik": "Genom en s.k. investorleasingaffär förvärvade en investor en stordator från en databroker. Leverantören av datorn, som i avtal med databrokern förbehållit sig äganderätt till datorn, har i tvist om bättre rätt till datorn ansetts kunna göra förbehållet gällande i förhållande till investorn.",
+   "status": "olast"
+  },
+  "rh/2005:67": {
+   "namn": "RH 2005:67",
+   "lagrum": [
+    "10:4",
+    "10:8"
+   ],
+   "rubrik": "En person har tagit ut pengar i en uttagsautomat men av förbiseende lämnat kvar sedlarna i automaten. En annan person har tagit sedlarna. Hur bör denna gärning bedömas?",
+   "status": "olast"
+  },
+  "rh/2008:46": {
+   "namn": "RH 2008:46",
+   "lagrum": [
+    "10:4"
+   ],
+   "rubrik": "Ett skogsföretag avverkade skog på en fastighet, vilket innebar ett intrång i den avverkningsrätt som ett annat skogsföretag hade till samma skog. Det avverkande företaget saknade vetskap om det andra företagets rätt, men hade klara indikationer på att det kunde ha en sådan rätt. Mot bakgrund av dessa indikationer och den företrädesordning som föreskrivits i 7 kap. 22 § jordabalken har det avverka",
+   "status": "olast"
+  },
+  "ad/2010:74": {
+   "namn": "AD 2010 nr 74",
+   "lagrum": [
+    "10:5"
+   ],
+   "rubrik": "En arbetstagare hos ett bolag omfattades av det bonusprogram för långsiktig bonus som gällde för vissa arbetstagare i bolagets ledningsgrupp. Rätten till bonus förutsatte att bolagets ackumulerade s.k. OEAD-resultat för vissa verksamhetsår översteg bolagets affärsplan på visst angivet sätt. Fråga om förutsättningarna för arbetstagarens rätt till långsiktig bonus varit uppfyllda och då främst om in",
+   "status": "olast"
+  },
+  "nja/1983s441": {
+   "namn": "NJA 1983 s. 441",
+   "lagrum": [
+    "10:5"
+   ],
+   "rubrik": "Frågor rörande bedrägeri och trolöshet mot huvudman. Tillika spörsmål beträffande den s k specialitetsprincipen vid utlämning.",
+   "status": "olast"
+  },
+  "nja/1984s665": {
+   "namn": "NJA 1984 s. 665",
+   "lagrum": [
+    "10:5"
+   ],
+   "rubrik": "En försäljningsingenjör slutar sin anställning och startar ett eget företag som övertar agenturer för två tyska företag från den tidigare arbetsgivaren. Fråga om ingenjörens kontakter med de tyska företagen före anställningens upphörande innefattade trolöshet mot huvudman.",
+   "status": "olast"
+  },
+  "nja/1987s215": {
+   "namn": "NJA 1987 s. 215",
+   "lagrum": [
+    "10:5"
+   ],
+   "rubrik": "Fråga huruvida hos polismyndighet anställda stämningsmän, vilka vid sidan av tjänsten mot betalning utfört för myndigheten avsedda delgivningsuppdrag, gjort sig skyldiga till brott. Trolöshet mot huvudman eller myndighetsmissbruk?",
+   "status": "olast"
+  },
+  "nja/1996s152": {
+   "namn": "NJA 1996 s. 152",
+   "lagrum": [
+    "10:5"
+   ],
+   "rubrik": "Fråga om trolöshet mot huvudman och medverkan till sådant brott. 10 kap 5 § och 23 kap 4 § BrB.",
+   "status": "olast"
+  },
+  "nja/2002s237": {
+   "namn": "NJA 2002 s. 237",
+   "lagrum": [
+    "10:5"
+   ],
+   "rubrik": "Fråga om kravet på dubbel straffbarhet enligt 4 § lagen (1957:668) om utlämning för brott.",
+   "status": "olast"
+  },
+  "nja/2022s179": {
+   "namn": "VD och arbetstvist (NJA 2022 s. 179)",
+   "lagrum": [
+    "10:5"
+   ],
+   "rubrik": "Fråga om när en tvist mellan ett aktiebolag och dess verkställande direktör är en arbetstvist.",
+   "status": "olast"
+  },
+  "rh/1997:77": {
+   "namn": "RH 1997:77",
+   "lagrum": [
+    "10:5"
+   ],
+   "rubrik": "En banktjänsteman, som var chef för en banks lokalkontor, förorsakade banken skada genom förskottering av utländska checkar och annan kreditgivning. Han åtalades för trolöshet mot huvudman, grovt brott. Sedan tingsrätten ogillat åtalet dömdes han av hovrätten. Även fråga om förutsättningarna för jämkning av skadestånd.",
+   "status": "olast"
+  },
+  "rh/2018:46": {
+   "namn": "RH 2018:46",
+   "lagrum": [
+    "10:5"
+   ],
+   "rubrik": "Tilltalad, som tillgodogjort sig närmare 6,5 miljoner kr från ett bolag där han var styrelseledamot och ekonomiansvarig, har dömts till fängelse 2 år 6 månader.",
+   "status": "olast"
+  },
+  "rh/2019:16": {
+   "namn": "RH 2019:16",
+   "lagrum": [
+    "10:5"
+   ],
+   "rubrik": "En person som hade olika ledningsfunktioner i tre bolag genomförde olovliga och icke-affärsmässiga dispositioner vilka ledde till beaktansvärd risk för skada om sammanlagt ca 26 450 000 kr. Personen dömdes för trolöshet mot huvudman, grovt brott, till fängelse två år. Hovrätten bedömde att det samlade straffvärdet motsvarade fängelse i två år och sex månader, men eftersom personen lämnat uppgifter",
+   "status": "olast"
+  },
+  "nja/2020s241": {
+   "namn": "Musikmiddagarna (NJA 2020 s. 241)",
+   "lagrum": [
+    "10:5 a",
+    "10:5 b"
+   ],
+   "rubrik": "Straffansvaret för givande och tagande av muta ska avgränsas till handlingar som klart ligger utanför gränsen för det godtagbara och grundas på en helhetsbedömning av om en förmån är otillbörlig.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Musikmiddagarna: bara slutet läst. Middagarna var inte otillbörliga förmåner."
+  },
+  "nja/2022/not/19": {
+   "namn": "NJA 2022 not 19",
+   "lagrum": [
+    "10:5 a",
+    "10:5 c"
+   ],
+   "rubrik": "Ansökan av Republiken Uzbekistan om prövning enligt 18 § lagen (1957:668) om utlämning för brott.",
+   "status": "olast"
+  },
+  "nja/2025s1114": {
+   "namn": "Bilbesiktarens mutbrott (NJA 2025 s. 1114)",
+   "lagrum": [
+    "10:5 a",
+    "10:5 c"
+   ],
+   "rubrik": "Tagande av muta i samband med bilbesiktning har bedömts som grovt brott.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Besiktningstekniker tog vid 13 tillfällen emot 500–4 000 kr för att godkänna bilar som inte besiktats. Myndighetsutövning med självständig beslutanderätt av betydelse för trafiksäkerheten = särskilt ansvarsfull ställning; viss systematik: grovt tagande av muta trots låga belopp."
+  },
+  "nja/2025s972": {
+   "namn": "Strafftröskel vid utlämning (NJA 2025 s. 972)",
+   "lagrum": [
+    "10:5 b"
+   ],
+   "rubrik": "Utlämning till Moldavien. Hinder mot utlämning med hänvisning till strafftröskeln i 4 § utlämningslagen förutsätter att det står klart att den återstående strafftiden enligt den ansökande statens lagstiftning understiger fyra månader. Även fråga om tillämpningen av proportionalitetsprincipen vid häktning i ett utlämningsärende som avser straffverkställighet.",
+   "status": "olast"
+  },
+  "nja/2012s97": {
+   "namn": "NJA 2012 s. 97",
+   "lagrum": [
+    "10:6"
+   ],
+   "rubrik": "Sedan ett aktiebolag har försatts i konkurs på grund av ansökan av en firmatecknare i bolaget har vid bolagets överklagande av konkursbeslutet framkommit att firmatecknaren saknade befogenhet att ansöka om bolagets konkurs. Konkursbeslutet har inte upphävts eftersom bolaget inte visat att det är solvent.",
+   "status": "olast"
+  },
+  "nja/1986s165": {
+   "namn": "NJA 1986 s. 165",
+   "lagrum": [
+    "10:7"
+   ],
+   "rubrik": "Innehavare av s k oreglerad ströäng har ansetts kunna utan hinder av staten tillkommande rätt uppföra mindre stuga och liknande byggnad på ängen, oavsett för vilket ändamål det sker.",
+   "status": "olast"
+  },
+  "nja/1987s388": {
+   "namn": "NJA 1987 s. 388",
+   "lagrum": [
+    "10:7"
+   ],
+   "rubrik": "Fråga huruvida den som ej återlämnat en förhyrd personbil på avtalad tid gjort sig skyldig till olovligt brukande. 10 kap 7 § BrB. Tillika fråga om tillämpning av 35 kap 6 § BrB avseende gärning beträffande vilken parterna godtagit TR:s bedömning och som vid tiden för HD:s dom är preskriberad.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Hyrbilar brukades tre respektive fyra veckor efter hyrestidens utgång. Brukandet var olovligt och innebar olägenhet (skaderisk, inte obetydligt värde): olovligt brukande."
+  },
+  "nja/1990s622": {
+   "namn": "NJA 1990 s. 622",
+   "lagrum": [
+    "10:7"
+   ],
+   "rubrik": "Fråga om påföljd för två ynglingar som har gjort sig skyldiga till ett stort antal brott, bl a flera rån och försök till rån, när de var 16 år.",
+   "status": "olast"
+  },
+  "nja/1990s9": {
+   "namn": "NJA 1990 s. 9",
+   "lagrum": [
+    "10:7"
+   ],
+   "rubrik": "Tillgrepp av fortskaffningsmedel har ansetts inte kunna utgöra för brott till häleri. 9 kap 6 §, 8 kap 7 § och 10 kap 7 § 1 st BrB. (Begränsad prövning enligt 54 kap 11 a § RB.)",
+   "status": "olast"
+  },
+  "nja/1992s474": {
+   "namn": "NJA 1992 s. 474",
+   "lagrum": [
+    "10:7"
+   ],
+   "rubrik": "Två män har dömts som gärningsmän för dråp genom knivhugg - mot invändningar om nödvärn och bristande uppsåt att döda - fastän det inte kunnat fastställas vem av dem som utdelat det dödande knivhugget och inte heller att den ene alls använt kniv.",
+   "status": "olast"
+  },
+  "nja/1996s724": {
+   "namn": "071-numren (NJA 1996 s. 724)",
+   "lagrum": [
+    "10:7"
+   ],
+   "rubrik": "Den tilltalade överklagade en dom varigenom han fällts till ansvar för brott och ålagts att utge skadestånd. HovR:n vägrade prövningstillstånd i ansvarsdelen. HovR:ns prövning av skadeståndsfrågan har ansetts skola ske förutsättningslöst.",
+   "status": "olast"
+  },
+  "nja/1998s713": {
+   "namn": "NJA 1998 s. 713",
+   "lagrum": [
+    "10:7"
+   ],
+   "rubrik": "Reformatio in pejus? Tillika fråga om beaktande av tidigare brottslighet enligt bestämmelsen i 29 kap 4 § BrB.",
+   "status": "olast"
+  },
+  "nja/2003s400": {
+   "namn": "NJA 2003 s. 400",
+   "lagrum": [
+    "10:7"
+   ],
+   "rubrik": "Tillstånd till prövning i hovrätt beträffande ett skadeståndsanspråk i ett brottmål har meddelats när tingsrättens dom grundats på tilltron till målsägandens uppgifter utan stödbevisning och den tilltalade åberopar ny bevisning som väcker tvivel om riktigheten av tingsrättens avgörande (ändringsdispens). Jfr NJA 1997 s. 41.",
+   "status": "olast"
+  },
+  "nja/2003s645": {
+   "namn": "Bilpassageraren (NJA 2003 s. 645)",
+   "lagrum": [
+    "10:7"
+   ],
+   "rubrik": "Fråga om en person som har följt med på färd med en olovligt tillgripen bil skall dömas för olovligt brukande.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Passagerare i olovligt tillgripen bil: att följa med räcker inte för medgärningsmannaskap till olovligt brukande; medhjälp kräver främjande. Åtalet ogillat. HD tog inte ställning till om en passagerare självständigt kan bruka fordonet."
+  },
+  "nja/2012s79": {
+   "namn": "Rydaholmsfallet (NJA 2012 s. 79)",
+   "lagrum": [
+    "10:7"
+   ],
+   "rubrik": "Grovt vållande till annans död, m.m. Straffvärdebedömning och fråga om straffet borde skärpas på grund av tidigare brottslighet.",
+   "status": "olast"
+  },
+  "nja/2024s542": {
+   "namn": "Båten i Umeälven (NJA 2024 s. 542)",
+   "lagrum": [
+    "10:7"
+   ],
+   "rubrik": "Ett brukande vid tillgrepp av fortskaffningsmedel förutsätter att fortskaffningsmedlet används för förflyttning. Det krävs däremot inte att motorn används.",
+   "status": "olast"
+  },
+  "rh/1997:117": {
+   "namn": "RH 1997:117",
+   "lagrum": [
+    "10:7"
+   ],
+   "rubrik": "Fråga om nyttjande av tjänstebil för privata körningar har varit att betrakta som olovligt brukande har besvarats nekande, eftersom det varit förutsatt att bilen skulle kunna nyttjas som en förmånsbil och det inte förelegat uppsåt att använda den olovligt.",
+   "status": "olast"
+  },
+  "rh/1998:20": {
+   "namn": "RH 1998:20",
+   "lagrum": [
+    "10:7"
+   ],
+   "rubrik": "Fråga om påföljd för olovligt brukande och olovlig körning.",
+   "status": "olast"
+  },
+  "rh/2002:23": {
+   "namn": "RH 2002:23",
+   "lagrum": [
+    "10:7"
+   ],
+   "rubrik": "Fråga i mål om försäkringsersättning om en bilägares son har gjort sig skyldig till olovligt tillgrepp av fortskaffningsmedel.",
+   "status": "olast"
+  },
+  "rh/2004:18": {
+   "namn": "RH 2004:18",
+   "lagrum": [
+    "10:7"
+   ],
+   "rubrik": "En arbetstagare har använt den dator som arbetsgivaren tillhandahållit som arbetsredskap för att för egen räkning kopiera ett kundregister, vilket arbetstagaren i och för sig haft tillgång till på arbetsplatsen. Förfarandet har ansetts utgöra ett olovligt brukande enligt 10 kap. 7 § brottsbalken.",
+   "status": "olast"
+  },
+  "nja/2001s627": {
+   "namn": "NJA 2001 s. 627",
+   "lagrum": [
+    "10:8"
+   ],
+   "rubrik": "Fråga om olaga hot och falskt larm skall anses som grova brott. Tillika fråga om skadestånd för myndighets merkostnad för åtgärder föranledda av falskt larm.",
+   "status": "olast"
+  },
+  "nja/2013s588": {
+   "namn": "Barnets brännskada (NJA 2013 s. 588)",
+   "lagrum": [
+    "10:8"
+   ],
+   "rubrik": "Ett misshandelsbrott kan begås genom underlåtenhet. Fråga om en garantställning har uppkommit i förhållande till ett barn för den som sammanbor med barnet och en av barnets föräldrar.",
+   "status": "olast"
+  }
+ },
+ "forarbeten": {},
+ "anm": "Inga förarbeten är lästa för kapitlet."
+}

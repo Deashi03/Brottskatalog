@@ -1,0 +1,530 @@
+{
+ "kapitel": "BrB 5 kap.",
+ "register": "kallor/register-brb.json",
+ "gallrat": "2026-12-31",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till kapitlet. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst och därför inte använt i någon fråga. Bara avgöranden med status last får åberopas i frågorna.",
+ "fall": {
+  "ad/2002:121": {
+   "namn": "AD 2002 nr 121",
+   "lagrum": [
+    "5:1"
+   ],
+   "rubrik": "En rektor har på förfrågan gjort negativa uttalanden om en lärare vid ett samtal med rektorn på en annan skola, där läraren sökt anställning. Uttalandena har inte ansetts utgöra förtal. Inte heller har uttalandena ansetts utgöra fel eller försummelse av rektorn. En skadeståndstalan mot kommunen grundad på 3 kap. 1 eller 2 § skadeståndslagen har därför avslagits.",
+   "status": "olast"
+  },
+  "ad/2004:89": {
+   "namn": "AD 2004 nr 89",
+   "lagrum": [
+    "5:1"
+   ],
+   "rubrik": "En anställd hos en ideell förening deltog vid bildandet av en facklig organisation på sin arbetsplats och var därefter aktiv i organisationens arbete. Fråga bl.a. om föreningen gjort sig skyldig till föreningsrättskränkning. Arbetsdomstolen har vid denna prövning funnit bl.a. att negativa uttalanden från representanter för arbetsgivaren som riktats dels mot den anställda personligen och hennes arb",
+   "status": "olast"
+  },
+  "ad/2016:54": {
+   "namn": "AD 2016 nr 54",
+   "lagrum": [
+    "5:1"
+   ],
+   "rubrik": "Fråga om en arbetsgivares yttranden vid ett personalmöte utgjort en föreningsrättskränkande åtgärd.",
+   "status": "olast"
+  },
+  "nja/1982s98": {
+   "namn": "NJA 1982 s. 98",
+   "lagrum": [
+    "5:1",
+    "5:2",
+    "5:5"
+   ],
+   "rubrik": "Stadgandet i 20 kap 10 § RB i dess intill d 1 jan 1982 gällande lydelse har ansetts ej kunna vare sig direkt eller analogiskt tillämpas i fråga om förtalsbrott.",
+   "status": "olast"
+  },
+  "nja/1983s221": {
+   "namn": "NJA 1983 s. 221",
+   "lagrum": [
+    "5:1"
+   ],
+   "rubrik": "När det beslutas att allmän rättshjälp skall upphöra på den grund att den rättssökande inte längre kan anses ha befogat intresse av att få sin sak behandlad, uppkommer frågan om skyldighet för honom att själv bära kostnaden för rättshjälpen. Det har ansetts att, i fall av detta slag, en begränsning av betalningsansvaret till maximibeloppet för rättshjälpen regelmässigt är motiverad. 34 § 4 st rätt",
+   "status": "olast"
+  },
+  "nja/1987s285": {
+   "namn": "NJA 1987 s. 285",
+   "lagrum": [
+    "5:1",
+    "5:2"
+   ],
+   "rubrik": "Mål om yttrandefrihet. I ett TV-program av betydande allmänintresse gjordes i en direktsänd intervju med A vissa uttalanden om två polismän, som A i början av intervjun angav namnet på. Uttalandena innebar att polismännen beskylldes för att ha misshandlat A:s bror till döds eller visade i vart fall att TV-reportern och A hade starka misstankar om detta. Programutgivaren har på grund av uttalandena",
+   "status": "olast"
+  },
+  "nja/1987s336": {
+   "namn": "Personalledaren (NJA 1987 s. 336)",
+   "lagrum": [
+    "5:1"
+   ],
+   "rubrik": "Ett fackförbund har dels i förhandlingar med en arbetsgivareförbund lämnat uppgift om att det beslutat avråda sina medlemmar att ta anställning i ett företag och infört samma uppgift i en internt register dels till arbetsgivareförbundet motiverat beslutet med uppgiften att företagsledaren funnits klart olämplig som personalledare. Föreligger rekvisiten för förtal enligt 5 kap 1 § BrB?",
+   "status": "olast"
+  },
+  "nja/1990s231": {
+   "namn": "NJA 1990 s. 231",
+   "lagrum": [
+    "5:1",
+    "5:2"
+   ],
+   "rubrik": "Fråga om uppsåt vid förtalsbrott. - Tillika fråga om synnerliga skäl föreligger beträffande arbetstagares skadeståndsansvar enligt 4 kap 1 § skadeståndslagen. Även fråga om tillämpning av 55 kap 13 § RB.",
+   "status": "olast"
+  },
+  "nja/1991s155": {
+   "namn": "NJA 1991 s. 155",
+   "lagrum": [
+    "5:1",
+    "5:2"
+   ],
+   "rubrik": "På en löpsedel har av misstag skrivits \"knarkkung\" i stället för \"krogkung\". Ansvarige utgivaren har fällts till ansvar för förtal.",
+   "status": "olast"
+  },
+  "nja/1992s594": {
+   "namn": "Smygfilmningen (NJA 1992 s. 594)",
+   "lagrum": [
+    "5:1",
+    "5:2"
+   ],
+   "rubrik": "Ett samlag mellan en man och en kvinna har filmats utan kvinnans vetskap. Genom visning av filmen har uppgifter lämnats om kvinnan som ansetts ägnade att utsätta henne för andras missaktning. Gärningen har bedömts som grovt förtal.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Den som visar en film lämnar de uppgifter som filmen förmedlar. En i smyg inspelad samlagsfilm som visades för andra gav intrycket att kvinnan kände till filmningen: grovt förtal (integritetskränkande form, stor spridning)."
+  },
+  "nja/1994s637": {
+   "namn": "Fotomontaget (NJA 1994 s. 637)",
+   "lagrum": [
+    "5:1",
+    "5:2",
+    "5:3"
+   ],
+   "rubrik": "Tryckfrihetsbrott. Fråga om ansvar för förtalsbrott och om bestämmande av skadestånd för lidande.",
+   "status": "olast"
+  },
+  "nja/1998s817": {
+   "namn": "NJA 1998 s. 817",
+   "lagrum": [
+    "5:1"
+   ],
+   "rubrik": "En norsk medborgare, som haft i uppdrag att tjänstgöra som sälfångstinspektör i Norge, har av norsk domstol förpliktats att utge skadestånd till ett antal norska säljägare för att han fällt ärekränkande uttalanden om dem i en rapport om sälfångst, i ett norskt TV-program samt i en film som visats i bl a svensk TV. Fråga om det av hänsyn till artikel 10 i Europakonventionen eller till svensk ordre ",
+   "status": "olast"
+  },
+  "nja/2003s567": {
+   "namn": "Löpsedeln (NJA 2003 s. 567)",
+   "lagrum": [
+    "5:1"
+   ],
+   "rubrik": "Tryckfrihetsbrott. En tidnings löpsedel har ansetts innefatta uppgift som varit ägnad att utsätta en person för andras missaktning. Ansvarige utgivaren har fällts för förtal. Tillika fråga om skadestånd.",
+   "status": "olast"
+  },
+  "nja/2004s757": {
+   "namn": "Bilderna i skolan (NJA 2004 s. 757)",
+   "lagrum": [
+    "5:1",
+    "5:2",
+    "5:5"
+   ],
+   "rubrik": "Fråga huruvida, sedan åtal väckts för sexuellt ofredande, domstolen - med hänsyn till bestämmelserna om åtalsprövning och angivelse av målsäganden - ägt pröva om den tilltalade gjort sig skyldig till förtalsbrott.",
+   "status": "olast"
+  },
+  "nja/2005s884": {
+   "namn": "NJA 2005 s. 884",
+   "lagrum": [
+    "5:1",
+    "5:2"
+   ],
+   "rubrik": "Uppgifter som påstås utgöra förtalsbrott har lämnats av programledare och medverkande i direktsänt televisionsprogram som, efter att via kommunikationssatellit ha sänts till programföretaget i London, har förmedlats till allmänheten i Sverige via direktsändande satellit. Uppgifterna har ansetts omfattade av meddelarskydd enligt yttrandefrihetsgrundlagen.",
+   "status": "olast"
+  },
+  "nja/2006/not/5": {
+   "namn": "NJA 2006 not 5",
+   "lagrum": [
+    "5:1"
+   ],
+   "rubrik": "P.G. mot G.L. angående skadestånd.",
+   "status": "olast"
+  },
+  "nja/2006s16": {
+   "namn": "NJA 2006 s. 16",
+   "lagrum": [
+    "5:1"
+   ],
+   "rubrik": "Tryckfrihetsmål. I en artikel om utredningen av mordet på Olof Palme lämnades uppgifter om en polisman som medverkat i utredningen vilka var ägnade att utsätta denne för andras missaktning. Uppgiftslämnandet har ansetts försvarligt, och skälig grund har ansetts föreligga för uppgifterna, som hämtats från ett betänkande av en statlig utredning.",
+   "status": "olast"
+  },
+  "nja/2007s805": {
+   "namn": "Den elektroniska anslagstavlan (NJA 2007 s. 805)",
+   "lagrum": [
+    "5:1"
+   ],
+   "rubrik": "Fråga om ansvar för hets mot folkgrupp; enligt brottsbalken beträffande den som underlåtit att ta bort meddelanden från en elektronisk anslagstavla (I=B 2673-06) och enligt yttrandefrihetsgrundlagen beträffande utgivaren av en webbplats (II=B 2115-06). Även fråga om underlåtenhet att ta bort meddelanden från en elektronisk anslagstavla kan utgöra medhjälp till hets mot folkgrupp eller brott mot la",
+   "status": "olast"
+  },
+  "nja/2008s946": {
+   "namn": "NJA 2008 s. 946",
+   "lagrum": [
+    "5:1",
+    "5:3"
+   ],
+   "rubrik": "En person har installerat en dold kamerautrustning och med hjälp av utrustningen spelat in ljud- och bildupptagningar av bl.a. intimt umgänge mellan två andra personer. Fråga om ansvar för ofredande sedan de filmade personerna fått information om inspelningarna.",
+   "status": "olast"
+  },
+  "nja/2013s945": {
+   "namn": "DN:s databas (NJA 2013 s. 945)",
+   "lagrum": [
+    "5:1"
+   ],
+   "rubrik": "Yttrandefrihetsmål (skadeståndsanspråk). Utgivaren av en grundlagsskyddad databas ansvarar för yttrandefrihetsbrott i databasen även i fråga om information som har lagts in i databasen innan utgivaren utsågs. Även tillämpligheten av bestämmelsen i 56 kap. 13 § rättegångsbalken om s.k. hissdispens i yttrandefrihetsmål.",
+   "status": "olast"
+  },
+  "nja/2014s808": {
+   "namn": "Studenternas förtalsbrott (NJA 2014 s. 808)",
+   "lagrum": [
+    "5:1",
+    "5:2",
+    "5:5"
+   ],
+   "rubrik": "Universitetsstudenter har i en uppsats lämnat uppgifter om en viss persons brottslighet utan att det funnits skälig grund för uppgifterna. Uppgiftslämnandet har bedömts utgöra förtal. Undantagsregeln om social adekvans har inte medfört straffrihet.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Studenternas förtalsbrott: bara delar lästa."
+  },
+  "nja/2015s86": {
+   "namn": "Filmen på nätet (NJA 2015 s. 86)",
+   "lagrum": [
+    "5:1",
+    "5:2"
+   ],
+   "rubrik": "Kränkningsersättning vid grovt förtal. En film som visade ett samlag har utan medgivande lagts ut på s.k. porrsajter på internet. Vid ersättningens bestämmande har beaktats att handlingen har inneburit en allvarlig kränkning inte bara av den skadelidandes anseende och självkänsla utan även av hennes privatliv.",
+   "status": "olast"
+  },
+  "nja/2017s343": {
+   "namn": "NJA 2017 s. 343",
+   "lagrum": [
+    "5:1"
+   ],
+   "rubrik": "En fordran på kränkningsersättning kan inte överlåtas innan den har fastställts.",
+   "status": "olast"
+  },
+  "nja/2018s562": {
+   "namn": "Facebookmålet (NJA 2018 s. 562)",
+   "lagrum": [
+    "5:1",
+    "5:2"
+   ],
+   "rubrik": "Ett yrkande om ansvar för underlåtenhet att avslöja brott ska ogillas om yrkandet är alternativt till ett yrkande om ansvar för delaktighet i brottet. - En sändning på internet som i allt väsentligt är obestämd till format, inriktning och tid är inte förenad med skydd enligt 1 kap. 6 § yttrandefrihetsgrundlagen (webbsändningsregeln).",
+   "status": "olast"
+  },
+  "nja/2019s279": {
+   "namn": "Plakatet (NJA 2019 s. 279)",
+   "lagrum": [
+    "5:1"
+   ],
+   "rubrik": "Omständigheten att en skrift framställts i tryckpress ska prövas som en processförutsättning vid talan enligt tryckfrihetsförordningen. Det är tillräckligt att det framstår som mer sannolikt att en skrift är framställd i tryckpress än att så inte är fallet.",
+   "status": "olast"
+  },
+  "nja/2020s917": {
+   "namn": "Bilderna som låg kvar (NJA 2020 s. 917)",
+   "lagrum": [
+    "5:1",
+    "5:2"
+   ],
+   "rubrik": "Olaga integritetsintrång och förtal är inte perdurerande brott. Underlåtenhet att ta bort integritetskränkande bilder på internet har ansetts inte medföra straffansvar för olaga integritetsintrång.",
+   "status": "olast"
+  },
+  "nja/2021s919": {
+   "namn": "Efternamnshindret (NJA 2021 s. 919)",
+   "lagrum": [
+    "5:1"
+   ],
+   "rubrik": "Ett efternamn med särskilt skydd har inte ansetts utgöra grund för hävning av ett registrerat företagsnamn",
+   "status": "olast"
+  },
+  "nja/2022s1136": {
+   "namn": "Påståendena om journalisten (NJA 2022 s. 1136)",
+   "lagrum": [
+    "5:1",
+    "5:2"
+   ],
+   "rubrik": "Yttrandefrihetsbrott. Påståenden i en webbartikel om en journalist har utgjort grovt förtal.",
+   "status": "olast"
+  },
+  "nja/2022s719": {
+   "namn": "Den delade artikeln (NJA 2022 s. 719)",
+   "lagrum": [
+    "5:1"
+   ],
+   "rubrik": "Att en skadelidande har fått, eller har rätt till, kränkningsersättning av andra skadevållare som har spridit samma förtalsgrundande uppgifter påverkar som utgångspunkt inte ersättningens storlek.",
+   "status": "olast"
+  },
+  "nja/2024s936": {
+   "namn": "FT till T (NJA 2024 s. 936)",
+   "lagrum": [
+    "5:1",
+    "5:2",
+    "5:5"
+   ],
+   "rubrik": "Vid tillämpningen av undantagsregeln, att ett mål inte ska handläggas som ett förenklat tvistemål om det görs sannolikt att den bakomliggande tvisten rör ett högre värde, ska endast ekonomiska värden beaktas.",
+   "status": "olast"
+  },
+  "nja/2025s1396": {
+   "namn": "Internetförtalet (NJA 2025 s. 1396)",
+   "lagrum": [
+    "5:1",
+    "5:2"
+   ],
+   "rubrik": "Svensk domstol har ansetts behörig att pröva ett åtal för förtal avseende uppgifter som publicerats på internet från utlandet.",
+   "status": "olast"
+  },
+  "rh/1994:14": {
+   "namn": "RH 1994:14",
+   "lagrum": [
+    "5:1"
+   ],
+   "rubrik": "I ett TV-program har påståtts att en läkare av kollegor kallats för kvackare. För detta yttrande och andra uttalanden av delvis samma innebörd har programutgivaren fällts till ansvar för yttrandefrihetsbrott, innefattande förtal, och har förpliktats att utge skadestånd till läkaren.",
+   "status": "olast"
+  },
+  "rh/1996:61": {
+   "namn": "RH 1996:61",
+   "lagrum": [
+    "5:1"
+   ],
+   "rubrik": "Ett antal anställda vid ett kommunalt daghem har i brev till förvaltningsledningen kritiserat sin närmaste chef. Uppgifterna i brevet har, med hänsyn till att de lämnats till högre chef, inte ansetts vara ägnade att utsätta den klandrade för andras missaktning och således inte utgjort förtal.",
+   "status": "olast"
+  },
+  "rh/1997:61": {
+   "namn": "RH 1997:61",
+   "lagrum": [
+    "5:1",
+    "5:2"
+   ],
+   "rubrik": "Införande av vissa uppgifter om annan i en kontaktannons på Internet har föranlett ansvar för förtal och skyldighet att ersätta målsäganden skadestånd för kränkning. Tillika fråga om förtalsbrottet var grovt, påföljd för brottet samt skadeståndets storlek.",
+   "status": "olast"
+  },
+  "rh/1999:54": {
+   "namn": "RH 1999:54",
+   "lagrum": [
+    "5:1"
+   ],
+   "rubrik": "Tingsrätt har vid huvudförhandling i tvistemål bestått av en lagfaren domare. Då parterna inte samtyckt till detta och målet inte kunde anses vara av enkel beskaffenhet, har tingsrätten inte ansetts vara domför. Tingsrättens dom har därför undanröjts och målet visats åter till tingsrätten för fortsatt handläggning.",
+   "status": "olast"
+  },
+  "rh/2002:39": {
+   "namn": "RH 2002:39",
+   "lagrum": [
+    "5:1",
+    "5:2"
+   ],
+   "rubrik": "Med hänsyn till allmänintresset - mordet på landets statsminister - har det ansetts försvarligt att i dagstidningar identifiera den utpekade mördaren med namn och bild samt ge offentlighet åt påståenden om att denne skulle ha gjort sig skyldig till en omfattande grov brottslighet trots att uppgifterna ansågs innefatta förtal.",
+   "status": "olast"
+  },
+  "rh/2008:60": {
+   "namn": "RH 2008:60",
+   "lagrum": [
+    "5:1"
+   ],
+   "rubrik": "Tryckfrihetsmål. En lokalt känd journalist och företagare har genom hemsidan fru.nu på Internet förmedlat kontakt mellan kvinnor i Uzbekistan och svenska män. Publicering av en insändare innehållande uppgift som varit ägnad att utsätta företagaren för andras missaktning har ansetts försvarlig med hänsyn till intresset av att fritt få framföra kritiska åsikter om förmedlingsverksamheten.",
+   "status": "olast"
+  },
+  "rh/2009:40": {
+   "namn": "RH 2009:40",
+   "lagrum": [
+    "5:1",
+    "5:2",
+    "5:3",
+    "5:5"
+   ],
+   "rubrik": "Tingsrätten dömde den tilltalade för förolämpning med anledning av en text denne skrivit på Internet, MSN Messenger. Hovrätten har efter överklagande av åklagaren ogillat åtalet eftersom förfarandet varken ansetts utgöra förtal eller förolämpning.",
+   "status": "olast"
+  },
+  "nja/1991s127": {
+   "namn": "NJA 1991 s. 127",
+   "lagrum": [
+    "5:2"
+   ],
+   "rubrik": "Fastän vadetalan återkallats innan vadekärandena utvecklat sin vadetalan och innan hovrätten förelagt vadesvaranden att inkomma med genmäle, har vadekärandena ansetts skyldiga att ersätta vadesvaranden dennes rättegångskostnad i hovrätten.",
+   "status": "olast"
+  },
+  "nja/1992s307": {
+   "namn": "Videobandet (NJA 1992 s. 307)",
+   "lagrum": [
+    "5:2"
+   ],
+   "rubrik": "Sedan Sveriges Television AB gjort en videoinspelning som delvis sänts i TV och en person som förekommit i inspelningen yrkat ansvar och skadestånd mot bolaget på grund av grovt förtal, har personen begärt föreläggande för bolaget att förete bandmaterialet i dess helhet för syn enligt 39 kap 5 § RB. Hinder mot utlämnande av bandmaterialet har inte ansetts föreligga.",
+   "status": "olast"
+  },
+  "nja/2012s940": {
+   "namn": "NJA 2012 s. 940",
+   "lagrum": [
+    "5:2"
+   ],
+   "rubrik": "Tryckfrihetsmål (enskilt åtal). Det har ansetts föreligga skäl att kvitta rättegångskostnaderna i ett fall där juryn har frikänt den tilltalade. Även förhållandet till oskyldighetspresumtionen i Europakonventionen.",
+   "status": "olast"
+  },
+  "nja/2019s668": {
+   "namn": "Övernattningen I (NJA 2019 s. 668)",
+   "lagrum": [
+    "5:2"
+   ],
+   "rubrik": "Fråga om ansvar och påföljd för våldtäkt alternativt oaktsam våldtäkt.",
+   "status": "olast"
+  },
+  "nja/2020s216": {
+   "namn": "Nio månaders förföljelse (NJA 2020 s. 216)",
+   "lagrum": [
+    "5:2"
+   ],
+   "rubrik": "Straffvärde och påföljdsval vid olaga förföljelse.",
+   "status": "olast"
+  },
+  "rh/2002:71": {
+   "namn": "RH 2002:71",
+   "lagrum": [
+    "5:2"
+   ],
+   "rubrik": "En person som på Internet registrerat flera sexannonser och därvid hänfört sig till sin f.d. sambo har dömts för grovt förtal och brott mot personuppgiftslagen till ett fängelsestraff. Även fråga om storleken av kränkningsersättning till målsäganden.",
+   "status": "olast"
+  },
+  "nja/1989s374": {
+   "namn": "NJA 1989 s. 374",
+   "lagrum": [
+    "5:3"
+   ],
+   "rubrik": "Att kalla en person av främmande etniskt ursprung för \"jävla svartskalle\" har bedömts som förolämpning enligt 5 kap 3 § 1 st BrB. Den kränkte har ansetts berättigad till skadestånd för lidande jämlikt 1 kap 3 § skadeståndslagen. Vid bestämmande av skadeståndets storlek har beaktats bl a att yttrandet strider mot en grundläggande samhällsvärdering om alla människors lika värde oavsett ras, hudfärg ",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Tillmälet ”jävla svartskalle”, ropat från en bil till en kvinna av utländsk härkomst, syftade till och var ägnat att kränka hennes självkänsla: förolämpning enligt 5 kap. 3 §, inte ofredande."
+  },
+  "nja/1994s557": {
+   "namn": "NJA 1994 s. 557",
+   "lagrum": [
+    "5:3"
+   ],
+   "rubrik": "En person har, i samband med att han blivit föremål för polisingripande, yttrat sig på ett sätt som medfört ansvar för förolämpning.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Förolämpning av polismän vid ingripande: HD:s korta skäl lästa, men senare praxis (NJA 2004 s. 331) går åt annat håll. Används inte."
+  },
+  "nja/1996s577": {
+   "namn": "De otillåtna märkena (NJA 1996 s. 577)",
+   "lagrum": [
+    "5:3"
+   ],
+   "rubrik": "En person, som bland människor på allmän plats burit vissa märken på sin klädsel med anknytning till nationalsocialistiska rörelser, har dömts för hets mot folkgrupp.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Man bar bland människor på allmän plats märken med anknytning till nationalsocialismen, bland annat örn med lagerkrans. Att bära emblem kan vara ett meddelande som sprids: hets mot folkgrupp."
+  },
+  "nja/1997s359": {
+   "namn": "NJA 1997 s. 359",
+   "lagrum": [
+    "5:3",
+    "5:5"
+   ],
+   "rubrik": "Fråga om en manlig officer genom att fälla vissa yttranden till en kvinnlig värnpliktig gjort sig skyldig till sexuellt ofredande enligt 6 kap 7 § 3 st BrB.",
+   "status": "olast"
+  },
+  "nja/2000s661": {
+   "namn": "Den upprörde hyresvärden (NJA 2000 s. 661)",
+   "lagrum": [
+    "5:3"
+   ],
+   "rubrik": "1. I mål angående ansvar för ofredande har den tilltalade frikänts av tingsrätten, varefter åklagaren överklagat domen till hovrätten. Trots att den tilltalade uteblivit och målet delvis gällde bevisfrågor, hölls huvudförhandling i hovrätten, som därefter dömde den tilltalade för ofredande till ett bötesstraff. Även om det kunde ifrågasättas om hovrätten bort genomföra huvudförhandlingen i den til",
+   "status": "olast"
+  },
+  "nja/2004s231": {
+   "namn": "NJA 2004 s. 231",
+   "lagrum": [
+    "5:3"
+   ],
+   "rubrik": "Fråga om en kvinna befunnit sig i ett sådant hjälplöst tillstånd som avses i 6 kap. 3 § BrB.",
+   "status": "olast"
+  },
+  "nja/2004s331": {
+   "namn": "NJA 2004 s. 331",
+   "lagrum": [
+    "5:3"
+   ],
+   "rubrik": "Skällsord som en person yttrat till polismän i en ingripandesituation har ansetts inte utgöra förolämpning.",
+   "status": "olast"
+  },
+  "nja/2008s470": {
+   "namn": "NJA 2008 s. 470",
+   "lagrum": [
+    "5:3",
+    "5:5"
+   ],
+   "rubrik": "Åklagare har ansetts behörig att åtala polisman för förolämpning när åklagaren påstått att polismannen genom gärningen åsidosatt vad som ålegat honom vid utövningen av tjänsten. 20 kap. 5 § första stycket brottsbalken.",
+   "status": "olast"
+  },
+  "rh/1997:114": {
+   "namn": "RH 1997:114",
+   "lagrum": [
+    "5:3"
+   ],
+   "rubrik": "En skolchef erhöll ett antal anonyma försändelser, bl.a. vykort och andra skrivelser, med nedsättande och kränkande innehåll. - Åtalet har bifallits efter fördjupad DNA-analys av salivprov från några av försändelserna som jämförts med blodprov från den åtalade. Gärningarna bedömdes som ofredande och förolämpning, ej grov. Skadestånd utdömt för psykiskt lidande och kränkning, medan ett yrkande från",
+   "status": "olast"
+  },
+  "rh/2011:5": {
+   "namn": "RH 2011:5",
+   "lagrum": [
+    "5:3"
+   ],
+   "rubrik": "Att kalla en jämnårig skolelev för \"jävla negerfitta\" har bedömts utgöra förolämpning.",
+   "status": "olast"
+  },
+  "rh/2013:61": {
+   "namn": "RH 2013:61",
+   "lagrum": [
+    "5:3",
+    "5:5"
+   ],
+   "rubrik": "Att förolämpa en tjänsteman i dennes myndighetsutövning har inte ansetts vara ett sådant handlande som är kriminaliserat som förgripelse mot tjänsteman utan enbart som förolämpning.",
+   "status": "olast"
+  },
+  "rh/2021:4": {
+   "namn": "RH 2021:4",
+   "lagrum": [
+    "5:3",
+    "5:5"
+   ],
+   "rubrik": "Att kalla ett vittne \"hora\" eller \"hund\" har inte ansetts vara ett sådant handlande som är kriminaliserat som övergrepp i rättssak utan enbart som förolämpning.",
+   "status": "olast"
+  },
+  "nja/1987s724": {
+   "namn": "NJA 1987 s. 724",
+   "lagrum": [
+    "5:4"
+   ],
+   "rubrik": "Det skydd för den personliga integriteten som tystnadsplikten för läkare enligt 36 kap 5 § 2 st RB innebär består efter patientens död men är då inte längre lika omfattande.",
+   "status": "olast"
+  },
+  "nja/2023s977": {
+   "namn": "DNA-släktforskningen (NJA 2023 s. 977)",
+   "lagrum": [
+    "5:4"
+   ],
+   "rubrik": "Inom ramen för en faderskapstalan har det förordnats om rättsgenetisk undersökning med hjälp av humanbiologisk vävnad från en avliden och begravd person. Hänsyn har tagits till att den som söker sin identitet och sitt ursprung har ett starkt intresse av att få ökad klarhet om faderskapet. Det har vägts in att det har saknats andra möjligheter att få fram uppgifter som kan läggas till grund för prö",
+   "status": "olast"
+  },
+  "nja/2004s437": {
+   "namn": "Fridskränkningen av dottern (NJA 2004 s. 437)",
+   "lagrum": [
+    "5:5"
+   ],
+   "rubrik": "Straffmätning i mål om grov fridskränkning.",
+   "status": "olast"
+  },
+  "nja/2006s22": {
+   "namn": "NJA 2006 s. 22",
+   "lagrum": [
+    "5:5"
+   ],
+   "rubrik": "Fråga om prövningstillstånd krävts i hovrätt vid överklagande av flera målsägandes enskilda anspråk som handlagts i brottmål.",
+   "status": "olast"
+  }
+ },
+ "forarbeten": {},
+ "anm": "Inga förarbeten är lästa för kapitlet."
+}

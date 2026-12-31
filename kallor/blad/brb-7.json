@@ -1,0 +1,202 @@
+{
+ "kapitel": "BrB 7 kap.",
+ "register": "kallor/register-brb.json",
+ "gallrat": "2026-12-31",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till kapitlet. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst och därför inte använt i någon fråga. Bara avgöranden med status last får åberopas i frågorna.",
+ "fall": {
+  "hfd/2020:32": {
+   "namn": "HFD 2020 ref. 32",
+   "lagrum": [
+    "7:1"
+   ],
+   "rubrik": "Fråga om tillämpningen av reglerna om bostadsbidrag för makar i ett polygamt äktenskap.",
+   "status": "olast"
+  },
+  "mig/2016:26": {
+   "namn": "MIG 2016:26",
+   "lagrum": [
+    "7:1"
+   ],
+   "rubrik": "Det finns förutsättningar att vägra uppehållstillstånd då två makar samtidigt söker uppehållstillstånd på grund av anknytning till samme make.",
+   "status": "olast"
+  },
+  "rh/1994:74": {
+   "namn": "RH 1994:74",
+   "lagrum": [
+    "7:1",
+    "7:4"
+   ],
+   "rubrik": "Tvegifte har inte ansetts vara ett perdurerande brott.",
+   "status": "olast"
+  },
+  "nja/1983s750": {
+   "namn": "NJA 1983 s. 750",
+   "lagrum": [
+    "7:4"
+   ],
+   "rubrik": "En sexårig flicka som står under båda föräldrarnas vårdnad bortförs av fadern från det gemensamma hemmet. I mål om ansvar på fadern för egenmäktighet med barn uppkommer frågan hur uttrycket \"utan beaktansvärt skäl\" i 7 kap 4 § BrB skall tolkas.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Fader med gemensam vårdnad flyttade med sexårig dotter utan moderns vetskap och skrev in henne i förskola på ny ort. Inget tydde på att barnet löpte risk hos modern: egenmäktighet med barn. Beaktansvärt skäl bedöms utifrån barnets bästa."
+  },
+  "nja/1991s241": {
+   "namn": "NJA 1991 s. 241",
+   "lagrum": [
+    "7:4"
+   ],
+   "rubrik": "Sedan en man genom lagakraftvunnen dom fällts till ansvar för egenmäktighet med barn, bestående i att han Fört två barn till Iran och därigenom obehörigen skilt dem från vårdnadshavaren, väcks på nytt åtal mot mannen för egenmäktighet med barn under påstående att han efter domen återigen obehörigen skilt barnen från vårdnadshavaren genom att inte vidtaga någon åtgärd för att återföra barnen till v",
+   "status": "olast"
+  },
+  "nja/1992s566": {
+   "namn": "NJA 1992 s. 566",
+   "lagrum": [
+    "7:4"
+   ],
+   "rubrik": "Fråga om den som tidigare dömts för egenmäktighet med barn jämlikt 7 kap 4 § BrB ånyo kan dömas för detta brott genom att fortsätta att undanhålla barnet från vårdnadshavaren.",
+   "status": "olast"
+  },
+  "nja/1993s128": {
+   "namn": "NJA 1993 s. 128",
+   "lagrum": [
+    "7:4"
+   ],
+   "rubrik": "Modern till ett barn har vägrat efterkomma domstols avgörande om vårdnadens överflyttande från modern till fadern. Såsom skäl för sin vägran har hon åberopat att fadern tidigare förgripit sig mot barnet sexuellt och att risk förelåg för att detta skulle upprepas. I mål mot modern om ansvar för egenmäktighet med barn har modern gjort gällande straffrihet till följd av nöd. Fråga i målet om betydels",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Bara skiljaktig mening läst."
+  },
+  "nja/1993s277": {
+   "namn": "Den bortförda dottern (NJA 1993 s. 277)",
+   "lagrum": [
+    "7:4"
+   ],
+   "rubrik": "Sedan ett barn bortförts av fadern och denne på grund härav dömts för egenmäktighet med barn har han åter dömts för sådant brott på den grunden att han vägrat uppge vem som hade hand om barnet. Fråga, när barnet alltjämt ej kommit till rätta, om fadern på nytt skall anses ha gjort sig skyldig till egenmäktighet med barn genom underlåtenhet att lämna uppgifter. Tillika fråga om bevisningen för att ",
+   "status": "olast"
+  },
+  "nja/1995s269": {
+   "namn": "NJA 1995 s. 269",
+   "lagrum": [
+    "7:4"
+   ],
+   "rubrik": "Fadern till ett ännu ej ettårigt barn har fällts till ansvar enligt 7 kap 4 § BrB sedan han obehörigen skilt barnet från modern - vårdnadshavaren - och lämnat det i sitt hemland. Handlandet har med hänsyn till vissa angivna omständigheter ansetts i betydande grad ha varit riktat mot modern. Fadern har förpliktats utge skadestånd till modern för personskada, i form av psykiska problem, som handland",
+   "status": "olast"
+  },
+  "nja/2006s708": {
+   "namn": "NJA 2006 s. 708",
+   "lagrum": [
+    "7:4"
+   ],
+   "rubrik": "Uttrycket \"egenmäktigt bortför barnet\" i 7 kap. 4 § första stycket andra meningen brottsbalken omfattar inte att en vårdnadshavare mot den andra vårdnadshavarens vilja håller kvar barnet på en plats dit barnet ursprungligen förts i samförstånd mellan vårdnadshavarna.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Bara slutet läst: kvarhållande är inte bortförande enligt dåvarande lydelse."
+  },
+  "nja/2007s326": {
+   "namn": "NJA 2007 s. 326",
+   "lagrum": [
+    "7:4",
+    "7:5"
+   ],
+   "rubrik": "Fråga om ansvar för egenmäktighet med barn enligt 7 kap. 4 § första stycket andra meningen brottsbalken (Jfr NJA 2006 s. 708).",
+   "status": "olast"
+  },
+  "nja/2008s780": {
+   "namn": "NJA 2008 s. 780",
+   "lagrum": [
+    "7:4"
+   ],
+   "rubrik": "Att medverka i en vårdnadsprocess i utlandet och därvid underlåta att vidta vissa processhandlingar har ansetts inte vara straffbart som egenmäktighet med barn. Tillika fråga om betydelsen av åtalsjustering i det fall att en tilltalad inskränker sitt överklagande till påföljdsfrågan.",
+   "status": "olast"
+  },
+  "nja/2013s1003": {
+   "namn": "NJA 2013 s. 1003",
+   "lagrum": [
+    "7:4"
+   ],
+   "rubrik": "Fråga om jämkning av ersättning enligt 6 § tredje stycket lagen (1998:714) om ersättning vid frihetsberövanden och andra tvångsåtgärder.",
+   "status": "olast"
+  },
+  "nja/2017s557": {
+   "namn": "Barnet i Norge (NJA 2017 s. 557)",
+   "lagrum": [
+    "7:4"
+   ],
+   "rubrik": "Frågor rörande hur långt straffansvaret för egenmäktighet med barn sträcker sig och hur det förhåller sig till föräldrabalkens bestämmelser om vårdnad, umgänge och boende.",
+   "status": "olast"
+  },
+  "nja/2018/not/9": {
+   "namn": "NJA 2018 not 9",
+   "lagrum": [
+    "7:4"
+   ],
+   "rubrik": "Ansökan av Republiken Makedonien om prövning enligt 18 § lagen (1957:668) om utlämning för brott.",
+   "status": "olast"
+  },
+  "nja/2022s14": {
+   "namn": "Egenmäktighet och skada (NJA 2022 s. 14)",
+   "lagrum": [
+    "7:4"
+   ],
+   "rubrik": "Skadestånd vid egenmäktighet med barn.",
+   "status": "olast"
+  },
+  "rh/1993:52": {
+   "namn": "RH 1993:52",
+   "lagrum": [
+    "7:4"
+   ],
+   "rubrik": "I mål angående ansvar för egenmäktighet med barn uppkommer fråga om iransk eller svensk rätt är tillämplig på vårdnadsförhållandet.",
+   "status": "olast"
+  },
+  "rh/1999:68": {
+   "namn": "RH 1999:68",
+   "lagrum": [
+    "7:4"
+   ],
+   "rubrik": "Att vid gemensam vårdnad, mot den andra vårdnadshavarens vilja, hålla kvar ett barn på en plats dit barnet rest med båda vårdnadshavarnas samtycke, har inte ansetts vara att bedöma som ett sådant bortförande som är straffbelagt i 7 kap. 4 § första stycket andra meningen brottsbalken. Åtal för egenmäktighet med barn har därför ogillats.",
+   "status": "olast"
+  },
+  "rh/2005:73": {
+   "namn": "RH 2005:73",
+   "lagrum": [
+    "7:4"
+   ],
+   "rubrik": "En kvinna har vägrat att efterkomma en domstols förordnande om att vårdnaden om hennes två barn skulle flyttas över till pappan. Kvinnan har hållit barnen gömda i Sverige under sex och ett halvt års tid och på så sätt berövat dem all kontakt med såväl pappan som släkt och vänner. Som skäl för sitt handlande har kvinnan anfört att barnen riskerade att utsättas för sexuella övergrepp av pappan och a",
+   "status": "olast"
+  },
+  "rh/2006:75": {
+   "namn": "RH 2006:75",
+   "lagrum": [
+    "7:4"
+   ],
+   "rubrik": "En förälder har dömts för egenmäktighet med barn, grovt brott. Barnet har tillerkänts ersättning för kränkning. Den förälder som skilts från vårdnaden har tillerkänts ersättning för personskada i form av såväl psykiskt lidande som sjukvårdskostnader och andra kostnader men inte ersättning för kränkning.",
+   "status": "olast"
+  },
+  "rh/2016:46": {
+   "namn": "RH 2016:46",
+   "lagrum": [
+    "7:4"
+   ],
+   "rubrik": "Fråga om bestämmelsen om straff för egenmäktighet med barn är tillämplig när ett barn som har omhändertagits för vård enligt LVU bortförs innan det har överlämnats till de utsedda vårdgivarna och vården således inte har kunnat påbörjas. Tillika fråga om skadestånd för kränkning till barnet.",
+   "status": "olast"
+  },
+  "rh/2018:26": {
+   "namn": "RH 2018:26",
+   "lagrum": [
+    "7:4"
+   ],
+   "rubrik": "Kontaktförbud. Att en förälder till ett barn olovligen skiljer barnet från dess vårdnadshavare har inte ansetts innebära en risk för att föräldern kommer att begå brott mot, förfölja eller allvarligt trakassera barnet på sätt som motiverar att kontaktförbud meddelas för att skydda barnet från föräldern.",
+   "status": "olast"
+  },
+  "hfd/2013:42": {
+   "namn": "HFD 2013 ref. 42",
+   "lagrum": [
+    "7:5"
+   ],
+   "rubrik": "Fråga om ett annat lands regler om villkorlig frigivning ska beaktas när ett där ådömt fängelsestraff ska verkställas här i landet.",
+   "status": "olast"
+  }
+ },
+ "forarbeten": {},
+ "anm": "Inga förarbeten är lästa för kapitlet."
+}

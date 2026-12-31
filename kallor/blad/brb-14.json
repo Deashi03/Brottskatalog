@@ -1,0 +1,376 @@
+{
+ "kapitel": "BrB 14 kap.",
+ "register": "kallor/register-brb.json",
+ "gallrat": "2026-12-31",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till kapitlet. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst och därför inte använt i någon fråga. Bara avgöranden med status last får åberopas i frågorna.",
+ "fall": {
+  "nja/1982s863": {
+   "namn": "NJA 1982 s. 863",
+   "lagrum": [
+    "14:1"
+   ],
+   "rubrik": "Fråga i mål angående bedrägeribrott om skada uppkommit vid fullgörande av avtal.",
+   "status": "olast"
+  },
+  "nja/1983s786": {
+   "namn": "NJA 1983 s. 786",
+   "lagrum": [
+    "14:1",
+    "14:9"
+   ],
+   "rubrik": "Fråga om påföljd, när utlänning brukat falskt pass för att ta sig in i Sverige.",
+   "status": "olast"
+  },
+  "nja/1986s234": {
+   "namn": "NJA 1986 s. 234",
+   "lagrum": [
+    "14:1"
+   ],
+   "rubrik": "Ett bedrägeri som avsåg utfående av varor till ett värde av ungefär 3 700 kr har begåtts med begagnande av ett av den tilltalade förfalskat postkvitto. Bedrägeriet har med hänsyn till omständigheterna ej bedömts som grovt och den tilltalade har därför dömts för bedrägeri och urkundsförfalskning.",
+   "status": "olast"
+  },
+  "nja/1988s292": {
+   "namn": "NJA 1988 s. 292",
+   "lagrum": [
+    "14:1",
+    "14:2"
+   ],
+   "rubrik": "Fråga i mål om ansvar för skattebedrägeri om bedömningen av invändning av den tilltalade att han haft kostnader som inte godtagits som avdragsgilla när mervärdeskatt påfördes. 2 och 4 §§ skattebrottslagen (1971:69).",
+   "status": "olast"
+  },
+  "nja/1989s464": {
+   "namn": "NJA 1989 s. 464",
+   "lagrum": [
+    "14:1"
+   ],
+   "rubrik": "Fråga om påföljd för grovt skattebedrägeri m m.",
+   "status": "olast"
+  },
+  "nja/1989s656": {
+   "namn": "NJA 1989 s. 656",
+   "lagrum": [
+    "14:1",
+    "14:2"
+   ],
+   "rubrik": "Fråga huruvida exemplar av protokoll över husrannsakan och kroppsvisitation och över beslag, vilka upprättats med användande av blankettset, utgör urkunder i den mening som avses i 14 kap 1 § BrB. Tillika fråga huruvida ändringar, vilka den åklagare som hade beslutat åtgärderna i efterhand företagit i protokollen, kan anses ha skett falskeligen och inneburit fara i bevishänseende.",
+   "status": "olast"
+  },
+  "nja/1989s862": {
+   "namn": "NJA 1989 s. 862",
+   "lagrum": [
+    "14:1"
+   ],
+   "rubrik": "Fråga vid åtal för sakhäleri avseende pengar om beviskravet beträffande förbrottet. Tilltalad, som överklagat HovR:ns fällande dom i skuldfrågan, har avlidit efter huvudförhandlingen i HD men innan HD meddelat dom i målet. Skuldfrågan har prövats genom domen utan att den tilltalades anhöriga beretts tillfälle att yttra sig.",
+   "status": "olast"
+  },
+  "nja/1990s115": {
+   "namn": "NJA 1990 s. 115",
+   "lagrum": [
+    "14:1"
+   ],
+   "rubrik": "Fråga om ansvar enligt 96 § 2 st 4 utlänningslagen (1980:376), numera 10 kap 5 § utlänningslagen (1989:529). Vinningssyfte?",
+   "status": "olast"
+  },
+  "nja/1991s739": {
+   "namn": "NJA 1991 s. 739",
+   "lagrum": [
+    "14:1"
+   ],
+   "rubrik": "Ett av trafiksäkerhetsverket utfärdat stämpelkort, som efter mekanisk hantering i en kilometerräknare skall ligga till grund för debitering av kilometerskatt, har ansetts utgöra en sådan urkund som avses i 14 kap 1 § BrB. Att någon obehörigt ingriper i denna mekaniska procedur har bedömts som urkundsförfalskning, vare sig det sker genom manipulering med räknaren eller genom att annan räknare än de",
+   "status": "olast"
+  },
+  "nja/1995s35": {
+   "namn": "NJA 1995 s. 35",
+   "lagrum": [
+    "14:1"
+   ],
+   "rubrik": "Fråga om tidigare brottslighet skulle beaktas vid val av påföljd.",
+   "status": "olast"
+  },
+  "nja/1996s443": {
+   "namn": "NJA 1996 s. 443",
+   "lagrum": [
+    "14:1"
+   ],
+   "rubrik": "Polismän, som under förundersökning bl a framställt falsk urkund, har till sitt fredande åberopat nöd. Åtgärden har ansetts oförsvarlig.",
+   "status": "olast"
+  },
+  "nja/1996s63": {
+   "namn": "NJA 1996 s. 63",
+   "lagrum": [
+    "14:1"
+   ],
+   "rubrik": "Undertecknande med annans namn av formulär för beställning av identitetskort har ansetts utgöra urkundsförfalskning och inte osant intygande. 14 kap 1 § BrB. Med hänsyn till att brotten begåtts av personer som varit 16 resp 17 år gamla har påföljden med tillämpning av 29 kap 7 § BrB bestämts till dagsböter.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Sexton- och sjuttonåringar undertecknade beställning av identitetskort med annans namn för att få legitimation som visade högre ålder: urkundsförfalskning, inte osant intygande."
+  },
+  "nja/2005s864": {
+   "namn": "NJA 2005 s. 864",
+   "lagrum": [
+    "14:1"
+   ],
+   "rubrik": "När det i ett brottmål efter huvudförhandlingens avslutande åberopats ny bevisning som bedöms kunna vara betydelsefull för utgången i målet, har det ansetts föreligga förutsättningar för att med stöd av bestämmelsen i 46 kap. 17 § rättegångsbalken besluta om ny huvudförhandling.",
+   "status": "olast"
+  },
+  "nja/2006s103": {
+   "namn": "Penninghäleri vid bilköp (NJA 2006 s. 103)",
+   "lagrum": [
+    "14:1"
+   ],
+   "rubrik": "Penninghäleri?",
+   "status": "olast"
+  },
+  "nja/2006s40": {
+   "namn": "NJA 2006 s. 40",
+   "lagrum": [
+    "14:1"
+   ],
+   "rubrik": "En hovrätts underlåtenhet att fullgöra den utredningsskyldighet som åvilar en domstol som skall besluta om utvisning av en utlänning med barn i Sverige har ansetts vara ett rättegångsfel och har föranlett återförvisning till hovrätten.",
+   "status": "olast"
+  },
+  "nja/2009s111": {
+   "namn": "De vita korten (NJA 2009 s. 111)",
+   "lagrum": [
+    "14:1",
+    "14:3",
+    "14:9"
+   ],
+   "rubrik": "En person har fört över information om nummer hänförliga till kreditkort till magnetremsor på plastkort. Fråga om förfarandet är att bedöma som urkundsförfalskning.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Kortnummer fördes över till magnetremsor på blanka plastkort. Att utställaren bara kan utläsas maskinellt hindrar inte att korten är urkunder: urkundsförfalskning."
+  },
+  "nja/2016s95": {
+   "namn": "Förarprovet (NJA 2016 s. 95)",
+   "lagrum": [
+    "14:1"
+   ],
+   "rubrik": "Missbruk av urkund i samband med förarprov. Gradindelning, straffvärde och brottslighetens art.",
+   "status": "olast"
+  },
+  "nja/2018s378": {
+   "namn": "De upprepade förfalskningarna (NJA 2018 s. 378)",
+   "lagrum": [
+    "14:1",
+    "14:3"
+   ],
+   "rubrik": "Tillverkning av ett stort antal falska identitetshandlingar har ansetts som skilda brott. Brotten har rubricerats som urkundsförfalskning av normalgraden. Även fråga om straffvärde vid flerfaldig brottslighet.",
+   "status": "olast"
+  },
+  "nja/2019s845": {
+   "namn": "Porschen och pantavtalet (NJA 2019 s. 845)",
+   "lagrum": [
+    "14:1"
+   ],
+   "rubrik": "Prövningen av ett enskilt anspråk i anledning av brott när åtalet har ogillats. Även frågor om bevisbörda och beviskrav när det har invänts att underskriften på ett avtal är förfalskad.",
+   "status": "olast"
+  },
+  "nja/2021s303": {
+   "namn": "Krigsposeringarna (NJA 2021 s. 303)",
+   "lagrum": [
+    "14:1",
+    "14:10"
+   ],
+   "rubrik": "Krigsförbrytelse mot person. Även döda personer inbegrips i begreppet skyddade personer enligt allmän folkrätt och omfattas av definitionen i 3 § lagen om straff för folkmord, brott mot mänskligheten och krigsförbrytelser. De kan därmed bli föremål för förödmjukande eller nedsättande behandling. Krigsförbrytelse mot person är i regel ett brott av sådan art att fängelse normalt ska följa.",
+   "status": "olast"
+  },
+  "nja/2022s703": {
+   "namn": "Dagsbot och skuldsanering (NJA 2022 s. 703)",
+   "lagrum": [
+    "14:1"
+   ],
+   "rubrik": "Bestämning av dagsbotsbeloppet när den tilltalade har en pågående skuldsanering.",
+   "status": "olast"
+  },
+  "nja/2024s763": {
+   "namn": "Bolånebedrägeriet (NJA 2024 s. 763)",
+   "lagrum": [
+    "14:1",
+    "14:10"
+   ],
+   "rubrik": "En person som har beviljats ett bostadslån hos en bank genom att använda oriktiga uppgifter och falska handlingar i sin låneansökan har dömts för bedrägeribrott. Skada har ansetts uppkomma, trots att betalning av ränta och amortering har skett enligt villkoren och det har funnits säkerhet i form av pant.",
+   "status": "olast"
+  },
+  "nja/2025s1029": {
+   "namn": "Freja (NJA 2025 s. 1029)",
+   "lagrum": [
+    "14:1",
+    "14:10"
+   ],
+   "rubrik": "Brukande av falsk urkund. En förutsättning för att en elektronisk handling ska vara en falsk urkund är att utställarangivelsen på den falska handlingen i dess lagrade form kan kontrolleras på ett sätt som åtminstone framstår som tillförlitligt.",
+   "status": "olast"
+  },
+  "rh/1994:53": {
+   "namn": "RH 1994:53",
+   "lagrum": [
+    "14:1",
+    "14:9"
+   ],
+   "rubrik": "En person har använt falskt pass och falskt körkort för att i affärssyfte illegalt ta sig in i Sverige. Några förmildrande omständigheter har inte ansetts föreligga. Brotten har ansetts vara av den arten att påföljden bör bestämmas till fängelse om inte särskilda skäl föreligger häremot. Påföljden har bestämts till två månaders fängelse.",
+   "status": "olast"
+  },
+  "rh/1995:54": {
+   "namn": "RH 1995:54",
+   "lagrum": [
+    "14:1"
+   ],
+   "rubrik": "Gärningar, som innebar att yrkesmässigt bedriven olaglig handel med lägenheter främjades i två fall, har bedömts som grova brott enligt 12 kap. 65 a § jordabalken. Med hänsyn till brottens karaktär har påföljden bestämts till fängelse.",
+   "status": "olast"
+  },
+  "rh/2007:59": {
+   "namn": "RH 2007:59",
+   "lagrum": [
+    "14:1",
+    "14:2"
+   ],
+   "rubrik": "Framställande av falsk urkund genom att modern falskeligen tecknat faderns namn på en anmälan till förskola och skolbarnsomsorg har av hovrätten bedömts som urkundsförfalskning av normalgraden.",
+   "status": "olast"
+  },
+  "rh/2012:18": {
+   "namn": "RH 2012:18",
+   "lagrum": [
+    "14:1"
+   ],
+   "rubrik": "Urkundsförfalskning? - Dokument som har framställts med en dators ordbehandlingsprogram och därefter skickats med e-post har inte ansetts som urkunder i brottsbalkens mening.",
+   "status": "olast"
+  },
+  "nja/1991s778": {
+   "namn": "NJA 1991 s. 778",
+   "lagrum": [
+    "14:2"
+   ],
+   "rubrik": "Fråga om utvisning av utlänning som bott i Sverige sedan 1978.",
+   "status": "olast"
+  },
+  "nja/1994s153": {
+   "namn": "NJA 1994 s. 153",
+   "lagrum": [
+    "14:2"
+   ],
+   "rubrik": "Skyddstillsyn i förening med fängelse har ansetts vara en tillräckligt ingripande påföljd för ynglingar, 18 och 19 år gamla, som gjort sig skyldiga till gaturån.",
+   "status": "olast"
+  },
+  "nja/2000s372": {
+   "namn": "NJA 2000 s. 372",
+   "lagrum": [
+    "14:3"
+   ],
+   "rubrik": "Fråga om ansvar för medhjälp till skattebedrägeri alternativt för fordringshäleri.",
+   "status": "olast"
+  },
+  "nja/2006s346": {
+   "namn": "NJA 2006 s. 346",
+   "lagrum": [
+    "14:3"
+   ],
+   "rubrik": "Särskilda skäl har i visst fall ansetts föreligga mot att näringsförbud meddelas med stöd av presumtionsregeln i 3 § 2 st lagen (1986:436) om näringsförbud.",
+   "status": "olast"
+  },
+  "nja/1983s479": {
+   "namn": "NJA 1983 s. 479",
+   "lagrum": [
+    "14:4"
+   ],
+   "rubrik": "Åtal för försvårande av skattekontroll enligt 10 § skattebrottslagen (1971:69). Fråga dels om konkurrens mellan nämnda bestämmelse och straffbestämmelser i brottsbalken dels om utgångspunkten för beräkning av preskriptionstiden vid försvårande av skattekontroll.",
+   "status": "olast"
+  },
+  "nja/1989s492": {
+   "namn": "NJA 1989 s. 492",
+   "lagrum": [
+    "14:4"
+   ],
+   "rubrik": "Att utlänning förstör sin passhandling i syfte att försvåra utredning i asylärende har inte ansetts medföra straffansvar för undertryckande av urkund.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Utlänning som förstörde sitt eget pass för att försvåra utredningen i asylärende: inte undertryckande av urkund (14 kap. 4 §)."
+  },
+  "rh/2010:80": {
+   "namn": "RH 2010:80",
+   "lagrum": [
+    "14:4"
+   ],
+   "rubrik": "En yrkeschaufför som kastat bort ett färdskrivardiagramblad till sin lastbil i syfte att dölja att han brutit eller avsåg att bryta mot reglerna om kör- och vilotider dömdes för undertryckande av urkund. Fråga om brottet var ringa eller skulle bedömas som brott av normalgraden.",
+   "status": "olast"
+  },
+  "rh/1999:87": {
+   "namn": "RH 1999:87",
+   "lagrum": [
+    "14:6",
+    "14:9",
+    "14:12"
+   ],
+   "rubrik": "Försök att växla till sig svenska kronor mot falska utländska sedlar har bedömts som försök till utprångling av falska sedlar i förening med försök till bedrägeri.",
+   "status": "olast"
+  },
+  "nja/1986s550": {
+   "namn": "NJA 1986 s. 550",
+   "lagrum": [
+    "14:7"
+   ],
+   "rubrik": "Bilägare har försett sin bil med registreringsskyltar avsedda för annat fordon. Förfarandet har bedömts som märkesförfalskning enligt 14 kap 7 § BrB.",
+   "status": "olast"
+  },
+  "nja/2002s396": {
+   "namn": "NJA 2002 s. 396",
+   "lagrum": [
+    "14:7"
+   ],
+   "rubrik": "Om utlämning skall ske av en svensk medborgare till en medlemsstat i Europeiska unionen med stöd av 3 § första stycket 2 utlämningslagen, dvs. för lagföring avseende gärning som motsvarar brott för vilket det enligt svensk lag är föreskrivet fängelse i mer än fyra år, har hinder ansetts föreligga mot att bevilja utlämning enligt 4 § andra stycket samma lag också för andra brott. - Även fråga om be",
+   "status": "olast"
+  },
+  "nja/2007s345": {
+   "namn": "NJA 2007 s. 345",
+   "lagrum": [
+    "14:7",
+    "14:12"
+   ],
+   "rubrik": "Tillgrepp av registreringsskylt till bil har ansetts inte utgöra stöld.",
+   "status": "olast"
+  },
+  "rh/2011:56": {
+   "namn": "RH 2011:56",
+   "lagrum": [
+    "14:7",
+    "14:9"
+   ],
+   "rubrik": "En personbil, som inhandlats i Tyskland, fick efter registrering i Sverige svenska registreringsskyltar. Personbilen har därefter brukats i Sverige med de ursprungliga tyska registreringsskyltarna. Detta har inte ansetts innebära fara i bevishänseende varför ett åtal för brukande av falskt märke har ogillats.",
+   "status": "olast"
+  },
+  "nja/2000s576": {
+   "namn": "NJA 2000 s. 576",
+   "lagrum": [
+    "14:8"
+   ],
+   "rubrik": "X har hyrt två fastigheter med samma ägare för ett gemensamt hyresbelopp. Sedan fastigheterna överlåtits, den ena till Y och den andra till Z, har Y väckt talan med yrkande att X skall till Y betala hälften av den överenskomna hyran och förpliktas avflytta på grund av underlåtenhet att betala denna hyra. Y har ansetts ha rätt att få denna talan prövad i sak.",
+   "status": "olast"
+  },
+  "nja/2010s358": {
+   "namn": "NJA 2010 s. 358",
+   "lagrum": [
+    "14:9"
+   ],
+   "rubrik": "Brukande av falsk urkund i ett asylärende hos Migrationsverket har ansetts inte vara ett brott av sådan art att fängelse normalt ska väljas som påföljd.",
+   "status": "olast"
+  },
+  "rh/1996:148": {
+   "namn": "RH 1996:148",
+   "lagrum": [
+    "14:9",
+    "14:12"
+   ],
+   "rubrik": "Falska sedlar har inte ansetts kunna utgöra ett sådant hjälpmedel som avses i 23 kap. 2 § brottsbalken för brottet utprångling av falsk sedel.",
+   "status": "olast"
+  },
+  "rh/2007:3": {
+   "namn": "RH 2007:3",
+   "lagrum": [
+    "14:9"
+   ],
+   "rubrik": "Åklagaren har vid åtal för grova bedrägerier gjort gällande att den tilltalade med uppgivande av falskt namn vilselett flera målsägande. Hovrätten, som ansett att åklagaren inte visat att den tilltalade varit den person som vilselett målsägandena, har ansett sig oförhindrad att, på grundval av omständigheter som inte angetts i gärningsbeskrivningen, döma den tilltalade för grovt bedrägeri i medgär",
+   "status": "olast"
+  }
+ },
+ "forarbeten": {},
+ "anm": "Inga förarbeten är lästa för kapitlet."
+}

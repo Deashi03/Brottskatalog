@@ -1,0 +1,84 @@
+{
+ "kapitel": "BrB 18 kap.",
+ "register": "kallor/register-brb.json",
+ "gallrat": "2026-12-31",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till kapitlet. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst och därför inte använt i någon fråga. Bara avgöranden med status last får åberopas i frågorna.",
+ "fall": {
+  "nja/2009s557": {
+   "namn": "NJA 2009 s. 557",
+   "lagrum": [
+    "18:1"
+   ],
+   "rubrik": "Fråga om hinder mot utlämning för politiska brott. 6 § lagen (1957:668) om utlämning för brott.",
+   "status": "olast"
+  },
+  "nja/2009s729": {
+   "namn": "NJA 2009 s. 729",
+   "lagrum": [
+    "18:1"
+   ],
+   "rubrik": "Utlämning. Om den bevisning som anges ligga till grund för ett häktningsbeslut visats vara ohållbar måste det anses att beslutet är behäftat med sådant fel att det ska anses vara uppenbart oriktigt i den mening som avses i 9 § tredje stycket lagen (1957:668) om utlämning för brott.",
+   "status": "olast"
+  },
+  "nja/2011/not/23": {
+   "namn": "NJA 2011 not 23",
+   "lagrum": [
+    "18:1",
+    "18:4"
+   ],
+   "rubrik": "Framställning om utlämning till Republiken Uzbekistan av A.N.B.",
+   "status": "olast"
+  },
+  "nja/2019/not/12": {
+   "namn": "NJA 2019 not 12",
+   "lagrum": [
+    "18:1"
+   ],
+   "rubrik": "Ansökan av Republiken Nordmakedonien om prövning enligt 18 § lagen (1957:668) om utlämning för brott.",
+   "status": "olast"
+  },
+  "nja/2022s1045": {
+   "namn": "Utlämning och dubbel straffbarhet I (NJA 2022 s. 1045)",
+   "lagrum": [
+    "18:1",
+    "18:7"
+   ],
+   "rubrik": "Högsta domstolens prövning enligt 4 § utlämningslagen av om gärningen motsvarar brott enligt svensk lag ska utgå från lagens innehåll vid tidpunkten för prövningen.",
+   "status": "olast"
+  },
+  "ad/1995:122": {
+   "namn": "AD 1995 nr 122",
+   "lagrum": [
+    "18:4"
+   ],
+   "rubrik": "En kapten vid Försvarsmakten har sagts upp och avstängts från sin anställning som officer. Bakom Försvarsmaktens beslut låg omständigheter hänförliga till kaptenens medlemskap i en motorcykelklubb och denna klubbs ansökan om medlemskap i motorcykelorganisationen Hell´s Angels. - På grundval av den utredning som arbetsdomstolen fått tillgång till i målet kommer arbetsdomstolen fram till att Försvar",
+   "status": "olast"
+  },
+  "nja/2008/not/46": {
+   "namn": "NJA 2008 not 46",
+   "lagrum": [
+    "18:4"
+   ],
+   "rubrik": "Framställning om utlämning till Ryska federationen av E.K., medborgare i Uzbekistan.",
+   "status": "olast"
+  },
+  "nja/2010/not/48": {
+   "namn": "NJA 2010 not 48",
+   "lagrum": [
+    "18:4"
+   ],
+   "rubrik": "Framställning om utlämning till Turkiet av E.G., medborgare i Turkiet.",
+   "status": "olast"
+  },
+  "rh/2015:46": {
+   "namn": "RH 2015:46",
+   "lagrum": [
+    "18:5"
+   ],
+   "rubrik": "Brott mot medborgerlig frihet?",
+   "status": "olast"
+  }
+ },
+ "forarbeten": {},
+ "anm": "Inga förarbeten är lästa för kapitlet."
+}
