@@ -1,9 +1,11 @@
 // Blind granskning av frågorna i Lär dig brotten med en oberoende granskare (en annan AI-modell).
-//   node scripts/granskning.mjs --skapa <namn> <utmapp> [lagtextfil] [brottsfilter]   skriver <namn>-fragor.md (till granskaren) och <namn>-facit.json (stannar här)
+//   node scripts/granskning.mjs --skapa <namn> <utmapp> [lagtextfil] [brottsfilter] [tidigare-facit.json,…]   skriver <namn>-fragor.md (till granskaren) och <namn>-facit.json (stannar här)
 //   node scripts/granskning.mjs --ratta <svar.json> <facit.json>   jämför granskarens svarsfil med facit
+// Med ett tidigare facit tas bara frågor med som är nya eller ändrade (frågetext eller svarsalternativ) sedan den granskningen.
+// Flervalsfrågor (m:1) har upp till åtta alternativ, och facit är alla rätta bokstäver i ordning, till exempel ”ACD”.
 // Granskaren får frågorna utan facit, förklaringar och källor, i blandad ordning och med blandade alternativ.
 import fs from 'node:fs';import path from 'node:path';import {fileURLToPath,pathToFileURL} from 'node:url';import {createRequire} from 'node:module';
-const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),[mode,a1,a2,a3,a4]=process.argv.slice(2);
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),[mode,a1,a2,a3,a4,a5]=process.argv.slice(2);
 // lagtextfil = ett eller flera filnamn i kallor/granskning, åtskilda med komma (förval 8 kap. och knivlagen).
 // brottsfilter = reguljärt uttryck mot ”<lag>:<kapitel> <brotts-id>”, till exempel ^BrB:(3|12|17)\s för tre kapitel. Frågorna i Öva tvångsmedel heter ”RB:23-28 _tvang”.
 const rnd=seed=>()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};
@@ -14,15 +16,17 @@ if(mode==='--skapa'){
  await p.goto(pathToFileURL(path.join(root,'index.html')).href);await p.waitForFunction(()=>window.BK_BOOT17?.ready===true,null,{timeout:60000});
  const qs=await p.evaluate(()=>{const by=Object.fromEntries(window.BK_APP17.crimes.map(c=>[c.id,c])),out=[],kap={};
   for(const t of window.BK_OVNING26.tree()){for(const c of t.crimes)kap[c.id]=t.law.k;for(const ch of t.chapters)for(const c of ch.crimes)kap[c.id]=t.law.k+':'+ch.n;}
-  for(const[id,list]of Object.entries(window.BK_OVNING_DATA26.sets))for(const q of list)out.push({crime:id,kap:kap[id]||'',t:q.t,k:q.k||'',q:q.q,s:q.s,a:q.a.map(x=>[x[0][0]==='@'?by[x[0].slice(1)].title:x[0],x[1]])});
+  for(const[id,list]of Object.entries(window.BK_OVNING_DATA26.sets))for(const q of list)out.push({crime:id,kap:kap[id]||'',t:q.t,k:q.k||'',m:q.m?1:0,q:q.q,s:q.s,a:q.a.map(x=>[x[0][0]==='@'?by[x[0].slice(1)].title:x[0],x[1],q.m?x[2]:0])});
   for(const q of window.BK_OVNING_DATA26.tvang||[])out.push({crime:'_tvang',kap:'RB:23-28',t:'tvang',k:q.k||'',q:q.q,s:q.s,a:q.a});
   return out;});
  await b.close();
  if(a4){const re=new RegExp(a4);for(let i=qs.length-1;i>=0;i--)if(!re.test(qs[i].kap+' '+qs[i].crime))qs.splice(i,1);}
- const r=rnd(20261230),order=shuffle(qs,r),L='ABCD',facit=[],fragor=[];
- order.forEach((q,i)=>{const id='F'+String(i+1).padStart(3,'0'),opts=shuffle(q.a.map((x,k)=>({text:x[0],ok:k===0,why:x[1]})),r);
-  fragor.push({id,fraga:q.q,alternativ:Object.fromEntries(opts.map((o,k)=>[L[k],o.text]))});
-  facit.push({id,crime:q.crime,t:q.t,k:q.k,q:q.q,s:q.s,ratt:L[opts.findIndex(o=>o.ok)],alternativ:Object.fromEntries(opts.map((o,k)=>[L[k],o.text])),forklaring:Object.fromEntries(opts.map((o,k)=>[L[k],o.why]))});});
+ const sig=(q,alts)=>q+'|'+alts.slice().sort().join('|');
+ if(a5){const old=new Set(a5.split(',').flatMap(f=>JSON.parse(fs.readFileSync(f.trim(),'utf8')).facit).map(f=>sig(f.q,Object.values(f.alternativ))));for(let i=qs.length-1;i>=0;i--)if(old.has(sig(qs[i].q,qs[i].a.map(x=>x[0]))))qs.splice(i,1);}
+ const r=rnd(20261231),order=shuffle(qs,r),L='ABCDEFGH',facit=[],fragor=[];
+ order.forEach((q,i)=>{const id='F'+String(i+1).padStart(3,'0'),opts=shuffle(q.a.map((x,k)=>({text:x[0],ok:q.m?!!x[2]:k===0,why:x[1]})),r);
+  fragor.push({id,...(q.m?{flerval:true}:{}),fraga:q.q,alternativ:Object.fromEntries(opts.map((o,k)=>[L[k],o.text]))});
+  facit.push({id,crime:q.crime,t:q.t,k:q.k,q:q.q,s:q.s,m:q.m,ratt:opts.map((o,k)=>o.ok?L[k]:'').join(''),alternativ:Object.fromEntries(opts.map((o,k)=>[L[k],o.text])),forklaring:Object.fromEntries(opts.map((o,k)=>[L[k],o.why]))});});
  const lag=(a3||'lagtext-brb8-knivlagen.txt').split(',').map(f=>fs.readFileSync(path.join(root,'kallor/granskning',f.trim()),'utf8').trim()).join('\n\n');
  const mall=fs.readFileSync(path.join(root,'kallor/granskning/instruktion.md'),'utf8');
  const md=mall.replaceAll('{{NAMN}}',a1).replaceAll('{{ANTAL}}',String(fragor.length)).replace('{{LAGTEXT}}',lag).replace('{{FRAGOR}}',JSON.stringify(fragor,null,1));
@@ -33,9 +37,9 @@ if(mode==='--skapa'){
  const svar=JSON.parse(m[0]),F=JSON.parse(fs.readFileSync(a2,'utf8')).facit,by=Object.fromEntries((svar.svar||[]).map(s=>[s.id,s]));
  const saknas=F.filter(f=>!by[f.id]).map(f=>f.id),okanda=(svar.svar||[]).filter(s=>!F.some(f=>f.id===s.id)).map(s=>s.id);
  const fel=[],flaggor=[];let ratt=0;
- for(const f of F){const s=by[f.id];if(!s)continue;const v=String(s.svar||'').trim().toUpperCase();
-  if(v===f.ratt)ratt++;else fel.push({id:f.id,crime:f.crime,t:f.t,k:f.k,fraga:f.q,facit:f.ratt+': '+f.alternativ[f.ratt],granskaren:v+': '+(f.alternativ[v]||'(inget giltigt svar)'),sakerhet:s.sakerhet,kanner_till:s.kanner_till_avgorandet,kommentar:s.kommentar||'',kalla:f.s});
-  if(v===f.ratt&&((s.flera_forsvarbara||[]).length||s.otydlig||s.gra_zon))flaggor.push({id:f.id,crime:f.crime,fraga:f.q,facit:f.ratt+': '+f.alternativ[f.ratt],flera_forsvarbara:s.flera_forsvarbara||[],otydlig:!!s.otydlig,gra_zon:!!s.gra_zon,kommentar:s.kommentar||''});}
+ for(const f of F){const s=by[f.id];if(!s)continue;const v=(Array.isArray(s.svar)?s.svar.join(''):String(s.svar||'')).toUpperCase().replace(/[^A-H]/g,'').split('').sort().join(''),txt=x=>x.split('').map(c=>c+': '+(f.alternativ[c]||'?')).join(' | ')||'(inget giltigt svar)';
+  if(v===f.ratt)ratt++;else fel.push({id:f.id,crime:f.crime,t:f.t,k:f.k,fraga:f.q,facit:txt(f.ratt),granskaren:txt(v),sakerhet:s.sakerhet,kanner_till:s.kanner_till_avgorandet,kommentar:s.kommentar||'',kalla:f.s});
+  if(v===f.ratt&&((s.flera_forsvarbara||[]).length||s.otydlig||s.gra_zon))flaggor.push({id:f.id,crime:f.crime,fraga:f.q,facit:txt(f.ratt),flera_forsvarbara:s.flera_forsvarbara||[],otydlig:!!s.otydlig,gra_zon:!!s.gra_zon,kommentar:s.kommentar||''});}
  console.log(JSON.stringify({fragor:F.length,besvarade:F.length-saknas.length,samma_som_facit:ratt,avviker:fel.length,flaggade_trots_ratt:flaggor.length,saknas,okanda,allmant:svar.allmant||''},null,1));
  console.log('\n=== AVVIKELSER ===\n'+JSON.stringify(fel,null,1)+'\n\n=== FLAGGADE ===\n'+JSON.stringify(flaggor,null,1));
 }else{console.error('Använd --skapa eller --ratta');process.exit(2);}

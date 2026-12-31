@@ -1,5 +1,24 @@
 # Ändringslogg – Brottskatalog
 
+## 2.11 – 2026-12-31
+
+### Lär dig brotten: frågorna är omgjorda
+- **Högst en fråga om straffskalan per tjugo frågor.** Passen väljer i första hand typexempel och frågor om rekvisiten. Gränsen gäller alla passlängder, också ”Alla frågor”.
+- **Rekvisiten som flervalsfrågor.** 33 nya frågor listar vad lagtexten kräver, där alla alternativ som finns i bestämmelsen ska markeras: till exempel ändamålen, medlen och handelsåtgärderna vid människohandel, vad en misshandel kan bestå i, sätten att begå rån, rekvisiten för stöld och bedrägeri och när en person aldrig kan anses delta frivilligt. De felaktiga alternativen hör till närliggande brott. Ett vanligt pass tar med en rekvisitfråga per brott när det finns en.
+- **Begrepp kopplade till situationer.** Fem nya typexempel visar vad begreppen betyder i praktiken: sömnmedel i någons te är misshandel (vanmakt, 3 kap. 5 §), att droga någon för att ta plånboken är rån (vanmakt anses lika med våld, 8 kap. 5 §), hot om menligt meddelande är olaga tvång eller utpressning, och ett tillgrepp utan ekonomisk skada är egenmäktigt förfarande.
+- **Inga frågor med dubbel negation.** Femton frågor av typen ”Vilken straffskala har människohandel som inte är mindre grov?” frågar nu efter brottet av normalgraden, och frågan om var knivförbudet inte gäller är en flervalsfråga om var det gäller.
+- **Oberoende granskning.** Alla 546 nya eller ändrade frågor har besvarats blint av en oberoende granskare (ChatGPT) med lagtexten som underlag. Samtliga 546 svar stämde med facit. Där granskaren ändå fann ett annat svar försvarbart eller rättsläget ändrat sedan avgörandet har 19 frågor strukits, bland annat om dråp i affekt (NJA 1987 s. 33, NJA 1995 s. 464), utpressning med vapen (NJA 1997 s. 507), förolämpning mot polis enligt äldre rätt (NJA 2004 s. 331), hiv-fallet och stenkastningen i RH 1996:82. Ett tjugotal frågor har fått de uppgifter som saknades, till exempel uppsåt, ålder och syfte.
+- **Ingen fråga kräver att man har läst ett visst avgörande.** Omkring 200 frågor frågade vad HD, en hovrätt eller förarbetena hade kommit fram till. De frågar nu efter rättsläget (”Hur ska gärningen bedömas?”, ”Kan han dömas för …?”), och frågetexten ger de uppgifter som behövs. Avgörandet anges i förklaringen till svaret. Svarsalternativ som ”Åtalet ogillades” och ”Han dömdes för …” är ersatta med rättsliga svar.
+- **Frågan om stenkastningen mot föreningslokalen (RH 1996:82) är omskriven.** Den anger nu hur gänget kom till platsen, vad som hände, hur många rutor som krossades och vem frågan gäller.
+- **Kvalifikationsgrunder är flervalsfrågor.** 37 frågor om vad lagtexten räknar upp för grovt brott har sex till åtta alternativ, där alla som stämmer ska markeras. De felaktiga alternativen är omständigheter som räknas upp för andra brott. En fråga om mindre grov våldtäkt har samma form.
+- **Rätt svar avslöjas inte längre av sin längd.** I omkring 150 frågor var det rätta alternativet mycket längre eller mer nyanserat än de andra. De felaktiga alternativen är omskrivna så att de är tänkbara, och långa rätta svar är kortade med resten flyttat till förklaringen.
+- **”Inget brott” är oftare rätt svar.** Frikännande avgöranden frågar nu hur gärningen ska bedömas, och tolv nya situationer har ”Inget brott” som rätt svar, till exempel nödvärn, tillgrepp av misstag, passivt motstånd och ett lagligt envarsgripande.
+- **Tvångsmedel som situationer för en polis.** 14 nya frågor i brottspassen beskriver vad en polis ser och frågar vad som får göras: gripa, ta med till förhör, kroppsvisitera, ta i beslag, göra husrannsakan, hämta till förhör eller häkta. Svaren bygger på brottskortets straffskala och rättegångsbalken 23, 24, 27 och 28 kap.
+- **Öva tvångsmedel.** De 23 frågorna ur JO-beslut frågar inte längre vad JO uttalade utan hur ingripandet ska bedömas. JO-beslutet anges i förklaringen.
+- **Struket som gråzon eller föråldrat:** tio frågor, bland annat om uppsåt när ett kast träffar fel person (RH 2001:2), om sammanläggning av bidragsutbetalningar och om onani jämförd med samlag (NJA 2008 s. 482), där senare lagändringar gör svaret osäkert.
+- Ett nytt typexempel för häleri ersätter det som flyttades till grovt häleri.
+- `scripts/granskning.mjs` klarar flervalsfrågor och kan ta ut bara de frågor som är nya eller ändrade sedan en tidigare granskning.
+
 ## 2.10 – 2026-12-31
 
 ### Lär dig brotten: passen
