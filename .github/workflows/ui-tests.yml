@@ -895,5 +895,7 @@ jobs:
         run: node scripts/v26_ui_test.mjs
       - name: Verify 2.8 content rules for Lär dig brotten (source labels, no offence names in stems, cited cases read)
         run: node scripts/v28_innehall_test.mjs
+      - name: Verify 2.9 Öva tvångsmedel (form, sources, coverage of RB 23-28 and a session on iPhone)
+        run: node scripts/v29_tvang_test.mjs
       - name: Verify 2.7 source registers (case law, JO decisions and bills per section)
         run: python3 scripts/kallregister.py --check

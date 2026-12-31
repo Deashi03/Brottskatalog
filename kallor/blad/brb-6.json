@@ -1,0 +1,1610 @@
+{
+ "kapitel": "BrB 6 kap.",
+ "register": "kallor/register-brb.json",
+ "gallrat": "2026-12-30",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till kapitlet. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst och därför inte använt i någon fråga. Bara avgöranden med status last får åberopas i frågorna.",
+ "fall": {
+  "nja/1981s253": {
+   "namn": "NJA 1981 s. 253",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Våldtäkt eller våldförande? 6 kap 1 § BrB.",
+   "status": "olast"
+  },
+  "nja/1985s868": {
+   "namn": "Häktningspresumtionen (NJA 1985 s. 868)",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Fråga om häktning för brott för vilket inte är stadgat lindrigare straff än fängelse i två år. 24 kap 1 § 3 st RB.",
+   "status": "olast"
+  },
+  "nja/1985s919": {
+   "namn": "NJA 1985 s. 919",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Fråga om tillämpning av bestämmelsen i 8 § 1 st 9 rättshjälpslagen om s k intresseprövning i fall då allmän rättshjälp sökts av målsägande i våldtäktsmål som ensam fullföljt ansvarstalan.",
+   "status": "olast"
+  },
+  "nja/1986s127": {
+   "namn": "NJA 1986 s. 127",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Våldtäkt enligt 6 kap 1 § 1 st eller 2 st BrB?",
+   "status": "olast"
+  },
+  "nja/1986s414": {
+   "namn": "NJA 1986 s. 414",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Våldtäkt enligt 6 kap 1 § 1 st eller 2 st BrB?",
+   "status": "olast"
+  },
+  "nja/1988s40": {
+   "namn": "NJA 1988 s. 40",
+   "lagrum": [
+    "6:1",
+    "6:7"
+   ],
+   "rubrik": "Våldtäkt enligt 6 kap 1 § 1 st eller 2 st BrB?",
+   "status": "olast"
+  },
+  "nja/1989s102": {
+   "namn": "NJA 1989 s. 102",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Utländsk medborgare, som begått våldtäktsbrott mot sin hustru, har ansetts på grund av sina levnads- och familjeförhållanden inte böra utvisas ur Sverige.",
+   "status": "olast"
+  },
+  "nja/1990s21": {
+   "namn": "NJA 1990 s. 21",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "En tilltalad, som av TR dömts för våldtäkt och fullföljt talan mot denna dom, avled under målets behandling i HovR:n. Sedan hans efterlevande övertagit hans talan enligt 21 kap 1 § 2 st RB. och HovR:n meddelat friande dom, har målsäganden ansetts inte kunna fullfölja talan mot denna dom.",
+   "status": "olast"
+  },
+  "nja/1990s370": {
+   "namn": "NJA 1990 s. 370",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "I mål om ansvar för mord alternativt grov misshandel och vållande till annans död uppkommer fråga om bl a nödvärn vid försök till våldtäkt.",
+   "status": "olast"
+  },
+  "nja/1991s83": {
+   "namn": "NJA 1991 s. 83",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Frågor om beviskrav och bevisvärdering i mål om våldtäkt och misshandel.",
+   "status": "olast"
+  },
+  "nja/1992s446": {
+   "namn": "NJA 1992 s. 446",
+   "lagrum": [
+    "6:1",
+    "6:4"
+   ],
+   "rubrik": "Frågor om beviskrav och bevisvärdering i mål om sexualbrott samt om anlitande av psykologisk expertis som hjälpmedel vid bedömningen av trovärdigheten hos målsägande- och vittnesutsagor. Dessutom frågor om gränsdragningen mellan våldtäkt och grov våldtäkt samt om skadestånd till den som har utsatts för omfattande sexuella övergrepp.",
+   "status": "olast"
+  },
+  "nja/1993s310": {
+   "namn": "NJA 1993 s. 310",
+   "lagrum": [
+    "6:1",
+    "6:6",
+    "6:7"
+   ],
+   "rubrik": "Sexuellt övergrepp mot åttaårig flicka har bedömts som våldtäktsbrott.",
+   "status": "olast"
+  },
+  "nja/1993s616": {
+   "namn": "NJA 1993 s. 616",
+   "lagrum": [
+    "6:1",
+    "6:5",
+    "6:7"
+   ],
+   "rubrik": "Fråga om beviskrav och bevisvärdering i mål om sexualbrott. Dessutom frågor om gränsdragning dels mellan våldtäkt och grov våldtäkt dels mellan sexuellt ofredande och sexuellt umgänge med barn.",
+   "status": "olast"
+  },
+  "nja/1994s268": {
+   "namn": "NJA 1994 s. 268",
+   "lagrum": [
+    "6:1",
+    "6:5"
+   ],
+   "rubrik": "I mål om ansvar för grov våldtäkt uppkommer fråga om bevisvärdet av uppgifter från en två år och åtta månader gammal flicka. - Även spörsmål om verkan av utformningen av gärningsbeskrivningen.",
+   "status": "olast"
+  },
+  "nja/1996s176": {
+   "namn": "NJA 1996 s. 176",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Beviskravet i mål om våldtäkt. Tillika fråga om skyddande av brottsling. 6 kap 1 § och 17 kap 11 § BrB.",
+   "status": "olast"
+  },
+  "nja/1997s538": {
+   "namn": "NJA 1997 s. 538",
+   "lagrum": [
+    "6:1",
+    "6:2",
+    "6:3",
+    "6:12"
+   ],
+   "rubrik": "En kvinna har på grund av alkoholpåverkan i förening med andra omständigheter ansetts befinna sig i ett sådant hjälplöst tillstånd som avses i 6 kap 3 § BrB.",
+   "status": "olast"
+  },
+  "nja/2001s742": {
+   "namn": "NJA 2001 s. 742",
+   "lagrum": [
+    "6:1",
+    "6:11"
+   ],
+   "rubrik": "Ersättning för kränkning enligt 1 kap. 3 § skadeståndslagen i lydelse före den 1 januari 2002 har tillerkänts målsägande vid brottet sexuellt utnyttjande av underårig.",
+   "status": "olast"
+  },
+  "nja/2002s270": {
+   "namn": "NJA 2002 s. 270",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "En tjugoåring har gjort sig skyldig till bl.a. grovt rån, olaga frihetsberövande och grov våldtäkt. Rånet har bedömts som grovt med hänsyn till att det har begåtts mot en taxiförare med hjälp av ett laddat vapen. Även fråga om påföljd för den samlade brottsligheten.",
+   "status": "olast"
+  },
+  "nja/2005s712": {
+   "namn": "NJA 2005 s. 712",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Fråga om ansvar för grov kvinnofridskränkning, våldtäkt, grov fridskränkning och misshandel. Därvid bl.a. fråga om den kränkta kvinnans make gjort sig skyldig till ofredande genom att låta makarnas barn bevittna våld och hot mot mamman.",
+   "status": "olast"
+  },
+  "nja/2006/not/4": {
+   "namn": "NJA 2006 not 4",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Framställning om utlämning till Italien av P.N.Y.",
+   "status": "olast"
+  },
+  "nja/2006s40": {
+   "namn": "NJA 2006 s. 40",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "En hovrätts underlåtenhet att fullgöra den utredningsskyldighet som åvilar en domstol som skall besluta om utvisning av en utlänning med barn i Sverige har ansetts vara ett rättegångsfel och har föranlett återförvisning till hovrätten.",
+   "status": "olast"
+  },
+  "nja/2007s425": {
+   "namn": "NJA 2007 s. 425",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "En man som gjort sig skyldig till våldtäkt har utvisats ur Sverige trots att han har fem underåriga barn i landet.",
+   "status": "olast"
+  },
+  "nja/2007s75": {
+   "namn": "NJA 2007 s. 75",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Frågan om en tilltalad som var i behov av tolk blivit behörigen kallad till huvudförhandling.",
+   "status": "olast"
+  },
+  "nja/2008s1096": {
+   "namn": "NJA 2008 s. 1096",
+   "lagrum": [
+    "6:1",
+    "6:4",
+    "6:5",
+    "6:6"
+   ],
+   "rubrik": "Våldtäkt mot barn eller sexuellt övergrepp mot barn? Även fråga om en gärning bedömd som sexuellt övergrepp mot barn är att anse som grovt brott (I och II).",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "II: kortvarig beröring av femårings könsorgan: sexuellt övergrepp mot barn (samlagsbegreppet ändrat 2022; används bara som stöd för att beröring utan penetration inte bedömts som jämförlig med samlag)."
+  },
+  "nja/2008s1184": {
+   "namn": "NJA 2008 s. 1184",
+   "lagrum": [
+    "6:1",
+    "6:2"
+   ],
+   "rubrik": "En lagfaren domare har avträtt från huvudförhandling i brottmål med hänvisning till jäv. Även om domaren varit jävig har detta inte ansetts innebära att rätten inte var domför när förhandlingen inleddes. Bestämmelsen i 2 kap. 4 § rättegångsbalken om fortsatt domförhet vid förhinder för en ledamot har ansetts tillämplig oavsett orsaken till förhindret.",
+   "status": "olast"
+  },
+  "nja/2008s482": {
+   "namn": "NJA 2008 s. 482",
+   "lagrum": [
+    "6:1",
+    "6:2",
+    "6:3",
+    "6:6"
+   ],
+   "rubrik": "Våldtäkt eller sexuellt tvång? (I och II) Även fråga om en gärning bedömd som våldtäkt är att anse som mindre grov (I) och om en gärning bedömd som sexuellt tvång är att anse som grovt brott (II).",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "II: arbetsgivare onanerade åt 17-årig anställd: inte jämförligt med samlag, sexuellt tvång (i dag sexuellt övergrepp), inte grovt. I: fingrar i sovandes underliv, mindre grovt."
+  },
+  "nja/2009s447": {
+   "namn": "NJA 2009 s. 447",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Bevisvärdering i våldtäktsmål.",
+   "status": "olast"
+  },
+  "nja/2010/not/1": {
+   "namn": "NJA 2010 not 1",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "K.-E.D. mot Riksåklagaren angående resning.",
+   "status": "olast"
+  },
+  "nja/2013s548": {
+   "namn": "NJA 2013 s. 548",
+   "lagrum": [
+    "6:1",
+    "6:2"
+   ],
+   "rubrik": "Den tilltalade har fört in sina fingrar i målsägandens underliv för att kontrollera om hon hade varit otrogen. Gärningen har ansetts vara en sexuell handling i den mening som avses i 6 kap. brottsbalken, trots att den tilltalade inte hade något sexuellt syfte.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Fingrar i underlivet med våld för att kontrollera otrohet: sexuell handling jämförlig med samlag, våldtäkt, inte mindre grovt."
+  },
+  "nja/2015s1024": {
+   "namn": "28:3-fängelse (NJA 2015 s. 1024)",
+   "lagrum": [
+    "6:1",
+    "6:10"
+   ],
+   "rubrik": "En 18-åring har dömts för bl.a. våldtäkt. Om påföljden hade bestämts till fängelse skulle straffet ha blivit ett år. Straffmätningsvärdet i förening med brottslighetens art har gjort det oundgängligen påkallat att en ådömd skyddstillsyn förenas med fängelse i tre månader.",
+   "status": "olast"
+  },
+  "nja/2016s791": {
+   "namn": "NJA 2016 s. 791",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "En skadegörare har ansetts ha åberopsbördan för omständigheter som kunde föranleda ett frångående av den s.k. bruttometoden vid beräkning av skadestånd för inkomstförlust. Skadegörarens inställning, att det yrkade beloppet inte kunde vitsordas, innebar inte att han hade fullgjort denna åberopsbörda.",
+   "status": "olast"
+  },
+  "nja/2016s819": {
+   "namn": "NJA 2016 s. 819",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Två män har var för sig, men i en följd, genomfört samlag och jämförliga sexuella handlingar med en målsägande som har befunnit sig i en särskilt utsatt situation. Genom att fler än en person på detta sätt har förgripit sig på målsäganden och med hänsyn till omständigheterna i övrigt har våldtäkten bedömts som grov.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Två män i bil, övergrepp gemensamt och i en följd: fler än en förgripit sig, grov våldtäkt."
+  },
+  "nja/2017s316": {
+   "namn": "NJA 2017 s. 316",
+   "lagrum": [
+    "6:1",
+    "6:4",
+    "6:5",
+    "6:13"
+   ],
+   "rubrik": "Bevisvärdering i mål om sexualbrott (I och II).",
+   "status": "olast"
+  },
+  "nja/2017s515": {
+   "namn": "NJA 2017 s. 515",
+   "lagrum": [
+    "6:1",
+    "6:15"
+   ],
+   "rubrik": "Underlåtenhet att avslöja grov våldtäkt. Ansvar för underlåtenhet att avslöja brott är uteslutet om det av utredningen framgår att den som underlåtit att avslöja brottet kan ha varit inblandad i brottet på ett sådant sätt att straffansvar kan aktualiseras.",
+   "status": "olast"
+  },
+  "nja/2018s694": {
+   "namn": "NJA 2018 s. 694",
+   "lagrum": [
+    "6:1",
+    "6:3",
+    "6:4"
+   ],
+   "rubrik": "Tillämpning av 4 § femte stycket räntelagen vid beräkning av ränta på kränkningsersättning.",
+   "status": "olast"
+  },
+  "nja/2019s1064": {
+   "namn": "Skadestånd efter övernattningen (NJA 2019 s. 1064)",
+   "lagrum": [
+    "6:1",
+    "6:1 a"
+   ],
+   "rubrik": "Ersättning för kränkning samt ersättning för sveda och värk vid oaktsam våldtäkt.",
+   "status": "olast"
+  },
+  "nja/2019s316": {
+   "namn": "Utlänningens vistelsetid (NJA 2019 s. 316)",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Utvisning på grund av brott. Prövningen av om det föreligger synnerliga skäl för utvisning av en utlänning med lång vistelsetid i Sverige.",
+   "status": "olast"
+  },
+  "nja/2019s47": {
+   "namn": "Utvisningsverkställighet I-III (NJA 2019 s. 47)",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Utvisning på grund av brott. Domstolens prövning av verkställighetshinder (I-III) Målnummer B 1415-18 (I), B 2017-18 (II), B 4781-18 (III)",
+   "status": "olast"
+  },
+  "nja/2019s600": {
+   "namn": "NJA 2019 s. 600",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "En målsägande som för talan i samband med åtal för brott får ändra sitt ersättningsyrkande i högre rätt till följd av att åklagaren där justerat åtalet.",
+   "status": "olast"
+  },
+  "nja/2019s668": {
+   "namn": "Övernattningen I (NJA 2019 s. 668)",
+   "lagrum": [
+    "6:1",
+    "6:1 a",
+    "6:4",
+    "6:5"
+   ],
+   "rubrik": "Fråga om ansvar och påföljd för våldtäkt alternativt oaktsam våldtäkt.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Övernattningen: uppsåt ej visat, medveten oaktsamhet, oaktsam våldtäkt."
+  },
+  "nja/2021s536": {
+   "namn": "Oaktsamhet och art (NJA 2021 s. 536)",
+   "lagrum": [
+    "6:1",
+    "6:1 a",
+    "6:4",
+    "6:13"
+   ],
+   "rubrik": "Påföljd för oaktsam våldtäkt. Med hänsyn till brottets art i förening med dess straffmätningsvärde har påföljden bestämts till skyddstillsyn och fängelse. Fängelsestraffet har ansetts helt verkställt genom den tid som den tilltalade har varit frihetsberövad i målet.",
+   "status": "olast"
+  },
+  "nja/2021s827": {
+   "namn": "NJA 2021 s. 827",
+   "lagrum": [
+    "6:1",
+    "6:4",
+    "6:6",
+    "6:8",
+    "6:15"
+   ],
+   "rubrik": "B 4072-21 (I) och B 4645-21 (II), Våldtäkt mot barn eller sexuellt övergrepp mot barn? (I och II)",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "I: videochatt i realtid, elvaåring penetrerade sig själv med föremål på instruktion: våldtäkt mot barn."
+  },
+  "nja/2022s237": {
+   "namn": "Övernattningen II (NJA 2022 s. 237)",
+   "lagrum": [
+    "6:1",
+    "6:1 a"
+   ],
+   "rubrik": "Oaktsam våldtäkt och s.k. omedveten oaktsamhet.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Oaktsam våldtäkt: omedveten oaktsamhet kan räcka om den är grov; här inte, frikänd."
+  },
+  "nja/2022s75": {
+   "namn": "Våldtäkten under knivhot (NJA 2022 s. 75)",
+   "lagrum": [
+    "6:1",
+    "6:2"
+   ],
+   "rubrik": "En våldtäkt som begåtts under knivhot har vid en samlad bedömning av omständigheterna ansetts som grovt brott.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Knivhot under cirka en halvtimme, samlag och oralsex: grov våldtäkt."
+  },
+  "nja/2023s362": {
+   "namn": "Kränkningen före lagändringen (NJA 2023 s. 362)",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Bestämmelsen om kränkningsersättning i 5 kap. 6 § skadestånds­lagen ändrades den 1 juli 2022. Ersättning för en kränkning som skedde före ikraftträdandet ska bestämmas utifrån den ersättningsnivå som, enligt vedertagen rättspraxis vid domstillfället, gäller för sådana äldre ersättningsfall.",
+   "status": "olast"
+  },
+  "nja/2024s106": {
+   "namn": "NJA 2024 s. 106",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "En viss sexuell handling har bedömts utgöra våldtäkt med hänsyn till att handlingen till sin karaktär och det sätt som den ut-fördes på skilt sig tydligt från det övriga sexuella handlande som målsäganden frivilligt deltog i.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Kontrollerande handling under i övrigt frivilligt sex: inte frivillig, våldtäkt, mindre grovt brott."
+  },
+  "nja/2025s575": {
+   "namn": "NJA 2025 s. 575",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Ansvar för våldtäkt. Tillämpning av de bestämmelser som innebär att frivillighet är utesluten på grund av att gärningsmannen otillbörligt utnyttjar att en person befinner sig i en särskilt utsatt situation eller allvarligt missbrukar en beroendeställning.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Anställd på LSS-boende, samlag med kvinna med intellektuell funktionsnedsättning: särskilt utsatt situation otillbörligt utnyttjad, våldtäkt, mindre grovt (två skiljaktiga ville ogilla)."
+  },
+  "nja/2025s818": {
+   "namn": "NJA 2025 s. 818",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Gränsdragningen mellan våldtäkt av normalgraden och våldtäkt, mindre grovt brott.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Fingrar i underlivet på vän i gemensam säng, några sekunder, avbröt genast: våldtäkt, mindre grovt brott (en skiljaktig om påföljden)."
+  },
+  "rh/1994:43": {
+   "namn": "RH 1994:43",
+   "lagrum": [
+    "6:1",
+    "6:5",
+    "6:6"
+   ],
+   "rubrik": "Fråga om sexuella övergrepp mot barn var att bedöma som våldtäkt. Tillika fråga om straffmätningen.",
+   "status": "olast"
+  },
+  "rh/1997:148": {
+   "namn": "RH 1997:148",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Påföljd för unga lagöverträdare (under 18 år). - Referat nr 21 av totalt 33 hovrättsdomar som meddelats under år 1997 (referat RH 1997:128-160). Domarna har antingen vunnit laga kraft eller också har prövningstillstånd inte meddelats. I referaten har angivits de brott för vilka hovrätten dömt till ansvar i målet, den av hovrätten bestämda påföljden och de skäl som anförts. Skiljaktiga meningar har",
+   "status": "olast"
+  },
+  "rh/2002:70": {
+   "namn": "RH 2002:70",
+   "lagrum": [
+    "6:1",
+    "6:4"
+   ],
+   "rubrik": "En man begick under flera års tid på 1980-talet ett stort antal våldtäkter gentemot en underårig flicka. Frågor i målet om preskription, straffmätning och skadestånd.",
+   "status": "olast"
+  },
+  "rh/2003:29": {
+   "namn": "RH 2003:29",
+   "lagrum": [
+    "6:1",
+    "6:3",
+    "6:4"
+   ],
+   "rubrik": "Fråga om svensk domstol är behörig att pröva åtal för brott begångna i Finland av finsk medborgare med hemvist i Finland och som inte heller fanns i Sverige när åtal väcktes. Hovrätten fann att svensk domsrätt över gärningar begångna i Finland under dessa omständigheter endast förelåg i de fall brottet har ett straffminimum som inte understiger fyra års fängelse.",
+   "status": "olast"
+  },
+  "rh/2004:58": {
+   "namn": "RH 2004:58",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Våldtäkt har inte betraktats som ett s.k. egenhändigt brott utan medgärningsmannaskap har ansetts föreligga avseende våldtäkt som annan handlande utsatt målsäganden för.",
+   "status": "olast"
+  },
+  "rh/2005:45": {
+   "namn": "RH 2005:45",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Fråga om ansvar för våldtäkt och medhjälp till våldtäkt enligt 6 kap. 1 § brottsbalken i dess lydelse före respektive efter den 1 april 2005. Även fråga om samtycke till brott och om påföljd.",
+   "status": "olast"
+  },
+  "rh/2006:121": {
+   "namn": "RH 2006:121",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Brottsrubricering, påföljd och kränkningsersättning vid sexualbrott: Våldtäkt (referat RH 2006:81-104); Våldtäkt mot barn m.m. (referat RH 2006:105-132); Sexuellt ofredande (referat RH 2006:133-136). - Redovisningen innehåller summariska referat av hovrättsavgöranden som under år 2006 har meddelats angående sexualbrott där 6 kap. brottsbalken i dess lydelse efter den 1 april 2005 har tillämpats.",
+   "status": "olast"
+  },
+  "rh/2006:53": {
+   "namn": "RH 2006:53",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Åklagaren har yrkat ansvar för våldtäkt av en utvecklingsstörd kvinna på den grunden att den tilltalade genom att genomföra ett samlag med henne otillbörligt utnyttjat hennes hjälplösa tillstånd på grund av störningen. Hovrätten har ogillat åtalet. Kvinnan kunde inte anses på grund av sin utvecklingsstörning permanent befinna sig i ett hjälplöst tillstånd. Inte heller visade utredningen att hon vi",
+   "status": "olast"
+  },
+  "rh/2006:99": {
+   "namn": "RH 2006:99",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Brottsrubricering, påföljd och kränkningsersättning vid sexualbrott: Våldtäkt (referat RH 2006:81-104); Våldtäkt mot barn m.m. (referat RH 2006:105-132); Sexuellt ofredande (referat RH 2006:133-136). - Redovisningen innehåller summariska referat av hovrättsavgöranden som under år 2006 har meddelats angående sexualbrott där 6 kap. brottsbalken i dess lydelse efter den 1 april 2005 har tillämpats.",
+   "status": "olast"
+  },
+  "rh/2007:16": {
+   "namn": "RH 2007:16",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "En eritreansk medborgare har dömts för bl.a. våldtäkt i två fall till fängelse och samtidigt utvisats från Sverige med förbud att återvända hit. Vid bedömningen av utvisningsfrågan har hovrätten i motsats till Migrationsverket funnit att hinder inte förelegat mot utvisningen och därvid, med beaktande av att den tilltalade lämnat uppenbart oriktiga uppgifter om våldtäktshändelserna, tvivlat på hans",
+   "status": "olast"
+  },
+  "rh/2008:41": {
+   "namn": "RH 2008:41",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "En man har otillbörligt utnyttjat att en kvinna på grund av sömn befunnit sig i ett hjälplöst tillstånd och därvid fört in sin penis i hennes slida. Trots penetrationen har gärningen bedömts som våldtäkt, mindre grovt brott, enligt 6 kap. 1 § tredje stycket brottsbalken.",
+   "status": "olast"
+  },
+  "rh/2008:6": {
+   "namn": "RH 2008:6",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Våldtäkt innefattande vaginalt samlag har ansetts normalt innebära en så allvarlig kränkning att brottet endast i speciella undantagssituationer bör bedömas som mindre grovt.",
+   "status": "olast"
+  },
+  "rh/2009:137": {
+   "namn": "RH 2009:137",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Utvisning på grund av brott, summariskt referat.",
+   "status": "olast"
+  },
+  "rh/2010:37": {
+   "namn": "RH 2010:37",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "I mål där den tilltalade dömts för våldtäkt enligt 6 kap. 1 § tredje stycket brottsbalken, dvs. för brott som anses mindre grovt, har hovrätten funnit straffvärdet vara fängelse ett år. Med hänvisning till brottets straffvärde och art har hovrätten ansett annan påföljd än fängelse inte kunna komma i fråga. - Skadestånd för kränkning har bestämts till 50 000 kr. Ersättning för sveda och värk har be",
+   "status": "olast"
+  },
+  "rh/2010:6": {
+   "namn": "RH 2010:6",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Hovrätten har funnit att en man som penetrerat en sovande kvinnas slida med sin penis gjort sig skyldig till våldtäkt som inte kan bedömas som mindre grovt brott.",
+   "status": "olast"
+  },
+  "rh/2018:6": {
+   "namn": "RH 2018:6",
+   "lagrum": [
+    "6:1",
+    "6:4",
+    "6:5",
+    "6:6"
+   ],
+   "rubrik": "En man som via internet haft kontakt med barn som han förmått att på sig själva utföra sexuella handlingar, vilka mannen tagit del av i realtid inom ramen för den pågående kontakten, har gjort sig skyldig till våldtäkt mot barn.",
+   "status": "olast"
+  },
+  "rh/2019:25": {
+   "namn": "RH 2019:25",
+   "lagrum": [
+    "6:1"
+   ],
+   "rubrik": "Den tilltalade kontaktade målsäganden, som var närstående till honom, under falskt namn via internet och stämde träff med henne vid två tillfällen. Vid dessa möten förekom sexuella handlingar jämförliga med samlag mellan parterna utan att målsäganden kände till den tilltalades verkliga identitet. Förfarandet har bedömts utgöra ett otillbörligt utnyttjande av att målsäganden befann sig i en särskil",
+   "status": "olast"
+  },
+  "rh/2020:7": {
+   "namn": "RH 2020:7",
+   "lagrum": [
+    "6:1",
+    "6:2"
+   ],
+   "rubrik": "Sexuellt övergrepp har bedömts vara ett artbrott.",
+   "status": "olast"
+  },
+  "nja/1988s279": {
+   "namn": "NJA 1988 s. 279",
+   "lagrum": [
+    "6:2",
+    "6:3"
+   ],
+   "rubrik": "En man som haft samlag med en psykiskt sjuk kvinna åtalades för sexuellt utnyttjande. Åtalet har ogillats på den grunden att det inte kunde anses att mannen förmått kvinnan till det sexuella umgänget. 6 kap 3 § BrB.",
+   "status": "olast"
+  },
+  "nja/2004s231": {
+   "namn": "NJA 2004 s. 231",
+   "lagrum": [
+    "6:2",
+    "6:3"
+   ],
+   "rubrik": "Fråga om en kvinna befunnit sig i ett sådant hjälplöst tillstånd som avses i 6 kap. 3 § BrB.",
+   "status": "olast"
+  },
+  "nja/2024s194": {
+   "namn": "Fotografiet (NJA 2024 s. 194)",
+   "lagrum": [
+    "6:2",
+    "6:10"
+   ],
+   "rubrik": "En person som placerat sitt kön i omedelbar närhet av en persons mun – utan att det skett någon direkt fysisk beröring – har med hänsyn till omständigheterna ansetts genomföra en sådan sexuell handling som leder till ansvar för sexuellt övergrepp.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Penis intill sovande kvinnas mun utan beröring: sexuell handling, sexuellt övergrepp."
+  },
+  "nja/1986s319": {
+   "namn": "NJA 1986 s. 319",
+   "lagrum": [
+    "6:3",
+    "6:4",
+    "6:6",
+    "6:7",
+    "6:13"
+   ],
+   "rubrik": "Ersättning för lidande enligt 1 kap 3 § skadeståndslagen har tillerkänts målsägande vid brotten otukt med barn och otukt med ungdom.",
+   "status": "olast"
+  },
+  "nja/1991s244": {
+   "namn": "NJA 1991 s. 244",
+   "lagrum": [
+    "6:3",
+    "6:5"
+   ],
+   "rubrik": "En tilltalad dömdes av tingsrätten till fängelse 1 år 6 månader för bl a otukt med barn. Sedan såväl den tilltalade som åklagaren överklagat domen gjorde den tilltalade framställning om byte av offentlig försvarare under åberopande av att han saknade förtroende för den som var förordnad. Framställningen har bifallits.",
+   "status": "olast"
+  },
+  "nja/1996s418": {
+   "namn": "NJA 1996 s. 418",
+   "lagrum": [
+    "6:3"
+   ],
+   "rubrik": "Sexuellt utnyttjande eller sexuellt ofredande? 6 kap 3 § 1 st och 7 § 3 st BrB.",
+   "status": "olast"
+  },
+  "nja/2005s700": {
+   "namn": "NJA 2005 s. 700",
+   "lagrum": [
+    "6:3"
+   ],
+   "rubrik": "Hinder enligt 7 § lagen (1957:668) om utlämning för brott har i visst fall ansetts föreligga mot utlämning till Rumänien.",
+   "status": "olast"
+  },
+  "nja/2015s536": {
+   "namn": "NJA 2015 s. 536",
+   "lagrum": [
+    "6:3"
+   ],
+   "rubrik": "En kurator vid en ungdomsmottagning har haft samtalskontakt med en ung kvinna som sökt hjälp för psykiska problem. Efter en tid har det förekommit sexuella handlingar mellan de båda. Det har ansetts att ett sådant beroendeförhållande som avses i bestämmelsen om sexuellt utnyttjande av person i beroendeställning inte har förelegat.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Kurator, beroendeställning enligt äldre 6:3: frikänd; äldre rätt, inte använt."
+  },
+  "rh/1993:85": {
+   "namn": "RH 1993:85",
+   "lagrum": [
+    "6:3"
+   ],
+   "rubrik": "Försök till sexuellt utnyttjande av en till följd av berusning djupt insomnad kvinna har ansetts vara ett brott av sådan art som normalt bör medföra fängelse.",
+   "status": "olast"
+  },
+  "rh/2012:42": {
+   "namn": "RH 2012:42",
+   "lagrum": [
+    "6:3",
+    "6:7"
+   ],
+   "rubrik": "Frågor om påföljd och skadestånd i mål om ansvar för samlag med avkomling.",
+   "status": "olast"
+  },
+  "rh/2013:58": {
+   "namn": "RH 2013:58",
+   "lagrum": [
+    "6:3"
+   ],
+   "rubrik": "En manlig arbetsgivare missbrukade en kvinnlig anställds beroendeställning och förmådde henne att företa och tåla sexuella handlingar. Eftersom missbruket inte ansetts vara allvarligt, har han inte kunnat dömas för sexuellt utnyttjande av person i beroendeställning. I stället har gärningen rubricerats som sexuellt ofredande. Sistnämnda brott har inte ansetts vara av sådan art att annan påföljd än ",
+   "status": "olast"
+  },
+  "ad/2009:96": {
+   "namn": "AD 2009 nr 96",
+   "lagrum": [
+    "6:4"
+   ],
+   "rubrik": "En yrkesofficer som dömts för sexuellt utnyttjande av underårig till åtta månaders fängelse har sagts upp från sin anställning. Fråga om det förelegat saklig grund för uppsägningen med hänsyn till brottsligheten i sig och om omplaceringsskyldigheten är uppfylld.",
+   "status": "olast"
+  },
+  "nja/1986s821": {
+   "namn": "NJA 1986 s. 821",
+   "lagrum": [
+    "6:4"
+   ],
+   "rubrik": "I mål angående sexuellt utnyttjande av underårig, en 5-årig dotter, förnekade den tilltalade mannen den påstådda gärningen. Flickan hade berättat om ett övergrepp dels spontant för modern, dels för en barnpsykolog som i behandlingssyfte hade samtal med flickan. Som bevisning till styrkande av den åtalade gärningen åberopades vid huvudförhandling i målet bandupptagning av samtalen med barnpsykologe",
+   "status": "olast"
+  },
+  "nja/1987s64": {
+   "namn": "NJA 1987 s. 64",
+   "lagrum": [
+    "6:4",
+    "6:6"
+   ],
+   "rubrik": "I fall då en man har haft sexuellt umgänge med en underårig flicka har fråga uppstått om flickan kan anses ha stått under hans fostran och mannen till följd därav skall straffas för sexuellt utnyttjande av underårig. 6 kap 4 och 6 §§ BrB.",
+   "status": "olast"
+  },
+  "nja/1992s585": {
+   "namn": "NJA 1992 s. 585",
+   "lagrum": [
+    "6:4",
+    "6:7"
+   ],
+   "rubrik": "Sexuellt utnyttjande av underårig eller sexuellt ofredande?",
+   "status": "olast"
+  },
+  "nja/1993s68": {
+   "namn": "NJA 1993 s. 68",
+   "lagrum": [
+    "6:4"
+   ],
+   "rubrik": "Fråga om beviskrav och bevisvärdering i mål om sexualbrott mot underårig (14 år), som på grund av psykiska besvär inte har hörts i målet. Bevisningen har i huvudsak utgjorts av målsägandens videoinspelade berättelse vid polisförhör. Frågor dessutom om utvisning och skadestånd i anledning av brotten.",
+   "status": "olast"
+  },
+  "nja/1996s461": {
+   "namn": "NJA 1996 s. 461",
+   "lagrum": [
+    "6:4"
+   ],
+   "rubrik": "Sexuellt umgänge?",
+   "status": "olast"
+  },
+  "nja/2003s313": {
+   "namn": "Tre glas sprit (NJA 2003 s. 313)",
+   "lagrum": [
+    "6:4",
+    "6:11",
+    "6:13"
+   ],
+   "rubrik": "Påföljden för en 18-åring som gjort sig skyldig till sexuellt utnyttjande av underårig har bestämts till fängelse. Tillika fråga om sekretess. Tingsrätten har förordnat att vissa delar av domen skall omfattas av sekretess. Något sådant förordnande har dock inte meddelats beträffande motsvarande uppgifter som hade förebringats vid förhandling inom stängda dörrar, vilka uppgifter efter domen därför ",
+   "status": "olast"
+  },
+  "nja/2003s486": {
+   "namn": "NJA 2003 s. 486",
+   "lagrum": [
+    "6:4"
+   ],
+   "rubrik": "Hovrätt har till grund för sin bedömning av om ett brott varit att anse som grovt inte på det sätt som skett i målet kunnat lägga andra försvårande omständigheter än dem som den tilltalades motparter åberopat som gärningsbeskrivning.",
+   "status": "olast"
+  },
+  "nja/2003s508": {
+   "namn": "NJA 2003 s. 508",
+   "lagrum": [
+    "6:4"
+   ],
+   "rubrik": "Gärningsman har ansetts inte vara skyldig att utge skadestånd till föräldrar för personskador som vållats dem till följd av att han begått brottet människorov mot deras minderårige son.",
+   "status": "olast"
+  },
+  "nja/2006s221": {
+   "namn": "NJA 2006 s. 221",
+   "lagrum": [
+    "6:4",
+    "6:6"
+   ],
+   "rubrik": "En praktikant på en förskola har genomfört en sexuell handling genom att föra in handen mellan skinkorna på en fyraårig pojke och vidröra dennes analöppning och genitalier. Gärningen har rubricerats som sexuellt övergrepp mot barn.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Praktikant på förskola vidrörde fyraårings analöppning och könsorgan: sexuellt övergrepp mot barn, inte våldtäkt mot barn, inte grovt."
+  },
+  "nja/2006s510": {
+   "namn": "NJA 2006 s. 510",
+   "lagrum": [
+    "6:4",
+    "6:5"
+   ],
+   "rubrik": "Straffmätning vid upprepade fall av våldtäkt mot och sexuellt utnyttjande av barn.",
+   "status": "olast"
+  },
+  "nja/2006s79": {
+   "namn": "Tonårsflickorna I-II (NJA 2006 s. 79)",
+   "lagrum": [
+    "6:4",
+    "6:5"
+   ],
+   "rubrik": "Frågor om den straffrättsliga bedömningen av samlag med barn under femton år samt om ersättning för den kränkning som sådant brott inneburit. (I och II)",
+   "status": "olast"
+  },
+  "nja/2007s53": {
+   "namn": "NJA 2007 s. 53",
+   "lagrum": [
+    "6:4",
+    "6:15"
+   ],
+   "rubrik": "En femtonårig pojke har av tingsrätt mot sitt nekande dömts till böter för försök till våldtäkt mot barn. Synnerliga skäl har ansetts föreligga för att meddela prövningstillstånd i hovrätten.",
+   "status": "olast"
+  },
+  "nja/2010s671": {
+   "namn": "NJA 2010 s. 671",
+   "lagrum": [
+    "6:4"
+   ],
+   "rubrik": "Bevisvärdering i mål om sexualbrott.",
+   "status": "olast"
+  },
+  "nja/2012s564": {
+   "namn": "NJA 2012 s. 564",
+   "lagrum": [
+    "6:4",
+    "6:5",
+    "6:14"
+   ],
+   "rubrik": "Fråga om straffrättsligt ansvar för en 17-åring med en allvarlig psykisk störning som har genomfört samlag och andra med samlag jämförliga handlingar med en tolvåring.",
+   "status": "olast"
+  },
+  "nja/2013s569": {
+   "namn": "NJA 2013 s. 569",
+   "lagrum": [
+    "6:4",
+    "6:5",
+    "6:14"
+   ],
+   "rubrik": "Fråga om kränkningsersättning vid sexuellt utnyttjande av barn.",
+   "status": "olast"
+  },
+  "nja/2014s990": {
+   "namn": "Tidaholmsfallet (NJA 2014 s. 990)",
+   "lagrum": [
+    "6:4",
+    "6:5",
+    "6:14"
+   ],
+   "rubrik": "Sexuellt utnyttjande av barn. Straffvärde och brottslighetens art.",
+   "status": "olast"
+  },
+  "nja/2015s948": {
+   "namn": "Finnslättfallet (NJA 2015 s. 948)",
+   "lagrum": [
+    "6:4",
+    "6:5"
+   ],
+   "rubrik": "Brottsrubricering, straffmätning och påföljdsbestämning vid samlag med barn.",
+   "status": "olast"
+  },
+  "nja/2018s1083": {
+   "namn": "Kränkningsbestämningen (NJA 2018 s. 1083)",
+   "lagrum": [
+    "6:4",
+    "6:5",
+    "6:14"
+   ],
+   "rubrik": "När en domstol ska bestämma kränkningsersättning för upprepade brottsliga handlingar som har samband med varandra är det den samlade kränkning som den skadelidande typiskt sett drabbas av genom angreppen som är avgörande.",
+   "status": "olast"
+  },
+  "nja/2018s1103": {
+   "namn": "NJA 2018 s. 1103",
+   "lagrum": [
+    "6:4",
+    "6:6",
+    "6:15"
+   ],
+   "rubrik": "Rekvisitet att genomföra en sexuell handling med ett barn har, med hänsyn till legalitetsprincipen, ansetts inte omfatta att förmå ett barn att senare i ensamhet utföra en sexuell handling på sig själv, filma detta och sedan överföra videosekvensen till den tilltalade.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Förmå barn att senare i ensamhet onanera och skicka film: omfattades inte av äldre lydelse (ändrat genom 2022 års lagstiftning)."
+  },
+  "nja/2019s238": {
+   "namn": "Upprepade grova våldtäkter mot barn (NJA 2019 s. 238)",
+   "lagrum": [
+    "6:4",
+    "6:6",
+    "6:8"
+   ],
+   "rubrik": "Straffvärde när den tilltalade mot en och samma målsägande har begått ett mycket stort antal grova våldtäkter mot barn och grova sexuella övergrepp mot barn.",
+   "status": "olast"
+  },
+  "nja/2019s347": {
+   "namn": "Målsägandens ålder (NJA 2019 s. 347)",
+   "lagrum": [
+    "6:4",
+    "6:5",
+    "6:6",
+    "6:8",
+    "6:15"
+   ],
+   "rubrik": "I mål om sexualbrott mot barn ankommer det på åklagaren att på sedvanligt sätt styrka målsägandens ålder. Om folkbokföringsdatabasens uppgifter om målsägandens födelsetid kan ifrågasättas, måste åklagaren visa att uppgifterna grundas på ett tillfredsställande underlag eller lägga fram annan utredning som bekräftar uppgifterna.",
+   "status": "olast"
+  },
+  "nja/2020s1050": {
+   "namn": "Den nya DNA-analysen (NJA 2020 s. 1050)",
+   "lagrum": [
+    "6:4",
+    "6:13"
+   ],
+   "rubrik": "Resning. Ny DNA-bevisning har medfört att resning har beviljats till men för en person som frikänts från ett åtal för våldtäkt mot barn. Fråga bl.a. om det har funnits giltig ursäkt för att inte åberopa bevisningen redan i brottmålet.",
+   "status": "olast"
+  },
+  "nja/2021/not/8": {
+   "namn": "NJA 2021 not 8",
+   "lagrum": [
+    "6:4"
+   ],
+   "rubrik": "K.S. mot riksåklagaren och målsäganden (sekretess) angående resning.",
+   "status": "olast"
+  },
+  "nja/2022s1071": {
+   "namn": "Ungdomsvård eller ungdomsövervakning (NJA 2022 s. 1071)",
+   "lagrum": [
+    "6:4",
+    "6:8"
+   ],
+   "rubrik": "En 16-åring har gjort sig skyldig till bland annat våldtäkt mot barn. Det föreslagna ungdomskontraktet har inte ansetts tillräckligt ingripande för att han ska dömas till ungdomsvård med ungdomstjänst. Påföljden har därför bestämts till ungdomsövervakning.",
+   "status": "olast"
+  },
+  "nja/2022s294": {
+   "namn": "Underlåtenhet och smygfilmning (NJA 2022 s. 294)",
+   "lagrum": [
+    "6:4",
+    "6:15"
+   ],
+   "rubrik": "Ansvar för underlåtenhet att avslöja våldtäkt mot barn är uteslutet om det samtidigt yrkas ansvar för kränkande fotografering, bestående i att den tilltalade i hemlighet har filmat våldtäkten.",
+   "status": "olast"
+  },
+  "nja/2022s826": {
+   "namn": "Chattkontakten (NJA 2022 s. 826)",
+   "lagrum": [
+    "6:4",
+    "6:5",
+    "6:9",
+    "6:11",
+    "6:13"
+   ],
+   "rubrik": "Våldtäkt mot barn. Omedveten oaktsamhet beträffande omständigheten att målsäganden inte hade uppnått 15 års ålder.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Samlag mot löfte om betalning med barn under 15, omedveten oaktsamhet om åldern: våldtäkt mot barn, inte mindre grovt."
+  },
+  "nja/2023s869": {
+   "namn": "NJA 2023 s. 869",
+   "lagrum": [
+    "6:4",
+    "6:5",
+    "6:6"
+   ],
+   "rubrik": "Rättegångsfel. Den tilltalade åtalades för våldtäkt mot barn. Hovrätten fann att det handlande som åklagaren angett i gärningsbeskrivningen var styrkt, men att den sexuella handling som den tilltalade genomfört med målsäganden inte var jämförlig med samlag. Den tilltalade frikändes eftersom åklagaren inte hade yrkat ansvar för något annat brott. Det har stått klart att en alternativ straffbestämme",
+   "status": "olast"
+  },
+  "nja/2024s470": {
+   "namn": "Åklagarjävet (NJA 2024 s. 470)",
+   "lagrum": [
+    "6:4",
+    "6:10"
+   ],
+   "rubrik": "En åklagare som varit förundersökningsledare i ett brottmål har ansetts vara jävig med hänsyn till hennes tidigare arbete på en advokatbyrå där en advokat, såväl under tiden åklagaren arbetade på byrån som senare under brottmålsprocessen, företrätt en av målsägandena. Resning har beviljats då det inte varit uppenbart att jävet inte påverkat utgången i målet.",
+   "status": "olast"
+  },
+  "rh/1993:118": {
+   "namn": "RH 1993:118",
+   "lagrum": [
+    "6:4"
+   ],
+   "rubrik": "I mål om ansvar för sexualbrott uppkom fråga om bevisvärdet av videoinspelade polisförhör med underårig målsägande. Förhörstekniken har bedömts så suggestiv att lämnade svar inte kunnat läggas till grund för en fällande dom.",
+   "status": "olast"
+  },
+  "rh/1998:68": {
+   "namn": "RH 1998:68",
+   "lagrum": [
+    "6:4"
+   ],
+   "rubrik": "Straffmätning vid sexuellt utnyttjande av underårig då gärningsmannen vid tidigare tillfällen har dömts för sådana brott mot samma målsägande.",
+   "status": "olast"
+  },
+  "rh/1999:142": {
+   "namn": "RH 1999:142",
+   "lagrum": [
+    "6:4",
+    "6:5",
+    "6:13"
+   ],
+   "rubrik": "Påföljden för sexuellt utnyttjande av underårig har med hänsyn till omständigheterna vid gärningen ansetts kunna bestämmas till en icke frihetsberövande påföljd. Yrkande om ersättning för kränkning vid angivna brott har ogillats.",
+   "status": "olast"
+  },
+  "rh/2006:112": {
+   "namn": "RH 2006:112",
+   "lagrum": [
+    "6:4"
+   ],
+   "rubrik": "Brottsrubricering, påföljd och kränkningsersättning vid sexualbrott: Våldtäkt (referat RH 2006:81-104); Våldtäkt mot barn m.m. (referat RH 2006:105-132); Sexuellt ofredande (referat RH 2006:133-136). - Redovisningen innehåller summariska referat av hovrättsavgöranden som under år 2006 har meddelats angående sexualbrott där 6 kap. brottsbalken i dess lydelse efter den 1 april 2005 har tillämpats.",
+   "status": "olast"
+  },
+  "rh/2006:119": {
+   "namn": "RH 2006:119",
+   "lagrum": [
+    "6:4",
+    "6:6"
+   ],
+   "rubrik": "Brottsrubricering, påföljd och kränkningsersättning vid sexualbrott: Våldtäkt (referat RH 2006:81-104); Våldtäkt mot barn m.m. (referat RH 2006:105-132); Sexuellt ofredande (referat RH 2006:133-136). - Redovisningen innehåller summariska referat av hovrättsavgöranden som under år 2006 har meddelats angående sexualbrott där 6 kap. brottsbalken i dess lydelse efter den 1 april 2005 har tillämpats.",
+   "status": "olast"
+  },
+  "rh/2006:32": {
+   "namn": "RH 2006:32",
+   "lagrum": [
+    "6:4"
+   ],
+   "rubrik": "En 49-årig man dömdes till fyra års fängelse för våldtäkt mot en 14-årig flicka omfattande upprepade vaginala och orala samlag med målsäganden och i tre olika bostäder under sammanlagt drygt ett dygn. Våldsinslag förekom endast vid ett oralt samlag. Vid ett annat oralt samlag sov mannen inledningsvis. I skadeståndsdelen höjde hovrätten kränkningsersättningen till 100 000 kr bl.a. med hänsyn till a",
+   "status": "olast"
+  },
+  "rh/2007:11": {
+   "namn": "RH 2007:11",
+   "lagrum": [
+    "6:4",
+    "6:6",
+    "6:7"
+   ],
+   "rubrik": "Fråga om påföljd för 79-årig man som dömts för sexuellt övergrepp mot barn, sexuellt utnyttjande av underårig samt sexuellt ofredande gentemot sina barnbarn.",
+   "status": "olast"
+  },
+  "rh/2010:12": {
+   "namn": "RH 2010:12",
+   "lagrum": [
+    "6:4",
+    "6:5"
+   ],
+   "rubrik": "Hovrätten har funnit att en drygt 40 år gammal man som vid flera tillfällen haft samlag med en drygt 13 år gammal flicka ska dömas för våldtäkt mot barn.",
+   "status": "olast"
+  },
+  "rh/2010:24": {
+   "namn": "RH 2010:24",
+   "lagrum": [
+    "6:4",
+    "6:5",
+    "6:14"
+   ],
+   "rubrik": "Två 15-åringar som genomfört samlag och andra sexuella handlingar med 12-åring dömdes för våldtäkt mot barn.",
+   "status": "olast"
+  },
+  "rh/2010:9": {
+   "namn": "RH 2010:9",
+   "lagrum": [
+    "6:4"
+   ],
+   "rubrik": "En man, som i syfte att kontrollera om hans dotter var oskuld, stoppat sina fingrar i dotterns slida, dömdes, inte för våldtäkt mot barn utan för misshandel.",
+   "status": "olast"
+  },
+  "rh/2011:3": {
+   "namn": "RH 2011:3",
+   "lagrum": [
+    "6:4",
+    "6:5",
+    "6:6"
+   ],
+   "rubrik": "Sexuell handling har ansetts jämförlig med samlag.",
+   "status": "olast"
+  },
+  "rh/2011:48": {
+   "namn": "RH 2011:48",
+   "lagrum": [
+    "6:4",
+    "6:5",
+    "6:13",
+    "6:14"
+   ],
+   "rubrik": "En 13 år och 8 månader gammal flicka som haft frivilligt samlag med en 15 år och 4 månader gammal pojke har tillerkänts skadestånd för kränkning. Pojken har dömts till ansvar för sexuellt utnyttjande av barn.",
+   "status": "olast"
+  },
+  "rh/2012:19": {
+   "namn": "RH 2012:19",
+   "lagrum": [
+    "6:4"
+   ],
+   "rubrik": "En person som frigetts villkorligt från ett tidsbestämt livstidsstraff för mord har under prövotiden för den villkorligt medgivna friheten dömts för bl.a. grov våldtäkt mot barn. Fråga om personen förverkat hela eller delar av den villkorligt medgivna friheten.",
+   "status": "olast"
+  },
+  "rh/2012:86": {
+   "namn": "RH 2012:86",
+   "lagrum": [
+    "6:4",
+    "6:6",
+    "6:8",
+    "6:15"
+   ],
+   "rubrik": "Straffvärdet för grovt barnpornografibrott har ansetts motsvara fem års fängelse. Brottet har innefattat innehav och spridning av en utomordentligt stor mängd barnpornografiskt material samt egen framställning av sådant material. Materialet har innehållit skildringar av verkliga sexuella övergrepp, i några fall mot spädbarn, i form av vaginala, anala och orala samlag. Övergreppen har i många fall ",
+   "status": "olast"
+  },
+  "rh/2013:12": {
+   "namn": "RH 2013:12",
+   "lagrum": [
+    "6:4",
+    "6:5",
+    "6:13",
+    "6:14"
+   ],
+   "rubrik": "En 19-årig kvinna och en 13-årig pojke har frivilligt haft samlag med varandra. Ett åtal mot kvinnan för våldtäkt mot barn har ogillats av hovrätten med hänvisning till att skillnaden mellan ungdomarna i fråga om utveckling och mognad inte var anmärkningsvärt stor och övriga omständigheter i samband med samlaget (6 kap. 14 § brottsbalken).",
+   "status": "olast"
+  },
+  "rh/2019:14": {
+   "namn": "RH 2019:14",
+   "lagrum": [
+    "6:4"
+   ],
+   "rubrik": "En 19-årig person har dömts för grovt sexuellt övergrepp mot barn. Straffvärdet för brottet har bedömts till drygt ett års fängelse och med beaktande av den tilltalades ungdom har straffmätningsvärdet bestämts till nio månaders fängelse. Hovrätten har ansett att det är straffvärdet och inte straffmätningsvärdet som ska utgöra utgångspunkt för bedömningen av om det finns förutsättningar för utvisni",
+   "status": "olast"
+  },
+  "nja/2007s201": {
+   "namn": "NJA 2007 s. 201",
+   "lagrum": [
+    "6:5",
+    "6:14"
+   ],
+   "rubrik": "Tillämpning av ansvarsfrihetsregeln i 6 kap. 14 § brottsbalken.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "17 år och 14 år 7 mån, kamrater, frivilligt samlag: ansvarsfrihet enligt 6:14."
+  },
+  "rh/1994:2": {
+   "namn": "RH 1994:2",
+   "lagrum": [
+    "6:5",
+    "6:6"
+   ],
+   "rubrik": "I mål om ansvar för sexuellt umgänge med barn har som bevisning åberopats bl.a. video- och ljudinspelningar av förhör med barnen under förundersökningen. Fråga bl.a. om försvararens rätt att få närvara vid sådana förhör och att framställa frågor.",
+   "status": "olast"
+  },
+  "rh/2006:114": {
+   "namn": "RH 2006:114",
+   "lagrum": [
+    "6:5"
+   ],
+   "rubrik": "Brottsrubricering, påföljd och kränkningsersättning vid sexualbrott: Våldtäkt (referat RH 2006:81-104); Våldtäkt mot barn m.m. (referat RH 2006:105-132); Sexuellt ofredande (referat RH 2006:133-136). - Redovisningen innehåller summariska referat av hovrättsavgöranden som under år 2006 har meddelats angående sexualbrott där 6 kap. brottsbalken i dess lydelse efter den 1 april 2005 har tillämpats.",
+   "status": "olast"
+  },
+  "rh/2006:128": {
+   "namn": "RH 2006:128",
+   "lagrum": [
+    "6:5",
+    "6:6"
+   ],
+   "rubrik": "Brottsrubricering, påföljd och kränkningsersättning vid sexualbrott: Våldtäkt (referat RH 2006:81-104); Våldtäkt mot barn m.m. (referat RH 2006:105-132); Sexuellt ofredande (referat RH 2006:133-136). - Redovisningen innehåller summariska referat av hovrättsavgöranden som under år 2006 har meddelats angående sexualbrott där 6 kap. brottsbalken i dess lydelse efter den 1 april 2005 har tillämpats.",
+   "status": "olast"
+  },
+  "nja/1991s228": {
+   "namn": "NJA 1991 s. 228",
+   "lagrum": [
+    "6:6",
+    "6:7"
+   ],
+   "rubrik": "Sexuellt umgänge med barn eller sexuellt ofredande?",
+   "status": "olast"
+  },
+  "nja/1998s693": {
+   "namn": "NJA 1998 s. 693",
+   "lagrum": [
+    "6:6"
+   ],
+   "rubrik": "När ett åtal ogillats på den grund att det inte styrkts att den tilltalade fyllt 15 år vid tiden för gärningarna men HovR:n i domskälen uttalat att den funnit utrett att han begått dem, har den tilltalade ansetts sakna rätt att överklaga HovR:ns dom.",
+   "status": "olast"
+  },
+  "nja/2001s894": {
+   "namn": "NJA 2001 s. 894",
+   "lagrum": [
+    "6:6"
+   ],
+   "rubrik": "Fråga om påföljd för sexuellt umgänge med barn, när den tid som förflutit mellan brotten och lagföringen är omkring 10 år och gärningsmannen var under 18 år.",
+   "status": "olast"
+  },
+  "nja/2015s501": {
+   "namn": "NJA 2015 s. 501",
+   "lagrum": [
+    "6:6",
+    "6:8",
+    "6:10",
+    "6:15"
+   ],
+   "rubrik": "Att få ett barn att utföra en sexuell handling på sig själv har ansetts vara att genomföra en sexuell handling med barnet på det sätt som är straffbart enligt bestämmelsen om sexuellt övergrepp mot barn i 6 kap. 6§",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Förmå barn att via Skype smeka sig och onanera inför honom: sexuellt övergrepp mot barn."
+  },
+  "nja/2025s326": {
+   "namn": "TV-rummet (NJA 2025 s. 326)",
+   "lagrum": [
+    "6:6",
+    "6:10"
+   ],
+   "rubrik": "Rubricering av sexuellt övergrepp mot barn och barnfridsbrott. Även fråga om brottslighetskonkurrens när ett händelseförlopp innefattar flera olika brott.",
+   "status": "olast"
+  },
+  "rh/1997:52": {
+   "namn": "RH 1997:52",
+   "lagrum": [
+    "6:6"
+   ],
+   "rubrik": "Bevisvärdering i sexualbrottmål.",
+   "status": "olast"
+  },
+  "rh/2012:14": {
+   "namn": "RH 2012:14",
+   "lagrum": [
+    "6:6"
+   ],
+   "rubrik": "Tingsrätt har, genom att oriktigt avvisa av åklagaren och målsäganden åberopat psykologvittne och psykologutlåtande, åsidosatt målsägandens rätt till en rättvis rättegång.",
+   "status": "olast"
+  },
+  "rh/2019:22": {
+   "namn": "RH 2019:22",
+   "lagrum": [
+    "6:6",
+    "6:10"
+   ],
+   "rubrik": "Påföljden för sexuellt ofredande med ett straffvärde om två månaders fängelse har bestämts till villkorlig dom.",
+   "status": "olast"
+  },
+  "rh/2020:11": {
+   "namn": "RH 2020:11",
+   "lagrum": [
+    "6:6",
+    "6:14"
+   ],
+   "rubrik": "Artvärdet för sexuellt övergrepp mot barn vid straffmätningsvärden över tre månaders fängelse har normalt bedömts vara så högt att fängelse kan frångås endast om det föreligger alldeles särskilda omständigheter.",
+   "status": "olast"
+  },
+  "ad/1996:10": {
+   "namn": "AD 1996 nr 10",
+   "lagrum": [
+    "6:7"
+   ],
+   "rubrik": "En arbetstagare har sagts upp under åberopande av att han skulle ha gjort sig skyldig till sexuella trakasserier av elever och sökande till utbildning vid Dramatiska Institutet. Arbetsdomstolen har förklarat uppsägningen ogiltig eftersom arbetsgivaren inte på något sätt försökt förmå arbetstagaren att ändra det beteende som ansetts olämpligt.",
+   "status": "olast"
+  },
+  "ad/1996:55": {
+   "namn": "AD 1996 nr 55",
+   "lagrum": [
+    "6:7"
+   ],
+   "rubrik": "Fråga om en kommun haft giltig grund för att avskeda en lärare under påstående att denne har sexuellt trakasserat kvinnliga elever.",
+   "status": "olast"
+  },
+  "ad/2001:70": {
+   "namn": "AD 2001 nr 70",
+   "lagrum": [
+    "6:7"
+   ],
+   "rubrik": "Fråga om det förelegat saklig grund för uppsägning av en skötare inom psykiatrisk vård. Skötaren hade dömts för bl.a. sexuellt ofredande. Enligt arbetsgivaren hade han också på andra sätt gett uttryck för ett förhållningssätt gentemot kvinnor, som gjorde honom olämplig för arbete inom vården. Även fråga om arbetsgivaren haft rätt att som grund för uppsägningen åberopa andra omständigheter än de so",
+   "status": "olast"
+  },
+  "nja/1982s198": {
+   "namn": "NJA 1982 s. 198",
+   "lagrum": [
+    "6:7"
+   ],
+   "rubrik": "Utländsk medborgare som vistats i Sverige i 15 år och sedan sex år var innehavare av tjänst som lärare har fällts till ansvar för koppleri, misshandel och olaga hot. Vid tiden för lagföringen var frågan huruvida läraren i händelse av fällande dom skulle bli uppsagd från sin anställning ännu inte slutligt avgjord. Vid påföljdsbestämningen har 33 kap 9 § BrB tillämpats. - Tillika fråga huruvida synn",
+   "status": "olast"
+  },
+  "nja/1997s359": {
+   "namn": "NJA 1997 s. 359",
+   "lagrum": [
+    "6:7"
+   ],
+   "rubrik": "Fråga om en manlig officer genom att fälla vissa yttranden till en kvinnlig värnpliktig gjort sig skyldig till sexuellt ofredande enligt 6 kap 7 § 3 st BrB.",
+   "status": "olast"
+  },
+  "nja/2004s757": {
+   "namn": "Bilderna i skolan (NJA 2004 s. 757)",
+   "lagrum": [
+    "6:7"
+   ],
+   "rubrik": "Fråga huruvida, sedan åtal väckts för sexuellt ofredande, domstolen - med hänsyn till bestämmelserna om åtalsprövning och angivelse av målsäganden - ägt pröva om den tilltalade gjort sig skyldig till förtalsbrott.",
+   "status": "olast"
+  },
+  "nja/2005s919": {
+   "namn": "NJA 2005 s. 919",
+   "lagrum": [
+    "6:7"
+   ],
+   "rubrik": "Fråga om bestämmande av ersättning för sveda och värk på grund av sexuella övergrepp mot ett barn.",
+   "status": "olast"
+  },
+  "nja/2006s212": {
+   "namn": "Den otillräckliga behandlingsplanen (NJA 2006 s. 212)",
+   "lagrum": [
+    "6:7"
+   ],
+   "rubrik": "Skyddstillsyn med föreskrift om kontraktsvård har ansetts inte komma i fråga som påföljd för sexuellt utnyttjande av underårig och barnpornografibrott, när straffvärdet för brotten motsvarat fängelse ett år sex månader och behandlingsplanen inte varit tillräckligt ingripande.",
+   "status": "olast"
+  },
+  "nja/2013/not/10": {
+   "namn": "NJA 2013 not 10",
+   "lagrum": [
+    "6:7",
+    "6:10"
+   ],
+   "rubrik": "Riksåklagaren mot M.K. angående våldtäkt mot barn m.m.",
+   "status": "olast"
+  },
+  "nja/2015s826": {
+   "namn": "Samlag med avkomling (NJA 2015 s. 826)",
+   "lagrum": [
+    "6:7"
+   ],
+   "rubrik": "Samlag med avkomling. Straffvärde och brottslighetens art. Påföljden har bestämts till villkorlig dom och dagsböter. Också fråga rörande tillämpningen av 34 kap. 1 § första stycket brottsbalken när den tidigare påföljden är skyddstillsyn med samhällstjänst.",
+   "status": "olast"
+  },
+  "rh/1996:87": {
+   "namn": "RH 1996:87",
+   "lagrum": [
+    "6:7"
+   ],
+   "rubrik": "Vid tolkning av begreppet \"barn\" i 16 kap. 10 a § brottsbalken har den av Sverige tillträdda FN-konventionen om barnets rättigheter tillagts betydelse. Tillika fråga om innebörden av det i samma lagrum angivna kravet på spridning, av begreppet \"sexuellt våld eller tvång\" i 16 kap. 10 b § brottsbalken och om påföljden för barnpornografibrott.",
+   "status": "olast"
+  },
+  "rh/1997:91": {
+   "namn": "RH 1997:91",
+   "lagrum": [
+    "6:7"
+   ],
+   "rubrik": "Påföljden för sexuellt ofredande - bestående i att en man vid sex tillfällen ringt till för honom okända kvinnor och under falska förespeglingar ställt frågor om kvinnornas sexualliv - har bestämts till fängelse.",
+   "status": "olast"
+  },
+  "rh/1999:119": {
+   "namn": "RH 1999:119",
+   "lagrum": [
+    "6:7"
+   ],
+   "rubrik": "En man antastade en sovande kvinna. Handlandet, som hade ett sexuellt syfte, bedömdes som ofredande och inte som sexuellt ofredande.",
+   "status": "olast"
+  },
+  "rh/2006:57": {
+   "namn": "RH 2006:57",
+   "lagrum": [
+    "6:7"
+   ],
+   "rubrik": "En student vid Teaterhögskolan deltog i ett samarbetsprojekt mellan Dramatiska institutet och Teaterhögskolan angående bl.a. barns förhållningssätt och upplevelse av den egna kroppen, kärlek och sexualitet. Som ett led i detta projekt har han för barn i 6-årsåldern läst upp två berättelser med sexuellt innehåll. Handlandet har bedömts som ofredande och inte som sexuellt ofredande.",
+   "status": "olast"
+  },
+  "nja/2003s473": {
+   "namn": "Lägenhetsförvaringen (NJA 2003 s. 473)",
+   "lagrum": [
+    "6:8"
+   ],
+   "rubrik": "En person som hyr ut ett rum i sin lägenhet får kännedom om att hyresgästen förvarar narkotika i rummet. Fråga om hyresvärden genom att förhålla sig helt passiv har gjort sig skyldig till narkotikabrott eller medverkan till sådant brott.",
+   "status": "olast"
+  },
+  "nja/2004s646": {
+   "namn": "NJA 2004 s. 646",
+   "lagrum": [
+    "6:8",
+    "6:9",
+    "6:12"
+   ],
+   "rubrik": "Grovt koppleri? - Justering av åtal skall beaktas efter överklagande enbart i fråga om brottsrubricering och påföljd, när omständighet föreligger som föranleder att skuldfrågan skall prövas. (Jfr NJA 1999 s. 25)",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Koppleri inte grovt: inte större omfattning, inget hänsynslöst utnyttjande visat."
+  },
+  "nja/2011s386": {
+   "namn": "NJA 2011 s. 386",
+   "lagrum": [
+    "6:8"
+   ],
+   "rubrik": "Fråga om presumtion för fängelse vid utnyttjande av barn för sexuell posering och barnpornografibrott.",
+   "status": "olast"
+  },
+  "rh/1999:109": {
+   "namn": "RH 1999:109",
+   "lagrum": [
+    "6:8",
+    "6:9"
+   ],
+   "rubrik": "Synnerliga skäl för utvisning för all framtid har ansetts föreligga vid dom för grovt koppleri. Även fråga om straffmätning.",
+   "status": "olast"
+  },
+  "rh/2016:58": {
+   "namn": "RH 2016:58",
+   "lagrum": [
+    "6:8"
+   ],
+   "rubrik": "En läkare har under läkarundersökningar smygfilmat ett stort antal skolpojkar när de bl.a. blottat sina könsorgan. På flera av filmerna har även sjuksköterskor, vårdnadshavare och andra medföljande synts. Fråga om agerandet att smygfilma barnen är att bedöma som utnyttjande av barn för sexuell posering. Även fråga om undersökningsrummen utgjort sådant annat liknande utrymme som omfattas av bestämm",
+   "status": "olast"
+  },
+  "nja/2016s129": {
+   "namn": "NJA 2016 s. 129",
+   "lagrum": [
+    "6:9",
+    "6:10",
+    "6:15"
+   ],
+   "rubrik": "Tillämpningen av bestämmelsen i 6 kap. 10 § brottsbalken om sexuellt ofredande.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Upprepade närgångna förslag om sexköp till underårig trots nej: sexuellt ofredande."
+  },
+  "nja/2022/not/5": {
+   "namn": "NJA 2022 not 5",
+   "lagrum": [
+    "6:9"
+   ],
+   "rubrik": "Riksåklagaren mot J.L. angående utnyttjande av barn genom köp av sexuell handling.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Påföljd vid köp av sexuell handling av barn."
+  },
+  "rh/2008:79": {
+   "namn": "RH 2008:79",
+   "lagrum": [
+    "6:9"
+   ],
+   "rubrik": "En person har dömts för brottet köp av sexuell handling av barn. Fråga om påföljd för brottet och om barnet är berättigat till skadestånd för kränkning genom brott.",
+   "status": "olast"
+  },
+  "nja/2001s527": {
+   "namn": "NJA 2001 s. 527",
+   "lagrum": [
+    "6:10"
+   ],
+   "rubrik": "Straffmätning vid köp av sexuella tjänster.",
+   "status": "olast"
+  },
+  "nja/2017s393": {
+   "namn": "Rulltrappan (NJA 2017 s. 393)",
+   "lagrum": [
+    "6:10"
+   ],
+   "rubrik": "Fotografering under en kvinnas kjol i omedelbar närhet av hennes underliv har ansetts utgöra sexuellt ofredande fastän kvinnan inte uppfattade angreppet när det skedde.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Rulltrappan: fotografering under kjol, sexuellt ofredande trots att kvinnan inte märkte det."
+  },
+  "nja/2018s1091": {
+   "namn": "Den oönskade beröringen II (NJA 2018 s. 1091)",
+   "lagrum": [
+    "6:10"
+   ],
+   "rubrik": "En man har berört en kvinnas lår. Sexuellt ofredande?",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Hand på lår: varken sexuellt ofredande eller ofredande, frikänd."
+  },
+  "nja/2018s443": {
+   "namn": "Den oönskade beröringen I (NJA 2018 s. 443)",
+   "lagrum": [
+    "6:10"
+   ],
+   "rubrik": "Kravet på tydlig sexuell inriktning eller prägel vid sexuellt ofredande.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Smekt underben utanpå kläder: varken sexuellt ofredande eller ofredande, frikänd."
+  },
+  "nja/2022/not/6": {
+   "namn": "NJA 2022 not 6",
+   "lagrum": [
+    "6:10"
+   ],
+   "rubrik": "Riksåklagaren mot M.M. angående sexuellt ofredande.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Påföljd vid sexuellt ofredande."
+  },
+  "nja/2024s564": {
+   "namn": "Lärarens kommentar (NJA 2024 s. 564)",
+   "lagrum": [
+    "6:10"
+   ],
+   "rubrik": "Sexuellt ofredande. En kommentar av en högstadielärare avseende en elevs kropp har inte ansetts ha en så tydlig sexuell inrikt-ning eller prägel som krävs för straffansvar.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Lärares kommentar om elevs bröst: inte tydlig sexuell prägel, frikänd."
+  },
+  "rh/2013:47": {
+   "namn": "RH 2013:47",
+   "lagrum": [
+    "6:10"
+   ],
+   "rubrik": "Straffmätning och påföljdsval vid återfall i sexuellt ofredande (blottning).",
+   "status": "olast"
+  },
+  "rh/2018:21": {
+   "namn": "RH 2018:21",
+   "lagrum": [
+    "6:10"
+   ],
+   "rubrik": "En person har dömts för att ha sexuellt ofredat en 16-årig flicka på ett s.k. korttidsboende vid tre tillfällen. Fråga om brottslighetens art utgjorde skäl för fängelse.",
+   "status": "olast"
+  },
+  "rh/2019:7": {
+   "namn": "RH 2019:7",
+   "lagrum": [
+    "6:10"
+   ],
+   "rubrik": "En person har dömts för att ha sexuellt ofredat en nioårig pojke i en bastu. Fråga om brottslighetens art utgjorde skäl för fängelse. Frågan har på grund av att det saknas stöd i förarbeten och praxis från Högsta domstolen besvarats nekande (jfr RH 2018:21).",
+   "status": "olast"
+  },
+  "ad/2007:63": {
+   "namn": "AD 2007 nr 63",
+   "lagrum": [
+    "6:11"
+   ],
+   "rubrik": "Fråga om avskedande av en icke-ordinarie domare som har godkänt ett strafföreläggande innebärande att han bl.a. vid ett tillfälle i en lokal har köpt sexuella tjänster. De i strafföreläggandet angivna handlingarna har av Arbetsdomstolen inte bedömts såsom straffbara. Domstolen har vidare funnit att det saknar självständig betydelse för avskedandefrågan att domaren inför Statens ansvarsnämnd hade g",
+   "status": "olast"
+  },
+  "hfd/2025:15": {
+   "namn": "HFD 2025 ref. 15",
+   "lagrum": [
+    "6:11"
+   ],
+   "rubrik": "Köp av sexuell tjänst är inte ett sådant brott som regelmässigt ska leda till att en taxiförarlegitimation återkallas. Även fråga om varning ska meddelas.",
+   "status": "olast"
+  },
+  "rh/2008:59": {
+   "namn": "RH 2008:59",
+   "lagrum": [
+    "6:11"
+   ],
+   "rubrik": "Köp av sexuella tjänster som förmedlats genom organiserad prostitution har bedömts innefatta försvårande omständigheter varför påföljden bestämts till villkorlig dom jämte böter. Även utnyttjande i visst fall av den prostituerades underläge har bedömts på samma sätt.",
+   "status": "olast"
+  },
+  "nja/2022/not/7": {
+   "namn": "NJA 2022 not 7",
+   "lagrum": [
+    "6:12"
+   ],
+   "rubrik": ". Ansökan av Republiken Moldavien om prövning enligt 18 § lagen (1957:668) om utlämning för brott.",
+   "status": "olast"
+  },
+  "nja/2025s834": {
+   "namn": "Koppleri och art (NJA 2025 s. 834)",
+   "lagrum": [
+    "6:12"
+   ],
+   "rubrik": "Koppleri har ansetts vara ett brott av sådan art att fängelse dömts ut när straffvärdet uppgått till sju månaders fängelse.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Koppleri artbrott; bara påföljdsfrågan."
+  },
+  "rh/2010:47": {
+   "namn": "RH 2010:47",
+   "lagrum": [
+    "6:12"
+   ],
+   "rubrik": "Koppleriverksamhet har med hänsyn till planering, organisation och yrkesmässighet samt då den pågått under lång tid ansetts ha bedrivits i större omfattning. Brottet har med hänsyn därtill bedömts som grovt koppleri.",
+   "status": "olast"
+  },
+  "rh/2013:18": {
+   "namn": "RH 2013:18",
+   "lagrum": [
+    "6:12"
+   ],
+   "rubrik": "Koppleri. Fråga om vissa åtgärder har varit tillräckliga för att betraktas som främjande samt om mottagande av ersättning från en tillfällig sexuell förbindelse varit ett otillbörligt utnyttjande enligt 6 kap. 12 § första stycket brottsbalken. Även fråga om brottets straffvärde och karaktär av artbrott samt om det är grund för kränkningsersättning.",
+   "status": "olast"
+  },
+  "rh/2004:81": {
+   "namn": "RH 2004:81",
+   "lagrum": [
+    "6:13"
+   ],
+   "rubrik": "Två ungdomar - en 16-årig pojke och en 12-årig flicka - har haft samlag med varandra vid två tillfällen. Pojken, som dömdes för sexuellt utnyttjande av underårig, har förpliktats att till flickan utge ersättning för kränkning enligt 2 kap. 3 § skadeståndslagen.",
+   "status": "olast"
+  },
+  "nja/2016s1165": {
+   "namn": "Kroppsbesiktning och ålder (NJA 2016 s. 1165)",
+   "lagrum": [
+    "6:14"
+   ],
+   "rubrik": "Bestämmelserna i 28 kap. 11 och 12 §§ rättegångsbalken, om kroppsbesiktning för att utröna omständigheter som kan vara av betydelse för utredning om ett brott, utgör inte lagstöd för kroppsbesiktning som syftar till att ta reda på om den misstänkte är straffmyndig.",
+   "status": "olast"
+  },
+  "nja/2018s562": {
+   "namn": "Facebookmålet (NJA 2018 s. 562)",
+   "lagrum": [
+    "6:15"
+   ],
+   "rubrik": "Ett yrkande om ansvar för underlåtenhet att avslöja brott ska ogillas om yrkandet är alternativt till ett yrkande om ansvar för delaktighet i brottet. - En sändning på internet som i allt väsentligt är obestämd till format, inriktning och tid är inte förenad med skydd enligt 1 kap. 6 § yttrandefrihetsgrundlagen (webbsändningsregeln).",
+   "status": "olast"
+  },
+  "rh/2017:18": {
+   "namn": "RH 2017:18",
+   "lagrum": [
+    "6:15"
+   ],
+   "rubrik": "En person har åtalats för olaga hot och falskt larm. Åtalet för olaga hot, som enligt gärningsbeskrivningen riktats mot elever och personal på skolor i en stad, har ogillats eftersom det inte ansågs ha riktats mot någon eller några enskilda personer utan mot en obestämd krets människor.",
+   "status": "olast"
+  }
+ },
+ "forarbeten": {
+  "prop. 2021/22:231": "Samlagsbegreppet, distansbrott, posering, köp av sexuell handling av barn, sexuellt ofredande och grova grader, s. 84–92.",
+  "prop. 2024/25:124": "Köp av sexuell handling på distans och koppleri, s. 59–61.",
+  "prop. 2025/26:218": "Höjt maximistraff för grov våldtäkt och grov våldtäkt mot barn, slopade böter i 6 kap. 10 a §, s. 88."
+ }
+}

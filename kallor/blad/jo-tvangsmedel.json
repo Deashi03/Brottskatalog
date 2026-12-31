@@ -1,0 +1,312 @@
+{
+ "kapitel": "RB 23–28 kap. (tvångsmedel)",
+ "register": "kallor/register-rb.json",
+ "gallrat": "2026-12-30",
+ "forklaring": "JO-beslut om tvångsmedel som har lästs för Öva tvångsmedel. status: last = JO:s egen sammanfattning av beslutet och de delar av bedömningen som frågan bygger på är lästa i beslutets fulltext, och frågans uppgifter är kontrollerade mot den; delvis = läst men inte använt i någon fråga. Bara beslut med status last får åberopas i frågorna. JO:s beslut är inte bindande praxis utan uttalanden om hur reglerna bör tillämpas, och frågorna frågar därför alltid efter vad JO uttalade.",
+ "fall": {
+  "jo/2816-2012": {
+   "namn": "JO dnr 2816-2012",
+   "datum": "2013-05-15",
+   "lagrum": [],
+   "rubrik": "Kritik mot Polismyndigheten i Blekinge län, som utan rättsligt stöd genomfört en husrannsakan hos en tolvåring Sedan misstankar uppkommit om att en tolvåring stulit en mobiltelefon genomfördes en husrannsakan i dennes hem. Polismyndigheten kritiseras eftersom…",
+   "kalla": "https://lagen.nu/avg/jo/2816-2012",
+   "status": "delvis"
+  },
+  "jo/1151-2013": {
+   "namn": "JO dnr 1151-2013",
+   "datum": "2014-04-17",
+   "lagrum": [
+    "28:1 o",
+    "28:12"
+   ],
+   "rubrik": "Kritik mot Polismyndigheten i Hallands län för beslut om husrannsakan och kroppsbesiktning Vid husrannsakan togs en mobiltelefon i beslag från en person som var skäligen misstänkt för narkotikabrott genom bl.a. överlåtelse av narkotika. Polisen bedömde att…",
+   "kalla": "https://lagen.nu/avg/jo/1151-2013",
+   "status": "last"
+  },
+  "jo/2258-2013": {
+   "namn": "JO dnr 2258-2013",
+   "datum": "2014-04-22",
+   "lagrum": [],
+   "rubrik": "Kritik mot Polismyndigheten i Skåne, som utan tillräcklig grund beslutat om kroppsbesiktning,",
+   "kalla": "https://lagen.nu/avg/jo/2258-2013",
+   "status": "delvis"
+  },
+  "jo/3820-2013": {
+   "namn": "JO dnr 3820-2013",
+   "datum": "2014-09-16",
+   "lagrum": [
+    "28:13"
+   ],
+   "rubrik": "Kritik mot Polismyndigheten i Stockholms län för hur en kroppsbesiktning genomfördes; uttalanden om hänsynsprincipen vid urinprovstagning Polismyndigheten misstänkte att anmälaren hade använt narkotika och genomförde en kroppsbesiktning av honom…",
+   "kalla": "https://lagen.nu/avg/jo/3820-2013",
+   "status": "last"
+  },
+  "jo/4761-2013": {
+   "namn": "JO dnr 4761-2013",
+   "datum": "2014-12-18",
+   "lagrum": [
+    "23:7 o",
+    "24:7"
+   ],
+   "rubrik": "Kritik mot bl.a. två polismän vid Polismyndigheten i Västra Götaland för beslut om gripande och hämtning till förhör AA greps som misstänkt för våldtäkt mot sin dotter efter att hennes mamma hade gjort en polisanmälan i samband med att hon skulle lämna över…",
+   "kalla": "https://lagen.nu/avg/jo/4761-2013",
+   "status": "last"
+  },
+  "jo/457-2014": {
+   "namn": "JO dnr 457-2014",
+   "datum": "2014-09-24",
+   "lagrum": [
+    "24:2 o",
+    "24:7"
+   ],
+   "rubrik": "Kritik mot Polismyndigheten i Stockholms län, för att polisen i strid mot proportionalitetsprincipen gripit personer som misstänktes för en förseelse som endast kan medföra penningböter Polisen grep tre kvinnor för en förseelse mot Allmänna lokala…",
+   "kalla": "https://lagen.nu/avg/jo/457-2014",
+   "status": "last"
+  },
+  "jo/6383-2014": {
+   "namn": "JO dnr 6383-2014",
+   "datum": "2016-04-05",
+   "lagrum": [
+    "24:8"
+   ],
+   "rubrik": "Kritik mot dels dåvarande Polismyndigheten i Skåne för dröjsmål med att anmäla ett gripande av en femtonåring till åklagare, dels två åklagare för att femtonåringen anhölls och att anhållandet inte hävdes tidigare än som skedde AA, som var 15 år, greps som…",
+   "kalla": "https://lagen.nu/avg/jo/6383-2014",
+   "status": "last"
+  },
+  "jo/971-2015": {
+   "namn": "JO dnr 971-2015",
+   "datum": "2016-02-18",
+   "lagrum": [
+    "28:1"
+   ],
+   "rubrik": "Anmälan mot Polismyndigheten, polisregion Syd, för att en husrannsakan genomfördes i en bostad AA stoppades av en polispatrull utanför sin bostad. Polisen beslutade om kroppsbesiktning på grund av misstanke om att han använt narkotika. Man beslutade också om…",
+   "kalla": "https://lagen.nu/avg/jo/971-2015",
+   "status": "last"
+  },
+  "jo/263-2016": {
+   "namn": "JO dnr 263-2016",
+   "datum": "2017-03-03",
+   "lagrum": [
+    "28:7"
+   ],
+   "rubrik": "Kritik mot Polismyndigheten, polisregion Stockholm, bl.a. för att man påbörjat en husrannsakan i en bostad där det endast fanns minderåriga barn Polisen genomförde en husrannsakan i en bostad utan att ta någon kontakt med lägenhetsinnehavaren. I bostaden…",
+   "kalla": "https://lagen.nu/avg/jo/263-2016",
+   "status": "last"
+  },
+  "jo/6908-2016": {
+   "namn": "JO dnr 6908-2016",
+   "datum": "2018-11-07",
+   "lagrum": [],
+   "rubrik": "Kritik mot Polismyndigheten för att kroppsvisitationer genomfördes utan att det fanns grund för det och uttalanden om polisens bemötande av en person som filmade ingripandet I samband med en huvudförhandling i en tingsrätt där två medlemmar i en…",
+   "kalla": "https://lagen.nu/avg/jo/6908-2016",
+   "status": "delvis"
+  },
+  "jo/7330-2016": {
+   "namn": "JO dnr 7330-2016",
+   "datum": "2017-12-27",
+   "lagrum": [
+    "23:8",
+    "28:7"
+   ],
+   "rubrik": "Kritik mot Polismyndigheten bl.a. för att en person togs med till förhör och hölls kvar för förhör trots att det inte fanns förutsättningar för det En man stoppades och kontrollerades av polisens insatsstyrka när han kom ut från en restaurang i Göteborg. Han…",
+   "kalla": "https://lagen.nu/avg/jo/7330-2016",
+   "status": "last"
+  },
+  "jo/7001-2017": {
+   "namn": "JO dnr 7001-2017",
+   "datum": "2019-04-30",
+   "lagrum": [
+    "28:13"
+   ],
+   "rubrik": "Kritik mot Polismyndigheten för att en husrannsakan och en kroppsbesiktning genomfördes utan att det fanns grund för det samt för att kroppsbesiktningen genomfördes i en minibuss En kvinna i bil blev stoppad av polisen. Polisen fattade misstanke om…",
+   "kalla": "https://lagen.nu/avg/jo/7001-2017",
+   "status": "last"
+  },
+  "jo/239-2018": {
+   "namn": "JO dnr 239-2018",
+   "datum": "2020-01-09",
+   "lagrum": [
+    "28:2"
+   ],
+   "rubrik": "Polismyndigheten har genomfört husrannsakningar hos andra än den eftersökte utan att det fanns grund för det och brustit i dokumentationen av åtgärderna Polismyndigheten genomförde husrannsakningar i två lägenheter för att söka efter en person som var…",
+   "kalla": "https://lagen.nu/avg/jo/239-2018",
+   "status": "last"
+  },
+  "jo/1447-2018": {
+   "namn": "JO dnr 1447-2018",
+   "datum": "2020-01-20",
+   "lagrum": [
+    "27:2"
+   ],
+   "rubrik": "Sms-meddelanden i en beslagtagen mobiltelefon har använts av polis och åklagare i en förundersökning och åberopats som bevis trots att de omfattades av förbud mot beslag Under en förundersökning togs en mobiltelefon i beslag från en man som förekom i…",
+   "kalla": "https://lagen.nu/avg/jo/1447-2018",
+   "status": "last"
+  },
+  "jo/5316-2018": {
+   "namn": "JO dnr 5316-2018",
+   "datum": "2020-03-20",
+   "lagrum": [
+    "28:5"
+   ],
+   "rubrik": "En polis har beslutat om husrannsakan i en bil utan att det var fara i dröjsmål Polismyndigheten fick ett anonymt tips om att en man förvarade narkotika i sin bil. En polispatrull åkte till en parkering där mannen befann sig och inledde ett samtal med honom.…",
+   "kalla": "https://lagen.nu/avg/jo/5316-2018",
+   "status": "last"
+  },
+  "jo/3729-2019": {
+   "namn": "JO dnr 3729-2019",
+   "datum": "2021-01-28",
+   "lagrum": [
+    "28:1 o",
+    "28:3"
+   ],
+   "rubrik": "Polisen har utan att det fanns rättslig grund för det genomfört en husrannsakan i en lokal som användes av en mc-klubb Polisen bedrev spaning mot en lokal som användes av en mcklubb. Mc-klubben var enligt polisen lokalt känd för narkotikahantering. En man…",
+   "kalla": "https://lagen.nu/avg/jo/3729-2019",
+   "status": "last"
+  },
+  "jo/5705-2019": {
+   "namn": "JO dnr 5705-2019",
+   "datum": "2021-02-17",
+   "lagrum": [
+    "28:11 o",
+    "28:12"
+   ],
+   "rubrik": "Polisen har verkställt ett beslut om kroppsvisitation på ett sätt som innebar att åtgärden utgjorde en kroppsbesiktning En 16-åring misstänktes för bruk och innehav av narkotika och togs med till polisstationen. Där fick han ta av sig kläderna och dra ned…",
+   "kalla": "https://lagen.nu/avg/jo/5705-2019",
+   "status": "last"
+  },
+  "jo/6365-2019": {
+   "namn": "JO dnr 6365-2019",
+   "datum": "2022-01-25",
+   "lagrum": [],
+   "rubrik": "Polisen har genomfört en kroppsvisitation på ett sätt som innebar att åtgärden utgjorde en kroppsbesiktning och i ett utrymme som inte uppfyllde rättegångsbalkens krav på avskildhet En polis beslutade att en 16-åring som misstänktes för narkotikabrott skulle…",
+   "kalla": "https://lagen.nu/avg/jo/6365-2019",
+   "status": "delvis"
+  },
+  "jo/8063-2019": {
+   "namn": "JO dnr 8063-2019",
+   "datum": "2022-02-15",
+   "lagrum": [
+    "23:9 a"
+   ],
+   "rubrik": "I syfte att förhindra en inspelning vid ett förhör har en polis omhändertagit förhörspersonens mobiltelefon och sökt igenom hans jacka utan att det fanns lagstöd för åtgärderna En man som skulle förhöras som misstänkt ville spela in förhöret med sin…",
+   "kalla": "https://lagen.nu/avg/jo/8063-2019",
+   "status": "last"
+  },
+  "jo/367-2020": {
+   "namn": "JO dnr 367-2020",
+   "datum": "2022-02-28",
+   "lagrum": [],
+   "rubrik": "En polis har hållit ett förhör med en 18-åring misstänkt för våldtäkt utan att en försvarare varit",
+   "kalla": "https://lagen.nu/avg/jo/367-2020",
+   "status": "delvis"
+  },
+  "jo/2606-2020": {
+   "namn": "JO dnr 2606-2020",
+   "datum": "2021-12-09",
+   "lagrum": [
+    "28:11 o",
+    "28:13"
+   ],
+   "rubrik": "Polisen har genomfört en kroppsvisitation i strid med hänsynsprincipen En polispatrull fattade misstankar mot en man för narkotikabrott och kroppsvisiterade honom när han befann sig på ett apotek. Även andra personer befann sig på apoteket. De omständigheter…",
+   "kalla": "https://lagen.nu/avg/jo/2606-2020",
+   "status": "last"
+  },
+  "jo/5081-2020": {
+   "namn": "JO dnr 5081-2020",
+   "datum": "2022-10-19",
+   "lagrum": [
+    "23:7"
+   ],
+   "rubrik": "Polismyndigheten har beslutat om och verkställt en hämtning till förhör utan att de rättsliga förutsättningarna var uppfyllda En person misstänktes för brott mot ordningslagen genom att ha anordnat en allmän sammankomst utan tillstånd. Polisen beslutade att…",
+   "kalla": "https://lagen.nu/avg/jo/5081-2020",
+   "status": "last"
+  },
+  "jo/1211-2021": {
+   "namn": "JO dnr 1211-2021",
+   "datum": "2022-09-22",
+   "lagrum": [],
+   "rubrik": "Uttalanden med anledning av att polisen genomfört en kroppsbesiktning (urinprovstagning) i den misstänktes bostad Polisen ingrep mot en man utanför hans bostad. Mannen ansågs skäligen misstänkt för bruk av narkotika och polisen beslutade att han skulle…",
+   "kalla": "https://lagen.nu/avg/jo/1211-2021",
+   "status": "delvis"
+  },
+  "jo/316-2022": {
+   "namn": "JO dnr 316-2022",
+   "datum": "2023-09-29",
+   "lagrum": [],
+   "rubrik": "Allvarlig kritik mot Polismyndigheten och Försvarsmakten (militärpolisen) för genomförandet av en husrannsakan och ett förhör med en person under 18",
+   "kalla": "https://lagen.nu/avg/jo/316-2022",
+   "status": "delvis"
+  },
+  "jo/2426-2022": {
+   "namn": "JO dnr 2426-2022",
+   "datum": "2023-05-09",
+   "lagrum": [
+    "23:18"
+   ],
+   "rubrik": "Polisen har äventyrat en misstänkts rätt till en rättvis rättegång genom att i samband med ett tvångsingripande fråga honom om pinkoden till en mobiltelefon som togs i beslag En 16-årig pojke hämtades till förhör med anledning av misstanke om brott och hans…",
+   "kalla": "https://lagen.nu/avg/jo/2426-2022",
+   "status": "last"
+  },
+  "jo/2676-2022": {
+   "namn": "JO dnr 2676-2022",
+   "datum": "2023-03-28",
+   "lagrum": [
+    "24:7"
+   ],
+   "rubrik": "En polis har gripit en person trots att frågan om frihetsberövande skulle ha prövats av en",
+   "kalla": "https://lagen.nu/avg/jo/2676-2022",
+   "status": "last"
+  },
+  "jo/9534-2022": {
+   "namn": "JO dnr 9534-2022",
+   "datum": "2024-02-22",
+   "lagrum": [],
+   "rubrik": "Kritik mot Polismyndigheten för vissa åtgärder i samband med ett ingripande mot en",
+   "kalla": "https://lagen.nu/avg/jo/9534-2022",
+   "status": "delvis"
+  },
+  "jo/3535-2024": {
+   "namn": "JO dnr 3535-2024",
+   "datum": "2025-06-11",
+   "lagrum": [
+    "27:1"
+   ],
+   "rubrik": "Kritik mot Polismyndigheten för att en mobiltelefon togs i beslag och undersöktes vid misstanke om ringa narkotikabrott (eget bruk) Med anledning av misstanke om ringa narkotikabrott, eget bruk, beslutades om kroppsbesiktning genom urinprov. Samtidigt togs…",
+   "kalla": "https://lagen.nu/avg/jo/3535-2024",
+   "status": "last"
+  },
+  "jo/4030-2024": {
+   "namn": "JO dnr 4030-2024",
+   "datum": "2025-04-14",
+   "lagrum": [
+    "23:10"
+   ],
+   "rubrik": "Kritik mot Polismyndigheten för att en 17 åring som var misstänkt för brott förhördes utan försvarare trots att han motsatte sig det En 17-åring var misstänkt för ringa narkotikabrott och ringa narkotikasmuggling. Han motsatte sig att förhöras utan en…",
+   "kalla": "https://lagen.nu/avg/jo/4030-2024",
+   "status": "last"
+  },
+  "jo/2681-2025": {
+   "namn": "JO dnr 2681-2025",
+   "datum": "2026-03-12",
+   "lagrum": [
+    "28:1 o",
+    "28:13 a"
+   ],
+   "rubrik": "Allvarlig kritik mot Polismyndigheten för att tvångsåtgärder användes utan lagstöd vid ett ingripande mot flera personer Under en skidsemester i Vemdalen blev flera personer i ett sällskap misstänkta för ringa narkotikabrott. Med anledning av misstankarna…",
+   "kalla": "https://lagen.nu/avg/jo/2681-2025",
+   "status": "last"
+  },
+  "jo/15160-2025": {
+   "namn": "JO dnr 15160-2025",
+   "datum": "2026-12-07",
+   "lagrum": [
+    "28:12 a",
+    "28:3 a"
+   ],
+   "rubrik": "Kritik mot Polismyndigheten för att en salivprovtagning (s.k. registertopsning) genomfördes på ett 15-årigt barn i strid med proportionalitetsprincipen och principen om barnets bästa I samband med ett förhör genomförde Polismyndigheten en salivprovtagning för…",
+   "kalla": "https://lagen.nu/avg/jo/15160-2025",
+   "status": "last"
+  }
+ },
+ "forarbeten": {}
+}

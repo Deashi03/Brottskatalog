@@ -1,6 +1,6 @@
-# Brottskatalog 2.8 (30 december 2026)
+# Brottskatalog 2.9 (30 december 2026)
 
-2.8 bygger ut Lär dig brotten för brottsbalken 8 kap. och knivlagen: 186 handskrivna frågor, varav 112 typexempel som är märkta med källa (praxis, förarbeten eller eget exempel ur lagtexten). Frågorna är blindgranskade av en oberoende granskare. 2.7 lägger till Läs in dig före övningen, minst två typexempel per brott i varje pass, Avmarkera alla, fast överkant i passet och frågor om tvångsmedel som skapas ur brottskorten.
+2.9 lägger till brottsbalken 3, 4, 6, 9, 12 och 17 kap. i Lär dig brotten, som nu har 1 034 handskrivna frågor för 149 brott, och knappen Öva tvångsmedel med 70 frågor om rättegångsbalken 23–28 kap. och JO-beslut. 2.8 bygger ut Lär dig brotten för brottsbalken 8 kap. och knivlagen: 186 handskrivna frågor, varav 112 typexempel som är märkta med källa (praxis, förarbeten eller eget exempel ur lagtexten). Frågorna är blindgranskade av en oberoende granskare. 2.7 lägger till Läs in dig före övningen, minst två typexempel per brott i varje pass, Avmarkera alla, fast överkant i passet och frågor om tvångsmedel som skapas ur brottskorten.
 
 2.6 lägger till Lär dig brotten: övningsfrågor per brottsrubricering, med en förklaring till varje svarsalternativ. Piloten omfattar brottsbalken 8 kap. och knivlagen. Frågorna ligger i `ovning-data-26.js`. Se [CHANGELOG.md](CHANGELOG.md).
 

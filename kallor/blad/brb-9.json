@@ -1,0 +1,1153 @@
+{
+ "kapitel": "BrB 9 kap.",
+ "register": "kallor/register-brb.json",
+ "gallrat": "2026-12-30",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till kapitlet. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst och därför inte använt i någon fråga. Bara avgöranden med status last får åberopas i frågorna.",
+ "fall": {
+  "ad/1994:37": {
+   "namn": "AD 1994 nr 37",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "En polisman har dömts till villkorlig dom för bedrägeri. Arbetsdomstolen har ansett att polismannen inte får avskedas.",
+   "status": "olast"
+  },
+  "nja/1981s787": {
+   "namn": "NJA 1981 s. 787",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "Sökande av socialhjälp, som underlåtit att självmant upplysa om att han hade erhållit förskott på uppgiven inkomst, har befunnits ej vara skyldig till bedrägeri.",
+   "status": "olast"
+  },
+  "nja/1984s512": {
+   "namn": "NJA 1984 s. 512",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "En elabonnent, som har gjort ingrepp i två elmätare och därmed åstadkommit att mätarna registrerat en mindre strömförbrukning än den verkliga, har dömts för olovlig kraftavledning.",
+   "status": "olast"
+  },
+  "nja/1984s740": {
+   "namn": "NJA 1984 s. 740",
+   "lagrum": [
+    "9:1",
+    "9:11"
+   ],
+   "rubrik": "Val av påföljd för försök till försäkringsbedrägeri.",
+   "status": "olast"
+  },
+  "nja/1984s898": {
+   "namn": "NJA 1984 s. 898",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "Val av påföljd för våld mot tjänsteman.",
+   "status": "olast"
+  },
+  "nja/1985s22": {
+   "namn": "NJA 1985 s. 22",
+   "lagrum": [
+    "9:1",
+    "9:3"
+   ],
+   "rubrik": "En föreståndare för en av Systembolagets butiker har vid upprepade tillfällen, i samråd med en av de lastbilschaufförer som anlitats för transport av tomglas från butiken, genom felaktiga uppgifter på de avier som åtföljde lasten förmått AB Vin- och Spritcentralen att tillgodoföra Systembolaget ersättning för ett större antal flaskor än butiken levererat. Efter varje sådan transport har förestånda",
+   "status": "olast"
+  },
+  "nja/1985s594": {
+   "namn": "NJA 1985 s. 594",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "Val av påföljd för sjukkassebedrägeri.",
+   "status": "olast"
+  },
+  "nja/1986s234": {
+   "namn": "NJA 1986 s. 234",
+   "lagrum": [
+    "9:1",
+    "9:3"
+   ],
+   "rubrik": "Ett bedrägeri som avsåg utfående av varor till ett värde av ungefär 3 700 kr har begåtts med begagnande av ett av den tilltalade förfalskat postkvitto. Bedrägeriet har med hänsyn till omständigheterna ej bedömts som grovt och den tilltalade har därför dömts för bedrägeri och urkundsförfalskning.",
+   "status": "olast"
+  },
+  "nja/1986s350": {
+   "namn": "NJA 1986 s. 350",
+   "lagrum": [
+    "9:1",
+    "9:8"
+   ],
+   "rubrik": "En person som köpt en bil på avbetalning med äganderättsförbehåll och sålt den vidare innan den betalts helt har, i visst fall, dömts för bedrägeri mot köparen.",
+   "status": "olast"
+  },
+  "nja/1987s520": {
+   "namn": "NJA 1987 s. 520",
+   "lagrum": [
+    "9:1",
+    "9:6",
+    "9:11"
+   ],
+   "rubrik": "19-åring, som är omhändertagen enligt lagen (1980:621) med särskilda bestämmelser om vård av unga och inskriven i yrkesskola, har medan han var 18 år i samband med rymningar från skolan begått ett mycket stort antal brott, däribland ett rån. Fråga om påföljden bör bestämmas till fängelse eller överlämnande för vård inom socialtjänsten. 26 kap 4 § 2 st BrB.",
+   "status": "olast"
+  },
+  "nja/1988s292": {
+   "namn": "NJA 1988 s. 292",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "Fråga i mål om ansvar för skattebedrägeri om bedömningen av invändning av den tilltalade att han haft kostnader som inte godtagits som avdragsgilla när mervärdeskatt påfördes. 2 och 4 §§ skattebrottslagen (1971:69).",
+   "status": "olast"
+  },
+  "nja/1988s692": {
+   "namn": "Betalningsuppdraget hos Postgirot (NJA 1988 s. 692)",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "Bedrägeri mot postgirot genom betalningsuppdrag utan täckning?",
+   "status": "olast"
+  },
+  "nja/1988s701": {
+   "namn": "NJA 1988 s. 701",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "En person har använt ett för honom utfärdat betalkort (sparbankskort) vid betalning för varor och tjänster, oaktat täckning saknades på det till kortet anslutna bankkontot. Fråga, med hänsyn till en mellan säljföretagen och serviceföretag för sparbankerna träffad överenskommelse, huruvida det i 9 kap 1 § 1 st BrB angivna skaderekvisitet vid bedrägeri är uppfyllt.",
+   "status": "olast"
+  },
+  "nja/1989s810": {
+   "namn": "Bedrägeriet mot Fiskars (NJA 1989 s. 810)",
+   "lagrum": [
+    "9:1",
+    "9:3"
+   ],
+   "rubrik": "Fråga om bedrägerier som avsåg varor till ett värde av omkring 185 000 kr skulle bedömas enligt 9 kap 1 eller 3 § BrB. Tillika fråga om påföljd för grovt bedrägeri.",
+   "status": "olast"
+  },
+  "nja/1992s421": {
+   "namn": "NJA 1992 s. 421",
+   "lagrum": [
+    "9:1",
+    "9:11"
+   ],
+   "rubrik": "Fråga om skaderekvisitet vid försök till försäkringsbedrägeri.",
+   "status": "olast"
+  },
+  "nja/1993s274": {
+   "namn": "NJA 1993 s. 274",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "Sedan ett för högt saldobelopp av misstag införts i en bankbok, har kontohavaren företett bankboken i samband med ett uttag och därvid utfått medel utöver det verkliga tillgodohavandet på kontot. Kontohavaren har dömts för bedrägeri.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Uttag med bankbok där banken av misstag fört in för högt saldo: bedrägeri."
+  },
+  "nja/1993s746": {
+   "namn": "NJA 1993 s. 746",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "Fråga om påföljd för försök till försäkringsbedrägeri, avseende bil som försäkringstagaren anmält stulen men i själva verket låtit föra utomlands.",
+   "status": "olast"
+  },
+  "nja/1994s185": {
+   "namn": "NJA 1994 s. 185",
+   "lagrum": [
+    "9:1",
+    "9:3"
+   ],
+   "rubrik": "En person har använt ett för honom utfärdat kontokort, som inte var anslutet till något bankkonto, och därvid förtigit att han saknade vilja och förmåga att betala för varorna och tjänsterna. Det har ansetts att förfarandet har inneburit skada för kortutgivaren och att företaget, som tillhandahållit varorna och tjänsterna och blivit vilse lett, har varit i kortutgivarens ställe. 9 kap 1 och 3 §§ B",
+   "status": "olast"
+  },
+  "nja/1994s480": {
+   "namn": "NJA 1994 s. 480",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "Olovligt förfogande? Tillämpningen av straffrättens legalitetsprincip.",
+   "status": "olast"
+  },
+  "nja/1995s35": {
+   "namn": "NJA 1995 s. 35",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "Fråga om tidigare brottslighet skulle beaktas vid val av påföljd.",
+   "status": "olast"
+  },
+  "nja/1995s84": {
+   "namn": "Skrantahallen (NJA 1995 s. 84)",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "Bestämmelsen om olaga intrång har ansetts inte vara tillämplig då en person, som av affärsinnehavare förbjudits att besöka hans affärslokal, trots förbudet gått in i lokalen.",
+   "status": "olast"
+  },
+  "nja/2002s533": {
+   "namn": "Göteborgskravallerna III (NJA 2002 s. 533)",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "Straffmätning för våldsamt upplopp i samband med EU-toppmöte I och II.",
+   "status": "olast"
+  },
+  "nja/2006s491": {
+   "namn": "NJA 2006 s. 491",
+   "lagrum": [
+    "9:1",
+    "9:3"
+   ],
+   "rubrik": "Fråga i mål om bedrägeribrott huruvida skada uppkommit för den vilseledde.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Grovt bedrägeri, svart arbetskraft: bara slutet läst."
+  },
+  "nja/2007s180": {
+   "namn": "NJA 2007 s. 180",
+   "lagrum": [
+    "9:1",
+    "9:3"
+   ],
+   "rubrik": "Fråga om bedrägeri- och bokföringsbrott har begåtts under påverkan av allvarlig psykisk störning.",
+   "status": "olast"
+  },
+  "nja/2007s973": {
+   "namn": "Socialbidragen (NJA 2007 s. 973)",
+   "lagrum": [
+    "9:1",
+    "9:3"
+   ],
+   "rubrik": "En person har åtalats för att vid 25 tillfällen med ungefärliga tidsintervaller om en månad genom vilseledande ha föranlett att socialbidrag oriktigt har utbetalats till honom. Varje gärning har bedömts som ett särskilt fall av bedrägeri enligt normalgraden. (Gärningarna var begångna innan bidragsbrottslagen (2007:612) trätt i kraft.)",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "25 utbetalningar av socialbidrag: inte grovt bedrägeri, åtalet för normalgraden preskriberat."
+  },
+  "nja/2009s485": {
+   "namn": "NJA 2009 s. 485",
+   "lagrum": [
+    "9:1",
+    "9:3"
+   ],
+   "rubrik": "Frågor om straffvärde och straffmätning vid tillämpning av 34 kap. 3 § andra stycket brottsbalken för brott som begåtts före den tidigare domen (I) eller innan denna börjat verkställas (II och III) (I= B 5060-08, II= B 4144-08, III= B 3676-08)",
+   "status": "olast"
+  },
+  "nja/2010s281": {
+   "namn": "NJA 2010 s. 281",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "Kravet på prövningstillstånd i hovrätt har ansetts inte omfatta ett fall där den tilltalade i tingsrätten dels dömts till böter för vissa brott, dels frikänts för andra brott, som haft strängare straff än fängelse sex månader i straffskalan, och tingsrättens dom överklagats av åklagaren i den frikännande delen och av den tilltalade i den fällande delen.",
+   "status": "olast"
+  },
+  "nja/2011/not/25": {
+   "namn": "NJA 2011 not 25",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "Framställning om utlämning till Kirgizistan av E.M.A., medborgare i Kirgizistan.",
+   "status": "olast"
+  },
+  "nja/2011s799": {
+   "namn": "NJA 2011 s. 799",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "Straffvärdebedömning avseende organiserad narkotikahandel via internet (mefedron och MDPV).",
+   "status": "olast"
+  },
+  "nja/2012s886": {
+   "namn": "NJA 2012 s. 886",
+   "lagrum": [
+    "9:1",
+    "9:3"
+   ],
+   "rubrik": "Fråga om ansvar för bedrägeri och bidragsbrott. Underlåten anmälan till Försäkringskassan om ändrade förhållanden som har haft betydelse för rätt till sjukersättning (förtidspension) har ansetts utgöra en gärning vid varje utbetalningstillfälle. Bevisningen om att den tilltalade, som led av bl.a. Huntingtons sjukdom, hade uppsåt har bedömts vara otillräcklig.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Underlåten anmälan till Försäkringskassan: en gärning per utbetalning; uppsåt till anmälningsskyldigheten ej visat, frikänd."
+  },
+  "nja/2013/not/32": {
+   "namn": "NJA 2013 not 32",
+   "lagrum": [
+    "9:1",
+    "9:11"
+   ],
+   "rubrik": "Framställning om utlämning till Amerikas Förenta Stater av J.K.",
+   "status": "olast"
+  },
+  "nja/2014s473": {
+   "namn": "Shyamlånet (NJA 2014 s. 473)",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "En bank lämnade ett lån till ett bolag och lånelikviden användes för betalning av bolagets förfallna krediter hos banken. Den omständigheten att banken genom långivningen inte försattes i en sämre förmögenhetsställning har inte ansetts innebära att ett skadeståndsanspråk mot en person som dömts för att ha vilselett banken att lämna lånet inte kan bifallas.",
+   "status": "olast"
+  },
+  "nja/2016s1143": {
+   "namn": "Bagagestölderna (NJA 2016 s. 1143)",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "Grov stöld? Fråga om rubricering av ett stort antal stölder av handbagage på tåg. - Även fråga om tillämpning av 51 kap. 23 a § rättegångsbalken vid justering av gärningsbeskrivningen i högre rätt.",
+   "status": "olast"
+  },
+  "nja/2016s39": {
+   "namn": "Budgivningsbedrägeriet (NJA 2016 s. 39)",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "En person har lämnat falska bud vid försäljning av en bostadsrätt vilket påverkat det pris som köparna har betalat för bostadsrätten. Handlandet har utgjort ett vilseledande som medfört skada och vinning. Förutsättningarna för ansvar för bedrägeri har därmed varit uppfyllda. Även fråga om skadeståndsberäkningen.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Säljarnas dotter lade falska bud vid bostadsrättsförsäljning: vilseledande, skada och vinning i och med köpet; marknadsvärdet saknar betydelse. Bedrägeri."
+  },
+  "nja/2019s305": {
+   "namn": "Tavelbedrägeriet (NJA 2019 s. 305)",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "Penningtvättsbrott. Rubricering och straffvärdebedömning när förbrottet bestått av ett bedrägeri som medfört att målsäganden betalat drygt 2,7 miljoner kr till fel konto.",
+   "status": "olast"
+  },
+  "nja/2019s480": {
+   "namn": "Den ofrivillige bilägaren (NJA 2019 s. 480)",
+   "lagrum": [
+    "9:1",
+    "9:6",
+    "9:8"
+   ],
+   "rubrik": "Parkeringsanmärkning. Tillämpning av 4 § lagen om felparkeringsavgift. 1. Den som sålt ett fordon till en köpare med falsk identitet, och som fått full betalning, har ansetts inte frånhänts fordonet genom brott. 2. Det förhållandet att säljaren - när den felaktiga registreringen av köparen tagits bort - har återregistrerats i vägtrafikregistret, har inte ansetts medföra att säljaren är att anse so",
+   "status": "olast"
+  },
+  "nja/2020s115": {
+   "namn": "De försvunna korna (NJA 2020 s. 115)",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "Ett försäkringsbolag som utan rätt till det sagt upp en företagsförsäkring i förtid har ansetts skadeståndsskyldigt, eftersom bolaget handlat oaktsamt vid uppsägningen.",
+   "status": "olast"
+  },
+  "nja/2022/not/12": {
+   "namn": "NJA 2022 not 12",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "Ansökan av Republiken Turkiet om prövning enligt 18 § lagen (1957:668) om utlämning för brott.",
+   "status": "olast"
+  },
+  "nja/2022/not/19": {
+   "namn": "NJA 2022 not 19",
+   "lagrum": [
+    "9:1",
+    "9:3"
+   ],
+   "rubrik": "Ansökan av Republiken Uzbekistan om prövning enligt 18 § lagen (1957:668) om utlämning för brott.",
+   "status": "olast"
+  },
+  "nja/2022s703": {
+   "namn": "Dagsbot och skuldsanering (NJA 2022 s. 703)",
+   "lagrum": [
+    "9:1",
+    "9:3"
+   ],
+   "rubrik": "Bestämning av dagsbotsbeloppet när den tilltalade har en pågående skuldsanering.",
+   "status": "olast"
+  },
+  "nja/2024s763": {
+   "namn": "Bolånebedrägeriet (NJA 2024 s. 763)",
+   "lagrum": [
+    "9:1",
+    "9:3"
+   ],
+   "rubrik": "En person som har beviljats ett bostadslån hos en bank genom att använda oriktiga uppgifter och falska handlingar i sin låneansökan har dömts för bedrägeribrott. Skada har ansetts uppkomma, trots att betalning av ränta och amortering har skett enligt villkoren och det har funnits säkerhet i form av pant.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Bostadslån med oriktiga uppgifter och falska handlingar: skada genom ökad risk trots pant och skötta betalningar; grovt bedrägeri medelst brukande av falsk urkund."
+  },
+  "rh/1994:96": {
+   "namn": "RH 1994:96",
+   "lagrum": [
+    "9:1",
+    "9:2"
+   ],
+   "rubrik": "I en affär placerade en person på en vara en prislapp med ett 300 kr lägre pris ovanpå den ursprungliga prislappen. Han kunde sedan köpa varan till det lägre priset. Förfarandet har inte ansetts vara mera straffvärt än om någon utan redskap avlägsnar en larmanordning från en vara och sedan för varan gömd i en väska eller i sedvanliga ytterkläder ut ur en affär utan att betala. Gärningen har bedömt",
+   "status": "olast"
+  },
+  "rh/1995:54": {
+   "namn": "RH 1995:54",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "Gärningar, som innebar att yrkesmässigt bedriven olaglig handel med lägenheter främjades i två fall, har bedömts som grova brott enligt 12 kap. 65 a § jordabalken. Med hänsyn till brottens karaktär har påföljden bestämts till fängelse.",
+   "status": "olast"
+  },
+  "rh/1996:160": {
+   "namn": "RH 1996:160",
+   "lagrum": [
+    "9:1",
+    "9:2"
+   ],
+   "rubrik": "En person fäste ett tiokronorsmynt vid ett snöre och stoppade myntet i en parkeringsautomat, varvid han erhöll en parkeringsbiljett. Han drog därefter ut myntet. Gärningen har bedömts som bedrägligt beteende.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Tiokrona på snöre i parkeringsautomat: bedrägligt beteende (i dag ringa bedrägeri), inte bedrägeri."
+  },
+  "rh/1999:87": {
+   "namn": "RH 1999:87",
+   "lagrum": [
+    "9:1",
+    "9:11"
+   ],
+   "rubrik": "Försök att växla till sig svenska kronor mot falska utländska sedlar har bedömts som försök till utprångling av falska sedlar i förening med försök till bedrägeri.",
+   "status": "olast"
+  },
+  "rh/2006:28": {
+   "namn": "RH 2006:28",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "Påföljden för mord. Tidsbestämt straff eller livstidsstraff.",
+   "status": "olast"
+  },
+  "rh/2018:34": {
+   "namn": "RH 2018:34",
+   "lagrum": [
+    "9:1"
+   ],
+   "rubrik": "En VD för ett bolag som anställt skogsarbetare från Kamerun har inte befunnits skadeståndsskyldig för uteblivna löner, i huvudsak därför att det som bevisats om hur VD:n uppträtt inte ansetts utgöra ett kvalificerat otillbörligt agerande.",
+   "status": "olast"
+  },
+  "hd/B3736-25/2026-11-04": {
+   "namn": "B 3736-25",
+   "lagrum": [
+    "9:2"
+   ],
+   "rubrik": "Värdegränsen mellan ringa bidragsbrott och brott av normalgraden bör vara densamma som vid stöldbrott. Även fråga om betydelsen av 23 kap. 5 § brottsbalken vid bedömningen av gradindelning och straffvärde.",
+   "status": "olast"
+  },
+  "nja/1994s153": {
+   "namn": "NJA 1994 s. 153",
+   "lagrum": [
+    "9:2"
+   ],
+   "rubrik": "Skyddstillsyn i förening med fängelse har ansetts vara en tillräckligt ingripande påföljd för ynglingar, 18 och 19 år gamla, som gjort sig skyldiga till gaturån.",
+   "status": "olast"
+  },
+  "rh/1993:143": {
+   "namn": "RH 1993:143",
+   "lagrum": [
+    "9:2"
+   ],
+   "rubrik": "En person bytte i en skivaffär de ursprungliga prislapparna på tre CD-skivor till prislappar med lägre pris. Han kunde sedan köpa skivorna till de lägre prisen. Bedrägeri eller bedrägligt beteende?",
+   "status": "olast"
+  },
+  "nja/1982s645": {
+   "namn": "NJA 1982 s. 645",
+   "lagrum": [
+    "9:3"
+   ],
+   "rubrik": "Villkorlig dom har av hänsyn till allmän laglydnad inte ansetts kunna komma i fråga som påföljd för tilltalad, vilken systematiskt under lång tid på sin arbetsplats förövat grova stölder och grova bedrägerier mot arbetsgivaren.",
+   "status": "olast"
+  },
+  "nja/1982s863": {
+   "namn": "NJA 1982 s. 863",
+   "lagrum": [
+    "9:3",
+    "9:11"
+   ],
+   "rubrik": "Fråga i mål angående bedrägeribrott om skada uppkommit vid fullgörande av avtal.",
+   "status": "olast"
+  },
+  "nja/1983s441": {
+   "namn": "NJA 1983 s. 441",
+   "lagrum": [
+    "9:3"
+   ],
+   "rubrik": "Frågor rörande bedrägeri och trolöshet mot huvudman. Tillika spörsmål beträffande den s k specialitetsprincipen vid utlämning.",
+   "status": "olast"
+  },
+  "nja/1992s190": {
+   "namn": "NJA 1992 s. 190",
+   "lagrum": [
+    "9:3",
+    "9:11"
+   ],
+   "rubrik": "Fråga om påföljd för försök till grovt försäkringsbedrägeri.",
+   "status": "olast"
+  },
+  "nja/1992s763": {
+   "namn": "NJA 1992 s. 763",
+   "lagrum": [
+    "9:3"
+   ],
+   "rubrik": "Sedan ett belopp av misstag satts in på ett postgirokonto som innehades av en förening, har en person genom vilseledande förmått företrädare för föreningen att ta ut pengar från kontot och överlämna dem till honom, varefter han tillägnat sig pengarna. Förfarandet har bedömts som grovt bedrägeri.",
+   "status": "olast"
+  },
+  "nja/1994s336": {
+   "namn": "NJA 1994 s. 336",
+   "lagrum": [
+    "9:3"
+   ],
+   "rubrik": "Bolag, som fortlöpande betalat förfallande skulder, har vid tillämpning av 11 kap 1 och 2 §§ BrB inte ansetts vara på obestånd trots att betalningsförmågan var en följd av bolagets felaktiga bokföring. Det förhållandet att åklagaren till grund för yrkande om ansvar för grov oredlighet mot borgenärer enbart påstått att bolag varit på obestånd har ansetts utgöra hinder för prövning av om det föreleg",
+   "status": "olast"
+  },
+  "nja/2008s1135": {
+   "namn": "Läkemedelshandeln på internet (NJA 2008 s. 1135)",
+   "lagrum": [
+    "9:3"
+   ],
+   "rubrik": "Svensk domstol har ansetts behörig att utan åtalsförordnande döma över i Sverige bedriven internetbaserad läkemedelshandel och medhjälp därtill även i de delar som i brottet ingående gärningar företagits utom riket. Läkemedelshandeln har ansetts utgöra brott enligt svensk lag trots att den har riktats mot enbart konsumenter utom Sverige.",
+   "status": "olast"
+  },
+  "nja/2019s611": {
+   "namn": "NJA 2019 s. 611",
+   "lagrum": [
+    "9:3"
+   ],
+   "rubrik": "Utlämning för lagföring. Hinder mot utlämning till Kina har ansetts föreligga enligt 7 § utlämningslagen. En utlämning till Kina har också ansetts vara oförenlig med artiklarna 2, 3 och 6 i Europakonventionen.",
+   "status": "olast"
+  },
+  "nja/2021s970": {
+   "namn": "Telefonförhöret på sjukhuset (NJA 2021 s. 970)",
+   "lagrum": [
+    "9:3"
+   ],
+   "rubrik": "Tingsrätten friade en person från ett åtal avseende grova bedrägerier. Huvudförhandlingen i hovrätten genomfördes i den tilltalades frånvaro trots att han hade laga förfall. Tilläggsförhör hölls med den tilltalade per telefon från ett sjukhus. Med hänsyn bl.a. till att det kunde antas inte vara möjligt för den tilltalade att inom en överskådlig framtid närvara vid en huvudförhandling har det inte ",
+   "status": "olast"
+  },
+  "nja/2025s1114": {
+   "namn": "Bilbesiktarens mutbrott (NJA 2025 s. 1114)",
+   "lagrum": [
+    "9:3",
+    "9:3 c",
+    "9:6"
+   ],
+   "rubrik": "Tagande av muta i samband med bilbesiktning har bedömts som grovt brott.",
+   "status": "olast"
+  },
+  "nja/2026s526": {
+   "namn": "Pärmen (NJA 2026 s. 526)",
+   "lagrum": [
+    "9:3"
+   ],
+   "rubrik": "Fråga om resning när nya omständigheter gör det sannolikt att den tilltalade, efter justering av åtalet, i stället skulle ha dömts enligt ett alternativt brottsrekvisit i samma straffbestämmelse.",
+   "status": "olast"
+  },
+  "rh/1995:113": {
+   "namn": "RH 1995:113",
+   "lagrum": [
+    "9:3",
+    "9:11"
+   ],
+   "rubrik": "Befattning med ett stort antal legitimationshandlingar, checkblanketter m.fl. handlingar tillhöriga andra personer har inte ansetts utgöra förberedelse till grovt bedrägeri medelst urkundsförfalskning.",
+   "status": "olast"
+  },
+  "rh/1999:11": {
+   "namn": "RH 1999:11",
+   "lagrum": [
+    "9:3",
+    "9:11"
+   ],
+   "rubrik": "Manipulerad (falskprogrammerad) mobiltelefon har ansetts utgöra sådant hjälpmedel som avses i 23 kap. 2 § brottsbalken.",
+   "status": "olast"
+  },
+  "rh/2009:83": {
+   "namn": "RH 2009:83",
+   "lagrum": [
+    "9:3",
+    "9:11"
+   ],
+   "rubrik": "Innehavaren av ett USB-minne, i vilket lagrats mer än tusen kontokortsnummer tillhörande andra personer, har dömts för förberedelse till grovt bedrägeri. Uppgifterna i USB-minnet har bedömts vara uppenbart införskaffade för att användas som hjälpmedel vid brott.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "USB med kortnummer: förberedelse till grovt bedrägeri; äldre rätt, inte använt."
+  },
+  "rh/2011:65": {
+   "namn": "RH 2011:65",
+   "lagrum": [
+    "9:3"
+   ],
+   "rubrik": "Det har inte ansetts möjligt att rubricera grovt bedrägeri som grovt bidragsbrott, när brottet begåtts innan lagen om bidragsbrott trädde i kraft.",
+   "status": "olast"
+  },
+  "nja/1997s507": {
+   "namn": "Utpressningen i Östersund (NJA 1997 s. 507)",
+   "lagrum": [
+    "9:4"
+   ],
+   "rubrik": "Rån eller utpressning?",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Maskerad man med vapen i bostaden, betalning två dagar senare: inte trängande fara, utpressning (inte rån), inte grov."
+  },
+  "nja/2006/not/70": {
+   "namn": "NJA 2006 not 70",
+   "lagrum": [
+    "9:4"
+   ],
+   "rubrik": "Riksåklagaren mot A.J., S.K. och H.N. angående utpressning m.m.",
+   "status": "olast"
+  },
+  "nja/2019s553": {
+   "namn": "Människorovet (NJA 2019 s. 553)",
+   "lagrum": [
+    "9:4"
+   ],
+   "rubrik": "Gränsdragningen mellan människorov och människorov som är mindre grovt. Även fråga om människorov konsumerar grov misshandel.",
+   "status": "olast"
+  },
+  "nja/2024s513": {
+   "namn": "Den kastade flaskan (NJA 2024 s. 513)",
+   "lagrum": [
+    "9:4"
+   ],
+   "rubrik": "Grovt våld mot tjänsteman?",
+   "status": "olast"
+  },
+  "rh/2000:80": {
+   "namn": "RH 2000:80",
+   "lagrum": [
+    "9:4"
+   ],
+   "rubrik": "En person, som hade tvingats att följa med andra personer som gjorde sig skyldiga till utpressning, dömdes för medhjälp till brottet. Även fråga om brottsrubricering och påföljdsval.",
+   "status": "olast"
+  },
+  "rh/2004:70": {
+   "namn": "RH 2004:70",
+   "lagrum": [
+    "9:4",
+    "9:11"
+   ],
+   "rubrik": "En man, som i samband med ett försök att från en privatperson driva in en större påstådd fordran, och därvid burit en jacka försedd med MC-klubben Bandidos symboler har ansetts därigenom ha gjort sig skyldig till sådant hot om brottslig gärning som kan föranleda ansvar för försök till utpressning.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Oanmälda hembesök i Bandidos-jacka med krav på 500 000 kr: hot genom klädsel och besök, försök till utpressning."
+  },
+  "rh/2006:14": {
+   "namn": "RH 2006:14",
+   "lagrum": [
+    "9:4",
+    "9:11"
+   ],
+   "rubrik": "I mål om ansvar för försök till utpressning och för sabotage har aktualiserats bl.a. frågan om försökspunkterna har passerats och frågor om uppsåt och brottskonkurrens.",
+   "status": "olast"
+  },
+  "rh/2008:54": {
+   "namn": "RH 2008:54",
+   "lagrum": [
+    "9:4"
+   ],
+   "rubrik": "En man förs bort i en bil, misshandlas och krävs på pengar. I målet mot två av männen i bilen och två män som åtalats för anstiftan till utpressning uppstår bl.a. dels frågan om målsäganden utsatts för ett människorov och om det i så fall skall bedömas som mindre grovt samt dels frågan om gärningsmännen handlat gemensamt och i samförstånd. Vid bevisvärderingen har en tilltalads vägran att svara på",
+   "status": "olast"
+  },
+  "rh/2018:44": {
+   "namn": "RH 2018:44",
+   "lagrum": [
+    "9:4",
+    "9:11"
+   ],
+   "rubrik": "De tilltalade har genom olaga tvång försökt att förmå målsäganden, en företrädare för ett transportbolag, att till dem betala en fordran avseende s.k. svart lön som en av dem haft på bolaget. Den omständigheten att en av de tilltalade haft en överenskommelse med bolaget om svart lön har inte ansetts medföra att dennes fordran på bolaget varit av sådan beskaffenhet att den inte erkänns av rättsordn",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Indrivning av svart lön hos företrädare utan betalningsskyldighet: försök till utpressning (en skiljaktig)."
+  },
+  "rh/2020:2": {
+   "namn": "RH 2020:2",
+   "lagrum": [
+    "9:4"
+   ],
+   "rubrik": "Fråga vid åtal för utpressning om olaga tvång, genom hot att ange målsäganden för brott, har förekommit. Dessutom fråga om påföljd.",
+   "status": "olast"
+  },
+  "nja/1981s718": {
+   "namn": "NJA 1981 s. 718",
+   "lagrum": [
+    "9:5"
+   ],
+   "rubrik": "Allmän åklagare yrkade ansvar på A för ocker under påstående, att A hade utnyttjat B:s oförstånd genom att ta emot viss egendom som gåva av denne. Åklagaren gjorde inte gällande att A hade förmått eller påverkat B att ge honom egendomen. I samband med åtalet fördes även talan mot A om enskilt anspråk. Den åtalade gärningen har ansetts inte vara att hänföra till ocker. 9 kap 5 § BrB, jfr 31 § avtal",
+   "status": "olast"
+  },
+  "nja/1995s430": {
+   "namn": "NJA 1995 s. 430",
+   "lagrum": [
+    "9:5"
+   ],
+   "rubrik": "Ocker?",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Finansbolags blancokrediter med mycket höga räntor: ocker (kreditocker)."
+  },
+  "nja/2013s1130": {
+   "namn": "NJA 2013 s. 1130",
+   "lagrum": [
+    "9:5"
+   ],
+   "rubrik": "Ocker?",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Gåvor från syster med nedsatt omdöme: utan utredning om påverkan inget ocker (enhälligt i den delen); överföringen på 800 000 kr inte heller ocker (två skiljaktiga i den delen)."
+  },
+  "rh/2005:6": {
+   "namn": "RH 2005:6",
+   "lagrum": [
+    "9:5"
+   ],
+   "rubrik": "En kvinna, född år 1923, hade tillgångar i februari 1999 i form av banktillgodohavanden och fastigheter som uppgick sammanlagt till omkring 3,3 miljoner. I februari 2001 då förvaltare förordnades för henne, uppgick hennes tillgångar till omkring 33 000 kr. I målet befanns utrett att två makar erhållit 3,3 miljoner i värden från kvinnans tillgångar. Makarna, som tidigare var ostraffade, dömdes av h",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Rubriceringen inte verifierad."
+  },
+  "rh/2018:22": {
+   "namn": "RH 2018:22",
+   "lagrum": [
+    "9:5"
+   ],
+   "rubrik": "Åklagaren yrkade ansvar för grovt ocker under påstående, att den tilltalade hade utnyttjat målsägandens oförstånd genom att påverka och förmå målsäganden att utställa en fullmakt som gav honom rätt att disponera över målsägandens banktillgångar och att den tilltalade därefter med stöd av fullmakten vidtagit olika transaktioner varigenom han tillgodogjort sig dessa tillgångar. Hovrätten fann att åt",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Missbruk av fullmakt är inte att begagna oförstånd: åtal för ocker ogillat."
+  },
+  "ad/2001:60": {
+   "namn": "AD 2001 nr 60",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Fråga om Sveriges Riksbank haft saklig grund för uppsägning av en skyddsvakt som dömts för brott utom tjänsten. Arbetsdomstolen finner att det är skäligt att kräva av arbetsgivaren att arbetstagaren bereds arbete som växeltelefonist.",
+   "status": "olast"
+  },
+  "nja/1982s17": {
+   "namn": "NJA 1982 s. 17",
+   "lagrum": [
+    "9:6",
+    "9:7"
+   ],
+   "rubrik": "Fråga om val av påföljd för grov stöld, särskilt med avseende på möjligheten att förena skyddstillsyn med fängelse. 1 kap 7 §, 27 kap 2 §, 28 kap 2 och 3 §§ BrB.",
+   "status": "olast"
+  },
+  "nja/1984s564": {
+   "namn": "Omegaklockorna (NJA 1984 s. 564)",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Preskriptionstiden för sakhäleri har ansetts skola i princip räknas från den första handling som utgör ett fullbordat häleri. Sedan tilltalad av HovR dömts för flera brott till gemensamt straff men frikänts från ansvar för två ytterligare gärningar, fullföljde riksåklagaren talan med yrkande att den tilltalade måtte fällas till ansvar för dessa gärningar och att påföljden för all den av åtalet omf",
+   "status": "olast"
+  },
+  "nja/1985s444": {
+   "namn": "NJA 1985 s. 444",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "En serie stölder och hälerier har bedömts som grova brott på grund av att gärningsmannen därigenom deltog i systematisk brottslig verksamhet av allvarlig art. Undantag har dock gjorts för två häleribrott som begicks avsevärd tid före de andra brotten och inte framstod som led i den systematiska brottsligheten.",
+   "status": "olast"
+  },
+  "nja/1985s544": {
+   "namn": "De tomma resväskorna (NJA 1985 s. 544)",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "I anledning av åtal för försök till grov stöld uppkommer fråga om faran för brottets fullbordande var utesluten på grund av tillfälliga omständigheter (23 kap 1 § BrB). Tillika fråga om viss av polisen använd spaningsmetod kunde utgöra grund för strafflindring.",
+   "status": "olast"
+  },
+  "nja/1985s58": {
+   "namn": "NJA 1985 s. 58",
+   "lagrum": [
+    "9:6",
+    "9:7"
+   ],
+   "rubrik": "Sedan gamla handskrifter, som stulits ur ett landsarkiv, upphittats av A och av denne sålts till B, som därefter utbjudit dem till försäljning, väcks åtal mot A för olovligt förfogande och mot B för medhjälp därtill och häleri, alternativt häleriförseelse. Fråga om den straffrättsliga bedömningen av B:s befattning med handskrifterna.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Bara slutet läst."
+  },
+  "nja/1985s796": {
+   "namn": "NJA 1985 s. 796",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Åtalspreskription av ett stöldbrott har i princip ansetts skola omfatta också senare av gärningsmannen företagna hälerigärningar beträffande stöldgodset.",
+   "status": "olast"
+  },
+  "nja/1986s374": {
+   "namn": "De stulna silverföremålen (NJA 1986 s. 374)",
+   "lagrum": [
+    "9:6",
+    "9:7"
+   ],
+   "rubrik": "Fråga om ansvar för häleri eller häleriförseelse och i samband därmed särskilt om innebörden av den år 1980 införda bestämmelsen om häleri i 9 kap 6 § 2 st BrB.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Bara slutet läst."
+  },
+  "nja/1987s704": {
+   "namn": "NJA 1987 s. 704",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Yngling, som när han nyss fyllt 20 år gjort sig skyldig till häleri vilket bedömts såsom grovt brott, har erhållit villkorlig dom förenad med bötesstraff. 1 kap 7 § och 27 kap 1 och 2 §§ BrB.",
+   "status": "olast"
+  },
+  "nja/1988s534": {
+   "namn": "NJA 1988 s. 534",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Bevisningen i mål angående narkotikabrott har i visst fall ansetts otillräcklig för fällande dom.",
+   "status": "olast"
+  },
+  "nja/1989s862": {
+   "namn": "NJA 1989 s. 862",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Fråga vid åtal för sakhäleri avseende pengar om beviskravet beträffande förbrottet. Tilltalad, som överklagat HovR:ns fällande dom i skuldfrågan, har avlidit efter huvudförhandlingen i HD men innan HD meddelat dom i målet. Skuldfrågan har prövats genom domen utan att den tilltalades anhöriga beretts tillfälle att yttra sig.",
+   "status": "olast"
+  },
+  "nja/1990s159": {
+   "namn": "NJA 1990 s. 159",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "En 17-åring, som har varit omhändertagen inom socialtjänsten och inskriven vid en yrkesskola, har i samband med rymningar från skolan begått ett stort antal brott, huvudsakligen förmögenhetsbrott. Synnerliga skäl har ansetts föreligga att bestämma påföljden till fängelse.",
+   "status": "olast"
+  },
+  "nja/1990s351": {
+   "namn": "NJA 1990 s. 351",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Vid åtal för grovt häleri fråga bl a om beräkningen av brottsföremålets värde.",
+   "status": "olast"
+  },
+  "nja/1990s9": {
+   "namn": "NJA 1990 s. 9",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Tillgrepp av fortskaffningsmedel har ansetts inte kunna utgöra för brott till häleri. 9 kap 6 §, 8 kap 7 § och 10 kap 7 § 1 st BrB. (Begränsad prövning enligt 54 kap 11 a § RB.)",
+   "status": "olast"
+  },
+  "nja/1991s512": {
+   "namn": "NJA 1991 s. 512",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "I två brottmål om ansvar för grov narkotikabrottslighet har den huvudsakliga bevisningen mot de tilltalade bestått av uppgifter som har lämnats vid polisförhör utomlands (I och II) samt av uppgifter lämnade vid domstolsförhandling utomlands (II). Fråga om förutsättningarna för att lägga detta bevismaterial till grund för en fällande dom. Vid prövningen har beaktats avgöranden av Europadomstolen. 3",
+   "status": "olast"
+  },
+  "nja/1992s219": {
+   "namn": "NJA 1992 s. 219",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Sedan HovR:ns dom i ett brottmål överklagats endast av de tilltalade, har domen undanröjts bl a såvitt gäller frågan om påföljd och målet visats åter till HovR:n. Enligt grunderna för 51 kap 25 § RB har HovR:n i det återförvisade målet inte ägt döma till svårare fängelsestraff än som bestämts genom den undanröjda domen.",
+   "status": "olast"
+  },
+  "nja/1992s37": {
+   "namn": "NJA 1992 s. 37",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Befattning med stulna tavlor i syfte att för annans räkning återförsälja dem till ägaren mot en lösensumma har ansetts utgöra häleri. - Fråga tillika om betydelsen av att de tilltalade handlat i visst samförstånd med polisen.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Tavlor från museum mot lösensumma: häleri, grovt (en skiljaktig)."
+  },
+  "nja/1997s418": {
+   "namn": "SÖMÅ AB (NJA 1997 s. 418)",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Bestämmelserna om återbäringsskyldighet och bristtäckningsansvar i 12 kap 5 § 1 och 2 st aktiebolagslagen (1975:1385) har ansetts vara i viss utsträckning analogiskt tillämpliga.",
+   "status": "olast"
+  },
+  "nja/2002s365": {
+   "namn": "NJA 2002 s. 365",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Fråga om brottsrubricering och straffmätning i mål om narkotikabrott (GHB).",
+   "status": "olast"
+  },
+  "nja/2003s254": {
+   "namn": "NJA 2003 s. 254",
+   "lagrum": [
+    "9:6",
+    "9:6 a"
+   ],
+   "rubrik": "En person som i sin bostad för annans räkning förvarar pengar får efter en tid vetskap om att pengarna härrör från narkotikabrott men vidtar inte någon åtgärd med pengarna. Fråga om förhållandena är sådana att underlåtenhet att agera för att avbryta förvaringen är straffbar som narkotikabrott.",
+   "status": "olast"
+  },
+  "nja/2004s354": {
+   "namn": "NJA 2004 s. 354",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Straffmätning i mål om grovt narkotikabrott.",
+   "status": "olast"
+  },
+  "nja/2006s103": {
+   "namn": "Penninghäleri vid bilköp (NJA 2006 s. 103)",
+   "lagrum": [
+    "9:6",
+    "9:6 a"
+   ],
+   "rubrik": "Penninghäleri?",
+   "status": "olast"
+  },
+  "nja/2006s524": {
+   "namn": "Tillgreppen i köpcentret (NJA 2006 s. 524)",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Två ungdomar har under några timmar tillgripit varor i olika butiker i ett köpcentrum. Gärningarna har bedömts som snatteri i de fall där värdet på varor som tillgripits i en butik legat under den vid butikstillgrepp tillämpade värdegränsen mellan stöld och snatteri.",
+   "status": "olast"
+  },
+  "nja/2007s1037": {
+   "namn": "Rembrandts självporträtt (NJA 2007 s. 1037)",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Åtal har lämnats utan bifall på grund av brottsprovokation.",
+   "status": "olast"
+  },
+  "nja/2011s907": {
+   "namn": "NJA 2011 s. 907",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Enligt 3 § godtrosförvärvslagen består ägarens rätt till egendom som har frånhänts honom genom bl.a. stöld även om den har förvärvats i god tro. Om ett godtrosförvärv har skett före ikraftträdandet av bestämmelsen, har dock ägarens rätt gått förlorad.",
+   "status": "olast"
+  },
+  "nja/2013s654": {
+   "namn": "Pälshäleriet (NJA 2013 s. 654)",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Påföljdsval och straffmätning vid förmögenhetsbrott (grovt häleri).",
+   "status": "olast"
+  },
+  "nja/2017s1053": {
+   "namn": "Det utlånade kontot (NJA 2017 s. 1053)",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Skadeståndsskyldighet vid penningtvättsbrott.",
+   "status": "olast"
+  },
+  "nja/2018s1010": {
+   "namn": "Penningtvättshjälpen I-III (NJA 2018 s. 1010)",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Penningtvättsbrott. Rubricering och straffvärdebedömning (I-III).",
+   "status": "olast"
+  },
+  "nja/2020s545": {
+   "namn": "15 000 kronor (NJA 2020 s. 545)",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Frågor om ansvar för penningtvättsförseelse enligt 6 § andra stycket lagen om straff för penningtvättsbrott och för brott enligt 7 § tredje stycket andra meningen samma lag.",
+   "status": "olast"
+  },
+  "nja/2020s703": {
+   "namn": "GPS-puckarna (NJA 2020 s. 703)",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Straffvärdebedömningen vid förberedelse till mord. Även fråga om ersättning till den offentlige försvararen.",
+   "status": "olast"
+  },
+  "nja/2021s570": {
+   "namn": "Värderingskostnaden (NJA 2021 s. 570)",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "En tilltalad åtalades för grovt häleri men dömdes för häleri av normalgraden. Domen har ansetts fällande vid tillämpning av 31 kap. 2 § RB. Den tilltalade har inte fått ersättning av allmänna medel för sin kostnad för egen bevisning.",
+   "status": "olast"
+  },
+  "nja/2023s162": {
+   "namn": "Myntkabinettet (NJA 2023 s. 162)",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Preskriptionstiden för en ägares anspråk på skadestånd mot den som sålt lösöre som påstås ha blivit stulet från ägaren ska räknas från dagen för försäljningen.",
+   "status": "olast"
+  },
+  "rh/1994:133": {
+   "namn": "RH 1994:133",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "En person som fått sig anvisad en stulen bil har gjort sig skyldig till tillgrepp när han tagit bilen i sin besittning. Tillika fråga om förverkande av villkorligt medgiven frihet när senare brottslighet framstår som lindrigare än den tidigare.",
+   "status": "olast"
+  },
+  "rh/1994:38": {
+   "namn": "RH 1994:38",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Val av skyddstillsyn med föreskrift om samhällstjänst som påföljd vid rån.",
+   "status": "olast"
+  },
+  "rh/1995:63": {
+   "namn": "RH 1995:63",
+   "lagrum": [
+    "9:6",
+    "9:7"
+   ],
+   "rubrik": "Eftersom åklagarens gärningsbeskrivning inte har ansetts omfatta åtal för s.k. näringshäleri har hovrätten inte kunnat pröva om en person begått detta brott, trots att åklagaren under huvudförhandlingen uppgett att åtalet avser denna form av häleri.",
+   "status": "olast"
+  },
+  "rh/1995:80": {
+   "namn": "RH 1995:80",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Cykel, som tillgripits från ägaren och därefter övergivits, har anträffats och omhändertagits av person, som insett att cykeln var stulen. Åtal för häleri alt. häleriförseelse har ogillats då cykeln bedömts utgöra hittegods varför omhändertagandet av den varit tillåtligt enligt hittegodslagens regler. - Då det i målet inte heller styrkts att den tilltalade gjort sig skyldig till olovligt förfogand",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Upphittad övergiven cykel: hittegods, åtal för häleri/häleriförseelse ogillat."
+  },
+  "rh/2008:46": {
+   "namn": "RH 2008:46",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Ett skogsföretag avverkade skog på en fastighet, vilket innebar ett intrång i den avverkningsrätt som ett annat skogsföretag hade till samma skog. Det avverkande företaget saknade vetskap om det andra företagets rätt, men hade klara indikationer på att det kunde ha en sådan rätt. Mot bakgrund av dessa indikationer och den företrädesordning som föreskrivits i 7 kap. 22 § jordabalken har det avverka",
+   "status": "olast"
+  },
+  "rh/2010:29": {
+   "namn": "RH 2010:29",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Efter det att en gärningsman begått ett fullbordat häleri för vilket preskription inträtt, har han vidtagit ytterligare hälerihandlingar avseende samma konstföremål. Frågan om preskription inträtt också för dessa senare handlingar har besvarats jakande.",
+   "status": "olast"
+  },
+  "rh/2011:57": {
+   "namn": "RH 2011:57",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "Fråga om straffvärde, påföljdsval och straffmätning vid olovlig befattning med falska pengar och häleribrottslighet som tar sikte på befattning med missfärgade sedlar som härrör från allvarlig tillgreppsbrottslighet.",
+   "status": "olast"
+  },
+  "rh/2021:25": {
+   "namn": "RH 2021:25",
+   "lagrum": [
+    "9:6"
+   ],
+   "rubrik": "En person har dömts för bl.a. fyra fall av häleri. Den stulna egendomen har anträffats på flera olika platser vid olika tidpunkter. Viss del av egendomen på de olika platserna har kunnat härledas till samma förbrott. Hovrätten har bedömt att befattningen med egendomen på var och en av de olika platserna ska utgöra olika häleribrott. Även fråga om rubricering och påföljd.",
+   "status": "olast"
+  },
+  "nja/2005s833": {
+   "namn": "NJA 2005 s. 833",
+   "lagrum": [
+    "9:6 a"
+   ],
+   "rubrik": "Osant intygande enligt 15 kap. 11 § brottsbalken som skett mot vederlag har ansetts kunna utgöra förbrott till penninghäleri.",
+   "status": "olast"
+  },
+  "nja/2009/not/55": {
+   "namn": "NJA 2009 not 55",
+   "lagrum": [
+    "9:6 a"
+   ],
+   "rubrik": "Framställning om utlämning av V.G. till Vitryssland.",
+   "status": "olast"
+  },
+  "nja/2017s1086": {
+   "namn": "Åklagarens andrahandsyrkande (NJA 2017 s. 1086)",
+   "lagrum": [
+    "9:6 a"
+   ],
+   "rubrik": "Rättegångsfel. Åklagaren har vid en huvudförhandling i hovrätten inte framställt ett i tingsrätten anfört alternativt gärningspåstående med ett anknutet enskilt anspråk. Med hänsyn till omständigheterna i målet har det ansetts att hovrätten genom materiell processledning borde ha klarlagt omfattningen av åklagarens talan.",
+   "status": "olast"
+  },
+  "rh/2008:86": {
+   "namn": "RH 2008:86",
+   "lagrum": [
+    "9:6 a"
+   ],
+   "rubrik": "En person har ställt sitt bankkonto till förfogande för annan på sätt som objektivt sett bedömts som penninghäleri, varefter tillgodohavanden som frånhänts tredje man genom brott överförts till bankkontot. Bankkontoinnehavaren har fällts till ansvar för penninghäleri eftersom han med hänsyn till omständigheterna måste ha misstänkt att fråga kunde vara om brottsligt förvärvade medel och har ansetts",
+   "status": "olast"
+  },
+  "nja/1991s498": {
+   "namn": "NJA 1991 s. 498",
+   "lagrum": [
+    "9:7"
+   ],
+   "rubrik": "Fråga om straffvärdet för olaga vapeninnehav avseende en Magnumrevolver. Tillämpning av bestämmelserna i 34 kap. 4 § andra st. brottsbalken om förverkande av del av villkorligt medgiven frihet.",
+   "status": "olast"
+  },
+  "nja/2002s17": {
+   "namn": "NJA 2002 s. 17",
+   "lagrum": [
+    "9:8"
+   ],
+   "rubrik": "Fråga om skadeståndsskyldighet på grund av oredligt förfarande vid kreditköp.",
+   "status": "olast"
+  },
+  "nja/2026s240": {
+   "namn": "Bankdirektörens intervjuer (NJA 2026 s. 240)",
+   "lagrum": [
+    "9:9"
+   ],
+   "rubrik": "Tillämpningen av tryckfrihetsförordningen och yttrandefrihetsgrundlagen vid åtal för svindleri avseende uttalanden som gjorts vid intervjuer i media.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Svindleri-åtal ogillat p.g.a. meddelarfrihet; bara slutet läst."
+  },
+  "ra/2010:6": {
+   "namn": "RÅ 2010 ref. 6",
+   "lagrum": [
+    "9:9"
+   ],
+   "rubrik": "Disciplinåtgärd har vidtagits mot en student vid högskola som vid skriftlig tentamen medfört ett hjälpmedel som studenten måste ha varit medveten om var otillåtet.",
+   "status": "olast"
+  },
+  "rh/1997:82": {
+   "namn": "RH 1997:82",
+   "lagrum": [
+    "9:9"
+   ],
+   "rubrik": "Fråga om grovt svindleri vid underlåtenhet att i delårsrapport informera om sidoavtal m.m.",
+   "status": "olast"
+  },
+  "nja/2003s295": {
+   "namn": "NJA 2003 s. 295",
+   "lagrum": [
+    "9:11"
+   ],
+   "rubrik": "Straffmätning i mål om försök till utpressning och grovt vapenbrott.",
+   "status": "olast"
+  },
+  "nja/2007s774": {
+   "namn": "NJA 2007 s. 774",
+   "lagrum": [
+    "9:11"
+   ],
+   "rubrik": "Åtal för förberedelse till grovt bedrägeri i form av befattning med fotografier av uttagsautomat och med hjälp av dessa framställd utrustning avsedd att avläsa information från användning av uttagsautomat. Fotografierna och avläsningsutrustningen har inte ansetts utgöra hjälpmedel för den planerade bedrägeribrottsligheten. Den tilltalade har inte heller tagit sådan befattning med avläsningsutrustn",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Ej befattning, ogillat; inte använt."
+  },
+  "nja/2009s300": {
+   "namn": "28 år i Sverige (NJA 2009 s. 300)",
+   "lagrum": [
+    "9:11"
+   ],
+   "rubrik": "Fråga om förutsättningarna för att en utlänning som varit bosatt här under mer än 25 år skall få utvisas på grund av brott.",
+   "status": "olast"
+  }
+ },
+ "forarbeten": {
+  "prop. 2016/17:131": "Grovt fordringsbedrägeri, s. 97: vidare krets, fullbordan när uppmaningarna avsänts.",
+  "prop. 2020/21:73": "Olovlig befattning med betalningsverktyg, s. 32–33.",
+  "prop. 2024/25:8": "Företagskapning, s. 87.",
+  "prop. 2024/25:129": "Utförselhäleri, s. 97.",
+  "prop. 2022/23:53": "Utpressning, s. 142: gränsen mot grovt brott opåverkad.",
+  "prop. 2025/26:218": "Höjda minimistraff i 9 kap., s. 191–192: gränsdragningen opåverkad."
+ }
+}

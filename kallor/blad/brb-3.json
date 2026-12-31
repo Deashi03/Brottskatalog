@@ -1,0 +1,2357 @@
+{
+ "kapitel": "BrB 3 kap.",
+ "register": "kallor/register-brb.json",
+ "gallrat": "2026-12-30",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till 3 kap. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa eller oklart vilken instans: får inte bära en fråga; olast = inte läst och därför inte använt i någon fråga. Bara avgöranden med status last får åberopas i frågorna.",
+ "fall": {
+  "nja/1985s510": {
+   "namn": "Skotten in i badrummet (NJA 1985 s. 510)",
+   "lagrum": [],
+   "rubrik": "Mord eller dråp? Tillika fråga om straffmätningen för mord.",
+   "status": "olast"
+  },
+  "nja/1987s33": {
+   "namn": "NJA 1987 s. 33",
+   "lagrum": [],
+   "rubrik": "Mord eller dråp?",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Flera kraftiga knivhugg i hjärttrakten mot en vän under ett gräl efter gemensamt rus, i besinningslöst raseri och under ett mycket kort förlopp utan grymhet: dråp."
+  },
+  "nja/1989s97": {
+   "namn": "NJA 1989 s. 97",
+   "lagrum": [],
+   "rubrik": "Mord eller dråp?",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Mannen dödade hustrun med över 30 stick- och skärsår. Förloppet var inte helt kortvarigt, hon värjde sig och var skyddslös. Hastigt mod och psykiska särdrag räckte inte: mord."
+  },
+  "nja/1990s370": {
+   "namn": "NJA 1990 s. 370",
+   "lagrum": [],
+   "rubrik": "I mål om ansvar för mord alternativt grov misshandel och vållande till annans död uppkommer fråga om bl a nödvärn vid försök till våldtäkt.",
+   "status": "olast"
+  },
+  "nja/1991s766": {
+   "namn": "NJA 1991 s. 766",
+   "lagrum": [],
+   "rubrik": "Synnerliga skäl för utvisning har ansetts föreligga i fråga om utlänning som gjort sig skyldig till två mordförsök. 4 kap 10 § 2 st utlänningslagen (1989:529). Vidare fråga om skadestånd för lidande samt sveda och värk.",
+   "status": "olast"
+  },
+  "nja/1992s541": {
+   "namn": "NJA 1992 s. 541",
+   "lagrum": [],
+   "rubrik": "Ersättning för lidande på grund av grov misshandel.",
+   "status": "olast"
+  },
+  "nja/1994s310": {
+   "namn": "Lägenhetsmordet i Sundbyberg (NJA 1994 s. 310)",
+   "lagrum": [],
+   "rubrik": "Mord eller dråp?",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Mannen ströp sin sambo under några minuter. Hon var skyddslös och närstående. Hastigt mod och svartsjuka räckte inte: mord."
+  },
+  "nja/1995s464": {
+   "namn": "NJA 1995 s. 464",
+   "lagrum": [],
+   "rubrik": "Mord eller dråp?",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "En 19-åring som utsatts för en allvarlig provokation dödade i okontrollerat ursinne med många knivhugg under ett par minuter: dråp (två justitieråd skiljaktiga)."
+  },
+  "nja/1995s48": {
+   "namn": "NJA 1995 s. 48",
+   "lagrum": [],
+   "rubrik": "Ett tillfälligt tillstånd av psykotisk karaktär, utlöst av alkoholberusning, har inte ansetts utgöra en allvarlig psykisk störning vid tillämpning av fängelseförbudet i 30 kap 6 § BrB.",
+   "status": "olast"
+  },
+  "nja/1996s27": {
+   "namn": "Skjutningen vid Stureplan (NJA 1996 s. 27)",
+   "lagrum": [],
+   "rubrik": "Fråga om personer som främjat gärningar, bestående i att annan med ett automatvapen skjutit ihjäl fyra människor och försökt skjuta ihjäl och därvid skadat många andra, handlat med uppsåt.",
+   "status": "olast"
+  },
+  "nja/1996s509": {
+   "namn": "NJA 1996 s. 509",
+   "lagrum": [],
+   "rubrik": "Fråga om påföljd för 16-åring som dömts för mord. Tillika fråga om skadestånd till den mördades anhöriga, som var bosatta utomlands.",
+   "status": "olast"
+  },
+  "nja/1998s162": {
+   "namn": "NJA 1998 s. 162",
+   "lagrum": [],
+   "rubrik": "Val av brottspåföljd för mord: fängelse eller överlämnande till rättspsykiatrisk vård?",
+   "status": "olast"
+  },
+  "nja/1998s310": {
+   "namn": "Sprängladdningen på skolan (NJA 1998 s. 310)",
+   "lagrum": [],
+   "rubrik": "Fråga om förutsättningar förelegat för rätt till kränkningsersättning. 1 kap 3 § skadeståndslagen.",
+   "status": "olast"
+  },
+  "nja/1998s86": {
+   "namn": "NJA 1998 s. 86",
+   "lagrum": [],
+   "rubrik": "Fråga i mål om ansvar för försök till mord om gärningsmannens uppsåt.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Strupgrepp tills kvinnan var i ett livshotande tillstånd, därefter släppte han: uppsåt att döda inte styrkt, grov misshandel i stället för försök till mord."
+  },
+  "nja/1999s531": {
+   "namn": "NJA 1999 s. 531",
+   "lagrum": [],
+   "rubrik": "Fråga om påföljden för mord.",
+   "status": "olast"
+  },
+  "nja/2000s521": {
+   "namn": "De presumerade psykiska besvären (NJA 2000 s. 521)",
+   "lagrum": [],
+   "rubrik": "Psykiska besvär, ersättningsgilla som sveda och värk, har med hänsyn till omständigheterna presumerats uppkomma hos vuxna syskon, vilka ej sammanbodde med den som bragts om livet genom uppsåtligt brott.",
+   "status": "olast"
+  },
+  "nja/2002s116": {
+   "namn": "NJA 2002 s. 116",
+   "lagrum": [],
+   "rubrik": "Mord eller dråp.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Mannen knivhögg hustrun i ett pressat och oplanerat läge, men utan provokation och mot en skyddslös närstående: mord."
+  },
+  "nja/2003s670": {
+   "namn": "Skottet mot säkerhetsdörren (NJA 2003 s. 670)",
+   "lagrum": [],
+   "rubrik": "I anledning av åtal för försök till mord m.m. uppkommer frågan om faran för brottets fullbordan varit utesluten på grund av tillfälliga omständigheter (23 kap. 1 § brottsbalken).",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Skott med olagligt vapen genom dörren mot okända som bröt sig in (polisen). Putativt nödvärn men uppenbart oförsvarligt: försök till dråp (två skiljaktiga)."
+  },
+  "nja/2004s479": {
+   "namn": "Femtonåringens knivhugg (NJA 2004 s. 479)",
+   "lagrum": [],
+   "rubrik": "Fråga om uppsåt att döda förelegat hos en femtonåring.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "En 15-åring gav tre knivhugg. Likgiltighetsuppsåt till döden kunde inte utan vidare antas hos en så ung person: grov misshandel, inte försök till dråp."
+  },
+  "nja/2004s702": {
+   "namn": "NJA 2004 s. 702",
+   "lagrum": [],
+   "rubrik": "Fråga om det föreligger tillräcklig utredning för att en tilltalad skall anses lida av allvarlig psykisk störning.",
+   "status": "olast"
+  },
+  "nja/2005s864": {
+   "namn": "NJA 2005 s. 864",
+   "lagrum": [],
+   "rubrik": "När det i ett brottmål efter huvudförhandlingens avslutande åberopats ny bevisning som bedöms kunna vara betydelsefull för utgången i målet, har det ansetts föreligga förutsättningar för att med stöd av bestämmelsen i 46 kap. 17 § rättegångsbalken besluta om ny huvudförhandling.",
+   "status": "olast"
+  },
+  "nja/2006s584": {
+   "namn": "NJA 2006 s. 584",
+   "lagrum": [],
+   "rubrik": "En offentlig försvarare överklagade tingsrättens dom utan att förete rättegångsfullmakt. Efter överklagandetidens utgång inkom den dömde med ett eget överklagande. Hovrättens beslut att därefter avvisa överklagandet har undanröjts på den grunden att den dömde med sitt överklagande måste uppfattas ha i efterhand godkänt försvararens åtgärd att överklaga.",
+   "status": "olast"
+  },
+  "nja/2007s194": {
+   "namn": "NJA 2007 s. 194",
+   "lagrum": [],
+   "rubrik": "Fråga om påföljden för mord.",
+   "status": "olast"
+  },
+  "nja/2007s574": {
+   "namn": "NJA 2007 s. 574",
+   "lagrum": [],
+   "rubrik": "Hinder har ansetts föreligga mot utlämning av en person till Albanien, eftersom det bedömts vara sannolikt att han där löper en allvarlig risk att utsättas för en behandling som strider mot artikel 3 Europakonventionen och inte kan få erforderligt skydd av de albanska myndigheterna. Vid detta förhållande har det ansetts att beslut om häktning inte skall bestå i utlämningsärendet.",
+   "status": "olast"
+  },
+  "nja/2008/not/21": {
+   "namn": "NJA 2008 not 21",
+   "lagrum": [],
+   "rubrik": "Framställning om utlämning till Vitryssland av V.K.",
+   "status": "olast"
+  },
+  "nja/2008/not/37": {
+   "namn": "NJA 2008 not 37",
+   "lagrum": [],
+   "rubrik": "Framställning om utlämning till Kosovo av V.T. (medborgare i Kosovo).",
+   "status": "olast"
+  },
+  "nja/2009s599": {
+   "namn": "Kronvittnet (NJA 2009 s. 599)",
+   "lagrum": [],
+   "rubrik": "Tillämpning av billighetsskälen enligt 29 kap. 5 § första stycket 3 och 8 brottsbalken vid påföljdsbestämning, särskilt frågan om den omständigheten att en tilltalad avslöjat medtilltalades delaktighet kan utgöra skäl för strafflindring.",
+   "status": "olast"
+  },
+  "nja/2011s627": {
+   "namn": "Polisbomberna (NJA 2011 s. 627)",
+   "lagrum": [],
+   "rubrik": "Förberedelse till brott. En samling föremål, avsedd att användas vid tillverkning av bomber med vilka brott skulle begås, har ansetts utgöra ett sådant hjälpmedel som avses i 23 kap. 2 § första stycket 2 brottsbalken. Även fråga om gärningsmannens uppsåt.",
+   "status": "olast"
+  },
+  "nja/2011s638": {
+   "namn": "Bevisprovokationen (NJA 2011 s. 638)",
+   "lagrum": [],
+   "rubrik": "Fråga om betydelsen av att den tilltalade vid en bevisprovokation som bedömts ha hotfulla inslag lämnat uppgifter som varit negativa för honom själv.",
+   "status": "olast"
+  },
+  "nja/2012s45": {
+   "namn": "Samurajsvärdet (NJA 2012 s. 45)",
+   "lagrum": [],
+   "rubrik": "Bedömningen av frågan om uppsåt när en gärning som har innefattat allvarligt våld har begåtts under självförvållat rus och under påverkan av en psykisk störning. Även fråga om inbillat nödvärn och nödvärnsexcess.",
+   "status": "olast"
+  },
+  "nja/2013s376": {
+   "namn": "Bajonettmordet (NJA 2013 s. 376)",
+   "lagrum": [],
+   "rubrik": "Straffmätning för mord.",
+   "status": "olast"
+  },
+  "nja/2013s75": {
+   "namn": "NJA 2013 s. 75",
+   "lagrum": [],
+   "rubrik": "Resning har beviljats till nackdel för en tidigare frikänd person som efter tolv år frivilligt och förbehållslöst har erkänt gärningen. Det har beaktats bl.a. att den nya berättelsen är förenlig med den bevisning som fanns i brottmålet. Fråga också om vem som är behörig att ansöka om resning.",
+   "status": "olast"
+  },
+  "nja/2015/not/11": {
+   "namn": "NJA 2015 not 11",
+   "lagrum": [],
+   "rubrik": "Riksåklagaren mot H.G. angående resning.",
+   "status": "olast"
+  },
+  "nja/2015s702": {
+   "namn": "Balkongmålet (NJA 2015 s. 702)",
+   "lagrum": [],
+   "rubrik": "Bevisvärdering i mål om försök till mord (fall från balkong).",
+   "status": "olast"
+  },
+  "nja/2016/not/9": {
+   "namn": "NJA 2016 not 9",
+   "lagrum": [],
+   "rubrik": "K.H. mot riksåklagaren, C.Y., P-E.Y. och M.Y. angående mord m.m.",
+   "status": "olast"
+  },
+  "nja/2016s262": {
+   "namn": "NJA 2016 s. 262",
+   "lagrum": [],
+   "rubrik": "Prövningstillstånd i Högsta domstolen har med stöd av 54 kap. 10 § andra stycket rättegångsbalken meddelats i ett mål där överklagandet skedde efter det att prövningstillstånd (prejudikatdispens) hade meddelats i huvudmålet men innan det målet avgjordes",
+   "status": "olast"
+  },
+  "nja/2016s3": {
+   "namn": "Mordstraffskalan (NJA 2016 s. 3)",
+   "lagrum": [],
+   "rubrik": "Straffet för mord. Fråga om den lagändring som år 2014 gjordes i 3 kap. 1 § brottsbalken har medfört att rättsläget förändrats (jfr NJA 2013 s. 376).",
+   "status": "olast"
+  },
+  "nja/2016s763": {
+   "namn": "Knivhugget mot mopedisten (NJA 2016 s. 763)",
+   "lagrum": [],
+   "rubrik": "Likgiltighetsuppsåt.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Knivhugg i ryggen på mopedist som dog. Utgången antecknad (synnerligen grov misshandel och grovt vållande till annans död) men skälen inte lästa i sin helhet: används inte."
+  },
+  "nja/2016s809": {
+   "namn": "Mordet i Solursparken (NJA 2016 s. 809)",
+   "lagrum": [],
+   "rubrik": "Gränsdragningen mellan mord och dråp. Straffmätningen vid mord.",
+   "status": "olast"
+  },
+  "nja/2017s1208": {
+   "namn": "Den schabloniserade anhörigersättningen (NJA 2017 s. 1208)",
+   "lagrum": [],
+   "rubrik": "Fråga om bestämmande av ersättning för sveda och värk som till följd av dödsfall åsamkats någon som stod den avlidne särskilt nära.",
+   "status": "olast"
+  },
+  "nja/2018s975": {
+   "namn": "Mordet vid återvinningsstationen (NJA 2018 s. 975)",
+   "lagrum": [],
+   "rubrik": "Påföljdsval vid mord. Eftersom brottet inte har begåtts under påverkan av allvarlig psykisk störning och förutsättningar för rättspsykiatrisk vård inte ansetts föreligga, har påföljden bestämts till fängelse. Även fråga om fängelsestraffets längd.",
+   "status": "olast"
+  },
+  "nja/2020s703": {
+   "namn": "GPS-puckarna (NJA 2020 s. 703)",
+   "lagrum": [],
+   "rubrik": "Straffvärdebedömningen vid förberedelse till mord. Även fråga om ersättning till den offentlige försvararen.",
+   "status": "olast"
+  },
+  "nja/2021s32": {
+   "namn": "Mordet med kökskniven (NJA 2021 s. 32)",
+   "lagrum": [],
+   "rubrik": "Straffet för mord. Frågor om förutsättningarna för fängelse på livstid och om straffmätning vid tidsbestämda straff.",
+   "status": "olast"
+  },
+  "nja/2021s377": {
+   "namn": "Mordet med brödkniven (NJA 2021 s. 377)",
+   "lagrum": [],
+   "rubrik": "Straffvärdebedömning och straffmätning vid tidsbestämt straff för mord. Även fråga om billighetshänsyn enligt 29 kap. 5 § brottsbalken.",
+   "status": "olast"
+  },
+  "nja/2021s583": {
+   "namn": "Mordet med hanteln (NJA 2021 s. 583)",
+   "lagrum": [],
+   "rubrik": "Straffet har bestämts till livstids fängelse vid mord på närstående",
+   "status": "olast"
+  },
+  "nja/2022s424": {
+   "namn": "Mordet i Husum (NJA 2022 s. 424)",
+   "lagrum": [],
+   "rubrik": "Resning. Ny DNA-bevisning har medfört att resning har beviljats till nackdel för en person som frikänts från ett åtal för mord.",
+   "status": "olast"
+  },
+  "nja/2022s675": {
+   "namn": "Förväxlingen (NJA 2022 s. 675)",
+   "lagrum": [],
+   "rubrik": "En person som har gett annan i uppdrag att begå ett mord har dömts för anstiftan av mord, trots att gärningsmannen på grund av förväxling dödat en annan person än det tilltänkta offret. Även fråga om den som har lämnat uppdraget kan dömas för, utöver anstiftan av mord på det faktiska offret, anstiftan av försök till mord på det tilltänkta offret.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Uppdrag att döda en viss person, utföraren dödade fel person av förväxling: uppdragsgivaren döms för anstiftan av mord på den som dödades, inte dessutom för anstiftan av försök till mord på den tilltänkte."
+  },
+  "nja/2023s29": {
+   "namn": "Mordet vid busshållplatsen (I) och Årsta torg (II) (NJA 2023 s. 29)",
+   "lagrum": [],
+   "rubrik": "Bevisvärdering i mål om mord och försök till mord (I och II) Målnr B 5952-21 (I) och B 2354-22 (II)",
+   "status": "olast"
+  },
+  "nja/2023s460": {
+   "namn": "Överskottspåståendet om skytten (NJA 2023 s. 460)",
+   "lagrum": [],
+   "rubrik": "Tolkning av begreppet annan gärning i 30 kap. 3 § rättegångsbalken.",
+   "status": "olast"
+  },
+  "nja/2024s36": {
+   "namn": "Dödsorsaken (NJA 2024 s. 36)",
+   "lagrum": [],
+   "rubrik": "Orsakssamband inom straffrätten. Det är tillräckligt att det handlande som läggs den tilltalade till last har utgjort en bidragande orsak till en effekt som krävs för straffansvar. Det krävs inte att handlandet varit den enda orsaken till följden eller att det varit huvudorsaken.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Omfattande trubbigt våld mot sambon under beaktansvärd tid, hon dog. Bidragande orsak räcker för orsakssamband, likgiltighetsuppsåt: mord."
+  },
+  "nja/2025s1167": {
+   "namn": "De tre sprängningarna (NJA 2025 s. 1167)",
+   "lagrum": [],
+   "rubrik": "Straffvärdebedömning med tillämpning av 29 kap. 2 a § brottsbalken avseende sprängningar som innefattat bland annat grov allmänfarlig ödeläggelse, försök till mord och medhjälp till grov allmänfarlig ödeläggelse. Sprängdåden har utgjort en del av en konflikt mellan grupper i ett kriminellt nätverk. Tre tilltalade har på olika sätt medverkat vid ett eller flera av sprängdåden.",
+   "status": "olast"
+  },
+  "nja/2025s1291": {
+   "namn": "Minnesstunderna (NJA 2025 s. 1291)",
+   "lagrum": [],
+   "rubrik": "Skadestånd till följd av dödsfall. Den högre schablonnivån vid ersättning för sveda och värk (allmän anhörigersättning) ska tillämpas vid uppsåtliga våldsbrott innefattande grov vårdslöshet som lett till döden. Även fråga om bestämmande av ersättning för begravningskostnader.",
+   "status": "olast"
+  },
+  "nja/2025s1339": {
+   "namn": "Flyktingens vapenbrott (NJA 2025 s. 1339)",
+   "lagrum": [],
+   "rubrik": "Utvisning på grund av brott när den dömde är flykting. Särskilt fråga om ett grovt vapenbrott utgör ett sådant synnerligen grovt brott som avses i utlänningslagen.",
+   "status": "olast"
+  },
+  "nja/2025s233": {
+   "namn": "Mordet i Hagalund (NJA 2025 s. 233)",
+   "lagrum": [],
+   "rubrik": "När en omyndig ung lagöverträdare döms för brott med ett straffvärde motsvarande livstids fängelse bör ungdomsreduktionen beräknas med utgångspunkt i ett fängelsestraff om arton år. Det finns emellertid härutöver utrymme att i skärpande riktning ta hänsyn till omständigheterna vid brottet och till att personen döms för ytterligare allvarlig brottslighet.",
+   "status": "olast"
+  },
+  "nja/2026s265": {
+   "namn": "”Skotten i Jordbro” (I) och ”Den översvämmade skolan” (II) (NJA 2026 s. 265)",
+   "lagrum": [],
+   "rubrik": "Frågor om barns skadeståndsansvar för brottsliga gärningar (I och II).",
+   "status": "olast"
+  },
+  "nja/2026s307": {
+   "namn": "Utvisning och anknytning III (NJA 2026 s. 307)",
+   "lagrum": [],
+   "rubrik": "Förutsättningar för utvisning på grund av brott när den dömde har bott i Sverige sedan födseln.",
+   "status": "olast"
+  },
+  "nja/2026s57": {
+   "namn": "Mordstämplingen (NJA 2026 s. 57)",
+   "lagrum": [],
+   "rubrik": "Stämpling till mord genom att någon sänt eller på liknande sätt gjort ett meddelande tillgängligt för en krets oidentifierade personer för att få tag på någon som är beredd att åta sig ett uppdrag att utföra ett mord.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Meddelande i chattgrupper inriktade på kriminalitet om att en utförare söktes mot betalning, med konkreta mordplaner: stämpling till mord."
+  },
+  "rh/1993:10": {
+   "namn": "RH 1993:10",
+   "lagrum": [],
+   "rubrik": "En 15-årig pojke, som gjort sig skyldig till mord, har överlämnats till vård inom socialtjänsten.",
+   "status": "olast"
+  },
+  "rh/1996:69": {
+   "namn": "RH 1996:69",
+   "lagrum": [],
+   "rubrik": "Fråga om ansvar för s.k. dödshjälp. Ett åtal för dråp har ogillats eftersom den åtalades handlande inte inneburit annat än att hon möjliggjort för annan person att vidta de åtgärder som ledde till den personens död.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Modern lade fram tabletter åt sin svårt sjuka dotter, som själv svalde dem av fri vilja: medhjälp till självmord, inte straffbart, åtalet för dråp ogillades."
+  },
+  "rh/1997:1": {
+   "namn": "RH 1997:1",
+   "lagrum": [],
+   "rubrik": "Det s.k. Kodemordet: Gärningsman som var drygt 18 år gammal, har dömts för mord och försök till misshandel till fängelse 8 år medan gärningsman, som var knappt 18 år gammal har dömts för grov misshandel, försök till grov misshandel, olaga tvång och grovt våld till fängelse tio månader. Regeln i 29 kap. 2 § 7 brottsbalken har inte ansetts direkt tillämplig. - Ansvar har utdömts för underlåtenhet at",
+   "status": "olast"
+  },
+  "rh/1998:104": {
+   "namn": "RH 1998:104",
+   "lagrum": [],
+   "rubrik": "Målsägande i mål om åtal för försök till dråp har i tidigare mål dömts för brott vid samma tillfälle - stöld och försök till misshandel - riktade mot den nu tilltalade. Målsägandena har ansetts inte ha behov av målsägandebiträde.",
+   "status": "olast"
+  },
+  "rh/1998:55": {
+   "namn": "RH 1998:55",
+   "lagrum": [],
+   "rubrik": "Mord eller dråp? Även fråga om straffmätning för mord.",
+   "status": "olast"
+  },
+  "rh/1998:69": {
+   "namn": "RH 1998:69",
+   "lagrum": [],
+   "rubrik": "Förberedelse, respektive stämpling till mord. Frågan om fara för brottets fullbordan varit endast ringa har besvarats nekande. Åtalen har följaktligen bifallits.",
+   "status": "last",
+   "last": "domskälen",
+   "slutsats": "Två intagna beslutade i samråd att en person skulle mördas, den ene skaffade vapen: stämpling respektive förberedelse till mord. Inte använd i frågorna."
+  },
+  "rh/1998:8": {
+   "namn": "RH 1998:8",
+   "lagrum": [],
+   "rubrik": "Gärningsmän, 16 och 17 år gamla, har dömts för mord och olaga hot, grovt brott, till fängelse tre år och sex månader respektive fyra år.",
+   "status": "olast"
+  },
+  "rh/1999:86": {
+   "namn": "RH 1999:86",
+   "lagrum": [],
+   "rubrik": "Frågor om nödvärn, brottsrubricering och straffmätning vid uppsåtligt dödande. Även fråga om underlåtenhet att avslöja brott och om skyddande av brottsling.",
+   "status": "olast"
+  },
+  "rh/2000:37": {
+   "namn": "RH 2000:37",
+   "lagrum": [],
+   "rubrik": "Vådaskott eller uppsåtligt dödande?",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Tre medvetna skott med avsågat jaktgevär på nära håll in i en bil mot en försvarslös person: mord, inte mindre grovt (två skiljaktiga om när uppsåtet uppkom)."
+  },
+  "rh/2002:25": {
+   "namn": "RH 2002:25",
+   "lagrum": [],
+   "rubrik": "Målsägande har ej ansetts behörig att överklaga en brottmålsdom till den tilltalades förmån.",
+   "status": "olast"
+  },
+  "rh/2002:30": {
+   "namn": "RH 2002:30",
+   "lagrum": [],
+   "rubrik": "Bevisvärdering i mordmål. Förutsättningarna för överlämnande till rättspsykiatrisk vård. Ersättning åt offentlig försvarare.",
+   "status": "olast"
+  },
+  "rh/2003:64": {
+   "namn": "RH 2003:64",
+   "lagrum": [],
+   "rubrik": "Påföljden för en 81-årig man som gjort sig skyldig till mord har av hovrätten bestämts till fängelse sju år.",
+   "status": "olast"
+  },
+  "rh/2004:63": {
+   "namn": "RH 2004:63",
+   "lagrum": [],
+   "rubrik": "Fråga i mål där en kvinna i anslutning till födseln dödat sitt nyfödda barn om gärningen skall bedömas som mord eller barnadråp.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Kvinna födde ensam hemma och dödade barnet i mycket nära anslutning till förlossningen, i svårt trångmål: barnadråp, inte mord."
+  },
+  "rh/2004:71": {
+   "namn": "RH 2004:71",
+   "lagrum": [],
+   "rubrik": "Mord. Två män på flykt undan polisen tog sig fram till ett hus som beboddes av två makar och hotade mannen i huset med vapen i avsikt att tillskansa sig makarnas bil. Därpå uppstod en kamp mellan den hotade och en av gärningsmännen, som höll i ett gevär. Under kampen gick ett skott av som orsakade den hotade mannens död. Gärningsmannen har befunnits ha haft uppsåt att döda. Även fråga om den andre",
+   "status": "olast"
+  },
+  "rh/2006:28": {
+   "namn": "RH 2006:28",
+   "lagrum": [],
+   "rubrik": "Påföljden för mord. Tidsbestämt straff eller livstidsstraff.",
+   "status": "olast"
+  },
+  "rh/2008:17": {
+   "namn": "RH 2008:17",
+   "lagrum": [],
+   "rubrik": "Fråga om val mellan tidsbestämt och livstidsstraff för mord. Omständigheterna vid brottet har ansetts vara så försvårande som krävs för att döma till livstids fängelse.",
+   "status": "olast"
+  },
+  "rh/2010:2": {
+   "namn": "RH 2010:2",
+   "lagrum": [],
+   "rubrik": "Fråga om straffmätning för mord.",
+   "status": "olast"
+  },
+  "rh/2010:41": {
+   "namn": "RH 2010:41",
+   "lagrum": [],
+   "rubrik": "Påföljden för mord och grovt vapenbrott har bestämts till fängelse 18 år.",
+   "status": "olast"
+  },
+  "rh/2010:64": {
+   "namn": "RH 2010:64",
+   "lagrum": [],
+   "rubrik": "Fråga om straffmätning för mord.",
+   "status": "olast"
+  },
+  "rh/2011:69": {
+   "namn": "RH 2011:69",
+   "lagrum": [],
+   "rubrik": "Hovrätten har bestämt påföljden för mord och olaga tvång till fängelse på livstid.",
+   "status": "olast"
+  },
+  "rh/2011:71": {
+   "namn": "RH 2011:71",
+   "lagrum": [],
+   "rubrik": "Straffmätning för mord, dråp och försök till dessa brott - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2011:72": {
+   "namn": "RH 2011:72",
+   "lagrum": [],
+   "rubrik": "Straffmätning för mord, dråp och försök till dessa brott - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2011:73": {
+   "namn": "RH 2011:73",
+   "lagrum": [],
+   "rubrik": "Straffmätning för mord, dråp och försök till dessa brott - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2011:74": {
+   "namn": "RH 2011:74",
+   "lagrum": [],
+   "rubrik": "Straffmätning för mord, dråp och försök till dessa brott - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2011:75": {
+   "namn": "RH 2011:75",
+   "lagrum": [],
+   "rubrik": "Straffmätning för mord, dråp och försök till dessa brott - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2011:76": {
+   "namn": "RH 2011:76",
+   "lagrum": [],
+   "rubrik": "Straffmätning för mord, dråp och försök till dessa brott - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2011:77": {
+   "namn": "RH 2011:77",
+   "lagrum": [],
+   "rubrik": "Straffmätning för mord, dråp och försök till dessa brott - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2011:78": {
+   "namn": "RH 2011:78",
+   "lagrum": [],
+   "rubrik": "Straffmätning för mord, dråp och försök till dessa brott - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2011:79": {
+   "namn": "RH 2011:79",
+   "lagrum": [],
+   "rubrik": "Straffmätning för mord, dråp och försök till dessa brott - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2011:80": {
+   "namn": "RH 2011:80",
+   "lagrum": [],
+   "rubrik": "Straffmätning för mord, dråp och försök till dessa brott - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2011:81": {
+   "namn": "RH 2011:81",
+   "lagrum": [],
+   "rubrik": "Straffmätning för mord, dråp och försök till dessa brott - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2011:82": {
+   "namn": "RH 2011:82",
+   "lagrum": [],
+   "rubrik": "Straffmätning för mord, dråp och försök till dessa brott - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2011:83": {
+   "namn": "RH 2011:83",
+   "lagrum": [],
+   "rubrik": "Straffmätning för mord, dråp och försök till dessa brott - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2011:84": {
+   "namn": "RH 2011:84",
+   "lagrum": [],
+   "rubrik": "Straffmätning för mord, dråp och försök till dessa brott - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2011:85": {
+   "namn": "RH 2011:85",
+   "lagrum": [],
+   "rubrik": "Straffmätning för mord, dråp och försök till dessa brott - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2011:86": {
+   "namn": "RH 2011:86",
+   "lagrum": [],
+   "rubrik": "Straffmätning för mord, dråp och försök till dessa brott - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2011:87": {
+   "namn": "RH 2011:87",
+   "lagrum": [],
+   "rubrik": "Straffmätning för mord, dråp och försök till dessa brott - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2011:88": {
+   "namn": "RH 2011:88",
+   "lagrum": [],
+   "rubrik": "Straffmätning för mord, dråp och försök till dessa brott - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2011:89": {
+   "namn": "RH 2011:89",
+   "lagrum": [],
+   "rubrik": "Straffmätning för mord, dråp och försök till dessa brott - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2011:90": {
+   "namn": "RH 2011:90",
+   "lagrum": [],
+   "rubrik": "Straffmätning för mord, dråp och försök till dessa brott - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2011:91": {
+   "namn": "RH 2011:91",
+   "lagrum": [],
+   "rubrik": "Straffmätning för mord, dråp och försök till dessa brott - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2011:92": {
+   "namn": "RH 2011:92",
+   "lagrum": [],
+   "rubrik": "Straffmätning för mord, dråp och försök till dessa brott - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2011:93": {
+   "namn": "RH 2011:93",
+   "lagrum": [],
+   "rubrik": "Straffmätning för mord, dråp och försök till dessa brott - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2014:46": {
+   "namn": "RH 2014:46",
+   "lagrum": [],
+   "rubrik": "Betydelsen vid straffmätningen av den tilltalades höga ålder. Påföljden för en 77-årig man som gjort sig skyldig till mord har bestämts till fängelse tio år.",
+   "status": "olast"
+  },
+  "rh/2015:40": {
+   "namn": "RH 2015:40",
+   "lagrum": [],
+   "rubrik": "Tilltalad har dömts för anstiftan av mord till livstids fängelse. I målet har bl.a. uppkommit frågor om medverkansansvar, om gärningsbeskrivningen varit tillräckligt konkretiserad samt om vilken inverkan på prövningen ett tidigare mot annan person ogillat mordåtal för samma gärning skulle få.",
+   "status": "olast"
+  },
+  "rh/2018:14": {
+   "namn": "RH 2018:14",
+   "lagrum": [],
+   "rubrik": "Synnerliga skäl har bedömts föreligga för att bestämma påföljden till livstids fängelse för en person som begått dubbelmord under påverkan av en allvarlig psykisk störning (30 kap. 6 § brottsbalken).",
+   "status": "olast"
+  },
+  "rh/2024:4": {
+   "namn": "RH 2024:4",
+   "lagrum": [],
+   "rubrik": "I ett mål om ansvar för underlåtenhet att avslöja brott har invändning bl.a. gjorts om att brottet inte hade kunnat avslöjas utan fara för anmälaren eller någon annan med hänsyn till att gärningen har begåtts i en gängkontext. Fråga om vilka krav som kan ställas på åklagarens bevisning vid en sådan invändning.",
+   "status": "olast"
+  },
+  "rh/2025:31": {
+   "namn": "RH 2025:31",
+   "lagrum": [],
+   "rubrik": "Fråga om påföljdsbestämning i mål angående stämpling till mord.",
+   "status": "olast"
+  },
+  "nja/1983s131": {
+   "namn": "NJA 1983 s. 131",
+   "lagrum": [],
+   "rubrik": "Fråga om utvisning av en för bl a försök till dråp dömd utländsk medborgare, som vistats här i riket sedan han som femtonåring kom hit år 1970. 40 och 41 §§ utlänningslagen.",
+   "status": "olast"
+  },
+  "nja/1985s757": {
+   "namn": "NJA 1985 s. 757",
+   "lagrum": [],
+   "rubrik": "En yngling, som med knivhugg orsakat en annan mans död, har ansetts ha vid huggen i vart fall varit helt likgiltig för om denne skulle dö eller ej, och han har därför fällts till ansvar för uppsåtligt dödande samt dömts för dråp. Påföljden för ynglingen, som dömdes även för grov misshandel vid ett annat tillfälle och vid brottens begående var 17 år men vid tiden för HD:s dom fyllt 18 år, har med h",
+   "status": "olast"
+  },
+  "nja/1990s175": {
+   "namn": "NJA 1990 s. 175",
+   "lagrum": [],
+   "rubrik": "Straffrihetsregeln i 17 kap 11 § 3 st BrB.",
+   "status": "olast"
+  },
+  "nja/1991s203": {
+   "namn": "NJA 1991 s. 203",
+   "lagrum": [],
+   "rubrik": "En utlänning, som har flyktingförklaring, har gjort sig skyldig till försök till dråp. I mål om utvisning har brottet ansetts som ett sådant synnerligen grovt brott som avses i 4 kap 10 § 3 st utlänningslagen (1989:529).",
+   "status": "olast"
+  },
+  "nja/1992s474": {
+   "namn": "NJA 1992 s. 474",
+   "lagrum": [],
+   "rubrik": "Två män har dömts som gärningsmän för dråp genom knivhugg - mot invändningar om nödvärn och bristande uppsåt att döda - fastän det inte kunnat fastställas vem av dem som utdelat det dödande knivhugget och inte heller att den ene alls använt kniv.",
+   "status": "olast"
+  },
+  "nja/1994s545": {
+   "namn": "NJA 1994 s. 545",
+   "lagrum": [],
+   "rubrik": "Sådant rättegångsfel som avses i 51 kap 28 § RB har ansetts ha förekommit i HovR:n, när en nämndeman deltagit i fortsatt huvudförhandling endast per telefon. Felet har emellertid med hänsyn till omständigheterna inte kunnat antas ha inverkat på målets utgång, varför HovR:ns dom inte har undanröjts.",
+   "status": "olast"
+  },
+  "nja/1995s661": {
+   "namn": "NJA 1995 s. 661",
+   "lagrum": [],
+   "rubrik": "Vid rånförsök mot butik har en medhjälpare till butiksägaren, B, skjutit två skott med en pistol och skadat en av deltagarna i rånet, K. 1. Hovrätten har ansett B ha befunnit sig i en nödvärnssituation men fällt honom till ansvar på grund av att hans handlande varit uppenbart oförsvarligt och att det saknats förutsättningar för ansvarsfrihet på grund av nödvärnsexcess. Riksåklagaren överklagade do",
+   "status": "olast"
+  },
+  "nja/2004s26": {
+   "namn": "Anhörigersättningen vid uppsåtligt dödande (NJA 2004 s. 26)",
+   "lagrum": [],
+   "rubrik": "Fråga om bestämmande av ersättning för personskada som till följd av dödsfall åsamkats någon som stod den avlidne särskilt nära.",
+   "status": "olast"
+  },
+  "nja/2005s237": {
+   "namn": "NJA 2005 s. 237",
+   "lagrum": [],
+   "rubrik": "En person som uppsåtligen huggit en annan i bröstet med kniv och åtalats för mord har invänt att han handlat i nödvärn eftersom han angripits av den andre med kniv. Fråga om gärningen varit uppenbart oförsvarlig och om den tilltalade svårligen kunnat besinna sig. Även fråga om den som hade ett fast förhållande och fått ett barn med den avlidne skall anses ha stått den avlidne särskilt nära och där",
+   "status": "olast"
+  },
+  "nja/2006s181": {
+   "namn": "Anhörigersättning vid mordförsök (NJA 2006 s. 181)",
+   "lagrum": [],
+   "rubrik": "När en person genom uppsåtligt våld tillfogats skador som medfört att han befunnit sig i ett livshotande tillstånd under inte obetydlig tid, har skadestånd för personskada i form av psykiska besvär ansetts kunna utgå till den som står personen särskilt nära.",
+   "status": "olast"
+  },
+  "nja/2011s563": {
+   "namn": "NJA 2011 s. 563",
+   "lagrum": [],
+   "rubrik": "Bestämmelsen i 1 kap. 2 § andra stycket brottsbalken om självförvållat rus och liknande tillstånd har ansetts inte innebära att de krav på uppsåt som annars gäller för ansvar ska efterges. (Jfr NJA 1973 s. 590)",
+   "status": "last",
+   "last": "domskälen",
+   "slutsats": "Berusad person gav två personer knivhugg med stor kökskniv: grov misshandel, inte försök till dråp. Inte använd i frågorna."
+  },
+  "nja/2021s1038": {
+   "namn": "Eget uppträdande och kränkningsersättning (I-II) (NJA 2021 s. 1038)",
+   "lagrum": [],
+   "rubrik": "T 4558-21 (I) och T 6358-20 (II) Kränkningsersättning. Betydelsen av ett medvetet risktagande hos den skadelidande för rätten till ersättning och för ersättningens storlek (I). Bestämning av ersättningens storlek när den skadelidande har provocerat fram kränkningen (II).",
+   "status": "olast"
+  },
+  "nja/2023s1156": {
+   "namn": "Utlämning och dubbel straffbarhet III (NJA 2023 s. 1156)",
+   "lagrum": [],
+   "rubrik": "Utlämning för brott. Högsta domstolens prövning enligt 10 § utlämningslagen av om preskription skulle ha inträtt enligt svensk rätt ska utgå från lagens innehåll vid tidpunkten för prövningen, vilket innebär att eventuella övergångsbestämmelser inte ska tillämpas.",
+   "status": "olast"
+  },
+  "rh/1993:120": {
+   "namn": "RH 1993:120",
+   "lagrum": [],
+   "rubrik": "Frågor om nödvärnsrätt och nödvärnsexcess samt straffmätning i mål angående dråp m.m.",
+   "status": "olast"
+  },
+  "rh/2000:88": {
+   "namn": "RH 2000:88",
+   "lagrum": [],
+   "rubrik": "Fråga om adekvat kausalitet i mål angående dråp.",
+   "status": "olast"
+  },
+  "rh/2001:38": {
+   "namn": "RH 2001:38",
+   "lagrum": [],
+   "rubrik": "En person dömdes för försök till dråp. Gärningarna riktades mot två polismän som hade ingripit för att hindra denne från att begå självmord genom att kasta sig ut från en byggnadsställning. Den tilltalade ansågs ha begått brotten under påverkan av en allvarlig psykisk störning - ett kortvarigt psykotiskt tillstånd utlöst av rus, s.k. patologiskt rus - men inte lida av någon sådan störning vid doms",
+   "status": "olast"
+  },
+  "rh/2008:90": {
+   "namn": "RH 2008:90",
+   "lagrum": [],
+   "rubrik": "Fråga i det s.k. Rödebymålet om tilltalad varit i sådan grad medveten om sitt handlande att uppsåt kan ha förelegat. Tillika frågor om nödvärn och om förutsättningarna för att förklara tilltalad fri från påföljd.",
+   "status": "olast"
+  },
+  "nja/1981s982": {
+   "namn": "NJA 1981 s. 982",
+   "lagrum": [],
+   "rubrik": "Myndighet som förvarar en allmän handling har inte rätt att föra talan mot beslut av domstol enligt 23 kap 14 § och 38 kap 8 § RB att handlingen skall tillhandahållas vid förundersökning.",
+   "status": "olast"
+  },
+  "rh/1993:128": {
+   "namn": "RH 1993:128",
+   "lagrum": [],
+   "rubrik": "Fråga om samhällstjänst som brottspåföljd vid våld mot tjänsteman.",
+   "status": "olast"
+  },
+  "ad/1993:140": {
+   "namn": "AD 1993 nr 140",
+   "lagrum": [],
+   "rubrik": "Fråga om avskedande enligt 11 kap. 1 § lagen om offentlig anställning av en polisman som under tjänsteutövning misshandlat en liggande och fängslad person genom några sparkar på kroppen och på benen.",
+   "status": "olast"
+  },
+  "ad/1995:42": {
+   "namn": "AD 1995 nr 42",
+   "lagrum": [],
+   "rubrik": "En polisman har dömts för misshandel av en omhändertagen person till fängelse två månader. Arbetsdomstolen har funnit att det enligt lagen (1976:600) om offentlig anställning har förelegat grund för att avskeda honom.",
+   "status": "olast"
+  },
+  "ad/1999:39": {
+   "namn": "AD 1999 nr 39",
+   "lagrum": [],
+   "rubrik": "En kock, anställd hos ett bolag som bedriver restaurangverksamhet på en flygplats, blir efter säkerhetskontroll av Luftfartsverket bedömd som olämplig ur säkerhetssynpunkt och får inte längre bedriva verksamhet på flygplatsen. Med anledning därav säger bolaget upp honom och stänger av honom från arbetet. Vid prövning av om anställningen respektive avstängningen interimistiskt skall upphöra uppkomm",
+   "status": "olast"
+  },
+  "ad/2000:17": {
+   "namn": "AD 2000 nr 17",
+   "lagrum": [],
+   "rubrik": "En anställd hos ett bolag, som bedriver restaurangverksamhet på en flygplats, blir efter säkerhetsprövning av Luftfartsverket bedömd som olämplig från säkerhetssynpunkt och får inte längre anlitas i verksamhet på flygplatsen. Luftfartsverkets beslut, som inte får överklagas, får till följd att den anställde blir uppsagd. Vid prövning av frågan huruvida saklig grund för uppsägningen förelegat, har ",
+   "status": "olast"
+  },
+  "ad/2005:35": {
+   "namn": "AD 2005 nr 35",
+   "lagrum": [],
+   "rubrik": "Arbetsdomstolen har funnit att en arbetstagare gjort sig skyldig till misshandel som inte är obetydlig. Händelsen utspelade sig på en taklagsfest som varken var anordnad av arbetsgivaren eller hölls i arbetsgivarens lokaler. Den ägde rum utanför arbetstid och riktade sig mot en person som var anställd hos arbetsgivarens underentreprenör. Fråga huruvida händelsen har haft sådant samband med anställ",
+   "status": "olast"
+  },
+  "ad/2009:23": {
+   "namn": "AD 2009 nr 23",
+   "lagrum": [],
+   "rubrik": "En polisman med närmare 40 års anmärkningsfri tjänst inom polisen har blivit avskedad sedan han dömts för misshandel av två ungdomar i samband med ett ingripande i tjänsten. Arbetsdomstolen har funnit att det förelegat laglig grund för avskedandet.",
+   "status": "olast"
+  },
+  "nja/1982s143": {
+   "namn": "NJA 1982 s. 143",
+   "lagrum": [],
+   "rubrik": "Försök till olaga tvång som är grovt? 4 kap 4 och 10 §§ BrB. - Tillika fråga om tillämpning av 33 kap 9 § BrB.",
+   "status": "olast"
+  },
+  "nja/1982s198": {
+   "namn": "NJA 1982 s. 198",
+   "lagrum": [],
+   "rubrik": "Utländsk medborgare som vistats i Sverige i 15 år och sedan sex år var innehavare av tjänst som lärare har fällts till ansvar för koppleri, misshandel och olaga hot. Vid tiden för lagföringen var frågan huruvida läraren i händelse av fällande dom skulle bli uppsagd från sin anställning ännu inte slutligt avgjord. Vid påföljdsbestämningen har 33 kap 9 § BrB tillämpats. - Tillika fråga huruvida synn",
+   "status": "olast"
+  },
+  "nja/1982s675": {
+   "namn": "NJA 1982 s. 675",
+   "lagrum": [],
+   "rubrik": "Fråga om påföljd för misshandel som begåtts av en 18-åring.",
+   "status": "olast"
+  },
+  "nja/1983s491": {
+   "namn": "NJA 1983 s. 491",
+   "lagrum": [],
+   "rubrik": "Möjligheten enligt 28 kap 3 § BrB att förena dom på skyddstillsyn med fängelse har ansetts ej böra komma till användning vid rattfylleri jämte annan mindre allvarlig brottslighet.",
+   "status": "olast"
+  },
+  "nja/1983s500": {
+   "namn": "NJA 1983 s. 500",
+   "lagrum": [],
+   "rubrik": "17-åring har dömts till skyddstillsyn jämte dagsböter för grov misshandel och misshandel, vilka brott begåtts när han var 16 år.",
+   "status": "olast"
+  },
+  "nja/1984s137": {
+   "namn": "NJA 1984 s. 137",
+   "lagrum": [],
+   "rubrik": "Fråga om påföljd för misshandel, som föreståndare för sjukhusavdelning för psykiskt sjuka förövat mot där intagna patienter.",
+   "status": "olast"
+  },
+  "nja/1984s641": {
+   "namn": "NJA 1984 s. 641",
+   "lagrum": [],
+   "rubrik": "Tilltalad har ansetts enligt 31 kap 2 § RB berättigad till ersättning av allmänna medel för kostnader för privat försvarare i högre rätt, när denna, utan att ogilla åtalet, har meddelat en dom som enligt 31 kap 10 § RB inte skall anses som fällande (I och II). Den tilltalade, som fullföljt talan mot HovR:ns dom endast i kostnadsfrågan, har tillerkänts ersättning av allmänna medel för sina rättegån",
+   "status": "olast"
+  },
+  "nja/1984s918": {
+   "namn": "NJA 1984 s. 918",
+   "lagrum": [],
+   "rubrik": "Tillämpning av bestämmelserna i andra och tredje meningen av 51 kap 25 § RB.",
+   "status": "olast"
+  },
+  "nja/1984s922": {
+   "namn": "NJA 1984 s. 922",
+   "lagrum": [],
+   "rubrik": "Tre ynglingar, som har färdats i bil, har gjort sig skyldiga till misshandel av fotgängare. Fråga huruvida bilens förare på grund av sin åtgärd att stanna bilen skall fällas till ansvar för medhjälp till misshandeln. Dessutom fråga huruvida en annan yngling, som följt med i bilen, har gjort sig skyldig till s k psykisk medhjälp.",
+   "status": "olast"
+  },
+  "nja/1986s324": {
+   "namn": "NJA 1986 s. 324",
+   "lagrum": [],
+   "rubrik": "Synnerliga skäl har ansetts ej föreligga för utvisning av finländsk medborgare, som fällts till ansvar för grov misshandel och misshandel, när han varit bosatt i Sverige i mer än fem år. 41 § utlänningslagen (1980:376).",
+   "status": "olast"
+  },
+  "nja/1987s459": {
+   "namn": "Tjänstemannens straff (NJA 1987 s. 459)",
+   "lagrum": [],
+   "rubrik": "Resningsärende. Det har ansetts felaktigt att låta den omständigheten att en gärningsman är offentlig tjänsteman inverka på straffmätningen, när brottet inte har haft något samband med hans ställning. Fråga huruvida straffmätning i strid mot denna princip inneburit en uppenbart lagstridig rättstillämpning.",
+   "status": "olast"
+  },
+  "nja/1988s156": {
+   "namn": "NJA 1988 s. 156",
+   "lagrum": [],
+   "rubrik": "Val av påföljd för misshandel mot hustru.",
+   "status": "olast"
+  },
+  "nja/1988s55": {
+   "namn": "NJA 1988 s. 55",
+   "lagrum": [],
+   "rubrik": "Fråga om påföljd för misshandelsbrott som begåtts av två ungdomar som vid tidpunkten för domen var 18 år respektive 17 år.",
+   "status": "olast"
+  },
+  "nja/1988s586": {
+   "namn": "Äppelkastningen (NJA 1988 s. 586)",
+   "lagrum": [],
+   "rubrik": "Fråga om lärare vid utövning av sin tillsynsplikt gjort sig skyldig till ringa misshandel.",
+   "status": "olast"
+  },
+  "nja/1989s374": {
+   "namn": "NJA 1989 s. 374",
+   "lagrum": [],
+   "rubrik": "Att kalla en person av främmande etniskt ursprung för \"jävla svartskalle\" har bedömts som förolämpning enligt 5 kap 3 § 1 st BrB. Den kränkte har ansetts berättigad till skadestånd för lidande jämlikt 1 kap 3 § skadeståndslagen. Vid bestämmande av skadeståndets storlek har beaktats bl a att yttrandet strider mot en grundläggande samhällsvärdering om alla människors lika värde oavsett ras, hudfärg ",
+   "status": "olast"
+  },
+  "nja/1990s361": {
+   "namn": "NJA 1990 s. 361",
+   "lagrum": [],
+   "rubrik": "Sedan åtal väckts för misshandel, har fråga uppkommit huruvida den tilltalade kan fällas till ansvar för ofredande och vållande till kroppsskada utan att åtalet justerats. 30 kap 3 § RB.",
+   "status": "olast"
+  },
+  "nja/1990s521": {
+   "namn": "NJA 1990 s. 521",
+   "lagrum": [],
+   "rubrik": "Fråga om påföljd vid icke ringa misshandel.",
+   "status": "olast"
+  },
+  "nja/1990s776": {
+   "namn": "NJA 1990 s. 776",
+   "lagrum": [],
+   "rubrik": "Grov misshandel? - Tillika fråga huruvida hotelser som uttalats sedan misshandel avslutats skulle anses som ett särskilt brott (olaga hot) vid sidan av denna misshandel.",
+   "status": "last",
+   "last": "domskälen",
+   "slutsats": "Knytnävsslag och huvudet tryckt under vatten, lindriga skador: inte grov misshandel. Äldre praxis: används inte."
+  },
+  "nja/1990s84": {
+   "namn": "NJA 1990 s. 84",
+   "lagrum": [],
+   "rubrik": "Fråga om påföljd vid icke ringa misshandel. (I och II).",
+   "status": "olast"
+  },
+  "nja/1991s438": {
+   "namn": "NJA 1991 s. 438",
+   "lagrum": [],
+   "rubrik": "Fråga om påföljd för yngling som gjort sig skyldig till icke ringa misshandel när han var 18 år gammal.",
+   "status": "olast"
+  },
+  "nja/1991s507": {
+   "namn": "NJA 1991 s. 507",
+   "lagrum": [],
+   "rubrik": "Bestämmande av påföljd för bl a misshandel med tillämpning av lagen (1989:928) om försöksverksamhet med samhällstjänst.",
+   "status": "olast"
+  },
+  "nja/1991s56": {
+   "namn": "NJA 1991 s. 56",
+   "lagrum": [],
+   "rubrik": "Bevisvärdering i mål om ansvar för misshandel och vållande till annans död.",
+   "status": "olast"
+  },
+  "nja/1991s636": {
+   "namn": "NJA 1991 s. 636",
+   "lagrum": [],
+   "rubrik": "Ansvar enligt 325 § sjölagen (1891:35 s 1) vid framförande av en mindre fritidsbåt har med hänsyn till omständigheterna ansetts inte åvila annan än den som framförde båten.",
+   "status": "olast"
+  },
+  "nja/1991s83": {
+   "namn": "NJA 1991 s. 83",
+   "lagrum": [],
+   "rubrik": "Frågor om beviskrav och bevisvärdering i mål om våldtäkt och misshandel.",
+   "status": "olast"
+  },
+  "nja/1992s740": {
+   "namn": "NJA 1992 s. 740",
+   "lagrum": [],
+   "rubrik": "Fråga om konkurrerande skadeorsaker. Tillika fråga om storleken av ersättning enligt 1 kap 3 § skadeståndslagen för kränkning genom misshandelsbrott. (I och II) - Vid bestämmande av ersättning för sveda och värk till följd av brott har hänsyn ansetts inte böra tas till brottets beskaffenhet. (I)",
+   "status": "olast"
+  },
+  "nja/1992s85": {
+   "namn": "NJA 1992 s. 85",
+   "lagrum": [],
+   "rubrik": "Misshandel av ett litet, skyddslöst barn, som tilldelats ett stort antal slag mot huvudet och kroppen, har bedömts som grov. Tillika fråga huruvida vållande till annans död varit att bedöma som grovt brott.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Stort antal slag mot ett litet skyddslöst barn: grov misshandel. Kraftig skakning av ett nästan nyfött barn som dog: vållande till annans död, grovt brott."
+  },
+  "nja/1993s553": {
+   "namn": "Skolgårdsbråket (NJA 1993 s. 553)",
+   "lagrum": [],
+   "rubrik": "Två skolpojkar har inlåtit sig i bråk. Så länge följderna begränsar sig till smärta och ringare övergående skador har det ansetts ligga i situationen som sådan att ansvar för ofredande eller misshandelsbrott inte kan komma i fråga. Detta följer av allmänna rättsgrundsatser om samtyckes ansvarsbefriande verkan.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Två skolpojkar deltog lika aktivt i ett bråk. Smärta och ringare övergående skador omfattas då av samtycke. Åtalet för misshandel ogillades."
+  },
+  "nja/1994s153": {
+   "namn": "NJA 1994 s. 153",
+   "lagrum": [],
+   "rubrik": "Skyddstillsyn i förening med fängelse har ansetts vara en tillräckligt ingripande påföljd för ynglingar, 18 och 19 år gamla, som gjort sig skyldiga till gaturån.",
+   "status": "olast"
+  },
+  "nja/1994s468": {
+   "namn": "NJA 1994 s. 468",
+   "lagrum": [],
+   "rubrik": "Fråga om påföljd - skyddstillsyn jämte fängelse eller skyddstillsyn med föreskrift om samhällstjänst - för upprepad hustrumisshandel samt olaga frihetsberövande.",
+   "status": "olast"
+  },
+  "nja/1995s311": {
+   "namn": "NJA 1995 s. 311",
+   "lagrum": [],
+   "rubrik": "Våldsamt upplopp?",
+   "status": "olast"
+  },
+  "nja/1995s448": {
+   "namn": "NJA 1995 s. 448",
+   "lagrum": [],
+   "rubrik": "En HIV-smittad kvinna hade oskyddat vaginalt samlag och orala samlag. Fråga om ansvar för försök till grov misshandel alternativt framkallande av fara för annan.",
+   "status": "olast"
+  },
+  "nja/1996s244": {
+   "namn": "NJA 1996 s. 244",
+   "lagrum": [],
+   "rubrik": "Förberedelse till misshandel?",
+   "status": "olast"
+  },
+  "nja/1996s418": {
+   "namn": "NJA 1996 s. 418",
+   "lagrum": [],
+   "rubrik": "Sexuellt utnyttjande eller sexuellt ofredande? 6 kap 3 § 1 st och 7 § 3 st BrB.",
+   "status": "olast"
+  },
+  "nja/1996s461": {
+   "namn": "NJA 1996 s. 461",
+   "lagrum": [],
+   "rubrik": "Sexuellt umgänge?",
+   "status": "olast"
+  },
+  "nja/1996s741": {
+   "namn": "NJA 1996 s. 741",
+   "lagrum": [],
+   "rubrik": "Skyddstillsyn med föreskrift om samhällstjänst har ådömts 19-åring för misshandelsbrott av normalgraden.",
+   "status": "olast"
+  },
+  "nja/1996s782": {
+   "namn": "NJA 1996 s. 782",
+   "lagrum": [],
+   "rubrik": "Fråga i mål om ansvar för misshandel om gärningsmannens uppsåt. - Tillika fråga huruvida misshandeln kunde bedömas som ringa brott. 1 kap 2 § och 3 kap 5 § BrB.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Ett knytnävsslag i ansiktet som gav ett sår som syddes, utlöst av att den slagne hällde läsk över honom: ringa misshandel. Knuffen mot väggen täcktes inte av uppsåt."
+  },
+  "nja/1996s93": {
+   "namn": "NJA 1996 s. 93",
+   "lagrum": [],
+   "rubrik": "Fråga i mål angående ansvar för tillverkning av brandbomber i syfte att föröva grov misshandel om gärningen var fri från straff på grund av att bomberna var avsedda att användas endast i en nödvärnssituation. - Även spörsmål om faran för brottets fullbordan var ringa.",
+   "status": "olast"
+  },
+  "nja/1997s323": {
+   "namn": "NJA 1997 s. 323",
+   "lagrum": [],
+   "rubrik": "En tilltalad har till HovR:n överklagat en dom varigenom han fällts till ansvar för brott och ålagts att utge skadestånd. I skadeståndsdelen fordras inte prövningstillstånd i HovR:n. Sambandet mellan skadestånds- och ansvarsfrågorna har inte ansetts vara sådant att enbart det förhållandet att det enskilda anspråket skall tas upp bör leda till att prövningstillstånd meddelas i ansvarsdelen. 49 kap ",
+   "status": "olast"
+  },
+  "nja/1997s636": {
+   "namn": "Omskärelsen (NJA 1997 s. 636)",
+   "lagrum": [],
+   "rubrik": "Pojkar har omskurits på begäran av sina vårdnadshavare. Befriar samtycket den som utfört omskärelserna från ansvar för misshandel?",
+   "status": "olast"
+  },
+  "nja/1998s713": {
+   "namn": "NJA 1998 s. 713",
+   "lagrum": [],
+   "rubrik": "Reformatio in pejus? Tillika fråga om beaktande av tidigare brottslighet enligt bestämmelsen i 29 kap 4 § BrB.",
+   "status": "olast"
+  },
+  "nja/1999s102": {
+   "namn": "NJA 1999 s. 102",
+   "lagrum": [],
+   "rubrik": "Grov kvinnofridskränkning?",
+   "status": "olast"
+  },
+  "nja/1999s260": {
+   "namn": "NJA 1999 s. 260",
+   "lagrum": [],
+   "rubrik": "Fråga om domstols skyldighet att klarlägga innebörden av gjort vitsordande av skadeståndsbelopp i brottmål. 46 kap 4 § 2 st RB.",
+   "status": "olast"
+  },
+  "nja/1999s269": {
+   "namn": "NJA 1999 s. 269",
+   "lagrum": [],
+   "rubrik": "Villkorlig dom med föreskrift om samhällstjänst har ådömts för ett misshandelsbrott av normalgraden.",
+   "status": "olast"
+  },
+  "nja/1999s286": {
+   "namn": "NJA 1999 s. 286",
+   "lagrum": [],
+   "rubrik": "Särskilda skäl har i visst fall ansetts föreligga för jämkning av dagsbotsbelopp vid ringa misshandel.",
+   "status": "olast"
+  },
+  "nja/1999s460": {
+   "namn": "NJA 1999 s. 460",
+   "lagrum": [],
+   "rubrik": "Invändning om samtycke och nödvärn vid åtal för misshandel.",
+   "status": "last",
+   "last": "domskälen",
+   "slutsats": "Ett hårt slag mot en större angripare som försökt slå: nödvärn, inte uppenbart oförsvarligt. Inte använd i frågorna."
+  },
+  "nja/2000s17": {
+   "namn": "NJA 2000 s. 17",
+   "lagrum": [],
+   "rubrik": "Fråga om villkorlig dom med samhällstjänst för grovt rattfylleri (I och II) och för misshandel (III).",
+   "status": "olast"
+  },
+  "nja/2000s278": {
+   "namn": "NJA 2000 s. 278",
+   "lagrum": [],
+   "rubrik": "Fråga om påföljd för 19-åring som gjort sig skyldig till grov misshandel. Vidare fråga om skadestånd för kränkning samt sveda och värk.",
+   "status": "olast"
+  },
+  "nja/2000s612": {
+   "namn": "NJA 2000 s. 612",
+   "lagrum": [],
+   "rubrik": "Straffmätning för grov misshandel av barn.",
+   "status": "olast"
+  },
+  "nja/2001s859": {
+   "namn": "NJA 2001 s. 859",
+   "lagrum": [],
+   "rubrik": "Våld mot taxichaufför har bedömts som våld mot tjänsteman. Påföljden har bestämts till fängelse.",
+   "status": "olast"
+  },
+  "nja/2001s899": {
+   "namn": "NJA 2001 s. 899",
+   "lagrum": [],
+   "rubrik": "Fängelseförbudet i 30 kap. 6 § brottsbalken har ansetts omfatta ett icke självförvållat tillfälligt psykotiskt tillstånd, utlöst av alkoholberusning.",
+   "status": "olast"
+  },
+  "nja/2003s229": {
+   "namn": "NJA 2003 s. 229",
+   "lagrum": [],
+   "rubrik": "Grov misshandel?",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Utgången inte läst: används inte."
+  },
+  "nja/2003s537": {
+   "namn": "NJA 2003 s. 537",
+   "lagrum": [],
+   "rubrik": "Fråga om vårdnadshavare genom aga av barn gjort sig skyldig till misshandel av normalgraden eller ringa brott. Även fråga om påföljd.",
+   "status": "olast"
+  },
+  "nja/2004s176": {
+   "namn": "HIV-fallet (NJA 2004 s. 176)",
+   "lagrum": [],
+   "rubrik": "Åtal för försök till grov misshandel alternativt framkallande av fara för annan mot HIV-infekterad man som har haft oskyddade samlag med tio olika personer. Fråga bl.a. om grunderna för uppsåtsbedömningen. (jfr NJA 2002 s. 449)",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Hivsmittad man hade oskyddade samlag med tio personer. Likgiltighetsuppsåt till smitta inte styrkt, inte försök till grov misshandel: framkallande av fara för annan."
+  },
+  "nja/2004s231": {
+   "namn": "NJA 2004 s. 231",
+   "lagrum": [],
+   "rubrik": "Fråga om en kvinna befunnit sig i ett sådant hjälplöst tillstånd som avses i 6 kap. 3 § BrB.",
+   "status": "olast"
+  },
+  "nja/2005s712": {
+   "namn": "NJA 2005 s. 712",
+   "lagrum": [],
+   "rubrik": "Fråga om ansvar för grov kvinnofridskränkning, våldtäkt, grov fridskränkning och misshandel. Därvid bl.a. fråga om den kränkta kvinnans make gjort sig skyldig till ofredande genom att låta makarnas barn bevittna våld och hot mot mamman.",
+   "status": "olast"
+  },
+  "nja/2005s732": {
+   "namn": "NJA 2005 s. 732",
+   "lagrum": [],
+   "rubrik": "En person har knuffat en annan så att denne fallit omkull och brutit armen. Åtal för misshandel grundat på likgiltighetsuppsåt har ogillats redan därför att det inte visats att gärningsmannen varit medvetet oaktsam i förhållande till skadan (jfr NJA 2004 s. 176).",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Kraftig knuff så att den knuffade föll och bröt armen. Skadan täcktes inte av uppsåt: ofredande och vållande till kroppsskada, inte misshandel."
+  },
+  "nja/2006s22": {
+   "namn": "NJA 2006 s. 22",
+   "lagrum": [],
+   "rubrik": "Fråga om prövningstillstånd krävts i hovrätt vid överklagande av flera målsägandes enskilda anspråk som handlagts i brottmål.",
+   "status": "olast"
+  },
+  "nja/2006s40": {
+   "namn": "NJA 2006 s. 40",
+   "lagrum": [],
+   "rubrik": "En hovrätts underlåtenhet att fullgöra den utredningsskyldighet som åvilar en domstol som skall besluta om utvisning av en utlänning med barn i Sverige har ansetts vara ett rättegångsfel och har föranlett återförvisning till hovrätten.",
+   "status": "olast"
+  },
+  "nja/2007s266": {
+   "namn": "NJA 2007 s. 266",
+   "lagrum": [],
+   "rubrik": "Fråga om rättspsykiatrisk vård skall förenas med föreskrift om särskild utskrivningsprövning.",
+   "status": "olast"
+  },
+  "nja/2007s400": {
+   "namn": "NJA 2007 s. 400",
+   "lagrum": [],
+   "rubrik": "En person har trots ett enligt 1989 års utlänningslag i brottmålsdom meddelat förbud att återvända till riket återvänt hit vid två tillfällen. Vid det första tillfället gällde fortfarande 1989 års lag (I = B 2740-06). Vid det andra tillfället hade en ny utlänningslag (2005:716) trätt i kraft (II = B 5037-06). Åtal för brott mot utlänningslagen har ogillats i båda fallen.",
+   "status": "olast"
+  },
+  "nja/2008s1010": {
+   "namn": "NJA 2008 s. 1010",
+   "lagrum": [],
+   "rubrik": "En person som gjort sig skyldig till ett olaga hot samtidigt som han gjort sig skyldig till misshandel av den hotade har dömts för misshandel och olaga hot i brottskonkurrens. Även fråga om det olaga hotet skall bedömas som grovt brott.",
+   "status": "olast"
+  },
+  "nja/2008s423": {
+   "namn": "NJA 2008 s. 423",
+   "lagrum": [],
+   "rubrik": "Fråga om mordbrand är att bedöma enligt första eller andra stycket i 13 kap. 1 § brottsbalken.",
+   "status": "olast"
+  },
+  "nja/2008s626": {
+   "namn": "NJA 2008 s. 626",
+   "lagrum": [],
+   "rubrik": "Ungdomstjänst har inte ansetts vara en alltför ingripande påföljd för en person som vid 15 års ålder gjort sig skyldig till misshandel av en yngre pojke.",
+   "status": "olast"
+  },
+  "nja/2008s930": {
+   "namn": "NJA 2008 s. 930",
+   "lagrum": [],
+   "rubrik": "Fråga hur bestämmelsen om krav på s.k. dubbel straffbarhet i 2 kap. 2 § brottsbalken skall tillämpas när preskriptionstiden för brotten löpt ut på gärningsorten.",
+   "status": "olast"
+  },
+  "nja/2009s300": {
+   "namn": "28 år i Sverige (NJA 2009 s. 300)",
+   "lagrum": [],
+   "rubrik": "Fråga om förutsättningarna för att en utlänning som varit bosatt här under mer än 25 år skall få utvisas på grund av brott.",
+   "status": "olast"
+  },
+  "nja/2009s776": {
+   "namn": "Läraren och elevassistenten (NJA 2009 s. 776)",
+   "lagrum": [],
+   "rubrik": "Fråga om en lärare och en elevassistent vid utövningen av sin tillsynsplikt gjort sig skyldiga till misshandel och olaga frihetsberövande",
+   "status": "olast"
+  },
+  "nja/2011s466": {
+   "namn": "Det grova överfallsrånet (NJA 2011 s. 466)",
+   "lagrum": [],
+   "rubrik": "En person rånades på gatan av tre personer och tvingades därefter till sitt hem där han hölls frihetsberövad under hotfulla och förnedrande former medan bostaden genomsöktes varefter han bands och låstes in i en garderob. Brottet har bedömts som grovt rån.",
+   "status": "olast"
+  },
+  "nja/2012s521": {
+   "namn": "NJA 2012 s. 521",
+   "lagrum": [],
+   "rubrik": "En tilltalad har av hovrätten dömts för brott. Därefter har det framkommit att han hade avlidit under den tid som målet handlades i hovrätten. När tingsrätten hade meddelat en friande dom, har åklagarens överklagande ansetts förfallet (I=B 2470-10). När tingsrätten hade meddelat en fällande dom har påföljden undanröjts (II=B 2895-11).",
+   "status": "olast"
+  },
+  "nja/2012s968": {
+   "namn": "Samhällstjänst och frihetsberövande (NJA 2012 s. 968)",
+   "lagrum": [],
+   "rubrik": "När någon döms till villkorlig dom med föreskrift om samhällstjänst ska ett frihetsberövande med anledning av brott som prövas genom domen inte beaktas vid bestämmande av antalet timmar samhällstjänst.",
+   "status": "olast"
+  },
+  "nja/2013s397": {
+   "namn": "Tejpningen (NJA 2013 s. 397)",
+   "lagrum": [],
+   "rubrik": "Några gymnasieelever har i skolans lokaler bundit en annan elev med tejp till händer och fötter så att han inte har kunnat röra sig. De har därefter bl.a. duschat och flera gånger knuffat omkull honom och sedan släpat runt honom i skolans allmänna utrymmen. Detta har orsakat en lindrig kroppsskada och en övergående smärta. Hela händelseförloppet har bedömts som ofredande och inte som misshandel. A",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Elever tejpade fast och duschade en elev: ofredande för den HD prövade. Inte läst i sin helhet: används inte."
+  },
+  "nja/2013s588": {
+   "namn": "Barnets brännskada (NJA 2013 s. 588)",
+   "lagrum": [],
+   "rubrik": "Ett misshandelsbrott kan begås genom underlåtenhet. Fråga om en garantställning har uppkommit i förhållande till ett barn för den som sammanbor med barnet och en av barnets föräldrar.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Misshandel kan begås genom underlåtenhet av den som har garantställning. Sambon till barnets mamma hade ingen garantställning när mamman var hemma och tog hand om barnet: åtalet ogillades (två skiljaktiga)."
+  },
+  "nja/2013s922": {
+   "namn": "Misshandeln i Delsbo (NJA 2013 s. 922)",
+   "lagrum": [],
+   "rubrik": "En tilltalad har dömts för misshandel med ett straffvärde om fängelse tio månader. Med hänsyn till brottets straffvärde i förening med dess art har det ansetts vara oundgängligen påkallat att en ådömd skyddstillsyn förenas med fängelse.",
+   "status": "olast"
+  },
+  "nja/2015s386": {
+   "namn": "Slaget med bokryggen (NJA 2015 s. 386)",
+   "lagrum": [],
+   "rubrik": "Reformatio in pejus? Bestämmande av påföljd för misshandel av normalgraden.",
+   "status": "olast"
+  },
+  "nja/2015s668": {
+   "namn": "Sparken på benet (NJA 2015 s. 668)",
+   "lagrum": [],
+   "rubrik": "Ansvar för våld mot tjänsteman förutsätter våld på person, dvs. misshandel eller betvingande av kroppens rörelsefrihet.",
+   "status": "olast"
+  },
+  "nja/2016s1001": {
+   "namn": "Utlämning och preskription (NJA 2016 s. 1001)",
+   "lagrum": [],
+   "rubrik": "Hinder mot utlämning för verkställighet av straff har ansetts föreligga på grund av åtalspreskription enligt svensk rätt. Frågan om preskriptionen har avbrutits genom en åtgärd i ett annat land har bedömts som om åtgärden ägt rum här i landet.",
+   "status": "olast"
+  },
+  "nja/2016s880": {
+   "namn": "NJA 2016 s. 880",
+   "lagrum": [],
+   "rubrik": "Angrepp på parkeringsvakt som utfärdar kontrollavgift enligt lagen (1984:318) om kontrollavgift vid olovlig parkering utgör inte förgripelse mot tjänsteman. Även fråga om åtalspreskription efter åtalsjustering.",
+   "status": "olast"
+  },
+  "nja/2017s1129": {
+   "namn": "Skärpet (NJA 2017 s. 1129)",
+   "lagrum": [],
+   "rubrik": "Fråga om gränsdragningen mellan ringa misshandel och misshandel av normalgraden vid misshandel av barn.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Ett slag över benen med ett skärp mot en åttaårig dotter, med kortvarig lindrig smärta: ringa misshandel."
+  },
+  "nja/2017s491": {
+   "namn": "Polishunden (NJA 2017 s. 491)",
+   "lagrum": [],
+   "rubrik": "Tjänstefel. Fråga om en polisman av oaktsamhet har åsidosatt vad som gällde för uppgiften när han använt tjänstehund för att stoppa en misstänkt som flyr från brottsplatsen.",
+   "status": "olast"
+  },
+  "nja/2017s61": {
+   "namn": "Återbetalningsskyldighet och ändrade förhållanden (NJA 2017 s. 61)",
+   "lagrum": [],
+   "rubrik": "Fråga om tillämpning av 31 kap. 1 § rättegångsbalken avseende kostnader i lägre rätt.",
+   "status": "olast"
+  },
+  "nja/2017s966": {
+   "namn": "NJA 2017 s. 966",
+   "lagrum": [],
+   "rubrik": "Straffbestämmelsen om övergrepp i rättssak har ansetts omfatta samtliga uppgifter i en utsaga och inte enbart sådana som har betydelse för utredningen",
+   "status": "olast"
+  },
+  "nja/2018s512": {
+   "namn": "Anmälan till Skatteverket (NJA 2018 s. 512)",
+   "lagrum": [],
+   "rubrik": "Förberedelse till brott (I och II).",
+   "status": "olast"
+  },
+  "nja/2018s574": {
+   "namn": "Brevinkastet (NJA 2018 s. 574)",
+   "lagrum": [],
+   "rubrik": "Rubricering i mål om misshandel. Även fråga om tillämpning av 34 kap. brottsbalken.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "En smällare kastades in genom brevinkastet när målsäganden stod innanför. Sönderslitna fingrar, frakturer och hörselnedsättning: grov misshandel (särskild hänsynslöshet)."
+  },
+  "nja/2018s591": {
+   "namn": "Cross-checking (NJA 2018 s. 591)",
+   "lagrum": [],
+   "rubrik": "En viss våldshandling (cross-checking) begången under en ishockeymatch har inte ansetts tillåten med stöd av reglerna om samtycke eller social adekvans.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Cross-checking mot nacken under ishockeymatch utan samband med spelet: misshandel, inte tillåten genom samtycke eller social adekvans."
+  },
+  "nja/2019s544": {
+   "namn": "Utvisning och familjevåld (NJA 2019 s. 544)",
+   "lagrum": [],
+   "rubrik": "En tidigare ostraffad person som har gjort sig skyldig till flera våldsbrott mot närstående har utvisats på grund av återfallsrisk.",
+   "status": "olast"
+  },
+  "nja/2019s553": {
+   "namn": "Människorovet (NJA 2019 s. 553)",
+   "lagrum": [],
+   "rubrik": "Gränsdragningen mellan människorov och människorov som är mindre grovt. Även fråga om människorov konsumerar grov misshandel.",
+   "status": "olast"
+  },
+  "nja/2019s741": {
+   "namn": "Den nya häktningsgrunden (NJA 2019 s. 741)",
+   "lagrum": [],
+   "rubrik": "Tingsrätten har i dom beslutat att en misstänkt skulle bli kvar i häkte på en häktningsgrund som denne inte fått yttra sig över vid förhandling. Detta har ansetts utgöra ett grovt rättegångsfel. Felet har inte läkts i hovrätten, eftersom förhandling där inte har hållits utan dröjsmål.",
+   "status": "olast"
+  },
+  "nja/2019s747": {
+   "namn": "Upprepade övergrepp i rättssak (NJA 2019 s. 747)",
+   "lagrum": [],
+   "rubrik": "Upprepade fall av övergrepp i rättssak begångna mot samma målsägande under en tremånadersperiod. Varje gärning har ansetts vara ett särskilt brott enligt normalgraden. Fråga också om brottslighetens straffvärde.",
+   "status": "olast"
+  },
+  "nja/2020s540": {
+   "namn": "Omkullkörningen (NJA 2020 s. 540)",
+   "lagrum": [],
+   "rubrik": "En bilist har oaktsamt kört omkull en cyklist och orsakat cyklisten kroppsskada i form av svullnad, skrubbsår och blåmärken. Skadan har bedömts som ringa och bilföraren har frikänts från åtal för vållande till kroppsskada.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Svullet knä, skrubbsår och blåmärken efter oaktsam påkörning: ringa kroppsskada, bilisten frikändes från vållande till kroppsskada."
+  },
+  "nja/2020s564": {
+   "namn": "Den utdragna misshandeln (NJA 2020 s. 564)",
+   "lagrum": [],
+   "rubrik": "Rubricering och straffvärde vid synnerligen grov misshandel. Även fråga om beaktande av återfall i brott vid straffmätningen.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Oprovocerat våld i flera timmar mot en fysiskt svagare kvinna i hennes hem, med strypgrepp, dödshot, kokhett vatten och tillhyggen: synnerligen grov misshandel."
+  },
+  "nja/2021s694": {
+   "namn": "Målsägandebiträdet i hovrätten III (NJA 2021 s. 694)",
+   "lagrum": [],
+   "rubrik": "Förordnande av målsägandebiträde i högre rätt. Betydelsen särskilt av att målsäganden framställer ett eget påföljdsyrkande.",
+   "status": "olast"
+  },
+  "nja/2021s73": {
+   "namn": "Torpeden (NJA 2021 s. 73)",
+   "lagrum": [],
+   "rubrik": "Rubricering och straffmätning av försök till misshandelsbrott.",
+   "status": "olast"
+  },
+  "nja/2023s560": {
+   "namn": "Fruktkniven (NJA 2023 s. 560)",
+   "lagrum": [],
+   "rubrik": "Gränsdragningen mellan misshandel av normalgraden och grov misshandel.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Struptag och flera hugg i arm och ben med en liten fruktkniv mot sambon, skadorna inte särskilt allvarliga: misshandel av normalgraden, inte grov."
+  },
+  "nja/2024s137": {
+   "namn": "Misshandeln vid parkeringsplatsen (NJA 2024 s. 137)",
+   "lagrum": [],
+   "rubrik": "Tolkning av begreppet annan gärning i 30 kap. 3 § rättegångsbalken vid medverkan till misshandel",
+   "status": "olast"
+  },
+  "nja/2024s205": {
+   "namn": "Kroggästens anslutningsöverklagande (NJA 2024 s. 205)",
+   "lagrum": [],
+   "rubrik": "En tilltalad får inte anslutningsöverklaga avseende enskilt anspråk till följd av att åklagaren har överklagat i fråga om ansvar.",
+   "status": "olast"
+  },
+  "nja/2024s229": {
+   "namn": "Örfilen på skolgården (NJA 2024 s. 229)",
+   "lagrum": [],
+   "rubrik": "En ringa misshandel har med hänsyn till omständigheterna utgjort en så allvarlig kränkning att den skadelidande har rätt till kränkningsersättning enligt 2 kap. 3 § skadeståndslagen.",
+   "status": "olast"
+  },
+  "nja/2024s470": {
+   "namn": "Åklagarjävet (NJA 2024 s. 470)",
+   "lagrum": [],
+   "rubrik": "En åklagare som varit förundersökningsledare i ett brottmål har ansetts vara jävig med hänsyn till hennes tidigare arbete på en advokatbyrå där en advokat, såväl under tiden åklagaren arbetade på byrån som senare under brottmålsprocessen, företrätt en av målsägandena. Resning har beviljats då det inte varit uppenbart att jävet inte påverkat utgången i målet.",
+   "status": "olast"
+  },
+  "nja/2024s632": {
+   "namn": "Den grova kvinnofridskränkningen II (NJA 2024 s. 632)",
+   "lagrum": [],
+   "rubrik": "Grov kvinnofridskränkning. Tre misshandelsgärningar begångna inom loppet av ett drygt år har ansetts utgöra grov kvinnofridskränkning.",
+   "status": "olast"
+  },
+  "nja/2025s1203": {
+   "namn": "Datorsalen (NJA 2025 s. 1203)",
+   "lagrum": [],
+   "rubrik": "Fråga om betydelsen av en skolelevs neuropsykiatriska funktionsnedsättning vid bedömning av straffvärde och skadeståndsansvar.",
+   "status": "olast"
+  },
+  "nja/2025s1217": {
+   "namn": "Målsägandefristen (NJA 2025 s. 1217)",
+   "lagrum": [],
+   "rubrik": "En gärning som har begåtts utomlands har inte ansetts straffbar enligt lagen på gärningsorten när det enligt det landets lag krävs att målsäganden gör en anmälan inom viss tid och tidsfristen inte har iakttagits.",
+   "status": "olast"
+  },
+  "nja/2025s1408": {
+   "namn": "Andnöden (NJA 2025 s. 1408)",
+   "lagrum": [],
+   "rubrik": "Andnöd till följd av ett struptag har ansetts utgöra ett sådant fysiskt lidande som avses med smärta i straffbestämmelsen om misshandel.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Struptag som gav andnöd: andnöd är smärta i misshandelsbestämmelsens mening, misshandel av normalgraden."
+  },
+  "nja/2025s295": {
+   "namn": "Det närstående paret II (NJA 2025 s. 295)",
+   "lagrum": [],
+   "rubrik": "Grov fridskränkning. Fråga om två personer som, utan att vara sambor, har levt i ett parförhållande under en kortare tid varit närstående.",
+   "status": "olast"
+  },
+  "ra/1994:20": {
+   "namn": "RÅ 1994 ref. 20",
+   "lagrum": [],
+   "rubrik": "Ordningsvakt har dömts för misshandel vid flera olika tillfällen. Detta har i beaktande av omständigheterna vid brottens begående och vad som framkommit om den dömdes person inte ansetts vara tillräcklig grund för att återkalla tillstånd att inneha skjutvapen.",
+   "status": "olast"
+  },
+  "rh/1993:127": {
+   "namn": "RH 1993:127",
+   "lagrum": [],
+   "rubrik": "Fråga om samhällstjänst som påföljd för misshandelsbrott.",
+   "status": "olast"
+  },
+  "rh/1994:118": {
+   "namn": "RH 1994:118",
+   "lagrum": [],
+   "rubrik": "En styvfar tilldelade sin 7-årige styvson ett slag med öppen hand över näsan med smärta och blodvite som följd. Brottet har bedömts som misshandel av normalgraden och påföljden bestämts till fängelse en månad.",
+   "status": "olast"
+  },
+  "rh/1994:31": {
+   "namn": "RH 1994:31",
+   "lagrum": [],
+   "rubrik": "Fråga om tillämpningen av 51 kap. 23 a § rättegångsbalken.",
+   "status": "olast"
+  },
+  "rh/1994:56": {
+   "namn": "RH 1994:56",
+   "lagrum": [],
+   "rubrik": "Misshandel som begåtts genom ett stort antal sparkar har ansetts vara av alltför allvarlig art för att skyddstillsyn med samhällstjänst skall kunna ådömas.",
+   "status": "olast"
+  },
+  "rh/1995:23": {
+   "namn": "RH 1995:23",
+   "lagrum": [],
+   "rubrik": "Under en fotbollsmatch har A uppsåtligen tilldelat B ett kraftigt knytnävsslag i ansiktet, vilket medfört att B tillfogats vissa skador m.m. och - i vart fall - viss tid legat omtöcknad på planen. Påföljden har bestämts till fängelse.",
+   "status": "olast"
+  },
+  "rh/1997:49": {
+   "namn": "RH 1997:49",
+   "lagrum": [],
+   "rubrik": "En anställd på ett sjukhus har, i avsikt att beröva sig själv livet, vid fyra tillfällen skadat anordningar för smärtlindring som varit avsedda för fyra olika patienter. Till följd härav har de fyra patienterna tillfogats smärta. Fråga, i mål om misshandel, om den uppkomna smärtan omfattas av den sjukhusanställdes uppsåt.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Oklart vilken ledamots skäl som lästs: används inte."
+  },
+  "rh/1998:84": {
+   "namn": "RH 1998:84",
+   "lagrum": [],
+   "rubrik": "Jämkning eller eftergift enligt 31 kap. 1 § fjärde stycket rättegångsbalken av återbetalningsskyldighet för en person under 18 år på grund av personliga och ekonomiska förhållanden har ansetts vara beroende enbart av den unges förhållanden och alltså inte även av föräldrarnas.",
+   "status": "olast"
+  },
+  "rh/1999:129": {
+   "namn": "RH 1999:129",
+   "lagrum": [],
+   "rubrik": "En man utövade våld mot sin f.d. sambo, som olovligen försökte tränga in i hans lägenhet för att ta med sig deras gemensamma barn som han hade umgänge med. Åtalet för misshandel ogillades på grund av nödvärn.",
+   "status": "olast"
+  },
+  "rh/2000:100": {
+   "namn": "RH 2000:100",
+   "lagrum": [],
+   "rubrik": "A har vid två skilda tillfällen tillrättavisat sin 3-årige son, vid det första tillfället genom att ta ett grepp på nacken och vid det andra tillfället genom att utdela ett slag mot halsen, båda gångerna med smärta och rodnad som följd. Brottet har bedömts som ringa misshandel och påföljden har bestämts till böter.",
+   "status": "olast"
+  },
+  "rh/2000:52": {
+   "namn": "RH 2000:52",
+   "lagrum": [],
+   "rubrik": "Vid tillgrepp i förening med våld, begånget under rus, har tillägnelseuppsåt inte ansetts föreligga, och gärningen har bedömts som egenmäktigt förfarande, grovt brott. Påföljden har, utan hinder av bestämmelsen i 51 kap. 25 § rättegångsbalken, ansetts kunna ändras från skyddstillsyn med föreskrift om nykterhetsvårdande behandling till villkorlig dom jämte ett med hänsyn till ådömd skadeståndsskyld",
+   "status": "olast"
+  },
+  "rh/2000:97": {
+   "namn": "RH 2000:97",
+   "lagrum": [],
+   "rubrik": "Påföljden för yttrandefrihetsbrottet olaga våldsskildring har med hänsyn till brottets art bestämts till villkorlig dom med föreskrift om samhällstjänst. - Även fråga om vilket antal timmar samhällstjänst som skall följa med beaktande av reglerna om förbud mot reformatio in pejus.",
+   "status": "olast"
+  },
+  "rh/2001:2": {
+   "namn": "RH 2001:2",
+   "lagrum": [],
+   "rubrik": "Åtal för misshandel - bestående i att A kastat en ölburk som träffat B i huvudet - har ogillats på grund av att A, som avsett att träffa en annan person, befunnits ha saknat uppsåt att misshandla B.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Ölburk kastad mot en ovän träffade en annan person i huvudet: inget uppsåt mot den som träffades, åtalet för misshandel ogillades."
+  },
+  "rh/2001:55": {
+   "namn": "RH 2001:55",
+   "lagrum": [],
+   "rubrik": "Misshandel, som fortsatt sedan offret har varit helt utslaget och ur stånd att försvara sig, har bedömts som grov trots att den inte varit oprovocerad.",
+   "status": "last",
+   "last": "domskälen",
+   "slutsats": "Fortsatt våld med köksstol mot utslaget offer: grov misshandel. Äldre praxis: används inte för gränsen."
+  },
+  "rh/2002:35": {
+   "namn": "RH 2002:35",
+   "lagrum": [],
+   "rubrik": "Straffmätning i mål om grov kvinnofridskränkning.",
+   "status": "olast"
+  },
+  "rh/2003:11": {
+   "namn": "RH 2003:11",
+   "lagrum": [],
+   "rubrik": "En man har fällts till ansvar för att vid tre tillfällen ha misshandlat den kvinna, med vilken han sammanbodde. Ingen av gärningarna har ansetts som ringa. Det våld som utövats har varit av jämförelsevis begränsad omfattning. Av de skador som uppstått har en fingerskada bedömts som tämligen allvarlig medan övriga skador har framstått som mindre allvarliga. Gärningarna har inte ansetts som så allva",
+   "status": "olast"
+  },
+  "rh/2004:90": {
+   "namn": "RH 2004:90",
+   "lagrum": [],
+   "rubrik": "En civilklädd väktare på ett varuhus blev i samband med att han skulle gripa en person som strax dessförinnan begått en stöld på varuhuset misshandlad av denne. Då väktarens ingripande skedde under en rast då han inte var i tjänst ansågs väktaren inte åtnjuta något skydd enligt 17 kap. 5 § brottsbalken varför gärningen inte bedömdes som våld mot tjänsteman utan som misshandel.",
+   "status": "olast"
+  },
+  "rh/2006:26": {
+   "namn": "RH 2006:26",
+   "lagrum": [],
+   "rubrik": "Den tilltalade är åtalad för rån enligt det s.k. motvärnsfallet då han utövat våld mot en person som han tidigare hade bestulit. Vid detta våld hade den tilltalade inte längre det tillgripna godset i sin omedelbara besittning. Våldet har inte bedömts som rån utan som misshandel.",
+   "status": "olast"
+  },
+  "rh/2007:1": {
+   "namn": "RH 2007:1",
+   "lagrum": [],
+   "rubrik": "Bevisvärdering i belysning av bl.a. innehållet i rättsintyg i mål om ansvar för misshandel; även fråga om betydelsen av att viss bevisning utgör s.k. tilltrosbevisning.",
+   "status": "olast"
+  },
+  "rh/2007:75": {
+   "namn": "RH 2007:75",
+   "lagrum": [],
+   "rubrik": "Elev har under lektion utdelat ett slag med öppen hand som träffat läraren över tinningen med övergående smärta som följd. Fråga om gärningen skall bedömas som ringa misshandel eller som misshandel av normalgraden.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Elev slog läraren med öppen hand över tinningen under lektion efter grovt stötande uttalanden: misshandel av normalgraden, inte ringa."
+  },
+  "rh/2009:20": {
+   "namn": "RH 2009:20",
+   "lagrum": [],
+   "rubrik": "Sedan en gärningsman tagit ett par skor från en butik har han lämnat butiken gående. En väktare som observerade stölden avvaktade förstärkning i cirka tio minuter innan ett gripande skedde. Under denna tid hade väktaren oavbrutet gärningsmannen inom synhåll vilket uteslöt risken för att fel person skulle gripas. Den kollega till väktaren som grep gärningsmannen har haft rätt att göra ett s.k. enva",
+   "status": "olast"
+  },
+  "rh/2009:47": {
+   "namn": "RH 2009:47",
+   "lagrum": [],
+   "rubrik": "Fråga om lämnat samtycke av den som utsatts för misshandel medför att gärningsmannen ska vara fri från straffrättsligt ansvar. Även fråga om skadestånd ska utgå i en sådan situation och om jämkning av skadeståndet bör ske.",
+   "status": "olast"
+  },
+  "rh/2010:9": {
+   "namn": "RH 2010:9",
+   "lagrum": [],
+   "rubrik": "En man, som i syfte att kontrollera om hans dotter var oskuld, stoppat sina fingrar i dotterns slida, dömdes, inte för våldtäkt mot barn utan för misshandel.",
+   "status": "olast"
+  },
+  "rh/2011:62": {
+   "namn": "RH 2011:62",
+   "lagrum": [],
+   "rubrik": "Att en misshandel begåtts under en fotbollsmatch har, med hänsyn till omständigheterna, inte ansetts som en förmildrande omständighet.",
+   "status": "olast"
+  },
+  "rh/2012:56": {
+   "namn": "RH 2012:56",
+   "lagrum": [],
+   "rubrik": "Betydelsen av att misshandel har begåtts i samband med idrottsutövning.",
+   "status": "olast"
+  },
+  "rh/2012:59": {
+   "namn": "RH 2012:59",
+   "lagrum": [],
+   "rubrik": "Två väktare som gjort ett obefogat ingripande mot en nattklubbsgäst har dömts för misshandel och olaga frihetsberövande. Straffvärdet har bedömts uppgå till fängelse tre månader men påföljden bestämdes till villkorlig dom och böter då ingen av dem kunde räkna med att i framtiden få arbeta som ordningsvakter.",
+   "status": "olast"
+  },
+  "rh/2012:9": {
+   "namn": "RH 2012:9",
+   "lagrum": [],
+   "rubrik": "Polisassistent som på sin fritid ingripit mot en berusad person har frikänts från ansvar för misshandel alt. tjänstefel. Fråga bl.a. om polisassistentens rätt att använda våld enligt 8 och 10 §§ polislagen.",
+   "status": "olast"
+  },
+  "rh/2013:19": {
+   "namn": "RH 2013:19",
+   "lagrum": [],
+   "rubrik": "Fråga om en ringa misshandel har skett under sådana former att den berättigar till ersättning för kränkning.",
+   "status": "olast"
+  },
+  "rh/2013:32": {
+   "namn": "RH 2013:32",
+   "lagrum": [],
+   "rubrik": "En man hotade en kvinna genom att bussa sina lösspringande hundar på henne. Kvinnan, som omedelbart ringde polisen, försökte därefter handgripligen hindra mannen från att gå tillbaka in i flerfamiljsfastigheten där han bodde. Kvinnan ansågs inte ha haft rätt att enligt reglerna om s.k. envarsgripande i 24 kap. 7 § andra stycket rättegångsbalken hålla kvar mannen i avvaktan på att polis skulle komm",
+   "status": "olast"
+  },
+  "rh/2013:38": {
+   "namn": "RH 2013:38",
+   "lagrum": [],
+   "rubrik": "Vid bestämmande av påföljd för misshandel har, då det förelegat skäl att anta att den tilltalades taxiförarlegitimation skulle komma att återkallas på grund av brottet, hänsyn tagits till det men en sådan återkallelse medför.",
+   "status": "olast"
+  },
+  "rh/2015:1": {
+   "namn": "RH 2015:1",
+   "lagrum": [],
+   "rubrik": "En man har åtalats för grov misshandel efter att vid sexuellt umgänge med målsägandena tagit stryptag på dem, med följd att de blivit medvetslösa. Fråga om gärningarnas rubricering och om betydelsen av att målsägandena samtyckt till gärningarna.",
+   "status": "olast"
+  },
+  "rh/2016:50": {
+   "namn": "RH 2016:50",
+   "lagrum": [],
+   "rubrik": "Straffvärdebedömning och påföljdsval vid misshandel begången mot en förtroendevald politiker.",
+   "status": "olast"
+  },
+  "rh/2017:32": {
+   "namn": "RH 2017:32",
+   "lagrum": [],
+   "rubrik": "Beviskrav vid ersättning för sveda och värk i anledning av misshandel.",
+   "status": "olast"
+  },
+  "rh/2017:46": {
+   "namn": "RH 2017:46",
+   "lagrum": [],
+   "rubrik": "För ansvar för våldsamt upplopp krävs att en folksamling gått till förenat våld å person som bestått i antingen misshandel eller kroppsligt betvingande.",
+   "status": "olast"
+  },
+  "rh/2021:23": {
+   "namn": "RH 2021:23",
+   "lagrum": [],
+   "rubrik": "En pappa och två bröder har dömts för misshandel av dotterns pojkvän. Hovrätten har bedömt att motivet för brottet varit att bevara eller återupprätta familjens heder och att straffvärdet därför ska skärpas enligt 29 kap. 2 § 10 brottsbalken.",
+   "status": "olast"
+  },
+  "nja/1981s967": {
+   "namn": "NJA 1981 s. 967",
+   "lagrum": [],
+   "rubrik": "Grov misshandel? - Tillika fråga, om skyddstillsyn jämte fängelse i visst fall kunde ådömas för grov misshandel. 3 kap 6 § samt 28 kap 1 och 3 §§ BrB.",
+   "status": "olast"
+  },
+  "nja/1986s802": {
+   "namn": "NJA 1986 s. 802",
+   "lagrum": [],
+   "rubrik": "En man har dödats genom knivhugg. Två män har åtalats i anledning av det inträffade. Ansvar har yrkats å den ene för mord och å den andre för medhjälp till grov misshandel och medhjälp till vållande till annans död. Vem som utdelat de dödande knivhuggen har inte kunnat fastställas närmare än att det varit en av de tilltalade. Den för mord åtalade har därför frikänts. Den andre har däremot fällts t",
+   "status": "olast"
+  },
+  "nja/1990s210": {
+   "namn": "Knivbråket i Härnösand (NJA 1990 s. 210)",
+   "lagrum": [],
+   "rubrik": "Nödvärn? Nödvärnsexcess? 24 kap 1 och 5 §§ BrB.",
+   "status": "olast"
+  },
+  "nja/1992s324": {
+   "namn": "NJA 1992 s. 324",
+   "lagrum": [],
+   "rubrik": "Grov misshandel.",
+   "status": "last",
+   "last": "domskälen",
+   "slutsats": "Flera hugg i överkroppen med lång kökskniv, lindriga skador av en tillfällighet: grov misshandel. Äldre praxis: används inte för gränsen."
+  },
+  "nja/1994s395": {
+   "namn": "NJA 1994 s. 395",
+   "lagrum": [],
+   "rubrik": "Ersättning till polisman för lidande enligt 1 kap 3 § skadeståndslagen med anledning av grovt våldsbrott.",
+   "status": "olast"
+  },
+  "nja/1994s614": {
+   "namn": "NJA 1994 s. 614",
+   "lagrum": [],
+   "rubrik": "En HIV-smittad man hade fullbordat samlag med en kvinna som inte kände till hans sjukdom. Kvinnan blev inte smittad. Fråga om brottsrubricering och påföljd.",
+   "status": "olast"
+  },
+  "nja/1995s119": {
+   "namn": "NJA 1995 s. 119",
+   "lagrum": [],
+   "rubrik": "Fråga om eventuellt uppsåt vid åtal för grov misshandel och försök till sådant brott när HIV-smittad person haft samlag med andra. Ansvar också för spridande av smitta?",
+   "status": "olast"
+  },
+  "nja/1996s149": {
+   "namn": "NJA 1996 s. 149",
+   "lagrum": [],
+   "rubrik": "När åklagaren inte har överklagat utvisningsbeslut i TR:ns dom har, om den tilltalade inte getts tillfälle att yttra sig i utvisningsfrågan, HovR:n ansetts förhindrad att i anledning av åklagarens överklagande i andra avseenden bestämma längre tid för utvisning än TR:n.",
+   "status": "olast"
+  },
+  "nja/1999s362": {
+   "namn": "NJA 1999 s. 362",
+   "lagrum": [],
+   "rubrik": "Tilltalad, som i HovR:n dömts till åtta månaders fängelse för bl a försök till grov misshandel, har överklagat domen vad gäller ansvar, påföljd och skadestånd. Fråga om HovR:n med stöd av 51 kap 21 § sista stycket RB kunnat avgöra målet trots att den tilltalade inställt sig endast genom ombud.",
+   "status": "olast"
+  },
+  "nja/2002s449": {
+   "namn": "NJA 2002 s. 449",
+   "lagrum": [],
+   "rubrik": "Fråga om en person som kört en personbil rakt mot en polisman i syfte att forcera en polisspärr uppsåtligen försökt skada polismannen.",
+   "status": "olast"
+  },
+  "nja/2003s174": {
+   "namn": "NJA 2003 s. 174",
+   "lagrum": [],
+   "rubrik": "En man har befunnits skyldig till grov misshandel och vållande till annans död, grovt brott, avseende en treårig styvson. Fråga om straffmätning. - Även fråga om barnets moder gjort sig skyldig till vållande till annans död genom att underlåta att se till att det misshandlade barnet kom under vård.",
+   "status": "olast"
+  },
+  "nja/2005s690": {
+   "namn": "Synnerliga skäl för fängelse? (NJA 2005 s. 690)",
+   "lagrum": [],
+   "rubrik": "Synnerliga skäl har inte ansetts föreligga att döma en tilltalad, som vid gärningstillfällena var 17 år, till fängelse för grov misshandel och stöld.",
+   "status": "olast"
+  },
+  "nja/2007s636": {
+   "namn": "Ungdomstjänst tillräckligt ingripande påföljd? (NJA 2007 s. 636)",
+   "lagrum": [],
+   "rubrik": "Ungdomstjänst har ansetts vara en tillräckligt ingripande påföljd för en 16-åring som dömts för grov misshandel med ett straffvärde, om gärningen hade begåtts av en vuxen person, om cirka 16 månader.",
+   "status": "olast"
+  },
+  "nja/2008s1047": {
+   "namn": "NJA 2008 s. 1047",
+   "lagrum": [],
+   "rubrik": "En person som av hovrätt avvisats som rättegångsombud i målet har tillåtits att företräda parten vid överklagande av hovrättens dom när de omständigheter som hovrätten lagt till grund för avvisningen av honom inte längre varit aktuella.",
+   "status": "olast"
+  },
+  "nja/2009s234": {
+   "namn": "NJA 2009 s. 234",
+   "lagrum": [],
+   "rubrik": "Frågor om nödvärn och nödvärnsexcess.",
+   "status": "olast"
+  },
+  "nja/2010s281": {
+   "namn": "NJA 2010 s. 281",
+   "lagrum": [],
+   "rubrik": "Kravet på prövningstillstånd i hovrätt har ansetts inte omfatta ett fall där den tilltalade i tingsrätten dels dömts till böter för vissa brott, dels frikänts för andra brott, som haft strängare straff än fängelse sex månader i straffskalan, och tingsrättens dom överklagats av åklagaren i den frikännande delen och av den tilltalade i den fällande delen.",
+   "status": "olast"
+  },
+  "nja/2010s485": {
+   "namn": "Den kroniska sjukdomen (NJA 2010 s. 485)",
+   "lagrum": [],
+   "rubrik": "Fråga huruvida påföljden för grov misshandel ska mildras på grund av den tilltalades hälsotillstånd.",
+   "status": "olast"
+  },
+  "nja/2011s24": {
+   "namn": "NJA 2011 s. 24",
+   "lagrum": [],
+   "rubrik": "Prövningstillstånd i hovrätt. En femtonårig pojke har dömts för grov misshandel till böter och överklagat domen. Synnerliga skäl har ansetts föreligga att pröva överklagandet.",
+   "status": "olast"
+  },
+  "nja/2011s89": {
+   "namn": "Synnerligen grov misshandel? (NJA 2011 s. 89)",
+   "lagrum": [],
+   "rubrik": "Synnerligen grov misshandel? Gradindelning och straffvärdebedömning vid misshandel.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Två personer sparkade en liggande man mot huvud och kropp och återkom och fortsatte. Livshotande skador: grov misshandel, inte synnerligen grov."
+  },
+  "nja/2013s1155": {
+   "namn": "NJA 2013 s. 1155",
+   "lagrum": [],
+   "rubrik": "Grov misshandel?",
+   "status": "last",
+   "last": "domskälen",
+   "slutsats": "Två gärningsmän angrep överraskande bakifrån med slag och sparkar även mot liggande offer: grov misshandel. Äldre än 2017 års höjning av minimistraffet: används inte för gränsen."
+  },
+  "nja/2014s699": {
+   "namn": "NJA 2014 s. 699",
+   "lagrum": [],
+   "rubrik": "För att det av endast det förhållandet, att vissa kroppsskador föreligger, ska kunna vara ställt utom rimligt tvivel att dessa har orsakats av någon på ett visst angivet brottsligt sätt, måste krävas att slutsatsen vilar på en vetenskaplig ståndpunkt som det finns mycket starka belägg för. Samtidigt måste det vara i praktiken uteslutet att det finns någon annan tänkbar förklaring till skadorna.",
+   "status": "olast"
+  },
+  "nja/2016s719": {
+   "namn": "Flyktingpojkens ålder (NJA 2016 s. 719)",
+   "lagrum": [],
+   "rubrik": "Påföljdsbestämning i ett fall där den tilltalades ålder inte varit klarlagd.",
+   "status": "olast"
+  },
+  "nja/2020s169": {
+   "namn": "Vanföreställningen (NJA 2020 s. 169)",
+   "lagrum": [],
+   "rubrik": "Ansvar för grov misshandel 1. Tillfällig sinnesförvirring utgör inte en särskild grund för ansvarsfrihet utan får vägas in i uppsåtsbedömningen. 2. En tilltalad som begått en gärning i ett akut psykotiskt tillstånd har frikänts från åtal för uppsåtligt brott, eftersom han ansetts inte vara i tillräcklig grad medveten om sitt handlande",
+   "status": "olast"
+  },
+  "nja/2021s139": {
+   "namn": "Fiskekniven (NJA 2021 s. 139)",
+   "lagrum": [],
+   "rubrik": "Straffmätning vid grov misshandel och vållande till annans död, grovt brott.",
+   "status": "olast"
+  },
+  "nja/2021s457": {
+   "namn": "Polisjakten i Älvdalen (NJA 2021 s. 457)",
+   "lagrum": [],
+   "rubrik": "Sabotage mot blåljusverksamhet? (I och II)",
+   "status": "olast"
+  },
+  "nja/2021s498": {
+   "namn": "Filmen från Christchurch (NJA 2021 s. 498)",
+   "lagrum": [],
+   "rubrik": "Yttrandefrihetsbrottet olaga våldsskildring. Tillhandahållandet på en webbplats av en film från ett terrordåd har bedömts ha skett inom ramen för nyhetsförmedling. Fråga om gärningen med hänsyn till detta har varit försvarlig.",
+   "status": "olast"
+  },
+  "nja/2024s513": {
+   "namn": "Den kastade flaskan (NJA 2024 s. 513)",
+   "lagrum": [],
+   "rubrik": "Grovt våld mot tjänsteman?",
+   "status": "olast"
+  },
+  "nja/2024s572": {
+   "namn": "Utlämning och tortyrskadeutredning (NJA 2024 s. 572)",
+   "lagrum": [],
+   "rubrik": "Hinder mot utlämning till Turkiet för straffverkställighet. Det har ansetts föreligga risk för att den eftersökte i Turkiet kommer att utsättas för förföljelse av det slag som avses i 7 § utlämningslagen samt starka skäl att tro att han löper en verklig risk för att där utsättas för tortyr eller annan sådan behandling i strid med artikel 3 i Europakonventionen.",
+   "status": "olast"
+  },
+  "rh/2002:70": {
+   "namn": "RH 2002:70",
+   "lagrum": [],
+   "rubrik": "En man begick under flera års tid på 1980-talet ett stort antal våldtäkter gentemot en underårig flicka. Frågor i målet om preskription, straffmätning och skadestånd.",
+   "status": "olast"
+  },
+  "rh/2004:19": {
+   "namn": "RH 2004:19",
+   "lagrum": [],
+   "rubrik": "Grov misshandel? (och försök därtill). Straffvärde, tillika fråga om kontraktsvård.",
+   "status": "olast"
+  },
+  "rh/2008:76": {
+   "namn": "RH 2008:76",
+   "lagrum": [],
+   "rubrik": "Fråga om uppsåtsbedömning vid åtal för försök till mord (knivstick i magen), särskilt med avseende på s.k. likgiltighetsuppsåt. Tingsrätten biföll åtalet för försök till mord, medan hovrätten dömde för grov misshandel.",
+   "status": "olast"
+  },
+  "rh/2009:56": {
+   "namn": "RH 2009:56",
+   "lagrum": [],
+   "rubrik": "Åtal mot en person för stämpling till grov misshandel har ogillats på den grund att faran för brottets fullbordan var utesluten eller i vart fall ringa.",
+   "status": "olast"
+  },
+  "rh/2011:64": {
+   "namn": "RH 2011:64",
+   "lagrum": [],
+   "rubrik": "Straffmätning i mål om grov misshandel. Straffvärdet har reducerats med hänsyn till att den tilltalade haft starkt nedsatt förmåga att kontrollera sitt handlande. Även fråga om angivelse kan anses vara frivillig när den tilltalade först lämnat sitt erkännande till en terapeut som haft anmälningsskyldighet och betydelsen av sådan angivelse för straffmätningen.",
+   "status": "olast"
+  },
+  "rh/2012:24": {
+   "namn": "RH 2012:24",
+   "lagrum": [],
+   "rubrik": "Pistolskott genom lår och underben i syfte att bestraffa en person som inte längre ville vara medlem i en MC-gruppering samt pistolhot mot huvudet i samband härmed har bedömts som synnerlig grov misshandel och övergrepp i rättssak, grovt brott.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Pistolskott genom lår och underben som bestraffning och pistolhot mot huvudet: synnerligen grov misshandel."
+  },
+  "rh/2014:63": {
+   "namn": "RH 2014:63",
+   "lagrum": [],
+   "rubrik": "Synnerligen grov misshandel - summariska referat",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Upprepat våld mot ett litet barn med stort lidande men utan bestående men: grov misshandel, inte synnerligen grov."
+  },
+  "rh/2014:66": {
+   "namn": "RH 2014:66",
+   "lagrum": [],
+   "rubrik": "Synnerligen grov misshandel - summariska referat.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Slag, sparkar, slag med bälte och ett knivhugg mot en kvinna med sonen alldeles intill: grov misshandel, inte synnerligen grov."
+  },
+  "rh/2023:53": {
+   "namn": "RH 2023:53",
+   "lagrum": [],
+   "rubrik": "Tillämpning av 29 kap. 3 § första stycket 3 brottsbalken när den tilltalade, som döms för grov misshandel, var 18 år vid brottet och inte ska särbehandlas vid straffmätningen med stöd av 29 kap. 7 § i samma balk. Den tilltalades bristande utveckling, erfarenhet och omdömesförmåga har beaktats som en förmildrande omständighet vid bedömningen av straffvärdet.",
+   "status": "olast"
+  },
+  "nja/1987s187": {
+   "namn": "NJA 1987 s. 187",
+   "lagrum": [],
+   "rubrik": "Till undvikande av sammanstötning med en mötande bil som fördes på fel sida av vägen svängde bilföraren A - utan att dessförinnan ha genom signalering eller inbromsning sökt undvika sammanstötning - till vänster in på den andra vägbanan. Samtidigt förde den mötande bilens förare S sin bil tillbaka till rätt vägbana med följd att bilarna kolliderade, varvid S avled. Fråga om ansvar för A för vårdsl",
+   "status": "olast"
+  },
+  "nja/1989s552": {
+   "namn": "NJA 1989 s. 552",
+   "lagrum": [],
+   "rubrik": "Sedan en av A förd bil \"prejats\" av en annan, hoppade en man från den andra bilen upp på motorhuven till den av A förda bilen, A:s passagerare i framsätet ingrep då genom åtgärder med omväxlande gas- och bromspedal så att mannen föll i gatan, släpades under bilen och omkom. Fråga i mål mot A om åtal för vårdslöshet i trafik och vållande till annans död om det kunnat krävas av A att hon skulle ha b",
+   "status": "olast"
+  },
+  "nja/1991s163": {
+   "namn": "NJA 1991 s. 163",
+   "lagrum": [],
+   "rubrik": "Fråga om ansvar för bostadsrättsförenings ordförande för vållande till annans död för att han av oaktsamhet underlåtit att stänga av en skadad hiss.",
+   "status": "olast"
+  },
+  "nja/1991s247": {
+   "namn": "NJA 1991 s. 247",
+   "lagrum": [],
+   "rubrik": "En betongarbetare klämdes till döds av en transportvagn på vilken säkerhetsanordningarna var ur funktion. Fråga om den avlidnes förman - till vilken någon uttrycklig delegering av arbetsgivarens miljöansvar inte skett - har genom att inte kontrollera säkerhetsanordningarna gjort sig skyldig till sådan försummelse som skall föranleda ansvar för vållande till annans död.",
+   "status": "olast"
+  },
+  "nja/1993s86": {
+   "namn": "NJA 1993 s. 86",
+   "lagrum": [],
+   "rubrik": "Fråga om ansvar för vållande till annans död och allmänfarlig vårdslöshet, när en lokförare under färd brustit i uppmärksamhet på ljussignaler utmed banan och underlåtit att nedbringa tågets hastighet i enlighet med gällande säkerhetsföreskrifter och därigenom orsakat tågolycka och annans död.",
+   "status": "olast"
+  },
+  "nja/1999s632": {
+   "namn": "Anhörigersättning vid vållande till annans död (NJA 1999 s. 632)",
+   "lagrum": [],
+   "rubrik": "Närstående till den som dödats genom en vårdslös handling som inte utgjort grov vårdslöshet har ansetts inte kunna tillerkännas skadestånd för personskada i form av psykiska besvär som tillfogats dem genom dödsfallet.",
+   "status": "olast"
+  },
+  "nja/2004s34": {
+   "namn": "NJA 2004 s. 34",
+   "lagrum": [],
+   "rubrik": "Vid en militär övning har en värnpliktig drunknat i ett vattenhinder på en stridshinderbana. Fråga om övningsledaren för stridshinderbanan haft ett arbetsmiljöansvar samt om han genom att underlåta att vidta erforderliga säkerhetsåtgärder och ytterst låta hindret utgå gjort sig skyldig till arbetsmiljöbrott alternativt vållande till annans död.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Värnpliktig drunknade under övning. Övningsledarens felbedömning var inte så klandervärd att den var straffbar oaktsamhet: åtalet för arbetsmiljöbrott ogillades."
+  },
+  "nja/2004s639": {
+   "namn": "NJA 2004 s. 639",
+   "lagrum": [],
+   "rubrik": "Fråga om byte av offentlig försvarare.",
+   "status": "olast"
+  },
+  "nja/2004s764": {
+   "namn": "NJA 2004 s. 764",
+   "lagrum": [],
+   "rubrik": "Fråga om ansvar för vårdslöshet i sjötrafik, sjöfylleri, vållande till annans död och vållande till kroppsskada.",
+   "status": "olast"
+  },
+  "nja/2005s372": {
+   "namn": "NJA 2005 s. 372",
+   "lagrum": [],
+   "rubrik": "Ett isblock har fallit ned från ett tak och dödat en gångtrafikant. Fråga om den som åtagit sig att svara för snöskottning på taket har genom att underlåta att ta bort snö och is, eller åtminstone spärra av gångbanan, gjort sig skyldig till vållande till annans död.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Den som åtagit sig snöskottningen lät bli att röja taket eller spärra av gångbanan vid ett mycket trafikerat gångstråk. Ett isblock dödade en gångtrafikant: vållande till annans död, inte ringa."
+  },
+  "nja/2005s674": {
+   "namn": "NJA 2005 s. 674",
+   "lagrum": [],
+   "rubrik": "Påföljd för vållande till annans död, grovt brott, och grovt rattfylleri.",
+   "status": "olast"
+  },
+  "nja/2006s228": {
+   "namn": "Sjuksköterskans feldosering (NJA 2006 s. 228)",
+   "lagrum": [],
+   "rubrik": "En sjuksköterska som av misstag blandat en infusionslösning till ett spädbarn så att den blev tio gånger starkare än ordinerat och därigenom orsakat barnets död, har dömts för vållande till annans död.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Sjuksköterska blandade av misstag en infusion tio gånger för stark till ett spädbarn som dog. Rutinbristerna fritog henne inte: vållande till annans död."
+  },
+  "nja/2007s953": {
+   "namn": "Schablonersättning vid förlust av flera anhöriga (NJA 2007 s. 953)",
+   "lagrum": [],
+   "rubrik": "Bestämmande av ersättning för sveda och värk som till följd av två anhörigas dödsfall åsamkats en person som stod de avlidna särskilt nära.",
+   "status": "olast"
+  },
+  "nja/2011s349": {
+   "namn": "NJA 2011 s. 349",
+   "lagrum": [],
+   "rubrik": "En lastbil, som påbörjade en vänstersväng över den motsatta körbanan, blev påkörd av en mötande personbil i uppseendeväckande hög hastighet, varvid personbilens förare avled. Åtal mot lastbilens förare för vårdslöshet i trafik och vållande till annans död har ogillats.",
+   "status": "olast"
+  },
+  "nja/2012s79": {
+   "namn": "Rydaholmsfallet (NJA 2012 s. 79)",
+   "lagrum": [],
+   "rubrik": "Grovt vållande till annans död, m.m. Straffvärdebedömning och fråga om straffet borde skärpas på grund av tidigare brottslighet.",
+   "status": "olast"
+  },
+  "nja/2014s139": {
+   "namn": "NJA 2014 s. 139",
+   "lagrum": [],
+   "rubrik": "Företagsbot (I-IV)",
+   "status": "olast"
+  },
+  "nja/2020s397": {
+   "namn": "RC24 (NJA 2020 s. 397)",
+   "lagrum": [],
+   "rubrik": "En person som sålt särskilt farliga och svårdoserade preparat via en webbplats har ansetts göra sig skyldig till vållande till annans död när personer dött till följd av att de använt preparaten i missbrukssyfte.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Försäljning via webbplats av särskilt farliga och svårdoserade preparat till köpare som dog efter eget intag: vållande till annans död."
+  },
+  "nja/2025s1006": {
+   "namn": "Kollisionen på Krusegatan (NJA 2025 s. 1006)",
+   "lagrum": [],
+   "rubrik": "En bilförare har till följd av ett abstinensrelaterat epileptiskt anfall orsakat en trafikolycka med kroppsskador för en medtrafikant som följd. Bilföraren har bedömts vara omedvetet oaktsam genom att köra bil med vetskap om att han vid ett tidigare tillfälle i abstinensfas drabbats av ett liknande anfall.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Bilförare med känd risk för anfall: vållande till kroppsskada. Utgången inte läst i detalj: används inte."
+  },
+  "rh/1993:1": {
+   "namn": "RH 1993:1",
+   "lagrum": [],
+   "rubrik": "En bilförare har i alkoholpåverkat tillstånd kört på en annan bil med följd att tre personer dödades. Fråga om straffmätning för grovt rattfylleri och vållande till annans död. Även fråga om skadestånd för efterlevande vid vållande till annans död.",
+   "status": "olast"
+  },
+  "rh/1993:25": {
+   "namn": "RH 1993:25",
+   "lagrum": [],
+   "rubrik": "En alkoholpåverkad bilförare har på ett övergångsställe påkört två personer, av vilka en skadades och den andra avled. Fråga om val av påföljd och straffmätning för grovt rattfylleri och vållande till annans död.",
+   "status": "olast"
+  },
+  "rh/1993:3": {
+   "namn": "RH 1993:3",
+   "lagrum": [],
+   "rubrik": "Påföljden för en bilförare som gjort sig skyldig till grovt rattfylleri, vårdslöshet i trafik, smitning och vållande till annans död har bestämts till fängelse tio månader.",
+   "status": "olast"
+  },
+  "rh/1995:100": {
+   "namn": "RH 1995:100",
+   "lagrum": [],
+   "rubrik": "En äldre man påkördes av en bil och skadades allvarligt. Efter två månader avled han i en sjukdom, som uppkommit på grund av en mycket sällsynt biverkning av en medicin, vilken satts in för att bota en under sjukhusvistelsen inträdd infektion. Dödsfallet har inte ansetts vara en förutsebar effekt av påkörningen, och bilföraren har inte fällts till ansvar för vållande till annans död.",
+   "status": "olast"
+  },
+  "rh/1995:46": {
+   "namn": "RH 1995:46",
+   "lagrum": [],
+   "rubrik": "Fråga om påföljd för vållande till annans död och grov vårdslöshet i trafik. Gärningarna innefattade \"kappkörning\" mellan bilar på motorväg.",
+   "status": "olast"
+  },
+  "rh/1995:78": {
+   "namn": "RH 1995:78",
+   "lagrum": [],
+   "rubrik": "Påföljden för grovt rattfylleri och vållande till annans död, grovt brott, bestående i att en kraftigt berusad bilförare kört ihjäl en likaledes kraftigt berusad kamrat som frivilligt följt med på färden, har bestämts till fängelse ett år.",
+   "status": "olast"
+  },
+  "rh/1996:152": {
+   "namn": "RH 1996:152",
+   "lagrum": [],
+   "rubrik": "Bilförare, som i samband med vänstersväng under goda sikt- och trafikförhållanden påkört och skadat en cyklist så svårt att hon senare avled, har dömts för vårdslöshet i trafik och vållande till annans död.",
+   "status": "olast"
+  },
+  "rh/1998:51": {
+   "namn": "RH 1998:51",
+   "lagrum": [],
+   "rubrik": "Åtta personer omkom i samband forsfärd i Råneåälven. Fråga om rorsmännen varit att anse som befälhavare enligt sjölagen samt om de brustit i sjömansskap och därigenom vållat de omkomnas död.",
+   "status": "olast"
+  },
+  "rh/2002:13": {
+   "namn": "RH 2002:13",
+   "lagrum": [],
+   "rubrik": "En trött bilförare har somnat vid ratten och kört på två personer, varvid den ena avlidit och den andra fått mycket allvarliga skador. Brotten vållande till annans död, vållande till kroppsskada och vårdslöshet i trafik har inte bedömts som grova brott.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Trött bilförare somnade och körde på två personer, en dog: vållande till annans död av normalgraden, inte grovt (inget medvetet risktagande av allvarligt slag)."
+  },
+  "rh/2004:39": {
+   "namn": "RH 2004:39",
+   "lagrum": [],
+   "rubrik": "Ett bolag har underlåtit att organisera arbetsmiljöarbetet på sådant sätt att olycksfallsrisker för en arbetstagare bedömts och upplysningar därom lämnats till arbetstagaren. Underlåtenheten har ansetts ha förorsakat arbetstagarens död. Bolagets VD har befunnits ansvarig för bolagets underlåtenhet och har till följd därav dömts för arbetsmiljöbrott.",
+   "status": "olast"
+  },
+  "rh/2005:58": {
+   "namn": "RH 2005:58",
+   "lagrum": [],
+   "rubrik": "En tysk jägare har i samband med fågeljakt i Härjedalen orsakat en jaktkamrats död genom att avlossa ett hagelskott som träffade kamraten i ryggen. Frågan i målet om den tilltalade orsakat den dödliga utgången genom oaktsamhet har besvarats jakande.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Jägare sköt jaktkamrat. Bara tingsrättens skäl lästa: används inte."
+  },
+  "nja/1981s1135": {
+   "namn": "NJA 1981 s. 1135",
+   "lagrum": [],
+   "rubrik": "Spörsmål om ansvar för hemvärnsmän som vid bevakning av militärt förråd använt skjutvapen.",
+   "status": "olast"
+  },
+  "nja/1981s513": {
+   "namn": "NJA 1981 s. 513",
+   "lagrum": [],
+   "rubrik": "Till grund för åtal för brott som faller under allmänt åtal åberopade åklagaren en gärningsbeskrivning under vilken föll även brott vilket får åtalas av åklagare endast om det av målsäganden angivits till åtal. Den tilltalade befanns inte kunna fällas till ansvar för förstnämnda brott, och någon angivelse från målsäganden förelåg ej. Åtalet har ogillats och ej avvisats.",
+   "status": "olast"
+  },
+  "nja/1993s245": {
+   "namn": "NJA 1993 s. 245",
+   "lagrum": [],
+   "rubrik": "En arbetstagare vid ett gatukontor tillfogades kroppsskada i samband med ombyggnadsarbeten. Fråga huruvida en avdelningschef på grund av sin ställning inom gatukontoret har ett straffrättsligt ansvar för olyckan enligt 3 kap 8 § BrB.",
+   "status": "olast"
+  },
+  "nja/1994s48": {
+   "namn": "NJA 1994 s. 48",
+   "lagrum": [],
+   "rubrik": "Efter det att A tillsammans med annan brutit sig in i B:s bil och där tillgripit viss egendom började B förfölja A, slog omkull honom och hotade honom med en dragen dykarkniv. Under tumultet fick A en knivskada i ansiktet. Sedan B tagit ifrån A stulen egendom, tvingades A att med B gå till en telefonkiosk, varifrån polis tillkallades. B höll därvid kniven mot A:s strupe. Vid prövning av åtal mot B",
+   "status": "olast"
+  },
+  "nja/1994s500": {
+   "namn": "NJA 1994 s. 500",
+   "lagrum": [],
+   "rubrik": "Vållande till kroppsskada har ansetts grovt med hänsyn till bl a att skadan förorsakats av ett livsfarligt vapen.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Pistol medförd till välbesökt restaurang och riktad mot två bröder, därefter vådaskott i handen med lindrig skada: vållande till kroppsskada, grovt brott."
+  },
+  "nja/1994s527": {
+   "namn": "NJA 1994 s. 527",
+   "lagrum": [],
+   "rubrik": "Fråga om ansvar för vållande till kroppsskada. 3 kap 8 § BrB.",
+   "status": "olast"
+  },
+  "nja/1996s590": {
+   "namn": "NJA 1996 s. 590",
+   "lagrum": [],
+   "rubrik": "Bilist har kört på och skadat fotgängare på obevakat övergångsställe. Fråga om ansvar för vårdslöshet i trafik och vållande till kroppsskada. 1 § lagen (1951:649) om straff för vissa trafikbrott och 3 kap 8 § BrB.",
+   "status": "olast"
+  },
+  "nja/2000s234": {
+   "namn": "NJA 2000 s. 234",
+   "lagrum": [],
+   "rubrik": "Fråga om ansvar för vårdslöshet i sjötrafik och vållande till kroppsskada.",
+   "status": "olast"
+  },
+  "nja/2004s126": {
+   "namn": "NJA 2004 s. 126",
+   "lagrum": [],
+   "rubrik": "En arbetstagare skadade sin ena hand i en fabriks limspridningsmaskin. Fråga om platschefen vid fabriken haft arbetsmiljöansvaret och gjort sig skyldig till arbetsmiljöbrott.",
+   "status": "olast"
+  },
+  "nja/2004s80": {
+   "namn": "NJA 2004 s. 80",
+   "lagrum": [],
+   "rubrik": "En grundskoleelev skadade sin ena hand i en bockningsmaskin under en lärarledd lektion i en gymnasieskolas lokaler. Fråga om gymnasieskolans rektor haft ett arbetsmiljöansvar för eleven samt om hon genom att underlåta att göra en riskinventering och riskbedömning gjort sig skyldig till arbetsmiljöbrott.",
+   "status": "olast"
+  },
+  "nja/2004s896": {
+   "namn": "NJA 2004 s. 896",
+   "lagrum": [],
+   "rubrik": "I ett mål i vilket två personer åtalats för arbetsmiljöbrott har tillstånd till prövning i hovrätt meddelats när tingsrättens domskäl, tillsammans med av åklagaren åberopad ny bevisning och hans åtalsjustering i hovrätten beträffande en av de tilltalade, ger anledning till tvivel om huruvida tingsrättens dom är rätt i sak.",
+   "status": "olast"
+  },
+  "nja/2008s1060": {
+   "namn": "NJA 2008 s. 1060",
+   "lagrum": [],
+   "rubrik": "Framkallande av fara för annan?",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Spikbrädor utlagda på tomt mot polisen. Faran var konkret men sannolikheten för svår kroppsskada så låg att risken inte var beaktansvärd: åtalet för framkallande av fara för annan ogillades."
+  },
+  "nja/2012s358": {
+   "namn": "NJA 2012 s. 358",
+   "lagrum": [],
+   "rubrik": "En alkoholpåverkad person framförde en bil så att den voltade, varvid en passagerare skadades allvarligt. Föraren dömdes för bl.a. vållande till kroppsskada, grovt brott. Omständigheterna har inte ansetts vara så försvårande att brottet grundar rätt till ersättning för kränkning enligt 2 kap. 3 § skadeståndslagen (jfr NJA 1997 s. 315 och 572).",
+   "status": "olast"
+  },
+  "nja/2016s429": {
+   "namn": "NJA 2016 s. 429",
+   "lagrum": [],
+   "rubrik": "Arbetsmiljöbrott i samband med undervisning i kommunal grundskola har ansetts inte kunna föranleda företagsbot.",
+   "status": "olast"
+  },
+  "nja/2021s1197": {
+   "namn": "En amerikansk bulldogg (NJA 2021 s. 1197)",
+   "lagrum": [],
+   "rubrik": "En person som lämnat en hund, en amerikansk bulldogg, i en lägenhet utan att låsa dörren har gjort sig skyldig till vållande till kroppsskada när hunden tog sig ut i trapphuset och skadade en person där.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Stor amerikansk bulldogg lämnad i lägenhet med olåst dörr tog sig ut och skadade en granne (handfraktur, rivskador): vållande till kroppsskada."
+  },
+  "nja/2024s857": {
+   "namn": "Hökmossebadet (NJA 2024 s. 857)",
+   "lagrum": [],
+   "rubrik": "Vad som krävs för att någon ska anses ha åtagit sig att tillfälligt utöva tillsyn över ett barn med verkan att straffansvar kan inträda vid brister i tillsynen.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Storebror på badplats utan tydligt åtagande om ensamt tillsynsansvar. Slutet inte läst: används inte."
+  },
+  "rh/1995:94": {
+   "namn": "RH 1995:94",
+   "lagrum": [],
+   "rubrik": "I mål om ansvar för vållande till kroppsskada har hovrätten funnit att den tilltalade av oaktsamhet tillfogat målsäganden ett 1,5 cm långt ytligt hudsår på överläppen och ett ytligt slemhinnesår. Hudsåret hade sytts med två stygn. Skadorna har bedömts som ringa, varför åtalet lämnats utan bifall.",
+   "status": "olast"
+  },
+  "rh/1996:18": {
+   "namn": "RH 1996:18",
+   "lagrum": [],
+   "rubrik": "Fråga om ansvar för vållande till kroppsskada. Även fråga om arbetstagares ansvar.",
+   "status": "olast"
+  },
+  "rh/1996:97": {
+   "namn": "RH 1996:97",
+   "lagrum": [],
+   "rubrik": "Påföljd för grovt sjöfylleri och vållande till kroppsskada har på grund av brottets art bestämts till fängelse.",
+   "status": "olast"
+  },
+  "rh/1999:84": {
+   "namn": "RH 1999:84",
+   "lagrum": [],
+   "rubrik": "Talan mot kommun om företagsbot har ogillats på grund av att det brott som eventuellt begåtts inte hade sådan anknytning till den verksamhet som bedrevs att det kunde anses begånget i näringsverksamhet.",
+   "status": "olast"
+  },
+  "rh/2000:36": {
+   "namn": "RH 2000:36",
+   "lagrum": [],
+   "rubrik": "En bageriarbetare skadades vid rengöring av en igångsatt kavlingsmaskin. Tillräckligt orsakssamband mellan åsidosättande av föreläggande av Yrkesinspektionen och olyckan ansågs inte föreligga. Med hänsyn till åtalets utformning ansågs vållande till kroppsskada och arbetsmiljöbrott likväl föreligga. Eftersom det förstnämnda brottet inte ansågs vara grovt, var brotten preskriberade.",
+   "status": "olast"
+  },
+  "rh/2002:60": {
+   "namn": "RH 2002:60",
+   "lagrum": [],
+   "rubrik": "Vållande till kroppsskada i samband med snöbollskrig har i visst fall inte ansetts medföra rätt till kränkningsersättning.",
+   "status": "olast"
+  },
+  "rh/2003:53": {
+   "namn": "RH 2003:53",
+   "lagrum": [],
+   "rubrik": "Bilist har framfört bil i fil avsedd för bussar, varvid han kört på och skadat en fotgängare som gått ut i vägbanan. Bilisten har fällts till ansvar för vållande till kroppsskada medan åtal för vårdslöshet i trafik har ogillats.",
+   "status": "olast"
+  },
+  "rh/2004:88": {
+   "namn": "RH 2004:88",
+   "lagrum": [],
+   "rubrik": "Under arbete vid en spillblandare kom en hos aktiebolaget L. anställd arbetstagare i kontakt med blandarens rörliga delar. Han erhöll därvid svåra klämskador. Enligt Arbetarskyddsstyrelsens föreskrifter skulle en i anslutning till de rörliga delarna befintlig öppning i blandaren ha varit försedd med skydd eller skyddsanordning. Åtal mot bolagets verkställande direktör för arbetsmiljöbrott har ogil",
+   "status": "olast"
+  },
+  "rh/2005:68": {
+   "namn": "RH 2005:68",
+   "lagrum": [],
+   "rubrik": "Skidåkare, som befunnits ha agerat oaktsamt, har fällts till ansvar för vållande till kroppsskada.",
+   "status": "olast"
+  },
+  "rh/2009:46": {
+   "namn": "RH 2009:46",
+   "lagrum": [],
+   "rubrik": "Fosterföräldrars bristande ledning och tillsyn av underårigas arbete med vedklyvning, under vilken en av dessa skadats, har föranlett ansvar för vållande till kroppsskada enligt 3 kap. 8 § brottsbalken.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Fosterföräldrar och vedklyv. Bara rubriken och delar av skälen lästa: används inte."
+  },
+  "rh/2013:17": {
+   "namn": "RH 2013:17",
+   "lagrum": [],
+   "rubrik": "När en ordningsvakt ska omhänderta en person ber han en annan person om hjälp med omhändertagandet. Då medhjälparen ingriper skadas den omhändertagne. Medhjälparen åtalas för misshandel och åtalet justeras vid tingsrätten till vållande till kroppsskada. Föreligger förutsättningar för åtal enligt 3 kap. 12 § brottsbalken? Ska den som hjälpt till med gripandet bära straffrättsligt ansvar?",
+   "status": "olast"
+  },
+  "rh/2013:76": {
+   "namn": "RH 2013:76",
+   "lagrum": [],
+   "rubrik": "Vapenbrott, brottsrubricering och straffvärde - summariska referat",
+   "status": "olast"
+  },
+  "nja/1985s529": {
+   "namn": "NJA 1985 s. 529",
+   "lagrum": [],
+   "rubrik": "Fråga om vid utbyte av elektriska starkströmsledningar den för arbetet ansvarige elinstallatören genom underlåtenhet att utöva överinseende över arbetet och tillsyn beträffande kontrollen gjort sig skyldig till förseelse mot 3 § 2 st elinstallatörsförordningen (1975:967) och till allmänfarlig vårdslöshet.",
+   "status": "olast"
+  },
+  "nja/1987s490": {
+   "namn": "NJA 1987 s. 490",
+   "lagrum": [],
+   "rubrik": "Som premedicinering inför undersökning av patient på sjukhus har på grund av en läkares felskrivning patienten getts en för stark dos av ett lugnande medel, något som kunnat föranleda död eller svår kroppsskada. Fråga om farerekvisitet i 3 kap 9 § BrB är uppfyllt med hänsyn till att patienten i enlighet med rådande rutiner övervakades av sjukvårdspersonal, som vidtog erforderliga motåtgärder.",
+   "status": "last",
+   "last": "domskälen",
+   "slutsats": "Läkares felskrivning gav för stark dos men barnet var övervakat: ingen sannolik fara, frikänd från framkallande av fara för annan. Inte använd i frågorna."
+  },
+  "nja/1996s338": {
+   "namn": "NJA 1996 s. 338",
+   "lagrum": [],
+   "rubrik": "Ett fartyg har använts vid brott mot utlänningslagen (1989:529). Talan om förverkande av fartyget kan enligt 10 kap 6 a § denna lag föras endast mot ägaren eller, i andra hand, befälhavaren. Ett yrkande om förverkande riktat mot den gärningsman som chartrat fartyget har avvisats.",
+   "status": "olast"
+  },
+  "nja/1999s334": {
+   "namn": "NJA 1999 s. 334",
+   "lagrum": [],
+   "rubrik": "Ersättning enligt 1 kap 3 § skadeståndslagen (1972:207) för kränkning genom brott har ansetts inte kunna utgå i ett fall där en person gjort sig skyldig till brottet framkallande av fara för annan (3 kap 9 § BrB) genom att hantera ett vapen grovt oaktsamt med påföljd att en kula avfyrats och trängt in i ett närbeläget hus där flera personer befann sig.",
+   "status": "olast"
+  },
+  "nja/2017s138": {
+   "namn": "Sjuttioåringen (NJA 2017 s. 138)",
+   "lagrum": [],
+   "rubrik": "Straffmätning vid grov vårdslöshet i trafik i förening med grovt rattfylleri. Fråga också om straffet ska lindras med hänsyn till den tilltalades ålder (70 år).",
+   "status": "olast"
+  },
+  "nja/2018s369": {
+   "namn": "Den välinställda hivbehandlingen (NJA 2018 s. 369)",
+   "lagrum": [],
+   "rubrik": "Det har ansetts inte föreligga någon konkret fara för överföring av hivsmitta vid oskyddade samlag, när en person har haft en välinställd behandling. Ett åtal för framkallande av fara för annan har därför ogillats. (Jfr NJA 2004 s. 176.)",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Oskyddade samlag med välinställd hivbehandling: ingen konkret fara för smitta, åtalet för framkallande av fara för annan ogillades."
+  },
+  "rh/2008:15": {
+   "namn": "RH 2008:15",
+   "lagrum": [],
+   "rubrik": "En man har dömts för framkallande av fara för annan bestående i att han hanterat en s.k. bengalisk eld vid en fotbollsmatch. Även fråga om straffvärdesbedömning.",
+   "status": "olast"
+  },
+  "rh/2009:23": {
+   "namn": "RH 2009:23",
+   "lagrum": [],
+   "rubrik": "Överlämnande enligt en europeisk arresteringsorder för lagföring har beviljats med villkor om att den som överlämnas kommer att återföras till Sverige, om det krävs för att han här ska kunna närvara vid prövningen i högre rätt av ett av honom överklagat brottmål. Även frågor om vilka krav som ska ställas på innehållet i en arresteringsorder och om prövningen av frågan om dubbel straffbarhet i viss",
+   "status": "olast"
+  },
+  "rh/2015:2": {
+   "namn": "RH 2015:2",
+   "lagrum": [],
+   "rubrik": "En hivinfekterad man har haft oskyddade samlag med fyra olika kvinnor utan att informera dem om sin hivsmitta. Fråga om det funnits förutsättningar att döma mannen till ansvar för framkallande av fara för annan när han under den tid som åtalen avser haft en välinställd behandling mot hiv med antiviral medicinering.",
+   "status": "olast"
+  },
+  "rh/2015:33": {
+   "namn": "RH 2015:33",
+   "lagrum": [],
+   "rubrik": "Två föräldrar har dömts till ansvar för framkallande av fara för annan, bestående i att de av grov oaktsamhet utsatt sin tvåårige son för livsfara genom att lämna denne ensam i en bil parkerad i solen. Påföljden har bedömts inte kunna stanna vid böter. Även fråga om sonen varit berättigad till skadestånd enligt 2 kap. 3 § skadeståndslagen (1972:207).",
+   "status": "olast"
+  },
+  "nja/2007s369": {
+   "namn": "NJA 2007 s. 369",
+   "lagrum": [],
+   "rubrik": "I samband med lossning av last från ett fartyg inträffade en olycka som ledde till att en anställd hos ett aktiebolag avled. Verkställande direktören, som hade ansvar för arbetsmiljön i bolaget, hade underlåtit att vidta erforderliga åtgärder till förebyggande av olycksfall. Fråga, i mål om ansvar för arbetsmiljöbrott, bl.a. om orsakssambandet mellan hans underlåtenhet och den anställdes död.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Vd med arbetsmiljöansvar underlät åtgärder mot olycksfall vid lossning, en stuveriarbetare dog: arbetsmiljöbrott, inte ringa."
+  }
+ },
+ "forarbeten": {
+  "prop. 2009/10:147": "Författningskommentaren till 3 kap. 6 § läst (s. 37–38): synnerligen grov misshandel, exemplen på bestående svår kroppsskada, synnerligt lidande och synnerlig hänsynslöshet.",
+  "prop. 2016/17:108": "Avsnittet om höjt minimistraff för grov misshandel läst (s. 51): uttalandet om oförändrad gräns gäller bara synnerligen grov misshandel. Gränsen mellan normalgraden och grov misshandel beläggs därför bara med praxis från 2018 och framåt eller med fall som klart träffas av lagtexten.",
+  "prop. 2025/26:218": "Författningskommentaren till 3 kap. 6, 7 och 9 §§ läst (s. 186–187): 2026 års straffskärpningar är inte avsedda att påverka gränsdragningen mellan graderna."
+ }
+}

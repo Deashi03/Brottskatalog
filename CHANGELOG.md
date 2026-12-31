@@ -1,5 +1,37 @@
 # Ändringslogg – Brottskatalog
 
+## 2.9 – 2026-12-31
+
+### Öva tvångsmedel
+- **Ny knapp överst i Lär dig brotten.** Den startar direkt ett pass med frågor om tvångsmedlen i rättegångsbalken 23–28 kap.: tio frågor i Kort, tjugo i Normal och alla i Allt. Frågor som senast blev fel kommer först, sedan nya.
+- **70 frågor.** 47 är regelfrågor ur lagtexten: hämtning och medtagande till förhör, hur länge någon får hållas kvar, gripande, anhållande och häktning, reseförbud, kvarstad och förvar, beslag, husrannsakan, kroppsvisitation, kroppsbesiktning och fingeravtryck. 23 är bedömningsfrågor ur JO-beslut, där frågan beskriver vad polisen gjorde i det enskilda fallet och svaret är vad JO kom fram till.
+- **Läst underlag.** Lagtexten i 23–28 kap. är läst i gällande lydelse, med 2025 och 2026 års ändringar. JO:s egen sammanfattning och de delar av bedömningen som frågan bygger på är lästa i 23 beslut, och frågornas uppgifter är kontrollerade mot dem. Vad som är läst står i `kallor/blad/jo-tvangsmedel.json`.
+- JO:s beslut är inte bindande praxis. Frågorna frågar därför alltid efter vad JO uttalade, och under förklaringen står *Bedömning ur ett JO-beslut* och diarienumret.
+- De två frågor om tvångsmedel som skapas ur varje brottskort finns kvar i brottspassen.
+- `scripts/v29_tvang_test.mjs` kontrollerar form, källor, att alla sex kapitel är täckta, att rätt svar inte avslöjas av sin längd och att ett pass fungerar på iPhone-bredd.
+
+### Lär dig brotten: brottsbalken 4, 6, 9, 12 och 17 kap.
+- **749 nya handskrivna frågor för 120 brott.** 4 kap. (brott mot frihet och frid): 43 brott, 294 frågor. 6 kap. (sexualbrott): 28 brott, 159 frågor. 9 kap. (bedrägeri och annan oredlighet): 22 brott, 130 frågor. 12 kap. (skadegörelsebrott): 5 brott, 42 frågor. 17 kap. (brott mot allmän verksamhet): 22 brott, 124 frågor. Tillsammans med 3 och 8 kap. och knivlagen finns nu 1 034 handskrivna frågor för 149 brott.
+- **383 nya typexempel:** 58 ur praxis, 29 ur förarbetena och 296 egna exempel där varje rekvisit står uttryckligen i frågan och svaret följer direkt av lagtexten. Också 3 kap. har fått fem nya egna exempel.
+- **Läst underlag.** Domstolens egna skäl och domslut är lästa i 111 avgöranden om de fem kapitlen, och förarbetena är lästa i original där de åberopas. Vad som är läst står i källbladen `kallor/blad/brb-4.json`, `brb-6.json`, `brb-9.json`, `brb-12.json` och `brb-17.json`.
+- **Sex typexempel för grundbrotten där det går, färre för graderna.** Brott som olaga hot, olaga tvång, hemfridsbrott, ofredande, dataintrång, människorov och bedrägeri har nu sex typexempel. De flesta brott med färre är grader av ett annat brott (ringa, mindre grovt, grovt eller oaktsamt), där gränsen är en helhetsbedömning. Där finns bara exempel ur lästa avgöranden och förarbeten och egna exempel där de omständigheter som lagtexten själv räknar upp är tydligt uppfyllda. Skälet står vid varje brott i `ovning-data-26.js` (`farre`). Regeln att gråzoner aldrig är okej går före regeln om sex typexempel.
+- 6 kap. följer 2022 års ändring av samlagsbegreppet och 2026 års straffskalor. Avgöranden som bygger på äldre lydelse används inte som typexempel där ändringen har betydelse.
+- Testet som stoppar brottsnamn i typexemplens frågetext känner nu också igen bland annat våldtäkt, ofredande, förtal, förolämpning, koppleri, ocker och människorov.
+
+### Oberoende granskning
+- **Alla nya frågor är blindgranskade av en oberoende granskare (ChatGPT) 2026-12-31.** Granskaren fick 917 frågor utan facit och lagtexten, och 914 svar stämde med facit.
+- **Ett facit var fel och är rättat.** I NJA 2025 s. 326 dömde HD:s majoritet för grovt barnfridsbrott. Frågan byggde på den skiljaktiga meningen och låg under brott av normalgraden. Den ligger nu under grovt barnfridsbrott med rätt utgång, och källbladet är rättat.
+- **Två egna exempel är omskrivna** eftersom de kunde läsas som ett annat brott: ett om olaga tvång (kunde vara olaga frihetsberövande) och ett om tagande av olovlig väg (kunde vara hemfridsbrott).
+- **Ett hundratal frågetexter är förtydligade** efter granskarens anmärkningar: uppsåt och misstankegrad står uttryckligen, omständigheter som kunde tala för grovt brott är borttagna eller nedtonade, praxisfrågor anger det som avgjorde målet, och fristående frågor nämner brottet vid namn. Felskrivningen ”avk” är rättad på 46 ställen.
+
+### Lär dig brotten: brottsbalken 3 kap. (brott mot liv och hälsa)
+- **94 nya handskrivna frågor för 13 brott**, från mord till arbetsmiljöbrott. 53 är typexempel: 32 ur praxis, 3 ur förarbetena och 18 egna exempel som följer av lagtexten.
+- **Läst underlag.** Domstolens egna skäl och domslut är lästa i 51 avgöranden om 3 kap., och 43 av dem åberopas i frågorna. Förarbetena är lästa i original: prop. 2009/10:147 (synnerligen grov misshandel), prop. 2016/17:108 (höjt minimistraff för grov misshandel) och prop. 2025/26:218 (2026 års straffskärpningar). Vad som är läst står i `kallor/blad/brb-3.json`.
+- **Färre än sex typexempel där fler inte går att belägga.** Tio av brotten har mellan två och fem typexempel. Skälet står vid varje brott i `ovning-data-26.js` (`farre`). Regeln att gråzoner aldrig är okej går före regeln om sex typexempel.
+- **Gränsen mellan misshandel och grov misshandel** beläggs bara med praxis från 2018 och framåt eller med fall som klart träffas av lagtexten, eftersom minimistraffet höjdes 2017 utan att förarbetena säger att gränsen är oförändrad.
+- Testet som stoppar brottsnamn i typexemplens frågetext känner nu också igen mord, dråp, vållande, framkallande och arbetsmiljöbrott. Ord inom citattecken ur ett mål räknas inte.
+- `scripts/granskning.mjs` kan skapa en granskningsfil för ett kapitel i taget.
+
 ## 2.8 – 2026-12-30
 
 ### Lär dig brotten: brottsbalken 8 kap. och knivlagen fullt utbyggda
