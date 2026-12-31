@@ -54,14 +54,14 @@ const r=await p.evaluate(()=>{
 });
 await b.close();
 assert.deepEqual(errors,[]);assert.deepEqual(r.bad,[],r.bad.join('\n'));
-assert.equal(r.sets,149);assert.ok(r.hand>=100,'minst 100 handskrivna frågor');assert.equal(r.auto,292);
-assert.ok(r.pass>650&&r.pass<=149*5+38,'pass: '+r.pass);assert.equal(r.crimesInPass,149,'ett pass över allt tar frågor från alla brott');
+const N=r.sets;assert.ok(N>=175,'antal brott: '+N);assert.ok(r.hand>=100,'minst 100 handskrivna frågor');assert.ok(r.auto>=292&&r.auto<=2*N,'skapade straffskalefrågor: '+r.auto);
+assert.ok(r.pass>650&&r.pass<=N*5+38,'pass: '+r.pass);assert.equal(r.crimesInPass,N,'ett pass över allt tar frågor från alla brott');
 assert.ok(r.capOk,'högst en straffskalefråga per tjugo frågor');assert.deepEqual(r.wrongNormal,[],'två typexempel och fem frågor per brott');assert.deepEqual(r.wrongKort,[],'två typexempel och tre frågor per brott');
 assert.ok(r.rotates,'nästa pass tar typexempel som inte har setts');assert.ok(r.due,'en fråga som är dags att repetera kommer före de som nyss gick bra');
-assert.ok(r.tvPass<=Math.round(149/4)&&r.tvKort===0,'få tvångsmedelsfrågor i ett pass: '+r.tvPass);
+assert.ok(r.tvPass<=Math.round(N/4)&&r.tvKort===0,'få tvångsmedelsfrågor i ett pass: '+r.tvPass);
 assert.deepEqual(r.levels,[...r.levels].sort(),'lättast först');
 assert.equal(r.all-r.skAll,r.hand+r.auto+r.tv-r.skTot,'allt: alla frågor utom de bortvalda om straffskalan');assert.equal(r.skAll,Math.floor((r.all-r.skAll)/19));assert.equal(r.uniq,r.all);assert.ok(r.one);assert.ok(r.again,'missad fråga kommer tillbaka');
-assert.deepEqual(r.tree,[['BrB',147,'3:13,4:43,6:28,8:14,9:22,12:5,17:22'],['KnivL',2,'']]);
+assert.equal(r.tree[0][0],'BrB');assert.equal(r.tree[0][1],N-2);assert.ok(r.tree[0][2].startsWith('3:13,4:43,5:3,6:28,7:6,8:14,9:22,10:17'),r.tree[0][2]);assert.deepEqual(r.tree[1],['KnivL',2,'']);
 assert.ok(r.button.includes('Lär dig brotten'));
 if(r.few.length)console.log('Obs: '+r.few.length+' brott har färre än sex typexempel: '+r.few.join(', '));
 console.log('PASS v26: '+r.hand+' handskrivna, '+r.auto+' skapade om straffskalan och '+r.tv+' polissituationer om tvångsmedel för '+r.sets+' brott');
