@@ -502,7 +502,7 @@ sets['knivbrott']=[
  ['Inget brott, ringa fall','Det blev utgången för den som omedvetet hade en kniv med knappt fyra centimeters blad. Här var kniven större och oaktsamheten tydligare.'],
  ['Uppsåtligt brott mot knivlagen','Han hade glömt kniven. Det bedömdes som oaktsamhet.'],
  ['Inget brott, eftersom han inte hade uppsåt','Också oaktsamma innehav är straffbara.']],s:'NJA 2026 s. 117 I (Knivinnehavet I–IV)'},
-{t:'ovrigt',m:1,n:1,q:'På vilka av följande platser gäller förbudet i 1 § första stycket knivlagen mot att inneha knivar?',a:[
+{t:'rekv',m:1,n:1,q:'På vilka av följande platser gäller förbudet i 1 § första stycket knivlagen mot att inneha knivar?',a:[
  ['På allmän plats','Det anges i 1 § första stycket.',1],
  ['Inom skolområde där grundskole- eller gymnasieundervisning bedrivs','Det anges i 1 § första stycket.',1],
  ['I fordon på allmän plats','Det anges i 1 § första stycket.',1],
@@ -5968,6 +5968,353 @@ te(3,'En man tar i smyg ett gammalt, repigt passfoto ur sin före detta sambos p
  ['@stold','Tillgreppet innebär ingen ekonomisk skada, och då är det inte stöld.'],
  ['@ringa-stold','Också ringa stöld kräver att tillgreppet innebär ekonomisk skada.'],
  ['Inget brott, eftersom fotot saknar värde','Ett olovligt tillgrepp utan ekonomisk skada är egenmäktigt förfarande.']],'BrB 8:8 och 8:1')]);
+
+// ---------- Rekvisit för fler brott (2.12): BrB 3, 6, 8, 9, 12 och 17 kap. ----------
+const INTE=x=>'Det krävs inte. '+x;
+rk('v03-oaktsam-valdtakt',2,'Vilka rekvisit har oaktsam våldtäkt enligt lagtexten?','6 kap. 1 a §',
+ ['Gärningen är en sådan som avses i bestämmelsen om våldtäkt','Den andra personen deltar inte frivilligt','Gärningsmannen är grovt oaktsam beträffande att den andra personen inte deltar frivilligt'],
+ [['Gärningsmannen har uppsåt till att den andra personen inte deltar frivilligt','Med uppsåt är gärningen våldtäkt enligt 6 kap. 1 §.'],
+  ['Våld eller hot ska ha använts',INTE('Det avgörande är att personen inte deltar frivilligt.')],
+  ['Gärningsmannen är oaktsam, även om oaktsamheten inte är grov','Lagtexten kräver grov oaktsamhet.']]);
+rk('v03-sexuellt-overgrepp',2,'Vilka påståenden om sexuellt övergrepp stämmer med lagtexten?','6 kap. 2 §',
+ ['Brottet avser en annan sexuell handling än samlag och handlingar som är jämförliga med samlag','Den andra personen deltar inte frivilligt','Också den som förmår personen att själv företa handlingen omfattas'],
+ [['Våld eller hot ska ha använts',INTE('Det avgörande är att personen inte deltar frivilligt.')],
+  ['Handlingen ska med hänsyn till kränkningens allvar vara jämförlig med samlag','Då är gärningen våldtäkt enligt 6 kap. 1 §.'],
+  ['Ersättning ska ha lämnats för handlingen',INTE('Ersättning hör till köp av sexuell handling i 6 kap. 11 §.')]]);
+rk('v03-sexuellt-utnyttjande-av-barn',2,'Vilka påståenden om sexuellt utnyttjande av barn stämmer med lagtexten?','6 kap. 5 §',
+ ['Gärningen är en sådan som avses i bestämmelsen om våldtäkt mot barn','Brottet är med hänsyn till omständigheterna mindre grovt'],
+ [['Barnet ska ha fyllt femton år',INTE('Bestämmelsen gäller också gärningar mot barn under femton år.')],
+  ['Ersättning ska ha lämnats för handlingen',INTE('Ersättning hör till 6 kap. 9 §.')],
+  ['Den sexuella handlingen ska vara en annan än samlag eller en därmed jämförlig handling','Då är gärningen sexuellt övergrepp mot barn enligt 6 kap. 6 §.'],
+  ['Gärningsmannen ska själv vara under arton år',INTE('Någon åldersgräns för gärningsmannen finns inte i 6 kap. 5 §.')]]);
+rk('v03-sexuellt-overgrepp-mot-barn',2,'Vilka gärningar är sexuellt övergrepp mot barn enligt lagtexten?','6 kap. 6 §',
+ ['Att med ett barn under femton år genomföra en sexuell handling som inte är samlag eller jämförlig med samlag','Att genomföra en sådan handling med ett barn mellan femton och arton år som är avkomling till gärningsmannen','Att på ett otillbörligt sätt förmå ett barn under femton år att själv företa en sådan handling'],
+ [['Att ha samlag med ett barn under femton år','Det är våldtäkt mot barn enligt 6 kap. 4 §.'],
+  ['Att blotta sig för ett barn under femton år','Det är sexuellt ofredande mot barn enligt 6 kap. 10 §.'],
+  ['Att stämma träff med ett barn under femton år i syfte att begå ett sexualbrott','Det är kontakt för att träffa ett barn i sexuellt syfte enligt 6 kap. 10 a §.']]);
+rk('v15-family-samlag-med-avkomling',2,'Vilka påståenden om samlag med avkomling stämmer med lagtexten?','6 kap. 7 §',
+ ['Gärningen ska vara ett vaginalt samlag','Den andra ska vara gärningsmannens eget barn eller barnets avkomling','Den som har förmåtts till gärningen genom olaga tvång döms inte','Bestämmelsen gäller bara när gärningen inte är straffbar enligt de tidigare bestämmelserna i kapitlet'],
+ [['Också orala och anala samlag omfattas','Lagtexten anger bara vaginalt samlag.'],
+  ['Också samlag med ett styvbarn omfattas','Lagtexten anger eget barn eller dess avkomling.'],
+  ['Barnet ska vara under arton år',INTE('Bestämmelsen gäller också vuxna barn.')]]);
+rk('v15-family-samlag-med-syskon',2,'Vilka påståenden om samlag med syskon stämmer med lagtexten?','6 kap. 7 §',
+ ['Gärningen ska vara ett vaginalt samlag','Den andra ska vara gärningsmannens helsyskon','Den som har förmåtts till gärningen genom olaga tvång döms inte'],
+ [['Också samlag med ett halvsyskon omfattas','Lagtexten anger bara helsyskon.'],
+  ['Också samlag med ett styvsyskon omfattas','Lagtexten anger bara helsyskon.'],
+  ['Också andra sexuella handlingar än vaginalt samlag omfattas','Lagtexten anger bara vaginalt samlag.']]);
+rk('v03-utnyttjande-av-barn-for-sexuell-posering',2,'Vilka gärningar är utnyttjande av barn för sexuell posering enligt lagtexten?','6 kap. 8 §',
+ ['Att främja att ett barn under femton år utför eller medverkar i sexuell posering','Att utnyttja att ett barn under femton år utför eller medverkar i sexuell posering','Att försätta ett barn under femton år i en situation som innebär sexuell posering','Att begå en sådan gärning mot ett barn mellan femton och arton år, om poseringen är ägnad att skada barnets hälsa eller utveckling'],
+ [['Att sexuellt beröra ett barn under femton år','Det är sexuellt ofredande mot barn eller ett allvarligare sexualbrott mot barn.'],
+  ['Att begå en sådan gärning mot ett barn mellan femton och arton år, också när poseringen inte är ägnad att skada barnets hälsa eller utveckling','För barn som har fyllt femton år kräver lagtexten att poseringen är ägnad att skada barnets hälsa eller utveckling.']]);
+rk('v04-utnyttjande-av-barn-genom-kop-av-sexuell-handling',2,'Vilka påståenden om utnyttjande av barn genom köp av sexuell handling stämmer med lagtexten?','6 kap. 9 §',
+ ['Barnet har inte fyllt arton år','Barnet förmås att företa eller tåla en sexuell handling','Handlingen sker mot ersättning','Det räcker att ersättningen har utlovats','Det räcker att ersättningen har getts av någon annan än gärningsmannen'],
+ [['Barnet ska vara under femton år','Bestämmelsen gäller barn som inte har fyllt arton år.'],
+  ['Ersättningen ska ha betalats ut innan brottet är fullbordat','Det räcker att ersättningen har utlovats.']]);
+rk('v04-sexuellt-ofredande-mot-barn',2,'Vilka gärningar är sexuellt ofredande mot barn enligt lagtexten, när de inte är straffbara enligt de tidigare bestämmelserna i kapitlet?','6 kap. 10 §',
+ ['Att sexuellt beröra ett barn under femton år','Att förmå ett barn under femton år att företa eller medverka i någon handling med sexuell innebörd','Att blotta sig för ett barn under femton år på ett sätt som är ägnat att väcka obehag'],
+ [['Att ha samlag med ett barn under femton år','Det är våldtäkt mot barn enligt 6 kap. 4 §.'],
+  ['Att stämma träff med ett barn under femton år i syfte att begå ett sexualbrott','Det är kontakt för att träffa ett barn i sexuellt syfte enligt 6 kap. 10 a §.'],
+  ['Att betala en sjuttonåring för en sexuell handling','Det är utnyttjande av barn genom köp av sexuell handling enligt 6 kap. 9 §.']]);
+rk('v04-kontakt-for-att-traffa-ett-barn-i-sexuellt-syfte',2,'Vilka rekvisit har kontakt för att träffa ett barn i sexuellt syfte enligt lagtexten?','6 kap. 10 a §',
+ ['Barnet är under femton år','Gärningsmannen föreslår en träff eller stämmer träff med barnet','Syftet är att mot barnet begå något av de sexualbrott som räknas upp i bestämmelsen'],
+ [['Träffen ska ha ägt rum',INTE('Det räcker att en träff föreslås eller stäms.')],
+  ['Kontakten ska ha tagits över internet',INTE('Lagtexten anger inte hur kontakten ska tas.')],
+  ['Gärningsmannen ska dessutom ha vidtagit en åtgärd för att träffen ska bli av, till exempel köpt en biljett',INTE('Lagtexten anger att det räcker att föreslå en träff eller stämma träff.')]]);
+rk('v03-kop-av-sexuell-tjanst',2,'Vilka påståenden om köp av sexuell handling stämmer med lagtexten?','6 kap. 11 §',
+ ['En person förmås att mot ersättning företa eller tåla en sexuell handling','Det huvudsakliga syftet är att delta i handlingen eller att få den förevisad','Det räcker att ersättningen har utlovats','Det räcker att ersättningen har getts av någon annan'],
+ [['Också den som tar emot ersättningen döms enligt bestämmelsen','Bestämmelsen gäller den som förmår en person att företa eller tåla handlingen mot ersättning.'],
+  ['Köparen ska själv ha fysisk kontakt med personen',INTE('Också den som får handlingen förevisad omfattas.')]]);
+rk('v03-koppleri',2,'Vilka gärningar är koppleri enligt lagtexten?','6 kap. 12 §',
+ ['Att främja att en person förmås att mot ersättning företa eller tåla sexuella handlingar','Att på ett otillbörligt sätt ekonomiskt utnyttja att en person förmås att mot ersättning företa eller tåla sexuella handlingar','Att som hyresvärd få veta att lägenheten används för sexuella handlingar mot ersättning och inte göra vad som skäligen kan begäras för att få upplåtelsen att upphöra, om verksamheten fortsätter'],
+ [['Att själv förmå en person att mot ersättning företa en sexuell handling för att delta i den','Det är köp av sexuell handling enligt 6 kap. 11 §.'],
+  ['Att själv mot ersättning företa sexuella handlingar','Det är inte straffbart enligt 6 kap. 12 §.'],
+  ['Att genom vilseledande rekrytera en person i syfte att hon ska exploateras för sexuella ändamål','Det är människohandel enligt 4 kap. 1 a §.']]);
+rk('v04-grovt-fordringsbedrageri',2,'Vilka rekvisit har grovt fordringsbedrägeri enligt lagtexten?','9 kap. 3 a §',
+ ['Betalningsuppmaningar riktas till en vidare krets','Syftet är att vilseleda till en handling som innebär vinning för gärningsmannen och skada för mottagaren','Förfarandet har avsett betydande värde'],
+ [['Någon av mottagarna ska ha betalat',INTE('Brottet är fullbordat när uppmaningarna har riktats till en vidare krets.')],
+  ['En enda betalningsuppmaning till en enda mottagare räcker','Lagtexten kräver att uppmaningarna riktas till en vidare krets.'],
+  ['Uppmaningarna ska ha skickats med post',INTE('Lagtexten anger inte hur uppmaningarna ska skickas.')]]);
+rk('v05-olovlig-befattning-med-betalningsverktyg',2,'Vilka gärningar är olovlig befattning med betalningsverktyg enligt lagtexten?','9 kap. 3 c §',
+ ['Att olovligen införskaffa ett betalningsverktyg','Att för bedräglig användning förvanska ett betalningsverktyg','Att för bedräglig användning framställa ett falskt betalningsverktyg','Att använda ett olovligen införskaffat, förvanskat eller falskt betalningsverktyg'],
+ [['Att låna ut sitt eget bankkort till en vän','Det räknas inte upp i 9 kap. 3 c §.'],
+  ['Att betala med sitt eget kort trots att pengarna på kontot inte räcker','Det räknas inte upp i 9 kap. 3 c §. Kortet är varken olovligen införskaffat, förvanskat eller falskt.']]);
+rk('v04-foretagskapning',2,'Vilka rekvisit har företagskapning enligt lagtexten?','9 kap. 3 d §',
+ ['Gärningsmannen använder olovligen en juridisk persons identitetsuppgifter','Det sker genom att gärningsmannen utger sig för att företräda den juridiska personen','Syftet är att bereda sig själv eller någon annan vinning','Handlandet ger upphov till skada eller olägenhet för den som uppgifterna gäller'],
+ [['Också användning av en fysisk persons identitetsuppgifter omfattas','Det är olovlig identitetsanvändning enligt 4 kap. 6 b §.'],
+  ['Vinningen ska faktiskt ha uppkommit',INTE('Det räcker med syftet att bereda vinning.')],
+  ['Skadan ska vara ekonomisk',INTE('Också olägenhet räcker.')]]);
+rk('v03-utpressning',1,'Vilka rekvisit har utpressning enligt lagtexten?','9 kap. 4 §',
+ ['Olaga tvång','Någon förmås till en handling eller underlåtenhet','Vinning för gärningsmannen','Skada för den tvingade eller någon i vars ställe denne är'],
+ [['Vilseledande','Vilseledande är medlet vid bedrägeri enligt 9 kap. 1 §.'],
+  ['Hot som innebär trängande fara','Då är gärningen rån enligt 8 kap. 5 §.'],
+  ['Utnyttjande av någons trångmål','Det är ett rekvisit för ocker enligt 9 kap. 5 §.']]);
+rk('v03-haleri',2,'Vilka gärningar är häleri enligt lagtexten?','9 kap. 6 §',
+ ['Att på ett sätt som är ägnat att försvåra ett återställande ta befattning med något som är frånhänt annan genom brott','Att bereda sig otillbörlig vinning av annans brottsliga förvärv','Att genom krav, överlåtelse eller på annat liknande sätt hävda en fordran som har kommit till genom brott','Att i näringsverksamhet, på ett sätt som är ägnat att försvåra ett återställande, förvärva något som skäligen kan antas vara frånhänt annan genom brott'],
+ [['Att dölja den som har begått brottet','Det är skyddande av brottsling enligt 17 kap. 11 §.'],
+  ['Att köpa en sak till marknadspris utan någon anledning att misstänka brott','Den som varken insåg eller hade skälig anledning att anta att brott förelåg begår inget hälerbrott.'],
+  ['Att låta bli att anmäla ett fynd till polisen','Det är fyndförseelse, inte häleri.']]);
+rk('v03-haleriforseelse',2,'När döms det för häleriförseelse enligt lagtexten?','9 kap. 7 §',
+ ['När ett häleri eller utförselhäleri är ringa','När någon utanför näringsverksamhet, på ett sätt som är ägnat att försvåra ett återställande, förvärvar eller tar emot något som skäligen kan antas vara frånhänt annan genom brott','När någon i de fall som avses i häleribestämmelsens första stycke inte insåg men hade skälig anledning att anta att brott förelåg'],
+ [['När någon i näringsverksamhet förvärvar något som skäligen kan antas vara frånhänt annan genom brott','Det är häleri enligt 9 kap. 6 § andra stycket, om brottet inte är ringa.'],
+  ['När någon köper en sak utan någon anledning att misstänka brott','Då finns varken uppsåt eller oaktsamhet, och gärningen är inget brott.'],
+  ['När någon döljer den som har begått brottet','Det är skyddande av brottsling enligt 17 kap. 11 §.']]);
+rk('v04-utforselhaleri',2,'Vilka rekvisit har utförselhäleri enligt lagtexten?','9 kap. 6 a §',
+ ['Gärningsmannen tar befattning med något som skäligen kan antas vara frånhänt annan genom brott','Befattningen sker på ett sätt som är ägnat att försvåra ett återställande','Syftet är att föra egendomen ut ur landet'],
+ [['Egendomen ska ha lämnat landet',INTE('Det räcker med syftet att föra ut den.')],
+  ['Gärningsmannen ska ha vetat säkert att egendomen var stulen',INTE('Det räcker att egendomen skäligen kan antas vara frånhänt annan genom brott.')],
+  ['Egendomen ska vara ett fordon',INTE('Lagtexten gäller all egendom.')]]);
+rk('v05-oredligt-forfarande',2,'Vilka rekvisit har oredligt förfarande enligt lagtexten?','9 kap. 8 §',
+ ['Ett vilseledande','Någon förmås till en handling eller underlåtenhet','Skada för den vilseledde eller någon i vars ställe denne är'],
+ [['Vinning för gärningsmannen',INTE('Det är skillnaden mot bedrägeri enligt 9 kap. 1 §.')],
+  ['Olaga tvång','Tvång är medlet vid utpressning enligt 9 kap. 4 §.'],
+  ['Betydande värde','Det är ett rekvisit för grovt fordringsbedrägeri enligt 9 kap. 3 a §.']]);
+rk('v05-svindleri',2,'Vilka rekvisit har svindleri enligt första stycket i bestämmelsen?','9 kap. 9 §',
+ ['En vilseledande uppgift','Uppgiften offentliggörs eller sprids på annat sätt bland allmänheten','Syftet är att påverka priset på en vara, ett värdepapper eller någon annan egendom'],
+ [['Priset ska faktiskt ha påverkats',INTE('Det räcker med syftet att påverka priset.')],
+  ['Uppgiften ska ha lämnats till en enda köpare vid en förhandling','Lagtexten kräver att uppgiften sprids bland allmänheten.'],
+  ['Gärningsmannen ska ha gjort en vinst',INTE('Vinning är inget rekvisit i 9 kap. 9 §.')]]);
+rk('v05-ockerpantning',2,'Vad kan en ockerpantning avse enligt lagtexten, när det tas emot för att användas som påtryckningsmedel vid krav?','9 kap. 10 §',
+ ['En handling som är falsk','En handling som är upprättad för skens skull','En handling som annars är oriktig','En check utan täckning'],
+ [['En pant i lös egendom som är värd mer än skulden','Det räknas inte upp i 9 kap. 10 §.'],
+  ['Ett löfte om ränta som står i uppenbart missförhållande till lånet','Det är ocker enligt 9 kap. 5 §.']]);
+rk('v05-angrepp-mot-tjansteman',2,'Vilka gärningar är angrepp mot tjänsteman enligt lagtexten, när de har samband med tjänstemannens myndighetsutövning?','17 kap. 2 §',
+ ['Att angripa en tjänstemans närstående genom en brottslig gärning','Att angripa tjänstemannen genom en annan brottslig gärning än våld eller hot om brottslig gärning mot tjänstemannen','Att angripa tjänstemannen genom en annan otillbörlig gärning som medför lidande, skada eller annan olägenhet','Att hota tjänstemannen med en sådan otillbörlig gärning'],
+ [['Att slå tjänstemannen','Våld mot tjänstemannen själv är våld eller hot mot tjänsteman enligt 17 kap. 1 §.'],
+  ['Att kalla tjänstemannen något nedsättande','Det är förolämpning mot tjänsteman enligt 17 kap. 3 §.'],
+  ['Att sakligt kritisera tjänstemannens beslut i en insändare','Saklig kritik är varken en brottslig eller en otillbörlig gärning.']]);
+rk('forolampning-tjansteman',1,'Vilka rekvisit har förolämpning mot tjänsteman enligt lagtexten?','17 kap. 3 §',
+ ['Angreppet sker vid tjänstemannens myndighetsutövning eller för att tvinga fram, hindra eller hämnas för en åtgärd vid myndighetsutövningen','Angreppet sker genom beskyllning, nedsättande uttalande eller förödmjukande beteende','Gärningen är ägnad att kränka tjänstemannens självkänsla eller värdighet'],
+ [['Tjänstemannen ska faktiskt ha känt sig kränkt',INTE('Det räcker att gärningen är ägnad att kränka.')],
+  ['Uttalandet ska ha fällts inför andra personer',INTE('Lagtexten ställer inget sådant krav.')],
+  ['Angreppet ska innefatta hot om brottslig gärning','Då är gärningen våld eller hot mot tjänsteman enligt 17 kap. 1 §.']]);
+rk('valdsamt-motstand',1,'Vilka gärningar är våldsamt motstånd enligt lagtexten, när de riktas mot en tjänsteman vid myndighetsutövning?','17 kap. 4 §',
+ ['Att sätta sig till motvärn','Att annars med våld försöka hindra tjänstemannen'],
+ [['Att utan våld vägra följa tjänstemannens uppmaning','Lagtexten kräver motvärn eller annat våld.'],
+  ['Att springa från platsen','Att springa sin väg är varken motvärn eller våld.'],
+  ['Att göra sig tung och låta sig bäras','Passivt motstånd är varken motvärn eller våld.'],
+  ['Att angripa tjänstemannen med slag','Det är våld mot tjänsteman enligt 17 kap. 1 §. Våldsamt motstånd gäller bara andra fall.']]);
+rk('v03-framjande-av-flykt',2,'Vilka gärningar är främjande av rymning eller flykt enligt lagtexten?','17 kap. 12 a §',
+ ['Att hjälpa den som är intagen, häktad eller tagen i förvar att komma lös','Att hjälpa någon som annars med laga rätt är berövad friheten att komma lös','Att efter att en frihetsberövad person har avvikit främja flykten genom att dölja personen'],
+ [['Att själv rymma från en kriminalvårdsanstalt','Det är rymning enligt 17 kap. 12 §.'],
+  ['Att dölja en brottsling som aldrig har varit frihetsberövad','Det är skyddande av brottsling enligt 17 kap. 11 §.'],
+  ['Att besöka en intagen i anstalt','Ett besök hjälper inte den intagne att komma lös.']]);
+rk('v15-cover-overtradelse-av-myndighets-bud',2,'Vilka gärningar är överträdelse av myndighets bud enligt lagtexten?','17 kap. 13 §',
+ ['Att olovligen rubba, skada eller annars förfoga över egendom som är utmätt eller tagen i beslag','Att skada eller ta bort en myndighets anslag eller försegling','Att annars olovligen öppna det som en myndighet har stängt till'],
+ [['Att vägra en förrättningsman det tillträde som han eller hon har rätt att kräva','Det är hindrande av förrättning enligt andra stycket.'],
+  ['Att låta bli att betala en skuld som Kronofogdemyndigheten driver in','Det räknas inte upp i 17 kap. 13 §.'],
+  ['Att med våld hindra en tjänsteman vid en förrättning','Det är våld mot tjänsteman eller våldsamt motstånd enligt 17 kap. 1 och 4 §§.']]);
+rk('v03-foregivande-av-allman-stallning',2,'Vilka gärningar är föregivande av allmän ställning enligt lagtexten?','17 kap. 15 §',
+ ['Att obehörigen ge sig ut för att utöva myndighet','Att obehörigen bära uniform, märke eller annat tjänstetecken som ger sken av att bäraren tillhör försvarsmakten','Att obehörigen bära uniform, märke eller annat tjänstetecken som ger sken av att bäraren tillhör en annan kår i det allmännas tjänst'],
+ [['Att ge sig ut för att vara läkare','En läkare utövar inte myndighet i den mening som avses i 17 kap. 15 §. Andra bestämmelser kan gälla.'],
+  ['Att ge sig ut för att vara anställd på ett privat företag','Det räknas inte upp i 17 kap. 15 §.'],
+  ['Att använda en annan persons identitetsuppgifter','Det är olovlig identitetsanvändning enligt 4 kap. 6 b §.']]);
+rk('v05-otillborligt-verkande-vid-rostning',2,'Vilka gärningar är otillbörligt verkande vid röstning enligt lagtexten?','17 kap. 8 §',
+ ['Att söka hindra omröstningen','Att söka förvanska omröstningens utgång','Att annars otillbörligen inverka på omröstningen'],
+ [['Att ta emot en otillbörlig förmån för att rösta på ett visst sätt','Det är tagande av otillbörlig förmån vid röstning enligt andra stycket.'],
+  ['Att obehörigen försöka ta reda på hur någon har röstat','Det är brott mot rösthemlighet enligt 17 kap. 9 §.'],
+  ['Att offentligt uppmana andra att rösta på ett visst parti','Det är inte ett otillbörligt sätt att inverka på omröstningen.']]);
+rk('v06-tagande-av-otillborlig-forman-vid-rostning',2,'Vilka handlingar är tagande av otillbörlig förmån vid röstning, när förmånen avser att rösta på ett visst sätt eller att inte rösta i ett allmänt ärende?','17 kap. 8 §',
+ ['Att ta emot en otillbörlig förmån','Att godta ett löfte om en otillbörlig förmån','Att begära en otillbörlig förmån'],
+ [['Att erbjuda någon annan en förmån för att rösta på ett visst sätt','Lagtexten om tagande av förmån gäller den som tar emot, godtar ett löfte om eller begär förmånen.'],
+  ['Att rösta blankt','Det räknas inte upp i 17 kap. 8 §.'],
+  ['Att obehörigen försöka ta reda på hur någon har röstat','Det är brott mot rösthemlighet enligt 17 kap. 9 §.']]);
+rk('v03-vallande-till-annans-dod',1,'Vilka påståenden om vållande till annans död stämmer med lagtexten?','3 kap. 7 §',
+ ['Dödsfallet orsakas av oaktsamhet','Om brottet är ringa döms till böter','Vid bedömningen av om brottet är grovt beaktas särskilt om gärningen har innefattat ett medvetet risktagande av allvarligt slag'],
+ [['Oaktsamheten ska vara grov för att gärningen ska vara brott',INTE('Lagtexten anger oaktsamhet. Grov oaktsamhet krävs för framkallande av fara för annan i 9 §.')],
+  ['Gärningsmannen ska ha haft uppsåt att skada','Med uppsåt att skada kan gärningen vara misshandel i förening med vållande till annans död.'],
+  ['Brottet förutsätter att gärningsmannen var påverkad av alkohol',INTE('Påverkan är en omständighet som kan göra brottet grovt.')]]);
+rk('v03-vallande-till-kroppsskada-eller-sjukdom',1,'Vilka rekvisit har vållande till kroppsskada eller sjukdom enligt lagtexten?','3 kap. 8 §',
+ ['Gärningsmannen orsakar skadan eller sjukdomen av oaktsamhet','En annan person får en kroppsskada eller sjukdom','Skadan eller sjukdomen är inte ringa'],
+ [['Gärningsmannen har uppsåt att skada','Med uppsåt är gärningen misshandel enligt 3 kap. 5 §.'],
+  ['Det räcker att den andra personen får smärta','Lagtexten anger kroppsskada eller sjukdom. Smärta räknas inte upp i 3 kap. 8 §.'],
+  ['Det räcker att den andra personen utsätts för fara för skada','Fara utan skada bedöms enligt 3 kap. 9 §, som kräver grov oaktsamhet.']]);
+rk('v03-framkallande-av-fara-for-annan',1,'Vilka rekvisit har framkallande av fara för annan enligt lagtexten?','3 kap. 9 §',
+ ['Grov oaktsamhet','Någon annan utsätts för livsfara','Någon annan utsätts för fara för svår kroppsskada','Någon annan utsätts för fara för allvarlig sjukdom'],
+ [['Någon ska ha skadats',INTE('Det räcker att någon utsätts för faran.')],
+  ['Det räcker med oaktsamhet som inte är grov','Lagtexten kräver grov oaktsamhet.'],
+  ['Fara för skada på egendom','Det räknas inte upp i 3 kap. 9 §.']]);
+rk('v04-arbetsmiljobrott',2,'Vilka påståenden om arbetsmiljöbrott stämmer med lagtexten?','3 kap. 10 §',
+ ['Brottet förutsätter ett brott enligt 3 kap. 7–9 §§, alltså vållande till annans död, vållande till kroppsskada eller sjukdom eller framkallande av fara för annan','Brottet ska ha begåtts genom att någon har åsidosatt vad som enligt arbetsmiljölagen ålegat honom eller henne','Åsidosättandet kan ha skett uppsåtligen eller av oaktsamhet'],
+ [['Någon ska alltid ha dött eller skadats',INTE('Också framkallande av fara för annan enligt 9 § kan vara arbetsmiljöbrott.')],
+  ['Bara arbetsgivaren själv kan dömas','Lagtexten gäller den som har åsidosatt vad som ålegat honom eller henne enligt arbetsmiljölagen.'],
+  ['Varje överträdelse av arbetsmiljölagen är arbetsmiljöbrott','Det krävs att ett brott enligt 3 kap. 7–9 §§ har begåtts genom åsidosättandet.']]);
+rk('skadegorelse',1,'Vilka rekvisit har skadegörelse enligt lagtexten?','12 kap. 1 §',
+ ['Egendom förstörs eller skadas','Det sker till men för någon annans rätt till egendomen'],
+ [['Gärningsmannen tar egendomen med sig','Den som tar egendom för att tillägna sig den begår ett tillgreppsbrott.'],
+  ['Skadan ska överstiga ett visst värde',INTE('Skadans storlek har betydelse för om brottet är ringa.')],
+  ['Gärningen ska ha skett på allmän plats',INTE('Platsen saknar betydelse.')],
+  ['Egendomen ska vara lös egendom',INTE('Också fast egendom, till exempel en byggnad, kan skadas.')]]);
+rk('v03-averkan',1,'Vad kan en åverkan avse enligt lagtexten, när det tas olovligen i skog eller mark och brottet är ringa?','12 kap. 2 a §',
+ ['Växande träd eller gräs','Träd som har fällts av vinden','Sten, grus eller torv som inte är bearbetat','Ris, grenar, näver eller bark från växande träd'],
+ [['Ved som markägaren har huggit och staplat','Staplad ved är bearbetad. Den som tar den begår stöld eller ringa stöld.'],
+  ['Redskap som har lämnats kvar i skogen','Redskap räknas inte upp i 12 kap. 2 a §. Den som tar dem begår ett tillgreppsbrott.']]);
+rk('v03-tillgrepp-av-fortskaffningsmedel',1,'Vilka rekvisit har tillgrepp av fortskaffningsmedel enligt lagtexten?','8 kap. 7 §',
+ ['Gärningsmannen tar och brukar fortskaffningsmedlet','Det sker olovligen','Det gäller ett motorfordon eller något annat motordrivet fortskaffningsmedel','Fortskaffningsmedlet tillhör någon annan'],
+ [['Gärningsmannen har uppsåt att behålla det','Med tillägnelseuppsåt är gärningen stöld. Tillgrepp av fortskaffningsmedel gäller när gärningen inte är straffbar som stöld eller rån.'],
+  ['Också en cykel utan motor omfattas','Lagtexten anger motordrivna fortskaffningsmedel. Att olovligen ta och bruka en cykel är egenmäktigt förfarande.'],
+  ['Fortskaffningsmedlet ska ha varit låst',INTE('Lagtexten ställer inget sådant krav.')]]);
+rk('v03-sjalvtakt',2,'Vilka påståenden om självtäkt stämmer med lagtexten?','8 kap. 9 §',
+ ['Gärningsmannen vidtar en sådan åtgärd som avses i bestämmelsen om egenmäktigt förfarande','Åtgärden vidtas för att gärningsmannen själv ska ta sig rätt'],
+ [['Gärningsmannen har uppsåt att tillägna sig något som han eller hon inte har rätt till','Då kan gärningen vara stöld. Självtäkt gäller den som vill ta sig rätt.'],
+  ['Våld på person ska ha använts',INTE('Lagtexten ställer inget sådant krav.')],
+  ['Den som har rätt till en sak får alltid ta tillbaka den själv','Den som själv tar sig rätt genom en åtgärd som avses i 8 kap. 8 § döms för självtäkt.'],
+  ['Brottet kan bara begås mot en närstående',INTE('Lagtexten ställer inget sådant krav.')]]);
+rk('v03-olovlig-energiavledning',1,'Vad kan en olovlig energiavledning avse enligt lagtexten?','8 kap. 10 §',
+ ['Elektrisk kraft','Värmeenergi ur ett rörledningssystem för uppvärmning','Värmeenergi till ett rörledningssystem för kylning'],
+ [['Bensin ur en bils tank','Bensin är en sak. Den som tar den begår stöld eller ringa stöld.'],
+  ['Vatten ur en kommunal vattenledning','Vatten räknas inte upp i 8 kap. 10 §.'],
+  ['Ved ur en vedbod','Ved är en sak. Den som tar den begår stöld eller ringa stöld.']]);
+
+// ---------- Rekvisit för fler brott (2.12): BrB 4 kap. och knivlagen ----------
+rk('v03-olaga-frihetsberovande',1,'På vilka sätt kan ett olaga frihetsberövande begås enligt lagtexten?','4 kap. 2 §',
+ ['Att föra bort någon','Att spärra in någon','Att på annat sätt beröva någon friheten'],
+ [['Att föra bort någon med uppsåt att öva utpressning','Med det uppsåtet är gärningen människorov enligt 4 kap. 1 §.'],
+  ['Att tvinga någon att göra något genom hot om brottslig gärning, utan att friheten berövas','Det är olaga tvång enligt 4 kap. 4 §.'],
+  ['Att följa efter någon på gatan','Den som följs efter är inte berövad friheten. Gärningen kan vara ofredande.']]);
+rk('v15-family-aktenskapstvang',2,'Med vilka medel kan ett äktenskapstvång begås mot en vuxen enligt lagtexten?','4 kap. 4 c §',
+ ['Olaga tvång','Utnyttjande av utsatt belägenhet','Vilseledande om att ett äktenskap ingås','Vilseledande om förutsättningarna för äktenskapets upplösning'],
+ [['Övertalning utan tvång, utnyttjande eller vilseledande','Övertalning räknas inte upp i 4 kap. 4 c § när personen har fyllt arton år.'],
+  ['Löfte om en gåva','Det räknas inte upp i 4 kap. 4 c §.'],
+  ['Utnyttjande av någons lättsinne','Lättsinne är ett rekvisit för ocker i 9 kap. 5 §.']]);
+rk('v15-family-barnaktenskapsbrott',2,'Vilka påståenden om barnäktenskapsbrott stämmer med lagtexten?','4 kap. 4 c §',
+ ['Brottet gäller en person som inte har fyllt arton år','Det räcker att gärningsmannen förmår barnet att ingå äktenskapet, utan tvång eller vilseledande','Det räcker att gärningsmannen tillåter barnet att ingå äktenskapet','Också en äktenskapsliknande förbindelse enligt regler som gäller inom en grupp omfattas','Det räcker att gärningsmannen är oaktsam i fråga om barnets ålder'],
+ [['Olaga tvång ska alltid ha använts',INTE('För barn räcker det att förmå eller tillåta.')],
+  ['Barnet ska vara under femton år','Bestämmelsen gäller den som inte har fyllt arton år.'],
+  ['Äktenskapet ska ha ingåtts i Sverige',INTE('Lagtexten gäller äktenskap som är giltigt i någon av de stater som anges.')]]);
+rk('v15-family-aktenskapsresebrott',2,'Vilka rekvisit har äktenskapsresebrott mot en vuxen enligt lagtexten?','4 kap. 4 d §',
+ ['Personen förmås att resa till en annan stat än den där han eller hon bor','Det sker genom olaga tvång, utnyttjande av utsatt belägenhet eller vilseledande','Syftet är att personen där ska utsättas för äktenskapstvång'],
+ [['Äktenskapet ska ha ingåtts',INTE('Det räcker att personen förmås att resa i det syftet.')],
+  ['Resan ska gå till ett land utanför Europeiska unionen',INTE('Lagtexten anger en annan stat än den där personen bor.')],
+  ['Gärningsmannen ska själv följa med på resan',INTE('Lagtexten ställer inget sådant krav.')]]);
+rk('v15-family-aktenskapsresebrott-mot-barn',2,'Vilka påståenden om äktenskapsresebrott mot barn stämmer med lagtexten?','4 kap. 4 d §',
+ ['Brottet gäller en person som inte har fyllt arton år','Det räcker att gärningsmannen förmår eller tillåter barnet att resa, utan tvång eller vilseledande','Resan ska gå till en annan stat än den där barnet bor','Syftet ska vara att barnet ska utsättas för en sådan gärning som anges i bestämmelsen om barnäktenskapsbrott','Det räcker att gärningsmannen är oaktsam i fråga om barnets ålder'],
+ [['Olaga tvång ska alltid ha använts',INTE('För barn räcker det att förmå eller tillåta.')],
+  ['Äktenskapet ska ha ingåtts',INTE('Det räcker att barnet förmås eller tillåts att resa i det syftet.')]]);
+rk('v15-hedersfortryck',2,'Vilka rekvisit har hedersförtryck enligt lagtexten?','4 kap. 4 e §',
+ ['Gärningarna är brott enligt 3–6 eller 12 kap. brottsbalken eller 24 § lagen om kontaktförbud, eller straffbara förstadier till sådana brott','Ett motiv har varit att bevara eller återupprätta en persons, familjs, släkts eller annan liknande grupps heder','Var och en av gärningarna har utgjort led i en upprepad kränkning av personens integritet','Gärningarna har varit ägnade att allvarligt skada personens självkänsla'],
+ [['Gärningsmannen och den utsatta ska vara närstående',INTE('Det är ett rekvisit för grov fridskränkning i 4 kap. 4 a §, inte för hedersförtryck.')],
+  ['Hedern ska ha varit det enda motivet','Lagtexten anger att ett motiv ska ha varit att bevara eller återupprätta hedern.'],
+  ['Den utsatta ska vara en kvinna',INTE('Lagtexten gäller gärningar mot en person.')]]);
+rk('v03-grov-kvinnofridskrankning',2,'Vad krävs, utöver rekvisiten för grov fridskränkning, för att gärningarna ska vara grov kvinnofridskränkning enligt lagtexten?','4 kap. 4 a §',
+ ['Gärningarna har begåtts av en man mot en kvinna','Han är eller har varit gift med henne, eller bor eller har bott tillsammans med henne under äktenskapsliknande förhållanden'],
+ [['Paret ska ha gemensamma barn',INTE('Lagtexten ställer inget sådant krav.')],
+  ['Det räcker att de är ett par utan att ha bott tillsammans','Lagtexten kräver äktenskap eller samboende. Annars kan gärningarna vara grov fridskränkning.'],
+  ['Minst en av gärningarna ska vara ett grovt brott',INTE('Lagtexten ställer inget sådant krav.')],
+  ['Förhållandet ska bestå när gärningarna begås',INTE('Också den som har varit gift eller har bott tillsammans med kvinnan omfattas.')]]);
+rk('v15-oskuldskontroll',2,'Vilka rekvisit har oskuldskontroll enligt lagtexten?','4 kap. 4 f §',
+ ['Gärningsmannen undersöker någon annans kvinnliga könsorgan','Syftet är att bedöma om personen har haft, eller framstår som att ha haft, vaginalt samlag eller deltagit i jämförbara penetrerande sexuella handlingar','Bedömningen kan göras för egen eller annans del'],
+ [['Undersökningen ska ha skett mot personens vilja',INTE('Lagtexten ställer inget sådant krav.')],
+  ['Gärningsmannen ska vara legitimerad hälso- och sjukvårdspersonal',INTE('Lagtexten gäller den som undersöker.')],
+  ['Ett intyg ska ha utfärdats',INTE('Att intyga är ett eget brott enligt 4 kap. 4 g §.')]]);
+rk('v15-intygande-av-sexuell-oskuld',2,'Vilka påståenden om intygande av sexuell oskuld stämmer med lagtexten?','4 kap. 4 g §',
+ ['Intygandet kan vara skriftligt','Intygandet kan vara muntligt','Intygandet sker med hänvisning till det kvinnliga könsorganets beskaffenhet','Det är straffbart att intyga att någon har haft vaginalt samlag','Det är straffbart att intyga att någon inte har haft vaginalt samlag'],
+ [['Intyget ska ha utfärdats mot betalning',INTE('Lagtexten ställer inget sådant krav.')],
+  ['Bara läkare kan begå brottet',INTE('Lagtexten gäller den som intygar.')]]);
+rk('v03-olovlig-identitetsanvandning',1,'Vilka rekvisit har olovlig identitetsanvändning enligt lagtexten?','4 kap. 6 b §',
+ ['Gärningsmannen använder olovligen en annan persons identitetsuppgifter','Gärningsmannen utger sig för att vara den personen','Det ger upphov till skada eller olägenhet för den personen'],
+ [['Gärningsmannen ska ha gjort en ekonomisk vinst',INTE('Vinning är inget rekvisit i 4 kap. 6 b §.')],
+  ['Identitetsuppgifterna ska ha kommit över genom brott',INTE('Lagtexten kräver att användningen är olovlig.')],
+  ['Uppgifterna ska gälla ett företag','Att utge sig för att företräda en juridisk person är företagskapning enligt 9 kap. 3 d §.']]);
+rk('olaga-intrang',1,'Var kan ett olaga intrång begås enligt lagtexten, när platsen inte är någons bostad eller hör till en bostad?','4 kap. 6 §',
+ ['I en byggnad','På ett fartyg','På en gårdsplan','På en annan liknande plats'],
+ [['I någon annans bostad','Det är hemfridsbrott enligt första stycket.'],
+  ['I en trädgård som tillhör en bostad','Det är hemfridsbrott enligt första stycket.'],
+  ['På en åker','En åker är inte en sådan plats som avses i 4 kap. 6 §. Gärningen kan vara tagande av olovlig väg.']]);
+rk('ofredande',1,'På vilka sätt kan ett ofredande begås enligt lagtexten, när gärningen är ägnad att kränka den utsattes frid på ett kännbart sätt?','4 kap. 7 §',
+ ['Att fysiskt antasta någon','Att utsätta någon för störande kontakter','Att utsätta någon för annat hänsynslöst agerande'],
+ [['Att hota någon med brottslig gärning så att personen blir allvarligt rädd','Det är olaga hot enligt 4 kap. 5 §.'],
+  ['Att tillfoga någon smärta','Det är misshandel enligt 3 kap. 5 §.'],
+  ['Att sprida en nakenbild på någon','Det är olaga integritetsintrång enligt 4 kap. 6 c §.']]);
+rk('v15-uppmaning-till-sjalvmord',2,'Vilka påståenden om uppmaning till självmord stämmer med lagtexten?','4 kap. 7 a §',
+ ['Gärningsmannen uppmanar någon att begå självmord eller utövar på annat liknande sätt psykisk påverkan','Gärningen ska vara ägnad att medföra en inte obetydlig fara för självmord','Om gärningen är mindre allvarlig döms inte till ansvar'],
+ [['Personen ska ha försökt ta sitt liv',INTE('Det räcker att gärningen är ägnad att medföra fara för en sådan handling.')],
+  ['Uppmaningen ska ha framförts offentligt',INTE('Lagtexten ställer inget sådant krav.')],
+  ['Också uppmaningar att skada sig själv utan att ta sitt liv omfattas','Lagtexten gäller uppmaning att begå självmord.']]);
+rk('v03-brytande-av-post-eller-telehemlighet',2,'Vilka rekvisit har brytande av post- eller telehemlighet enligt lagtexten?','4 kap. 8 §',
+ ['Gärningsmannen bereder sig olovligen tillgång till ett meddelande','Meddelandet förmedlas av ett post- eller telebefordringsföretag','Meddelandet förmedlas som postförsändelse eller i ett elektroniskt kommunikationsnät'],
+ [['Meddelandet ska ha spridits vidare',INTE('Det räcker att bereda sig tillgång till det.')],
+  ['Också ett brev som mottagaren redan har fått och lagt i en låst låda omfattas','Då förmedlas brevet inte längre. Gärningen är intrång i förvar enligt 4 kap. 9 §.'],
+  ['Gärningsmannen ska vara anställd vid befordringsföretaget',INTE('Lagtexten ställer inget sådant krav.')]]);
+rk('v03-intrang-i-forvar',2,'Vilka gärningar är intrång i förvar enligt lagtexten, när de inte är brytande av post- eller telehemlighet?','4 kap. 9 §',
+ ['Att olovligen bryta ett brev','Att olovligen bereda sig tillgång till något som förvaras förseglat','Att olovligen bereda sig tillgång till något som förvaras under lås','Att olovligen bereda sig tillgång till något som annars förvaras tillslutet'],
+ [['Att läsa ett öppet vykort som ligger framme på ett bord','Vykortet är varken förseglat, låst eller tillslutet.'],
+  ['Att olovligen gå in i någons bostad','Det är hemfridsbrott enligt 4 kap. 6 §.'],
+  ['Att olovligen bereda sig tillgång till uppgifter i en dator','Det är dataintrång enligt 4 kap. 9 c §.']]);
+rk('v03-olovlig-avlyssning',2,'Vad kan en olovlig avlyssning avse enligt lagtexten, när den görs i hemlighet med ett tekniskt hjälpmedel för återgivning av ljud?','4 kap. 9 a §',
+ ['Tal i enrum','Samtal mellan andra','Förhandlingar vid ett sammanträde som allmänheten inte har tillträde till och som gärningsmannen inte själv deltar i'],
+ [['Ett samtal som gärningsmannen själv deltar i','Den som själv deltar i samtalet omfattas inte av 4 kap. 9 a §.'],
+  ['Ett offentligt möte som allmänheten har tillträde till','Lagtexten gäller sammankomster som allmänheten inte har tillträde till.'],
+  ['Ett samtal som gärningsmannen råkar höra genom en vägg utan något hjälpmedel','Lagtexten kräver ett tekniskt hjälpmedel för återgivning av ljud.']]);
+rk('v15-brb4-9b',2,'Vilka brott kan förberedelsebrottet i 4 kap. 9 b § avse, när någon anbringar ett tekniskt hjälpmedel?','4 kap. 9 b §',
+ ['Brytande av telehemlighet','Kränkande fotografering','Olovlig avlyssning'],
+ [['Dataintrång','Dataintrång räknas inte upp i 4 kap. 9 b §.'],
+  ['Hemfridsbrott','Hemfridsbrott räknas inte upp i 4 kap. 9 b §.'],
+  ['Olaga integritetsintrång','Olaga integritetsintrång räknas inte upp i 4 kap. 9 b §.']]);
+
+rk('inbrottsstold',1,'Vilka påståenden om inbrottsstöld stämmer med lagtexten?','8 kap. 4 a §',
+ ['Gärningen ska uppfylla rekvisiten för stöld','Stölden ska ha skett efter intrång i en bostad eller ett annat liknande boende','Om gärningen med hänsyn till integritetskränkningen eller omständigheterna i övrigt är av mindre allvarlig art döms inte för inbrottsstöld'],
+ [['Ett lås eller ett fönster ska ha brutits upp',INTE('Lagtexten kräver intrång, inte att något bryts upp.')],
+  ['Också stöld efter intrång i en butik är inbrottsstöld','Lagtexten gäller bostad eller annat liknande boende. Stöld efter inbrott i en butik kan vara grov stöld.'],
+  ['Det stulna ska ha ett betydande värde',INTE('Lagtexten ställer inget krav på värdet.')]]);
+rk('v03-mord',1,'Vilka omständigheter ska enligt lagtexten särskilt beaktas som skäl för livstids fängelse vid mord?','3 kap. 1 §',
+ ['Gärningen har föregåtts av noggrann planering','Gärningen har präglats av särskild förslagenhet','Gärningen har syftat till att främja eller dölja annan brottslighet','Gärningen har inneburit svårt lidande för offret'],
+ [['Gärningsmannen har tidigare dömts för våldsbrott','Det räknas inte upp i 3 kap. 1 §.'],
+  ['Gärningsmannen har förnekat brottet','Det räknas inte upp i 3 kap. 1 §.'],
+  ['Offret var en närstående','Det räknas inte upp i 3 kap. 1 §.']]);
+rk('v03-barnadrap',2,'Vilka rekvisit har barnadråp enligt lagtexten?','3 kap. 3 §',
+ ['Gärningsmannen är en kvinna som dödar sitt eget barn','Det sker vid födelsen eller annars under en tid då hon på grund av nedkomsten är i ett särskilt tillstånd','Hon befinner sig i upprivet sinnestillstånd eller i svårt trångmål'],
+ [['Också barnets pappa kan dömas för barnadråp','Lagtexten gäller en kvinna som dödar sitt barn.'],
+  ['Barnet ska vara under ett år',INTE('Lagtexten anger ingen ålder utan knyter tiden till nedkomsten.')],
+  ['Dödandet ska ha skett av oaktsamhet','Barnadråp är ett uppsåtligt brott. Oaktsamt dödande är vållande till annans död.']]);
+rk('v03-oaktsamt-sexuellt-overgrepp',2,'Vilka rekvisit har oaktsamt sexuellt övergrepp enligt lagtexten?','6 kap. 3 §',
+ ['Gärningen är en sådan som avses i bestämmelsen om sexuellt övergrepp','Den andra personen deltar inte frivilligt','Gärningsmannen är grovt oaktsam beträffande att den andra personen inte deltar frivilligt'],
+ [['Gärningsmannen har uppsåt till att den andra personen inte deltar frivilligt','Med uppsåt är gärningen sexuellt övergrepp enligt 6 kap. 2 §.'],
+  ['Gärningsmannen är oaktsam, även om oaktsamheten inte är grov','Lagtexten kräver grov oaktsamhet.'],
+  ['Handlingen ska vara ett samlag eller jämförlig med samlag','Då är gärningen oaktsam våldtäkt enligt 6 kap. 1 a §.']]);
+rk('v15-oaktsam-uppmaning-till-sjalvmord',2,'Vilka påståenden om oaktsam uppmaning till självmord stämmer med lagtexten?','4 kap. 7 a §',
+ ['Gärningsmannen uppmanar någon att begå självmord eller utövar på annat liknande sätt psykisk påverkan','Gärningsmannen saknar uppsåt men är oaktsam beträffande de omständigheter som gör att gärningen är ägnad att medföra en inte obetydlig fara för självmord','Om gärningen är mindre allvarlig döms inte till ansvar'],
+ [['Oaktsamheten ska vara grov',INTE('Lagtexten anger oaktsamhet.')],
+  ['Personen ska ha försökt ta sitt liv',INTE('Det räcker att gärningen är ägnad att medföra fara för en sådan handling.')],
+  ['Uppmaningen ska ha uttalats av misstag','Oaktsamheten gäller de omständigheter som gör gärningen farlig, inte själva uppmaningen.']]);
+rk('v04-grovt-sexuellt-ofredande-mot-barn',2,'Vilka omständigheter ska enligt lagtexten särskilt beaktas vid bedömningen av om ett sexuellt ofredande mot barn är grovt?','6 kap. 10 §',
+ ['Fler än en har förgripit sig på offret','Fler än en har på annat sätt deltagit i övergreppet','Gärningsmannen har med hänsyn till offrets låga ålder visat särskild hänsynslöshet','Gärningsmannen har av någon annan omständighet visat särskild hänsynslöshet'],
+ [['Gärningen har begåtts på allmän plats','Det räknas inte upp i 6 kap. 10 §.'],
+  ['Gärningsmannen har tidigare dömts för sexualbrott','Det räknas inte upp i 6 kap. 10 §.'],
+  ['Ersättning har lämnats till barnet','Det räknas inte upp i 6 kap. 10 §. Ersättning hör till 6 kap. 9 §.']]);
+rk('ringa-stold',1,'Vad ska enligt lagtexten beaktas vid bedömningen av om en stöld är ringa?','8 kap. 2 §',
+ ['Det tillgripnas värde','Övriga omständigheter vid brottet'],
+ [['Om gärningsmannen har erkänt','Lagtexten anger värdet och omständigheterna vid brottet.'],
+  ['Om gärningsmannen är tidigare ostraffad','Lagtexten anger värdet och omständigheterna vid brottet.'],
+  ['Om det tillgripna har lämnats tillbaka efteråt','Lagtexten anger värdet och omständigheterna vid brottet.'],
+  ['Om målsäganden vill att brottet ska åtalas','Lagtexten anger värdet och omständigheterna vid brottet.']]);
+
+
+// ---------- Typexempel för brott som saknade sådana (2.12) ----------
+ny('grovt-knivbrott',[
+te(2,'En nittonåring står en lördagskväll i kön till en nattklubb med en machete innanför jackan och två stiletter i fickorna. Strax innan har han bråkat med en grupp som står längre fram i kön, och han har sagt till en vän att han tänker ge igen.','@grovt-knivbrott','Flera av de omständigheter som 4 § knivlagen räknar upp finns här: föremålen innehas i ett sammanhang där de kan befaras komma till användning vid angrepp på någons liv eller hälsa, en machete är av särskilt farlig beskaffenhet och innehavet avser flera föremål.',[
+ ['@knivbrott','Innehavet avser flera föremål, ett av dem särskilt farligt, i ett sammanhang där de kan befaras användas mot någon. Då är brottet grovt.'],
+ ['@v03-olaga-hot','Han har inte uttalat något till gruppen. Det straffbara är innehavet på allmän plats.'],
+ ['Inget brott, eftersom han inte har tagit fram föremålen','Redan innehavet på allmän plats är straffbart enligt 1 och 4 §§ knivlagen.']],'knivlagen 4 §')]);
+ny('v05-grov-olovlig-befattning-med-betalningsverktyg',[
+te(3,'Två män driver under ett år en verkstad där de med kopierade kortuppgifter tillverkar flera hundra falska betalkort. Korten säljs löpande till ett nätverk som använder dem för kontantuttag.','@v05-grov-olovlig-befattning-med-betalningsverktyg','Att för bedräglig användning framställa falska betalningsverktyg är straffbart enligt 9 kap. 3 c §. Gärningen har ingått i en brottslighet som utövats i organiserad form och systematiskt, vilket lagtexten anger som skäl för grovt brott.',[
+ ['@v05-olovlig-befattning-med-betalningsverktyg','Tillverkningen har pågått systematiskt i ett år, i organiserad form och i stor omfattning. Då är brottet grovt.'],
+ ['@grovt-bedrageri','Männen har inte själva vilselett någon eller gjort uttagen. Deras gärning är att framställa de falska korten.'],
+ ['@v03-haleri','Korten är inte frånhända någon genom brott. De är falska och tillverkade av männen själva.']],'BrB 9:3 c')]);
+ny('v04-grovt-utnyttjande-av-barn-for-sexuell-posering',[
+te(3,'En idrottstränare får under tre år ett trettiotal pojkar mellan nio och tretton år i sina lag att, en och en och vid upprepade tillfällen, posera nakna i sexuella ställningar inför honom. Han säger att de annars inte får spela matcher. Han rör inte vid pojkarna.','@v04-grovt-utnyttjande-av-barn-for-sexuell-posering','Han främjar och utnyttjar att barn under femton år utför sexuell posering. Det har skett i större omfattning och inneburit ett hänsynslöst utnyttjande av barnen, vilket 6 kap. 8 § anger som skäl för grovt brott.',[
+ ['@v03-utnyttjande-av-barn-for-sexuell-posering','Omfattningen, tiden och utnyttjandet av tränarrollen gör brottet grovt.'],
+ ['@v04-sexuellt-ofredande-mot-barn','Sexuellt ofredande mot barn gäller bara när gärningen inte är straffbar enligt de tidigare bestämmelserna i kapitlet. Sexuell posering regleras i 8 §.'],
+ ['@v03-sexuellt-overgrepp-mot-barn','Han genomför ingen sexuell handling med pojkarna. De poserar inför honom.']],'BrB 6:8')]);
+ny('v03-oaktsamt-sexuellt-overgrepp',[
+te(3,'På en fest smeker en man en kvinnas könsorgan innanför trosorna medan hon ligger tyst och stilla i en soffa med slutna ögon efter att ha druckit mycket. Hon deltar inte frivilligt. Det kan inte visas att han förstod det eller var likgiltig för det, men han insåg att det fanns en klar risk och lät bli att ta reda på hur det var.','@v03-oaktsamt-sexuellt-overgrepp','Handlingen är en annan sexuell handling än samlag. Uppsåt till att hon inte deltog frivilligt kan inte visas, men han tog medvetet en klar risk och var därmed grovt oaktsam. Då döms enligt 6 kap. 3 §.',[
+ ['@v03-sexuellt-overgrepp','Sexuellt övergrepp kräver uppsåt till att personen inte deltar frivilligt, och det kan inte visas.'],
+ ['@v03-oaktsam-valdtakt','Handlingen är inte ett samlag eller jämförlig med samlag.'],
+ ['@v03-sexuellt-ofredande','Han har genomfört en sexuell handling med henne. Sexuellt ofredande gäller bara andra fall.']],'BrB 6:3')]);
+ny('v15-oaktsam-uppmaning-till-sjalvmord',[
+te(3,'En man skriver i ett meddelande till en bekant att hon borde ta livet av sig. Hon har kort dessförinnan berättat för honom att hon mår mycket dåligt och har haft sådana tankar, och uppmaningen är ägnad att medföra en inte obetydlig fara för att hon gör det. Det kan inte visas att han förstod hur allvarligt läget var, men han borde ha förstått det av vad hon hade berättat.','@v15-oaktsam-uppmaning-till-sjalvmord','Uppmaningen var ägnad att medföra en inte obetydlig fara för självmord. Han hade inte uppsåt till de omständigheter som gjorde den farlig men var oaktsam i fråga om dem. Då döms enligt 4 kap. 7 a § andra stycket.',[
+ ['@v15-uppmaning-till-sjalvmord','Det uppsåtliga brottet kräver uppsåt också till de omständigheter som gör uppmaningen farlig, och det kan inte visas.'],
+ ['@ofredande','Uppmaningen var ägnad att medföra fara för självmord, och då gäller den särskilda bestämmelsen i 4 kap. 7 a §.'],
+ ['Inget brott, eftersom han saknade uppsåt','Också den som är oaktsam i fråga om de omständigheter som gör uppmaningen farlig döms enligt 4 kap. 7 a § andra stycket.']],'BrB 4:7 a')]);
 
 // ---------- Strukna efter den oberoende granskningen av 2.11 ----------
 // Granskaren fann ett annat svar försvarbart eller att rättsläget har ändrats sedan avgörandet. Frågorna tas bort ur alla pass.
