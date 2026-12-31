@@ -5,7 +5,7 @@ import {createRequire} from 'node:module';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const html=fs.readFileSync(path.join(root,'index.html'),'utf8'),sw=fs.readFileSync(path.join(root,'service-worker.js'),'utf8');
 for(const f of ['./ovning-data-26.js','./ovning-26.js'])assert.ok(html.includes('src="'+f+'"')&&sw.includes('"'+f+'"'),f+' laddas och finns offline');
-assert.ok(html.includes("window.BK_RELEASE = '2.11'"));
+assert.ok(html.includes("window.BK_RELEASE = '2.13'"));
 let chromium;try{({chromium}=await import('playwright'));}catch{({chromium}=createRequire('/')('playwright'));}
 const b=await chromium.launch({args:['--no-sandbox']}),p=await b.newPage(),errors=[];
 p.on('pageerror',e=>errors.push(e.message));
@@ -61,7 +61,7 @@ assert.ok(r.rotates,'nästa pass tar typexempel som inte har setts');assert.ok(r
 assert.ok(r.tvPass<=Math.round(N/4)&&r.tvKort===0,'få tvångsmedelsfrågor i ett pass: '+r.tvPass);
 assert.deepEqual(r.levels,[...r.levels].sort(),'lättast först');
 assert.equal(r.all-r.skAll,r.hand+r.auto+r.tv-r.skTot,'allt: alla frågor utom de bortvalda om straffskalan');assert.equal(r.skAll,Math.floor((r.all-r.skAll)/19));assert.equal(r.uniq,r.all);assert.ok(r.one);assert.ok(r.again,'missad fråga kommer tillbaka');
-assert.equal(r.tree[0][0],'BrB');assert.equal(r.tree[0][1],N-2);assert.ok(r.tree[0][2].startsWith('3:13,4:43,5:3,6:28,7:6,8:14,9:22,10:17'),r.tree[0][2]);assert.deepEqual(r.tree[1],['KnivL',2,'']);
+assert.equal(r.tree[0][0],'BrB');assert.equal(r.tree[0][1],N-2);assert.ok(r.tree[0][2].startsWith('3:13,4:44,5:3,6:28,7:6,8:14,9:22,10:17'),r.tree[0][2]);assert.deepEqual(r.tree[1],['KnivL',2,'']);
 assert.ok(r.button.includes('Lär dig brotten'));
 if(r.few.length)console.log('Obs: '+r.few.length+' brott har färre än sex typexempel: '+r.few.join(', '));
 console.log('PASS v26: '+r.hand+' handskrivna, '+r.auto+' skapade om straffskalan och '+r.tv+' polissituationer om tvångsmedel för '+r.sets+' brott');

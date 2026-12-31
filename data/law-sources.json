@@ -6,13 +6,13 @@
       "id": "BrB",
       "name": "Brottsbalken",
       "sfs": "1962-700",
-      "verifiedVersion": "2026:1656"
+      "verifiedVersion": "2026:1976"
     },
     {
       "id": "RB",
       "name": "Rättegångsbalken",
       "sfs": "1942-740",
-      "verifiedVersion": "2026:1657"
+      "verifiedVersion": "2026:2177"
     },
     {
       "id": "Nark",
@@ -96,13 +96,13 @@
       "id": "MB",
       "name": "Miljöbalken (1998:808)",
       "sfs": "1998-808",
-      "verifiedVersion": "2026:1442"
+      "verifiedVersion": "2026:2125"
     },
     {
       "id": "SjöL",
       "name": "Sjölagen (1994:1009)",
       "sfs": "1994-1009",
-      "verifiedVersion": "2025:985"
+      "verifiedVersion": "2026:2167"
     },
     {
       "id": "LFL",
@@ -192,7 +192,7 @@
       "id": "TfpL",
       "name": "Lagen (1994:1809) om totalförsvarsplikt",
       "sfs": "1994-1809",
-      "verifiedVersion": "2022:1574"
+      "verifiedVersion": "2026:1944"
     },
     {
       "id": "TerrL",
@@ -249,10 +249,10 @@
       "verifiedVersion": "2026:1432"
     },
     {
-      "id": "LVU",
-      "name": "Lagen (1990:52) med särskilda bestämmelser om vård av unga",
-      "sfs": "1990-52",
-      "verifiedVersion": "2026:1145"
+      "id": "S2026-1600",
+      "name": "Lagen (2026:1600) om omhändertagande för vård av barn och unga",
+      "sfs": "2026-1600",
+      "verifiedVersion": "2026:1600"
     },
     {
       "id": "JvSL",
@@ -384,7 +384,7 @@
       "id": "KML",
       "name": "Kulturmiljölagen (1988:950)",
       "sfs": "1988-950",
-      "verifiedVersion": "2024:813"
+      "verifiedVersion": "2026:1942"
     },
     {
       "id": "EstL",
@@ -396,7 +396,7 @@
       "id": "AbortL",
       "name": "Abortlagen (1974:595)",
       "sfs": "1974-595",
-      "verifiedVersion": "2024:802"
+      "verifiedVersion": "2026:1964"
     },
     {
       "id": "OmskL",
@@ -432,7 +432,7 @@
       "id": "BitrL",
       "name": "Lagen (1985:354) om förbud mot juridiskt eller ekonomiskt biträde i vissa fall",
       "sfs": "1985-354",
-      "verifiedVersion": "2016:1334"
+      "verifiedVersion": "2026:2206"
     },
     {
       "id": "BulvL",
@@ -492,7 +492,7 @@
       "id": "S1994-2077",
       "name": "Lagen (1994:2077) om arbetsförmedlingstvång",
       "sfs": "1994-2077",
-      "verifiedVersion": "1994:2077"
+      "verifiedVersion": "2026:1945"
     },
     {
       "id": "S1997-239",
@@ -540,7 +540,7 @@
       "id": "S2022-482",
       "name": "Lagen (2022:482) om elektronisk kommunikation",
       "sfs": "2022-482",
-      "verifiedVersion": "2026:1681"
+      "verifiedVersion": "2026:2171"
     },
     {
       "id": "S1989-978",
@@ -570,7 +570,7 @@
       "id": "S2004-297",
       "name": "Lagen (2004:297) om bank- och finansieringsrörelse",
       "sfs": "2004-297",
-      "verifiedVersion": "2026:1080"
+      "verifiedVersion": "2026:2211"
     },
     {
       "id": "S2006-531",
@@ -582,7 +582,7 @@
       "id": "S2010-751",
       "name": "Lagen (2010:751) om betaltjänster",
       "sfs": "2010-751",
-      "verifiedVersion": "2026:1068"
+      "verifiedVersion": "2026:2170"
     },
     {
       "id": "S2011-755",
@@ -618,7 +618,7 @@
       "id": "S2010-2043",
       "name": "Försäkringsrörelselagen (2010:2043)",
       "sfs": "2010-2043",
-      "verifiedVersion": "2026:635"
+      "verifiedVersion": "2026:2214"
     },
     {
       "id": "S2019-742",
@@ -642,7 +642,7 @@
       "id": "S2004-46",
       "name": "Lagen (2004:46) om värdepappersfonder",
       "sfs": "2004-46",
-      "verifiedVersion": "2026:916"
+      "verifiedVersion": "2026:1930"
     },
     {
       "id": "S2007-528",
@@ -672,7 +672,7 @@
       "id": "S1994-1776",
       "name": "Lagen (1994:1776) om skatt på energi",
       "sfs": "1994-1776",
-      "verifiedVersion": "2026:1287"
+      "verifiedVersion": "2026:2173"
     },
     {
       "id": "S1997-1137",
@@ -804,7 +804,7 @@
       "id": "S1991-614",
       "name": "Bostadsrättslagen (1991:614)",
       "sfs": "1991-614",
-      "verifiedVersion": "2026:847"
+      "verifiedVersion": "2026:1931"
     },
     {
       "id": "S1994-1220",
@@ -816,13 +816,13 @@
       "id": "S2001-883",
       "name": "Revisorslagen (2001:883)",
       "sfs": "2001-883",
-      "verifiedVersion": "2024:355"
+      "verifiedVersion": "2026:2210"
     },
     {
       "id": "S2005-551",
       "name": "Aktiebolagslagen (2005:551)",
       "sfs": "2005-551",
-      "verifiedVersion": "2026:783"
+      "verifiedVersion": "2026:2212"
     },
     {
       "id": "S2011-914",
@@ -834,7 +834,7 @@
       "id": "S2018-672",
       "name": "Lagen (2018:672) om ekonomiska föreningar",
       "sfs": "2018-672",
-      "verifiedVersion": "2025:807"
+      "verifiedVersion": "2026:2243"
     },
     {
       "id": "S1963-583",
@@ -978,13 +978,13 @@
       "id": "S1991-1469",
       "name": "Yttrandefrihetsgrundlagen (1991:1469)",
       "sfs": "1991-1469",
-      "verifiedVersion": "2022:1525"
+      "verifiedVersion": "2026:1903"
     },
     {
       "id": "S2009-400",
       "name": "Offentlighets- och sekretesslagen (2009:400)",
       "sfs": "2009-400",
-      "verifiedVersion": "2026:1648"
+      "verifiedVersion": "2026:2213"
     },
     {
       "id": "S2017-151",
@@ -1089,10 +1089,16 @@
       "verifiedVersion": "2026:1288"
     },
     {
-      "id": "S1997-857",
-      "name": "Ellagen (1997:857)",
-      "sfs": "1997-857",
-      "verifiedVersion": "2026:1298"
+      "id": "S2026-1281",
+      "name": "Elmarknadslagen (2026:1281)",
+      "sfs": "2026-1281",
+      "verifiedVersion": "2026:1281"
+    },
+    {
+      "id": "S2026-1283",
+      "name": "Lagen (2026:1283) om elektriska ledningar",
+      "sfs": "2026-1283",
+      "verifiedVersion": "2026:1283"
     },
     {
       "id": "S2005-403",
@@ -1116,7 +1122,7 @@
       "id": "S2016-732",
       "name": "Elsäkerhetslagen (2016:732)",
       "sfs": "2016-732",
-      "verifiedVersion": "2026:1294"
+      "verifiedVersion": "2026:1972"
     },
     {
       "id": "S1966-314",
@@ -1170,7 +1176,7 @@
       "id": "S2010-696",
       "name": "Radio- och tv-lagen (2010:696)",
       "sfs": "2010-696",
-      "verifiedVersion": "2025:990"
+      "verifiedVersion": "2026:2245"
     },
     {
       "id": "S1932-55",
@@ -1440,7 +1446,7 @@
       "id": "S1990-1144",
       "name": "Begravningslagen (1990:1144)",
       "sfs": "1990-1144",
-      "verifiedVersion": "2023:447"
+      "verifiedVersion": "2026:1988"
     },
     {
       "id": "S1991-1047",
@@ -1620,31 +1626,31 @@
       "id": "S1975-927",
       "name": "Fartygsregisterförordningen (1975:927)",
       "sfs": "1975-927",
-      "verifiedVersion": "2026:1402"
+      "verifiedVersion": "2026:2045"
     },
     {
       "id": "S1975-929",
       "name": "Förordningen (1975:929) med vissa bestämmelser om fartygs identifiering",
       "sfs": "1975-929",
-      "verifiedVersion": "2024:764"
+      "verifiedVersion": "2026:2046"
     },
     {
       "id": "S1958-272",
       "name": "Förordningen (1958:272) om tjänstekort",
       "sfs": "1958-272",
-      "verifiedVersion": "2024:686"
+      "verifiedVersion": "2026:2000"
     },
     {
       "id": "S2026-409",
       "name": "Vapenförordningen (2026:409)",
       "sfs": "2026-409",
-      "verifiedVersion": "2026:1484"
+      "verifiedVersion": "2026:2153"
     },
     {
       "id": "S1949-105",
       "name": "Tryckfrihetsförordningen (1949:105)",
       "sfs": "1949-105",
-      "verifiedVersion": "2022:1524"
+      "verifiedVersion": "2026:1902"
     },
     {
       "id": "S1991-1559",
@@ -1746,7 +1752,7 @@
       "id": "S1986-305",
       "name": "Svävarfartsförordningen (1986:305)",
       "sfs": "1986-305",
-      "verifiedVersion": "2018:950"
+      "verifiedVersion": "2026:2131"
     },
     {
       "id": "S1990-717",
@@ -1788,31 +1794,31 @@
       "id": "S2003-438",
       "name": "Fartygssäkerhetsförordningen (2003:438)",
       "sfs": "2003-438",
-      "verifiedVersion": "2025:1245"
+      "verifiedVersion": "2026:2055"
     },
     {
       "id": "S2004-865",
       "name": "Förordningen (2004:865) om kör- och vilotider samt färdskrivare, m.m.",
       "sfs": "2004-865",
-      "verifiedVersion": "2026:1278"
+      "verifiedVersion": "2026:2008"
     },
     {
       "id": "S2007-90",
       "name": "Vägmärkesförordningen (2007:90)",
       "sfs": "2007-90",
-      "verifiedVersion": "2025:268"
+      "verifiedVersion": "2026:2156"
     },
     {
       "id": "S2009-211",
       "name": "Fordonsförordningen (2009:211)",
       "sfs": "2009-211",
-      "verifiedVersion": "2025:1571"
+      "verifiedVersion": "2026:2014"
     },
     {
       "id": "S2010-770",
       "name": "Luftfartsförordningen (2010:770)",
       "sfs": "2010-770",
-      "verifiedVersion": "2026:1196"
+      "verifiedVersion": "2026:2059"
     },
     {
       "id": "S2017-309",
@@ -1911,5 +1917,5 @@
     "brottskod",
     "begreppsförklaringar"
   ],
-  "verifiedScope": "2026-10-26: varje lagrad lagtext som appen använder har jämförts ordagrant med data.riksdagen.se i angiven version. Det är inte ett juridiskt slutgodkännande av tolkningar eller av rättsläget vid ett visst gärningsdatum."
+  "verifiedScope": "2026-10-26: varje lagrad lagtext som appen använder har jämförts ordagrant med data.riksdagen.se i angiven version. Det är inte ett juridiskt slutgodkännande av tolkningar eller av rättsläget vid ett visst gärningsdatum. 2026-12-31: jämförelsen är gjord om för alla kort mot de lydelser som gäller den 2 januari 2027."
 }

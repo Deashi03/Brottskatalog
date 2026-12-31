@@ -392,11 +392,12 @@ Q plain
 FU enkel|Lagen (1994:1809) om totalförsvarsplikt
 K Gärningspersonen är totalförsvarspliktig.
 G Gärningspersonen gör minst ett av:
-  | Avviker eller uteblir från värnplikt, civilplikt eller allmän tjänsteplikt.
+  | Avviker eller uteblir olovligen från värnplikt, civilplikt eller allmän tjänsteplikt.
   | Vägrar eller underlåter att lyda en förmans eller annan chefs order.
   | Åsidosätter på annat sätt sina skyldigheter under tjänstgöringen.
 F Gärningen är ägnad att medföra avsevärt men för utbildningen eller tjänsten i övrigt.
 S Uppsåt till samtliga rekvisit.
+U Avvikandet eller uteblivandet är inte olovligt. Personen har till exempel fått tillstånd eller har laga förfall, såsom plötslig sjukdom eller allmän tjänsteplikt på annat håll (prop. 2025/26:302).
 U Gärningen är straffbar enligt BrB 21 kap. (brott av krigsmän).
 T En värnpliktig uteblir från grundutbildningen utan giltigt skäl.
 

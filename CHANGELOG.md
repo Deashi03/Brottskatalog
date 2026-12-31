@@ -1,5 +1,30 @@
 # Ändringslogg – Brottskatalog
 
+## 2.13 – 2026-12-31
+
+### Lär dig brotten: hela brottsbalken
+- **Nya kapitel.** BrB 5 kap. (ärekränkning), 7 kap. (brott mot familj), 10 kap. (förskingring, trolöshet och mutbrott), 11 kap. (brott mot borgenärer), 13 kap. (allmänfarliga brott), 14 kap. (förfalskningsbrott), 15 kap. (mened och osann utsaga), 16 kap. (brott mot allmän ordning), 18 kap. (högmålsbrott), 19 kap. (brott mot Sveriges säkerhet), 20 kap. (tjänstefel m.m.), 21 kap. (brott av krigsmän) och 22 kap. (landsförräderi m.m.), samt underlåtenhet att avslöja eller förhindra brott (23:6). Lär dig brotten går från 150 till 314 brott.
+- **Rekvisitfrågor för alla grundbrott.** Varje grundbrott har en flervalsfråga där man markerar det som står i lagtexten. De grova brotten med uppräknade omständigheter har en flervalsfråga om dessa. 63 sådana frågor har kommit till för de kapitel som redan fanns (3, 4, 6, 8, 9, 12 och 17 kap. och knivlagen).
+- **Typexempel.** Fem brott som saknade typexempel har fått det. I de nya kapitlen är typexemplen egna och följer direkt av lagtexten. Ingen praxis är läst för de nya kapitlen, och därför har de färre än sex typexempel per brott. Skälet står vid varje brott.
+- **Brott utan typexempel.** 65 brott har inget typexempel: gradformer som avgörs av en samlad bedömning (mindre grova, ringa och vissa grova brott), brott som bara gäller i krig och några mycket ovanliga brott mot Sveriges säkerhet. De övas med frågor om rekvisit och kvalifikationsgrunder. Gradformer utan uppräknade omständigheter och utan säkert typexempel har inga egna frågor.
+- Totalt 1 435 handskrivna frågor, varav 280 flervalsfrågor och 689 typexempel.
+- De nya frågorna är skrivna mot den lydelse som gäller den 1 januari 2027.
+
+## 2.12 – 2026-12-31
+
+### Lagändringar från den 1 januari 2027
+Lagtexten på alla kort är jämförd med riksdagens lagtext i de lydelser som gäller den 2 januari 2027. Miljöbalken ändras både den 1 och den 2 januari, och korten visar lydelsen från den 2 januari.
+- **Nytt brott: olaga nyttjande av tjänst (BrB 4:1 c, SFS 2026:1976).** Eget kort med rekvisit ur prop. 2025/26:313, straffbart försök (BrB 4:10) och tolv övningsfrågor i Lär dig brotten, varav sex typexempel. Kortet finns också bland närliggande brott till människohandel, människoexploatering och köp av sexuell handling.
+- **Egenmäktighet med barn (BrB 7:4)** hänvisar till lagen (2026:1600) om omhändertagande för vård av barn och unga i stället för LVU. Straffen är oförändrade.
+- **LVU är ersatt av lagen (2026:1600) om omhändertagande för vård av barn och unga.** Korten om utreseförbud och flyttningsförbud har nytt namn, lagrum och lagtext. De går fortfarande att hitta med sökordet LVU.
+- **Ellagen är ersatt av lagen (2026:1283) om elektriska ledningar och elmarknadslagen (2026:1281).** Driftsäkerheten har fått ett eget kort under elmarknadslagen.
+- **Abortlagen (SFS 2026:1964):** illegal abort finns nu i 7 § och gäller den som inte är hälso- och sjukvårdspersonal. Nytt kort för hälso- och sjukvårdspersonal som gör abort efter graviditetsvecka 18 utan tillstånd (8 §).
+- **Lagen om totalförsvarsplikt 10:2 (SFS 2026:1944):** den som ”olovligen” avviker eller uteblir. Kortet förklarar när det inte är olovligt.
+- **Miljöbalken 29:3, 29:4 och 29:6** har ny lagtext, bland annat om försäljning av kemikalier via påfyllningsstationer.
+- Nya lydelser också i paragrafer som korten hänvisar till, till exempel advokaters biträden, energiskattesatser och sekretessreglerna för skolor.
+- Raderna om kommande lagändringar visar bara det som ännu inte har trätt i kraft.
+- `scripts/special19_lagtext.py` kan hämta lagtexten per ett valt datum och klarar grundlagar som trycks om. `lagandringar-27.js` byter lagtexten i BrB 4:10 och 7:4. `scripts/v27_lagandringar_test.mjs` kontrollerar ändringarna.
+
 ## 2.11 – 2026-12-31
 
 ### Lär dig brotten: frågorna är omgjorda

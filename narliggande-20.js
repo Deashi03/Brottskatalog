@@ -126,6 +126,7 @@ const GROUPS=[
   ['v03-sexuellt-overgrepp-mot-barn','Annan sexuell handling med barn under 15 år.'],
   ['v04-kontakt-for-att-traffa-ett-barn-i-sexuellt-syfte','Föreslår eller stämmer träff med barn under 15 år i sexuellt syfte.'],
   ['v03-kop-av-sexuell-tjanst','Förmår en person att mot ersättning företa eller tåla en sexuell handling, i huvudsakligt syfte att delta i eller förevisas handlingen.'],
+  ['v27-olaga-nyttjande-av-tjanst','Nyttjar en tjänst, även en sexuell, av någon som är utsatt för människohandel eller människoexploatering.'],
   ['v03-krankande-fotografering','Fotograferar eller filmar någon i hemlighet i bostad, på toalett eller i omklädningsrum.']]},
  {name:'Frihetsberövande och tvång',items:[
   ['v03-manniskorov','För bort eller spärrar in någon med uppsåt att skada, tvinga till tjänst eller utöva utpressning.'],
@@ -133,6 +134,7 @@ const GROUPS=[
   ['v03-olaga-tvang','Tvingar någon till något utan att beröva personen friheten.'],
   ['v03-manniskohandel','Rekryterar, transporterar eller inhyser någon genom otillbörliga medel i syfte att exploatera personen.'],
   ['v03-manniskoexploatering','Exploaterar någon i tvångsarbete eller tiggeri utan att kraven för människohandel är uppfyllda.'],
+  ['v27-olaga-nyttjande-av-tjanst','Nyttjar en tjänst som utförs av någon som en följd av att han eller hon är utsatt för människohandel eller människoexploatering.'],
   ['v05-egenmaktighet-med-barn','Skiljer ett barn under 15 år från vårdnadshavaren.']]},
  {name:'Ordningsstörningar',items:[
   ['v03-forargelsevackande-beteende','Uppträder på offentlig plats på ett sätt som är ägnat att väcka förargelse.'],
@@ -172,13 +174,8 @@ const GROUPS=[
   ['v03-bokforingsbrott','Åsidosätter bokföringsskyldigheten så att rörelsens förlopp eller ställning inte kan bedömas.'],
   ['v03-oredlighet-mot-borgenarer','Avhänder sig egendom vid obestånd eller påtaglig fara för obestånd.']]}
 ];
-/* Kommande lagändringar som berör kort i katalogen. Kontrollerade mot ikraftträdandemarkeringar 2026-11-13. */
+/* Kommande lagändringar som berör kort i katalogen. Kontrollerade mot ikraftträdandemarkeringar 2026-12-31. */
 const UPCOMING=[
- {date:'2026-12-01',ids:['v19-folkbokforingsbrott','v19-grovt-folkbokforingsbrott'],text:'Folkbokföringslagen 42 § får ny lydelse. Samtidigt införs brottet främjande av oriktig folkbokföring (42 a §, fängelse i högst två år).'},
- {date:'2027-01-01',ids:['v05-egenmaktighet-med-barn','v05-grov-egenmaktighet-med-barn'],text:'BrB 7:4 hänvisar från detta datum till lagen (2026:1600) om omhändertagande för vård av barn och unga i stället för LVU.'},
- {date:'2027-01-01',ids:['v19-otillaten-miljoverksamhet'],text:'Miljöbalken 29:4 får ny lydelse.'},
- {date:'2027-01-01',ids:['v20-lvu-utreseforbud','v20-lvu-flyttningsforbud'],text:'LVU ersätts av lagen (2026:1600) om omhändertagande för vård av barn och unga. Motsvarande straffbestämmelser finns i den nya lagen.'},
- {date:'2027-01-01',ids:['v21-ellagen-natkoncession','v21-ellagen-ledning-ur-bruk-driftsakerhet'],text:'Ellagen upphör att gälla. Den ersätts av elmarknadslagen (2026:1281) och lagen (2026:1283) om elektriska ledningar, som har egna straffbestämmelser.'},
  {date:'2027-07-01',ids:['v21-ideburen-organisation-vardeoverforing'],text:'14 § i lagen om registrering av idéburna organisationer får ny lydelse.'},
  {date:'2027-07-01',ids:['v21-etikprovning-forskning-utan-godkannande','v21-etikprovning-forskning-grov-oaktsamhet'],text:'38 § i lagen om etikprövning av forskning som avser människor får ny lydelse.'},
  {date:'2027-03-01',ids:['v20-lsu-atervandande','v20-lsu-hjalp-inresa','v20-lsu-anmalningsskyldighet','v20-lsu-hindrande-verkstallighet'],text:'Straffen i lagen om särskild kontroll av vissa utlänningar skärps.'}

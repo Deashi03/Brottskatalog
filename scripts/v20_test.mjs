@@ -8,7 +8,7 @@ const inline=[...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].map
 for(const f of ['./stages-20.js','./enhetlighet-20.js','./preskription-20.js','./narliggande-20.js']){
  assert.ok(scripts.includes(f),'index laddar '+f);assert.ok(sw.includes(f),'service worker cachar '+f);
 }
-assert.ok(html.includes("window.BK_RELEASE = '2.11';")&&sw.includes("'brottskatalog-v2110-20261231'"));
+assert.ok(html.includes("window.BK_RELEASE = '2.13';")&&sw.includes("'brottskatalog-v2130-20261231'"));
 assert.ok(!/accordion\([^)]*(Lydelse och gärningstidpunkt|Straffskala och beslutsvillkor)/.test(html),'de två menyerna är borttagna');
 assert.ok(html.includes("accordion('preskription','Preskription'")&&html.includes("accordion('narliggande','Närliggande brott'"));
 assert.ok(html.indexOf('fu18-menu')<html.indexOf("accordion('preskription'")&&html.indexOf("accordion('preskription'")<html.indexOf("accordion('narliggande'"),'ordning: FU-ledning, preskription, närliggande brott');
@@ -80,8 +80,8 @@ assert.ok(fn.groups[0].items.some(i=>i.card.id==='v03-egenmaktigt-forfarande')&&
 assert.ok(N.html(byId.stold).includes('data-open="v03-forskingring"'));
 assert.ok(N.find(fs1).isStage&&N.html(fs1).includes('Fullbordat brott'));
 for(const u of N.UPCOMING){assert.match(u.date,/^\d{4}-\d{2}-\d{2}$/);for(const id of u.ids)assert.ok(byId[id],'okänt kort i kommande lagändring: '+id);}
-assert.equal(N.upcoming(byId['v19-folkbokforingsbrott'],'2026-11-14').length,1);
-assert.equal(N.upcoming(byId['v19-folkbokforingsbrott'],'2026-12-01').length,0,'raden försvinner när ändringen har trätt i kraft');
+assert.equal(N.upcoming(byId['v20-lsu-atervandande'],'2027-02-28').length,1);
+assert.equal(N.upcoming(byId['v20-lsu-atervandande'],'2027-03-01').length,0,'raden försvinner när ändringen har trätt i kraft');
 assert.equal(N.upcoming(byId.stold,'2026-11-14').length,0);
 
 // Lagbevakningen omfattar alla lagar som har kort i special19.
@@ -106,5 +106,5 @@ assert.ok(flat('v03-olaga-forfoljelse').includes('oaktsam uppmaning till självm
 assert.ok(flat('v09-bidragsbrott').includes('frivillig rättelse'),'AP2: bidragsbrott');
 assert.ok(!flat('v03-grov-urkundsforfalskning').includes('sedel'),'AP2: sedel är inte urkund');
 assert.ok(flat('v15-inventory-22-1').includes('BrB 22:4'),'AP2: landsförräderi');
-assert.equal(N.upcoming(byId['v21-ellagen-natkoncession'],'2026-11-14').length,1);
+assert.equal(N.upcoming(byId['v21-ellagen-natkoncession'],'2026-12-31').length,0,'lagen om elektriska ledningar är införd');
 console.log('v21 OK',base.length,'grundkort');
