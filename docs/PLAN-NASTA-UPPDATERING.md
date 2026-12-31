@@ -26,7 +26,7 @@ Planen är genomförd i två uppdateringar, 2.0 och 2.1.
 
 **Kvar att göra senare**
 
-- Kort för de författningar som träder i kraft 2026-11-20, 2026-12-01 och 2027-01-01, när de har börjat gälla.
+- Lagändringarna 2026-12-01 och 2027-01-01 är införda i 2.12. Kvar: konsumentkreditlagen (2026:1011) 4:8 (böter) saknar kort, och ändringarna 2027-03-01 och 2027-07-01 läggs in när de börjar gälla.
 - Häktning, tvångsmedel och FU-ledning för de 13 korten med villkorad straffskala bygger fortfarande på en samlad bedömning och inte på vald gren.
 - Granskningslistan i `docs/underlag/granskning-2-1.md`: kort där innehållet i en EU-förordning eller en myndighetsföreskrift inte står i den svenska lagtexten.
 

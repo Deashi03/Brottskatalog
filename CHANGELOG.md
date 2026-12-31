@@ -1,5 +1,20 @@
 # Ändringslogg – Brottskatalog
 
+## 2.12 – 2026-12-31
+
+### Lagändringar från den 1 januari 2027
+Lagtexten på alla kort är jämförd med riksdagens lagtext i de lydelser som gäller den 2 januari 2027. Miljöbalken ändras både den 1 och den 2 januari, och korten visar lydelsen från den 2 januari.
+- **Nytt brott: olaga nyttjande av tjänst (BrB 4:1 c, SFS 2026:1976).** Eget kort med rekvisit ur prop. 2025/26:313, straffbart försök (BrB 4:10) och tolv övningsfrågor i Lär dig brotten, varav sex typexempel. Kortet finns också bland närliggande brott till människohandel, människoexploatering och köp av sexuell handling.
+- **Egenmäktighet med barn (BrB 7:4)** hänvisar till lagen (2026:1600) om omhändertagande för vård av barn och unga i stället för LVU. Straffen är oförändrade.
+- **LVU är ersatt av lagen (2026:1600) om omhändertagande för vård av barn och unga.** Korten om utreseförbud och flyttningsförbud har nytt namn, lagrum och lagtext. De går fortfarande att hitta med sökordet LVU.
+- **Ellagen är ersatt av lagen (2026:1283) om elektriska ledningar och elmarknadslagen (2026:1281).** Driftsäkerheten har fått ett eget kort under elmarknadslagen.
+- **Abortlagen (SFS 2026:1964):** illegal abort finns nu i 7 § och gäller den som inte är hälso- och sjukvårdspersonal. Nytt kort för hälso- och sjukvårdspersonal som gör abort efter graviditetsvecka 18 utan tillstånd (8 §).
+- **Lagen om totalförsvarsplikt 10:2 (SFS 2026:1944):** den som ”olovligen” avviker eller uteblir. Kortet förklarar när det inte är olovligt.
+- **Miljöbalken 29:3, 29:4 och 29:6** har ny lagtext, bland annat om försäljning av kemikalier via påfyllningsstationer.
+- Nya lydelser också i paragrafer som korten hänvisar till, till exempel advokaters biträden, energiskattesatser och sekretessreglerna för skolor.
+- Raderna om kommande lagändringar visar bara det som ännu inte har trätt i kraft.
+- `scripts/special19_lagtext.py` kan hämta lagtexten per ett valt datum och klarar grundlagar som trycks om. `lagandringar-27.js` byter lagtexten i BrB 4:10 och 7:4. `scripts/v27_lagandringar_test.mjs` kontrollerar ändringarna.
+
 ## 2.11 – 2026-12-31
 
 ### Lär dig brotten: frågorna är omgjorda

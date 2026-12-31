@@ -1,29 +1,42 @@
 LAW AbortL | Abortlagen (1974:595) | 1974:595 | Abortlagen
 
-@ v20-illegal-abort | Illegal abort | 9 § första stycket | 9
+@ v20-illegal-abort | Illegal abort | 7 § första stycket | 7
 PEN 0 | 1 | Böter eller fängelse i högst ett år | B–F 1 år
 C Person
-A olaglig abort;abort utan läkare;fosterfördrivning
+A olaglig abort;abort utan läkare;abort utan legitimation;fosterfördrivning
 Q plain
-ST F | Abortlagen 9 § tredje stycket
-G Gärningspersonen utför abort på en annan person.
-K Gärningspersonen är inte behörig att utöva läkaryrket.
-S Uppsåt.
-N Kvinnan själv kan inte dömas. Abort mot kvinnans vilja bedöms som grov misshandel eller annat brott enligt brottsbalken.
-T En person utan läkarutbildning utför en abort i en bostad mot betalning.
+ST F | Abortlagen 7 § tredje stycket
+G Gärningspersonen gör abort på någon annan än sig själv.
+K Gärningspersonen är inte hälso- och sjukvårdspersonal enligt 1 kap. 4 § första och andra styckena patientsäkerhetslagen.
+S Uppsåt, även till att gärningspersonen inte är hälso- och sjukvårdspersonal.
+N Den som gör abort på sig själv kan inte dömas. Abort mot kvinnans vilja bedöms som grov misshandel eller annat brott enligt brottsbalken.
+N Bestämmelsen fanns till och med den 31 december 2026 i 9 § och gällde då den som inte var behörig att utöva läkaryrket.
+T En person utan vårdutbildning utför en abort i en bostad mot betalning.
 
-@ v20-illegal-abort-grov | Illegal abort, grovt brott | 9 § andra stycket | 9
+@ v20-illegal-abort-grov | Illegal abort, grovt brott | 7 § andra stycket | 7
 PEN 0.5 | 4 | Fängelse i lägst sex månader och högst fyra år | F 6 mån–4 år
 C Person
 A grov illegal abort
 Q plain
-ST F | Abortlagen 9 § tredje stycket
+ST F | Abortlagen 7 § tredje stycket
 B v20-illegal-abort
 R grovt
 - Gärningen har skett vanemässigt.
 - Gärningen har skett för vinnings skull.
 - Gärningen har inneburit särskild fara för kvinnans liv eller hälsa.
-T En person utan behörighet utför återkommande aborter mot betalning under ohygieniska förhållanden.
+T En person som inte är hälso- och sjukvårdspersonal utför återkommande aborter mot betalning under ohygieniska förhållanden.
+
+@ v27-abortlagen-vardpersonal | Brott mot abortlagen (hälso- och sjukvårdspersonal) | 8 § | 8,2,3
+PEN 0 | 0.5 | Böter eller fängelse i högst sex månader | B–F 6 mån
+C Person
+A sen abort utan tillstånd;abort efter vecka 18;läkare abort utan tillstånd;barnmorska abort utan tillstånd
+Q plain
+K Gärningspersonen är hälso- och sjukvårdspersonal enligt 1 kap. 4 § första och andra styckena patientsäkerhetslagen.
+G Gärningspersonen gör abort efter graviditetsvecka 18 utan att Socialstyrelsen har lämnat tillstånd.
+S Uppsåt.
+U Graviditeten medför allvarlig fara för den gravidas liv eller hälsa, och Socialstyrelsens beslut kan inte avvaktas utan att riskera hennes liv eller hälsa.
+N Bestämmelsen fanns till och med den 31 december 2026 i 10 § och gällde då bara läkare.
+T En läkare gör en abort i graviditetsvecka 20 och vet att Socialstyrelsen inte har lämnat tillstånd. Den gravidas liv eller hälsa är inte i fara.
 
 LAW OmskL | Lagen (2001:499) om omskärelse av pojkar | 2001:499 | Omskärelselagen
 

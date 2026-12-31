@@ -212,7 +212,7 @@ G Gärningspersonen tar befattning med produkten utan att vidta de skyddsåtgär
 F Underlåtenheten orsakar eller riskerar att orsaka skada på människor eller i miljön.
 S Uppsåt eller grov oaktsamhet.
 ## Brott mot förbud
-G Gärningspersonen bryter mot ett förbud att sprida bekämpningsmedel, mot regeringens föreskrifter om skyddsåtgärder och försiktighetsmått för kemikalier, eller mot EU-regler om tvättmedel, långlivade organiska föroreningar och liknande.
+G Gärningspersonen bryter mot ett förbud att sprida bekämpningsmedel, mot regeringens föreskrifter om skyddsåtgärder och försiktighetsmått för kemikalier, eller mot EU-regler om till exempel tvättmedel, långlivade organiska föroreningar och försäljning av kemikalier via påfyllningsstationer.
 S Uppsåt eller oaktsamhet.
 ## *
 U Gärningen är ringa.
@@ -293,6 +293,7 @@ G Gärningspersonen gör minst ett av:
   | Klassificerar inte eller klassificerar fel en kemisk produkt eller bioteknisk organism.
   | Märker inte produkten eller lämnar oriktig eller bristfällig produktinformation, varningstext eller farosymbol.
   | Lämnar inte säkerhetsdatablad eller lämnar oriktiga uppgifter i det.
+  | Säljer en kemisk produkt via en påfyllningsstation utan att kraven på märkning av den påfyllda förpackningen är uppfyllda.
 S Uppsåt eller oaktsamhet.
 T En butik säljer frätande rengöringsmedel i flaskor utan varningsmärkning.
 
