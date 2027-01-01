@@ -5908,7 +5908,7 @@ rk('v03-krankande-fotografering',1,'Var ska den som fotograferas i hemlighet bef
   ['I matsalen på en restaurang','En restaurang är inte ett sådant utrymme som anges i 4 kap. 6 a §.'],
   ['I trädgården utanför sin bostad','Bestämmelsen gäller den som är inomhus i en bostad.']]);
 rk('ran',2,'Vilka av följande gärningar är rån enligt lagtexten?','8 kap. 5 §',
- ['Att begå stöld med våld på person','Att med hot som innebär trängande fara tvinga någon till en handling som innebär vinning för gärningsmannen och skada för den tvingade','Att med våld på person ta ett betalningsverktyg med avsikt att använda det för vinning','Att efter en stöld, när man anträffas på bar gärning, med våld på person sätta sig till motvärn mot den som vill ta tillbaka det tillgripna'],
+ ['Att begå stöld med våld på person','Att med hot som innebär trängande fara tvinga någon till en handling som innebär vinning för gärningsmannen och skada för den tvingade','Att med våld på person olovligen ta ett betalningsverktyg med avsikt att använda det för vinning','Att efter en stöld, när man anträffas på bar gärning, med våld på person sätta sig till motvärn mot den som vill ta tillbaka det tillgripna'],
  [['Att tvinga någon att betala genom att hota med våld om en vecka','Ett sådant hot innebär inte trängande fara. Gärningen är utpressning enligt 9 kap. 4 §.'],
   ['Att tvinga någon att betala genom att hota med att avslöja en hemlighet','Ett hot om menligt meddelande är olaga tvång, och gärningen är utpressning enligt 9 kap. 4 §.'],
   ['Att ta en plånbok ur fickan på någon som sover på en parkbänk','Ingen har utsatts för våld eller hot, och gärningsmannen har inte försatt personen i vanmakt. Gärningen är stöld.']]);
@@ -6092,7 +6092,7 @@ rk('v03-kop-av-sexuell-tjanst',2,'Vilka påståenden om köp av sexuell handling
  [['Också den som tar emot ersättningen döms enligt bestämmelsen','Bestämmelsen gäller den som förmår en person att företa eller tåla handlingen mot ersättning.'],
   ['Köparen ska själv ha fysisk kontakt med personen',INTE('Också den som får handlingen förevisad omfattas.')]]);
 rk('v03-koppleri',2,'Vilka gärningar är koppleri enligt lagtexten?','6 kap. 12 §',
- ['Att främja att en person förmås att mot ersättning företa eller tåla sexuella handlingar','Att på ett otillbörligt sätt ekonomiskt utnyttja att en person förmås att mot ersättning företa eller tåla sexuella handlingar','Att som hyresvärd få veta att lägenheten används för sexuella handlingar mot ersättning och inte göra vad som skäligen kan begäras för att få upplåtelsen att upphöra, om verksamheten fortsätter'],
+ ['Att främja att en person förmås att mot ersättning företa eller tåla sexuella handlingar','Att på ett otillbörligt sätt ekonomiskt utnyttja att en person förmås att mot ersättning företa eller tåla sexuella handlingar','Att som hyresvärd få veta att lägenheten helt eller till väsentlig del används för sexuella handlingar mot ersättning och inte göra vad som skäligen kan begäras för att få upplåtelsen att upphöra, om verksamheten fortsätter'],
  [['Att själv förmå en person att mot ersättning företa en sexuell handling för att delta i den','Det är köp av sexuell handling enligt 6 kap. 11 §.'],
   ['Att själv mot ersättning företa sexuella handlingar','Det är inte straffbart enligt 6 kap. 12 §.'],
   ['Att genom vilseledande rekrytera en person i syfte att hon ska exploateras för sexuella ändamål','Det är människohandel enligt 4 kap. 1 a §.']]);
@@ -6486,7 +6486,7 @@ tx('v05-egenmaktighet-med-barn',1,'Föräldrarna har gemensam vårdnad om en fem
  ['@v03-olaga-frihetsberovande','Sonen är hos sin pappa, som är vårdnadshavare, och är inte berövad friheten.'],
  ['@v03-manniskorov','Pappan har inget uppsåt att skada, tvinga till tjänst eller öva utpressning.'],
  ['Inget brott, eftersom pappan också är vårdnadshavare','Också en vårdnadshavare döms om han eller hon utan beaktansvärt skäl egenmäktigt skiljer barnet från den andra vårdnadshavaren.']],'7:4');
-tx('v05-egenmaktighet-med-barn',2,'En mormor, som inte har vårdnaden, hämtar sitt fyraåriga barnbarn hos dagmamman utan föräldrarnas lov. Hon behåller barnet hemma hos sig i en vecka och vägrar lämna tillbaka det trots att föräldrarna kräver det.','Mormodern skiljer obehörigen ett barn under femton år från dem som har vårdnaden. Det är straffbart enligt 7 kap. 4 § första stycket.',[
+tx('v05-egenmaktighet-med-barn',2,'En mormor, som inte har vårdnaden, hämtar sitt fyraåriga barnbarn hos dagmamman utan lov av föräldrarna, som är vårdnadshavare. Hon behåller barnet hemma hos sig i en vecka och vägrar lämna tillbaka det trots att föräldrarna kräver det.','Mormodern skiljer obehörigen ett barn under femton år från dem som har vårdnaden. Det är straffbart enligt 7 kap. 4 § första stycket.',[
  ['@v03-manniskorov','Mormodern har inget uppsåt att skada barnet, tvinga det till tjänst eller öva utpressning.'],
  ['@v05-forvanskande-av-familjestallning','Ingen oriktig anmälan om barnets familjeställning har gjorts.'],
  ['@v03-egenmaktigt-forfarande','Egenmäktigt förfarande gäller saker. För barn finns den särskilda bestämmelsen i 7 kap. 4 §.']],'7:4');
@@ -6514,7 +6514,7 @@ rk('v03-forskingring',1,'Vilka rekvisit har förskingring enligt lagtexten?','10
  [['Egendomen tas ur någon annans besittning','Då är gärningen ett tillgreppsbrott, till exempel stöld. Vid förskingring har gärningsmannen redan egendomen i sin besittning.'],
   ['Den berättigade har vilseletts att lämna ifrån sig egendomen','Vilseledande är medlet vid bedrägeri enligt 9 kap. 1 §.'],
   ['Gärningsmannen har hotat den berättigade','Tvång är medlet vid utpressning enligt 9 kap. 4 §.']]);
-tx('v03-forskingring',1,'Kassören i en idrottsförening har ensam hand om föreningens bankkonto. Under ett halvår för hon över sammanlagt 40 000 kronor till sitt eget konto och använder pengarna till egna räkningar. I redovisningen till styrelsen uppger hon inget om överföringarna.','Hon har fått pengarna i sin besittning för föreningens räkning med skyldighet att redovisa för dem. Genom att tillägna sig dem får hon vinning och föreningen skada.',[
+tx('v03-forskingring',1,'Kassören i en idrottsförening tar emot medlemsavgifter kontant och ska sätta in dem på föreningens konto. Under ett halvår behåller hon sammanlagt 40 000 kronor av kontanterna och använder dem till egna räkningar. I redovisningen till styrelsen uppger hon inget om pengarna.','Hon har fått pengarna i sin besittning för föreningens räkning med skyldighet att redovisa för dem. Genom att tillägna sig dem får hon vinning och föreningen skada.',[
  [X10.tro,'Trolöshet mot huvudman gäller inte när gärningen är straffbar som förskingring.'],
  ['@stold','Hon tog inte pengarna ur någon annans besittning. Hon hade själv hand om kontot.'],
  [X10.of,'Olovligt förfogande gäller andra fall än förskingring. Här hade hon egendomen om hand för föreningen med redovisningsskyldighet.']],'10:1');
@@ -6547,7 +6547,7 @@ tx('v03-olovligt-forfogande',2,'En kvinna köper en soffa på avbetalning. Enlig
  [X10.fsk,'Hon hade inte soffan om hand för säljarens räkning med redovisningsskyldighet. Hon hade köpt den med äganderättsförbehåll.'],
  ['@stold','Soffan var i hennes egen besittning.'],
  ['@v05-oredligt-forfarande','Hon har inte vilselett säljaren. Hon har sålt egendom som säljaren hade äganderätten till.']],'10:4');
-tx('v03-olovligt-forfogande',2,'En man hittar en mobiltelefon på en parkbänk. Han tar med den hem, nollställer den och börjar använda den som sin egen. Han anmäler aldrig fyndet.','Den som låter bli att anmäla hittegods med uppsåt att tillägna sig det döms enligt 10 kap. 8 § andra meningen för olovligt förfogande.',[
+tx('v03-olovligt-forfogande',2,'En man hittar en mobiltelefon som någon har tappat i gräset vid en skogsstig. Han tar med den hem, nollställer den och börjar använda den som sin egen. Han anmäler aldrig fyndet.','Den som låter bli att anmäla hittegods med uppsåt att tillägna sig det döms enligt 10 kap. 8 § andra meningen för olovligt förfogande.',[
  [X10.fynd,'Fyndförseelse gäller den som bara låter bli att anmäla fyndet. Här har han dessutom tillägnat sig telefonen.'],
  ['@stold','Telefonen var borttappad och fanns inte i någons besittning när han tog den.'],
  ['@v03-haleri','Telefonen var inte frånhänd ägaren genom brott. Den var borttappad.']],'10:4 och 10:8');
@@ -6749,7 +6749,7 @@ rk('v03-mordbrand',1,'Vilka rekvisit har mordbrand enligt lagtexten? Markera det
  [['Någon ska ha skadats av branden',INTE('Det räcker att branden innebär fara.')],
   ['Branden ska ha orsakats av oaktsamhet','Mordbrand kräver uppsåt. En brand som vållas av oaktsamhet bedöms enligt 13 kap. 6 §.'],
   ['Det som brinner ska tillhöra någon annan än gärningsmannen',INTE('Också en brand i egen egendom är mordbrand om den innebär fara för annans liv eller hälsa.')]]);
-tx('v03-mordbrand',1,'En man tänder eld på gardinerna i sin grannes fristående sommarstuga en natt när grannen ligger och sover där ensam. Grannen vaknar av röken och lyckas släcka elden.','Han har anlagt en brand som innebar fara för annans liv. Det är mordbrand även om ingen skadades.',[
+tx('v03-mordbrand',1,'En man tänder eld på gardinerna i sin grannes fristående sommarstuga en natt när grannen ligger och sover där ensam. Elden tar sig och sprider sig till väggen och taket innan grannen vaknar av röken och med nöd lyckas släcka den.','Han har anlagt en brand som innebar fara för annans liv. Det är mordbrand även om ingen skadades.',[
  ['@grov-skadegorelse','En anlagd brand som innebär fara för någons liv är mordbrand.'],
  [X13.av,'Han tände elden med uppsåt. Allmänfarlig vårdslöshet gäller oaktsamhet.'],
  [X13.ao,'Allmänfarlig ödeläggelse gäller explosion, översvämning, ras och liknande, inte brand.']],'13:1');
@@ -6757,7 +6757,7 @@ tx('v03-mordbrand',2,'En man tänder eld på en ensligt belägen maskinhall som 
  ['@grov-skadegorelse','En anlagd brand som innebär fara för omfattande förstörelse av annans egendom är mordbrand.'],
  [X13.sab,'En privat maskinhall är inte sådan egendom som avses i bestämmelsen om sabotage.'],
  ['@skadegorelse','En anlagd brand som innebär fara för omfattande förstörelse av annans egendom är mordbrand.']],'13:1');
-ny('v03-mordbrand',[{t:'grans',n:2,q:'En tonåring tänder eld på skräpet i en papperskorg av plåt som står mitt på en stor grusplan. Papperskorgen blir förstörd. Elden kan inte sprida sig, och ingen människa är i fara. Hur ska gärningen bedömas?',a:[
+ny('v03-mordbrand',[{t:'grans',n:2,q:'En tonåring tänder eld på skräpet i kommunens papperskorg av plåt, som står mitt på en stor grusplan. Papperskorgen blir förstörd. Elden kan inte sprida sig, och ingen människa är i fara. Hur ska gärningen bedömas?',a:[
  ['@skadegorelse','Branden innebar varken fara för någons liv eller hälsa eller för omfattande förstörelse av annans egendom. Då är det inte mordbrand, utan papperskorgen har skadats.'],
  [X13.mb,'Mordbrand kräver att branden innebär fara för annans liv eller hälsa eller för omfattande förstörelse av annans egendom.'],
  [X13.av,'Elden tändes med uppsåt, och den innebar ingen sådan fara som avses i 13 kap.'],
@@ -6852,7 +6852,7 @@ farre['v04-sabotage-mot-blaljusverksamhet']=FARRE_EGNA;
 G('v04-grovt-sabotage-mot-blaljusverksamhet','13 kap. 5 c §','ett sabotage mot blåljusverksamhet',['Gärningen har framkallat fara för flera människoliv','Gärningen har framkallat fara för egendom av särskild betydelse','Gärningen har annars varit av särskilt farlig art'],['Gärningen har begåtts av flera personer','Gärningen har begåtts nattetid','Gärningsmannen har varit maskerad']);
 farre['v04-grovt-sabotage-mot-blaljusverksamhet']=FARRE_GRAD;
 rk('v04-allmanfarlig-vardsloshet',1,'Vilka påståenden om allmänfarlig vårdslöshet stämmer med lagtexten?','13 kap. 6 §',
- ['Brottet begås av oaktsamhet','Det kan begås genom att någon umgås ovarsamt med eld eller sprängämne','Det räcker att någon vållar en brand som innebär fara för annans liv eller hälsa','Det räcker att någon framkallar fara för en sådan brand'],
+ ['Brottet begås av oaktsamhet','Det kan begås genom att någon umgås ovarsamt med eld eller sprängämne','Det kan begås genom att någon av oaktsamhet vållar en brand som innebär fara för annans liv eller hälsa','Det kan begås genom att någon av oaktsamhet framkallar fara för en sådan brand'],
  [['Brottet kräver uppsåt','Med uppsåt är gärningen till exempel mordbrand enligt 13 kap. 1 §.'],
   ['Oaktsamheten ska vara grov',INTE('Lagtexten anger oaktsamhet.')],
   ['Någon ska ha skadats',INTE('Det räcker att branden eller faran för den har uppkommit.')]]);
@@ -6876,7 +6876,7 @@ rk('v05-spridande-av-gift-eller-smitta',2,'På vilka sätt kan spridande av gift
   ['Att sprida gift som framkallar allmän fara för djur eller växter','Det är förgöring enligt 13 kap. 8 §.'],
   ['Att av oaktsamhet förorena en dricksvattentäkt','Oaktsamma gärningar bedöms som vårdslöshet med gift eller smittämne enligt 13 kap. 9 §.']]);
 G('v05-grovt-spridande-av-gift-eller-smitta','13 kap. 7 §','ett spridande av gift eller smitta',['Det har skett med uppsåt att skada annan till liv eller hälsa','Många människor har utsatts för fara'],['Gärningen har begåtts nattetid','Gärningen har orsakat stora kostnader','Gärningsmannen har haft ett ekonomiskt motiv','Giftet har varit svårt att upptäcka']);
-tx('v05-grovt-spridande-av-gift-eller-smitta',3,'En man vill hämnas på invånarna i sin by. Han häller en natt ett starkt bekämpningsmedel i den brunn som förser byns 400 invånare med dricksvatten, för att de ska bli allvarligt sjuka.','Han har förgiftat vatten och framkallat allmän fara för människors liv och hälsa. Det har skett med uppsåt att skada andra, och många människor har utsatts för fara. Båda omständigheterna anges som skäl för grovt brott.',[
+tx('v05-grovt-spridande-av-gift-eller-smitta',3,'En man vill hämnas på invånarna i sin by. Han häller en natt ett starkt bekämpningsmedel i den brunn som förser byns 400 invånare med dricksvatten, för att de ska bli allvarligt sjuka. Mängden är så stor att den som dricker vattnet kan bli allvarligt sjuk.','Han har förgiftat vatten och framkallat allmän fara för människors liv och hälsa. Det har skett med uppsåt att skada andra, och många människor har utsatts för fara. Båda omständigheterna anges som skäl för grovt brott.',[
  [X13.gift,'Han hade uppsåt att skada, och många människor utsattes för fara. Då är brottet grovt.'],
  [X13.forg,'Förgöring gäller allmän fara för djur eller växter. Här gäller faran människor.'],
  [X13.gsab,'Han har inte förstört eller skadat anläggningen så att vattenförsörjningen hindras. Han har förgiftat vattnet.']],'13:7');
@@ -6892,7 +6892,7 @@ rk('v15-inventory-13-9',2,'Vilka påståenden om vårdslöshet med gift eller sm
  [['Brottet kräver uppsåt','Med uppsåt bedöms gärningen enligt 13 kap. 7 eller 8 §.'],
   ['Oaktsamheten ska vara grov',INTE('Lagtexten anger oaktsamhet.')],
   ['Någon människa ska ha blivit sjuk',INTE('Det räcker att allmän fara har framkallats.')]]);
-tx('v15-inventory-13-9',3,'En lantbrukare tömmer av slarv resterna av ett starkt bekämpningsmedel i en bäck utan att tänka på följderna. Bäcken rinner genom flera gårdars betesmarker, där boskapen dricker av vattnet, och fisken i bäcken dör.','Han har av oaktsamhet genom gift framkallat allmän fara för djur. Det är straffbart enligt 13 kap. 9 §.',[
+tx('v15-inventory-13-9',3,'En lantbrukare tömmer av slarv resterna av ett starkt bekämpningsmedel i en bäck utan att tänka på följderna. Bäcken rinner genom flera gårdars betesmarker, där boskapen dricker av vattnet. Fisken i bäcken dör, och djuren på alla gårdarna riskerar att förgiftas.','Han har av oaktsamhet genom gift framkallat allmän fara för djur. Det är straffbart enligt 13 kap. 9 §.',[
  [X13.forg,'Förgöring kräver uppsåt. Han handlade av oaktsamhet.'],
  [X13.av,'Allmänfarlig vårdslöshet gäller brand, explosion och liknande ofärd samt vissa skador, inte spridning av gift.'],
  [X13.gift,'Det brottet kräver uppsåt och allmän fara för människor.']],'13:9');
@@ -6960,7 +6960,7 @@ rk('v05-hindrande-av-urkunds-bevisfunktion',2,'Vilka rekvisit har hindrande av u
  [['Gärningsmannen ändrar innehållet i urkunden','Det är urkundsförfalskning enligt 14 kap. 1 §.'],
   ['Urkunden ska ha ett ekonomiskt värde',INTE('Det avgörande är faran i bevishänseende.')],
   ['Brottet omfattar också räkenskapsinformation som förstörs i en bokföringsskyldig rörelse','Lagtexten undantar gärningar som är att anse som bokföringsbrott.']]);
-tx('v05-hindrande-av-urkunds-bevisfunktion',2,'En man är skyldig en bekant 50 000 kronor enligt ett skuldebrev som den bekante förvarar i en pärm. Vid ett besök tar mannen i smyg skuldebrevet och bränner det, för att skulden inte ska kunna bevisas.','Han har utan rätt förstört en urkund, och det innebär fara i bevishänseende.',[
+tx('v05-hindrande-av-urkunds-bevisfunktion',2,'En man är skyldig en bekant 50 000 kronor enligt ett skuldebrev som den bekante förvarar i en pärm. Vid ett besök tar mannen i smyg skuldebrevet och bränner det, för att skulden inte ska kunna bevisas. Skuldebrevet var den bekantes enda bevis för skulden.','Han har utan rätt förstört en urkund, och det innebär fara i bevishänseende.',[
  [X14.uf,'Han har inte framställt eller ändrat någon urkund. Han har förstört den.'],
  ['@skadegorelse','För urkunder som förstörs så att bevisningen försvåras finns den särskilda bestämmelsen i 14 kap. 4 §.'],
  ['@stold','Han tog inte skuldebrevet för att tillägna sig det utan för att förstöra det.']],'14:4');
@@ -6980,7 +6980,7 @@ rk('v05-penningforfalskning',2,'Vilka sedlar och mynt kan en penningförfalsknin
  [['Presentkort','Presentkort är inte sedlar eller mynt.'],
   ['Sedlar som har upphört att gälla','Lagtexten gäller sedlar som gäller eller som har beslutats för utgivning.'],
   ['Frimärken','Frimärken är värdemärken och skyddas av bestämmelsen om märkesförfalskning i 14 kap. 8 §.']]);
-tx('v05-penningforfalskning',1,'En man skriver ut tvåhundra femhundrakronorssedlar på en färgskrivare och skär till dem, för att handla med dem.','Han har eftergjort sedlar som gäller i Sverige. Det är penningförfalskning enligt 14 kap. 6 §.',[
+tx('v05-penningforfalskning',1,'En man skriver ut tvåhundra femhundrakronorssedlar på en färgskrivare och skär till dem så att de vid en hastig blick ser ut som riktiga sedlar, för att handla med dem.','Han har eftergjort sedlar som gäller i Sverige. Det är penningförfalskning enligt 14 kap. 6 §.',[
  [X14.obf,'Olovlig befattning gäller den som till exempel tar emot eller förvarar falska pengar. Han har själv tillverkat dem.'],
  [X14.uf,'För sedlar och mynt finns den särskilda bestämmelsen i 14 kap. 6 §.'],
  [X14.ose,'Det brottet gäller sådant som lätt kan förväxlas med sedlar men inte är förfalskningar avsedda som betalningsmedel.']],'14:6');
@@ -7055,7 +7055,7 @@ tx('v06-osann-partsutsaga',2,'I ett tvistemål om en obetald faktura hörs svara
  [X15.of,'Osann försäkran gäller uppgifter som lämnas på annat sätt än muntligen.'],
  [X15.ovu,'Ovarsam utsaga gäller grov oaktsamhet. Han ljuger med uppsåt.']],'15:2');
 farre['v06-osann-partsutsaga']=FARRE_EGNA;farre['v06-ringa-osann-partsutsaga']=FARRE_GRAD;
-tx('v06-ovarsam-utsaga',3,'Ett vittne har avlagt ed. Hon säger tvärsäkert att bilen som körde på cyklisten var röd och uppger ett registreringsnummer. Hon minns egentligen mycket dåligt och har inte försökt skilja på vad hon själv såg och vad hon har hört av andra. Uppgifterna är fel. Hon ljög inte med avsikt men var grovt oaktsam.','Den som av grov oaktsamhet lämnar en osann uppgift under ed döms enligt 15 kap. 3 §.',[
+tx('v06-ovarsam-utsaga',3,'Ett vittne har avlagt ed. Hon säger tvärsäkert att bilen som körde på cyklisten var röd och uppger ett registreringsnummer. Hon minns egentligen mycket dåligt och har inte försökt skilja på vad hon själv såg och vad hon har hört av andra. Uppgifterna är fel. Hon trodde själv att uppgifterna stämde och hade inte uppsåt att säga något osant, men hon var grovt oaktsam.','Den som av grov oaktsamhet lämnar en osann uppgift under ed döms enligt 15 kap. 3 §.',[
  [X15.men,'Mened kräver uppsåt. Hon var grovt oaktsam men ljög inte med avsikt.'],
  [X15.opu,'Hon är vittne under ed, inte part under sanningsförsäkran, och hon saknade uppsåt.'],
  ['Inget brott, eftersom hon inte ljög med avsikt','Också grov oaktsamhet är straffbar enligt 15 kap. 3 §.']],'15:3');
@@ -7087,7 +7087,7 @@ rk('v05-falsk-beskyllning',2,'Vilka gärningar är falsk beskyllning enligt lagt
  [['Att ange en oskyldig till åtal med uppsåt att han eller hon ska dömas','Det är falsk angivelse enligt 15 kap. 6 §.'],
   ['Att osant peka ut någon som brottslig inför sina grannar','Det är förtal enligt 5 kap. 1 §. Falsk beskyllning förutsätter att uppgiften lämnas till en myndighet.'],
   ['Att osant förneka sitt eget brott i ett polisförhör','Lagtexten gäller den som beskyller någon annan eller lämnar osanna uppgifter om omständigheter som rör någon annan.']]);
-tx('v05-falsk-beskyllning',2,'Polisen stoppar en bil och misstänker att föraren är påverkad. När polisen kommer fram har de två männen i bilen bytt plats. I förhör säger den som körde att det var hans namngivne kamrat som körde bilen. Han vill själv slippa undan och bryr sig inte om vad som händer med kamraten.','Han beskyller hos Polismyndigheten osant någon annan för en brottslig gärning. Det är falsk beskyllning enligt 15 kap. 7 §.',[
+tx('v05-falsk-beskyllning',2,'Polisen stoppar en bil och misstänker att föraren är påverkad. När polisen kommer fram har de två männen i bilen bytt plats. Båda är kraftigt berusade. I förhör säger den som körde att det var hans namngivne kamrat som körde bilen. Han vill själv slippa undan och bryr sig inte om vad som händer med kamraten.','Han beskyller hos Polismyndigheten osant någon annan för en brottslig gärning. Det är falsk beskyllning enligt 15 kap. 7 §.',[
  [X15.fa,'Falsk angivelse kräver att någon anges till åtal med uppsåt att personen ska dömas. Han vill slippa undan själv.'],
  [X15.men,'I polisförhör avläggs ingen ed.'],
  ['@v03-skyddande-av-brottsling','Skyddande av brottsling gäller den som hjälper någon annan som har begått brott.']],'15:7');
@@ -7136,11 +7136,11 @@ rk('v06-missbruk-av-urkund',1,'Vilka gärningar är missbruk av urkund enligt la
  [['Att visa upp ett förfalskat körkort','Det är brukande av det förfalskade enligt 14 kap. 10 §. Missbruk av urkund gäller äkta handlingar.'],
   ['Att byta ut fotot i ett pass','Det är urkundsförfalskning enligt 14 kap. 1 §.'],
   ['Att visa upp sitt eget körkort trots att körkortet är återkallat','Det räknas inte upp i 15 kap. 12 §. Bestämmelsen gäller den som åberopar en urkund som är utställd för någon annan.']]);
-tx('v06-missbruk-av-urkund',1,'En sjuttonåring lånar sin nittonåriga systers körkort. I entrén till en nattklubb med åldersgräns visar hon upp körkortet för vakten och säger att det är hennes.','Hon åberopar sanningslöst en identitetshandling som är utställd för en annan person som gällande för sig själv, och det innebär fara i bevishänseende.',[
+tx('v06-missbruk-av-urkund',1,'En sjuttonåring är mycket lik sin nittonåriga syster och lånar hennes körkort. I entrén till en nattklubb med åldersgräns visar hon upp körkortet för vakten och säger att det är hennes.','Hon åberopar sanningslöst en identitetshandling som är utställd för en annan person som gällande för sig själv, och det innebär fara i bevishänseende.',[
  ['@v03-brukande-av-falsk-urkund','Körkortet är äkta. Det är utställt för systern.'],
  ['@v03-olovlig-identitetsanvandning','Olovlig identitetsanvändning kräver att användningen är olovlig och ger upphov till skada eller olägenhet för den vars uppgifter används. Systern har själv lånat ut körkortet.'],
  ['@v03-urkundsforfalskning','Hon har inte ändrat eller framställt någon urkund.']],'15:12');
-tx('v06-missbruk-av-urkund',2,'En nittonåring ger sitt körkort till sin sjuttonåriga syster, för att systern ska kunna visa upp det som sitt eget och komma in på en nattklubb med åldersgräns.','Också den som lämnar ut en identitetshandling för att den ska missbrukas på det sättet döms enligt 15 kap. 12 §.',[
+tx('v06-missbruk-av-urkund',2,'En nittonåring ger sitt körkort till sin sjuttonåriga syster, som är mycket lik henne, för att systern ska kunna visa upp det som sitt eget och komma in på en nattklubb med åldersgräns.','Också den som lämnar ut en identitetshandling för att den ska missbrukas på det sättet döms enligt 15 kap. 12 §.',[
  ['Inget brott, eftersom körkortet är hennes eget','Lagtexten straffbelägger uttryckligen att lämna ut urkunden för att den ska missbrukas.'],
  [X15.oi,'Hon har inte lämnat någon osann uppgift i ett intyg eller en annan urkund.'],
  ['@v03-urkundsforfalskning','Körkortet är äkta och oförändrat.']],'15:12');
@@ -7150,7 +7150,7 @@ tx('v06-missbruk-av-handling',3,'En man söker ett arbete och skickar med en ins
  [X15.mu,'Missbruk av urkund gäller den som åberopar en annan persons äkta urkund som sin egen.'],
  [X15.oi,'Han har inte utfärdat något intyg med osanna uppgifter. Han har utgett en ändrad kopia för att vara riktig.']],'15:12');
 farre['v06-missbruk-av-handling']=FARRE_EGNA;
-tx('v05-fornekande-av-underskrift',3,'En man har skrivit under ett skuldebrev på 80 000 kronor. När långivaren kräver betalt skriver mannen i ett brev att namnteckningen på skuldebrevet inte är hans, fast han vet att han själv har skrivit den.','Den som förnekar sin underskrift på en urkund döms enligt 15 kap. 13 §, om det innebär fara i bevishänseende.',[
+tx('v05-fornekande-av-underskrift',3,'En man har skrivit under ett skuldebrev på 80 000 kronor. När långivaren kräver betalt skriver mannen i ett brev att namnteckningen på skuldebrevet inte är hans, fast han vet att han själv har skrivit den. Skuldebrevet är långivarens enda bevis för skulden.','Den som förnekar sin underskrift på en urkund döms enligt 15 kap. 13 §, om det innebär fara i bevishänseende.',[
  ['@v03-urkundsforfalskning','Skuldebrevet är äkta. Det straffbara är att han förnekar sin egen underskrift.'],
  [X15.oi,'Han har inte lämnat någon osann uppgift i ett intyg om annat än egna angelägenheter.'],
  ['@v15-beho-righetsmissbrk','Behörighetsmissbruk gäller bland annat den som kräver betalt för en skuld som redan är betald.']],'15:13');
@@ -7163,16 +7163,16 @@ rk('v15-cover-upplopp',2,'Vilka påståenden om upplopp stämmer med lagtexten?'
  [['Folksamlingen ska ha gått till våld mot person eller egendom','Då är brottet våldsamt upplopp enligt 16 kap. 2 §.'],
   ['Det räcker att en ensam person vägrar lyda en polis','Lagtexten gäller en folksamling.'],
   ['Deltagarna ska ha varit maskerade',INTE('Lagtexten ställer inget sådant krav.')]]);
-tx('v15-cover-upplopp',2,'Ett hundratal personer samlas utanför ett häkte. De ropar att de ska storma byggnaden och frita en häktad och trycker på mot polisens avspärrning. Polisens insatschef befaller tre gånger i megafon folksamlingen att skingra sig, men den står kvar. Inget våld mot person eller egendom förekommer. En man deltar i folksamlingen och stannar kvar.','Folksamlingen stör allmän ordning och visar uppsåt att med förenat våld sätta sig upp mot myndighet, och den skingrar sig inte på befallning. Den som deltar döms då enligt 16 kap. 1 §.',[
+tx('v15-cover-upplopp',2,'Ett hundratal personer samlas utanför ett häkte. De ropar att de ska storma byggnaden och frita en häktad och trycker på mot polisens avspärrning. Polisens insatschef befaller tre gånger i megafon folksamlingen att skingra sig, men den står kvar. Inget våld mot person eller egendom förekommer. En man har ropat med de andra, hör befallningen och stannar kvar i folksamlingen.','Folksamlingen stör allmän ordning och visar uppsåt att med förenat våld sätta sig upp mot myndighet, och den skingrar sig inte på befallning. Den som deltar döms då enligt 16 kap. 1 §.',[
  [X16.vupl,'Folksamlingen har inte gått till förenat våld mot person eller egendom.'],
  [X16.oho,'Det brottet gäller bara när folksamlingen inte uppfyller rekvisiten i 16 kap. 1 §. Här visar den uppsåt att med förenat våld sätta sig upp mot myndighet.'],
  [X16.upv,'Mannen uppmanar ingen till brott. Han deltar i folksamlingen.']],'16:1');
 farre['v15-cover-upplopp']=FARRE_EGNA;
 rk('v15-cover-valdsamt-upplopp',2,'Vilka påståenden om våldsamt upplopp stämmer med lagtexten?','16 kap. 2 §',
- ['En folksamling har uppsåt att med förenat våld sätta sig upp mot myndighet eller annars framtvinga eller hindra en viss åtgärd','Folksamlingen har gått till förenat våld mot person','Det räcker att folksamlingen har gått till förenat våld mot egendom','Brottet kan begås även om ingen myndighet var på plats'],
+ ['En folksamling har uppsåt att med förenat våld sätta sig upp mot myndighet eller annars framtvinga eller hindra en viss åtgärd','Folksamlingens förenade våld kan vara riktat mot person','Folksamlingens förenade våld kan vara riktat enbart mot egendom','Brottet kan begås även om ingen myndighet var på plats'],
  [['Folksamlingen ska först ha fått en befallning att skingra sig',INTE('Det kravet gäller upplopp enligt 16 kap. 1 §.')],
   ['Bara anstiftare och anförare kan dömas','Också andra deltagare i folksamlingens förehavande döms.']]);
-tx('v15-cover-valdsamt-upplopp',2,'Ett femtiotal personer vill hindra polisen från att skydda ett torgmöte. De går gemensamt till angrepp, kastar gatsten mot poliserna, välter en polisbil och tänder eld på den. En man i folksamlingen kastar själv flera stenar.','Folksamlingen har, med uppsåt att hindra en åtgärd, gått till förenat våld mot person och egendom. Den som deltar döms enligt 16 kap. 2 §.',[
+tx('v15-cover-valdsamt-upplopp',2,'Ett femtiotal personer vill hindra kommunfullmäktige från att hålla sitt sammanträde. De går gemensamt till angrepp mot stadshuset, slår in dörrarna, kastar gatsten mot ordningsvakterna och slår sönder inredningen i salen. En man i folksamlingen kastar själv flera stenar.','Folksamlingen har, med uppsåt att hindra en åtgärd, gått till förenat våld mot person och egendom. Den som deltar döms enligt 16 kap. 2 §.',[
  [X16.upl,'Folksamlingen har gått till förenat våld. Då är det våldsamt upplopp.'],
  [X16.oho,'Det brottet gäller den som inte lyder en befallning, när det inte är fråga om upplopp.'],
  [X16.upv,'Mannen uppmanar ingen till brott. Han deltar själv i våldet.']],'16:2');
@@ -7208,7 +7208,7 @@ tx('v03-uppvigling',2,'En man står på ett torg med en megafon. Inför ett par 
  [X16.hets,'Uppmaningen riktar sig inte mot en folkgrupp med anspelning på till exempel ursprung eller trosbekännelse.'],
  ['@v03-olaga-hot','Han uttalar inget hot till butiksägaren. Han uppmanar en folksamling att begå brott.'],
  [X16.upl,'Han deltar inte i en folksamling som vägrar skingra sig. Han uppmanar åhörarna att begå brott.']],'16:5');
-ny('v03-uppvigling',[ibq(2,'En man säger till en kamrat när de sitter ensamma i kamratens kök att kamraten borde krossa rutorna på en namngiven butik. Kamraten gör inget.','Uppvigling kräver att uppmaningen framförs inför menighet eller folksamling, i en skrift som sprids eller i ett annat meddelande till allmänheten. Kamraten begick heller inget brott som mannen kan ha anstiftat.',[
+ny('v03-uppvigling',[ibq(2,'En man säger till en vuxen kamrat när de sitter ensamma i kamratens kök att kamraten borde krossa rutorna på en namngiven butik. Kamraten gör inget.','Uppvigling kräver att uppmaningen framförs inför menighet eller folksamling, i en skrift som sprids eller i ett annat meddelande till allmänheten. Kamraten begick heller inget brott som mannen kan ha anstiftat.',[
  [X16.upv,'Uppmaningen framfördes till en enda person i enrum, inte till allmänheten.'],
  [X16.inv,'Det brottet gäller den som involverar någon under arton år i brottslighet.'],
  ['@skadegorelse','Inga rutor har krossats.']],'BrB 16:5')]);
@@ -7226,7 +7226,7 @@ tx('v15-cover-involverande-av-en-underarig-i-brottslighet',1,'En 25-årig man ge
  ['@v05-forledande-av-ungdom','Det brottet gäller den som sprider skrifter, bilder eller upptagningar bland barn och ungdom.'],
  [X16.upv,'Han vänder sig inte till allmänheten utan till en enskild pojke.'],
  ['@v03-manniskoexploatering','Han använder inget olaga tvång eller vilseledande och utnyttjar inte pojken i tvångsarbete eller tiggeri.']],'16:5 a');
-ny('v15-cover-involverande-av-en-underarig-i-brottslighet',[{t:'vem',n:2,q:'En man anlitar en sjuttonåring för att förvara vapen åt honom. Han trodde att pojken var arton år men hade skäl att misstänka att han var yngre. Kan mannen dömas för involverande av en underårig i brottslighet?',a:[
+ny('v15-cover-involverande-av-en-underarig-i-brottslighet',[{t:'vem',n:2,q:'En man anlitar en sjuttonåring för att förvara olagliga skjutvapen åt honom. Han trodde att pojken var arton år men hade skäl att misstänka att han var yngre. Kan mannen dömas för involverande av en underårig i brottslighet?',a:[
  ['Ja, det räcker att han var oaktsam i fråga om pojkens ålder','Det följer av 16 kap. 5 a § första stycket andra meningen.'],
  ['Nej, brottet kräver uppsåt till åldern','Lagtexten anger att också den som är oaktsam i fråga om åldern döms.'],
  ['Nej, bestämmelsen gäller bara barn under femton år','Bestämmelsen gäller den som inte har fyllt arton år.'],
@@ -7293,7 +7293,7 @@ tx('v03-grovt-barnpornografibrott',2,'En man driver i flera år en betalsajt dä
  ['@v03-grovt-koppleri','Koppleri gäller den som främjar eller utnyttjar att någon företar sexuella handlingar mot ersättning. Här säljs bilder och filmer.']],'16:10 a');
 farre['v03-grovt-barnpornografibrott']=FARRE_EGNA;
 rk('v15-cover-olaga-valdsskildring',2,'Vilka gärningar är olaga våldsskildring enligt lagtexten, när de inte är försvarliga?','16 kap. 10 c §',
- ['Att i bild skildra sexuellt våld eller tvång med uppsåt att bilden sprids','Att sprida en sådan skildring av sexuellt våld eller tvång','Att i rörliga bilder närgånget eller utdraget skildra grovt våld mot människor med uppsåt att bilderna sprids','Att sprida en sådan skildring av grovt våld mot djur'],
+ ['Att i bild skildra sexuellt våld eller tvång med uppsåt att bilden sprids','Att sprida en bild som skildrar sexuellt våld eller tvång','Att i rörliga bilder närgånget eller utdraget skildra grovt våld mot människor med uppsåt att bilderna sprids','Att sprida en närgången eller utdragen skildring i rörliga bilder av grovt våld mot djur'],
  [['Att för eget bruk inneha en film med grovt våld','Lagtexten gäller den som skildrar med uppsåt att sprida eller som sprider.'],
   ['Att i text beskriva grovt våld i en roman','Lagtexten gäller skildringar i bild.']]);
 tx('v15-cover-olaga-valdsskildring',3,'En man filmar närgånget och i flera minuter hur hans kamrater sparkar en liggande man i huvudet tills han blir medvetslös. Han lägger sedan ut filmen öppet på nätet som underhållning.','Han har i rörliga bilder närgånget och utdraget skildrat grovt våld mot en människa och spridit skildringen. Att sprida den som underhållning är inte försvarligt.',[
@@ -7376,7 +7376,7 @@ rk('v15-cover-vapnat-hot-mot-laglig-ordning',2,'På vilka sätt kan väpnat hot 
   ['Att bära uniform vid en demonstration','Det räknas inte upp i 18 kap. 3 §.'],
   ['Att skriva en debattartikel om väpnat motstånd','Det räknas inte upp i 18 kap. 3 §.']]);
 farre['v15-cover-vapnat-hot-mot-laglig-ordning']='Brottet är mycket ovanligt och ingen praxis är läst. Ett säkert typexempel går inte att ge utan att gränsen mot uppror och olovlig kårverksamhet blir en bedömning.';
-rk('v15-cover-olovlig-karverksamhet',2,'Vilka gärningar är olovlig kårverksamhet enligt lagtexten, när det gäller en sammanslutning som är avsedd att utgöra eller lätt kan utvecklas till ett maktmedel som militär trupp eller polisstyrka?','18 kap. 4 §',
+rk('v15-cover-olovlig-karverksamhet',2,'Vilka gärningar är olovlig kårverksamhet enligt lagtexten, när det gäller en sammanslutning som är avsedd att utgöra eller lätt kan utvecklas till ett maktmedel som militär trupp eller polisstyrka, och som inte med tillstånd förstärker försvaret eller ordningsmakten?','18 kap. 4 §',
  ['Att bilda en sådan sammanslutning','Att delta i en sådan sammanslutning','Att ta befattning med vapen eller ammunition för sammanslutningen','Att upplåta lokal eller mark för dess verksamhet','Att understödja den med pengar'],
  [['Att delta i hemvärnet','Lagtexten undantar sammanslutningar som med vederbörligt tillstånd förstärker försvaret eller ordningsmakten.'],
   ['Att vara medlem i en skytteförening som tävlar i sportskytte','En sådan förening är inte avsedd att utgöra ett maktmedel som militär trupp eller polisstyrka.']]);
@@ -7433,7 +7433,7 @@ rk('v03-spioneri',1,'Vilka rekvisit har spioneri enligt lagtexten?','19 kap. 5 �
  [['Uppgiften ska vara hemligstämplad',INTE('Det avgörande är om uppenbarandet kan medföra men för Sveriges säkerhet.')],
   ['Uppgiften ska faktiskt ha nått den främmande makten',INTE('Redan att obehörigen anskaffa uppgiften i syftet räcker.')],
   ['Gärningsmannen ska ha fått betalt',INTE('Lagtexten ställer inget sådant krav.')]]);
-tx('v03-spioneri',1,'En tekniker vid ett försvarsföretag fotograferar i smyg ritningar över ett nytt radarsystem som Försvarsmakten ska använda. Han lämnar bilderna till en underrättelseofficer vid en annan stats ambassad. Uppgifterna kan skada Sveriges försvarsförmåga om den andra staten får dem. Han arbetade bara med systemets kablage och hade inte anförtrotts ritningarna.','Han har, för att gå en främmande makt till handa, obehörigen anskaffat och lämnat uppgifter vars uppenbarande för en främmande makt kan medföra men för Sveriges säkerhet.',[
+tx('v03-spioneri',1,'En tekniker vid ett försvarsföretag fotograferar i smyg ritningar över ett nytt radarsystem som Försvarsmakten ska använda. För att hjälpa en annan stat lämnar han bilderna till en underrättelseofficer vid den statens ambassad. Uppgifterna kan skada Sveriges försvarsförmåga om den andra staten får dem. Han arbetade bara med systemets kablage och hade inte anförtrotts ritningarna.','Han har, för att gå en främmande makt till handa, obehörigen anskaffat och lämnat uppgifter vars uppenbarande för en främmande makt kan medföra men för Sveriges säkerhet.',[
  [X18.ob,'Det brottet gäller den som handlar utan syfte att gå en främmande makt till handa. Här lämnas uppgifterna till en annan stats underrättelseofficer.'],
  [X18.ous,'Han har anskaffat och lämnat ut uppgifterna. Då är det spioneri och inte bara verksamhet som syftar till att anskaffa uppgifter.'],
  ['@v03-brott-mot-tystnadsplikt','Den bestämmelsen gäller bara när gärningen inte är belagd med straff enligt någon annan bestämmelse.']],'19:5');
@@ -7594,7 +7594,7 @@ tx('v15-war-grov-olovlig-avvikelse-av-krigsman',2,'Sverige är i krig. Under en 
  [X21.sam,'Han har inte bara trätt i förbindelse med fienden. Han har lämnat tjänstgöringen och överlämnat sig.']],'21:7');
 farre['v15-war-grov-olovlig-avvikelse-av-krigsman']=FARRE_KRIG;
 rk('v15-war-vald-eller-hot-mot-forman',2,'Vilka påståenden om våld eller hot mot förman stämmer med lagtexten?','21 kap. 8 §',
- ['Gärningsmannen är krigsman','Gärningsmannen förgriper sig med våld eller hot om våld mot en förman i dennes tjänsteutövning','Det räcker också att gärningen sker för att tvinga förmannen till eller hindra honom från en tjänsteåtgärd','Med förmän likställs vaktposter och andra krigsmän som tjänstgör för bevakning eller upprätthållande av ordning'],
+ ['Gärningsmannen är krigsman','Gärningsmannen förgriper sig med våld eller hot om våld mot en förman i dennes tjänsteutövning','Våldet eller hotet kan också användas för att tvinga förmannen till eller hindra honom från en tjänsteåtgärd','Med förmän likställs vaktposter och andra krigsmän som tjänstgör för bevakning eller upprätthållande av ordning'],
  [['Också förolämpningar mot en förman omfattas','Lagtexten kräver våld eller hot om våld.'],
   ['Brottet kräver att förmannen har skadats',INTE('Lagtexten ställer inget sådant krav.')]]);
 farre['v15-war-vald-eller-hot-mot-forman']=FARRE_KRIG;
@@ -7643,7 +7643,7 @@ tx('v15-inventory-22-1',2,'Sverige är i krig. En civil järnvägstekniker sprä
  [X21.ls,'Landssvek gäller när gärningen bara i mindre mån är ägnad att medföra men för totalförsvaret. Här stoppas transporterna till fronten i flera veckor.'],
  [X21.lv,'Han handlade med uppsåt, inte av oaktsamhet.']],'22:1');
 farre['v15-inventory-22-1']=FARRE_KRIG;
-rk('v15-war-landssvek',2,'Vad skiljer landssvek från landsförräderi enligt lagtexten?','22 kap. 2 §',
+rk('v15-war-landssvek',2,'Vilka påståenden om landssvek stämmer med lagtexten?','22 kap. 2 §',
  ['Gärningen är endast i mindre mån ägnad att medföra men för totalförsvaret','Gärningen innefattar ringare bistånd åt fienden än vad som krävs för landsförräderi','Det är samma slags gärningar som i bestämmelsen om landsförräderi'],
  [['Landssvek begås av oaktsamhet','Det är landsskadlig vårdslöshet enligt 22 kap. 3 §.'],
   ['Landssvek kan begås också när riket inte är i krig','Bestämmelsen gäller gärningar som avses i 22 kap. 1 §, alltså då riket är i krig.'],
@@ -7746,7 +7746,7 @@ rk('v20-underlatenhet-att-avsloja-brott',2,'Vilka påståenden om underlåtenhet
  [['Var och en är skyldig att anmäla alla brott som han eller hon får kännedom om','Skyldigheten gäller bara där det är särskilt föreskrivet och bara förestående eller pågående brott.'],
   ['Också ett redan avslutat brott måste anmälas','Lagtexten gäller förestående eller pågående brott.'],
   ['Den som underlåter att avslöja ett brott döms alltid till samma straff som gärningsmannen','Straffet bestäms som för den som medverkat endast i mindre mån, och högst fängelse i två år.']]);
-ny('v20-underlatenhet-att-avsloja-brott',[{t:'typ',k:'e',n:2,q:'En pappa ser från köksfönstret hur hans fjortonårige son, som bor hos honom, står på gården och med stenar krossar ruta efter ruta i grannens växthus. Sonen vet inte att pappan ser honom. Pappan kan enkelt gå ut och säga åt sonen att sluta men väljer att sitta kvar och titta. Hur ska pappans handlande bedömas?',a:[
+ny('v20-underlatenhet-att-avsloja-brott',[{t:'typ',k:'e',n:2,q:'En pappa ser från köksfönstret hur hans fjortonårige son, som bor hos honom, står på gården och med stenar krossar ruta efter ruta i grannens växthus. Sonen vet inte att pappan ser honom. Pappan kan utan fara gå ut och stoppa sonen, som brukar lyda honom, men väljer att sitta kvar och titta. Hur ska pappans handlande bedömas?',a:[
  ['@v20-underlatenhet-att-avsloja-brott','En förälder som underlåter att hindra den som står under hans eller hennes vård från att begå brott döms enligt 23 kap. 6 § tredje stycket. Brottet kunde hindras utan fara och utan anmälan till myndighet.'],
  ['Medhjälp till skadegörelse','Pappan har inte främjat gärningen med råd eller dåd. Sonen visste inte ens att han såg på.'],
  ['@skadegorelse','Pappan har inte själv skadat växthuset.'],
@@ -7832,7 +7832,8 @@ for(const id of ['v03-fortal','v03-forolampning','v05-egenmaktighet-med-barn','v
 
 // ---------- Strukna efter den oberoende granskningen av 2.11 ----------
 // Granskaren fann ett annat svar försvarbart eller att rättsläget har ändrats sedan avgörandet. Frågorna tas bort ur alla pass.
-const STRUKNA211=["En man vill ha betalt av en affärsbekant och ger en okänd pe", "En man följer efter en kvinna som går hem genom en park. Han", "En förälder badar sin ettåring i badkaret. Föräldern lämnar ", "En kvinna kliver en sommarkväll ner i en gammal eka med lågt", "En man kapar nattetid signalkablarna längs en järnväg för at", "I en gruppchatt skriver en man till en annan deltagare: ”Gå ", "Två vänner har tillbringat natten tillsammans och är påverka", "En starkt berusad 19-åring gör sällskap med en äldre man en ", "På en fest där alla är mer eller mindre alkoholpåverkade häl", "En gymnasieelev grips under en lektion. I bältet har han en ", "Någon går in i en främmande lägenhet genom en olåst dörr och", "Två poliser bryter upp en mans armar på ryggen för att sätta", "Sex eller sju ungdomar i ett gäng bestämmer sig hemma hos en", "En man slår sin sambo med knuten hand i ansiktet så att hon ", "En elev vägrar följa lärarens tillsägelser och fäller grovt ", "En man som vet att han bär på hiv har under flera år oskydda", "En man misstänks för att ha använt narkotika och blir enligt", "Vilka omständigheter har betydelse för om ett människorov är", "Vad är en utgångspunkt för bedömningen av om ett barnfridsbr"];
+// Strukna efter den oberoende granskningen av 2.13: fyra exempel där gränsen mellan två brott inte är klar.
+const STRUKNA211=["En god man har hand om en dement kvinnas bankkonton. Under t","Ett åkeri leasar två lastbilar och en grävmaskin som tillsam","Den verkställande direktören i ett bolag betalar ut 20 miljo","En man har ett kvitto på 400 kronor från en cykelverkstad. H","En man vill ha betalt av en affärsbekant och ger en okänd pe", "En man följer efter en kvinna som går hem genom en park. Han", "En förälder badar sin ettåring i badkaret. Föräldern lämnar ", "En kvinna kliver en sommarkväll ner i en gammal eka med lågt", "En man kapar nattetid signalkablarna längs en järnväg för at", "I en gruppchatt skriver en man till en annan deltagare: ”Gå ", "Två vänner har tillbringat natten tillsammans och är påverka", "En starkt berusad 19-åring gör sällskap med en äldre man en ", "På en fest där alla är mer eller mindre alkoholpåverkade häl", "En gymnasieelev grips under en lektion. I bältet har han en ", "Någon går in i en främmande lägenhet genom en olåst dörr och", "Två poliser bryter upp en mans armar på ryggen för att sätta", "Sex eller sju ungdomar i ett gäng bestämmer sig hemma hos en", "En man slår sin sambo med knuten hand i ansiktet så att hon ", "En elev vägrar följa lärarens tillsägelser och fäller grovt ", "En man som vet att han bär på hiv har under flera år oskydda", "En man misstänks för att ha använt narkotika och blir enligt", "Vilka omständigheter har betydelse för om ett människorov är", "Vad är en utgångspunkt för bedömningen av om ett barnfridsbr"];
 for(const id of Object.keys(sets))sets[id]=sets[id].filter(q=>!STRUKNA211.some(p=>q.q.startsWith(p)));
 
 // ---------- Skäl för färre än sex typexempel, efter utbyggnaden ----------
