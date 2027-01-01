@@ -19,8 +19,9 @@ const ord=s=>new Set(s.toLowerCase().replace(/[^a-zåäö ]/g,' ').split(/\s+/).
 for(const[id,qs]of Object.entries(D.sets)){
  const t=qs.filter(q=>q.t==='typ');typ+=t.length;
  // 3.0: 3–10 typexempel där brottet självt är rätt svar, minst två rekvisitfrågor och inga exempel som är samma som brottskortets.
- const egna=t.filter(q=>q.a[0][0]==='@'+id).length,rekv=qs.filter(q=>q.t==='rekv').length;n30.push([id,egna,rekv]);
- if(egna<3||egna>10)saknar.push(id+': '+egna+' typexempel (ska vara 3–10)');
+ const egna=t.filter(q=>q.a[0][0]==='@'+id).length,rekv=qs.filter(q=>q.t==='rekv').length;// Situationer där rätt svar är ”Inget brott” är också typexempel och räknas i snittet.
+ const inget=qs.filter(q=>q.t==='grans'&&/^Inget brott/.test(q.a[0][0])&&q.q.length>60).length;n30.push([id,egna+inget,rekv]);
+ if(egna<3||egna+inget>10)saknar.push(id+': '+egna+' + '+inget+' typexempel (ska vara 3–10)');
  if(rekv<2)saknar.push(id+': '+rekv+' rekvisitfrågor (ska vara minst 2)');
  for(const q of t){const B=ord(q.q);for(const k of (w.BK_TYPEX19[id]||[])){const A=ord(k[1]),g=[...A].filter(x=>B.has(x)).length/Math.min(A.size,B.size);if(g>=.6)lika.push(id+': '+q.q.slice(0,70)+' ~ '+k[1].slice(0,70));}}
  for(let i=0;i<t.length;i++)for(let j=i+1;j<t.length;j++){const A=ord(t[i].q),B=ord(t[j].q),g=[...A].filter(x=>B.has(x)).length/Math.min(A.size,B.size);if(g>=.75)lika.push(id+': två nästan likadana typexempel: '+t[i].q.slice(0,60)+' / '+t[j].q.slice(0,60));}
