@@ -38,7 +38,7 @@ let chromium;try{({chromium}=await import('playwright'));}catch{({chromium}=crea
 const b=await chromium.launch({args:['--no-sandbox']}),errors=[];
 try{
  const p=await b.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true});p.on('pageerror',e=>errors.push(e.message));
- await p.goto(pathToFileURL(path.join(root,'index.html')).href+'#ova');await p.waitForFunction(()=>window.BK_BOOT17?.ready===true,null,{timeout:60000});
+ await p.goto(pathToFileURL(path.join(root,'index.html')).href+'#ova/tvang');await p.waitForFunction(()=>window.BK_BOOT17?.ready===true,null,{timeout:60000});
  const r=await p.evaluate(()=>{const O=window.BK_OVNING26,all=O.tvangAll(),kort=O.buildTvang('kort',{}),normal=O.buildTvang('normal',{}),allt=O.buildTvang('allt',{});
   const miss=all[all.length-1],st={};all.forEach(q=>st[q.id]=[1,0,1,Date.now()]);st[miss.id]=[0,1,0,1];
   return {n:all.length,uniq:new Set(all.map(q=>q.id)).size,kort:kort.length,normal:normal.length,allt:allt.length,levels:normal.map(q=>q.n),again:O.buildTvang('kort',st).some(q=>q.id===miss.id),
@@ -56,14 +56,14 @@ try{
  for(let i=0;i<10;i++){
   const k=await p.evaluate(()=>{const x=window.BK_OVNING26.state;return {bad:x.qs[x.i].opts.findIndex(a=>!a.ok),jo:x.qs[x.i].q.k==='jo'};});
   await p.locator('.ova26-opt').nth(k.bad).click();await p.waitForSelector('.ova26-fb.bad');
-  const fb=await p.locator('.ova26-fb').innerText();assert.ok(/Rätt svar: /.test(fb)&&/Källa: .*RB \d+:\d+/.test(fb),'förklaring och källa visas: '+fb.slice(0,80));
+  const fb=await p.locator('.ova26-card').innerText();assert.ok(/Rätt svar/.test(fb)&&/Källa: .*RB \d+:\d+/.test(fb),'förklaring och källa visas: '+fb.slice(0,80));
   if(k.jo){assert.ok(fb.includes('Bedömning ur ett JO-beslut')&&/JO dnr \d+-\d{4}/.test(fb));joLabel=true;}
   if(i===0){await p.locator('[data-ova-flag]').click();assert.equal(await p.locator('[data-ova-flag]').innerText(),'Flaggad');}
   assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true,'ryms i bredd');
   await p.locator('[data-ova-next]').click();
  }
  // 2.10: de tio frågor som blev fel kommer tillbaka innan passet avslutas. Svara rätt på dem.
- for(let i=0;i<10;i++){assert.match(await p.locator('.ova26-card .kicker').innerText(),/^REPETITION/i);
+ for(let i=0;i<10;i++){assert.match(await p.locator('.ova26-card .kicker').innerText(),/^IGEN/i);
   const k=await p.evaluate(()=>{const s=window.BK_OVNING26.state;return s.qs[s.i].opts.findIndex(o=>o.ok);});
   await p.locator('.ova26-opt').nth(k).click();await p.waitForSelector('.ova26-fb');await p.locator('[data-ova-next]').click();}
  await p.waitForSelector('.ova26-missed');
