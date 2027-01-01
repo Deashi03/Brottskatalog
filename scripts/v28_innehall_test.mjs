@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';import path from 'node:path';import vm from 'node:vm';import {fileURLToPath} from 'node:url';
 // 2.8: innehållsregler för Lär dig brotten. Typexemplen ska beskriva handlingar, vara märkta med källa och bygga på lästa avgöranden.
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const w={},ctx=vm.createContext({window:w});for(const f of ['typexempel-19.js','ovning-data-26.js','ovning-data-30.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),ctx);
+const w={},ctx=vm.createContext({window:w});for(const f of ['typexempel-19.js','ovning-data-26.js','ovning-data-30.js',...fs.readdirSync(root).filter(f=>/^ovning-data-32.*\.js$/.test(f)).sort()])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),ctx);
 const D=w.BK_OVNING_DATA26,bad=[];
 const blad=fs.readdirSync(path.join(root,'kallor/blad')).filter(f=>f.endsWith('.json')).map(f=>JSON.parse(fs.readFileSync(path.join(root,'kallor/blad',f),'utf8')));
 const last=new Set(),known=new Set();
