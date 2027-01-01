@@ -17,7 +17,7 @@ try{
  await fits('lagar');await snap('1-lagar');
  await page.locator('[data-ova-open]').click();await page.waitForSelector('.ova26-tree');
  assert.equal(await page.locator('.lag25-title').innerText(),'Lär dig brotten');
- assert.equal(await page.locator('.ova26-law').count(),2);
+ assert.equal(await page.locator('.ova26-law').count(),6);
  assert.equal(await page.locator('.ova26-bar .ova26-start').isDisabled(),true,'inget valt: start är avstängd');
  // Hela lagen med ett tryck.
  await page.locator('.ova26-law').nth(1).locator('.ova26-check').first().click();

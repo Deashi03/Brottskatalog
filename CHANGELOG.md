@@ -1,5 +1,16 @@
 # Ändringslogg – Brottskatalog
 
+## 2.14 – 2027-01-01
+
+### Lär dig brotten: fyra lagar utanför brottsbalken
+- **Nya lagar i väljaren.** Trafikbrottslagen (10 brott), sjölagen 20 kap. (11 brott), narkotikastrafflagen (15 brott) och vapenlagen 18 kap. (14 brott).
+- **Rekvisitfrågor.** Varje grundbrott har en flervalsfråga om vad lagtexten anger. De grova brotten med uppräknade omständigheter har en flervalsfråga om dessa.
+- **Typexempel.** 44 typexempel, varav 10 ur praxis. Fem frågor har rätt svar Inget brott, fyra av dem efter friande avgöranden från Högsta domstolen.
+- **Praxis.** De 589 avgöranden som lagen.nu knyter till bestämmelserna är förtecknade i källbladen `kallor/blad/tbl.json`, `sjolagen-20.json`, `narkotikastrafflagen.json` och `vapenlagen.json`. 15 avgöranden från Högsta domstolen är lästa i sin helhet, och 13 av dem bär 16 frågor: NJA 2011 s. 77, 2012 s. 191, 2022 s. 1080, 2024 s. 174, 1999 s. 380, 2005 s. 548, 2009 s. 819, 2011 s. 349, 1998 s. 423, 1996 s. 788, 2000 s. 234, 2017 s. 415 och 2021 s. 3. Inga förarbeten är lästa.
+- **Utan typexempel.** Gradformer som avgörs av en samlad bedömning (grovt och synnerligen grovt narkotikabrott och vapenbrott, mindre allvarligt vapenbrott, grov smitning med flera) har inget typexempel, eftersom praxis om gränserna inte är läst. Gränsen mellan ringa narkotikabrott och brott av normalgraden övas inte heller med exempel. Typexemplen för narkotikabrott frågar i stället efter vilken form av befattning det är.
+- Vapenlagen är den nya lagen (2026:408). Äldre praxis om vapenlagen (1996:67) är förtecknad men bär inga frågor.
+- Totalt 1 534 handskrivna frågor för 364 brott.
+
 ## 2.13 – 2026-12-31
 
 ### Lär dig brotten: hela brottsbalken

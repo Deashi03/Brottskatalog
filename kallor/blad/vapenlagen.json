@@ -1,0 +1,731 @@
+{
+ "lag": "Vapenlagen (2026:408) 18 kap. och äldre vapenlagen (1996:67) 9 kap.",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "gallrat": "2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till straffbestämmelserna. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst och därför inte använt i någon fråga. Bara avgöranden med status last får åberopas i frågorna.",
+ "fall": {
+  "nja/1999s25": {
+   "namn": "NJA 1999 s. 25",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "Fråga om rånbrott skall anses som grovt samt om påföljd för brottet. Även fråga om åklagaren i högre rätt får justera gärningsbeskrivningen till den tilltalades nackdel efter överklagande enbart i fråga om brottsrubricering och påföljd.",
+   "status": "olast"
+  },
+  "nja/1999s480": {
+   "namn": "NJA 1999 s. 480",
+   "lagrum": [
+    "K9P1",
+    "K9P1S2"
+   ],
+   "rubrik": "Bevisbedömning i mål om ansvar för olaga innehav av pistoler.",
+   "status": "olast"
+  },
+  "nja/2001s464": {
+   "namn": "NJA 2001 s. 464",
+   "lagrum": [
+    "K9P1",
+    "K9P1S2"
+   ],
+   "rubrik": "Brott enligt lagen (2000:1225) om straff för smuggling har ansetts fullbordat i och med att gärningsmannen gått in i en fil för resande som inte har något att deklarera. Tillika frågor om konkurrens mellan smugglingsbrott och vapenbrott samt om utvisning.",
+   "status": "olast"
+  },
+  "nja/2002s256": {
+   "namn": "NJA 2002 s. 256",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "Ett innehav av en pennpistol och en patron till denna har ansetts utgöra ett vapenbrott av normalgraden. Trots presumtion för fängelse vid illegalt innehav av skjutvapen har påföljden för brottet bestämts till villkorlig dom med föreskrift om samhällstjänst (straffvärde: fängelse tre månader).",
+   "status": "olast"
+  },
+  "nja/2003/not/23": {
+   "namn": "NJA 2003 not 23",
+   "lagrum": [
+    "K9P2S1Nd"
+   ],
+   "rubrik": "Framställning om utlämning till Litauen av litauiska medborgaren A.A.",
+   "status": "olast"
+  },
+  "nja/2003s295": {
+   "namn": "NJA 2003 s. 295",
+   "lagrum": [
+    "K9P1",
+    "K9P1S2"
+   ],
+   "rubrik": "Straffmätning i mål om försök till utpressning och grovt vapenbrott.",
+   "status": "olast"
+  },
+  "nja/2003s323": {
+   "namn": "NJA 2003 s. 323",
+   "lagrum": [
+    "K9P1",
+    "K9P1S2"
+   ],
+   "rubrik": "Fråga om s.k. överskottsinformation från hemlig teleavlyssning får åberopas som bevisning i brottmål och om bevisvärdet av sådan information.",
+   "status": "olast"
+  },
+  "nja/2003s670": {
+   "namn": "NJA 2003 s. 670",
+   "lagrum": [
+    "K9P1S2"
+   ],
+   "rubrik": "I anledning av åtal för försök till mord m.m. uppkommer frågan om faran för brottets fullbordan varit utesluten på grund av tillfälliga omständigheter (23 kap. 1 § brottsbalken).",
+   "status": "olast"
+  },
+  "nja/2004s204": {
+   "namn": "NJA 2004 s. 204",
+   "lagrum": [
+    "K9P1",
+    "K9P2S1Nd"
+   ],
+   "rubrik": "Fråga om avdrag för tillverkningskostnader vid bestämmande av det belopp som skall förverkas som värde av olovligt tillverkad och försåld sprit.",
+   "status": "olast"
+  },
+  "nja/2005s758": {
+   "namn": "NJA 2005 s. 758",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "En person under 18 år har lånat ett effektbegränsat vapen, en s.k. soft air gun, och använt det i ett rum i familjens bostad utan att någon av hans föräldrar var närvarande i rummet. Han har dömts för vapenbrott eftersom långivaren inte haft sådan kontroll över vapnets innehav och användning som kravet på uppsikt i 3 kap. 3 § c) vapenlagen innebär.",
+   "status": "olast"
+  },
+  "nja/2006s145": {
+   "namn": "NJA 2006 s. 145",
+   "lagrum": [
+    "K9P1",
+    "K9P2"
+   ],
+   "rubrik": "Fråga om en polis gjort sig skyldig till vapenbrott och brott mot lagen (1988:868) om brandfarliga och explosiva varor, alternativt tjänstefel, med avseende på vapen och explosiva varor som han haft hand om i tjänsten.",
+   "status": "olast"
+  },
+  "nja/2006s535": {
+   "namn": "NJA 2006 s. 535",
+   "lagrum": [
+    "K9P2S1Nd"
+   ],
+   "rubrik": "Två personer, som åtalats för grovt rån tillsammans och i samråd med andra personer, har ansetts inte kunna fällas till ansvar som gärningsmän när det inte varit utrett att de deltagit vid själva genomförandet av rånet och det inte funnits underlag för slutsatsen att någon av dem haft en sådan ställning i förhållande till andra medverkande att han ändå kunnat betraktas som gärningsman enligt princ",
+   "status": "olast"
+  },
+  "nja/2007s574": {
+   "namn": "NJA 2007 s. 574",
+   "lagrum": [
+    "K9P1S2"
+   ],
+   "rubrik": "Hinder har ansetts föreligga mot utlämning av en person till Albanien, eftersom det bedömts vara sannolikt att han där löper en allvarlig risk att utsättas för en behandling som strider mot artikel 3 Europakonventionen och inte kan få erforderligt skydd av de albanska myndigheterna. Vid detta förhållande har det ansetts att beslut om häktning inte skall bestå i utlämningsärendet.",
+   "status": "olast"
+  },
+  "nja/2008s1047": {
+   "namn": "NJA 2008 s. 1047",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "En person som av hovrätt avvisats som rättegångsombud i målet har tillåtits att företräda parten vid överklagande av hovrättens dom när de omständigheter som hovrätten lagt till grund för avvisningen av honom inte längre varit aktuella.",
+   "status": "olast"
+  },
+  "nja/2008s900": {
+   "namn": "NJA 2008 s. 900",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "En person har i ett varuhus tillgripit varor till ringa värde och med våld satt sig till motvärn när en butikskontrollant ingripit. Med hänsyn till våldets omfattning har handlandet bedömts som rån och inte annat brott som handlandet innefattat. Även fråga om tillämpning av straffmätningsbestämmelsen i 29 kap. 5 § första stycket 8 BrB.",
+   "status": "olast"
+  },
+  "nja/2009s300": {
+   "namn": "NJA 2009 s. 300",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "Fråga om förutsättningarna för att en utlänning som varit bosatt här under mer än 25 år skall få utvisas på grund av brott.",
+   "status": "olast"
+  },
+  "nja/2010s281": {
+   "namn": "NJA 2010 s. 281",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "Kravet på prövningstillstånd i hovrätt har ansetts inte omfatta ett fall där den tilltalade i tingsrätten dels dömts till böter för vissa brott, dels frikänts för andra brott, som haft strängare straff än fängelse sex månader i straffskalan, och tingsrättens dom överklagats av åklagaren i den frikännande delen och av den tilltalade i den fällande delen.",
+   "status": "olast"
+  },
+  "nja/2011/not/23": {
+   "namn": "NJA 2011 not 23",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "Framställning om utlämning till Republiken Uzbekistan av A.N.B.",
+   "status": "olast"
+  },
+  "nja/2011s627": {
+   "namn": "NJA 2011 s. 627",
+   "lagrum": [
+    "K9P1",
+    "K9P1S2"
+   ],
+   "rubrik": "Förberedelse till brott. En samling föremål, avsedd att användas vid tillverkning av bomber med vilka brott skulle begås, har ansetts utgöra ett sådant hjälpmedel som avses i 23 kap. 2 § första stycket 2 brottsbalken. Även fråga om gärningsmannens uppsåt.",
+   "status": "olast"
+  },
+  "nja/2011s675": {
+   "namn": "NJA 2011 s. 675",
+   "lagrum": [
+    "K9P1S2"
+   ],
+   "rubrik": "Brottsrubricering och straffvärdebedömning i mål om narkotikabrott och narkotikasmuggling avseende syntetiska katinoner.",
+   "status": "olast"
+  },
+  "nja/2011s799": {
+   "namn": "NJA 2011 s. 799",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "Straffvärdebedömning avseende organiserad narkotikahandel via internet (mefedron och MDPV).",
+   "status": "olast"
+  },
+  "nja/2012s510": {
+   "namn": "NJA 2012 s. 510",
+   "lagrum": [
+    "K9P1S2"
+   ],
+   "rubrik": "Brottsrubricering och straffvärdebedömning av narkotikabrott (4 973 tabletter ecstasy)",
+   "status": "olast"
+  },
+  "nja/2012s614": {
+   "namn": "NJA 2012 s. 614",
+   "lagrum": [
+    "K9P2",
+    "K9P2S1Nd"
+   ],
+   "rubrik": "En person har presenterat sig som representant för en viss organisation och erbjudit sig att betala en skuld i utbyte mot att en utsaga i en rättegång togs tillbaka. Beteendet har inte ansetts innebära övergrepp i rättssak.",
+   "status": "olast"
+  },
+  "nja/2013s333": {
+   "namn": "NJA 2013 s. 333",
+   "lagrum": [
+    "K9P5"
+   ],
+   "rubrik": "En tilltalad har dömts för brott. I samband med att högre rätt avskriver målet sedan den tilltalade avlidit, ska rätten självmant pröva beslut om förverkande.",
+   "status": "olast"
+  },
+  "nja/2015s45": {
+   "namn": "NJA 2015 s. 45",
+   "lagrum": [
+    "K9P1",
+    "K9P7"
+   ],
+   "rubrik": "En journalist har i samband med ett reportage gjort sig skyldig till vapenbrott. Det publicistiska syftet har vid påföljdsbestämningen ansetts vara en förmildrande omständighet.",
+   "status": "olast"
+  },
+  "nja/2016s553": {
+   "namn": "NJA 2016 s. 553",
+   "lagrum": [
+    "K9P1",
+    "K9P1a",
+    "K9P1aS2"
+   ],
+   "rubrik": "Grovt vapenbrott. Frågor om straffvärde och påföljd.",
+   "status": "olast"
+  },
+  "nja/2017s794": {
+   "namn": "NJA 2017 s. 794",
+   "lagrum": [
+    "K9P1",
+    "K9P1a",
+    "K9P1aS2"
+   ],
+   "rubrik": "Tre personer har innehaft fem helautomatiska automatkarbiner och ammunition på allmän plats. Brottet har bedömts som grovt, inte synnerligen grovt, vapenbrott.",
+   "status": "olast"
+  },
+  "nja/2018s378": {
+   "namn": "NJA 2018 s. 378",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "Tillverkning av ett stort antal falska identitetshandlingar har ansetts som skilda brott. Brotten har rubricerats som urkundsförfalskning av normalgraden. Även fråga om straffvärde vid flerfaldig brottslighet.",
+   "status": "olast"
+  },
+  "nja/2018s743": {
+   "namn": "NJA 2018 s. 743",
+   "lagrum": [
+    "K9P1",
+    "K9P1a",
+    "K9P5"
+   ],
+   "rubrik": "Lagprövning enligt 11 kap. 14 § regeringsformen. Fråga om en bristfällig beredning innebär att stadgad ordning i något väsentligt hänseende har åsidosatts vid tillkomsten av ändringar i vapenlagen. Även fråga om rubricering av vapenbrott.",
+   "status": "olast"
+  },
+  "nja/2019s1041": {
+   "namn": "NJA 2019 s. 1041",
+   "lagrum": [
+    "K9P1",
+    "K9P1S2",
+    "K9P5"
+   ],
+   "rubrik": "Straffrättens legalitetsprincip. Innehav av vapen för dödsbos räkning har ansetts inte kunna föranleda straffansvar för vapenbrott, när inte Polismyndigheten beslutat att vapnet ska lämnas in för inlösen eller förvaring.",
+   "status": "olast"
+  },
+  "nja/2019s399": {
+   "namn": "NJA 2019 s. 399",
+   "lagrum": [
+    "K9P1",
+    "K9P1S2"
+   ],
+   "rubrik": "Airsoftvapen ska anses utgöra effektbegränsade skjutvapen enligt vapenlagen om anslagsenergin är minst 0,2 joule.",
+   "status": "last"
+  },
+  "nja/2019s438": {
+   "namn": "NJA 2019 s. 438",
+   "lagrum": [
+    "K9P1a"
+   ],
+   "rubrik": "Synnerliga skäl för prövningstillstånd när det finns grund för resning till men för den tilltalade.",
+   "status": "olast"
+  },
+  "nja/2019s909": {
+   "namn": "NJA 2019 s. 909",
+   "lagrum": [
+    "K9P1S2"
+   ],
+   "rubrik": "Offentlig uppmaning att ge pengar eller annan egendom för vapeninköp till två terroristklassade organisationer via en öppen Facebooksida har bedömts vara straffbar, oavsett att organisationerna har varit parter i en väpnad konflikt. Brottet har ansetts vara av sådan art att fängelse normalt ska ådömas. Även fråga om kraven på en gärningsbeskrivning.",
+   "status": "olast"
+  },
+  "nja/2020s615": {
+   "namn": "NJA 2020 s. 615",
+   "lagrum": [
+    "K9P1",
+    "K9P1a"
+   ],
+   "rubrik": "En person har innehaft ett vapen i sin bostad där han också hanterade narkotika i överlåtelsesyfte. Brottet har bedömts som grovt vapenbrott eftersom gärningen har varit av särskilt farlig art.",
+   "status": "olast"
+  },
+  "nja/2020s703": {
+   "namn": "NJA 2020 s. 703",
+   "lagrum": [
+    "K9P1a"
+   ],
+   "rubrik": "Straffvärdebedömningen vid förberedelse till mord. Även fråga om ersättning till den offentlige försvararen.",
+   "status": "olast"
+  },
+  "nja/2020s761": {
+   "namn": "NJA 2020 s. 761",
+   "lagrum": [
+    "K9P2"
+   ],
+   "rubrik": "Utlämning. I ett ärende om utlämning som rör ett barn ska barnets bästa alltid utredas, beaktas och bedömas.",
+   "status": "olast"
+  },
+  "nja/2021s286": {
+   "namn": "NJA 2021 s. 286",
+   "lagrum": [
+    "K9P1a"
+   ],
+   "rubrik": "Bevisning i form av belastande uppgifter, som en misstänkt har lämnat till polisen i en situation där rätten till försvarare har åsidosatts, ska i regel bedömas inom ramen för domstolens fria bevisprövning. Normalt föreligger inte förutsättningar att avvisa sådan bevisning på den grunden att den uppenbart skulle bli utan verkan.",
+   "status": "olast"
+  },
+  "nja/2021s341": {
+   "namn": "NJA 2021 s. 341",
+   "lagrum": [
+    "K9P1",
+    "K9P1a",
+    "K9P2",
+    "K9P2S1Nd"
+   ],
+   "rubrik": "Grovt vapenbrott. Samtidigt innehav av vapen på två olika platser har ansetts utgöra endast ett vapenbrott. Det förhållandet att vapnen förvarades på olika platser har beaktats vid straffvärdebedömningen.",
+   "status": "olast"
+  },
+  "nja/2021s759": {
+   "namn": "NJA 2021 s. 759",
+   "lagrum": [
+    "K9P1aS1N5"
+   ],
+   "rubrik": "Införsel av flera tårgasvapen har ansetts kunna utgöra en gärning av särskilt farlig art. Gärningen har, när det har funnits en uppenbar risk att vapnen skulle överlåtas till eller användas av kriminella grupperingar, bedömts som grov vapensmuggling.",
+   "status": "olast"
+  },
+  "nja/2022s1094": {
+   "namn": "NJA 2022 s. 1094",
+   "lagrum": [
+    "K9P1a"
+   ],
+   "rubrik": "Tillämpningen av 29 kap. 5 § (numera 29 kap. 5 a §) BrB när de tilltalade har medverkat till utredningen om den egna brottsligheten på ett sätt som haft avgörande betydelse.",
+   "status": "olast"
+  },
+  "nja/2022s656": {
+   "namn": "NJA 2022 s. 656",
+   "lagrum": [
+    "K9P1",
+    "K9P1a",
+    "K9P1aS2"
+   ],
+   "rubrik": "Ett innehav av två helautomatiska kulsprutepistoler har vid en sammantagen bedömning rubricerats som grovt vapenbrott, inte som synnerligen grovt vapenbrott.",
+   "status": "olast"
+  },
+  "nja/2023s1037": {
+   "namn": "NJA 2023 s. 1037",
+   "lagrum": [
+    "K9P1a"
+   ],
+   "rubrik": "När någon döms till ungdomsövervakning och med anledning av de brott som prövats i målet eller som påföljden avser har varit frihetsberövad under en sammanhängande tid av minst 24 timmar ska ungdomsövervakningen normalt anses verkställd med det antal dagar som frihetsberövandet har pågått.",
+   "status": "olast"
+  },
+  "nja/2023s1156": {
+   "namn": "NJA 2023 s. 1156",
+   "lagrum": [
+    "K9P1",
+    "K9P1a"
+   ],
+   "rubrik": "Utlämning för brott. Högsta domstolens prövning enligt 10 § utlämningslagen av om preskription skulle ha inträtt enligt svensk rätt ska utgå från lagens innehåll vid tidpunkten för prövningen, vilket innebär att eventuella övergångsbestämmelser inte ska tillämpas.",
+   "status": "olast"
+  },
+  "nja/2023s29": {
+   "namn": "NJA 2023 s. 29",
+   "lagrum": [
+    "K9P2"
+   ],
+   "rubrik": "Bevisvärdering i mål om mord och försök till mord (I och II) Målnr B 5952-21 (I) och B 2354-22 (II)",
+   "status": "olast"
+  },
+  "nja/2023s393": {
+   "namn": "NJA 2023 s. 393",
+   "lagrum": [
+    "K9P1",
+    "K9P1a",
+    "K9P8"
+   ],
+   "rubrik": "Polisen hade bytt ut vapen mot en attrapp fyra månader innan en person försökte hämta vapnen. Eftersom fara för vapenbrottets fullbordan var utesluten redan när den tilltalades uppsåt formades var det fråga om ett otjänligt försök som inte är straffbart.",
+   "status": "olast"
+  },
+  "nja/2023s81": {
+   "namn": "NJA 2023 s. 81",
+   "lagrum": [
+    "K9P1",
+    "K9P1S2",
+    "K9P5"
+   ],
+   "rubrik": "Vapenbrott. Undantaget från tillståndsplikten för effektbegränsade luftvapen i 2 kap. 1 § andra stycket vapenlagen (1996:67).",
+   "status": "olast"
+  },
+  "nja/2024s309": {
+   "namn": "NJA 2024 s. 309",
+   "lagrum": [
+    "K9P1a"
+   ],
+   "rubrik": "Rättegångsfel. Brister i materiell processledning i ett brottmål. Hovrätten borde ha tydliggjort ramarna för processen där och i synnerhet vilken gärning som prövningen avsåg.",
+   "status": "olast"
+  },
+  "nja/2025s1167": {
+   "namn": "NJA 2025 s. 1167",
+   "lagrum": [
+    "K9P1",
+    "K9P1a"
+   ],
+   "rubrik": "Straffvärdebedömning med tillämpning av 29 kap. 2 a § brottsbalken avseende sprängningar som innefattat bland annat grov allmänfarlig ödeläggelse, försök till mord och medhjälp till grov allmänfarlig ödeläggelse. Sprängdåden har utgjort en del av en konflikt mellan grupper i ett kriminellt nätverk. Tre tilltalade har på olika sätt medverkat vid ett eller flera av sprängdåden.",
+   "status": "olast"
+  },
+  "nja/2025s1339": {
+   "namn": "NJA 2025 s. 1339",
+   "lagrum": [
+    "K9P1a"
+   ],
+   "rubrik": "Utvisning på grund av brott när den dömde är flykting. Särskilt fråga om ett grovt vapenbrott utgör ett sådant synnerligen grovt brott som avses i utlänningslagen.",
+   "status": "olast"
+  },
+  "nja/2025s233": {
+   "namn": "NJA 2025 s. 233",
+   "lagrum": [
+    "K9P1a"
+   ],
+   "rubrik": "När en omyndig ung lagöverträdare döms för brott med ett straffvärde motsvarande livstids fängelse bör ungdomsreduktionen beräknas med utgångspunkt i ett fängelsestraff om arton år. Det finns emellertid härutöver utrymme att i skärpande riktning ta hänsyn till omständigheterna vid brottet och till att personen döms för ytterligare allvarlig brottslighet.",
+   "status": "olast"
+  },
+  "rh/1998:76": {
+   "namn": "RH 1998:76",
+   "lagrum": [
+    "K9P1",
+    "K9P2S1Nd"
+   ],
+   "rubrik": "Innehav av en Magnum-revolver har bedömts som grovt vapenbrott.",
+   "status": "olast"
+  },
+  "rh/2000:37": {
+   "namn": "RH 2000:37",
+   "lagrum": [
+    "K9P1",
+    "K9P1S2"
+   ],
+   "rubrik": "Vådaskott eller uppsåtligt dödande?",
+   "status": "olast"
+  },
+  "rh/2001:74": {
+   "namn": "RH 2001:74",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "Fråga om vapenbrott i visst fall skulle anses vara grovt brott eller brott av normalgraden.",
+   "status": "olast"
+  },
+  "rh/2004:93": {
+   "namn": "RH 2004:93",
+   "lagrum": [
+    "K9P2S1Nd"
+   ],
+   "rubrik": "Vapenbrott och annat brott mot vapenlagen (1996:67). - Referat nr 1 av 17 hovrättsdomar som har meddelats under 2004 (referat RH 2004:93-109). Redovisningen upptar inte alla domar avseende vapenbrott eller annat brott mot vapenlagen som har meddelats av hovrätterna under år 2004. Sålunda saknas domar som inte har vunnit laga kraft i tid för att kunna tas med i RH 2004. Vidare har domar som avsett ",
+   "status": "olast"
+  },
+  "rh/2005:7": {
+   "namn": "RH 2005:7",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "Tilltalad har överklagat en fällande brottmålsdom endast beträffande påföljden. Fråga om hovrätten skall ingå i prövning av skuldfrågan. 51 kap. 23 a § rättegångsbalken.",
+   "status": "olast"
+  },
+  "rh/2007:35": {
+   "namn": "RH 2007:35",
+   "lagrum": [
+    "K9P1S2"
+   ],
+   "rubrik": "Hos en person har påträffats vapen samt en stor mängd ammunition, en batong, handfängsel, tårgas, pepparspray, blyinfattade handskar, skyddsväst och walkie-talkies. Personen har dömts för förberedelse till grovt rån. Åtal för grovt vapenbrott har däremot ogillats då vapeninnehavet ansetts vara konsumerat av brottet förberedelse till grovt rån.",
+   "status": "olast"
+  },
+  "rh/2007:84": {
+   "namn": "RH 2007:84",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "Den tilltalade har i en annan persons bostad från ett bord tagit upp en oladdad Magnumrevolver, hållit i vapnet under några sekunder och sedan lagt tillbaka det. Hovrätten har funnit att hans befattning med vapnet inte inneburit att han innehaft vapnet i den mening som avses i 9 kap. 1 § vapenlagen (1996:67). Åtal för vapenbrott har ogillats.",
+   "status": "olast"
+  },
+  "rh/2008:22": {
+   "namn": "RH 2008:22",
+   "lagrum": [
+    "K9P1",
+    "K9P2S1Nb"
+   ],
+   "rubrik": "Fråga om ansvar enligt vapenlagen för en person som mottagit vapen för förvaring utan att tillstånd för förvaring har meddelats. Hovrätten har bedömt att befattningen med vapen inte varit straffbelagd och därför ogillat åtalet.",
+   "status": "olast"
+  },
+  "rh/2008:39": {
+   "namn": "RH 2008:39",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "Innehav av ett \"prydnadsvapen\" från 1800-talet har bedömts som ringa vapenbrott. Tillika fråga om jämkning av dagsbotsbeloppets storlek.",
+   "status": "olast"
+  },
+  "rh/2012:36": {
+   "namn": "RH 2012:36",
+   "lagrum": [
+    "K9P1S2"
+   ],
+   "rubrik": "En person har innehaft sex olika vapen, varav flera saknat legalt användningsområde, samt tillhörande ljuddämpare och ammunition. Omständigheterna har ansetts tala starkt för att vapnen skulle komma till brottslig användning. Utredningen visar vidare att personen har bistått andra med reparation och förändring av vapnen och att han därigenom har spelat en viktig roll när det gällt tillgången på fu",
+   "status": "olast"
+  },
+  "rh/2013:15": {
+   "namn": "RH 2013:15",
+   "lagrum": [
+    "K9P1S2"
+   ],
+   "rubrik": "Påföljd för grovt vapenbrott har bestämts till fängelse 2 år och 6 månader.",
+   "status": "olast"
+  },
+  "rh/2013:67": {
+   "namn": "RH 2013:67",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "Vapenbrott, brottsrubricering och straffvärde - summariska referat",
+   "status": "olast"
+  },
+  "rh/2013:68": {
+   "namn": "RH 2013:68",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "Vapenbrott, brottsrubricering och straffvärde - summariska referat",
+   "status": "olast"
+  },
+  "rh/2013:69": {
+   "namn": "RH 2013:69",
+   "lagrum": [
+    "K9P1",
+    "K9P1S2"
+   ],
+   "rubrik": "Vapenbrott, brottsrubricering och straffvärde - summariska referat",
+   "status": "olast"
+  },
+  "rh/2013:70": {
+   "namn": "RH 2013:70",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "Vapenbrott, brottsrubricering och straffvärde - summariska referat",
+   "status": "olast"
+  },
+  "rh/2013:71": {
+   "namn": "RH 2013:71",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "Vapenbrott, brottsrubricering och straffvärde - summariska referat",
+   "status": "olast"
+  },
+  "rh/2013:72": {
+   "namn": "RH 2013:72",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "Vapenbrott, brottsrubricering och straffvärde - summariska referat",
+   "status": "olast"
+  },
+  "rh/2013:73": {
+   "namn": "RH 2013:73",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "Vapenbrott, brottsrubricering och straffvärde - summariska referat",
+   "status": "olast"
+  },
+  "rh/2013:74": {
+   "namn": "RH 2013:74",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "Vapenbrott, brottsrubricering och straffvärde - summariska referat",
+   "status": "olast"
+  },
+  "rh/2013:75": {
+   "namn": "RH 2013:75",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "Vapenbrott, brottsrubricering och straffvärde - summariska referat",
+   "status": "olast"
+  },
+  "rh/2013:76": {
+   "namn": "RH 2013:76",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "Vapenbrott, brottsrubricering och straffvärde - summariska referat",
+   "status": "olast"
+  },
+  "rh/2013:77": {
+   "namn": "RH 2013:77",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "Vapenbrott, brottsrubricering och straffvärde - summariska referat",
+   "status": "olast"
+  },
+  "rh/2013:78": {
+   "namn": "RH 2013:78",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "Vapenbrott, brottsrubricering och straffvärde - summariska referat",
+   "status": "olast"
+  },
+  "rh/2013:79": {
+   "namn": "RH 2013:79",
+   "lagrum": [
+    "K9P1"
+   ],
+   "rubrik": "Vapenbrott, brottsrubricering och straffvärde - summariska referat",
+   "status": "olast"
+  },
+  "rh/2014:56": {
+   "namn": "RH 2014:56",
+   "lagrum": [
+    "K9P1S2"
+   ],
+   "rubrik": "Vapenbrott har bedömts som grovt.",
+   "status": "olast"
+  },
+  "rh/2015:48": {
+   "namn": "RH 2015:48",
+   "lagrum": [
+    "K9P1S2"
+   ],
+   "rubrik": "Fråga om en verklighetstrogen leksakspistol är att betrakta som ett skjutvapen i den mening som avses i l kap. 2 § vapenlagen (1996:67), alternativt ett föremål som är att jämställa med skjutvapen i enlighet med l kap. 3 § samma lag, eller om pistolen i stället är att betrakta som en uppenbart ofarlig leksak som därmed faller utanför vapenlagens tillämpningsområde.",
+   "status": "olast"
+  },
+  "rh/2015:7": {
+   "namn": "RH 2015:7",
+   "lagrum": [
+    "K9P1a"
+   ],
+   "rubrik": "Grovt vapenbrott bestående i innehav av automatkarbin med tillhörande ammunition har ansetts ha ett straffvärde motsvarande fängelse i ett år och sex månader.",
+   "status": "olast"
+  },
+  "rh/2017:30": {
+   "namn": "RH 2017:30",
+   "lagrum": [
+    "K9P1a",
+    "K9P2"
+   ],
+   "rubrik": "Grovt vapenbrott har i sig ansetts utgöra ett sådant verkligt, faktiskt och tillräckligt allvarligt hot mot ett grundläggande samhällsintresse att utgångspunkten bör vara att en gärningsman ska utvisas från Sverige, även om han eller hon därigenom får sin rätt till fri rörlighet inom EES-området begränsad.",
+   "status": "olast"
+  },
+  "rh/2018:16": {
+   "namn": "RH 2018:16",
+   "lagrum": [
+    "K9P2",
+    "K9P2S1Nd"
+   ],
+   "rubrik": "Fråga om straffvärdebedömning av brott mot 9 kap. 2 § första stycket d vapenlagen (1996:67) bestående i olaga innehav av 279 patroner, varav de flesta var avsedda för militära automatvapen.",
+   "status": "olast"
+  },
+  "rh/2021:40": {
+   "namn": "RH 2021:40",
+   "lagrum": [
+    "K9P1",
+    "K9P1S2"
+   ],
+   "rubrik": "Ett airsoftvapen har inte ansetts utgöra ett effektbegränsat skjutvapen som omfattas av vapenlagen då det inte varit utrett att det har en anslagsenergi på minst 0,2 joule.",
+   "status": "olast"
+  },
+  "rh/2022:45": {
+   "namn": "RH 2022:45",
+   "lagrum": [
+    "K9P1",
+    "K9P1S2",
+    "K9P2S1Nd",
+    "K9P2S2"
+   ],
+   "rubrik": "Oaktsamt innehav av helautomatiskt tårgas-/signalpistol med magasin har bedömts som vapenbrott, ringa brott.",
+   "status": "olast"
+  },
+  "rh/2022:8": {
+   "namn": "RH 2022:8",
+   "lagrum": [
+    "K9P1",
+    "K9P1S2"
+   ],
+   "rubrik": "Ansvar för uppsåtligt vapenbrott kräver att gärningsmannens uppsåt omfattar att vapnet är tillståndspliktigt. Okunskap om tillståndsplikten är inte straffrättsvillfarelse som avses i 24 kap. 9 § brottsbalken utan s.k. oegentlig rättsvillfarelse.",
+   "status": "olast"
+  },
+  "rh/2023:4": {
+   "namn": "RH 2023:4",
+   "lagrum": [
+    "K9P1S2",
+    "K9P1a"
+   ],
+   "rubrik": "Åtal för innehav av en startrevolver med ett genomgående hål i pipan, i gärningsbeskrivningen benämnd som en tårgasrevolver, har ogillats eftersom revolvern bedömts vara undantagen från tillståndsplikt enligt övergångsbestämmelserna till vapenlagen samt då den ansetts inte vara en tårgasrevolver.",
+   "status": "olast"
+  },
+  "rh/2024:39": {
+   "namn": "RH 2024:39",
+   "lagrum": [
+    "K9P5"
+   ],
+   "rubrik": "En vapeninnehavare har av oaktsamhet underlåtit att förnya en vapenlicens. Trots att innehavaren dömts för vapenbrott har det ansetts uppenbart oskäligt att förverka vapnet.",
+   "status": "olast"
+  },
+  "rh/2025:25": {
+   "namn": "RH 2025:25",
+   "lagrum": [
+    "K9P1",
+    "K9P1a"
+   ],
+   "rubrik": "Mycket kortvariga vapeninnehav (endast ett fåtal sekunder långa) som skett i syfte att bli filmade med vapnet och ägt rum på förhållandevis undanskymda platser har inte bedömts utgöra grova vapenbrott.",
+   "status": "olast"
+  }
+ }
+}

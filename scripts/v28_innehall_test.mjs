@@ -28,7 +28,7 @@ for(const[id,qs]of Object.entries(D.sets)){
   if(!['p','f','e'].includes(q.k))bad.push(where+': typexemplet saknar källmärkning (k)');
   if(q.k==='p'&&!CASE.test(q.s)&&!MAL.test(q.s))bad.push(where+': märkt praxis men källan anger inget avgörande');CASE.lastIndex=0;
   if(q.k==='f'&&!/prop\. \d{4}\/\d{2,4}:\d+/i.test(q.s))bad.push(where+': märkt förarbeten men källan anger ingen proposition');
-  if(q.k==='e'&&!/BrB \d+:\d+|[Kk]nivlagen \d/.test(q.s))bad.push(where+': eget exempel ska ange lagrummet det följer av');
+  if(q.k==='e'&&!/BrB \d+:\d+|[Kk]nivlagen \d|\d+ (?:[a-z] )?§/.test(q.s))bad.push(where+': eget exempel ska ange lagrummet det följer av');
   const m=q.q.replace(/”[^”]*”/g,'').match(NAMN);// citat ur målet (t.ex. ett sökord) räknas inte
   if(m)bad.push(where+': brottsnamn eller verbform i frågetexten: '+m[0]);
  }
