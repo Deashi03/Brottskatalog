@@ -1,6 +1,8 @@
-# Brottskatalog 2.14 (1 januari 2027)
+# Brottskatalog 3.0 (1 januari 2027)
 
-2.14 tar Lär dig brotten utanför brottsbalken: trafikbrottslagen, sjölagen 20 kap., narkotikastrafflagen och vapenlagen 18 kap., sammanlagt 50 brott med 87 nya frågor. Lär dig brotten har nu 1 534 handskrivna frågor för 364 brott. 15 avgöranden från Högsta domstolen är lästa i sin helhet för de fyra lagarna, och 16 frågor bygger på dem. Se [CHANGELOG.md](CHANGELOG.md).
+3.0 gör om Lär dig brotten: stegvis inlärning med samma innehåll som brottskortet, Repetera på brotten, val av frågetyper och fler typexempel. Alla 364 brott har minst tre egna typexempel och minst två rekvisitfrågor, sammanlagt 3 236 handskrivna frågor. Nya frågor ligger i `ovning-data-30.js`. De 1 967 nya och ändrade frågorna är granskade av en oberoende granskare. Se [CHANGELOG.md](CHANGELOG.md).
+
+2.14 tar Lär dig brotten utanför brottsbalken: trafikbrottslagen, sjölagen 20 kap., narkotikastrafflagen och vapenlagen 18 kap., sammanlagt 50 brott med 87 nya frågor. Lär dig brotten hade då 1 534 handskrivna frågor för 364 brott. 15 avgöranden från Högsta domstolen är lästa i sin helhet för de fyra lagarna, och 16 frågor bygger på dem. Se [CHANGELOG.md](CHANGELOG.md).
 
 2.13 bygger ut Lär dig brotten till hela brottsbalkens brottskatalog: 5, 7, 10, 11, 13–16 och 18–22 kap. har kommit till, och alla grundbrott har nu en flervalsfråga om rekvisiten. Lär dig brotten har nu 1 447 handskrivna frågor för 314 brott, varav 280 flervalsfrågor och 699 typexempel. För de nya kapitlen är 23 avgöranden från Högsta domstolen lästa i sin helhet, och 17 frågor bygger på dem. Övriga typexempel i de nya kapitlen är egna och följer direkt av lagtexten. Se [CHANGELOG.md](CHANGELOG.md).
 

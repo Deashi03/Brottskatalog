@@ -1,5 +1,28 @@
 # Ändringslogg – Brottskatalog
 
+## 3.0 – 2027-01-01
+
+### Lär dig brotten: inlärning, repetition och fler typexempel
+- **Typexempel.** Alla 364 brott har minst tre egna typexempel. Räknat med situationer där rätt svar är ”Inget brott” har varje brott 3–10, i snitt omkring 5,5. Övningens exempel är aldrig desamma som exemplen på brottskortet. Där de sammanföll är övningens exempel bytta, inte kortets.
+- **Rekvisitfrågor.** Alla brott har minst två.
+- **Andra svar än brottet självt.** I 231 frågor är rätt svar att ingen har begått brott, och ett pass med minst tio frågor innehåller alltid både en sådan fråga och en där rätt svar är ett annat brott.
+- **Val av frågetyper.** Man väljer vad som ska övas, till exempel bara typexempel eller bara rekvisit.
+- **Inget är förvalt.** Inga brott är valda från början. Knapparna Ta bort alla och Markera alla finns vid urvalet.
+- **Stegvis inlärning.** Ett brott gås igenom i fyra steg (brottet och straffet, lagtexten, rekvisiten, åtal och häktning) med samma innehåll som brottskortet.
+- **Repetera på brotten.** Brotten kommer tillbaka med växande mellanrum efter hur det gick (FSRS). Efter ett långt uppehåll tas högst tio brott per pass.
+- **Svarsvyn** är rättad.
+- Totalt 3 236 handskrivna frågor för 364 brott.
+
+### Oberoende granskning
+De 1 967 nya eller ändrade frågorna besvarades blint av en oberoende granskare (en annan AI-modell), som också letade efter skenrekvisit. 1 945 svar stämde med facit och 22 avvek. Efter granskningen är 319 situationer och 93 andra frågors svarsalternativ ändrade.
+- **Avvikelserna.** 13 frågor är omskrivna. I nio är facit kvar: fem följer avgöranden eller förarbeten som uttryckligen prövar fallet, och i de övriga framgår det i appen vilket brott frågan gäller eller vilken grad som är utgångspunkten.
+- **Ett verkligt fel.** Ett exempel om vapenförvaring låg utanför bestämmelsen i 18 kap. 9 § vapenlagen och är bytt. Ett exempel om ett vapen i ett dödsbo har fått en tid som stämmer med ettårsfristen i 7 kap. vapenlagen.
+- **Skenrekvisit.** Granskaren fann 37 mönster där alla exempel på ett brott delade en omständighet som inte är ett rekvisit. Nästan alla är brutna genom att minst ett exempel är omskrivet.
+- **Otydliga frågor.** Frågor där fler än ett svar gick att försvara, eller där en uppgift saknades, är förtydligade. Orimliga svarsalternativ är bytta mot sådana som går att ta fel på.
+- **Ledtråden i ”Inget brott”.** Skälet stod ofta bara i det rätta alternativet. Det står nu i förklaringen, och alternativet heter bara ”Inget brott”. Frågorna slutar också på samma sätt oavsett svar.
+- Anmärkningar som inte har lett till någon ändring är sådana som bara föreslår att lagrummet skrivs ut, och anmärkningar om exempel som återger ett läst avgörande.
+- `scripts/granskning.mjs` skriver nu ut vilket brott en rekvisitfråga gäller.
+
 ## 2.14 – 2027-01-01
 
 ### Lär dig brotten: fyra lagar utanför brottsbalken

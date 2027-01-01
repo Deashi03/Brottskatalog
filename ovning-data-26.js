@@ -54,7 +54,7 @@ sets['stold']=[
  [ib,'Inbrottsstöld kräver intrång i bostaden. Han var insläppt av ägaren.'],
  [gs,'Ägaren var i ett annat rum, så plånboken var inte i hennes omedelbara närhet. HD fann inte heller gärningen särskilt hänsynslös.'],
  [rs,'Tillgreppet skedde i någons hem och avsåg plånbok med kort och kontanter. HD såg gärningen som allvarlig och dömde för stöld.']],s:'NJA 2024 s. 12 (Pianobäraren)'},
-{t:'typ',k:'f',n:3,q:'På ett tåg tar en person en resväska med en dator värd 12 000 kr från bagagehyllan i vagnens ände. Ägaren sitter längre in i vagnen. Vilket brott är utgångspunkten?',a:[
+{t:'typ',k:'f',n:3,q:'På ett tåg tar en person en resväska med en dator värd 12 000 kr från bagagehyllan i vagnens ände. Ägaren sitter längre in i vagnen och kan inte se hyllan. Vilket brott är utgångspunkten?',a:[
  [st,'Väskan stod inte i ägarens omedelbara närhet, eftersom ägaren hade lämnat den i bagagehyllan i vagnens ände. Förarbetena nämner just det exemplet. Utan annan försvårande omständighet är det stöld.'],
  [gs,'Grov stöld på den grunden kräver att saken bars av ägaren eller fanns i hans eller hennes omedelbara närhet, till exempel vid fötterna. En väska i bagagehyllan i vagnens ände räknas inte dit.'],
  [rs,'Värdet är långt över vad som kan vara ringa.'],
@@ -349,7 +349,7 @@ sets['v04-ringa-tillgrepp-av-fortskaffningsmedel']=[
  ['Nej','8 kap. 12 § säger att gärningen inte ska medföra ansvar om tillgreppet, fullbordat, hade varit ringa.'],
  ['Ja, försök till tillgrepp av fortskaffningsmedel är alltid straffbart','Det finns ett uttryckligt undantag för ringa fall.'],
  ['Ja, men bara som förberedelse','Undantaget gäller både försök och förberedelse.'],
- ['Ja, om det sker nattetid','Tidpunkten har ingen betydelse för undantaget.']],s:'BrB 8:12 sista meningen'}
+ ['Ja, om ägaren gör en polisanmälan','En anmälan ändrar inte undantaget.']],s:'BrB 8:12 sista meningen'}
 ];
 sets['v03-grovt-tillgrepp-av-fortskaffningsmedel']=[
 {t:'ovrigt',n:3,q:'Vilken uppsättning omständigheter räknas upp för grovt tillgrepp av fortskaffningsmedel?',a:[
@@ -400,7 +400,7 @@ sets['v03-egenmaktigt-forfarande']=[
  ['Nej','Egenmäktigt förfarande finns inte med i uppräkningen i 8 kap. 12 §.'],
  ['Ja','8 kap. 12 § nämner inte egenmäktigt förfarande, varken av normalgraden eller grovt.'],
  ['Ja, om det är grovt','Inte heller grovt egenmäktigt förfarande finns med i 8 kap. 12 §.'],
- ['Ja, men bara förberedelse','Inget förstadium är straffbart.']],s:'BrB 8:12'}
+ ['Nej, men förberedelse är straffbar','Inget förstadium är straffbart.']],s:'BrB 8:12'}
 ];
 sets['v03-grovt-egenmaktigt-forfarande']=[
 {t:'ovrigt',n:2,q:'Hur skiljer sig straffskalan för grovt egenmäktigt förfarande från normalgraden?',a:[
@@ -542,7 +542,7 @@ sets['grovt-knivbrott']=[
  ['Böter eller fängelse i högst sex månader','Det är skalan för oaktsamt brott.'],
  ['Fängelse i lägst sex månader och högst fyra år','Minimistraffet stämmer, men maximistraffet för grovt brott mot knivlagen är två år.']],s:'Knivlagen 4 §'},
 {t:'ovrigt',n:2,q:'Kan ett brott mot knivlagen som begås av oaktsamhet bedömas som grovt?',a:[
- ['Nej, grovt brott förutsätter ett uppsåtligt brott','4 § tredje stycket gäller ”ett brott som avses i första stycket”, alltså det uppsåtliga brottet.'],
+ ['Nej, det kräver uppsåt','4 § tredje stycket gäller ”ett brott som avses i första stycket”, alltså det uppsåtliga brottet.'],
  ['Ja, om kniven är stor','Storleken hjälper inte när uppsåt saknas.'],
  ['Ja, om det sker på en skola','Platsen kan beaktas, men bara vid uppsåtligt brott.'],
  ['Ja, vid grov oaktsamhet','Lagen gör ingen sådan skillnad.']],s:'Knivlagen 4 §'},
@@ -892,12 +892,12 @@ add('v03-grovt-egenmaktigt-forfarande',[
  [sj,'Självtäkt har ingen grov grad. När någon med våld rubbar besittningen är grovt egenmäktigt förfarande utgångspunkten enligt förarbetena.'],
  [ef,'Våldet gör att grovt brott är utgångspunkten.'],
  [st,'Han anser att bilen är hans. Utan uppsåt att tillägna sig någon annans egendom är det inte stöld.']],s:'BrB 8:8 andra stycket; prop. 2016/17:131 s. 94'},
-{t:'typ',k:'f',n:3,q:'En man har lämnat sin klocka som pant för ett lån hos en bekant. Innan lånet är betalt går han hem till den bekante, trycker upp honom mot väggen och tar tillbaka klockan. Vilket brott är utgångspunkten?',a:[
+{t:'typ',k:'f',n:3,q:'En man har lämnat sin klocka som pant för ett lån hos en bekant. Innan lånet är betalt går han hem till den bekante, som har rätt att behålla klockan tills vidare, trycker upp honom mot väggen och tar tillbaka klockan. Vilket brott är utgångspunkten?',a:[
  [gef,'Förarbetena nämner den som med våld försöker ta tillbaka ett pantsatt föremål som exempel på grovt egenmäktigt förfarande.'],
  [sj,'Utan våld hade det varit självtäkt. Våldet gör att grovt egenmäktigt förfarande är utgångspunkten.'],
  [ran,'Klockan är hans egen. Rån i stöldfallet kräver att man tar något som tillhör någon annan.'],
  [st,'Man kan inte stjäla sin egen sak.']],s:'BrB 8:8 andra stycket; prop. 2016/17:131 s. 94'},
-{t:'typ',k:'f',n:2,q:'En hyresvärd anser att hyresgästen ska flytta. Han går in i lägenheten, tar tag i hyresgästen, släpar ut honom i trapphuset och byter lås. Vilket brott är utgångspunkten?',a:[
+{t:'typ',k:'f',n:2,q:'En hyresvärd vill bli av med en hyresgäst som har ett giltigt kontrakt. Han går in i lägenheten, tar tag i hyresgästen, släpar ut honom i trapphuset och byter lås. Vilket brott är utgångspunkten?',a:[
  [gef,'Förarbetena nämner en hyresvärd som med våld avhyser en hyresgäst från bostaden som exempel på grovt egenmäktigt förfarande.'],
  [sj,'Att byta lås utan våld för att själv ta sig rätt är självtäkt. Våldet gör att grovt egenmäktigt förfarande är utgångspunkten.'],
  [ef,'Våldet gör att grovt brott är utgångspunkten.'],
@@ -907,7 +907,7 @@ add('v03-grovt-egenmaktigt-forfarande',[
  [rs,'Han tar sprinten för att stoppa arbetet, inte för att göra den till sin.'],
  [ef,'Faran för andra gör att grovt brott är utgångspunkten.'],
  [sj,'Han har ingen rätt som han försöker ta sig.']],s:'BrB 8:8 andra stycket; prop. 2016/17:131 s. 94'},
-{t:'typ',k:'f',n:3,q:'En man som är i konflikt med en granne lyfter en natt bort grindarna och stängselsektionerna runt grannens hästhage intill en trafikerad landsväg och lägger dem i ett dike. Hästarna kan ta sig ut på vägen. Vilket brott är utgångspunkten?',a:[
+{t:'typ',k:'f',n:3,q:'En man som är i konflikt med en granne lyfter en natt bort grindarna och stängselsektionerna runt grannens hästhage intill en trafikerad landsväg och lägger dem i ett dike. Hästarna står i hagen och kan ta sig ut på vägen. Vilket brott är utgångspunkten?',a:[
  [gef,'Förarbetena nämner den som genom att ta bort ett stängsel eller en annan avspärrning kan vålla svår skada på person eller egendom som exempel på en gärning av särskilt farlig eller hänsynslös art.'],
  [ef,'Faran för människor och djur gör att grovt brott är utgångspunkten.'],
  [st,'Han tar inte stängslet för att behålla det.'],
@@ -948,8 +948,8 @@ add('v03-olovlig-energiavledning',[
  ['Inget brott, bestämmelsen gäller bara el och fjärrvärme','Också olovlig användning av fjärrkyla omfattas.'],
  [st,'För olovlig avledning av energi finns en egen bestämmelse.'],
  [be,'Ingen förmås till någon handling genom vilseledande.']],s:'BrB 8:10 första stycket andra meningen'},
-{t:'typ',k:'e',n:1,q:'En man laddar varje natt sin elbil i ett uttag på en främmande villas fasad, utan att fråga dem som bor där. Vilket brott?',a:[
- [en,'Han avleder olovligen elektrisk kraft från villaägarnas anläggning.'],
+{t:'typ',k:'e',n:1,q:'En man laddar varje natt sin elbil i ett uttag på utsidan av en främmande fabrik, utan att fråga ägaren. Vilket brott?',a:[
+ [en,'Han avleder olovligen elektrisk kraft från fabriken.'],
  [st,'För olovlig avledning av el finns en egen bestämmelse.'],
  [ef,'Egenmäktigt förfarande gäller bara i annat fall än som anges i kapitlet.'],
  [hf,'Hemfridsbrott gäller den som tränger in eller stannar kvar där någon bor. Frågan här gäller elen.']],s:'BrB 8:10 första stycket'},
@@ -6486,7 +6486,7 @@ tx('v05-egenmaktighet-med-barn',1,'Föräldrarna har gemensam vårdnad om en fem
  ['@v03-olaga-frihetsberovande','Sonen är hos sin pappa, som är vårdnadshavare, och är inte berövad friheten.'],
  ['@v03-manniskorov','Pappan har inget uppsåt att skada, tvinga till tjänst eller öva utpressning.'],
  ['Inget brott, eftersom pappan också är vårdnadshavare','Också en vårdnadshavare döms om han eller hon utan beaktansvärt skäl egenmäktigt skiljer barnet från den andra vårdnadshavaren.']],'7:4');
-tx('v05-egenmaktighet-med-barn',2,'En mormor, som inte har vårdnaden, hämtar sitt fyraåriga barnbarn hos dagmamman utan lov av föräldrarna, som är vårdnadshavare. Hon behåller barnet hemma hos sig i en vecka och vägrar lämna tillbaka det trots att föräldrarna kräver det.','Mormodern skiljer obehörigen ett barn under femton år från dem som har vårdnaden. Det är straffbart enligt 7 kap. 4 § första stycket.',[
+tx('v05-egenmaktighet-med-barn',2,'En barnvakt, som inte är släkt med familjen, hämtar en fyraåring hos dagmamman utan lov av föräldrarna, som är vårdnadshavare. Barnvakten behåller barnet hemma hos sig i en vecka och vägrar lämna tillbaka det trots att föräldrarna kräver det.','Barnvakten skiljer obehörigen ett barn under femton år från dem som har vårdnaden. Det är straffbart enligt 7 kap. 4 § första stycket. Det krävs inte att gärningspersonen är släkt med barnet.',[
  ['@v03-manniskorov','Mormodern har inget uppsåt att skada barnet, tvinga det till tjänst eller öva utpressning.'],
  ['@v05-forvanskande-av-familjestallning','Ingen oriktig anmälan om barnets familjeställning har gjorts.'],
  ['@v03-egenmaktigt-forfarande','Egenmäktigt förfarande gäller saker. För barn finns den särskilda bestämmelsen i 7 kap. 4 §.']],'7:4');
@@ -6757,7 +6757,7 @@ tx('v03-mordbrand',2,'En man tänder eld på en ensligt belägen maskinhall som 
  ['@grov-skadegorelse','En anlagd brand som innebär fara för omfattande förstörelse av annans egendom är mordbrand.'],
  [X13.sab,'En privat maskinhall är inte sådan egendom som avses i bestämmelsen om sabotage.'],
  ['@skadegorelse','En anlagd brand som innebär fara för omfattande förstörelse av annans egendom är mordbrand.']],'13:1');
-ny('v03-mordbrand',[{t:'grans',n:2,q:'En tonåring tänder eld på skräpet i kommunens papperskorg av plåt, som står mitt på en stor grusplan. Papperskorgen blir förstörd. Elden kan inte sprida sig, och ingen människa är i fara. Hur ska gärningen bedömas?',a:[
+ny('v03-mordbrand',[{t:'grans',n:2,q:'En tonåring tänder eld på skräpet i kommunens papperskorg av plåt, värd 6 000 kronor, som står mitt på en stor grusplan. Papperskorgen blir förstörd. Elden kan inte sprida sig, och ingen människa är i fara. Hur ska gärningen bedömas?',a:[
  ['@skadegorelse','Branden innebar varken fara för någons liv eller hälsa eller för omfattande förstörelse av annans egendom. Då är det inte mordbrand, utan papperskorgen har skadats.'],
  [X13.mb,'Mordbrand kräver att branden innebär fara för annans liv eller hälsa eller för omfattande förstörelse av annans egendom.'],
  [X13.av,'Elden tändes med uppsåt, och den innebar ingen sådan fara som avses i 13 kap.'],
@@ -7644,7 +7644,7 @@ tx('v15-inventory-22-1',2,'Sverige är i krig. En civil järnvägstekniker sprä
  [X21.lv,'Han handlade med uppsåt, inte av oaktsamhet.']],'22:1');
 farre['v15-inventory-22-1']=FARRE_KRIG;
 rk('v15-war-landssvek',2,'Vilka påståenden om landssvek stämmer med lagtexten?','22 kap. 2 §',
- ['Gärningen är endast i mindre mån ägnad att medföra men för totalförsvaret','Gärningen innefattar ringare bistånd åt fienden än vad som krävs för landsförräderi','Det är samma slags gärningar som i bestämmelsen om landsförräderi'],
+ ['Det kan räcka att gärningen är mindre ägnad att skada totalförsvaret','Det kan räcka att gärningen innebär mindre bistånd åt fienden än landsförräderi','Det är samma slags gärningar som i bestämmelsen om landsförräderi'],
  [['Landssvek begås av oaktsamhet','Det är landsskadlig vårdslöshet enligt 22 kap. 3 §.'],
   ['Landssvek kan begås också när riket inte är i krig','Bestämmelsen gäller gärningar som avses i 22 kap. 1 §, alltså då riket är i krig.'],
   ['Landssvek kan bara begås av krigsmän','Lagtexten gäller var och en.']]);
@@ -7919,7 +7919,7 @@ rkS('traffic16-3',2,'Vilka påståenden om tillåtande av olovlig körning stäm
  [['Den som själv kör utan körkort döms enligt denna bestämmelse','Den som själv kör döms enligt första stycket.'],
   ['Den som lånar ut bilen till en nykter person med gällande körkort kan dömas','Bestämmelsen gäller förare som inte är berättigade att föra fordonet.'],
   ['Den som får sin bil tagen av en person utan körkort, utan att veta om det, kan dömas','Den som inte har tillåtit körningen har inte begått gärningen.']]);
-tS('traffic16-3',1,'En sjuttonåring som aldrig har haft körkort ber att få låna sin pappas personbil för att köra in till staden. Pappan vet att sonen saknar körkort men ger honom nycklarna.','Vilket brott begår pappan?','Pappan tillåter med uppsåt någon att föra ett körkortspliktigt fordon utan att denne är berättigad till det.',[
+tS('traffic16-3',1,'En sjuttonåring som aldrig har haft körkort ber att få låna sin pappas personbil för att köra in till staden. Pappan vet att sonen saknar körkort men ger honom nycklarna. Sonen kör i väg.','Vilket brott begår pappan?','Pappan tillåter med uppsåt någon att föra ett körkortspliktigt fordon utan att denne är berättigad till det.',[
  [XT.ok,'Det är sonen som kör. Pappan för inte själv fordonet.'],
  [XT.gok,'Pappan för inte själv fordonet.'],
  ['Inget brott','Också den som tillåter körningen är straffbar enligt 3 § tredje stycket.']],TBL+'3 § tredje stycket');
@@ -7930,21 +7930,21 @@ rkS('traffic16-0',2,'Vilka påståenden om vårdslöshet i trafik stämmer med l
   ['Föraren ska ha varit påverkad av alkohol',INTE('Påverkan hör till 4 §.')],
   ['Varje överträdelse av en trafikregel är brottet','Bristen ska vara väsentlig. Felbedömningar och tillfällig ouppmärksamhet är avsedda att falla utanför.'],
   ['Bara förare av motordrivna fordon kan dömas','Också andra vägtrafikanter omfattas av första stycket, till exempel cyklister.']]);
-tS('traffic16-0',2,'En nykter bilförare har bråttom. Han kör mot rött ljus i en korsning utan att sakta in, fast han ser att gående har börjat gå över på övergångsstället. Två gående hinner hoppa undan. Ingen skadas.',VB,'Han tar medvetet en risk och bryter allvarligt mot en regel som skyddar oskyddade trafikanter. Då brister han i väsentlig mån i omsorg och varsamhet.',[
- [XT.oh,'Han hindrar inte trafiken. Han utsätter gående för fara genom ett medvetet risktagande.'],
+tS('traffic16-0',2,'En nykter bilförare har bråttom. Han kör mot rött ljus i en korsning utan att sakta in. Gående har just börjat gå över på övergångsstället. Två gående hinner hoppa undan. Ingen skadas.',VB,'Han bryter allvarligt mot en regel som skyddar oskyddade trafikanter. Då brister han i väsentlig mån i omsorg och varsamhet.',[
+ [XT.oh,'Han hindrar inte trafiken. Han utsätter gående för fara.'],
  [XT.sm,'Ingen trafikolycka har inträffat som han har lämnat.'],
- ['Inget brott','Det krävs inte att någon skadas eller att en olycka inträffar. Det medvetna risktagandet räcker.']],TBL+'1 § första stycket');
+ ['Inget brott','Det krävs inte att någon skadas eller att en olycka inträffar. Det räcker att han brister i väsentlig mån.']],TBL+'1 § första stycket');
 ibS('traffic16-0',3,'En erfaren bussförare kör en buss med ett femtiotal passagerare på motorväg i klart väder, på torr körbana och i mycket gles trafik. Farthållaren är inställd på 90 kilometer i timmen. Under färden granskar han passagerarlistor som ligger på ratten och läser på sin mobiltelefon. Han flyttar hela tiden blicken mellan körbanan och pappren och kör rakt och jämnt. Ingenting händer.','Högsta domstolen fann i NJA 2009 s. 819 att beteendet var olämpligt men inte vårdslöst i egentlig mening. Trafikförhållandena var goda, föraren höll hela tiden uppsikt och det fanns ingen särskild risk för olycka.',[
  [XT.vt,'Brottet kräver en väsentlig brist i omsorg och varsamhet, främst medvetet risktagande eller annan allvarlig oaktsamhet. Det fanns inte här enligt NJA 2009 s. 819, eftersom risken för en plötslig händelse var liten och han hade uppsikt.'],
  [XT.gvt,'Körningen nådde inte ens upp till brott av normalgraden i NJA 2009 s. 819.'],
  [XT.oh,'Han hindrade eller störde inte trafiken.']],'NJA 2009 s. 819');
-ibS('traffic16-0',3,'En lastbilsförare ska svänga vänster över den motsatta körbanan på en landsväg. Han ser framåt innan han börjar svänga och har fri sikt minst 240 meter. En mötande personbil kommer i en extremt hög hastighet, som han inte har någon anledning att räkna med, och kör in i lastbilen.','Högsta domstolen fann i NJA 2011 s. 349 att lastbilsföraren inte hade varit straffbart oaktsam. En förare får utgå från att andra trafikanter beter sig någorlunda normalt och behöver inte räkna med allvarliga regelbrott.',[
+ibS('traffic16-0',3,'En lastbilsförare ska svänga vänster över den motsatta körbanan på en landsväg. Han ser framåt innan han börjar svänga och har fri sikt minst 240 meter. En mötande personbil kommer i en extremt hög hastighet, som han inte har någon anledning att räkna med, och kör in i lastbilen. Hur ska handlingen bedömas? Det är lastbilsförarens handlande som ska bedömas.','Högsta domstolen fann i NJA 2011 s. 349 att lastbilsföraren inte hade varit straffbart oaktsam. En förare får utgå från att andra trafikanter beter sig någorlunda normalt och behöver inte räkna med allvarliga regelbrott.',[
  [XT.vt,'Avståndet var så stort att en mötande förare i normal fart hade hunnit anpassa sig. Lastbilsföraren brast inte i väsentlig mån i omsorg och varsamhet, se NJA 2011 s. 349.'],
  [XT.gvt,'Han har varken varit grovt oaktsam eller visat likgiltighet för andras liv eller egendom.'],
  [XT.oh,'En vanlig vänstersväng är inget onödigt hinder i trafiken.']],'NJA 2011 s. 349');
 farre['traffic16-0']=FARRE_SPEC;
 rkS('traffic16-1',2,'Vilka påståenden om grov vårdslöshet i trafik stämmer med lagtexten?','1 § andra stycket trafikbrottslagen',TBL+'1 § andra stycket',
- ['Brottet begås vid förande av motordrivet fordon eller spårvagn','Föraren gör sig skyldig till grov oaktsamhet','I stället för grov oaktsamhet räcker det att föraren visar uppenbar likgiltighet för andra människors liv eller egendom'],
+ ['Brottet begås vid förande av motordrivet fordon eller spårvagn','Det räcker att föraren gör sig skyldig till grov oaktsamhet','I stället för grov oaktsamhet räcker det att föraren visar uppenbar likgiltighet för andra människors liv eller egendom'],
  [['Också en cyklist kan dömas för det grova brottet','Andra stycket gäller bara den som för motordrivet fordon eller spårvagn.'],
   ['Någon ska ha skadats',INTE('Lagtexten ställer inget krav på skada.')],
   ['Föraren ska ha varit påverkad av alkohol',INTE('Påverkan hör till 4 och 4 a §§.')]]);
@@ -7977,7 +7977,7 @@ tS('traffic16-4',2,'En kvinna kolliderar med sin personbil med en lastbil i en g
  [XT.gsm,'Ingen skadades och inget gör brottet grovt.'],
  [XT.oh,'Hon har inte hindrat trafiken. Det straffbara är att hon lämnade platsen utan att ge sig till känna.']],'NJA 1998 s. 423','p');
 farre['traffic16-4']=FARRE_SPEC;
-R1('traffic16-5',2,'Vad säger lagtexten om när smitning från trafikolycksplats är grovt brott?','Brottet ska med hänsyn till omständigheterna vara att anse som grovt. Lagtexten räknar inte upp några särskilda omständigheter','Så lyder 5 § andra stycket. Bedömningen görs utifrån omständigheterna i det enskilda fallet.',[
+R1('traffic16-5',2,'Vad säger lagtexten om när smitning från trafikolycksplats är grovt brott?','När omständigheterna gör det grovt. Inga särskilda fall räknas upp','Så lyder 5 § andra stycket. Bedömningen görs utifrån omständigheterna i det enskilda fallet.',[
  ['Brottet är grovt så snart någon har skadats till kroppen','Det står inte i 5 §. Lagtexten hänvisar bara till omständigheterna.'],
  ['Brottet är grovt om föraren också har varit påverkad av alkohol','Det står inte i 5 §. Påverkan bedöms som ett eget brott enligt 4 §.'],
  ['Brottet är grovt om skadorna på egendom överstiger ett prisbasbelopp','Det står inte i 5 §. Någon beloppsgräns finns inte.']],TBL+'5 § andra stycket');
@@ -7997,7 +7997,7 @@ ibS('v19-sjofylleri',2,'En kvinna kör en fyra meter lång aluminiumbåt med en 
  [XSJ.sf,'Gränsvärdet 0,10 milligram per liter gäller bara större eller snabbare fartyg. För den här båten krävs påverkan enligt andra stycket, och det finns inte.'],
  [XSJ.gsf,'Inte ens brott av normalgraden är begånget.'],
  [XSJ.vs,'Hon framför båten säkert.']],'Sjölagen 20 kap. 4 §');
-tS('v19-sjofylleri',2,'En man ror en träeka över en trafikerad farled. Han har druckit sprit hela eftermiddagen, sluddrar, tappar årorna flera gånger och märker inte en färja som måste gira undan för honom.',VB,'Den som framför ett fartyg och är så påverkad av alkohol att det kan antas att uppgiften inte kan utföras betryggande döms enligt 20 kap. 4 § andra stycket. Den regeln gäller alla fartyg, också en roddbåt.',[
+tS('v19-sjofylleri',2,'En man ror en träeka på en insjö. Han har druckit sprit, rör sig ostadigt och har svårt att hålla kursen. Ingen annan är ute på sjön.',VB,'Den som framför ett fartyg och är så påverkad av alkohol att det kan antas att uppgiften inte kan utföras betryggande döms enligt 20 kap. 4 § andra stycket. Den regeln gäller alla fartyg, också en roddbåt.',[
  ['Inget brott','Gränsvärdena gäller inte ekan, men regeln om påverkan i andra stycket gäller alla fartyg.'],
  [XT.rf,'Den bestämmelsen gäller motordrivna fordon och spårvagnar på land.'],
  [XSJ.sm,'Ingen sjöolycka har inträffat som han har lämnat.']],'Sjölagen 20 kap. 4 § andra stycket');
@@ -8018,7 +8018,7 @@ rkS('v19-vardsloshet-i-sjotrafik',2,'Vilka påståenden om vårdslöshet i sjöt
   ['Gärningsmannen ska vara befälhavare på ett handelsfartyg',INTE('Bestämmelsen gäller den som brister i gott sjömanskap, också på en fritidsbåt.')],
   ['Gärningsmannen ska ha varit påverkad av alkohol',INTE('Påverkan hör till 4 §.')],
   ['Oaktsamheten ska vara grov',INTE('Det räcker att oaktsamheten inte är ringa.')]]);
-tS('v19-vardsloshet-i-sjotrafik',2,'En nykter man kör en solig julidag sin motorbåt i 35 knop genom ett trångt hamninlopp där högst fem knop är tillåtet, tätt förbi badande och förtöjda båtar. Han tittar bakåt mot en vattenskidåkare i stället för framåt och upptäcker i sista stund en kanot, som han missar med någon meter.',VB,'Han håller varken säker fart eller utkik och brister därmed i gott sjömanskap till förekommande av sjöolycka. Oaktsamheten är inte ringa.',[
+tS('v19-vardsloshet-i-sjotrafik',2,'En nykter man kör en solig dag sin motorbåt i åtta knop genom ett hamninlopp där fem knop är tillåtet. Han tittar bakåt mot sina passagerare i stället för framåt. Han upptäcker en kanot sent och missar den med några meter.',VB,'Han håller varken säker fart eller utkik och brister därmed i gott sjömanskap till förekommande av sjöolycka. Oaktsamheten är inte ringa.',[
  [XSJ.sf,'Han är nykter, och inget tyder på att han är påverkad av något.'],
  [XSJ.sm,'Ingen sjöolycka har inträffat som han har lämnat.'],
  ['Inget brott','Det krävs inte att en olycka inträffar. Bristen i gott sjömanskap räcker, när oaktsamheten inte är ringa.']],'Sjölagen 20 kap. 2 §');
@@ -8027,7 +8027,7 @@ ibS('v19-vardsloshet-i-sjotrafik',3,'En nykter man kör en natt sin motorbåt i 
  [XSJ.gvs,'Inte ens brott av normalgraden var begånget.'],
  [XSJ.sf,'Han är nykter, och inget tyder på att han är påverkad av något.']],'NJA 2000 s. 234');
 farre['v19-vardsloshet-i-sjotrafik']=FARRE_SPEC;
-R1('v19-vardsloshet-i-sjotrafik-grovt',2,'Vad säger lagtexten om när vårdslöshet i sjötrafik är grovt brott?','Lagtexten anger bara att det ska dömas till fängelse i högst två år om brottet är grovt. Några särskilda omständigheter räknas inte upp','Så lyder 20 kap. 2 § andra stycket. Bedömningen görs utifrån omständigheterna i det enskilda fallet.',[
+R1('v19-vardsloshet-i-sjotrafik-grovt',2,'Vad säger lagtexten om när vårdslöshet i sjötrafik är grovt brott?','Det anges inte. Inga särskilda fall räknas upp','Så lyder 20 kap. 2 § andra stycket. Bedömningen görs utifrån omständigheterna i det enskilda fallet.',[
  ['Brottet är grovt så snart någon har omkommit','Det står inte i 20 kap. 2 §.'],
  ['Brottet är grovt om gärningsmannen också har varit påverkad av alkohol','Det står inte i 20 kap. 2 §. Påverkan bedöms enligt 4 och 5 §§.'],
  ['Brottet är grovt om fartyget är längre än tolv meter','Det står inte i 20 kap. 2 §.']],'Sjölagen 20 kap. 2 § andra stycket');
@@ -8037,13 +8037,13 @@ rkS('v19-sjol-smitning',2,'Vilka påståenden om smitning från sjöolycka enlig
  [['Bara befälhavaren kan dömas','Bestämmelsen gäller var och en som har haft del i uppkomsten av olyckan.'],
   ['Någon ska ha omkommit eller skadats',INTE('Lagtexten talar om en sjöolycka utan krav på personskada.')],
   ['Bestämmelsen gäller också när gärningen är straffbar enligt 7 §','Bestämmelsen gäller bara om gärningen inte är belagd med straff i 7 §.']]);
-tS('v19-sjol-smitning',2,'En man på vattenskoter kör in i sidan på en förtöjd segelbåt i en gästhamn så att skrovet spricker. Ägaren ropar efter honom, men han gasar därifrån utan att säga vem han är.','Vilket brott begår han genom att lämna platsen?','Han har haft del i uppkomsten av en sjöolycka och undandrar sig att uppge namn och hemvist genom att lämna platsen.',[
+tS('v19-sjol-smitning',2,'En man på vattenskoter kör in i en brygga i en gästhamn så att den spricker. Bryggans ägare ropar efter honom, men han gasar därifrån utan att säga vem han är.','Vilket brott begår han genom att lämna platsen?','Han har haft del i uppkomsten av en sjöolycka och undandrar sig att uppge namn och hemvist genom att lämna platsen.',[
  [XT.sm,'Den bestämmelsen gäller vägtrafikanter och trafikolyckor på land.'],
  [XSJ.nod,'Den bestämmelsen gäller befälhavarens skyldigheter vid sjönöd och när fartyg har sammanstött. Här har ingen hamnat i nöd.'],
  ['Inget brott','Den som har haft del i en sjöolycka får inte lämna platsen utan att ge sig till känna.']],'Sjölagen 20 kap. 8 §');
 farre['v19-sjol-smitning']=FARRE_EGNA;
 rkS('v19-sjol-sjonod-kollision',2,'Vilka försummelser av en befälhavare är straffbara enligt 20 kap. 7 § sjölagen?','20 kap. 7 § jämförd med 6 kap. 6 § andra stycket och 8 kap. 4 § sjölagen','Sjölagen 20 kap. 7 §',
- ['Att inte lämna möjlig och behövlig hjälp till någon som befälhavaren anträffar i sjönöd, fast det kan ske utan allvarlig fara för det egna fartyget eller de ombordvarande','Att efter en sammanstötning inte lämna det andra fartyget och de ombordvarande behövlig och möjlig hjälp, fast det kan ske utan allvarlig fara','Att efter en sammanstötning inte uppge det egna fartygets namn och hemort för det andra fartygets befälhavare','Att inte vidta föreskrivna åtgärder när befälhavaren får kännedom om en fara som hotar sjötrafiken'],
+ ['Att inte lämna möjlig och behövlig hjälp till någon som befälhavaren anträffar i sjönöd, fast det kan ske utan allvarlig fara för det egna fartyget eller de ombordvarande','Att efter en sammanstötning inte lämna det andra fartyget och de ombordvarande behövlig och möjlig hjälp, fast det kan ske utan allvarlig fara','Att efter en sammanstötning inte uppge det egna fartygets namn och hemort för det andra fartygets befälhavare, fast det kan ske utan fara','Att inte vidta föreskrivna åtgärder när befälhavaren får kännedom om en fara som hotar sjötrafiken'],
  [['Att inte hjälpa en nödställd när hjälpen skulle innebära allvarlig fara för det egna fartyget eller de ombordvarande','Skyldigheten gäller bara om hjälpen kan lämnas utan allvarlig fara för det egna fartyget eller de ombordvarande.'],
   ['Att framföra fartyget alkoholpåverkad','Det bedöms enligt 20 kap. 4 §.'],
   ['Att inte föra skeppsdagbok','Det bedöms enligt 20 kap. 11 §.']]);
@@ -8118,8 +8118,8 @@ ny('ringa-narkotikabrott-bruk',[{t:'typ',k:'p',n:3,q:'En man stoppas av polis me
 farre['ringa-narkotikabrott-bruk']=FARRE_SPEC;
 R1('ringa-narkotikabrott-innehav',2,'Vad ska enligt lagtexten avgöra om ett narkotikabrott är ringa?','Arten och mängden narkotika samt övriga omständigheter','Så lyder 2 § narkotikastrafflagen.',[
  ['Enbart om narkotikan var avsedd för eget bruk','Det står inte i 2 §. Bedömningen görs utifrån art, mängd och övriga omständigheter.'],
- ['Enbart om gärningsmannen tidigare är ostraffad','Det står inte i 2 §.'],
- ['Enbart narkotikans värde i kronor','Det står inte i 2 §.']],'Narkotikastrafflagen 2 §');
+ ['Om gärningsmannen tidigare är ostraffad','Det står inte i 2 §.'],
+ ['Narkotikans värde i kronor','Det står inte i 2 §.']],'Narkotikastrafflagen 2 §');
 ny('ringa-narkotikabrott-innehav',[{t:'typ',k:'p',n:2,q:'En man stoppas av polis en natt. Han har 0,26 gram cannabis i byxfickan och är påverkad av cannabis som han har tagit från samma bit. Vad ska han dömas för?',a:[
  ['Bara för innehavet','Högsta domstolen fann i NJA 2017 s. 415 att den som har brukat narkotika som har varit en del av det egna innehavet bara ska dömas för innehavet. Innehavet konsumerar bruket.'],
  ['Både för innehavet och för bruket','Bruket kommer från samma narkotika som han innehar. Då döms det inte särskilt för bruket enligt NJA 2017 s. 415.'],
@@ -8174,7 +8174,7 @@ rkS('v19-vardsloshet-med-narkotika',2,'Vilka påståenden om vårdslöshet med n
  [['Också innehav och bruk av grov oaktsamhet omfattas','Hänvisningen gäller inte 1 § första stycket 5, där innehav och bruk står.'],
   ['Det räcker med oaktsamhet som inte är grov','Lagtexten kräver grov oaktsamhet.'],
   ['Gärningen ska ha begåtts med uppsåt','Med uppsåt är gärningen i stället brott enligt 1 §.']]);
-tS('v19-vardsloshet-med-narkotika',3,'En man får 10 000 kronor för att köra en förseglad låda mellan två adresser åt en avlägsen bekant, som han vet säljer droger. Han frågar inte vad lådan innehåller. I lådan ligger tre kilo cannabis. Det kan inte visas att han insåg risken för att det var narkotika, men han borde ha förstått det och var grovt oaktsam.',VB,'Han transporterar narkotika som inte är avsedd för eget bruk, men bara grov oaktsamhet kan visas. Då döms enligt 3 a §.',[
+tS('v19-vardsloshet-med-narkotika',3,'En man får 10 000 kronor för att köra en förseglad låda mellan två adresser åt en avlägsen bekant, som han vet säljer droger. Han frågar inte vad lådan innehåller. I lådan ligger tre kilo cannabis. Det kan inte visas att han insåg risken för att det var narkotika, men alla tecken pekade på det.',VB,'Han transporterar narkotika som inte är avsedd för eget bruk, men bara grov oaktsamhet kan visas. Då döms enligt 3 a §.',[
  [XN.tr,'Den formen kräver uppsåt. Här kan bara grov oaktsamhet visas.'],
  [XN.frj,'Också den formen kräver uppsåt.'],
  ['Inget brott','Den som av grov oaktsamhet transporterar narkotika döms enligt 3 a §, om gärningen inte är ringa.']],'Narkotikastrafflagen 3 a §');
@@ -8190,9 +8190,9 @@ tS('v19-olovlig-befattning-narkotikaprekursorer',2,'En man beställer tjugo lite
  ['Inget brott','Befattningen med prekursorerna är straffbar i sig, när de är avsedda för olovlig framställning av narkotika.']],'Narkotikastrafflagen 3 b § första stycket');
 farre['v19-olovlig-befattning-narkotikaprekursorer']=FARRE_EGNA;
 R1('v19-olovlig-befattning-narkotikaprekursorer-ringa',2,'Vad ska enligt lagtexten avgöra om en olovlig befattning med narkotikaprekursorer är ringa?','Arten och mängden av den narkotika som är avsedd att framställas samt övriga omständigheter','Så lyder 3 b § andra stycket narkotikastrafflagen.',[
- ['Enbart mängden prekursorer räknad i kilo','Det står inte i 3 b §. Lagtexten utgår från den narkotika som avses framställas.'],
- ['Enbart om gärningsmannen tidigare är ostraffad','Det står inte i 3 b §.'],
- ['Enbart om prekursorerna har köpts av en laglig leverantör','Det står inte i 3 b §.']],'Narkotikastrafflagen 3 b § andra stycket');
+ ['Mängden prekursorer räknad i kilo','Det står inte i 3 b §. Lagtexten utgår från den narkotika som avses framställas.'],
+ ['Om gärningsmannen tidigare är ostraffad','Det står inte i 3 b §.'],
+ ['Om prekursorerna har köpts av en laglig leverantör','Det står inte i 3 b §.']],'Narkotikastrafflagen 3 b § andra stycket');
 farre['v19-olovlig-befattning-narkotikaprekursorer-ringa']=FARRE_SPECGRAD;
 rkS('v19-olovlig-befattning-narkotikaprekursorer-grovt',2,'Vilka omständigheter ska enligt lagtexten särskilt beaktas vid bedömningen av om en olovlig befattning med narkotikaprekursorer är grov?','3 b § tredje stycket narkotikastrafflagen','Narkotikastrafflagen 3 b § tredje stycket',
  ['Brottet har utgjort ett led i en verksamhet som har bedrivits i större omfattning eller yrkesmässigt','Brottet har avsett framställning av en särskilt stor mängd narkotika','Brottet har annars varit av särskilt farlig eller hänsynslös art'],
@@ -8217,9 +8217,9 @@ tS('vapenbrott',2,'En jägare med tillstånd för sin studsare lånar ut den i e
  ['Inget brott','Att låna ut ett skjutvapen till någon som inte har rätt att inneha det är straffbart enligt 18 kap. 1 §.']],'Vapenlagen 18 kap. 1 § första stycket');
 farre['vapenbrott']=FARRE_EGNA;
 R1('vapenbrott-mindre',2,'Vad ska enligt lagtexten avgöra om ett vapenbrott är mindre allvarligt?','Risken för att vapnet skulle komma till brottslig eller annan skadlig användning och övriga omständigheter','Så lyder 18 kap. 1 § andra stycket vapenlagen.',[
- ['Enbart vapnets värde','Det står inte i 18 kap. 1 §.'],
+ ['Vapnets värde i kronor','Det står inte i 18 kap. 1 §.'],
  ['Enbart om vapnet var oladdat','Det står inte i 18 kap. 1 §. Lagtexten utgår från risken för skadlig användning och övriga omständigheter.'],
- ['Enbart om gärningsmannen har erkänt','Det står inte i 18 kap. 1 §.']],'Vapenlagen 18 kap. 1 § andra stycket');
+ ['Om gärningsmannen har erkänt','Det står inte i 18 kap. 1 §.']],'Vapenlagen 18 kap. 1 § andra stycket');
 farre['vapenbrott-mindre']=FARRE_SPECGRAD;
 tS('vapenbrott-oaktsamt',2,'En målskytt har ett tillstånd för sin pistol som gäller i fem år. Han glömmer bort när tillståndet går ut och förnyar det inte. Pistolen står kvar i vapenskåpet i tre månader efter att tillståndet har slutat gälla, innan han upptäcker misstaget.',VB,'Han innehar ett skjutvapen utan att ha rätt till det, men utan uppsåt. Den som begår gärningen av oaktsamhet döms enligt 18 kap. 1 § tredje stycket.',[
  [XV.vb,'Brottet enligt första stycket kräver uppsåt. Han har glömt att tillståndet gått ut.'],
@@ -8275,12 +8275,12 @@ R1('v19-olovlig-formedling-ammunition',2,'Vad är olovlig förmedling av ammunit
  ['Att ge bort en ask patroner till en jaktkamrat som har tillstånd','Bestämmelsen gäller yrkesmässig förmedling utan tillstånd.']],'Vapenlagen 18 kap. 8 § andra stycket');
 farre['v19-olovlig-formedling-ammunition']=FARRE_EGNA;
 rkS('v19-brott-mot-vapenlagen-forvaring',2,'Vilka gärningar är straffbara enligt 18 kap. 9 § vapenlagen, när de begås uppsåtligen eller av oaktsamhet?','18 kap. 9 § vapenlagen','Vapenlagen 18 kap. 9 §',
- ['Att förvara ett skjutvapen åt någon annan utan att det finns tillstånd till förvaringen','Att bryta mot bestämmelserna om transport av skjutvapen','Att bryta mot ett villkor om förvaring av skjutvapen som har meddelats med stöd av lagen','Att medföra ett skjutvapen i strid med lagens bestämmelser om det, om fallet inte är ringa'],
+ ['Att förvara ett skjutvapen åt någon annan utan tillstånd till förvaringen, om det inte är vapenbrott','Att bryta mot bestämmelserna om transport av skjutvapen','Att bryta mot ett villkor om förvaring av skjutvapen som har meddelats med stöd av lagen','Att medföra ett skjutvapen i strid med lagens bestämmelser om det, om fallet inte är ringa'],
  [['Att inneha ett skjutvapen utan att ha rätt till det','Det är vapenbrott enligt 18 kap. 1 §.'],
   ['Att utan lov ta bort märkningen på ett skjutvapen','Det är vapenmärkningsbrott enligt 18 kap. 3 §.'],
   ['Att använda sitt vapen för ett annat ändamål än det tillåtna','Det bedöms enligt 18 kap. 4 §.']]);
 farre['v19-brott-mot-vapenlagen-forvaring']='Bestämmelsen hänvisar till regler om förvaring, transport och medförande i 12 kap. Den övas med frågan om vad lagtexten räknar upp, och ingen praxis är läst.';
-R1('v20-vapenl-anmalan-utforsel-utlaning',2,'Vad straffas med böter enligt 18 kap. 10 § vapenlagen?','Att uppsåtligen eller av oaktsamhet låta bli att på föreskrivet sätt anmäla utförsel eller utlåning av skjutvapen','Så lyder 18 kap. 10 § vapenlagen.',[
+R1('v20-vapenl-anmalan-utforsel-utlaning',2,'Vad straffas med böter enligt 18 kap. 10 § vapenlagen?','Att låta bli att anmäla utförsel eller utlåning av skjutvapen','Så lyder 18 kap. 10 § vapenlagen.',[
  ['Att låna ut ett skjutvapen till någon som inte har rätt att inneha det','Det är vapenbrott enligt 18 kap. 1 §.'],
  ['Att förvara ett skjutvapen åt någon annan utan tillstånd','Det bedöms enligt 18 kap. 9 §.'],
  ['Att inneha ammunition utan att ha rätt till det','Det bedöms enligt 18 kap. 5 §.']],'Vapenlagen 18 kap. 10 §');
