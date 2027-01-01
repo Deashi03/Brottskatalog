@@ -18,6 +18,11 @@ for(const id of ['v05-egenmaktighet-med-barn','v05-grov-egenmaktighet-med-barn']
 assert.ok(S['BrB:7:4'].text.includes('2026:1604'));
 for(const c of base)assert.ok(!/1990:52|1997:857/.test(c.law+' '+(c.ref||'')+' '+c.title),'hänvisar till upphävd lag: '+c.id);
 assert.ok(by['v20-lvu-utreseforbud'].law.includes('utreseförbud')&&by['v20-lvu-utreseforbud'].penaltyRange.max===2);
+// Övergångsbestämmelser, straff och åtalsvillkor i SFS 2026:1600.
+const flytt=by['v20-lvu-flyttningsforbud'],utresa=by['v20-lvu-utreseforbud'];
+for(const c of [flytt,utresa])assert.ok(c.stages.some(t=>t.includes('övergångsbestämmelserna punkt 3')&&t.includes('motsvarande bestämmelse')),c.id);
+assert.ok(flytt.penaltyRange.fines&&flytt.penaltyRange.max===0&&flytt.prosecution==='conditional');
+assert.ok(!utresa.penaltyRange.fines&&utresa.penaltyRange.max===2&&utresa.prosecution==='general');
 // Abortlagen, totalförsvarsplikten och elmarknadslagen
 assert.ok(by['v20-illegal-abort'].law.includes('hälso- och sjukvårdspersonal'));
 assert.equal(by['v27-abortlagen-vardpersonal'].penaltyRange.max,0.5);
