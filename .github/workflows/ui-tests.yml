@@ -885,6 +885,10 @@ jobs:
         run: |
           npm install --no-save playwright
           npx playwright install --with-deps chromium
+      - name: Rebuild fast-start output and verify committed generated files
+        run: |
+          node scripts/build_shell_17.mjs
+          git diff --exit-code -- index.html search-index-17.js
       - name: Serve test app
         run: python3 -m http.server 8765 --bind 127.0.0.1 &
       - name: Test iPhone viewport and interactions
