@@ -178,7 +178,7 @@ i2 En befälhavare känner leden väl och för själv sitt fartyg genom den. Far
 = sk|27 §
 ! Föraren har inte rätt att köra vattenskoter.
 1 En kvinna kör vattenskoter på en sjö. Hon vet att det krävs förarbevis, och hon har inget.|Hon framför vattenskotern med uppsåt utan rätt.|st sj n
-1 En 14-åring tar familjens vattenskoter utan att någon vet om det. Hen har inget förarbevis och vet att det behövs. Frågan gäller körningen.|Hen har varken förarbevis eller rätt ålder.|st OC n
+1 Ett barn på 14 år smyger ut i gryningen, startar föräldrarnas vattenskoter och drar i väg mot ön. Hen har läst i instruktionsboken att det krävs bevis och att hen är för ung. Frågan gäller körningen.|Hen har varken förarbevis eller rätt ålder.|st OC n
 2 En man har läst teorin men inte fått sitt förarbevis. Han vet det men kör vattenskoter hela semestern.|Förarbeviset måste finnas.|n fb st
 2 En person har körkort för bil och motorcykel. Hen kör vattenskoter trots att hen har fått veta att körkort inte räcker.|Körkort ersätter inte förarbevis för vattenskoter.|OC n sj
 i2 En kvinna har ett giltigt förarbevis för vattenskoter men har glömt det hemma.|Hon är berättigad att köra.|Hon har rätt att föra vattenskotern.|st sj
