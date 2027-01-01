@@ -25,6 +25,8 @@ Kontrollera dem innan frågorna skrivs.
 - LSU 8 kap. 1 och 2 §§: nya straffskalor från 2027-03-01.
 - Etikprövningslagen 38 § och lagen om registrering av idéburna organisationer 14 §: ändras 2027-07-01.
 
+- Timmerlagen: EU:s timmerförordning 995/2010 upphörde 2026-12-30 och ersätts av avskogningsförordningen 2023/1115. Den gamla gäller till och med 2029-12-31 för virke från tiden före 2023-06-29. Kortet för timmerlagen behöver kontrolleras mot detta innan frågor skrivs.
+
 ## Etapper
 
 ### Etapp 1: Brott som är vanliga i polisens arbete
