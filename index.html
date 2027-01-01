@@ -11,7 +11,7 @@
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <link rel="apple-touch-icon" href="./icon.svg">
-  <meta name="description" content="Brottskatalog 2.13: svenskt rättsligt uppslagsverk med brott, straffskalor, förstadier och tvångsmedel. Kontrollera gällande rätt.">
+  <meta name="description" content="Brottskatalog 3.0: svenskt rättsligt uppslagsverk med brott, straffskalor, förstadier och tvångsmedel. Kontrollera gällande rätt.">
 
 
 
@@ -436,16 +436,24 @@ html,body{width:100%;max-width:100%;overflow-x:clip;overscroll-behavior-x:none;-
 .ova26-set{display:flex;gap:8px;padding:9px 13px 9px 26px;border-top:1px solid var(--line)}.ova26-set button,.ova26-read>button{border:1px solid var(--line);background:var(--surface);color:var(--primary);border-radius:999px;min-height:34px;padding:0 13px;font:inherit;font-size:12.5px;font-weight:700}
 .ova26-read{background:var(--surface);border:1px solid var(--line);border-radius:17px;padding:16px 17px;margin-top:14px}.ova26-read h2{margin:4px 0 2px;font-size:19px;letter-spacing:-.2px}.ova26-read .pen{margin:0;color:var(--primary);font-weight:700;font-size:13.5px}.ova26-read h3{margin:15px 0 5px;font-size:12px;letter-spacing:.4px;text-transform:uppercase;color:var(--muted)}.ova26-read p,.ova26-read li{font-size:14.5px;line-height:1.55;margin:0;overflow-wrap:anywhere}.ova26-read .law{white-space:pre-wrap}.ova26-read ul{margin:0;padding-left:19px}.ova26-read>button{margin-top:14px}.ova26-top span{font-size:12.5px;font-weight:700;color:var(--muted);min-width:38px;text-align:right}.ova26-progress{flex:1;height:8px;border-radius:99px;background:var(--line);overflow:hidden}.ova26-progress i{display:block;height:100%;border-radius:99px;background:var(--primary);transition:width .35s ease}
 .ova26-card{margin-top:20px;animation:ova26-in .28s ease both}.ova26-card h2{font-size:18.5px;line-height:1.42;letter-spacing:-.2px;margin:9px 0 18px;font-weight:680;overflow-wrap:anywhere}
-.ova26-opts{display:grid;gap:9px}.ova26-opt{display:flex;align-items:center;gap:10px;width:100%;min-height:54px;padding:12px 15px;border:1.5px solid var(--line);border-radius:15px;background:var(--surface);color:var(--ink);text-align:left;font:inherit;font-size:15px;font-weight:620;line-height:1.35}.ova26-opt span{flex:1;min-width:0;overflow-wrap:anywhere}.ova26-opt:not([aria-disabled]):active{background:var(--shade)}
-.ova26-opt.ok{border-color:var(--ova-ok);background:var(--ova-ok-bg);color:var(--ova-ok)}.ova26-opt.bad{border-color:var(--ova-bad);background:var(--ova-bad-bg);color:var(--ova-bad)}.ova26-opt.dim{opacity:.62}.ova26-opt.sel{border-color:var(--primary);background:var(--shade)}.ova26-opt.multi .box{flex:none;display:grid;place-items:center;width:22px;height:22px;border:1.5px solid var(--muted);border-radius:6px}.ova26-opt.multi.sel .box,.ova26-opt.multi.ok:not(.miss) .box,.ova26-opt.multi.bad .box{border-color:currentColor}.ova26-opt.ok.miss{border-style:dashed}.ova26-hint{margin:-4px 0 12px;color:var(--muted);font-size:13.5px}
+.ova26-opts{display:grid;gap:9px}.ova26-opt{display:flex;align-items:flex-start;gap:10px;width:100%;min-height:54px;padding:14px 15px;border:1.5px solid var(--line);border-radius:15px;background:var(--surface);color:var(--ink);text-align:left;font:inherit;font-size:15px;font-weight:620;line-height:1.35}.ova26-opt>span{flex:1;min-width:0;overflow-wrap:anywhere}.ova26-opt>.ic{flex:none;margin-top:-1px}.ova26-opt:not([aria-disabled]):active{background:var(--shade)}
+.ova26-opt.ok{border-color:var(--ova-ok);background:var(--ova-ok-bg);color:var(--ova-ok)}.ova26-opt.bad{border-color:var(--ova-bad);background:var(--ova-bad-bg);color:var(--ova-bad)}.ova26-opt.dim{color:var(--ink-soft)}.ova26-opt.sel{border-color:var(--primary);background:var(--shade)}.ova26-opt.multi .box{flex:none;display:grid;place-items:center;width:22px;height:22px;margin-top:-1px;border:1.5px solid var(--muted);border-radius:6px}.ova26-opt.multi.sel .box,.ova26-opt.multi.ok:not(.miss) .box,.ova26-opt.multi.bad .box{border-color:currentColor}.ova26-opt.ok.miss{border-style:dashed}.ova26-hint{margin:-4px 0 12px;color:var(--muted);font-size:13.5px}
 .ova26-opt.pop{animation:ova26-correct .45s ease}.ova26-opt.shake{animation:ova26-shake .4s ease}
-.ova26-why{margin:-3px 4px 4px;color:var(--ink-soft);font-size:13.5px;line-height:1.5}
-.ova26-fb{margin-top:16px;padding:14px 16px;border-radius:15px;animation:ova26-in .25s ease both}.ova26-fb.ok{background:var(--ova-ok-bg)}.ova26-fb.bad{background:var(--ova-bad-bg)}.ova26-fb h3{margin:0 0 5px;font-size:15px}.ova26-fb.ok h3{color:var(--ova-ok)}.ova26-fb.bad h3{color:var(--ova-bad)}.ova26-fb p{margin:0 0 8px;font-size:14.5px;line-height:1.52;color:var(--ink)}.ova26-fb small{display:block;color:var(--ink-soft);font-size:12.5px;line-height:1.45}
+.ova26-opt .tag{display:block;margin:3px 0 0;font-size:12.5px;font-weight:740}.ova26-why{display:block;margin-top:7px;padding-top:7px;border-top:1px solid var(--line);color:var(--ink);font-size:14px;font-weight:450;line-height:1.5}.ova26-opt.ok .ova26-why,.ova26-opt.bad .ova26-why{border-top-color:currentColor;border-top-color:color-mix(in srgb,currentColor 28%,transparent)}
+.ova26-bar .ova26-fb{display:flex;align-items:center;gap:9px;font-size:13.5px;line-height:1.4;color:var(--ink-soft);animation:ova26-in .25s ease both}.ova26-fb h3{display:flex;align-items:center;gap:6px;margin:0;font-size:17px}.ova26-fb.ok h3{color:var(--ova-ok)}.ova26-fb.bad h3{color:var(--ova-bad)}.ova26-fb p{margin:0;flex:1}.ova26-src{margin:14px 3px 0;color:var(--muted);font-size:12.5px;line-height:1.45}
 .ova26-after{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 .ova26-score{margin:34px 0 26px;text-align:center;display:grid;gap:6px;animation:ova26-in .4s ease both}.ova26-score strong{font-size:40px;letter-spacing:-1px}.ova26-score span{color:var(--muted);font-weight:650}.ova26-score.burst strong{animation:ova26-correct .7s ease 2}
 .ova26-missed{display:grid;gap:10px}.ova26-missed>div{background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:13px 15px}.ova26-missed b{font-size:12.5px;color:var(--muted)}.ova26-missed p{margin:5px 0 0;font-size:14px;line-height:1.5}.ova26-missed .ans{color:var(--ova-ok)}
 @keyframes ova26-in{from{opacity:0;transform:translateY(12px)}}@keyframes ova26-correct{0%{transform:scale(1)}35%{transform:scale(1.05)}60%{transform:scale(.985)}100%{transform:scale(1)}}@keyframes ova26-shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
 @media(prefers-reduced-motion:reduce){.ova26-card,.ova26-fb,.ova26-score,.ova26-opt.pop,.ova26-opt.shake,.ova26-score.burst strong{animation:none}.ova26-progress i{transition:none}}
+/* 3.0: startvyn, frågetyper, inlärning och repetition */
+.ova30-val{display:grid;gap:11px;margin-top:20px}.ova30-val>button{display:flex;align-items:center;gap:13px;width:100%;text-align:left;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:17px;padding:16px;font:inherit}.ova30-val>button:active{background:var(--shade)}.ova30-val>button>span{flex:1;min-width:0}.ova30-val>button>.ic{color:var(--primary);flex:none}.ova30-val>button>.ic.sm{color:var(--muted)}.ova30-val b{display:block;font-size:16px;font-weight:740}.ova30-val small{display:block;margin-top:3px;color:var(--muted);font-size:13px;line-height:1.45}.ova30-val>.fort{border-color:var(--primary)}
+.ova30-alla{display:flex;gap:8px;margin-top:16px}.ova30-alla button,.ova30-liten{border:1px solid var(--line);background:var(--surface);color:var(--primary);border-radius:999px;min-height:38px;padding:0 15px;font:inherit;font-size:13px;font-weight:700}.ova30-alla button:disabled{opacity:.45}
+.ova30-grupp{margin:22px 3px 8px;font-size:12.5px;font-weight:760;color:var(--muted)}.ova30-box{background:var(--surface);border:1px solid var(--line);border-radius:17px;overflow:hidden}.ova30-box .ova26-row:first-child{border-top:0}.ova30-box .ova26-name small{font-weight:500}.ova30-box .radio::before{border-radius:50%}
+.ova30-lar .detail-body{margin-top:0}.ova30-lar .accordion>summary{pointer-events:none}.ova30-lar .accordion>summary>.ic:last-child{display:none}.ova30-steg{display:flex;align-items:center;gap:10px;margin:16px 0 20px;color:var(--muted);font-size:12.5px;font-weight:700}.ova30-steg span{display:flex;gap:5px}.ova30-steg i{width:7px;height:7px;border-radius:50%;background:var(--line)}.ova30-steg i.on{background:var(--primary)}.ova30-lar h2.ova30-h{margin:24px 0 9px;font-size:17px}.ova30-lar .ova30-ref{margin:10px 2px 0;color:var(--muted);font-size:12.5px;line-height:1.45}
+.ova26-bar .rad{display:flex;gap:9px}.ova26-bar .rad .ova26-start{flex:1}.ova26-bar .rad .ova26-start.ghost{flex:0 0 auto;padding:0 18px}.ova30-kan{justify-self:center;border:0;background:none;color:var(--ink-soft);min-height:36px;font:inherit;font-size:13.5px;font-weight:650;text-decoration:underline;text-underline-offset:3px}
+.ova30-kort{display:flex;align-items:center;gap:10px;width:100%;margin:16px 0 0;padding:13px 15px;border:1px solid var(--line);border-radius:15px;background:var(--surface);color:var(--ink);font:inherit;font-size:14px;font-weight:680;text-align:left}.ova30-kort .ic{color:var(--primary)}
+.ova30-not{margin:16px 0 0;padding:13px 15px;border-radius:15px;background:var(--shade);font-size:14px;line-height:1.5}.ova30-not button{display:block;margin-top:10px}
 /* 2.5: fliken Lagar */
 .lag25-box{background:var(--surface);border:1px solid var(--line);border-radius:17px;overflow:hidden}
 .lag25-row{display:flex;align-items:center;gap:10px;width:100%;min-height:54px;padding:9px 13px 9px 16px;border:0;border-top:1px solid var(--line);background:none;color:var(--ink);text-align:left;font:inherit}.lag25-row:first-child{border-top:0}.lag25-row:active{background:var(--shade)}
@@ -462,7 +470,7 @@ html,body{width:100%;max-width:100%;overflow-x:clip;overscroll-behavior-x:none;-
   <title>Brottskatalog · steg 2</title>
 </head>
 <body>
-  <div id="app" class="app-shell nav-layout " data-bk17-hash="fb761f7d7d0ba958af09649e" aria-live="polite"><!--BK17-SHELL--><main class="page"><div class="bk03-brand"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7l-4 6h8L7 7Zm10 0-4 6h8l-4-6ZM6 21h12"></path></svg><strong>Brottskatalog</strong><span>2.13</span></div>
+  <div id="app" class="app-shell nav-layout " data-bk17-hash="a0f71a15a097142321ed8bf4" aria-live="polite"><!--BK17-SHELL--><main class="page"><div class="bk03-brand"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7l-4 6h8L7 7Zm10 0-4 6h8l-4-6ZM6 21h12"></path></svg><strong>Brottskatalog</strong><span>3.0</span></div>
   <label class="search-box" for="crime-search"><svg class="ic lg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="7"></circle><path d="m16 16 5 5"></path></svg><input id="crime-search" type="search" placeholder="T.ex. ringa stöld, BrB 8:2…" inputmode="search" enterkeyhint="search" autocapitalize="off" autocomplete="off" spellcheck="false" value=""><button class="search-clear" data-action="clear-search" aria-label="Rensa sökning" style="display:none"><svg class="ic sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg></button></label>
   <div class="filter-strip" role="group" aria-label="Filtrera brott"><button class="filter active" data-category="Alla" aria-pressed="true">Alla</button><button class="filter " data-category="Tillgrepp" aria-pressed="false">Tillgrepp</button><button class="filter " data-category="Person" aria-pressed="false">Person</button><button class="filter " data-category="Frid" aria-pressed="false">Frid</button><button class="filter " data-category="Sexualbrott" aria-pressed="false">Sexualbrott</button><button class="filter " data-category="Narkotika och alkohol" aria-pressed="false">Narkotika och alkohol</button><button class="filter " data-category="Trafik" aria-pressed="false">Trafik</button><button class="filter " data-category="Förmögenhet" aria-pressed="false">Förmögenhet</button><button class="filter " data-category="Skadegörelse" aria-pressed="false">Skadegörelse</button><button class="filter " data-category="Vapen och explosiva varor" aria-pressed="false">Vapen och explosiva varor</button><button class="filter " data-category="Allmän ordning" aria-pressed="false">Allmän ordning</button><button class="filter " data-category="Allmän verksamhet" aria-pressed="false">Allmän verksamhet</button><button class="filter " data-category="Urkund" aria-pressed="false">Urkund</button><button class="filter " data-category="Rättsväsende" aria-pressed="false">Rättsväsende</button><button class="filter " data-category="Allmänfarliga" aria-pressed="false">Allmänfarliga</button><button class="filter " data-category="Ekonomisk brottslighet" aria-pressed="false">Ekonomisk brottslighet</button><button class="filter " data-category="Smuggling" aria-pressed="false">Smuggling</button><button class="filter " data-category="Utlänningsbrott" aria-pressed="false">Utlänningsbrott</button><button class="filter " data-category="Djur och natur" aria-pressed="false">Djur och natur</button><button class="filter " data-category="Rikets säkerhet" aria-pressed="false">Rikets säkerhet</button></div>
   <div id="quick-area"><div class="section-heading"><h2>Snabbval</h2></div><div class="quick-row"><button type="button" class="quick-chip" data-open="ringa-stold"><svg class="ic sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>Ringa stöld</button><button type="button" class="quick-chip" data-open="misshandel"><svg class="ic sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>Misshandel</button><button type="button" class="quick-chip" data-open="ofredande"><svg class="ic sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>Ofredande</button></div></div>
@@ -658,7 +666,7 @@ window.BK_STATUTES = out;
 </script>
   <script>
 /* Brottskatalog – UI prototype data. No claim of complete coverage or legal verification. */
-window.BK_RELEASE = '2.13';
+window.BK_RELEASE = '3.0';
 window.BK_RELEASE_DATE = '2026-12-31';
 window.BK_DATA = {
   date: '2026-10-12',
@@ -1066,6 +1074,8 @@ D.date='2026-10-12';
 <script src="./lagar-data-25.js"></script>
 <script src="./lagar-25.js"></script>
 <script src="./ovning-data-26.js"></script>
+<script src="./ovning-data-30.js"></script>
+<script src="./fsrs-30.js"></script>
 <script src="./ovning-26.js"></script>
 <script src="./rubricering-19.js"></script>
 <script src="./enhetlighet-20.js"></script>
@@ -1610,22 +1620,8 @@ function qualityCard(c){
   (m.alternateVersionNote?'<p class="qa-effective">'+escapeHtml(m.alternateVersionNote)+'</p>':'')+(m.penaltySpecificCaution?'<p class="qa-effective">'+escapeHtml(m.penaltySpecificCaution)+'</p>':'')+(m.effectiveNote?'<p class="qa-effective">'+escapeHtml(m.effectiveNote)+'</p>':'')+'<p class="qa-muted">'+escapeHtml(m.versionStatus)+'</p><p class="qa-muted">'+escapeHtml(m.dateNotice)+'</p>'+source+'</div></details>';
 }
 
-function renderDetail(c){
-  app.className='app-shell detail-mode '+(state.density==='compact'?'compact':'');
-  const saved=state.favorites.includes(c.id);
-  const prosecuting = c.prosecution==='general';
-  const variants=(c.variants||[]).map(x=>`<span class="var-chip">${escapeHtml(x)}</span>`).join('');
-  const elements=(c.elements||[]).map(x=>`<li>${escapeHtml(x)}</li>`).join('');
-  // 1.9: ny rekvisitvy (rekvisit-19-view.js). Extramenyerna är borttagna.
-  const requisitesBody=window.BK_RQ19?window.BK_RQ19.render(c,id=>byId[id]):'';
-  const stages=(c.baseInchoateReview15?[]:c.stages||[]).map(x=>`<li>${escapeHtml(x)}</li>`).join('');
-  const stageEntries=c.stageType?[]:crimes.filter(s=>s.stageParentId===c.id);
-  const inchoateReview=c.baseInchoateReview15;
-  const inchoateSummary=inchoateReview?'<p>'+escapeHtml(inchoateReview.summary)+'</p><p>'+escapeHtml(inchoateReview.note)+'</p><p class="source-label">'+escapeHtml(inchoateReview.source)+' · Kontrollerad '+escapeHtml(inchoateReview.checked)+'</p>':'';
-  const stageOverview=stageEntries.length?'<p class="source-label">Välj ett förstadium för lagstöd, avgränsning och straffskalefrågor.</p>'+stageEntries.map(s=>'<button class="related stage-overview-link" data-open="'+escapeHtml(s.id)+'"><span>'+escapeHtml(({forsok:'Försök',forberedelse:'Förberedelse',stampling:'Stämpling'})[s.stageType])+' · '+escapeHtml(s.stageStatus==='punishable'?(s.stageCriminalizationConditional15?'Särskilt straffbelagt i angivna fall':'Särskilt straffbelagt'):s.stageStatus==='not-criminalized'?'Inte särskilt straffbelagt':'Ej avgjort')+'</span>'+ic('chevron-right','sm')+'</button>').join(''):'';
-  const related=(c.related||[]).map(id=>byId[id]).filter(Boolean).map(x=>`<button class="related" data-open="${x.id}">${escapeHtml(x.title)}${ic('chevron-right','sm')}</button>`).join('');
-  const compareWith=crimes.filter(x=>x.id!==c.id&&((c.statute&&x.statute===c.statute)||(c.related||[]).includes(x.id))).slice(0,4);
-  const comparison=compareWith.length?'<table class="compare-table"><thead><tr><th>Brott</th><th>Straffskala</th><th>Åtal</th></tr></thead><tbody>'+[c,...compareWith].map(x=>'<tr><td>'+escapeHtml(x.title)+'</td><td>'+escapeHtml(x.penaltyShort)+'</td><td>'+escapeHtml(x.prosecution==='general'?'Allmänt':x.prosecution==='unknown'?'Ej kontrollerat':'Villkor')+'</td></tr>').join('')+'</tbody></table>':'<p>Inga relevanta jämförelsebrott har kopplats ännu.</p>';
+/* 3.0: brottskortets delar. Brottskortet och inlärningen i Lär dig brotten ritas av samma funktion, så att innehållet aldrig kan skilja sig åt. */
+function kortLag30(c){
   const incompleteLaw=c.lawMode==='machine' && c.law && !/[.!?)]$/.test(c.law.trim());
   const sourceWarning=incompleteLaw?'<p class="source-incomplete">Lagtextutdraget är ofullständigt. Läs den fullständiga paragrafen hos Sveriges riksdag.</p>':'';
   let law = c.lawMode==='missing'?`<p>Fullständig lagtext är ännu inte kontrollerad och införd för denna sökingång.</p><a class="source-link" href="${escapeHtml(c.sourceURL||'https://data.riksdagen.se/dokument/sfs-1962-700.html')}" target="_blank" rel="noopener noreferrer">Öppna lagtext hos Sveriges riksdag ${ic('external-link','sm')}</a>`:`${sourceWarning}<div class="law-paper">${lawText(c)}</div><p class="source-label">${escapeHtml(c.lawSource)} ${c.lawMode==='excerpt'?'Utdrag – inte hela bestämmelsen.':c.lawMode==='machine'?'Maskinimporterat lagtextutdrag. Innehållet kan vara ofullständigt och är inte juridiskt slutgranskat.':c.lawMode==='full'&&c.lawCompletenessVerified===true?'Kontrollerad mot gällande lydelse'+(c.lawCompletenessChecked?' '+escapeHtml(c.lawCompletenessChecked):'')+'.':'Lagtext i det inbyggda urvalet – fullständig aktuell lydelse ej individuellt verifierad.'}</p><p class="source-label">Understrukna paragrafer öppnas här, utan internet.</p>`;
@@ -1647,25 +1643,54 @@ function renderDetail(c){
     blocks.push('<p class="source-label">Förstadiets lagrum: '+escapeHtml(c.stageSource)+'. '+escapeHtml(c.stageStatus==='not-criminalized'?'Ej särskilt straffbelagt.':c.stageStatus==='unverified'?'Straffbarhet inte slutligt granskad.':'Särskilt straffbelagt.')+'</p>');
     law=blocks.join('');
   }
+  return law;
+}
+function kortDelar30(c){
+ const requisitesBody=window.BK_RQ19?window.BK_RQ19.render(c,id=>byId[id]):'';
+ return {
+  rubrik:`<div class="detail-kicker">BROTT OCH STRAFF</div><h1 class="detail-title ${c.title.length>21?'long':''}">${escapeHtml(c.title)}</h1><div class="detail-ref">${escapeHtml(c.ref)}</div>`,
+  straff:`<section class="penalty-panel" aria-label="Straffskala"><div class="penalty-label">Straffskala</div>${punishmentBlock(c)}</section>`,
+  status:`<section class="status-block" aria-label="Översikt"><button class="status-row" data-action="custody" data-id="${c.id}" ${c.stageStatus&&c.stageStatus!=='punishable'?'disabled aria-disabled="true"':''}><span class="status-icon">${ic(custodyIcon162(c))}</span><span class="status-copy"><div class="status-label">Häktning</div><div class="status-value">${escapeHtml(custodyLabel(c))}</div></span><span class="status-right">${ic('info','sm')}${ic('chevron-right','sm')}</span></button>
+  ${!c.stageStatus||c.stageStatus==='punishable'?(()=>{const v=pros171(c);return '<button class="status-row" data-action="prosecution" data-id="'+escapeHtml(c.id)+'" data-pros-tone="'+v.tone+'"><span class="status-icon '+(v.tone==='green'?'good':'warn')+'">'+ic(v.tone==='green'?'check-circle':'alert-circle')+'</span><span class="status-copy"><div class="status-label">Åtalsregel</div><div class="status-value">'+escapeHtml(v.status)+'</div></span><span class="status-right">'+ic('chevron-right','sm')+'</span></button>';})():''}${c.age14Exception15?.status==='minimum-threshold-met'?'<p class="age14-inline16">Straffansvar från 14 år kan vara möjligt under undantagsperioden enligt BrB 1:6.</p>':''}</section>`,
+  lagtext:accordion('lag','Lagtext', 'book-open',kortLag30(c)),
+  rekvisit:accordion('rekvisit','Rekvisit','layers',requisitesBody)
+ };
+}
+window.BK_KORT30={delar:kortDelar30,atal:c=>prosInnehall30(c),haktning:c=>custodyInnehall30(c),atalsregel:c=>pros171(c)};
+
+function renderDetail(c){
+  app.className='app-shell detail-mode '+(state.density==='compact'?'compact':'');
+  const saved=state.favorites.includes(c.id);
+  const prosecuting = c.prosecution==='general';
+  const variants=(c.variants||[]).map(x=>`<span class="var-chip">${escapeHtml(x)}</span>`).join('');
+  const elements=(c.elements||[]).map(x=>`<li>${escapeHtml(x)}</li>`).join('');
+  const stages=(c.baseInchoateReview15?[]:c.stages||[]).map(x=>`<li>${escapeHtml(x)}</li>`).join('');
+  const stageEntries=c.stageType?[]:crimes.filter(s=>s.stageParentId===c.id);
+  const inchoateReview=c.baseInchoateReview15;
+  const inchoateSummary=inchoateReview?'<p>'+escapeHtml(inchoateReview.summary)+'</p><p>'+escapeHtml(inchoateReview.note)+'</p><p class="source-label">'+escapeHtml(inchoateReview.source)+' · Kontrollerad '+escapeHtml(inchoateReview.checked)+'</p>':'';
+  const stageOverview=stageEntries.length?'<p class="source-label">Välj ett förstadium för lagstöd, avgränsning och straffskalefrågor.</p>'+stageEntries.map(s=>'<button class="related stage-overview-link" data-open="'+escapeHtml(s.id)+'"><span>'+escapeHtml(({forsok:'Försök',forberedelse:'Förberedelse',stampling:'Stämpling'})[s.stageType])+' · '+escapeHtml(s.stageStatus==='punishable'?(s.stageCriminalizationConditional15?'Särskilt straffbelagt i angivna fall':'Särskilt straffbelagt'):s.stageStatus==='not-criminalized'?'Inte särskilt straffbelagt':'Ej avgjort')+'</span>'+ic('chevron-right','sm')+'</button>').join(''):'';
+  const related=(c.related||[]).map(id=>byId[id]).filter(Boolean).map(x=>`<button class="related" data-open="${x.id}">${escapeHtml(x.title)}${ic('chevron-right','sm')}</button>`).join('');
+  const compareWith=crimes.filter(x=>x.id!==c.id&&((c.statute&&x.statute===c.statute)||(c.related||[]).includes(x.id))).slice(0,4);
+  const comparison=compareWith.length?'<table class="compare-table"><thead><tr><th>Brott</th><th>Straffskala</th><th>Åtal</th></tr></thead><tbody>'+[c,...compareWith].map(x=>'<tr><td>'+escapeHtml(x.title)+'</td><td>'+escapeHtml(x.penaltyShort)+'</td><td>'+escapeHtml(x.prosecution==='general'?'Allmänt':x.prosecution==='unknown'?'Ej kontrollerat':'Villkor')+'</td></tr>').join('')+'</tbody></table>':'<p>Inga relevanta jämförelsebrott har kopplats ännu.</p>';
+  const kort=kortDelar30(c);
   /* 2.0: menyn Lydelse och gärningstidpunkt är borttagen. Kommande lagändringar visas som en rad på kortet (narliggande-20.js). */
   const links=[['Lagtext – Sveriges riksdag', c.category==='Narkotika'?'https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/narkotikastrafflag-196864_sfs-1968-64/':'https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/brottsbalk-1962700_sfs-1962-700/'],['Häktning – RB 24 kap.', 'https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/rattegangsbalk-1942740_sfs-1942-740/']];
   app.innerHTML=`<main class="page"><div class="detail-header"><button class="back-button" data-action="back" aria-label="Tillbaka">${ic('arrow-left')} Tillbaka</button><div class="header-actions"><button class="icon-button" data-action="report" data-id="${c.id}" aria-label="Rapportera innehållsfel" title="Rapportera innehållsfel">${ic('alert-circle','sm')}</button><button class="icon-button" data-action="copy" data-id="${c.id}" aria-label="Kopiera lagrum" title="Kopiera lagrum">${ic('copy')}</button><button class="icon-button ${saved?'active':''}" data-action="favorite" data-id="${c.id}" aria-label="${saved?'Ta bort från favoriter':'Spara i favoriter'}" aria-pressed="${saved}">${ic(saved?'bookmark-fill':'bookmark','lg')}</button></div></div>
-  <div class="detail-kicker">BROTT OCH STRAFF</div><h1 class="detail-title ${c.title.length>21?'long':''}">${escapeHtml(c.title)}</h1><div class="detail-ref">${escapeHtml(c.ref)}</div>
+  ${kort.rubrik}
   ${c.stageStatus==='not-criminalized'?'<div class="stage-alert no"><strong>✕ EJ STRAFFBART</strong><p>Förstadiet är inte särskilt kriminaliserat. Se lagrum och förklaring nedan.</p></div>':c.stageStatus==='unverified'?'<div class="stage-alert pending"><strong>STRAFFBARHET EJ VERIFIERAD</strong><p>Frånvaro av verifiering innebär inte att förstadiet är straffritt.</p></div>':''}
-  <section class="penalty-panel" aria-label="Straffskala"><div class="penalty-label">Straffskala</div>${punishmentBlock(c)}</section>
-  <section class="status-block" aria-label="Översikt"><button class="status-row" data-action="custody" data-id="${c.id}" ${c.stageStatus&&c.stageStatus!=='punishable'?'disabled aria-disabled="true"':''}><span class="status-icon">${ic(custodyIcon162(c))}</span><span class="status-copy"><div class="status-label">Häktning</div><div class="status-value">${escapeHtml(custodyLabel(c))}</div></span><span class="status-right">${ic('info','sm')}${ic('chevron-right','sm')}</span></button>
-  ${!c.stageStatus||c.stageStatus==='punishable'?(()=>{const v=pros171(c);return '<button class="status-row" data-action="prosecution" data-id="'+escapeHtml(c.id)+'" data-pros-tone="'+v.tone+'"><span class="status-icon '+(v.tone==='green'?'good':'warn')+'">'+ic(v.tone==='green'?'check-circle':'alert-circle')+'</span><span class="status-copy"><div class="status-label">Åtalsregel</div><div class="status-value">'+escapeHtml(v.status)+'</div></span><span class="status-right">'+ic('chevron-right','sm')+'</span></button>';})():''}${c.age14Exception15?.status==='minimum-threshold-met'?'<p class="age14-inline16">Straffansvar från 14 år kan vara möjligt under undantagsperioden enligt BrB 1:6.</p>':''}</section>
+  ${kort.straff}
+  ${kort.status}
   ${window.BK_NEAR20?window.BK_NEAR20.upcomingHtml(c):''}
   <section class="detail-body"><div class="accordions">
-  ${accordion('lag','Lagtext', 'book-open',law)}
-  ${accordion('rekvisit','Rekvisit','layers',requisitesBody)}
+  ${kort.lagtext}
+  ${kort.rekvisit}
   ${(!c.stageStatus||c.stageStatus==='punishable')?accordion('tvang','Tvångsmedel – översikt','shield-check',coerciveSection(c)):''}
   ${(!c.stageStatus||c.stageStatus==='punishable')&&window.BK_FU18&&window.BK_FU18.classify(c)?'<div class="accordion fu18-menu" id="sec-fu18"><button type="button" class="fu18-open" data-action="fu18" data-id="'+escapeHtml(c.id)+'"><span class="summary-left">'+ic('clipboard')+'FU-ledning och åklagarkontakt</span>'+ic('chevron-right')+'</button></div>':''}
   ${window.BK_UTLAND22&&window.BK_UTLAND22.available(c)?'<div class="accordion fu18-menu" id="sec-utland22"><button type="button" class="fu18-open" data-action="utland22" data-id="'+escapeHtml(c.id)+'"><span class="summary-left">'+ic('globe')+'Brott begånget utomlands</span>'+ic('chevron-right')+'</button></div>':''}
   ${window.BK_LUL24&&window.BK_LUL24.available(c)?'<div class="accordion fu18-menu" id="sec-lul24"><button type="button" class="fu18-open" data-action="lul24" data-id="'+escapeHtml(c.id)+'"><span class="summary-left">'+ic('user')+'Ung misstänkt (under 18 år)</span>'+ic('chevron-right')+'</button></div>':''}
   ${(()=>{const h=window.BK_PRESK20?window.BK_PRESK20.html(c):'';return h?accordion('preskription','Preskription','clock',h):'';})()}
   ${(()=>{const h=window.BK_NEAR20?window.BK_NEAR20.html(c):'';return h?accordion('narliggande','Närliggande brott','split',h):'';})()}
-  </div></section>${qualityCard(c)}<p class="detail-footer">Version ${window.BK_RELEASE} · kontrollera aktuell lagtext vid operativa beslut.</p></main>`;
+  </div>${window.BK_OVNING26?window.BK_OVNING26.kortKnapp(c):''}</section>${qualityCard(c)}<p class="detail-footer">Version ${window.BK_RELEASE} · kontrollera aktuell lagtext vid operativa beslut.</p></main>`;
 }
 function showSheet({kicker,title,body,ref,actionHtml='',fromProvision=false}){
   if(!fromProvision)sheetHistory.length=0;
@@ -1694,6 +1719,10 @@ function custodyAssessment162(c){
 window.BK_CUSTODY162 = {assess:custodyAssessment162};
 function showCustody(c){
  if(c.stageStatus&&c.stageStatus!=='punishable')return;
+ const v=custodyInnehall30(c);
+ showSheet({kicker:'RB 24 KAP. · SNABBKOLL',title:'Häktning',body:v.body,ref:v.ref});
+}
+function custodyInnehall30(c){
  const x=custodyAssessment162(c);
  const mark=yes=>yes===null||yes===undefined?'<span class="custody-mark unknown" aria-label="Ej verifierat">'+ic('info','sm')+'</span>':
   '<span class="custody-mark '+(yes?'yes':'no')+'" aria-label="'+(yes?'Brottstypen utesluter inte':'Ej uppfyllt')+'">'+ic(yes?'check':'x','sm')+'</span>';
@@ -1734,10 +1763,10 @@ function showCustody(c){
   '<p>Den som har begått brott på vilket fängelse kan följa och påträffas på bar gärning eller flyende fot får gripas av envar.</p><div class="custody-or">ELLER</div><p>Den som är efterlyst för brott – oberoende av brottets straffskala.</p>',
   (x.arrestByAnyone===null?'Straffskalan är inte verifierad – kontrollera att fängelse ingår. ':'')+'Den gripne ska skyndsamt överlämnas till närmaste polisman.');
  const note='Grönt = brottskortet utesluter inte prövning, aldrig ett beslut. Rött = villkoret är inte uppfyllt. Grått = appen kan inte verifiera villkoret – kontrollera själv. För RB 24:2 och 24:3 krävs faktiska omständigheter. Under 18 år krävs synnerliga skäl för häktning (LUL 23 §).';
- showSheet({kicker:'RB 24 KAP. · SNABBKOLL',title:'Häktning',body:a+b+d+e+
+ return {body:a+b+d+e+
   '<h3 class="custody-section17">Före häktning: anhållande och gripande</h3>'+f+g+h+
   '<p class="custody-note">'+escapeHtml(note)+'</p>',
-  ref:'RB 24:1–3, 6–8, 19; LUL 23 §; BrB 23:1–2 · Granskat 2026-10-26 (häktning enligt SFS 2026:1319).'});
+  ref:'RB 24:1–3, 6–8, 19; LUL 23 §; BrB 23:1–2 · Granskat 2026-10-26 (häktning enligt SFS 2026:1319).'};
 }
 // 1.7.1: kort besked vid tryck, fördjupning (när/hur/säger nej) och länk till lagrummet.
 const titleSet171=new Set(crimes.map(x=>x.title.toLocaleLowerCase('sv')));
@@ -1814,14 +1843,18 @@ document.addEventListener('click',e=>{
  lul24Draw();
 });
 function showProsecution(c){
+ const v=prosInnehall30(c);
+ showSheet({kicker:'ÅTAL OCH ANGIVELSE',title:v.title,body:v.body,ref:v.ref});
+}
+function prosInnehall30(c){
  const v=pros171(c);
  const law=v.law&&provisions[v.law]?'<button type="button" class="pros171-law" data-provision="'+escapeHtml(v.law)+'">'+ic('book-open','sm')+'<span>Lagtext: '+escapeHtml(v.lawLabel)+'</span>'+ic('chevron-right','sm')+'</button>':'';
  // 1.7.2: "Mer" direkt under beskedet; lagtexten sist, under all annan information.
  const more=(v.more.length||law)?'<details class="pros171-more"><summary>Mer</summary><dl>'+
   v.more.map(m=>'<dt>'+escapeHtml(m.label)+'</dt><dd>'+escapeHtml(m.text)+'</dd>').join('')+'</dl>'+law+'</details>':'';
- showSheet({kicker:'ÅTAL OCH ANGIVELSE',title:v.status,
+ return {title:v.status,
   body:'<p class="pros171-short">'+escapeHtml(v.short)+'</p>'+more,
-  ref:v.lawLabel&&v.lawLabel!=='RB 20:3'?'Lagrum: '+v.lawLabel+' · RB 20:3':'Lagrum: RB 20:3'});
+  ref:v.lawLabel&&v.lawLabel!=='RB 20:3'?'Lagrum: '+v.lawLabel+' · RB 20:3':'Lagrum: RB 20:3'};
 }
 function showTerm(term,ref=''){
  const key=term.toLocaleLowerCase('sv');

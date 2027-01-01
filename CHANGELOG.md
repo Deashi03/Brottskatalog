@@ -1,5 +1,39 @@
 # Ändringslogg – Brottskatalog
 
+## 3.0 – 2027-01-01
+
+### Lär dig brotten: inlärning, repetition och fler typexempel
+- **Typexempel.** Alla 364 brott har minst tre egna typexempel. Räknat med situationer där rätt svar är ”Inget brott” har varje brott 3–10, i snitt omkring 5,5. Övningens exempel är aldrig desamma som exemplen på brottskortet. Där de sammanföll är övningens exempel bytta, inte kortets.
+- **Rekvisitfrågor.** Alla brott har minst två.
+- **Andra svar än brottet självt.** I 231 frågor är rätt svar att ingen har begått brott, och ett pass med minst tio frågor innehåller alltid både en sådan fråga och en där rätt svar är ett annat brott.
+- **Val av frågetyper.** Man väljer vad som ska övas, till exempel bara typexempel eller bara rekvisit.
+- **Inget är förvalt.** Inga brott är valda från början. Knapparna Ta bort alla och Markera alla finns vid urvalet.
+- **Stegvis inlärning.** Ett brott gås igenom i fyra steg (brottet och straffet, lagtexten, rekvisiten, åtal och häktning) med samma innehåll som brottskortet.
+- **Repetera på brotten.** Brotten kommer tillbaka med växande mellanrum efter hur det gick (FSRS). Efter ett långt uppehåll tas högst tio brott per pass.
+- **Svarsvyn** är rättad.
+- Totalt 3 236 handskrivna frågor för 364 brott.
+
+### Oberoende granskning
+De 1 967 nya eller ändrade frågorna besvarades blint av en oberoende granskare (en annan AI-modell), som också letade efter skenrekvisit. 1 945 svar stämde med facit och 22 avvek. Efter granskningen är 319 situationer och 93 andra frågors svarsalternativ ändrade.
+- **Avvikelserna.** 13 frågor är omskrivna. I nio är facit kvar: fem följer avgöranden eller förarbeten som uttryckligen prövar fallet, och i de övriga framgår det i appen vilket brott frågan gäller eller vilken grad som är utgångspunkten.
+- **Ett verkligt fel.** Ett exempel om vapenförvaring låg utanför bestämmelsen i 18 kap. 9 § vapenlagen och är bytt. Ett exempel om ett vapen i ett dödsbo har fått en tid som stämmer med ettårsfristen i 7 kap. vapenlagen.
+- **Skenrekvisit.** Granskaren fann 37 mönster där alla exempel på ett brott delade en omständighet som inte är ett rekvisit. Nästan alla är brutna genom att minst ett exempel är omskrivet.
+- **Otydliga frågor.** Frågor där fler än ett svar gick att försvara, eller där en uppgift saknades, är förtydligade. Orimliga svarsalternativ är bytta mot sådana som går att ta fel på.
+- **Ledtråden i ”Inget brott”.** Skälet stod ofta bara i det rätta alternativet. Det står nu i förklaringen, och alternativet heter bara ”Inget brott”. Frågorna slutar också på samma sätt oavsett svar.
+- Anmärkningar som inte har lett till någon ändring är sådana som bara föreslår att lagrummet skrivs ut, och anmärkningar om exempel som återger ett läst avgörande.
+- `scripts/granskning.mjs` skriver nu ut vilket brott en rekvisitfråga gäller.
+
+## 2.14 – 2027-01-01
+
+### Lär dig brotten: fyra lagar utanför brottsbalken
+- **Nya lagar i väljaren.** Trafikbrottslagen (10 brott), sjölagen 20 kap. (11 brott), narkotikastrafflagen (15 brott) och vapenlagen 18 kap. (14 brott).
+- **Rekvisitfrågor.** Varje grundbrott har en flervalsfråga om vad lagtexten anger. De grova brotten med uppräknade omständigheter har en flervalsfråga om dessa.
+- **Typexempel.** 44 typexempel, varav 10 ur praxis. Fem frågor har rätt svar Inget brott, fyra av dem efter friande avgöranden från Högsta domstolen.
+- **Praxis.** De 589 avgöranden som lagen.nu knyter till bestämmelserna är förtecknade i källbladen `kallor/blad/tbl.json`, `sjolagen-20.json`, `narkotikastrafflagen.json` och `vapenlagen.json`. 15 avgöranden från Högsta domstolen är lästa i sin helhet, och 13 av dem bär 16 frågor: NJA 2011 s. 77, 2012 s. 191, 2022 s. 1080, 2024 s. 174, 1999 s. 380, 2005 s. 548, 2009 s. 819, 2011 s. 349, 1998 s. 423, 1996 s. 788, 2000 s. 234, 2017 s. 415 och 2021 s. 3. Inga förarbeten är lästa.
+- **Utan typexempel.** Gradformer som avgörs av en samlad bedömning (grovt och synnerligen grovt narkotikabrott och vapenbrott, mindre allvarligt vapenbrott, grov smitning med flera) har inget typexempel, eftersom praxis om gränserna inte är läst. Gränsen mellan ringa narkotikabrott och brott av normalgraden övas inte heller med exempel. Typexemplen för narkotikabrott frågar i stället efter vilken form av befattning det är.
+- Vapenlagen är den nya lagen (2026:408). Äldre praxis om vapenlagen (1996:67) är förtecknad men bär inga frågor.
+- Totalt 1 534 handskrivna frågor för 364 brott.
+
 ## 2.13 – 2026-12-31
 
 ### Lär dig brotten: hela brottsbalken

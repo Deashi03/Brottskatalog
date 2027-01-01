@@ -1,0 +1,119 @@
+{
+ "lag": "Sjölagen (1994:1009) 20 kap.",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "gallrat": "2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till straffbestämmelserna. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst och därför inte använt i någon fråga. Bara avgöranden med status last får åberopas i frågorna.",
+ "fall": {
+  "ad/2014:89": {
+   "namn": "AD 2014 nr 89",
+   "lagrum": [
+    "K20P7"
+   ],
+   "rubrik": "Fråga huvudsakligen om det förelegat skäl för avskedande av en befälhavare som inte stannat och vänt fartyget i samband med en man överbord-händelse.",
+   "status": "olast"
+  },
+  "hfd/2016:64": {
+   "namn": "HFD 2016 ref. 64",
+   "lagrum": [
+    "K20P4",
+    "K20P5"
+   ],
+   "rubrik": "Ett körkort kan inte återkallas enbart med hänvisning till att körkortshavaren gjort sig skyldig till grovt sjöfylleri.",
+   "status": "olast"
+  },
+  "nja/1996s788": {
+   "namn": "NJA 1996 s. 788",
+   "lagrum": [
+    "K20P4",
+    "K20P5"
+   ],
+   "rubrik": "Grovt sjöfylleri?",
+   "status": "last"
+  },
+  "nja/2000s234": {
+   "namn": "NJA 2000 s. 234",
+   "lagrum": [
+    "K20P2"
+   ],
+   "rubrik": "Fråga om ansvar för vårdslöshet i sjötrafik och vållande till kroppsskada.",
+   "status": "last"
+  },
+  "nja/2004s764": {
+   "namn": "NJA 2004 s. 764",
+   "lagrum": [
+    "K20P2",
+    "K20P4"
+   ],
+   "rubrik": "Fråga om ansvar för vårdslöshet i sjötrafik, sjöfylleri, vållande till annans död och vållande till kroppsskada.",
+   "status": "delvis"
+  },
+  "nja/2012s369": {
+   "namn": "NJA 2012 s. 369",
+   "lagrum": [
+    "K20P4",
+    "K20P5"
+   ],
+   "rubrik": "Påföljd för sjöfylleri.",
+   "status": "olast"
+  },
+  "rh/1996:97": {
+   "namn": "RH 1996:97",
+   "lagrum": [
+    "K20P4",
+    "K20P5"
+   ],
+   "rubrik": "Påföljd för grovt sjöfylleri och vållande till kroppsskada har på grund av brottets art bestämts till fängelse.",
+   "status": "olast"
+  },
+  "rh/1998:51": {
+   "namn": "RH 1998:51",
+   "lagrum": [
+    "K20P2"
+   ],
+   "rubrik": "Åtta personer omkom i samband forsfärd i Råneåälven. Fråga om rorsmännen varit att anse som befälhavare enligt sjölagen samt om de brustit i sjömansskap och därigenom vållat de omkomnas död.",
+   "status": "olast"
+  },
+  "rh/2009:71": {
+   "namn": "RH 2009:71",
+   "lagrum": [
+    "K20P4",
+    "K20P5"
+   ],
+   "rubrik": "En förare av en 24-fot nöjesbåt med 300 hk motor har dömts för grovt sjöfylleri sedan han nattetid och i alkoholpåverkat tillstånd (1,44 promille ett par timmar efter gärningstillfället) fört sin båt in i en sluss i centrala Stockholm med avsikt att gå genom slussen och lägga till vid sin hemmahamn ett par hundra meter från slussen. Fråga om utredningen varit tillträcklig för slutsatsen att förare",
+   "status": "olast"
+  },
+  "rh/2010:73": {
+   "namn": "RH 2010:73",
+   "lagrum": [
+    "K20P4"
+   ],
+   "rubrik": "Straffmätning vid sjöfylleri.",
+   "status": "olast"
+  },
+  "rh/2012:15": {
+   "namn": "RH 2012:15",
+   "lagrum": [
+    "K20P4",
+    "K20P4S2"
+   ],
+   "rubrik": "En person har fört en båt, som inte faller under bestämmelsen i 20 kap. 4 § första stycket sjölagen, med en alkoholkoncentration i utandningsluften om 0,57 milligram per liter. Sjöfylleri har inte ansett föreligga.",
+   "status": "olast"
+  },
+  "rh/2013:34": {
+   "namn": "RH 2013:34",
+   "lagrum": [
+    "K20P4"
+   ],
+   "rubrik": "Ansvar för sjöfylleri enligt 20 kap. 4 § första stycket sjölagen (1994:1009). Den tilltalade, som var alkoholpåverkad, har suttit i en fritidsbåt med en sjuårig pojke i knäet, som var den som höll i båtens ratt. Den tilltalade har fällts till ansvar, inte för att ha framfört båten men för att i egenskap av befälhavare ha fullgjort en uppgift av väsentlig betydelse för säkerheten till sjöss.",
+   "status": "olast"
+  },
+  "rh/2014:54": {
+   "namn": "RH 2014:54",
+   "lagrum": [
+    "K20P3"
+   ],
+   "rubrik": "Åtal för brott mot sjölagen bestående i att den tilltalade från ett fartygs brygga framfört fartyget med sådan hastighet att omgivningen störts. Då fartygets befälhavare, som kommit upp på bryggan kort före händelsen, inte befunnits ha övertagit ansvaret för fartygets framförande från den tilltalade, som var vakthavande befäl vid det aktuella tillfället, har denne dömts i enlighet med åtalet.",
+   "status": "olast"
+  }
+ }
+}

@@ -4,10 +4,22 @@ Du är oberoende granskare av {{ANTAL}} flervalsfrågor i svensk straffrätt och
 
 ## Din uppgift
 
-Gör två saker för var och en av de {{ANTAL}} frågorna:
+Granskningen har två delar. **Del 1:** gör tre saker för var och en av de {{ANTAL}} frågorna:
 
-1. **Svara.** Välj det alternativ (A, B, C eller D) som är rätt enligt gällande svensk rätt den 1 januari 2027. Frågor som är märkta `"flerval": true` har sex till åtta alternativ (A–H), och där är minst två alternativ rätt: ange då alla rätta bokstäver. Utgå från lagtexten nedan. Den är aktuell och gäller före det du minns, eftersom flera bestämmelser har ändrats de senaste åren (bland annat straffskalor). Du får använda det du vet om förarbeten och rättspraxis, och du får slå upp källor om du kan.
+1. **Svara.** Välj det alternativ (A, B, C eller D) som är rätt enligt gällande svensk rätt den 1 januari 2027. Frågor som är märkta `"flerval": true` har sex till åtta alternativ (A–H), och där är minst två alternativ rätt: ange då alla rätta bokstäver. Har frågan fältet `"brott"` gäller den det brottet, och användaren ser namnet ovanför frågan. Utgå från lagtexten nedan. Den är aktuell och gäller före det du minns, eftersom flera bestämmelser har ändrats de senaste åren (bland annat straffskalor). Du får använda det du vet om förarbeten och rättspraxis, och du får slå upp källor om du kan.
 2. **Granska.** Säg ifrån om frågan inte har exakt ett rätt svar (eller, i en flervalsfråga, om det är oklart vilka alternativ som är rätt). Det gäller om två alternativ går att försvara, om frågetexten saknar en uppgift som behövs för att avgöra saken, om frågan ligger i en gråzon där kunniga jurister kunde komma till olika slutsatser, eller om inget alternativ är rätt.
+3. **Leta efter skenrekvisit.** Se förklaringen nedan.
+
+**Del 2:** när alla frågor är besvarade går du igenom listan *Frågor per brott* sist i filen och letar efter skenrekvisit som återkommer i flera frågor om samma brott. Redovisa dem i fältet `monster`.
+
+## Vad är ett skenrekvisit?
+
+Ett *skenrekvisit* är en omständighet som en fråga eller en grupp av frågor framhäver så att läsaren tror att den är avgörande, fast den inte är ett rekvisit för brottet. Exempel: om alla typexempel på förtal slutar med att uppgiften visar sig vara osann lär sig läsaren att förtal kräver att uppgiften är osann. Det är fel. Även en sann uppgift kan vara förtal. Andra exempel är att alla rån i frågorna sker med vapen, eller att alla offer för ett visst brott är kvinnor.
+
+- I **Del 1** anger du i fältet `skenrekvisit` om just den frågan framhäver en omständighet som kan missförstås så. Skriv kort vilken. Annars tom sträng.
+- I **Del 2** anger du mönster: samma omständighet återkommer i de flesta frågor där du själv har svarat att det är brottet, utan att någon fråga visar motsatsen.
+- Ett medvetet villospår är tillåtet. En fråga får alltså innehålla en omständighet som saknar betydelse, så länge den inte återkommer som ett mönster och inte gör frågan otydlig. Skriv inte upp sådana.
+- Omständigheter som faktiskt är rekvisit eller som lagen säger ska beaktas är inte skenrekvisit.
 
 ## Regler
 
@@ -40,9 +52,13 @@ Skapa en nedladdningsbar fil med namnet `{{NAMN}}-svar.json`. Kan du inte skapa 
    "otydlig": false,
    "gra_zon": false,
    "inget_ratt": false,
+   "skenrekvisit": "",
    "kanner_till_avgorandet": "ej_aktuellt",
    "kommentar": ""
   }
+ ],
+ "monster": [
+  {"brott": "Förtal", "omstandighet": "Uppgiften är osann i alla exempel", "fragor": ["F012", "F340"], "forslag": "Låt minst ett exempel handla om en sann uppgift."}
  ]
 }
 ```
@@ -55,8 +71,11 @@ Fälten betyder:
 - `otydlig`: `true` om frågetexten saknar något som behövs eller går att läsa på flera sätt.
 - `gra_zon`: `true` om rätt svar kräver en bedömning där utgången inte är given av lagtext, förarbeten eller klar praxis.
 - `inget_ratt`: `true` om du anser att inget alternativ är rätt.
+- `skenrekvisit`: kort text om den omständighet som framhävs, annars tom sträng.
 - `kanner_till_avgorandet`: `"ja"` om du känner igen ett rättsfall eller JO-beslut bakom frågan, annars `"ej_aktuellt"`.
 - `kommentar`: en eller två meningar med skälet varje gång `sakerhet` är 1 eller 2 eller något av fälten ovan är ifyllt. Ange lagrum eller rättsfall om du kan. Annars tom sträng.
+
+- `monster`: resultatet av Del 2. Raden i mallen är bara ett exempel. Tom lista om du inte hittar något.
 
 Kontrollera innan du lämnar ifrån dig filen att den är giltig JSON, att den har {{ANTAL}} poster och att varje id från F001 till F{{ANTAL}} finns med en gång.
 
@@ -70,4 +89,12 @@ Kontrollera innan du lämnar ifrån dig filen att den är giltig JSON, att den h
 
 ```json
 {{FRAGOR}}
+```
+
+## Frågor per brott (till Del 2)
+
+Listan visar för varje brott de situationsfrågor där brottet är ett av alternativen. Att ett brott står med betyder inte att det är rätt svar.
+
+```text
+{{GRUPPER}}
 ```
