@@ -1,5 +1,17 @@
 # Ändringslogg – Brottskatalog
 
+## 3.1 – 2027-01-01
+
+### Lär dig brotten
+- **Ordningen.** Brotten blandas, så att inte alla frågor om det första brottet kommer först. Samma brott kommer bara två gånger i rad när det inte går att undvika. De lättare frågorna kommer fortfarande i stort sett före de svårare.
+- **Frågor om andra brott.** En fråga där ett annat brott än det man övar är rätt svar kommer tidigast som fjärde fråga, och först när omkring 40 procent av passet är gjort. Detsamma gäller i repetitionen.
+- **Text om rättsområdet.** Inlärningen av knivlagen, trafikbrottslagen, sjölagen, narkotikastrafflagen och vapenlagen börjar med en text på 500–576 ord: vad lagen handlar om, historia, tanken bakom, det fackmässiga, hur man tänker i en verklig situation och ord att kunna. Källorna står sist. Texten går att hoppa över, och kan läsas från väljaren.
+- **Inlärningen** har fått färgade steg som går att trycka på, och sidorna glider in åt det håll man bläddrar. Innehållet är fortfarande exakt brottskortets.
+- **Ljud och rörelser.** Varje knapp i övningen har ett ljud. Rätt svar ger gnistor, fem rätt i rad en skylt och ett pass med minst 80 procent rätt en medalj och konfetti. Förlagorna kommer från Swechan. Ljudknappen finns även i inlärningen, och rörelserna stängs av när telefonen är inställd på mindre rörelse.
+
+### Häktning
+- Vyn omfattar bara RB 24:1–3, med namnen Huvudregeln, Häktningspresumtion, Generalregeln och Utredningshäktning. Korten om anhållande och gripande är borttagna.
+
 ## 3.0 – 2027-01-01
 
 ### Lär dig brotten: inlärning, repetition och fler typexempel

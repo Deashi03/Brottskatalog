@@ -85,7 +85,7 @@ function label(c){
  if(x.ordinary===true)return 'Häktning kan vara möjlig';
  if(x.ordinary===null&&c.applicabilityConditional)return 'Gäller bara i krig – pröva tillämpligheten';
  if(x.ordinary===null)return 'Straffskala ej verifierad – kontrollera';
- return 'Endast särskild grund (RB 24:2)';
+ return 'Endast generalregeln (RB 24:2)';
 }
 function icon(c){const x=custody(c);return x.ordinary===true?'scale':x.ordinary===null?'info':'minus-circle';}
 

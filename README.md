@@ -1,4 +1,6 @@
-# Brottskatalog 3.0 (1 januari 2027)
+# Brottskatalog 3.1 (1 januari 2027)
+
+3.1 blandar frågorna mellan brotten, lägger frågor om andra brott senare i passet, gör inlärningen mer levande med ljud och rörelser och inleder fem lagar utanför brottsbalken med en text om rättsområdet. Häktningsvyn omfattar nu bara RB 24:1–3.
 
 3.0 gör om Lär dig brotten: stegvis inlärning med samma innehåll som brottskortet, Repetera på brotten, val av frågetyper och fler typexempel. Alla 364 brott har minst tre egna typexempel och minst två rekvisitfrågor, sammanlagt 3 236 handskrivna frågor. Nya frågor ligger i `ovning-data-30.js`. De 1 967 nya och ändrade frågorna är granskade av en oberoende granskare. Se [CHANGELOG.md](CHANGELOG.md).
 
