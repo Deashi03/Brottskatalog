@@ -128,7 +128,7 @@ function buildSession(ids,mode,stats,rnd=Math.random,now=Date.now(),types=ALLA_T
    const pool=[];for(const id of ids){for(const q of questionsFor(id))if(facit(q)===k&&!inPick.has(q.id))pool.push(wrap(q));if(k==='annat')for(const q of lanade(id))if(!mine.has(q.crime)&&!inPick.has(q.id))pool.push({...wrap(q),lan:id});}
    for(const x of pool.sort((a,b)=>a.p-b.p||a.r-b.r)){if(n<=0)break;if(inPick.has(x.q.id))continue;inPick.add(x.q.id);
     // En fälla ersätter en vanlig fråga för att passet inte ska växa. Finns ingen läggs den till.
-    const at2=pick.findIndex(y=>!y.lan&&['grans','ovrigt','vem','stadie'].includes(y.q.t)&&!facit(y.q));if(at2>=0)pick.splice(at2,1);
+    const at2=pick.findIndex(y=>!y.lan&&y.p>0&&['grans','ovrigt','vem','stadie'].includes(y.q.t)&&!facit(y.q));if(at2>=0)pick.splice(at2,1);
     pick.push(x);n--;}
   }
  }

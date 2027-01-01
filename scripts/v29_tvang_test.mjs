@@ -46,7 +46,7 @@ try{
  assert.equal(r.n,T.length);assert.equal(r.uniq,r.n);assert.equal(r.kort,10);assert.equal(r.normal,20);assert.equal(r.allt,r.n);
  assert.deepEqual(r.levels,[...r.levels].sort(),'lättast först');assert.ok(r.again,'en missad fråga kommer tillbaka');assert.ok(!r.crime,'de fristående frågorna blandas inte in i brottspassen');
  await p.waitForSelector('[data-ova-tvang]');
- assert.ok((await p.locator('[data-ova-tvang]').innerText()).includes('Öva tvångsmedel'));
+ assert.ok((await p.locator('.lag25-title').innerText()).includes('Öva tvångsmedel'));
  assert.equal(await p.evaluate(()=>{const r=document.querySelector('[data-ova-tvang]').getBoundingClientRect();return r.right<=innerWidth&&r.height>=44;}),true,'knappen ryms och går att träffa');
  await p.locator('[data-ova-size="kort"]').click();await p.locator('[data-ova-tvang]').click();await p.waitForSelector('.ova26-opt');
  assert.match(await p.locator('.ova26-card .kicker').innerText(),/^Tvångsmedel · RB \d+(–\d+)? kap\.$/i);
