@@ -3,6 +3,10 @@ on:
   workflow_dispatch:
   pull_request:
     paths:
+      # Legal-data and generated-content updates must trigger verification too.
+      - "data/**"
+      - "*.js"
+      - "scripts/**"
       - "index.html"
       - "missing-stage-cards-15.js"
       - "missing-stage-base-audit-15.js"
@@ -332,6 +336,10 @@ on:
   push:
     branches: [main]
     paths:
+      # Legal-data and generated-content updates must trigger verification too.
+      - "data/**"
+      - "*.js"
+      - "scripts/**"
       - "index.html"
       - "missing-stage-cards-15.js"
       - "missing-stage-base-audit-15.js"
