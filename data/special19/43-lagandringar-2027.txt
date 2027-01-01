@@ -28,7 +28,7 @@ C Person
 A LVU;utreseförbud;föra ut barn;könsstympning utomlands;barnäktenskap utomlands;uppfostringsresa
 Q plain
 ST F | Lagen (2026:1600) om omhändertagande för vård av barn och unga 21:2
-N Bestämmelsen fanns till och med den 31 december 2026 i 45 § LVU (1990:52), med samma innehåll. Beslut enligt LVU gäller som beslut enligt den nya lagen.
+N Bestämmelsen fanns till och med den 31 december 2026 i 45 § LVU (1990:52), med samma innehåll. Enligt övergångsbestämmelserna punkt 3 räknas beslut enligt den upphävda LVU som beslut enligt motsvarande bestämmelse i den nya lagen.
 O Ett utreseförbud eller tillfälligt utreseförbud gäller för barnet.
 G Gärningspersonen för ut barnet ur Sverige.
 S Uppsåt till samtliga rekvisit. Lagen anger ingen skuldform. Utgångspunkten är då att uppsåt krävs.
@@ -39,7 +39,7 @@ PEN 0 | 0 | Böter | Böter
 C Person
 A LVU;flyttningsförbud;hämta barn från familjehem
 Q villkor | Allmänt åtal får väckas bara efter medgivande av socialnämnden eller Socialstyrelsen.
-N Bestämmelsen fanns till och med den 31 december 2026 i 44 § LVU (1990:52), med samma innehåll. Beslut enligt LVU gäller som beslut enligt den nya lagen.
+N Bestämmelsen fanns till och med den 31 december 2026 i 44 § LVU (1990:52), med samma innehåll. Enligt övergångsbestämmelserna punkt 3 räknas beslut enligt den upphävda LVU som beslut enligt motsvarande bestämmelse i den nya lagen.
 O Ett flyttningsförbud eller tillfälligt flyttningsförbud gäller för barnet.
 G Gärningspersonen överträder förbudet, till exempel genom att ta barnet från familjehemmet.
 S Uppsåt till samtliga rekvisit. Lagen anger ingen skuldform. Utgångspunkten är då att uppsåt krävs.
