@@ -502,7 +502,7 @@ sets['knivbrott']=[
  ['Inget brott, ringa fall','Det blev utgången för den som omedvetet hade en kniv med knappt fyra centimeters blad. Här var kniven större och oaktsamheten tydligare.'],
  ['Uppsåtligt brott mot knivlagen','Han hade glömt kniven. Det bedömdes som oaktsamhet.'],
  ['Inget brott, eftersom han inte hade uppsåt','Också oaktsamma innehav är straffbara.']],s:'NJA 2026 s. 117 I (Knivinnehavet I–IV)'},
-{t:'ovrigt',m:1,n:1,q:'På vilka av följande platser gäller förbudet i 1 § första stycket knivlagen mot att inneha knivar?',a:[
+{t:'rekv',m:1,n:1,q:'På vilka av följande platser gäller förbudet i 1 § första stycket knivlagen mot att inneha knivar?',a:[
  ['På allmän plats','Det anges i 1 § första stycket.',1],
  ['Inom skolområde där grundskole- eller gymnasieundervisning bedrivs','Det anges i 1 § första stycket.',1],
  ['I fordon på allmän plats','Det anges i 1 § första stycket.',1],
@@ -5908,7 +5908,7 @@ rk('v03-krankande-fotografering',1,'Var ska den som fotograferas i hemlighet bef
   ['I matsalen på en restaurang','En restaurang är inte ett sådant utrymme som anges i 4 kap. 6 a §.'],
   ['I trädgården utanför sin bostad','Bestämmelsen gäller den som är inomhus i en bostad.']]);
 rk('ran',2,'Vilka av följande gärningar är rån enligt lagtexten?','8 kap. 5 §',
- ['Att begå stöld med våld på person','Att med hot som innebär trängande fara tvinga någon till en handling som innebär vinning för gärningsmannen och skada för den tvingade','Att med våld på person ta ett betalningsverktyg med avsikt att använda det för vinning','Att efter en stöld, när man anträffas på bar gärning, med våld på person sätta sig till motvärn mot den som vill ta tillbaka det tillgripna'],
+ ['Att begå stöld med våld på person','Att med hot som innebär trängande fara tvinga någon till en handling som innebär vinning för gärningsmannen och skada för den tvingade','Att med våld på person olovligen ta ett betalningsverktyg med avsikt att använda det för vinning','Att efter en stöld, när man anträffas på bar gärning, med våld på person sätta sig till motvärn mot den som vill ta tillbaka det tillgripna'],
  [['Att tvinga någon att betala genom att hota med våld om en vecka','Ett sådant hot innebär inte trängande fara. Gärningen är utpressning enligt 9 kap. 4 §.'],
   ['Att tvinga någon att betala genom att hota med att avslöja en hemlighet','Ett hot om menligt meddelande är olaga tvång, och gärningen är utpressning enligt 9 kap. 4 §.'],
   ['Att ta en plånbok ur fickan på någon som sover på en parkbänk','Ingen har utsatts för våld eller hot, och gärningsmannen har inte försatt personen i vanmakt. Gärningen är stöld.']]);
@@ -6036,9 +6036,1804 @@ te(3,'En man tar i smyg ett gammalt, repigt passfoto ur sin före detta sambos p
  ['@ringa-stold','Också ringa stöld kräver att tillgreppet innebär ekonomisk skada.'],
  ['Inget brott, eftersom fotot saknar värde','Ett olovligt tillgrepp utan ekonomisk skada är egenmäktigt förfarande.']],'BrB 8:8 och 8:1')]);
 
+// ---------- Rekvisit för fler brott (2.13): BrB 3, 6, 8, 9, 12 och 17 kap. ----------
+const INTE=x=>'Det krävs inte. '+x;
+rk('v03-oaktsam-valdtakt',2,'Vilka rekvisit har oaktsam våldtäkt enligt lagtexten?','6 kap. 1 a §',
+ ['Gärningen är en sådan som avses i bestämmelsen om våldtäkt','Den andra personen deltar inte frivilligt','Gärningsmannen är grovt oaktsam beträffande att den andra personen inte deltar frivilligt'],
+ [['Gärningsmannen har uppsåt till att den andra personen inte deltar frivilligt','Med uppsåt är gärningen våldtäkt enligt 6 kap. 1 §.'],
+  ['Våld eller hot ska ha använts',INTE('Det avgörande är att personen inte deltar frivilligt.')],
+  ['Gärningsmannen är oaktsam, även om oaktsamheten inte är grov','Lagtexten kräver grov oaktsamhet.']]);
+rk('v03-sexuellt-overgrepp',2,'Vilka påståenden om sexuellt övergrepp stämmer med lagtexten?','6 kap. 2 §',
+ ['Brottet avser en annan sexuell handling än samlag och handlingar som är jämförliga med samlag','Den andra personen deltar inte frivilligt','Också den som förmår personen att själv företa handlingen omfattas'],
+ [['Våld eller hot ska ha använts',INTE('Det avgörande är att personen inte deltar frivilligt.')],
+  ['Handlingen ska med hänsyn till kränkningens allvar vara jämförlig med samlag','Då är gärningen våldtäkt enligt 6 kap. 1 §.'],
+  ['Ersättning ska ha lämnats för handlingen',INTE('Ersättning hör till köp av sexuell handling i 6 kap. 11 §.')]]);
+rk('v03-sexuellt-utnyttjande-av-barn',2,'Vilka påståenden om sexuellt utnyttjande av barn stämmer med lagtexten?','6 kap. 5 §',
+ ['Gärningen är en sådan som avses i bestämmelsen om våldtäkt mot barn','Brottet är med hänsyn till omständigheterna mindre grovt'],
+ [['Barnet ska ha fyllt femton år',INTE('Bestämmelsen gäller också gärningar mot barn under femton år.')],
+  ['Ersättning ska ha lämnats för handlingen',INTE('Ersättning hör till 6 kap. 9 §.')],
+  ['Den sexuella handlingen ska vara en annan än samlag eller en därmed jämförlig handling','Då är gärningen sexuellt övergrepp mot barn enligt 6 kap. 6 §.'],
+  ['Gärningsmannen ska själv vara under arton år',INTE('Någon åldersgräns för gärningsmannen finns inte i 6 kap. 5 §.')]]);
+rk('v03-sexuellt-overgrepp-mot-barn',2,'Vilka gärningar är sexuellt övergrepp mot barn enligt lagtexten?','6 kap. 6 §',
+ ['Att med ett barn under femton år genomföra en sexuell handling som inte är samlag eller jämförlig med samlag','Att genomföra en sådan handling med ett barn mellan femton och arton år som är avkomling till gärningsmannen','Att på ett otillbörligt sätt förmå ett barn under femton år att själv företa en sådan handling'],
+ [['Att ha samlag med ett barn under femton år','Det är våldtäkt mot barn enligt 6 kap. 4 §.'],
+  ['Att blotta sig för ett barn under femton år','Det är sexuellt ofredande mot barn enligt 6 kap. 10 §.'],
+  ['Att stämma träff med ett barn under femton år i syfte att begå ett sexualbrott','Det är kontakt för att träffa ett barn i sexuellt syfte enligt 6 kap. 10 a §.']]);
+rk('v15-family-samlag-med-avkomling',2,'Vilka påståenden om samlag med avkomling stämmer med lagtexten?','6 kap. 7 §',
+ ['Gärningen ska vara ett vaginalt samlag','Den andra ska vara gärningsmannens eget barn eller barnets avkomling','Den som har förmåtts till gärningen genom olaga tvång döms inte','Bestämmelsen gäller bara när gärningen inte är straffbar enligt de tidigare bestämmelserna i kapitlet'],
+ [['Också orala och anala samlag omfattas','Lagtexten anger bara vaginalt samlag.'],
+  ['Också samlag med ett styvbarn omfattas','Lagtexten anger eget barn eller dess avkomling.'],
+  ['Barnet ska vara under arton år',INTE('Bestämmelsen gäller också vuxna barn.')]]);
+rk('v15-family-samlag-med-syskon',2,'Vilka påståenden om samlag med syskon stämmer med lagtexten?','6 kap. 7 §',
+ ['Gärningen ska vara ett vaginalt samlag','Den andra ska vara gärningsmannens helsyskon','Den som har förmåtts till gärningen genom olaga tvång döms inte'],
+ [['Också samlag med ett halvsyskon omfattas','Lagtexten anger bara helsyskon.'],
+  ['Också samlag med ett styvsyskon omfattas','Lagtexten anger bara helsyskon.'],
+  ['Också andra sexuella handlingar än vaginalt samlag omfattas','Lagtexten anger bara vaginalt samlag.']]);
+rk('v03-utnyttjande-av-barn-for-sexuell-posering',2,'Vilka gärningar är utnyttjande av barn för sexuell posering enligt lagtexten?','6 kap. 8 §',
+ ['Att främja att ett barn under femton år utför eller medverkar i sexuell posering','Att utnyttja att ett barn under femton år utför eller medverkar i sexuell posering','Att försätta ett barn under femton år i en situation som innebär sexuell posering','Att begå en sådan gärning mot ett barn mellan femton och arton år, om poseringen är ägnad att skada barnets hälsa eller utveckling'],
+ [['Att sexuellt beröra ett barn under femton år','Det är sexuellt ofredande mot barn eller ett allvarligare sexualbrott mot barn.'],
+  ['Att begå en sådan gärning mot ett barn mellan femton och arton år, också när poseringen inte är ägnad att skada barnets hälsa eller utveckling','För barn som har fyllt femton år kräver lagtexten att poseringen är ägnad att skada barnets hälsa eller utveckling.']]);
+rk('v04-utnyttjande-av-barn-genom-kop-av-sexuell-handling',2,'Vilka påståenden om utnyttjande av barn genom köp av sexuell handling stämmer med lagtexten?','6 kap. 9 §',
+ ['Barnet har inte fyllt arton år','Barnet förmås att företa eller tåla en sexuell handling','Handlingen sker mot ersättning','Det räcker att ersättningen har utlovats','Det räcker att ersättningen har getts av någon annan än gärningsmannen'],
+ [['Barnet ska vara under femton år','Bestämmelsen gäller barn som inte har fyllt arton år.'],
+  ['Ersättningen ska ha betalats ut innan brottet är fullbordat','Det räcker att ersättningen har utlovats.']]);
+rk('v04-sexuellt-ofredande-mot-barn',2,'Vilka gärningar är sexuellt ofredande mot barn enligt lagtexten, när de inte är straffbara enligt de tidigare bestämmelserna i kapitlet?','6 kap. 10 §',
+ ['Att sexuellt beröra ett barn under femton år','Att förmå ett barn under femton år att företa eller medverka i någon handling med sexuell innebörd','Att blotta sig för ett barn under femton år på ett sätt som är ägnat att väcka obehag'],
+ [['Att ha samlag med ett barn under femton år','Det är våldtäkt mot barn enligt 6 kap. 4 §.'],
+  ['Att stämma träff med ett barn under femton år i syfte att begå ett sexualbrott','Det är kontakt för att träffa ett barn i sexuellt syfte enligt 6 kap. 10 a §.'],
+  ['Att betala en sjuttonåring för en sexuell handling','Det är utnyttjande av barn genom köp av sexuell handling enligt 6 kap. 9 §.']]);
+rk('v04-kontakt-for-att-traffa-ett-barn-i-sexuellt-syfte',2,'Vilka rekvisit har kontakt för att träffa ett barn i sexuellt syfte enligt lagtexten?','6 kap. 10 a §',
+ ['Barnet är under femton år','Gärningsmannen föreslår en träff eller stämmer träff med barnet','Syftet är att mot barnet begå något av de sexualbrott som räknas upp i bestämmelsen'],
+ [['Träffen ska ha ägt rum',INTE('Det räcker att en träff föreslås eller stäms.')],
+  ['Kontakten ska ha tagits över internet',INTE('Lagtexten anger inte hur kontakten ska tas.')],
+  ['Gärningsmannen ska dessutom ha vidtagit en åtgärd för att träffen ska bli av, till exempel köpt en biljett',INTE('Lagtexten anger att det räcker att föreslå en träff eller stämma träff.')]]);
+rk('v03-kop-av-sexuell-tjanst',2,'Vilka påståenden om köp av sexuell handling stämmer med lagtexten?','6 kap. 11 §',
+ ['En person förmås att mot ersättning företa eller tåla en sexuell handling','Det huvudsakliga syftet är att delta i handlingen eller att få den förevisad','Det räcker att ersättningen har utlovats','Det räcker att ersättningen har getts av någon annan'],
+ [['Också den som tar emot ersättningen döms enligt bestämmelsen','Bestämmelsen gäller den som förmår en person att företa eller tåla handlingen mot ersättning.'],
+  ['Köparen ska själv ha fysisk kontakt med personen',INTE('Också den som får handlingen förevisad omfattas.')]]);
+rk('v03-koppleri',2,'Vilka gärningar är koppleri enligt lagtexten?','6 kap. 12 §',
+ ['Att främja att en person förmås att mot ersättning företa eller tåla sexuella handlingar','Att på ett otillbörligt sätt ekonomiskt utnyttja att en person förmås att mot ersättning företa eller tåla sexuella handlingar','Att som hyresvärd få veta att lägenheten helt eller till väsentlig del används för sexuella handlingar mot ersättning och inte göra vad som skäligen kan begäras för att få upplåtelsen att upphöra, om verksamheten fortsätter'],
+ [['Att själv förmå en person att mot ersättning företa en sexuell handling för att delta i den','Det är köp av sexuell handling enligt 6 kap. 11 §.'],
+  ['Att själv mot ersättning företa sexuella handlingar','Det är inte straffbart enligt 6 kap. 12 §.'],
+  ['Att genom vilseledande rekrytera en person i syfte att hon ska exploateras för sexuella ändamål','Det är människohandel enligt 4 kap. 1 a §.']]);
+rk('v04-grovt-fordringsbedrageri',2,'Vilka rekvisit har grovt fordringsbedrägeri enligt lagtexten?','9 kap. 3 a §',
+ ['Betalningsuppmaningar riktas till en vidare krets','Syftet är att vilseleda till en handling som innebär vinning för gärningsmannen och skada för mottagaren','Förfarandet har avsett betydande värde'],
+ [['Någon av mottagarna ska ha betalat',INTE('Brottet är fullbordat när uppmaningarna har riktats till en vidare krets.')],
+  ['En enda betalningsuppmaning till en enda mottagare räcker','Lagtexten kräver att uppmaningarna riktas till en vidare krets.'],
+  ['Uppmaningarna ska ha skickats med post',INTE('Lagtexten anger inte hur uppmaningarna ska skickas.')]]);
+rk('v05-olovlig-befattning-med-betalningsverktyg',2,'Vilka gärningar är olovlig befattning med betalningsverktyg enligt lagtexten?','9 kap. 3 c §',
+ ['Att olovligen införskaffa ett betalningsverktyg','Att för bedräglig användning förvanska ett betalningsverktyg','Att för bedräglig användning framställa ett falskt betalningsverktyg','Att använda ett olovligen införskaffat, förvanskat eller falskt betalningsverktyg'],
+ [['Att låna ut sitt eget bankkort till en vän','Det räknas inte upp i 9 kap. 3 c §.'],
+  ['Att betala med sitt eget kort trots att pengarna på kontot inte räcker','Det räknas inte upp i 9 kap. 3 c §. Kortet är varken olovligen införskaffat, förvanskat eller falskt.']]);
+rk('v04-foretagskapning',2,'Vilka rekvisit har företagskapning enligt lagtexten?','9 kap. 3 d §',
+ ['Gärningsmannen använder olovligen en juridisk persons identitetsuppgifter','Det sker genom att gärningsmannen utger sig för att företräda den juridiska personen','Syftet är att bereda sig själv eller någon annan vinning','Handlandet ger upphov till skada eller olägenhet för den som uppgifterna gäller'],
+ [['Också användning av en fysisk persons identitetsuppgifter omfattas','Det är olovlig identitetsanvändning enligt 4 kap. 6 b §.'],
+  ['Vinningen ska faktiskt ha uppkommit',INTE('Det räcker med syftet att bereda vinning.')],
+  ['Skadan ska vara ekonomisk',INTE('Också olägenhet räcker.')]]);
+rk('v03-utpressning',1,'Vilka rekvisit har utpressning enligt lagtexten?','9 kap. 4 §',
+ ['Olaga tvång','Någon förmås till en handling eller underlåtenhet','Vinning för gärningsmannen','Skada för den tvingade eller någon i vars ställe denne är'],
+ [['Vilseledande','Vilseledande är medlet vid bedrägeri enligt 9 kap. 1 §.'],
+  ['Hot som innebär trängande fara','Då är gärningen rån enligt 8 kap. 5 §.'],
+  ['Utnyttjande av någons trångmål','Det är ett rekvisit för ocker enligt 9 kap. 5 §.']]);
+rk('v03-haleri',2,'Vilka gärningar är häleri enligt lagtexten?','9 kap. 6 §',
+ ['Att på ett sätt som är ägnat att försvåra ett återställande ta befattning med något som är frånhänt annan genom brott','Att bereda sig otillbörlig vinning av annans brottsliga förvärv','Att genom krav, överlåtelse eller på annat liknande sätt hävda en fordran som har kommit till genom brott','Att i näringsverksamhet, på ett sätt som är ägnat att försvåra ett återställande, förvärva något som skäligen kan antas vara frånhänt annan genom brott'],
+ [['Att dölja den som har begått brottet','Det är skyddande av brottsling enligt 17 kap. 11 §.'],
+  ['Att köpa en sak till marknadspris utan någon anledning att misstänka brott','Den som varken insåg eller hade skälig anledning att anta att brott förelåg begår inget hälerbrott.'],
+  ['Att låta bli att anmäla ett fynd till polisen','Det är fyndförseelse, inte häleri.']]);
+rk('v03-haleriforseelse',2,'När döms det för häleriförseelse enligt lagtexten?','9 kap. 7 §',
+ ['När ett häleri eller utförselhäleri är ringa','När någon utanför näringsverksamhet, på ett sätt som är ägnat att försvåra ett återställande, förvärvar eller tar emot något som skäligen kan antas vara frånhänt annan genom brott','När någon i de fall som avses i häleribestämmelsens första stycke inte insåg men hade skälig anledning att anta att brott förelåg'],
+ [['När någon i näringsverksamhet förvärvar något som skäligen kan antas vara frånhänt annan genom brott','Det är häleri enligt 9 kap. 6 § andra stycket, om brottet inte är ringa.'],
+  ['När någon köper en sak utan någon anledning att misstänka brott','Då finns varken uppsåt eller oaktsamhet, och gärningen är inget brott.'],
+  ['När någon döljer den som har begått brottet','Det är skyddande av brottsling enligt 17 kap. 11 §.']]);
+rk('v04-utforselhaleri',2,'Vilka rekvisit har utförselhäleri enligt lagtexten?','9 kap. 6 a §',
+ ['Gärningsmannen tar befattning med något som skäligen kan antas vara frånhänt annan genom brott','Befattningen sker på ett sätt som är ägnat att försvåra ett återställande','Syftet är att föra egendomen ut ur landet'],
+ [['Egendomen ska ha lämnat landet',INTE('Det räcker med syftet att föra ut den.')],
+  ['Gärningsmannen ska ha vetat säkert att egendomen var stulen',INTE('Det räcker att egendomen skäligen kan antas vara frånhänt annan genom brott.')],
+  ['Egendomen ska vara ett fordon',INTE('Lagtexten gäller all egendom.')]]);
+rk('v05-oredligt-forfarande',2,'Vilka rekvisit har oredligt förfarande enligt lagtexten?','9 kap. 8 §',
+ ['Ett vilseledande','Någon förmås till en handling eller underlåtenhet','Skada för den vilseledde eller någon i vars ställe denne är'],
+ [['Vinning för gärningsmannen',INTE('Det är skillnaden mot bedrägeri enligt 9 kap. 1 §.')],
+  ['Olaga tvång','Tvång är medlet vid utpressning enligt 9 kap. 4 §.'],
+  ['Betydande värde','Det är ett rekvisit för grovt fordringsbedrägeri enligt 9 kap. 3 a §.']]);
+rk('v05-svindleri',2,'Vilka rekvisit har svindleri enligt första stycket i bestämmelsen?','9 kap. 9 §',
+ ['En vilseledande uppgift','Uppgiften offentliggörs eller sprids på annat sätt bland allmänheten','Syftet är att påverka priset på en vara, ett värdepapper eller någon annan egendom'],
+ [['Priset ska faktiskt ha påverkats',INTE('Det räcker med syftet att påverka priset.')],
+  ['Uppgiften ska ha lämnats till en enda köpare vid en förhandling','Lagtexten kräver att uppgiften sprids bland allmänheten.'],
+  ['Gärningsmannen ska ha gjort en vinst',INTE('Vinning är inget rekvisit i 9 kap. 9 §.')]]);
+rk('v05-ockerpantning',2,'Vad kan en ockerpantning avse enligt lagtexten, när det tas emot för att användas som påtryckningsmedel vid krav?','9 kap. 10 §',
+ ['En handling som är falsk','En handling som är upprättad för skens skull','En handling som annars är oriktig','En check utan täckning'],
+ [['En pant i lös egendom som är värd mer än skulden','Det räknas inte upp i 9 kap. 10 §.'],
+  ['Ett löfte om ränta som står i uppenbart missförhållande till lånet','Det är ocker enligt 9 kap. 5 §.']]);
+rk('v05-angrepp-mot-tjansteman',2,'Vilka gärningar är angrepp mot tjänsteman enligt lagtexten, när de har samband med tjänstemannens myndighetsutövning?','17 kap. 2 §',
+ ['Att angripa en tjänstemans närstående genom en brottslig gärning','Att angripa tjänstemannen genom en annan brottslig gärning än våld eller hot om brottslig gärning mot tjänstemannen','Att angripa tjänstemannen genom en annan otillbörlig gärning som medför lidande, skada eller annan olägenhet','Att hota tjänstemannen med en sådan otillbörlig gärning'],
+ [['Att slå tjänstemannen','Våld mot tjänstemannen själv är våld eller hot mot tjänsteman enligt 17 kap. 1 §.'],
+  ['Att kalla tjänstemannen något nedsättande','Det är förolämpning mot tjänsteman enligt 17 kap. 3 §.'],
+  ['Att sakligt kritisera tjänstemannens beslut i en insändare','Saklig kritik är varken en brottslig eller en otillbörlig gärning.']]);
+rk('forolampning-tjansteman',1,'Vilka rekvisit har förolämpning mot tjänsteman enligt lagtexten?','17 kap. 3 §',
+ ['Angreppet sker vid tjänstemannens myndighetsutövning eller för att tvinga fram, hindra eller hämnas för en åtgärd vid myndighetsutövningen','Angreppet sker genom beskyllning, nedsättande uttalande eller förödmjukande beteende','Gärningen är ägnad att kränka tjänstemannens självkänsla eller värdighet'],
+ [['Tjänstemannen ska faktiskt ha känt sig kränkt',INTE('Det räcker att gärningen är ägnad att kränka.')],
+  ['Uttalandet ska ha fällts inför andra personer',INTE('Lagtexten ställer inget sådant krav.')],
+  ['Angreppet ska innefatta hot om brottslig gärning','Då är gärningen våld eller hot mot tjänsteman enligt 17 kap. 1 §.']]);
+rk('valdsamt-motstand',1,'Vilka gärningar är våldsamt motstånd enligt lagtexten, när de riktas mot en tjänsteman vid myndighetsutövning?','17 kap. 4 §',
+ ['Att sätta sig till motvärn','Att annars med våld försöka hindra tjänstemannen'],
+ [['Att utan våld vägra följa tjänstemannens uppmaning','Lagtexten kräver motvärn eller annat våld.'],
+  ['Att springa från platsen','Att springa sin väg är varken motvärn eller våld.'],
+  ['Att göra sig tung och låta sig bäras','Passivt motstånd är varken motvärn eller våld.'],
+  ['Att angripa tjänstemannen med slag','Det är våld mot tjänsteman enligt 17 kap. 1 §. Våldsamt motstånd gäller bara andra fall.']]);
+rk('v03-framjande-av-flykt',2,'Vilka gärningar är främjande av rymning eller flykt enligt lagtexten?','17 kap. 12 a §',
+ ['Att hjälpa den som är intagen, häktad eller tagen i förvar att komma lös','Att hjälpa någon som annars med laga rätt är berövad friheten att komma lös','Att efter att en frihetsberövad person har avvikit främja flykten genom att dölja personen'],
+ [['Att själv rymma från en kriminalvårdsanstalt','Det är rymning enligt 17 kap. 12 §.'],
+  ['Att dölja en brottsling som aldrig har varit frihetsberövad','Det är skyddande av brottsling enligt 17 kap. 11 §.'],
+  ['Att besöka en intagen i anstalt','Ett besök hjälper inte den intagne att komma lös.']]);
+rk('v15-cover-overtradelse-av-myndighets-bud',2,'Vilka gärningar är överträdelse av myndighets bud enligt lagtexten?','17 kap. 13 §',
+ ['Att olovligen rubba, skada eller annars förfoga över egendom som är utmätt eller tagen i beslag','Att skada eller ta bort en myndighets anslag eller försegling','Att annars olovligen öppna det som en myndighet har stängt till'],
+ [['Att vägra en förrättningsman det tillträde som han eller hon har rätt att kräva','Det är hindrande av förrättning enligt andra stycket.'],
+  ['Att låta bli att betala en skuld som Kronofogdemyndigheten driver in','Det räknas inte upp i 17 kap. 13 §.'],
+  ['Att med våld hindra en tjänsteman vid en förrättning','Det är våld mot tjänsteman eller våldsamt motstånd enligt 17 kap. 1 och 4 §§.']]);
+rk('v03-foregivande-av-allman-stallning',2,'Vilka gärningar är föregivande av allmän ställning enligt lagtexten?','17 kap. 15 §',
+ ['Att obehörigen ge sig ut för att utöva myndighet','Att obehörigen bära uniform, märke eller annat tjänstetecken som ger sken av att bäraren tillhör försvarsmakten','Att obehörigen bära uniform, märke eller annat tjänstetecken som ger sken av att bäraren tillhör en annan kår i det allmännas tjänst'],
+ [['Att ge sig ut för att vara läkare','En läkare utövar inte myndighet i den mening som avses i 17 kap. 15 §. Andra bestämmelser kan gälla.'],
+  ['Att ge sig ut för att vara anställd på ett privat företag','Det räknas inte upp i 17 kap. 15 §.'],
+  ['Att använda en annan persons identitetsuppgifter','Det är olovlig identitetsanvändning enligt 4 kap. 6 b §.']]);
+rk('v05-otillborligt-verkande-vid-rostning',2,'Vilka gärningar är otillbörligt verkande vid röstning enligt lagtexten?','17 kap. 8 §',
+ ['Att söka hindra omröstningen','Att söka förvanska omröstningens utgång','Att annars otillbörligen inverka på omröstningen'],
+ [['Att ta emot en otillbörlig förmån för att rösta på ett visst sätt','Det är tagande av otillbörlig förmån vid röstning enligt andra stycket.'],
+  ['Att obehörigen försöka ta reda på hur någon har röstat','Det är brott mot rösthemlighet enligt 17 kap. 9 §.'],
+  ['Att offentligt uppmana andra att rösta på ett visst parti','Det är inte ett otillbörligt sätt att inverka på omröstningen.']]);
+rk('v06-tagande-av-otillborlig-forman-vid-rostning',2,'Vilka handlingar är tagande av otillbörlig förmån vid röstning, när förmånen avser att rösta på ett visst sätt eller att inte rösta i ett allmänt ärende?','17 kap. 8 §',
+ ['Att ta emot en otillbörlig förmån','Att godta ett löfte om en otillbörlig förmån','Att begära en otillbörlig förmån'],
+ [['Att erbjuda någon annan en förmån för att rösta på ett visst sätt','Lagtexten om tagande av förmån gäller den som tar emot, godtar ett löfte om eller begär förmånen.'],
+  ['Att rösta blankt','Det räknas inte upp i 17 kap. 8 §.'],
+  ['Att obehörigen försöka ta reda på hur någon har röstat','Det är brott mot rösthemlighet enligt 17 kap. 9 §.']]);
+rk('v03-vallande-till-annans-dod',1,'Vilka påståenden om vållande till annans död stämmer med lagtexten?','3 kap. 7 §',
+ ['Dödsfallet orsakas av oaktsamhet','Om brottet är ringa döms till böter','Vid bedömningen av om brottet är grovt beaktas särskilt om gärningen har innefattat ett medvetet risktagande av allvarligt slag'],
+ [['Oaktsamheten ska vara grov för att gärningen ska vara brott',INTE('Lagtexten anger oaktsamhet. Grov oaktsamhet krävs för framkallande av fara för annan i 9 §.')],
+  ['Gärningsmannen ska ha haft uppsåt att skada','Med uppsåt att skada kan gärningen vara misshandel i förening med vållande till annans död.'],
+  ['Brottet förutsätter att gärningsmannen var påverkad av alkohol',INTE('Påverkan är en omständighet som kan göra brottet grovt.')]]);
+rk('v03-vallande-till-kroppsskada-eller-sjukdom',1,'Vilka rekvisit har vållande till kroppsskada eller sjukdom enligt lagtexten?','3 kap. 8 §',
+ ['Gärningsmannen orsakar skadan eller sjukdomen av oaktsamhet','En annan person får en kroppsskada eller sjukdom','Skadan eller sjukdomen är inte ringa'],
+ [['Gärningsmannen har uppsåt att skada','Med uppsåt är gärningen misshandel enligt 3 kap. 5 §.'],
+  ['Det räcker att den andra personen får smärta','Lagtexten anger kroppsskada eller sjukdom. Smärta räknas inte upp i 3 kap. 8 §.'],
+  ['Det räcker att den andra personen utsätts för fara för skada','Fara utan skada bedöms enligt 3 kap. 9 §, som kräver grov oaktsamhet.']]);
+rk('v03-framkallande-av-fara-for-annan',1,'Vilka rekvisit har framkallande av fara för annan enligt lagtexten?','3 kap. 9 §',
+ ['Grov oaktsamhet','Någon annan utsätts för livsfara','Någon annan utsätts för fara för svår kroppsskada','Någon annan utsätts för fara för allvarlig sjukdom'],
+ [['Någon ska ha skadats',INTE('Det räcker att någon utsätts för faran.')],
+  ['Det räcker med oaktsamhet som inte är grov','Lagtexten kräver grov oaktsamhet.'],
+  ['Fara för skada på egendom','Det räknas inte upp i 3 kap. 9 §.']]);
+rk('v04-arbetsmiljobrott',2,'Vilka påståenden om arbetsmiljöbrott stämmer med lagtexten?','3 kap. 10 §',
+ ['Brottet förutsätter ett brott enligt 3 kap. 7–9 §§, alltså vållande till annans död, vållande till kroppsskada eller sjukdom eller framkallande av fara för annan','Brottet ska ha begåtts genom att någon har åsidosatt vad som enligt arbetsmiljölagen ålegat honom eller henne','Åsidosättandet kan ha skett uppsåtligen eller av oaktsamhet'],
+ [['Någon ska alltid ha dött eller skadats',INTE('Också framkallande av fara för annan enligt 9 § kan vara arbetsmiljöbrott.')],
+  ['Bara arbetsgivaren själv kan dömas','Lagtexten gäller den som har åsidosatt vad som ålegat honom eller henne enligt arbetsmiljölagen.'],
+  ['Varje överträdelse av arbetsmiljölagen är arbetsmiljöbrott','Det krävs att ett brott enligt 3 kap. 7–9 §§ har begåtts genom åsidosättandet.']]);
+rk('skadegorelse',1,'Vilka rekvisit har skadegörelse enligt lagtexten?','12 kap. 1 §',
+ ['Egendom förstörs eller skadas','Det sker till men för någon annans rätt till egendomen'],
+ [['Gärningsmannen tar egendomen med sig','Den som tar egendom för att tillägna sig den begår ett tillgreppsbrott.'],
+  ['Skadan ska överstiga ett visst värde',INTE('Skadans storlek har betydelse för om brottet är ringa.')],
+  ['Gärningen ska ha skett på allmän plats',INTE('Platsen saknar betydelse.')],
+  ['Egendomen ska vara lös egendom',INTE('Också fast egendom, till exempel en byggnad, kan skadas.')]]);
+rk('v03-averkan',1,'Vad kan en åverkan avse enligt lagtexten, när det tas olovligen i skog eller mark och brottet är ringa?','12 kap. 2 a §',
+ ['Växande träd eller gräs','Träd som har fällts av vinden','Sten, grus eller torv som inte är bearbetat','Ris, grenar, näver eller bark från växande träd'],
+ [['Ved som markägaren har huggit och staplat','Staplad ved är bearbetad. Den som tar den begår stöld eller ringa stöld.'],
+  ['Redskap som har lämnats kvar i skogen','Redskap räknas inte upp i 12 kap. 2 a §. Den som tar dem begår ett tillgreppsbrott.']]);
+rk('v03-tillgrepp-av-fortskaffningsmedel',1,'Vilka rekvisit har tillgrepp av fortskaffningsmedel enligt lagtexten?','8 kap. 7 §',
+ ['Gärningsmannen tar och brukar fortskaffningsmedlet','Det sker olovligen','Det gäller ett motorfordon eller något annat motordrivet fortskaffningsmedel','Fortskaffningsmedlet tillhör någon annan'],
+ [['Gärningsmannen har uppsåt att behålla det','Med tillägnelseuppsåt är gärningen stöld. Tillgrepp av fortskaffningsmedel gäller när gärningen inte är straffbar som stöld eller rån.'],
+  ['Också en cykel utan motor omfattas','Lagtexten anger motordrivna fortskaffningsmedel. Att olovligen ta och bruka en cykel är egenmäktigt förfarande.'],
+  ['Fortskaffningsmedlet ska ha varit låst',INTE('Lagtexten ställer inget sådant krav.')]]);
+rk('v03-sjalvtakt',2,'Vilka påståenden om självtäkt stämmer med lagtexten?','8 kap. 9 §',
+ ['Gärningsmannen vidtar en sådan åtgärd som avses i bestämmelsen om egenmäktigt förfarande','Åtgärden vidtas för att gärningsmannen själv ska ta sig rätt'],
+ [['Gärningsmannen har uppsåt att tillägna sig något som han eller hon inte har rätt till','Då kan gärningen vara stöld. Självtäkt gäller den som vill ta sig rätt.'],
+  ['Våld på person ska ha använts',INTE('Lagtexten ställer inget sådant krav.')],
+  ['Den som har rätt till en sak får alltid ta tillbaka den själv','Den som själv tar sig rätt genom en åtgärd som avses i 8 kap. 8 § döms för självtäkt.'],
+  ['Brottet kan bara begås mot en närstående',INTE('Lagtexten ställer inget sådant krav.')]]);
+rk('v03-olovlig-energiavledning',1,'Vad kan en olovlig energiavledning avse enligt lagtexten?','8 kap. 10 §',
+ ['Elektrisk kraft','Värmeenergi ur ett rörledningssystem för uppvärmning','Värmeenergi till ett rörledningssystem för kylning'],
+ [['Bensin ur en bils tank','Bensin är en sak. Den som tar den begår stöld eller ringa stöld.'],
+  ['Vatten ur en kommunal vattenledning','Vatten räknas inte upp i 8 kap. 10 §.'],
+  ['Ved ur en vedbod','Ved är en sak. Den som tar den begår stöld eller ringa stöld.']]);
+
+// ---------- Rekvisit för fler brott (2.13): BrB 4 kap. och knivlagen ----------
+rk('v03-olaga-frihetsberovande',1,'På vilka sätt kan ett olaga frihetsberövande begås enligt lagtexten?','4 kap. 2 §',
+ ['Att föra bort någon','Att spärra in någon','Att på annat sätt beröva någon friheten'],
+ [['Att föra bort någon med uppsåt att öva utpressning','Med det uppsåtet är gärningen människorov enligt 4 kap. 1 §.'],
+  ['Att tvinga någon att göra något genom hot om brottslig gärning, utan att friheten berövas','Det är olaga tvång enligt 4 kap. 4 §.'],
+  ['Att följa efter någon på gatan','Den som följs efter är inte berövad friheten. Gärningen kan vara ofredande.']]);
+rk('v15-family-aktenskapstvang',2,'Med vilka medel kan ett äktenskapstvång begås mot en vuxen enligt lagtexten?','4 kap. 4 c §',
+ ['Olaga tvång','Utnyttjande av utsatt belägenhet','Vilseledande om att ett äktenskap ingås','Vilseledande om förutsättningarna för äktenskapets upplösning'],
+ [['Övertalning utan tvång, utnyttjande eller vilseledande','Övertalning räknas inte upp i 4 kap. 4 c § när personen har fyllt arton år.'],
+  ['Löfte om en gåva','Det räknas inte upp i 4 kap. 4 c §.'],
+  ['Utnyttjande av någons lättsinne','Lättsinne är ett rekvisit för ocker i 9 kap. 5 §.']]);
+rk('v15-family-barnaktenskapsbrott',2,'Vilka påståenden om barnäktenskapsbrott stämmer med lagtexten?','4 kap. 4 c §',
+ ['Brottet gäller en person som inte har fyllt arton år','Det räcker att gärningsmannen förmår barnet att ingå äktenskapet, utan tvång eller vilseledande','Det räcker att gärningsmannen tillåter barnet att ingå äktenskapet','Också en äktenskapsliknande förbindelse enligt regler som gäller inom en grupp omfattas','Det räcker att gärningsmannen är oaktsam i fråga om barnets ålder'],
+ [['Olaga tvång ska alltid ha använts',INTE('För barn räcker det att förmå eller tillåta.')],
+  ['Barnet ska vara under femton år','Bestämmelsen gäller den som inte har fyllt arton år.'],
+  ['Äktenskapet ska ha ingåtts i Sverige',INTE('Lagtexten gäller äktenskap som är giltigt i någon av de stater som anges.')]]);
+rk('v15-family-aktenskapsresebrott',2,'Vilka rekvisit har äktenskapsresebrott mot en vuxen enligt lagtexten?','4 kap. 4 d §',
+ ['Personen förmås att resa till en annan stat än den där han eller hon bor','Det sker genom olaga tvång, utnyttjande av utsatt belägenhet eller vilseledande','Syftet är att personen där ska utsättas för äktenskapstvång'],
+ [['Äktenskapet ska ha ingåtts',INTE('Det räcker att personen förmås att resa i det syftet.')],
+  ['Resan ska gå till ett land utanför Europeiska unionen',INTE('Lagtexten anger en annan stat än den där personen bor.')],
+  ['Gärningsmannen ska själv följa med på resan',INTE('Lagtexten ställer inget sådant krav.')]]);
+rk('v15-family-aktenskapsresebrott-mot-barn',2,'Vilka påståenden om äktenskapsresebrott mot barn stämmer med lagtexten?','4 kap. 4 d §',
+ ['Brottet gäller en person som inte har fyllt arton år','Det räcker att gärningsmannen förmår eller tillåter barnet att resa, utan tvång eller vilseledande','Resan ska gå till en annan stat än den där barnet bor','Syftet ska vara att barnet ska utsättas för en sådan gärning som anges i bestämmelsen om barnäktenskapsbrott','Det räcker att gärningsmannen är oaktsam i fråga om barnets ålder'],
+ [['Olaga tvång ska alltid ha använts',INTE('För barn räcker det att förmå eller tillåta.')],
+  ['Äktenskapet ska ha ingåtts',INTE('Det räcker att barnet förmås eller tillåts att resa i det syftet.')]]);
+rk('v15-hedersfortryck',2,'Vilka rekvisit har hedersförtryck enligt lagtexten?','4 kap. 4 e §',
+ ['Gärningarna är brott enligt 3–6 eller 12 kap. brottsbalken eller 24 § lagen om kontaktförbud, eller straffbara förstadier till sådana brott','Ett motiv har varit att bevara eller återupprätta en persons, familjs, släkts eller annan liknande grupps heder','Var och en av gärningarna har utgjort led i en upprepad kränkning av personens integritet','Gärningarna har varit ägnade att allvarligt skada personens självkänsla'],
+ [['Gärningsmannen och den utsatta ska vara närstående',INTE('Det är ett rekvisit för grov fridskränkning i 4 kap. 4 a §, inte för hedersförtryck.')],
+  ['Hedern ska ha varit det enda motivet','Lagtexten anger att ett motiv ska ha varit att bevara eller återupprätta hedern.'],
+  ['Den utsatta ska vara en kvinna',INTE('Lagtexten gäller gärningar mot en person.')]]);
+rk('v03-grov-kvinnofridskrankning',2,'Vad krävs, utöver rekvisiten för grov fridskränkning, för att gärningarna ska vara grov kvinnofridskränkning enligt lagtexten?','4 kap. 4 a §',
+ ['Gärningarna har begåtts av en man mot en kvinna','Han är eller har varit gift med henne, eller bor eller har bott tillsammans med henne under äktenskapsliknande förhållanden'],
+ [['Paret ska ha gemensamma barn',INTE('Lagtexten ställer inget sådant krav.')],
+  ['Det räcker att de är ett par utan att ha bott tillsammans','Lagtexten kräver äktenskap eller samboende. Annars kan gärningarna vara grov fridskränkning.'],
+  ['Minst en av gärningarna ska vara ett grovt brott',INTE('Lagtexten ställer inget sådant krav.')],
+  ['Förhållandet ska bestå när gärningarna begås',INTE('Också den som har varit gift eller har bott tillsammans med kvinnan omfattas.')]]);
+rk('v15-oskuldskontroll',2,'Vilka rekvisit har oskuldskontroll enligt lagtexten?','4 kap. 4 f §',
+ ['Gärningsmannen undersöker någon annans kvinnliga könsorgan','Syftet är att bedöma om personen har haft, eller framstår som att ha haft, vaginalt samlag eller deltagit i jämförbara penetrerande sexuella handlingar','Bedömningen kan göras för egen eller annans del'],
+ [['Undersökningen ska ha skett mot personens vilja',INTE('Lagtexten ställer inget sådant krav.')],
+  ['Gärningsmannen ska vara legitimerad hälso- och sjukvårdspersonal',INTE('Lagtexten gäller den som undersöker.')],
+  ['Ett intyg ska ha utfärdats',INTE('Att intyga är ett eget brott enligt 4 kap. 4 g §.')]]);
+rk('v15-intygande-av-sexuell-oskuld',2,'Vilka påståenden om intygande av sexuell oskuld stämmer med lagtexten?','4 kap. 4 g §',
+ ['Intygandet kan vara skriftligt','Intygandet kan vara muntligt','Intygandet sker med hänvisning till det kvinnliga könsorganets beskaffenhet','Det är straffbart att intyga att någon har haft vaginalt samlag','Det är straffbart att intyga att någon inte har haft vaginalt samlag'],
+ [['Intyget ska ha utfärdats mot betalning',INTE('Lagtexten ställer inget sådant krav.')],
+  ['Bara läkare kan begå brottet',INTE('Lagtexten gäller den som intygar.')]]);
+rk('v03-olovlig-identitetsanvandning',1,'Vilka rekvisit har olovlig identitetsanvändning enligt lagtexten?','4 kap. 6 b §',
+ ['Gärningsmannen använder olovligen en annan persons identitetsuppgifter','Gärningsmannen utger sig för att vara den personen','Det ger upphov till skada eller olägenhet för den personen'],
+ [['Gärningsmannen ska ha gjort en ekonomisk vinst',INTE('Vinning är inget rekvisit i 4 kap. 6 b §.')],
+  ['Identitetsuppgifterna ska ha kommit över genom brott',INTE('Lagtexten kräver att användningen är olovlig.')],
+  ['Uppgifterna ska gälla ett företag','Att utge sig för att företräda en juridisk person är företagskapning enligt 9 kap. 3 d §.']]);
+rk('olaga-intrang',1,'Var kan ett olaga intrång begås enligt lagtexten, när platsen inte är någons bostad eller hör till en bostad?','4 kap. 6 §',
+ ['I en byggnad','På ett fartyg','På en gårdsplan','På en annan liknande plats'],
+ [['I någon annans bostad','Det är hemfridsbrott enligt första stycket.'],
+  ['I en trädgård som tillhör en bostad','Det är hemfridsbrott enligt första stycket.'],
+  ['På en åker','En åker är inte en sådan plats som avses i 4 kap. 6 §. Gärningen kan vara tagande av olovlig väg.']]);
+rk('ofredande',1,'På vilka sätt kan ett ofredande begås enligt lagtexten, när gärningen är ägnad att kränka den utsattes frid på ett kännbart sätt?','4 kap. 7 §',
+ ['Att fysiskt antasta någon','Att utsätta någon för störande kontakter','Att utsätta någon för annat hänsynslöst agerande'],
+ [['Att hota någon med brottslig gärning så att personen blir allvarligt rädd','Det är olaga hot enligt 4 kap. 5 §.'],
+  ['Att tillfoga någon smärta','Det är misshandel enligt 3 kap. 5 §.'],
+  ['Att sprida en nakenbild på någon','Det är olaga integritetsintrång enligt 4 kap. 6 c §.']]);
+rk('v15-uppmaning-till-sjalvmord',2,'Vilka påståenden om uppmaning till självmord stämmer med lagtexten?','4 kap. 7 a §',
+ ['Gärningsmannen uppmanar någon att begå självmord eller utövar på annat liknande sätt psykisk påverkan','Gärningen ska vara ägnad att medföra en inte obetydlig fara för självmord','Om gärningen är mindre allvarlig döms inte till ansvar'],
+ [['Personen ska ha försökt ta sitt liv',INTE('Det räcker att gärningen är ägnad att medföra fara för en sådan handling.')],
+  ['Uppmaningen ska ha framförts offentligt',INTE('Lagtexten ställer inget sådant krav.')],
+  ['Också uppmaningar att skada sig själv utan att ta sitt liv omfattas','Lagtexten gäller uppmaning att begå självmord.']]);
+rk('v03-brytande-av-post-eller-telehemlighet',2,'Vilka rekvisit har brytande av post- eller telehemlighet enligt lagtexten?','4 kap. 8 §',
+ ['Gärningsmannen bereder sig olovligen tillgång till ett meddelande','Meddelandet förmedlas av ett post- eller telebefordringsföretag','Meddelandet förmedlas som postförsändelse eller i ett elektroniskt kommunikationsnät'],
+ [['Meddelandet ska ha spridits vidare',INTE('Det räcker att bereda sig tillgång till det.')],
+  ['Också ett brev som mottagaren redan har fått och lagt i en låst låda omfattas','Då förmedlas brevet inte längre. Gärningen är intrång i förvar enligt 4 kap. 9 §.'],
+  ['Gärningsmannen ska vara anställd vid befordringsföretaget',INTE('Lagtexten ställer inget sådant krav.')]]);
+rk('v03-intrang-i-forvar',2,'Vilka gärningar är intrång i förvar enligt lagtexten, när de inte är brytande av post- eller telehemlighet?','4 kap. 9 §',
+ ['Att olovligen bryta ett brev','Att olovligen bereda sig tillgång till något som förvaras förseglat','Att olovligen bereda sig tillgång till något som förvaras under lås','Att olovligen bereda sig tillgång till något som annars förvaras tillslutet'],
+ [['Att läsa ett öppet vykort som ligger framme på ett bord','Vykortet är varken förseglat, låst eller tillslutet.'],
+  ['Att olovligen gå in i någons bostad','Det är hemfridsbrott enligt 4 kap. 6 §.'],
+  ['Att olovligen bereda sig tillgång till uppgifter i en dator','Det är dataintrång enligt 4 kap. 9 c §.']]);
+rk('v03-olovlig-avlyssning',2,'Vad kan en olovlig avlyssning avse enligt lagtexten, när den görs i hemlighet med ett tekniskt hjälpmedel för återgivning av ljud?','4 kap. 9 a §',
+ ['Tal i enrum','Samtal mellan andra','Förhandlingar vid ett sammanträde som allmänheten inte har tillträde till och som gärningsmannen inte själv deltar i'],
+ [['Ett samtal som gärningsmannen själv deltar i','Den som själv deltar i samtalet omfattas inte av 4 kap. 9 a §.'],
+  ['Ett offentligt möte som allmänheten har tillträde till','Lagtexten gäller sammankomster som allmänheten inte har tillträde till.'],
+  ['Ett samtal som gärningsmannen råkar höra genom en vägg utan något hjälpmedel','Lagtexten kräver ett tekniskt hjälpmedel för återgivning av ljud.']]);
+rk('v15-brb4-9b',2,'Vilka brott kan förberedelsebrottet i 4 kap. 9 b § avse, när någon anbringar ett tekniskt hjälpmedel?','4 kap. 9 b §',
+ ['Brytande av telehemlighet','Kränkande fotografering','Olovlig avlyssning'],
+ [['Dataintrång','Dataintrång räknas inte upp i 4 kap. 9 b §.'],
+  ['Hemfridsbrott','Hemfridsbrott räknas inte upp i 4 kap. 9 b §.'],
+  ['Olaga integritetsintrång','Olaga integritetsintrång räknas inte upp i 4 kap. 9 b §.']]);
+
+rk('inbrottsstold',1,'Vilka påståenden om inbrottsstöld stämmer med lagtexten?','8 kap. 4 a §',
+ ['Gärningen ska uppfylla rekvisiten för stöld','Stölden ska ha skett efter intrång i en bostad eller ett annat liknande boende','Om gärningen med hänsyn till integritetskränkningen eller omständigheterna i övrigt är av mindre allvarlig art döms inte för inbrottsstöld'],
+ [['Ett lås eller ett fönster ska ha brutits upp',INTE('Lagtexten kräver intrång, inte att något bryts upp.')],
+  ['Också stöld efter intrång i en butik är inbrottsstöld','Lagtexten gäller bostad eller annat liknande boende. Stöld efter inbrott i en butik kan vara grov stöld.'],
+  ['Det stulna ska ha ett betydande värde',INTE('Lagtexten ställer inget krav på värdet.')]]);
+rk('v03-mord',1,'Vilka omständigheter ska enligt lagtexten särskilt beaktas som skäl för livstids fängelse vid mord?','3 kap. 1 §',
+ ['Gärningen har föregåtts av noggrann planering','Gärningen har präglats av särskild förslagenhet','Gärningen har syftat till att främja eller dölja annan brottslighet','Gärningen har inneburit svårt lidande för offret'],
+ [['Gärningsmannen har tidigare dömts för våldsbrott','Det räknas inte upp i 3 kap. 1 §.'],
+  ['Gärningsmannen har förnekat brottet','Det räknas inte upp i 3 kap. 1 §.'],
+  ['Offret var en närstående','Det räknas inte upp i 3 kap. 1 §.']]);
+rk('v03-barnadrap',2,'Vilka rekvisit har barnadråp enligt lagtexten?','3 kap. 3 §',
+ ['Gärningsmannen är en kvinna som dödar sitt eget barn','Det sker vid födelsen eller annars under en tid då hon på grund av nedkomsten är i ett särskilt tillstånd','Hon befinner sig i upprivet sinnestillstånd eller i svårt trångmål'],
+ [['Också barnets pappa kan dömas för barnadråp','Lagtexten gäller en kvinna som dödar sitt barn.'],
+  ['Barnet ska vara under ett år',INTE('Lagtexten anger ingen ålder utan knyter tiden till nedkomsten.')],
+  ['Dödandet ska ha skett av oaktsamhet','Barnadråp är ett uppsåtligt brott. Oaktsamt dödande är vållande till annans död.']]);
+rk('v03-oaktsamt-sexuellt-overgrepp',2,'Vilka rekvisit har oaktsamt sexuellt övergrepp enligt lagtexten?','6 kap. 3 §',
+ ['Gärningen är en sådan som avses i bestämmelsen om sexuellt övergrepp','Den andra personen deltar inte frivilligt','Gärningsmannen är grovt oaktsam beträffande att den andra personen inte deltar frivilligt'],
+ [['Gärningsmannen har uppsåt till att den andra personen inte deltar frivilligt','Med uppsåt är gärningen sexuellt övergrepp enligt 6 kap. 2 §.'],
+  ['Gärningsmannen är oaktsam, även om oaktsamheten inte är grov','Lagtexten kräver grov oaktsamhet.'],
+  ['Handlingen ska vara ett samlag eller jämförlig med samlag','Då är gärningen oaktsam våldtäkt enligt 6 kap. 1 a §.']]);
+rk('v15-oaktsam-uppmaning-till-sjalvmord',2,'Vilka påståenden om oaktsam uppmaning till självmord stämmer med lagtexten?','4 kap. 7 a §',
+ ['Gärningsmannen uppmanar någon att begå självmord eller utövar på annat liknande sätt psykisk påverkan','Gärningsmannen saknar uppsåt men är oaktsam beträffande de omständigheter som gör att gärningen är ägnad att medföra en inte obetydlig fara för självmord','Om gärningen är mindre allvarlig döms inte till ansvar'],
+ [['Oaktsamheten ska vara grov',INTE('Lagtexten anger oaktsamhet.')],
+  ['Personen ska ha försökt ta sitt liv',INTE('Det räcker att gärningen är ägnad att medföra fara för en sådan handling.')],
+  ['Uppmaningen ska ha uttalats av misstag','Oaktsamheten gäller de omständigheter som gör gärningen farlig, inte själva uppmaningen.']]);
+rk('v04-grovt-sexuellt-ofredande-mot-barn',2,'Vilka omständigheter ska enligt lagtexten särskilt beaktas vid bedömningen av om ett sexuellt ofredande mot barn är grovt?','6 kap. 10 §',
+ ['Fler än en har förgripit sig på offret','Fler än en har på annat sätt deltagit i övergreppet','Gärningsmannen har med hänsyn till offrets låga ålder visat särskild hänsynslöshet','Gärningsmannen har av någon annan omständighet visat särskild hänsynslöshet'],
+ [['Gärningen har begåtts på allmän plats','Det räknas inte upp i 6 kap. 10 §.'],
+  ['Gärningsmannen har tidigare dömts för sexualbrott','Det räknas inte upp i 6 kap. 10 §.'],
+  ['Ersättning har lämnats till barnet','Det räknas inte upp i 6 kap. 10 §. Ersättning hör till 6 kap. 9 §.']]);
+rk('ringa-stold',1,'Vad ska enligt lagtexten beaktas vid bedömningen av om en stöld är ringa?','8 kap. 2 §',
+ ['Det tillgripnas värde','Övriga omständigheter vid brottet'],
+ [['Om gärningsmannen har erkänt','Lagtexten anger värdet och omständigheterna vid brottet.'],
+  ['Om gärningsmannen är tidigare ostraffad','Lagtexten anger värdet och omständigheterna vid brottet.'],
+  ['Om det tillgripna har lämnats tillbaka efteråt','Lagtexten anger värdet och omständigheterna vid brottet.'],
+  ['Om målsäganden vill att brottet ska åtalas','Lagtexten anger värdet och omständigheterna vid brottet.']]);
+
+
+// ---------- Typexempel för brott som saknade sådana (2.13) ----------
+ny('grovt-knivbrott',[
+te(2,'En nittonåring står en lördagskväll i kön till en nattklubb med en machete innanför jackan och två stiletter i fickorna. Strax innan har han bråkat med en grupp som står längre fram i kön, och han har sagt till en vän att han tänker ge igen.','@grovt-knivbrott','Flera av de omständigheter som 4 § knivlagen räknar upp finns här: föremålen innehas i ett sammanhang där de kan befaras komma till användning vid angrepp på någons liv eller hälsa, en machete är av särskilt farlig beskaffenhet och innehavet avser flera föremål.',[
+ ['@knivbrott','Innehavet avser flera föremål, ett av dem särskilt farligt, i ett sammanhang där de kan befaras användas mot någon. Då är brottet grovt.'],
+ ['@v03-olaga-hot','Han har inte uttalat något till gruppen. Det straffbara är innehavet på allmän plats.'],
+ ['Inget brott, eftersom han inte har tagit fram föremålen','Redan innehavet på allmän plats är straffbart enligt 1 och 4 §§ knivlagen.']],'knivlagen 4 §')]);
+ny('v05-grov-olovlig-befattning-med-betalningsverktyg',[
+te(3,'Två män driver under ett år en verkstad där de med kopierade kortuppgifter tillverkar flera hundra falska betalkort. Korten säljs löpande till ett nätverk som använder dem för kontantuttag.','@v05-grov-olovlig-befattning-med-betalningsverktyg','Att för bedräglig användning framställa falska betalningsverktyg är straffbart enligt 9 kap. 3 c §. Gärningen har ingått i en brottslighet som utövats i organiserad form och systematiskt, vilket lagtexten anger som skäl för grovt brott.',[
+ ['@v05-olovlig-befattning-med-betalningsverktyg','Tillverkningen har pågått systematiskt i ett år, i organiserad form och i stor omfattning. Då är brottet grovt.'],
+ ['@grovt-bedrageri','Männen har inte själva vilselett någon eller gjort uttagen. Deras gärning är att framställa de falska korten.'],
+ ['@v03-haleri','Korten är inte frånhända någon genom brott. De är falska och tillverkade av männen själva.']],'BrB 9:3 c')]);
+ny('v04-grovt-utnyttjande-av-barn-for-sexuell-posering',[
+te(3,'En idrottstränare får under tre år ett trettiotal pojkar mellan nio och tretton år i sina lag att, en och en och vid upprepade tillfällen, posera nakna i sexuella ställningar inför honom. Han säger att de annars inte får spela matcher. Han rör inte vid pojkarna.','@v04-grovt-utnyttjande-av-barn-for-sexuell-posering','Han främjar och utnyttjar att barn under femton år utför sexuell posering. Det har skett i större omfattning och inneburit ett hänsynslöst utnyttjande av barnen, vilket 6 kap. 8 § anger som skäl för grovt brott.',[
+ ['@v03-utnyttjande-av-barn-for-sexuell-posering','Omfattningen, tiden och utnyttjandet av tränarrollen gör brottet grovt.'],
+ ['@v04-sexuellt-ofredande-mot-barn','Sexuellt ofredande mot barn gäller bara när gärningen inte är straffbar enligt de tidigare bestämmelserna i kapitlet. Sexuell posering regleras i 8 §.'],
+ ['@v03-sexuellt-overgrepp-mot-barn','Han genomför ingen sexuell handling med pojkarna. De poserar inför honom.']],'BrB 6:8')]);
+ny('v03-oaktsamt-sexuellt-overgrepp',[
+te(3,'På en fest smeker en man en kvinnas könsorgan innanför trosorna medan hon ligger tyst och stilla i en soffa med slutna ögon efter att ha druckit mycket. Hon deltar inte frivilligt. Det kan inte visas att han förstod det eller var likgiltig för det, men han insåg att det fanns en klar risk och lät bli att ta reda på hur det var.','@v03-oaktsamt-sexuellt-overgrepp','Handlingen är en annan sexuell handling än samlag. Uppsåt till att hon inte deltog frivilligt kan inte visas, men han tog medvetet en klar risk och var därmed grovt oaktsam. Då döms enligt 6 kap. 3 §.',[
+ ['@v03-sexuellt-overgrepp','Sexuellt övergrepp kräver uppsåt till att personen inte deltar frivilligt, och det kan inte visas.'],
+ ['@v03-oaktsam-valdtakt','Handlingen är inte ett samlag eller jämförlig med samlag.'],
+ ['@v03-sexuellt-ofredande','Han har genomfört en sexuell handling med henne. Sexuellt ofredande gäller bara andra fall.']],'BrB 6:3')]);
+ny('v15-oaktsam-uppmaning-till-sjalvmord',[
+te(3,'En man skriver i ett meddelande till en bekant att hon borde ta livet av sig. Hon har kort dessförinnan berättat för honom att hon mår mycket dåligt och har haft sådana tankar, och uppmaningen är ägnad att medföra en inte obetydlig fara för att hon gör det. Det kan inte visas att han förstod hur allvarligt läget var, men han borde ha förstått det av vad hon hade berättat.','@v15-oaktsam-uppmaning-till-sjalvmord','Uppmaningen var ägnad att medföra en inte obetydlig fara för självmord. Han hade inte uppsåt till de omständigheter som gjorde den farlig men var oaktsam i fråga om dem. Då döms enligt 4 kap. 7 a § andra stycket.',[
+ ['@v15-uppmaning-till-sjalvmord','Det uppsåtliga brottet kräver uppsåt också till de omständigheter som gör uppmaningen farlig, och det kan inte visas.'],
+ ['@ofredande','Uppmaningen var ägnad att medföra fara för självmord, och då gäller den särskilda bestämmelsen i 4 kap. 7 a §.'],
+ ['Inget brott, eftersom han saknade uppsåt','Också den som är oaktsam i fråga om de omständigheter som gör uppmaningen farlig döms enligt 4 kap. 7 a § andra stycket.']],'BrB 4:7 a')]);
+
+// ---------- BrB 5 och 7 kap. (2.13): ärekränkning och brott mot familj ----------
+// Typexemplen är egna och följer direkt av lagtexten. Lydelse den 1 januari 2027.
+const tx=(id,n,q,why,d,ref)=>ny(id,[te(n,q,'@'+id,why,d,'BrB '+ref)]);
+const FARRE_EGNA='Egna typexempel som följer direkt av lagtexten. Ingen praxis är läst för brottet, och fler exempel skulle kräva bedömningar som lagtexten inte avgör.';
+rk('v03-fortal',1,'Vilka uppgifter om någon kan vara förtal enligt lagtexten, när de lämnas till andra?','5 kap. 1 §',
+ ['En uppgift som pekar ut personen som brottslig','En uppgift som pekar ut personen som klandervärd i sitt levnadssätt','En annan uppgift som är ägnad att utsätta personen för andras missaktning'],
+ [['Bara uppgifter som är osanna','Också en sann uppgift kan vara förtal, om det inte var försvarligt att lämna den.'],
+  ['Bara uppgifter som faktiskt har skadat personens anseende','Det räcker att uppgiften är ägnad att utsätta personen för andras missaktning.'],
+  ['Ett skällsord som riktas direkt till personen utan att någon annan hör det','Det är inte en uppgift som lämnas till andra. Gärningen kan vara förolämpning enligt 5 kap. 3 §.']]);
+rk('v03-fortal',2,'När är den som har lämnat en nedsättande uppgift om någon fri från ansvar för förtal enligt lagtexten? Markera det som krävs.','5 kap. 1 §',
+ ['Han eller hon var skyldig att uttala sig, eller det var annars försvarligt att lämna uppgift i saken','Han eller hon visar att uppgiften var sann eller att det fanns skälig grund för den'],
+ [['Det räcker alltid att uppgiften var sann','Det krävs också att det var försvarligt att lämna uppgiften.'],
+  ['Uppgiften lämnades i ett slutet sällskap','Det räknas inte upp i 5 kap. 1 §.'],
+  ['Den som lämnade uppgiften har bett om ursäkt efteråt','Det räknas inte upp i 5 kap. 1 §.'],
+  ['Den utpekade är en offentlig person','Det räknas inte upp i 5 kap. 1 §.']]);
+tx('v03-fortal',1,'En man berättar för fem arbetskamrater i fikarummet att en namngiven kollega brukar ta pengar ur kassan. Han har hittat på alltihop för att kollegan inte ska få en tjänst som de båda har sökt.','Han pekar ut kollegan som brottslig inför andra. Uppgiften är ägnad att utsätta kollegan för andras missaktning, och det var inte försvarligt att lämna den.',[
+ ['@v03-forolampning','Förolämpning gäller andra fall än förtal. Här lämnas en uppgift om brott till andra personer.'],
+ ['@v05-falsk-beskyllning','Falsk beskyllning förutsätter att uppgiften lämnas till åklagare, polis eller en annan myndighet.'],
+ ['Inget brott, eftersom uppgiften bara spreds på arbetsplatsen','Det räcker att uppgiften lämnas till andra och är ägnad att utsätta personen för deras missaktning.']],'5:1');
+tx('v03-fortal',2,'En kvinna säger till grannarna i trappuppgången att mannen på tredje våningen har suttit i fängelse för att ha slagit sina barn. Det är inte sant, och hon vet det.','Hon pekar ut mannen som brottslig inför grannarna. Uppgiften är ägnad att utsätta honom för deras missaktning.',[
+ ['@v03-forolampning','Hon riktar sig inte till mannen utan lämnar en uppgift om honom till andra.'],
+ ['@ofredande','Hon utsätter inte mannen för störande kontakter. Hon sprider en uppgift om honom.'],
+ ['@v03-grovt-fortal','Uppgiften spreds till ett fåtal grannar. Inget tyder på en sådan spridning eller skada som gör brottet grovt.']],'5:1');
+ny('v03-fortal',[ibq(2,'En förskollärare ser blåmärken på ett barn och hör barnet berätta att pappan slår. Hon anmäler sin oro till socialnämnden, som hon enligt lag är skyldig att göra. Utredningen visar senare att pappan inte hade slagit barnet.','Hon var skyldig att uttala sig och hade skälig grund för uppgiften. Då döms inte till ansvar enligt 5 kap. 1 § andra stycket.',[
+ ['@v03-fortal','Hon var skyldig att anmäla och hade skälig grund för uppgiften. Då är hon fri från ansvar.'],
+ ['@v03-grovt-fortal','Hon var skyldig att anmäla och hade skälig grund för uppgiften. Då är hon fri från ansvar.'],
+ ['@v05-falsk-beskyllning','Falsk beskyllning kräver att beskyllningen är osann och att den som lämnar den vet det. Hon trodde på uppgiften och hade skäl för den.']],'BrB 5:1'),
+{t:'atal',n:2,q:'Vem får väcka åtal för förtal mot en vuxen?',a:[
+ ['Målsäganden, och åklagaren om målsäganden anger brottet och åtal är påkallat från allmän synpunkt','Det följer av 5 kap. 5 §. Huvudregeln är att bara målsäganden får åtala.'],
+ ['Åklagaren, på samma sätt som vid andra brott','Förtal hör till de brott som som huvudregel bara målsäganden får åtala.'],
+ ['Bara målsäganden, och åklagaren får aldrig väcka åtal','Åklagaren får väcka åtal för förtal om målsäganden anger brottet och åtal är påkallat från allmän synpunkt.'],
+ ['Åklagaren, men bara om brottet är grovt','Åklagarens rätt gäller både förtal och grovt förtal.']],s:'BrB 5:5'}]);
+rk('v03-grovt-fortal',2,'Vad ska enligt lagtexten särskilt beaktas vid bedömningen av om ett förtal är grovt, när det gäller om gärningen var ägnad att medföra allvarlig skada?','5 kap. 2 §',
+ ['Uppgiftens innehåll','Sättet för spridningen','Omfattningen av spridningen'],
+ [['Om den som spred uppgiften tidigare är dömd','Det räknas inte upp i 5 kap. 2 §.'],
+  ['Om den utpekade har begärt skadestånd','Det räknas inte upp i 5 kap. 2 §.'],
+  ['Om uppgiften lämnades av hämnd','Det räknas inte upp i 5 kap. 2 §.']]);
+tx('v03-grovt-fortal',2,'En man lägger ut ett inlägg på ett öppet konto med 60 000 följare. Inlägget innehåller namn och bild på en lärare och påståendet att läraren har förgripit sig sexuellt på elever. Mannen har hittat på det. Inlägget delas vidare flera tusen gånger.','Uppgiften pekar ut läraren som skyldig till mycket allvarliga brott och har fått en mycket stor spridning. Gärningen var ägnad att medföra allvarlig skada, och då är förtalet grovt.',[
+ ['@v03-fortal','Uppgiftens innehåll och den mycket stora spridningen gör brottet grovt.'],
+ ['@v03-forolampning','Mannen lämnar en uppgift om brott till andra. Det är förtal, inte förolämpning.'],
+ ['@v03-olaga-integritetsintrang','Olaga integritetsintrång gäller vissa känsliga uppgifter och bilder, till exempel om sexualliv eller hälsa. Här pekas läraren ut som brottslig.']],'5:2');
+farre['v03-grovt-fortal']=FARRE_EGNA;farre['v03-fortal']=FARRE_EGNA;
+rk('v03-forolampning',1,'Vilka rekvisit har förolämpning enligt lagtexten?','5 kap. 3 §',
+ ['Gärningen riktas mot någon annan','Den består i beskyllning, nedsättande uttalande eller förödmjukande beteende','Den är ägnad att kränka den andres självkänsla eller värdighet'],
+ [['Den andre ska faktiskt ha känt sig kränkt',INTE('Det räcker att gärningen är ägnad att kränka.')],
+  ['Uttalandet ska ha fällts inför andra personer',INTE('Lagtexten ställer inget sådant krav.')],
+  ['Uttalandet ska ha upprepats vid flera tillfällen',INTE('Lagtexten ställer inget sådant krav.')]]);
+tx('v03-forolampning',1,'Efter en knattematch går en pappa fram till den sextonåriga domaren och skriker rakt i ansiktet på honom att han är en ”värdelös jävla idiot” och ”ett äckel”.','Pappan riktar nedsättande uttalanden mot domaren, och de är ägnade att kränka hans självkänsla och värdighet.',[
+ ['@v03-fortal','Pappan lämnar ingen uppgift om domaren till andra. Han riktar skällsord mot honom.'],
+ ['@v03-olaga-hot','Pappan hotar inte med någon brottslig gärning.'],
+ ['@forolampning-tjansteman','En fotbollsdomare utövar inte myndighet.']],'5:3');
+tx('v03-forolampning',2,'En man skickar ett meddelande till sin tidigare flickvän: ”Du är en ful och värdelös människa som ingen någonsin kommer att kunna älska.” Han skickar inget mer.','Meddelandet är ett nedsättande uttalande som riktas mot henne och är ägnat att kränka hennes självkänsla.',[
+ ['@ofredande','Ett enstaka meddelande är inte sådana störande kontakter som avses i 4 kap. 7 §.'],
+ ['@v03-fortal','Han lämnar ingen uppgift om henne till andra.'],
+ ['@psykiskt-vald','Psykiskt våld kräver upprepade kränkningar.']],'5:3');
+farre['v03-forolampning']=FARRE_EGNA;
+rk('v05-tvegifte',1,'Vilka gärningar är tvegifte enligt lagtexten?','7 kap. 1 §',
+ ['Att som gift ingå ett nytt äktenskap','Att som ogift ingå äktenskap med någon som är gift'],
+ [['Att som partner i ett registrerat partnerskap ingå äktenskap','Det är olovligt ingående av äktenskap enligt 7 kap. 1 § andra stycket.'],
+  ['Att som gift flytta ihop med en ny partner utan att gifta sig','Lagtexten gäller den som ingår äktenskap.'],
+  ['Att som gift förlova sig med någon annan','Lagtexten gäller den som ingår äktenskap.'],
+  ['Att tvinga någon att ingå äktenskap','Det är äktenskapstvång enligt 4 kap. 4 c §.']]);
+tx('v05-tvegifte',1,'En man är gift, och äktenskapet är inte upplöst. Han gifter sig med en annan kvinna.','Den som är gift och ingår ett nytt äktenskap döms enligt 7 kap. 1 § första stycket.',[
+ ['@v05-olovligt-ingaende-av-aktenskap','Det brottet gäller den som är partner i ett registrerat partnerskap.'],
+ ['@v15-family-aktenskapstvang','Ingen har tvingats eller vilseletts att ingå äktenskapet.'],
+ ['@v05-forvanskande-av-familjestallning','Det brottet gäller barns och andras familjeställning genom till exempel oriktig anmälan till myndighet.']],'7:1');
+tx('v05-tvegifte',2,'En ogift kvinna vet att mannen hon ska gifta sig med fortfarande är gift med en annan. Hon gifter sig med honom ändå.','Också den som är ogift och ingår äktenskap med någon som är gift döms enligt 7 kap. 1 § första stycket.',[
+ ['@v05-olovligt-ingaende-av-aktenskap','Det brottet gäller den som är partner i ett registrerat partnerskap.'],
+ ['Inget brott, eftersom hon själv är ogift','Lagtexten gäller också den ogifta som ingår äktenskap med någon som är gift.'],
+ ['@v15-family-aktenskapstvang','Ingen har tvingats eller vilseletts att ingå äktenskapet.']],'7:1');
+farre['v05-tvegifte']=FARRE_EGNA;
+tx('v05-olovligt-ingaende-av-aktenskap',1,'En man är partner i ett registrerat partnerskap som inte är upplöst. Han gifter sig med en kvinna.','Den som är partner i ett registrerat partnerskap och ingår äktenskap döms enligt 7 kap. 1 § andra stycket.',[
+ ['@v05-tvegifte','Tvegifte gäller den som är gift. Mannen är registrerad partner.'],
+ ['@v15-family-aktenskapstvang','Ingen har tvingats eller vilseletts att ingå äktenskapet.'],
+ ['Inget brott, eftersom ett partnerskap inte är ett äktenskap','Lagtexten straffbelägger uttryckligen att en registrerad partner ingår äktenskap.']],'7:1');
+farre['v05-olovligt-ingaende-av-aktenskap']='Brottet har ett enda rekvisit, och ett typexempel visar det. Ingen praxis är läst.';
+rk('v05-otillborligt-utverkande-av-samtycke-eller-tillstand-till-adoption-av-barn',2,'Med vilka medel kan samtycke eller tillstånd till adoption av ett barn utverkas på ett straffbart sätt enligt lagtexten?','7 kap. 2 §',
+ ['Olaga tvång','Vilseledande','Att utlova otillbörlig ersättning','Att ge otillbörlig ersättning'],
+ [['Övertalning utan tvång, vilseledande eller ersättning','Övertalning räknas inte upp i 7 kap. 2 §.'],
+  ['Att hänvisa till vad som är bäst för barnet','Det räknas inte upp i 7 kap. 2 §.']]);
+tx('v05-otillborligt-utverkande-av-samtycke-eller-tillstand-till-adoption-av-barn',2,'Ett par vill adoptera ett nyfött barn. En bekant till paret lovar barnets mamma 200 000 kronor om hon skriver under samtycket till adoptionen, och hon gör det.','Den bekante utverkar samtycke till adoption av ett barn genom att utlova otillbörlig ersättning. Det är straffbart enligt 7 kap. 2 §.',[
+ ['@v03-manniskohandel','Människohandel kräver ett syfte att exploatera personen, till exempel för sexuella ändamål eller tvångsarbete.'],
+ ['@v05-forvanskande-av-familjestallning','Ingen oriktig anmälan har lämnats till en myndighet. Samtycket har köpts.'],
+ ['@v03-ocker','Ocker gäller den som vid ett avtal utnyttjar någons trångmål för att själv få en oskälig förmån.']],'7:2');
+farre['v05-otillborligt-utverkande-av-samtycke-eller-tillstand-till-adoption-av-barn']=FARRE_EGNA;
+rk('v05-forvanskande-av-familjestallning',2,'På vilka sätt kan förvanskande av familjeställning begås enligt lagtexten?','7 kap. 3 §',
+ ['Att understicka eller förbyta barn','Att genom oriktig anmälan till en myndighet skaffa sig eller någon annan en falsk familjeställning','Att genom att underlåta en anmälan skaffa sig eller någon annan en falsk familjeställning','Att på sådant sätt beröva någon annan hans eller hennes rätta familjeställning'],
+ [['Att uppge ett falskt namn vid en poliskontroll','Det ger ingen falsk familjeställning och räknas inte upp i 7 kap. 3 §.'],
+  ['Att ljuga om sin ålder i sociala medier','Det ger ingen falsk familjeställning och räknas inte upp i 7 kap. 3 §.']]);
+tx('v05-forvanskande-av-familjestallning',2,'En kvinna föder ett barn. Hon och hennes syster anmäler till Skatteverket att det är systern som har fött barnet, så att systern registreras som barnets mamma.','Genom en oriktig anmälan till en myndighet får systern en falsk familjeställning, och barnet berövas sin rätta. Det är straffbart enligt 7 kap. 3 §.',[
+ ['@v05-egenmaktighet-med-barn','Barnet skiljs inte obehörigen från en vårdnadshavare. Det är anmälan som är oriktig.'],
+ ['@v05-otillborligt-utverkande-av-samtycke-eller-tillstand-till-adoption-av-barn','Ingen adoption har skett, och inget samtycke har utverkats.'],
+ ['@v03-olovlig-identitetsanvandning','Systern utger sig inte för att vara en annan person genom att använda dennas identitetsuppgifter.']],'7:3');
+farre['v05-forvanskande-av-familjestallning']=FARRE_EGNA;
+rk('v05-egenmaktighet-med-barn',1,'Vilka gärningar är egenmäktighet med barn enligt lagtexten, när de inte är brott mot frihet?','7 kap. 4 §',
+ ['Att obehörigen skilja ett barn under femton år från den som har vårdnaden om barnet','Att som en av två vårdnadshavare utan beaktansvärt skäl egenmäktigt skilja ett barn under femton år från den andra vårdnadshavaren','Att som den som ska ha vårdnaden obehörigen bemäktiga sig barnet och därigenom själv ta sig rätt','Att obehörigen skilja ett barn under femton år från den som vårdar barnet med stöd av lagen om omhändertagande för vård av barn och unga'],
+ [['Att skilja en sextonåring från vårdnadshavaren','Lagtexten gäller barn under femton år.'],
+  ['Att föra bort ett barn med uppsåt att öva utpressning','Det är människorov enligt 4 kap. 1 §.'],
+  ['Att som vårdnadshavare flytta med barnet efter överenskommelse med den andra vårdnadshavaren','Det är varken obehörigt eller egenmäktigt.']]);
+tx('v05-egenmaktighet-med-barn',1,'Föräldrarna har gemensam vårdnad om en femårig son som bor varannan vecka hos var och en. Under mammans vecka hämtar pappan sonen på förskolan utan att säga något och håller honom hos sig på en okänd adress i en annan stad i två veckor. Han svarar inte när mamman ringer och har inget skäl för det han gör.','Den som har gemensam vårdnad och utan beaktansvärt skäl egenmäktigt skiljer barnet från den andra vårdnadshavaren döms enligt 7 kap. 4 § första stycket.',[
+ ['@v03-olaga-frihetsberovande','Sonen är hos sin pappa, som är vårdnadshavare, och är inte berövad friheten.'],
+ ['@v03-manniskorov','Pappan har inget uppsåt att skada, tvinga till tjänst eller öva utpressning.'],
+ ['Inget brott, eftersom pappan också är vårdnadshavare','Också en vårdnadshavare döms om han eller hon utan beaktansvärt skäl egenmäktigt skiljer barnet från den andra vårdnadshavaren.']],'7:4');
+tx('v05-egenmaktighet-med-barn',2,'En mormor, som inte har vårdnaden, hämtar sitt fyraåriga barnbarn hos dagmamman utan lov av föräldrarna, som är vårdnadshavare. Hon behåller barnet hemma hos sig i en vecka och vägrar lämna tillbaka det trots att föräldrarna kräver det.','Mormodern skiljer obehörigen ett barn under femton år från dem som har vårdnaden. Det är straffbart enligt 7 kap. 4 § första stycket.',[
+ ['@v03-manniskorov','Mormodern har inget uppsåt att skada barnet, tvinga det till tjänst eller öva utpressning.'],
+ ['@v05-forvanskande-av-familjestallning','Ingen oriktig anmälan om barnets familjeställning har gjorts.'],
+ ['@v03-egenmaktigt-forfarande','Egenmäktigt förfarande gäller saker. För barn finns den särskilda bestämmelsen i 7 kap. 4 §.']],'7:4');
+ny('v05-egenmaktighet-med-barn',[ibq(2,'Föräldrarna har gemensam vårdnad om en åttaårig dotter. En kväll kommer mamman hem kraftigt berusad och är hotfull mot dottern. Pappan tar med sig dottern till sin syster över natten, meddelar mamman var de är och kommer hem med dottern nästa dag när mamman har nyktrat till.','En vårdnadshavare döms bara om han eller hon skiljer barnet från den andra vårdnadshavaren utan beaktansvärt skäl. Här fanns ett sådant skäl, och åtgärden var kortvarig och öppen.',[
+ ['@v05-egenmaktighet-med-barn','Pappan hade ett beaktansvärt skäl för att tillfälligt ta med sig dottern.'],
+ ['@v05-grov-egenmaktighet-med-barn','Pappan hade ett beaktansvärt skäl, och dottern var borta en enda natt.'],
+ ['@v03-olaga-frihetsberovande','Dottern var hos sin pappa och var inte berövad friheten.']],'BrB 7:4'),
+{t:'atal',n:2,q:'Vad gäller för åklagarens rätt att väcka åtal för egenmäktighet med barn?',a:[
+ ['Åtal får väckas bara om det är påkallat ur allmän synpunkt','Det följer av 7 kap. 6 §.'],
+ ['Åtal får väckas bara om den andra vårdnadshavaren anger brottet','Lagtexten kräver inte angivelse utan att åtal är påkallat ur allmän synpunkt.'],
+ ['Åklagaren får aldrig väcka åtal, bara målsäganden','Åklagaren får väcka åtal om det är påkallat ur allmän synpunkt.'],
+ ['Åtal ska alltid väckas, som vid andra brott','För egenmäktighet med barn gäller en särskild åtalsprövning.']],s:'BrB 7:6'}]);
+farre['v05-egenmaktighet-med-barn']=FARRE_EGNA;
+tx('v05-grov-egenmaktighet-med-barn',2,'Föräldrarna har gemensam vårdnad om en sexårig dotter. Utan mammans vetskap för pappan dottern till ett annat land och håller henne gömd där i tre år. Mamman får under hela tiden inte veta var dottern finns, och pappan har inget skäl för det han gör.','Pappan skiljer egenmäktigt och utan beaktansvärt skäl dottern från den andra vårdnadshavaren. Att barnet förs utomlands och hålls gömt i flera år gör brottet grovt enligt 7 kap. 4 § tredje stycket.',[
+ ['@v05-egenmaktighet-med-barn','Barnet har förts utomlands och hållits gömt i tre år. Då är brottet grovt.'],
+ ['@v03-manniskorov','Pappan har inget uppsåt att skada, tvinga till tjänst eller öva utpressning.'],
+ ['@v03-manniskohandel','Pappan har inget syfte att exploatera dottern.']],'7:4');
+farre['v05-grov-egenmaktighet-med-barn']=FARRE_EGNA;
+
+// ---------- BrB 10 kap. (2.13): förskingring, annan trolöshet och mutbrott ----------
+const G=(id,ref,brott,T,F)=>rk(id,2,'Vilka omständigheter ska enligt lagtexten särskilt beaktas vid bedömningen av om '+brott+' är grovt?',ref,T,F.map(x=>[x,'Det räknas inte upp i '+ref+'.']));
+const X10={fsk:'@v03-forskingring',rfsk:'@v03-ringa-forskingring',gfsk:'@v03-grov-forskingring',of:'@v03-olovligt-forfogande',gof:'@v04-grovt-olovligt-forfogande',tro:'@v03-troloshet-mot-huvudman',gtro:'@v03-grov-troloshet-mot-huvudman',tm:'@v03-tagande-av-muta',gm:'@v03-givande-av-muta',gtm:'@v04-grovt-tagande-av-muta',ggm:'@v04-grovt-givande-av-muta',hi:'@v03-handel-med-inflytande',vf:'@v04-vardslos-finansiering-av-mutbrott',bm:'@v15-beho-righetsmissbrk',ob:'@v15-olovligt-brkande',gob:'@v15-grovt-olovligt-brkande',fynd:'@v15-yndo-rseelse'};
+rk('v03-forskingring',1,'Vilka rekvisit har förskingring enligt lagtexten?','10 kap. 1 §',
+ ['Gärningsmannen har på grund av avtal, tjänst eller liknande ställning fått egendom i besittning för någon annan','Gärningsmannen är skyldig att ge ut egendomen eller redovisa för den','Gärningsmannen tillägnar sig egendomen eller åsidosätter på annat sätt vad som krävs för att kunna fullgöra skyldigheten','Gärningen innebär vinning för gärningsmannen och skada för den berättigade'],
+ [['Egendomen tas ur någon annans besittning','Då är gärningen ett tillgreppsbrott, till exempel stöld. Vid förskingring har gärningsmannen redan egendomen i sin besittning.'],
+  ['Den berättigade har vilseletts att lämna ifrån sig egendomen','Vilseledande är medlet vid bedrägeri enligt 9 kap. 1 §.'],
+  ['Gärningsmannen har hotat den berättigade','Tvång är medlet vid utpressning enligt 9 kap. 4 §.']]);
+tx('v03-forskingring',1,'Kassören i en idrottsförening tar emot medlemsavgifter kontant och ska sätta in dem på föreningens konto. Under ett halvår behåller hon sammanlagt 40 000 kronor av kontanterna och använder dem till egna räkningar. I redovisningen till styrelsen uppger hon inget om pengarna.','Hon har fått pengarna i sin besittning för föreningens räkning med skyldighet att redovisa för dem. Genom att tillägna sig dem får hon vinning och föreningen skada.',[
+ [X10.tro,'Trolöshet mot huvudman gäller inte när gärningen är straffbar som förskingring.'],
+ ['@stold','Hon tog inte pengarna ur någon annans besittning. Hon hade själv hand om kontot.'],
+ [X10.of,'Olovligt förfogande gäller andra fall än förskingring. Här hade hon egendomen om hand för föreningen med redovisningsskyldighet.']],'10:1');
+tx('v03-forskingring',1,'En anställd i en kiosk får dagskassan på 9 000 kronor av ägaren för att sätta in den på ägarens bankkonto. Han behåller pengarna och spelar bort dem samma kväll.','Han fick pengarna i sin besittning för ägarens räkning med skyldighet att sätta in dem. Genom att använda dem själv har han tillägnat sig dem till vinning för sig och skada för ägaren.',[
+ ['@stold','Ägaren hade själv lämnat över pengarna. De togs inte ur ägarens besittning.'],
+ ['@bedrageri','Han vilseledde inte ägaren för att få pengarna. Han fick dem i sitt arbete och behöll dem sedan.'],
+ [X10.rfsk,'Beloppet är för högt för att brottet ska vara ringa, och pengarna var anförtrodda honom i tjänsten.']],'10:1');
+farre['v03-forskingring']=FARRE_EGNA;
+tx('v03-ringa-forskingring',2,'En förälder i ett fotbollslag samlar in 600 kronor av de andra föräldrarna för att köpa en present till tränaren. Hon köper ingen present och behåller pengarna.','Hon fick pengarna för de andras räkning med skyldighet att använda dem till presenten. Beloppet är lågt och inget annat försvårar gärningen, så brottet är ringa.',[
+ [X10.fsk,'Värdet är lågt och omständigheterna i övrigt är inte försvårande. Då är brottet ringa.'],
+ ['@ringa-stold','Hon tog inte pengarna ur någons besittning. Föräldrarna lämnade dem till henne.'],
+ ['@ringa-bedrageri','Inget säger att hon redan vid insamlingen tänkte behålla pengarna och vilseledde de andra.']],'10:2');
+farre['v03-ringa-forskingring']=FARRE_EGNA;
+G('v03-grov-forskingring','10 kap. 3 §','en förskingring',['Gärningsmannen har missbrukat ansvarsfull ställning','Gärningsmannen har använt urkund eller annat vars brukande är straffbart enligt 14 eller 15 kap.','Gärningsmannen har använt vilseledande bokföring','Gärningen har avsett betydande värde','Gärningen har inneburit synnerligen kännbar skada'],['Gärningen har pågått i mer än ett år','Gärningsmannen har vägrat betala tillbaka','Gärningen har begåtts mot en närstående']);
+tx('v03-grov-forskingring',2,'En god man har hand om en dement kvinnas bankkonton. Under tre år för han över sammanlagt 900 000 kronor till sig själv och lämnar in årsräkningar med påhittade utgifter och förfalskade kvitton till överförmyndaren. Kvinnans besparingar tar slut.','Han har missbrukat en ansvarsfull ställning, använt förfalskade handlingar, tagit ett betydande värde och orsakat en synnerligen kännbar skada. Var och en av omständigheterna räknas upp i 10 kap. 3 §.',[
+ [X10.fsk,'Flera av de omständigheter som lagtexten räknar upp för grovt brott finns här.'],
+ [X10.gtro,'Trolöshet mot huvudman gäller inte när gärningen är straffbar som förskingring.'],
+ ['@grov-stold','Han hade själv hand om kontona för kvinnans räkning. Pengarna togs inte ur någon annans besittning.']],'10:3');
+farre['v03-grov-forskingring']=FARRE_EGNA;
+rk('v03-olovligt-forfogande',1,'Vilka rekvisit har olovligt förfogande enligt lagtexten?','10 kap. 4 §',
+ ['Gärningsmannen har egendomen i sin besittning','Ägande- eller säkerhetsrätten till egendomen är förbehållen eller tillkommer någon annan','Gärningsmannen vidtar en åtgärd med egendomen så att den frånhänds den andre eller denne på annat sätt berövas sin rätt'],
+ [['Egendomen tas ur någon annans besittning','Då är gärningen ett tillgreppsbrott, till exempel stöld.'],
+  ['Gärningen ska innebära vinning för gärningsmannen',INTE('Vinning är ett rekvisit för förskingring men inte för olovligt förfogande.')],
+  ['Gärningsmannen ska ha fått egendomen genom vilseledande','Då kan gärningen vara bedrägeri enligt 9 kap. 1 §.']]);
+tx('v03-olovligt-forfogande',1,'En man hyr en betongblandare av en maskinuthyrare för en vecka. Efter några dagar säljer han den på en annonssajt och behåller pengarna. När han hyrde maskinen hade han inte tänkt sälja den.','Han hade maskinen i sin besittning, men äganderätten tillkom uthyraren. Genom att sälja den har han frånhänt uthyraren egendomen.',[
+ ['@stold','Han tog inte maskinen ur uthyrarens besittning. Han hade fått den genom hyresavtalet.'],
+ ['@bedrageri','Han tänkte inte sälja maskinen när han hyrde den och vilseledde alltså inte uthyraren.'],
+ [X10.ob,'Han har inte bara använt maskinen utan sålt den, så att ägaren har förlorat den.']],'10:4');
+tx('v03-olovligt-forfogande',2,'En kvinna köper en soffa på avbetalning. Enligt avtalet äger säljaren soffan tills den är helt betald. När hälften återstår att betala säljer hon soffan till en granne och slutar betala.','Hon hade soffan i sin besittning, men äganderätten var förbehållen säljaren. Genom försäljningen berövas säljaren sin rätt.',[
+ [X10.fsk,'Hon hade inte soffan om hand för säljarens räkning med redovisningsskyldighet. Hon hade köpt den med äganderättsförbehåll.'],
+ ['@stold','Soffan var i hennes egen besittning.'],
+ ['@v05-oredligt-forfarande','Hon har inte vilselett säljaren. Hon har sålt egendom som säljaren hade äganderätten till.']],'10:4');
+tx('v03-olovligt-forfogande',2,'En man hittar en mobiltelefon som någon har tappat i gräset vid en skogsstig. Han tar med den hem, nollställer den och börjar använda den som sin egen. Han anmäler aldrig fyndet.','Den som låter bli att anmäla hittegods med uppsåt att tillägna sig det döms enligt 10 kap. 8 § andra meningen för olovligt förfogande.',[
+ [X10.fynd,'Fyndförseelse gäller den som bara låter bli att anmäla fyndet. Här har han dessutom tillägnat sig telefonen.'],
+ ['@stold','Telefonen var borttappad och fanns inte i någons besittning när han tog den.'],
+ ['@v03-haleri','Telefonen var inte frånhänd ägaren genom brott. Den var borttappad.']],'10:4 och 10:8');
+farre['v03-olovligt-forfogande']=FARRE_EGNA;
+G('v04-grovt-olovligt-forfogande','10 kap. 4 §','ett olovligt förfogande',['Gärningen har avsett betydande värde','Gärningen har inneburit synnerligen kännbar skada','Gärningen har varit av särskilt farlig eller hänsynslös art'],['Gärningsmannen har missbrukat ansvarsfull ställning','Gärningsmannen har använt vilseledande bokföring','Gärningen har begåtts i näringsverksamhet']);
+tx('v04-grovt-olovligt-forfogande',2,'Ett åkeri leasar två lastbilar och en grävmaskin som tillsammans är värda tre miljoner kronor. Ägaren till åkeriet säljer fordonen till en köpare utomlands och behåller pengarna. Leasingbolaget, som äger fordonen, får aldrig tillbaka dem.','Han hade fordonen i sin besittning, men äganderätten tillkom leasingbolaget. Gärningen har avsett ett betydande värde, och då är brottet grovt.',[
+ [X10.of,'Värdet är tre miljoner kronor. Det är ett betydande värde, och brottet är därför grovt.'],
+ [X10.gfsk,'Han hade inte fordonen om hand för leasingbolagets räkning med redovisningsskyldighet. Han hade dem genom ett leasingavtal.'],
+ ['@grov-stold','Fordonen var i hans egen besittning genom leasingavtalet.']],'10:4');
+farre['v04-grovt-olovligt-forfogande']=FARRE_EGNA;
+rk('v03-troloshet-mot-huvudman',2,'Vilka rekvisit har trolöshet mot huvudman enligt första stycket i bestämmelsen?','10 kap. 5 §',
+ ['Gärningsmannen har en förtroendeställning','Uppgiften är att sköta en ekonomisk angelägenhet, självständigt hantera en kvalificerad teknisk uppgift eller övervaka skötseln av en sådan','Gärningsmannen missbrukar förtroendeställningen','Huvudmannen skadas'],
+ [['Gärningen ska innebära vinning för gärningsmannen',INTE('Det räcker att huvudmannen skadas.')],
+  ['Gärningsmannen ska ha tillägnat sig egendom som han eller hon har om hand för huvudmannen','Då är gärningen förskingring. Trolöshet mot huvudman gäller inte när gärningen är straffbar enligt 10 kap. 1–3 §§.'],
+  ['Huvudmannen ska ha vilseletts','Vilseledande är medlet vid bedrägeri enligt 9 kap. 1 §.']]);
+tx('v03-troloshet-mot-huvudman',2,'Inköpschefen på ett företag får själv teckna avtal med leverantörer. Hon tecknar ett städavtal med sin brors firma till ett pris som hon vet är dubbelt så högt som marknadspriset. Företaget förlorar 150 000 kronor på avtalet. Själv får hon ingenting.','Hon har en förtroendeställning med uppgift att sköta en ekonomisk angelägenhet. Hon missbrukar den och skadar därigenom företaget. Att hon inte själv tjänar på det saknar betydelse.',[
+ [X10.fsk,'Hon har inte tillägnat sig egendom som hon hade om hand för företaget, och hon har ingen egen vinning.'],
+ [X10.tm,'Hon har inte tagit emot eller begärt någon förmån.'],
+ ['@bedrageri','Hon har inte vilselett någon att handla. Hon fattade själv beslutet i sin förtroendeställning.']],'10:5');
+farre['v03-troloshet-mot-huvudman']=FARRE_EGNA;
+G('v03-grov-troloshet-mot-huvudman','10 kap. 5 §','en trolöshet mot huvudman',['Huvudmannen har tillfogats betydande skada','Huvudmannen har tillfogats synnerligen kännbar skada','Gärningsmannen har använt urkund eller annat vars brukande är straffbart enligt 14 eller 15 kap.','Gärningsmannen har använt vilseledande bokföring'],['Gärningsmannen har själv gjort en vinst','Gärningen har pågått i mer än ett år','Gärningsmannen har haft en ledande ställning']);
+tx('v03-grov-troloshet-mot-huvudman',3,'Den verkställande direktören i ett bolag betalar ut 20 miljoner kronor av bolagets pengar som lån till ett företag utan tillgångar, som ägs av hans vän. Han tar ingen säkerhet och upprättar ett falskt styrelseprotokoll som säger att styrelsen har godkänt lånet. Pengarna går förlorade. Själv får han ingenting.','Han missbrukar sin förtroendeställning och skadar bolaget. Skadan är betydande, och han har använt en falsk urkund. Båda omständigheterna räknas upp som skäl för grovt brott.',[
+ [X10.tro,'Skadan är betydande, och han har använt en falsk urkund. Då är brottet grovt.'],
+ [X10.gfsk,'Han har inte tillägnat sig pengarna och har ingen egen vinning.'],
+ ['@grovt-bedrageri','Han fattade själv beslutet om utbetalningen i sin förtroendeställning. Ingen annan vilseleddes att betala ut pengarna.']],'10:5');
+farre['v03-grov-troloshet-mot-huvudman']=FARRE_EGNA;
+rk('v03-tagande-av-muta',1,'Vilka påståenden om tagande av muta stämmer med lagtexten?','10 kap. 5 a §',
+ ['Gärningsmannen är arbetstagare eller utövar ett uppdrag','Gärningsmannen tar emot, godtar ett löfte om eller begär en förmån','Förmånen är otillbörlig','Förmånen avser utövningen av anställningen eller uppdraget','Också den som begär förmånen för någon annan än sig själv döms'],
+ [['Förmånen ska ha påverkat ett beslut',INTE('Det räcker att förmånen tas emot, godtas eller begärs för utövningen av anställningen eller uppdraget.')],
+  ['Bara anställda i stat och kommun kan dömas','Lagtexten gäller alla arbetstagare och uppdragstagare.'],
+  ['Förmånen ska bestå av pengar',INTE('Lagtexten anger en otillbörlig förmån, vilket också kan vara till exempel en resa.')]]);
+tx('v03-tagande-av-muta',1,'En bygglovshandläggare på en kommun handlägger en ansökan från ett byggföretag. Företagets ägare bjuder honom och hans fru på en weekendresa till London som är värd 15 000 kronor. Handläggaren tackar ja och åker.','Han är arbetstagare och tar emot en otillbörlig förmån för utövningen av sin anställning. Det saknar betydelse om resan påverkar beslutet.',[
+ [X10.gm,'Givande av muta begås av den som lämnar förmånen, här företagets ägare.'],
+ [X10.tro,'Inget säger att han har missbrukat sin ställning så att kommunen har skadats. Det straffbara är att han tar emot förmånen.'],
+ [X10.hi,'Handel med inflytande gäller den som tar emot en förmån för att påverka någon annans beslut. Här är det handläggarens egen tjänsteutövning.']],'10:5 a');
+tx('v03-tagande-av-muta',2,'En inköpare på ett privat företag säger till en säljare att säljarens firma får ordern om han själv får en ny hemmabioanläggning. Säljaren säger nej, och inköparen får aldrig något.','Den som är arbetstagare och begär en otillbörlig förmån för utövningen av anställningen döms för brottet. Det krävs inte att förmånen lämnas, och bestämmelsen gäller också privat anställda.',[
+ ['Inget brott, eftersom han aldrig fick något','Brottet är fullbordat redan när förmånen begärs.'],
+ ['@v03-utpressning','Han använde inget olaga tvång mot säljaren.'],
+ [X10.gm,'Givande av muta begås av den som lämnar, utlovar eller erbjuder förmånen.']],'10:5 a');
+farre['v03-tagande-av-muta']=FARRE_EGNA;
+rk('v03-givande-av-muta',1,'Vilka handlingar med en otillbörlig förmån är givande av muta enligt lagtexten, när förmånen avser mottagarens anställning eller uppdrag?','10 kap. 5 b §',
+ ['Att lämna förmånen','Att utlova förmånen','Att erbjuda förmånen'],
+ [['Att ta emot förmånen','Det är tagande av muta enligt 10 kap. 5 a §.'],
+  ['Att begära förmånen','Det är tagande av muta enligt 10 kap. 5 a §.'],
+  ['Att godta ett löfte om förmånen','Det är tagande av muta enligt 10 kap. 5 a §.']]);
+tx('v03-givande-av-muta',1,'En polis stoppar en bilist som har kört för fort. Bilisten håller fram 2 000 kronor och säger: ”Ta de här, så glömmer vi det.” Polisen tar inte emot pengarna.','Bilisten erbjuder polisen en otillbörlig förmån för tjänsteutövningen. Brottet är fullbordat redan genom erbjudandet.',[
+ [X10.tm,'Tagande av muta begås av den som tar emot, godtar ett löfte om eller begär förmånen. Polisen tog inte emot pengarna.'],
+ ['Inget brott, eftersom polisen inte tog emot pengarna','Det räcker att förmånen erbjuds.'],
+ ['@v03-overgrepp-i-rattssak','Bilisten angriper ingen med våld eller hot.']],'10:5 b');
+tx('v03-givande-av-muta',2,'En krögare har ansökt om serveringstillstånd. Han säger till kommunens tillståndshandläggare att hon och hennes familj får äta gratis på restaurangen i ett år om tillståndet beviljas. Handläggaren avböjer och anmäler saken.','Krögaren utlovar en otillbörlig förmån för handläggarens tjänsteutövning. Det är straffbart även om hon avböjer.',[
+ [X10.hi,'Handel med inflytande gäller förmåner till någon för att han eller hon ska påverka en annans beslut. Här riktas förmånen till den som själv handlägger ärendet.'],
+ [X10.tm,'Handläggaren avböjde. Det är krögaren som har utlovat förmånen.'],
+ ['@v05-angrepp-mot-tjansteman','Krögaren angriper inte handläggaren med någon brottslig eller otillbörlig gärning som medför lidande, skada eller olägenhet.']],'10:5 b');
+farre['v03-givande-av-muta']=FARRE_EGNA;
+for(const [id,namn] of [['v04-grovt-tagande-av-muta','ett tagande av muta'],['v04-grovt-givande-av-muta','ett givande av muta']])G(id,'10 kap. 5 c §',namn,['Gärningen har innefattat missbruk av eller angrepp på särskilt ansvarsfull ställning','Gärningen har avsett betydande värde','Gärningen har ingått i en brottslighet som utövats systematiskt','Gärningen har ingått i en brottslighet som utövats i större omfattning'],['Förmånen har lämnats i kontanter','Gärningen har begåtts utomlands','Förmånen har påverkat ett beslut']);
+tx('v04-grovt-tagande-av-muta',3,'Upphandlingschefen på en statlig myndighet tar under fyra år emot sammanlagt två miljoner kronor från en leverantör, i månatliga betalningar, för att se till att leverantören vinner myndighetens upphandlingar.','Han har missbrukat en särskilt ansvarsfull ställning, förmånerna har avsett ett betydande värde och gärningarna har ingått i en systematisk brottslighet. Det gör brottet grovt enligt 10 kap. 5 c §.',[
+ [X10.tm,'Ställningen, beloppet och systematiken gör brottet grovt.'],
+ [X10.ggm,'Grovt givande av muta begås av den som lämnar förmånerna, här leverantören.'],
+ [X10.hi,'Han tar emot förmånerna för sin egen tjänsteutövning, inte för att påverka någon annans beslut.']],'10:5 c');
+tx('v04-grovt-givande-av-muta',3,'Ägaren till ett byggföretag betalar under fyra år sammanlagt två miljoner kronor, i månatliga betalningar, till upphandlingschefen på en statlig myndighet för att företaget ska vinna myndighetens upphandlingar.','Han lämnar otillbörliga förmåner som angriper en särskilt ansvarsfull ställning, avser ett betydande värde och ingår i en systematisk brottslighet. Det gör brottet grovt enligt 10 kap. 5 c §.',[
+ [X10.gm,'Mottagarens ställning, beloppet och systematiken gör brottet grovt.'],
+ [X10.gtm,'Grovt tagande av muta begås av den som tar emot förmånerna, här upphandlingschefen.'],
+ [X10.hi,'Förmånerna lämnas till den som själv fattar besluten, inte till någon som ska påverka en annan.']],'10:5 c');
+farre['v04-grovt-tagande-av-muta']=FARRE_EGNA;farre['v04-grovt-givande-av-muta']=FARRE_EGNA;
+rk('v03-handel-med-inflytande',2,'Vilka gärningar är handel med inflytande enligt lagtexten, när de inte är tagande eller givande av muta?','10 kap. 5 d §',
+ ['Att ta emot en otillbörlig förmån för att påverka någon annans beslut vid myndighetsutövning','Att begära en otillbörlig förmån för att påverka någon annans beslut vid offentlig upphandling','Att lämna någon en otillbörlig förmån för att han eller hon ska påverka någon annans beslut vid myndighetsutövning','Att erbjuda någon en otillbörlig förmån för att han eller hon ska påverka någon annans beslut vid offentlig upphandling'],
+ [['Att ta emot en otillbörlig förmån för sin egen tjänsteutövning','Det är tagande av muta enligt 10 kap. 5 a §.'],
+  ['Att ta emot en otillbörlig förmån för att påverka ett privat företags val av leverantör','Lagtexten gäller beslut eller åtgärder vid myndighetsutövning eller offentlig upphandling.'],
+  ['Att mot vanligt arvode framföra en klients synpunkter till en myndighet','Ett vanligt arvode är ingen otillbörlig förmån.']]);
+tx('v03-handel-med-inflytande',3,'En före detta kommunpolitiker säger till en företagare att han mot 100 000 kronor ”under bordet” ska använda sin personliga vänskap med byggnadsnämndens ordförande för att få nämnden att bevilja företagarens bygglov. Han har själv ingen anställning eller något uppdrag hos kommunen.','Han begär en otillbörlig förmån för att påverka någon annans beslut vid myndighetsutövning. Eftersom förmånen inte avser hans egen anställning eller uppdrag är det handel med inflytande.',[
+ [X10.tm,'Tagande av muta kräver att förmånen avser gärningsmannens egen anställning eller uppdrag. Han har ingen sådan ställning.'],
+ [X10.gm,'Givande av muta begås av den som lämnar, utlovar eller erbjuder en förmån.'],
+ ['@bedrageri','Inget säger att han vilseleder företagaren. Det straffbara är att han begär betalt för att påverka nämndens beslut.']],'10:5 d');
+farre['v03-handel-med-inflytande']=FARRE_EGNA;
+rk('v04-vardslos-finansiering-av-mutbrott',3,'Vilka rekvisit har vårdslös finansiering av mutbrott enligt lagtexten?','10 kap. 5 e §',
+ ['Gärningsmannen är näringsidkare','Näringsidkaren tillhandahåller pengar eller andra tillgångar åt någon som företräder näringsidkaren i en viss angelägenhet','Näringsidkaren främjar därigenom givande av muta, grovt givande av muta eller handel med inflytande i angelägenheten','Främjandet sker av grov oaktsamhet'],
+ [['Näringsidkaren ska ha haft uppsåt till att mutan lämnades','Med uppsåt kan näringsidkaren i stället dömas för medverkan till mutbrottet.'],
+  ['Det räcker med oaktsamhet som inte är grov','Lagtexten kräver grov oaktsamhet.'],
+  ['Också en privatperson som lånar ut pengar till en vän omfattas','Lagtexten gäller näringsidkare.']]);
+tx('v04-vardslos-finansiering-av-mutbrott',3,'Ett svenskt bolag anlitar en agent för att vinna en statlig upphandling i ett land där mutor är vanliga. Bolagets ägare ger agenten tre miljoner kronor i kontanter ”för omkostnader”, utan att kontrollera agenten eller kräva redovisning och trots att revisorn har varnat för att pengarna kan användas till mutor. Agenten mutar en tjänsteman. Ägaren hade inte uppsåt till det men var grovt oaktsam.','En näringsidkare som tillhandahåller pengar åt sin företrädare och därigenom av grov oaktsamhet främjar givande av muta i angelägenheten döms enligt 10 kap. 5 e §.',[
+ [X10.gm,'Givande av muta kräver uppsåt. Ägaren var grovt oaktsam men hade inte uppsåt till mutan.'],
+ [X10.ggm,'Också grovt givande av muta kräver uppsåt, och det hade ägaren inte.'],
+ [X10.tro,'Ägaren har inte missbrukat en förtroendeställning till skada för en huvudman.']],'10:5 e');
+farre['v04-vardslos-finansiering-av-mutbrott']=FARRE_EGNA;
+rk('v15-beho-righetsmissbrk',2,'Vilka gärningar är behörighetsmissbruk enligt lagtexten?','10 kap. 6 §',
+ ['Att genom missbruk av behörighet att företa rättshandling i någon annans ställe skada denne','Att med missbruk av behörighet att göra gällande ett skuldebrev kräva vad som tillkommer någon annan','Att fordra betalning enligt en handling som inte har blivit utgiven','Att fordra betalning för en skuld som redan är betald','Att mot ett krav åberopa ett kvitto som inte har utgivits'],
+ [['Att förfalska ett skuldebrev','Det är urkundsförfalskning enligt 14 kap.'],
+  ['Att tvinga fram en betalning genom hot','Det är utpressning enligt 9 kap. 4 §.']]);
+tx('v15-beho-righetsmissbrk',3,'En man har lånat ut 20 000 kronor till en bekant, som har betalat tillbaka hela beloppet. Mannen har kvar det undertecknade skuldebrevet. Ett år senare visar han upp skuldebrevet för den bekante och kräver att få betalt en gång till. Den bekante betalar inte.','Den som fordrar betalning för en skuld som redan är betald döms enligt 10 kap. 6 § andra stycket.',[
+ ['@v03-utpressning','Mannen använder inget olaga tvång.'],
+ [X10.of,'Mannen förfogar inte över någon egendom som tillhör den bekante.'],
+ ['@v05-ockerpantning','Ockerpantning gäller den som tar emot en oriktig handling för att använda den som påtryckningsmedel. Skuldebrevet var äkta och riktigt när det skrevs.']],'10:6');
+farre['v15-beho-righetsmissbrk']=FARRE_EGNA;
+rk('v15-olovligt-brkande',1,'Vilka påståenden om olovligt brukande stämmer med lagtexten?','10 kap. 7 §',
+ ['Gärningsmannen brukar olovligen någon annans sak','Brukandet vållar skada eller olägenhet','Också den som olovligen brukar en fastighet som han eller hon innehar, men som någon annan har nyttjanderätt till, omfattas'],
+ [['Gärningsmannen ska ha uppsåt att tillägna sig saken',INTE('Brottet gäller den som brukar saken, inte den som tillägnar sig den.')],
+  ['Saken ska ha sålts eller på annat sätt frånhänts ägaren','Då är gärningen olovligt förfogande enligt 10 kap. 4 §.'],
+  ['Saken ska vara ett motorfordon',INTE('Lagtexten gäller någon annans sak.')]]);
+tx('v15-olovligt-brkande',2,'En kund lämnar in sin bil på en verkstad för reparation. Mekanikern använder bilen privat över en helg och kör 600 kilometer med den utan kundens lov. Kunden får bilen tillbaka med tom tank och slitna däck.','Mekanikern hade bilen i sin besittning genom uppdraget men brukade den olovligen, och det vållade kunden skada och olägenhet.',[
+ ['@v03-tillgrepp-av-fortskaffningsmedel','Han tog inte bilen från någon. Den var redan i hans besittning genom reparationsuppdraget.'],
+ [X10.of,'Bilen har inte frånhänts kunden. Han har använt den och lämnat tillbaka den.'],
+ ['@v03-egenmaktigt-forfarande','Egenmäktigt förfarande förutsätter ett tillgrepp eller en besittningsrubbning. Bilen var redan i hans besittning.']],'10:7');
+farre['v15-olovligt-brkande']=FARRE_EGNA;
+G('v15-grovt-olovligt-brkande','10 kap. 7 §','ett olovligt brukande',['Gärningen har varit av särskilt farlig eller hänsynslös art','Gärningen har avsett betydande värde','Gärningen har inneburit synnerligen kännbar skada'],['Gärningsmannen har missbrukat ansvarsfull ställning','Gärningsmannen har använt vilseledande bokföring','Brukandet har pågått i mer än en månad']);
+farre['v15-grovt-olovligt-brkande']='Lagtexten räknar upp kvalifikationsgrunderna, men ingen praxis är läst och ett eget exempel skulle kräva en värdering som lagtexten inte avgör. Gränsen övas med frågan om kvalifikationsgrunderna.';
+tx('v15-yndo-rseelse',1,'En kvinna hittar en plånbok med pengar och körkort på trottoaren. Hon lägger den i en byrålåda hemma och tänker lämna in den vid tillfälle, men det blir aldrig av. Efter fyra månader ligger plånboken kvar orörd. Hon har inte anmält fyndet.','Den som inte fullgör skyldigheten att anmäla hittegods döms för brottet enligt 10 kap. 8 §. Hon har inte haft uppsåt att tillägna sig plånboken.',[
+ [X10.of,'Olovligt förfogande kräver uppsåt att tillägna sig godset eller en åtgärd som berövar ägaren hans eller hennes rätt. Plånboken ligger orörd.'],
+ ['@stold','Plånboken var borttappad och fanns inte i någons besittning.'],
+ ['Inget brott, eftersom hon inte har använt något ur plånboken','Redan att låta bli att anmäla fyndet är straffbart.']],'10:8');
+farre['v15-yndo-rseelse']='Brottet består i en enda underlåtenhet, och ett typexempel visar den. Ingen praxis är läst.';
+
+// ---------- BrB 11 kap. (2.13): brott mot borgenärer ----------
+const X11={omb:'@v03-oredlighet-mot-borgenarer',gomb:'@v15-grov-oredlighet-mot-borgenarer',fk:'@v15-additional-forsvarande-av-konkurs-eller-exekutiv-forrattning',gfk:'@v15-additional-grovt-forsvarande-av-konkurs-eller-exekutiv-forrattning',vmb:'@v03-vardsloshet-mot-borgenarer',ogb:'@v06-otillborligt-gynnande-av-borgenar',bok:'@v03-bokforingsbrott',gbok:'@v03-grovt-bokforingsbrott',rbok:'@v04-ringa-bokforingsbrott'};
+rk('v03-oredlighet-mot-borgenarer',2,'Vilka gärningar är oredlighet mot borgenärer enligt lagtexten?','11 kap. 1 §',
+ ['Att på obestånd förstöra egendom av betydande värde','Att på obestånd genom gåva eller någon annan liknande åtgärd avhända sig egendom av betydande värde','Att genom ett sådant förfarande försätta sig på obestånd','Att som gäldenär, när konkurs är förestående, föra en tillgång av betydande värde ur riket med uppsåt att hålla den undan konkursen','Att som gäldenär i konkurs undanhålla konkursförvaltningen en tillgång'],
+ [['Att på obestånd betala en viss borgenärs skuld som ännu inte är förfallen','Det är otillbörligt gynnande av borgenär enligt 11 kap. 4 §.'],
+  ['Att på obestånd leva slösaktigt','Det är vårdslöshet mot borgenärer enligt 11 kap. 3 §.'],
+  ['Att låta bli att bokföra affärshändelser','Det är bokföringsbrott enligt 11 kap. 5 §.']]);
+tx('v03-oredlighet-mot-borgenarer',2,'En företagare har skulder på två miljoner kronor som han inte kan betala, och han vet att han är på obestånd. Veckan innan han ansöker om konkurs ger han sin bror en bil och en båt som tillsammans är värda 600 000 kronor, utan att få något för dem.','Han är på obestånd och avhänder sig genom gåva egendom av betydande värde. Det är straffbart enligt 11 kap. 1 § första stycket.',[
+ [X11.ogb,'Brodern är ingen borgenär som får betalt för en skuld. Egendomen ges bort.'],
+ [X11.vmb,'Han har inte levt slösaktigt eller gett sig in i äventyrliga affärer. Han har gett bort egendom.'],
+ [X11.fk,'Det brottet gäller oriktiga uppgifter i konkursen eller vid en annan exekutiv förrättning.']],'11:1');
+tx('v03-oredlighet-mot-borgenarer',2,'En kvinna är försatt i konkurs. Hon berättar inte för konkursförvaltaren att hon har 300 000 kronor i kontanter i ett bankfack, utan hämtar pengarna och gömmer dem hos en vän för att borgenärerna inte ska få dem.','En gäldenär som i konkurs undandrar eller undanhåller konkursförvaltningen en tillgång döms enligt 11 kap. 1 § andra stycket.',[
+ [X11.vmb,'Hon har inte försämrat sin ekonomi genom slöseri eller äventyrliga affärer. Hon håller undan en tillgång från konkursen.'],
+ [X11.ogb,'Ingen borgenär har fått betalt eller säkerhet.'],
+ ['@v15-cover-overtradelse-av-myndighets-bud','Pengarna var inte utmätta eller tagna i beslag. För tillgångar som hålls undan en konkurs finns den särskilda bestämmelsen i 11 kap. 1 §.']],'11:1');
+farre['v03-oredlighet-mot-borgenarer']=FARRE_EGNA;
+G('v15-grov-oredlighet-mot-borgenarer','11 kap. 1 §','en oredlighet mot borgenärer',['Gärningsmannen har beedigat en oriktig uppgift','Gärningsmannen har använt falsk handling','Gärningsmannen har använt vilseledande bokföring','Brottet har varit av betydande omfattning'],['Gärningsmannen har tidigare gått i konkurs','Borgenärerna har varit privatpersoner','Gärningsmannen har missbrukat ansvarsfull ställning']);
+tx('v15-grov-oredlighet-mot-borgenarer',3,'Ägaren till ett bolag på obestånd för under månaderna före konkursen över tolv miljoner kronor av bolagets pengar till sitt eget konto utomlands, utan att bolaget får något för dem. Han döljer överföringarna med falska fakturor och låter bokföringen visa dem som varuinköp.','Han avhänder för bolagets räkning egendom av betydande värde när bolaget är på obestånd. Han har använt falska handlingar och vilseledande bokföring, och brottet har betydande omfattning. Det gör brottet grovt.',[
+ [X11.omb,'Falska handlingar, vilseledande bokföring och den betydande omfattningen gör brottet grovt.'],
+ [X11.gbok,'Bokföringen är oriktig, men frågan gäller att pengarna förs bort från borgenärerna.'],
+ [X11.ogb,'Pengarna går inte till någon borgenär som betalning för en skuld.']],'11:1');
+farre['v15-grov-oredlighet-mot-borgenarer']=FARRE_EGNA;
+rk('v15-additional-forsvarande-av-konkurs-eller-exekutiv-forrattning',2,'Vilka gärningar av en gäldenär vid konkurs eller skuldsanering är straffbara enligt första stycket i bestämmelsen, om uppgiften inte rättas i tid?','11 kap. 2 §',
+ ['Att förtiga en tillgång','Att uppge en skuld som inte finns','Att lämna en annan sådan oriktig uppgift','Att göra detta av grov oaktsamhet'],
+ [['Att göra detta av oaktsamhet som inte är grov','Lagtexten kräver uppsåt eller grov oaktsamhet.'],
+  ['Att förtiga något som är utan betydelse för saken','Då döms inte till ansvar enligt tredje stycket.'],
+  ['Att ge bort egendom av betydande värde före konkursen','Det är oredlighet mot borgenärer enligt 11 kap. 1 §.']]);
+tx('v15-additional-forsvarande-av-konkurs-eller-exekutiv-forrattning',2,'En man ansöker om skuldsanering. I ansökan låter han medvetet bli att ta upp en fritidsfastighet som han äger, och han uppger en skuld på 200 000 kronor till sin syster som inte finns. Uppgifterna läggs till grund för beslutet utan att han rättar dem.','En gäldenär som vid skuldsanering uppsåtligen förtiger en tillgång eller uppger en obefintlig skuld döms enligt 11 kap. 2 §, om uppgiften inte rättas innan den läggs till grund för förfarandet.',[
+ [X11.omb,'Han har inte förstört, gett bort eller fört undan egendomen. Han har lämnat oriktiga uppgifter i förfarandet.'],
+ ['@bedrageri','För oriktiga uppgifter av gäldenären vid skuldsanering finns den särskilda bestämmelsen i 11 kap. 2 §.'],
+ [X11.ogb,'Ingen borgenär har fått betalt eller säkerhet.']],'11:2');
+farre['v15-additional-forsvarande-av-konkurs-eller-exekutiv-forrattning']=FARRE_EGNA;
+G('v15-additional-grovt-forsvarande-av-konkurs-eller-exekutiv-forrattning','11 kap. 2 §','ett uppsåtligt försvårande av konkurs eller exekutiv förrättning',['Gärningsmannen har beedigat en oriktig uppgift','Gärningsmannen har använt falsk handling','Gärningsmannen har använt vilseledande bokföring','Brottet har varit av betydande omfattning'],['Gärningsmannen har varit grovt oaktsam','Gärningsmannen har tidigare gått i konkurs','Borgenärerna har varit privatpersoner']);
+farre['v15-additional-grovt-forsvarande-av-konkurs-eller-exekutiv-forrattning']='Lagtexten räknar upp kvalifikationsgrunderna, men ingen praxis är läst. Gränsen övas med frågan om kvalifikationsgrunderna.';
+rk('v03-vardsloshet-mot-borgenarer',2,'Vilka åtgärder räknar lagtexten upp för vårdslöshet mot borgenärer, när den som är på obestånd därigenom försämrar sin förmögenhetsställning i avsevärd mån?','11 kap. 3 §',
+ ['Att fortsätta en rörelse under förbrukande av avsevärda medel utan motsvarande nytta för rörelsen','Att leva slösaktigt','Att inlåta sig på ett äventyrligt företag','Att inlåta sig på en lättsinnig ansvarsförbindelse'],
+ [['Att ge bort egendom av betydande värde','Det är oredlighet mot borgenärer enligt 11 kap. 1 §.'],
+  ['Att betala en viss borgenärs skuld som ännu inte är förfallen','Det är otillbörligt gynnande av borgenär enligt 11 kap. 4 §.'],
+  ['Att låta bli att bokföra affärshändelser','Det är bokföringsbrott enligt 11 kap. 5 §.']]);
+tx('v03-vardsloshet-mot-borgenarer',3,'En företagare vet att hans firma är på obestånd. I stället för att avveckla tar han ut firmans sista 800 000 kronor och spelar bort dem på kasino under en månad, i hopp om att kunna betala skulderna med en vinst. Borgenärerna får ingenting.','Han är på obestånd och ger sig in i ett äventyrligt företag och lever slösaktigt, så att hans förmögenhetsställning uppsåtligen försämras i avsevärd mån. Det är straffbart enligt 11 kap. 3 §.',[
+ [X11.omb,'Han har inte förstört eller gett bort egendomen eller hållit undan den från en konkurs. Han har slösat bort den.'],
+ [X11.ogb,'Ingen borgenär har gynnats.'],
+ ['@v03-troloshet-mot-huvudman','Firman är hans egen. Han har ingen huvudman vars förtroende han missbrukar.']],'11:3');
+farre['v03-vardsloshet-mot-borgenarer']=FARRE_EGNA;
+rk('v06-otillborligt-gynnande-av-borgenar',2,'På vilka sätt kan den som är på obestånd gynna en viss borgenär på ett straffbart sätt enligt första stycket i bestämmelsen, om det medför påtaglig fara för att en annan borgenärs rätt förringas avsevärt?','11 kap. 4 §',
+ ['Att betala en skuld som inte är förfallen','Att betala med annat än sedvanliga betalningsmedel','Att överlämna en säkerhet som inte var betingad vid skuldens tillkomst'],
+ [['Att betala en förfallen skuld med pengar när fakturan kommer','Det är en vanlig betalning och räknas inte upp i 11 kap. 4 § första stycket.'],
+  ['Att ge bort egendom till en släkting som inte är borgenär','Det är oredlighet mot borgenärer enligt 11 kap. 1 §.'],
+  ['Att förtiga en tillgång för konkursförvaltaren','Det är oredlighet mot borgenärer eller försvårande av konkurs enligt 11 kap. 1 och 2 §§.']]);
+tx('v06-otillborligt-gynnande-av-borgenar',3,'En företagare är på obestånd och vet att konkursen är nära. Han har många borgenärer. En av dem är hans svåger, som har lånat ut 400 000 kronor som ska betalas tillbaka först om två år. Företagaren lämnar över firmans lastbil till svågern som betalning för lånet. De andra borgenärerna får därför nästan ingenting i konkursen.','Han är på obestånd och gynnar en viss borgenär genom att betala en skuld som inte är förfallen, med annat än sedvanliga betalningsmedel. Det medför påtaglig fara för att andra borgenärers rätt förringas avsevärt.',[
+ [X11.omb,'Svågern är borgenär och får betalt för en verklig skuld. Egendomen ges inte bort.'],
+ [X11.vmb,'Han har inte slösat bort tillgångarna. Han har låtit en borgenär gå före de andra.'],
+ [X11.fk,'Han har inte lämnat oriktiga uppgifter i konkursen.']],'11:4');
+farre['v06-otillborligt-gynnande-av-borgenar']=FARRE_EGNA;
+rk('v03-bokforingsbrott',1,'Vilka påståenden om bokföringsbrott stämmer med lagtexten?','11 kap. 5 §',
+ ['Brottet kan begås genom att underlåta att bokföra affärshändelser','Brottet kan begås genom att underlåta att bevara räkenskapsinformation','Brottet kan begås genom att lämna oriktiga uppgifter i bokföringen','Brottet kan begås både uppsåtligen och av oaktsamhet','Det krävs att rörelsens förlopp, ekonomiska resultat eller ställning inte i huvudsak kan bedömas med ledning av bokföringen'],
+ [['Det krävs att någon borgenär har lidit skada',INTE('Det avgörande är att rörelsen inte kan bedömas med ledning av bokföringen.')],
+  ['Det krävs att skatt har undandragits',INTE('Undandragande av skatt bedöms enligt skattebrottslagen.')],
+  ['Varje fel i bokföringen är bokföringsbrott','Det krävs att rörelsens förlopp, resultat eller ställning inte i huvudsak kan bedömas med ledning av bokföringen.']]);
+tx('v03-bokforingsbrott',2,'Ägaren till en restaurang, som drivs som aktiebolag, bokför under ett helt räkenskapsår inga av rörelsens intäkter eller kostnader och sparar inga kvitton. Det går inte att se hur rörelsen har gått. Omsättningen var omkring tre miljoner kronor.','Han har åsidosatt bokföringsskyldigheten genom att inte bokföra affärshändelser och inte bevara räkenskapsinformation, så att rörelsens förlopp och resultat inte kan bedömas.',[
+ [X11.rbok,'Hela bokföringen saknas för ett år i en rörelse som omsätter miljonbelopp. Det är inte ringa.'],
+ [X11.omb,'Han har inte förstört eller gett bort egendom på obestånd.'],
+ ['@v03-troloshet-mot-huvudman','Brottet gäller bokföringsskyldigheten, inte ett missbruk av förtroendeställning som har skadat bolaget.']],'11:5');
+ny('v03-bokforingsbrott',[{t:'vem',n:2,q:'En företagare glömmer av slarv att bokföra en stor del av årets affärshändelser, så att rörelsens resultat inte kan bedömas. Hon hade inte uppsåt. Kan hon dömas för bokföringsbrott?',a:[
+ ['Ja, brottet kan begås av oaktsamhet','11 kap. 5 § gäller den som uppsåtligen eller av oaktsamhet åsidosätter bokföringsskyldigheten.'],
+ ['Nej, brottet kräver uppsåt','Lagtexten anger uttryckligen att också oaktsamhet räcker.'],
+ ['Nej, brottet kräver grov oaktsamhet','Lagtexten anger oaktsamhet, utan krav på att den är grov.'],
+ ['Ja, men bara om någon borgenär har lidit skada','Skada för en borgenär är inget rekvisit.']],s:'BrB 11:5'}]);
+farre['v03-bokforingsbrott']=FARRE_EGNA;
+G('v03-grovt-bokforingsbrott','11 kap. 5 §','ett bokföringsbrott',['Åsidosättandet har avsett mycket betydande belopp','Gärningsmannen har använt falsk handling','Gärningen har ingått som ett led i en brottslighet som utövats systematiskt'],['Gärningsmannen har tidigare gått i konkurs','Bokföringen har skötts av någon annan','Bolaget har haft anställda']);
+tx('v03-grovt-bokforingsbrott',3,'Ett byggbolag bokför under tre år falska fakturor på sammanlagt 40 miljoner kronor från bolag som inte har utfört något arbete. Fakturorna används för att dölja utbetalningar av svarta löner. Ägaren har själv ordnat fakturorna.','Oriktiga uppgifter har lämnats i bokföringen. Åsidosättandet avser mycket betydande belopp, falska handlingar har använts och gärningen ingår i en systematisk brottslighet. Det gör brottet grovt.',[
+ [X11.bok,'Beloppen, de falska fakturorna och systematiken gör brottet grovt.'],
+ [X11.gomb,'Frågan gäller de oriktiga uppgifterna i bokföringen, inte att egendom har förts bort från borgenärerna på obestånd.'],
+ ['@v03-grov-troloshet-mot-huvudman','Bolaget är ägarens eget, och frågan gäller bokföringsskyldigheten.']],'11:5');
+farre['v03-grovt-bokforingsbrott']=FARRE_EGNA;
+farre['v04-ringa-bokforingsbrott']='Gränsen mot bokföringsbrott av normalgraden är en bedömning av omfattning och belopp. Ingen praxis är läst, så ett säkert typexempel går inte att ge.';
+ny('v04-ringa-bokforingsbrott',[{t:'atal',n:2,q:'Vad gäller för åklagarens rätt att väcka åtal för ett bokföringsbrott som är ringa?',a:[
+ ['Åtal får väckas bara om det av särskilda skäl är påkallat från allmän synpunkt','Det följer av 11 kap. 8 § andra stycket.'],
+ ['Åtal får väckas bara om en borgenär anger brottet','Lagtexten kräver inte angivelse.'],
+ ['Åtal ska alltid väckas','För ringa bokföringsbrott gäller en särskild åtalsprövning.'],
+ ['Ringa bokföringsbrott får inte åtalas alls','Åtal får väckas om det av särskilda skäl är påkallat från allmän synpunkt.']],s:'BrB 11:8'}]);
+
+// ---------- BrB 13 kap. (2.13): allmänfarliga brott ----------
+const FARRE_GRAD='Graden avgörs av en samlad bedömning. Ingen praxis är läst, så ett säkert typexempel går inte att ge. Gränsen övas med frågan om vad lagtexten räknar upp.';
+const X13={mb:'@v03-mordbrand',gmb:'@v03-grov-mordbrand',ao:'@v03-allmanfarlig-odelaggelse',gao:'@v04-grov-allmanfarlig-odelaggelse',sab:'@v03-sabotage',gsab:'@v03-grovt-sabotage',av:'@v04-allmanfarlig-vardsloshet',bla:'@v04-sabotage-mot-blaljusverksamhet',gift:'@v05-spridande-av-gift-eller-smitta',ggift:'@v05-grovt-spridande-av-gift-eller-smitta',forg:'@v05-forgoring',und:'@v06-underlatenhet-att-avvarja-allmanfara',kap:'@v15-additional-kapning',sl:'@v15-additional-sjo-eller-luftfartssabotage',gsl:'@v15-additional-grovt-sjo-eller-luftfartssabotage',fp:'@v15-additional-flygplatssabotage',vg:'@v15-inventory-13-9'};
+rk('v03-mordbrand',1,'Vilka rekvisit har mordbrand enligt lagtexten? Markera det som räcker var för sig som fara och det som i övrigt krävs.','13 kap. 1 §',
+ ['Någon anlägger en brand','Branden innebär fara för annans liv eller hälsa','Branden innebär fara för omfattande förstörelse av annans egendom'],
+ [['Någon ska ha skadats av branden',INTE('Det räcker att branden innebär fara.')],
+  ['Branden ska ha orsakats av oaktsamhet','Mordbrand kräver uppsåt. En brand som vållas av oaktsamhet bedöms enligt 13 kap. 6 §.'],
+  ['Det som brinner ska tillhöra någon annan än gärningsmannen',INTE('Också en brand i egen egendom är mordbrand om den innebär fara för annans liv eller hälsa.')]]);
+tx('v03-mordbrand',1,'En man tänder eld på gardinerna i sin grannes fristående sommarstuga en natt när grannen ligger och sover där ensam. Elden tar sig och sprider sig till väggen och taket innan grannen vaknar av röken och med nöd lyckas släcka den.','Han har anlagt en brand som innebar fara för annans liv. Det är mordbrand även om ingen skadades.',[
+ ['@grov-skadegorelse','En anlagd brand som innebär fara för någons liv är mordbrand.'],
+ [X13.av,'Han tände elden med uppsåt. Allmänfarlig vårdslöshet gäller oaktsamhet.'],
+ [X13.ao,'Allmänfarlig ödeläggelse gäller explosion, översvämning, ras och liknande, inte brand.']],'13:1');
+tx('v03-mordbrand',2,'En man tänder eld på en ensligt belägen maskinhall som tillhör hans granne. I hallen står traktorer och skördemaskiner värda flera miljoner kronor. Ingen människa finns i närheten. Hallen brinner ner till grunden.','Han har anlagt en brand som innebar fara för omfattande förstörelse av annans egendom. Det räcker för mordbrand, även när ingen människa är i fara.',[
+ ['@grov-skadegorelse','En anlagd brand som innebär fara för omfattande förstörelse av annans egendom är mordbrand.'],
+ [X13.sab,'En privat maskinhall är inte sådan egendom som avses i bestämmelsen om sabotage.'],
+ ['@skadegorelse','En anlagd brand som innebär fara för omfattande förstörelse av annans egendom är mordbrand.']],'13:1');
+ny('v03-mordbrand',[{t:'grans',n:2,q:'En tonåring tänder eld på skräpet i kommunens papperskorg av plåt, som står mitt på en stor grusplan. Papperskorgen blir förstörd. Elden kan inte sprida sig, och ingen människa är i fara. Hur ska gärningen bedömas?',a:[
+ ['@skadegorelse','Branden innebar varken fara för någons liv eller hälsa eller för omfattande förstörelse av annans egendom. Då är det inte mordbrand, utan papperskorgen har skadats.'],
+ [X13.mb,'Mordbrand kräver att branden innebär fara för annans liv eller hälsa eller för omfattande förstörelse av annans egendom.'],
+ [X13.av,'Elden tändes med uppsåt, och den innebar ingen sådan fara som avses i 13 kap.'],
+ ['Inget brott','Papperskorgen tillhör någon annan och har förstörts.']],s:'BrB 13:1 och 12:1'}]);
+farre['v03-mordbrand']=FARRE_EGNA;
+G('v03-grov-mordbrand','13 kap. 2 §','en mordbrand',['Branden har anlagts i tättbebyggt samhälle, där den lätt kunde sprida sig','Branden har annars inneburit fara för flera människor','Branden har inneburit fara för egendom av särskild betydenhet'],['Branden har anlagts nattetid','Gärningsmannen har använt bensin eller annan brandfarlig vätska','Gärningsmannen har anlagt branden för att få ut försäkringspengar']);
+tx('v03-grov-mordbrand',2,'En man häller ut bensin i trapphuset i ett flerfamiljshus klockan tre på natten och tänder på. I huset sover ett fyrtiotal människor. Trapphuset, som är enda vägen ut, fylls snabbt av rök.','Han har anlagt en brand som innebar fara för flera människor. Det anger 13 kap. 2 § som skäl för att brottet är grovt.',[
+ [X13.mb,'Branden innebar fara för ett fyrtiotal människor. Då är brottet grovt.'],
+ [X13.gao,'Allmänfarlig ödeläggelse gäller explosion, översvämning, ras och liknande, inte brand.'],
+ ['@v03-framkallande-av-fara-for-annan','Han har med uppsåt anlagt en brand. För det finns den särskilda bestämmelsen om mordbrand.']],'13:2');
+farre['v03-grov-mordbrand']=FARRE_EGNA;farre['v21-mordbrand-mindre-allvarligt']=FARRE_GRAD;farre['v21-allmanfarlig-odelaggelse-mindre-allvarligt']=FARRE_GRAD;
+ny('v21-mordbrand-mindre-allvarligt',[{t:'ovrigt',n:2,q:'Är ”mordbrand, mindre allvarligt brott” ett eget brott med egen brottsbeteckning?',a:[
+ ['Nej, det är mordbrand med en lindrigare straffskala','13 kap. 1 § andra stycket anger bara att straffet är fängelse i lägst ett och högst tre år om brottet är mindre allvarligt.'],
+ ['Ja, det heter ringa mordbrand','Någon sådan beteckning finns inte i lagtexten.'],
+ ['Ja, det heter allmänfarlig vårdslöshet','Allmänfarlig vårdslöshet är ett oaktsamhetsbrott i 13 kap. 6 §.'],
+ ['Nej, mordbrand har bara en straffskala','Lagtexten har en särskild straffskala för mindre allvarligt brott.']],s:'BrB 13:1'}]);
+ny('v21-allmanfarlig-odelaggelse-mindre-allvarligt',[{t:'ovrigt',n:2,q:'Är ”allmänfarlig ödeläggelse, mindre allvarligt brott” ett eget brott med egen brottsbeteckning?',a:[
+ ['Nej, det är allmänfarlig ödeläggelse med en lindrigare straffskala','13 kap. 3 § andra stycket anger bara att straffet är fängelse i lägst ett och högst tre år om brottet är mindre allvarligt.'],
+ ['Ja, det heter ringa allmänfarlig ödeläggelse','Någon sådan beteckning finns inte i lagtexten.'],
+ ['Ja, det heter allmänfarlig vårdslöshet','Allmänfarlig vårdslöshet är ett oaktsamhetsbrott i 13 kap. 6 §.'],
+ ['Nej, allmänfarlig ödeläggelse har bara en straffskala','Lagtexten har en särskild straffskala för mindre allvarligt brott.']],s:'BrB 13:3'}]);
+rk('v03-allmanfarlig-odelaggelse',1,'Vad kan en allmänfarlig ödeläggelse bestå i enligt lagtexten, när faran för annans liv, hälsa eller egendom framkallas?','13 kap. 3 §',
+ ['Explosion','Översvämning','Ras','Skeppsbrott','Flyg- eller tågolycka'],
+ [['Brand','En anlagd brand bedöms som mordbrand enligt 13 kap. 1 §.'],
+  ['Förgiftning av dricksvatten','Det är spridande av gift eller smitta enligt 13 kap. 7 §.'],
+  ['Strömavbrott','Att allvarligt störa elförsörjningen är sabotage enligt 13 kap. 4 §.']]);
+tx('v03-allmanfarlig-odelaggelse',2,'En man spränger med dynamit en fördämning vid en damm på grannens mark. Vattnet forsar ut och dränker grannens åkrar, maskinhall och ladugård. Ingen människa finns i närheten.','Han har åstadkommit en översvämning och därigenom framkallat fara för omfattande förstörelse av annans egendom. Det är allmänfarlig ödeläggelse enligt 13 kap. 3 §.',[
+ [X13.mb,'Mordbrand gäller anlagd brand. Här är det en översvämning.'],
+ ['@grov-skadegorelse','En översvämning som framkallar fara för omfattande förstörelse av annans egendom är allmänfarlig ödeläggelse.'],
+ [X13.sab,'En privat damm och en bondgård är inte sådan egendom som avses i bestämmelsen om sabotage.']],'13:3');
+farre['v03-allmanfarlig-odelaggelse']=FARRE_EGNA;
+G('v04-grov-allmanfarlig-odelaggelse','13 kap. 3 §','en allmänfarlig ödeläggelse',['Gärningen har inneburit fara för flera människor','Gärningen har inneburit fara för egendom av särskild betydelse','Gärningen har annars varit av särskilt farlig eller allvarlig art'],['Gärningen har begåtts nattetid','Gärningsmannen har haft ett ekonomiskt motiv','Gärningen har begåtts i ett bostadsområde']);
+tx('v04-grov-allmanfarlig-odelaggelse',2,'En man placerar en kraftig sprängladdning i trapphuset i ett flerfamiljshus och utlöser den klockan fyra på natten. Ett femtiotal människor sover i huset. Trapphuset och flera lägenheter förstörs.','Han har åstadkommit en explosion som framkallade fara för liv och hälsa. Faran gällde flera människor, och det anger 13 kap. 3 § som skäl för grovt brott.',[
+ [X13.ao,'Explosionen innebar fara för ett femtiotal människor. Då är brottet grovt.'],
+ [X13.gmb,'Mordbrand gäller anlagd brand. Här är det en explosion.'],
+ [X13.gsab,'Ett bostadshus är inte sådan egendom som avses i bestämmelsen om sabotage.']],'13:3');
+farre['v04-grov-allmanfarlig-odelaggelse']=FARRE_EGNA;
+rk('v03-sabotage',2,'Vilka gärningar är sabotage enligt lagtexten?','13 kap. 4 §',
+ ['Att förstöra eller skada egendom som har avsevärd betydelse för rikets försvar, folkförsörjning, rättsskipning eller förvaltning','Att förstöra eller skada egendom som har avsevärd betydelse för att upprätthålla allmän ordning och säkerhet i riket','Att genom skadegörelse allvarligt störa eller hindra den allmänna samfärdseln','Att genom skadegörelse allvarligt störa eller hindra användningen av en anläggning som förser allmänheten med vatten, ljus, värme eller kraft'],
+ [['Att störa användningen av sådan egendom enbart genom att strejka','Lagtexten undantar åtgärder som bara innefattar undanhållande av arbetskraft.'],
+  ['Att skada en privat bil','En privat bil är inte sådan egendom som avses i 13 kap. 4 §. Gärningen är skadegörelse.'],
+  ['Att med tvång ta kontroll över en buss i linjetrafik','Det är kapning enligt 13 kap. 5 a §.']]);
+tx('v03-sabotage',2,'En man sågar en natt ner tre stolpar i en kraftledning. Strömmen försvinner för 30 000 hushåll i ett dygn.','Han har genom skadegörelse allvarligt hindrat användningen av en anläggning som förser allmänheten med kraft. Det är sabotage enligt 13 kap. 4 § andra stycket.',[
+ ['@grov-skadegorelse','När skadegörelsen allvarligt hindrar allmänhetens elförsörjning är gärningen sabotage.'],
+ [X13.ao,'Han har inte åstadkommit någon explosion, översvämning eller liknande ofärd.'],
+ [X13.bla,'Gärningen riktar sig inte mot polis, räddningstjänst eller ambulanssjukvård.']],'13:4');
+farre['v03-sabotage']=FARRE_EGNA;
+G('v03-grovt-sabotage','13 kap. 5 §','ett sabotage',['Gärningen har framkallat fara för rikets säkerhet','Gärningen har framkallat fara för flera människoliv','Gärningen har framkallat fara för egendom av särskild betydenhet'],['Gärningen har begåtts nattetid','Gärningen har orsakat stora kostnader','Gärningsmannen har haft ett politiskt motiv']);
+farre['v03-grovt-sabotage']=FARRE_GRAD;
+rk('v15-additional-kapning',2,'Vilka fordon och farkoster kan en kapning avse enligt lagtexten?','13 kap. 5 a §',
+ ['Ett luftfartyg','Ett fartyg som används i civil yrkesmässig sjöfart','En buss som används i förvärvsverksamhet för befordran av passagerare','En lastbil som används i förvärvsverksamhet för befordran av gods','Ett tunnelbanetåg som används i förvärvsverksamhet för befordran av passagerare'],
+ [['En privat personbil','Personbilar räknas inte upp i 13 kap. 5 a §.'],
+  ['En taxi','Personbilar räknas inte upp i 13 kap. 5 a §, inte heller när de används yrkesmässigt.'],
+  ['En privat fritidsbåt','Lagtexten gäller fartyg som används i civil yrkesmässig sjöfart.']]);
+tx('v15-additional-kapning',2,'En man går fram till föraren i en linjebuss full med passagerare, håller en kniv mot hans hals och tvingar honom att lämna linjen och köra till en annan stad.','Han ingriper genom olaga tvång i manövreringen av en buss som används i förvärvsverksamhet för befordran av passagerare. Det är kapning enligt 13 kap. 5 a §.',[
+ ['@v03-olaga-tvang','Medlet är olaga tvång, men för ingrepp i manövreringen av en buss i yrkesmässig trafik finns den särskilda bestämmelsen om kapning.'],
+ ['@ran','Han tar ingen egendom och tvingar inte fram någon förmögenhetsöverföring.'],
+ [X13.sab,'Han skadar inget och ägnar sig inte åt skadegörelse. Han tar kontroll över bussen genom tvång.']],'13:5 a');
+farre['v15-additional-kapning']=FARRE_EGNA;farre['v15-additional-grov-kapning']=FARRE_GRAD;
+for(const [id,namn] of [['v15-additional-grov-kapning','en kapning'],['v15-additional-grovt-sjo-eller-luftfartssabotage','ett sjö- eller luftfartssabotage']])G(id,'13 kap. 5 a §',namn,['Gärningen har framkallat fara för flera människoliv','Gärningen har annars varit av särskilt farlig art'],['Gärningen har begåtts nattetid','Gärningsmannen har varit beväpnad','Gärningen har orsakat stora kostnader','Gärningsmannen har haft ett politiskt motiv']);
+rk('v15-additional-sjo-eller-luftfartssabotage',2,'Vilka gärningar är sjö- eller luftfartssabotage enligt lagtexten?','13 kap. 5 a §',
+ ['Att förstöra eller allvarligt skada ett fartyg som används i civil yrkesmässig sjöfart','Att förstöra eller allvarligt skada ett luftfartyg i trafik','Att vidta en åtgärd som är ägnad att framkalla fara för säkerheten för ett sådant fartyg','Att vidta en åtgärd som är ägnad att framkalla fara för ett luftfartygs säkerhet under flygning'],
+ [['Att genom olaga tvång ta kontroll över ett luftfartyg','Det är kapning enligt första stycket.'],
+  ['Att allvarligt skada ett luftfartyg som inte är i trafik men står uppställt på en flygplats för internationell trafik','Det är flygplatssabotage enligt 13 kap. 5 b §.'],
+  ['Att skada en privat fritidsbåt','Lagtexten gäller fartyg som används i civil yrkesmässig sjöfart. Gärningen är skadegörelse.']]);
+tx('v15-additional-grovt-sjo-eller-luftfartssabotage',3,'En man gömmer en tidsinställd brandbomb i en resväska som lastas ombord på ett passagerarplan med 150 personer. Bomben upptäcks under flygningen och oskadliggörs innan den utlöses.','Han har vidtagit en åtgärd som var ägnad att framkalla fara för ett luftfartygs säkerhet under flygning. Gärningen framkallade fara för flera människoliv, och då är brottet grovt.',[
+ [X13.sl,'Åtgärden framkallade fara för 150 människors liv. Då är brottet grovt.'],
+ [X13.fp,'Flygplatssabotage gäller gärningar mot en flygplats, dess anordningar eller ett uppställt luftfartyg som inte är i trafik.'],
+ ['@v15-additional-grov-kapning','Han har inte bemäktigat sig planet eller ingripit i manövreringen.']],'13:5 a');
+farre['v15-additional-grovt-sjo-eller-luftfartssabotage']=FARRE_EGNA;farre['v15-additional-sjo-eller-luftfartssabotage']='Ingen praxis är läst, och de exempel som följer direkt av lagtexten innebär fara för flera människoliv och är därför grova. Typexemplet finns under det grova brottet.';
+rk('v15-additional-flygplatssabotage',2,'Vilka gärningar är flygplatssabotage enligt lagtexten, när de är ägnade att framkalla fara för flygplatsens funktion eller säkerhet?','13 kap. 5 b §',
+ ['Att använda allvarligt våld eller hot om sådant våld mot någon som befinner sig på en flygplats som är öppen för internationell trafik','Att förstöra eller allvarligt skada en anordning som hör till en sådan flygplats','Att förstöra eller allvarligt skada ett luftfartyg som inte är i trafik men är uppställt på flygplatsen','Att med våld eller hot om våld omintetgöra verksamhet som bedrivs på en sådan flygplats'],
+ [['Att genom olaga tvång ta kontroll över ett luftfartyg','Det är kapning enligt 13 kap. 5 a §.'],
+  ['Att allvarligt skada ett luftfartyg i trafik','Det är sjö- eller luftfartssabotage enligt 13 kap. 5 a §.']]);
+farre['v15-additional-flygplatssabotage']='Brottet är mycket ovanligt och ingen praxis är läst. Ett eget exempel skulle kräva en bedömning av faran för flygplatsens funktion som lagtexten inte avgör.';
+G('v15-additional-grovt-flygplatssabotage','13 kap. 5 b §','ett flygplatssabotage',['Gärningen har framkallat fara för flera människoliv','Gärningen har annars varit av särskilt farlig art'],['Gärningen har begåtts nattetid','Gärningsmannen har varit beväpnad','Gärningen har orsakat stora kostnader','Gärningsmannen har haft ett politiskt motiv']);
+farre['v15-additional-grovt-flygplatssabotage']=FARRE_GRAD;
+rk('v04-sabotage-mot-blaljusverksamhet',1,'På vilka sätt kan sabotage mot blåljusverksamhet begås enligt lagtexten, när gärningen är ägnad att allvarligt försvåra eller hindra utryckningsverksamhet eller brottsbekämpande verksamhet?','13 kap. 5 c §',
+ ['Att använda våld eller hot om våld mot verksamhetens personal','Att använda våld eller hot om våld mot personer som bistår verksamheten','Att tillgripa eller skada fordon eller annat hjälpmedel som används i verksamheten','Att vidta en annan otillbörlig åtgärd'],
+ [['Att sakligt kritisera polisens arbete i sociala medier','Det är ingen otillbörlig åtgärd och hindrar inte verksamheten.'],
+  ['Att som gripen göra sig tung och låta sig bäras','Passivt motstånd vid det egna gripandet är inte ägnat att allvarligt hindra polisens brottsbekämpande verksamhet.'],
+  ['Att angripa en väktare i en butik','Bestämmelsen gäller polisverksamhet, räddningstjänst och ambulanssjukvård.']]);
+tx('v04-sabotage-mot-blaljusverksamhet',1,'Räddningstjänsten kommer för att släcka en brinnande bil intill ett bostadshus. En grupp ungdomar kastar stenar mot brandmännen, som tvingas avbryta släckningen och lämna platsen. Elden sprider sig till huset.','De stör räddningstjänsten genom våld mot dess personal, och gärningen är ägnad att allvarligt hindra utryckningsverksamheten. Det är sabotage mot blåljusverksamhet enligt 13 kap. 5 c §.',[
+ ['@vald-hot-tjansteman','Våldet riktas mot brandmännen, men när angreppet är ägnat att allvarligt hindra utryckningsverksamheten döms enligt den särskilda bestämmelsen i 13 kap. 5 c §.'],
+ ['@valdsamt-motstand','Ungdomarna sätter sig inte till motvärn mot en åtgärd som riktas mot dem själva. De angriper räddningstjänsten.'],
+ [X13.sab,'För angrepp på polis, räddningstjänst och ambulanssjukvård finns den särskilda bestämmelsen i 13 kap. 5 c §.']],'13:5 c');
+tx('v04-sabotage-mot-blaljusverksamhet',2,'En man skär en natt sönder däcken på alla fyra ambulanserna vid ortens enda ambulansstation. Ingen ambulans kan rycka ut på flera timmar.','Han har skadat fordon som används i ambulanssjukvården, och gärningen är ägnad att allvarligt hindra utryckningsverksamheten.',[
+ ['@skadegorelse','När skadan på utryckningsfordon är ägnad att allvarligt hindra utryckningsverksamheten döms enligt 13 kap. 5 c §.'],
+ ['@v03-framkallande-av-fara-for-annan','Det brottet gäller grov oaktsamhet. Här har han med uppsåt slagit ut ambulanserna.'],
+ [X13.sab,'För angrepp på ambulanssjukvården finns den särskilda bestämmelsen i 13 kap. 5 c §.']],'13:5 c');
+farre['v04-sabotage-mot-blaljusverksamhet']=FARRE_EGNA;
+G('v04-grovt-sabotage-mot-blaljusverksamhet','13 kap. 5 c §','ett sabotage mot blåljusverksamhet',['Gärningen har framkallat fara för flera människoliv','Gärningen har framkallat fara för egendom av särskild betydelse','Gärningen har annars varit av särskilt farlig art'],['Gärningen har begåtts av flera personer','Gärningen har begåtts nattetid','Gärningsmannen har varit maskerad']);
+farre['v04-grovt-sabotage-mot-blaljusverksamhet']=FARRE_GRAD;
+rk('v04-allmanfarlig-vardsloshet',1,'Vilka påståenden om allmänfarlig vårdslöshet stämmer med lagtexten?','13 kap. 6 §',
+ ['Brottet begås av oaktsamhet','Det kan begås genom att någon umgås ovarsamt med eld eller sprängämne','Det kan begås genom att någon av oaktsamhet vållar en brand som innebär fara för annans liv eller hälsa','Det kan begås genom att någon av oaktsamhet framkallar fara för en sådan brand'],
+ [['Brottet kräver uppsåt','Med uppsåt är gärningen till exempel mordbrand enligt 13 kap. 1 §.'],
+  ['Oaktsamheten ska vara grov',INTE('Lagtexten anger oaktsamhet.')],
+  ['Någon ska ha skadats',INTE('Det räcker att branden eller faran för den har uppkommit.')]]);
+tx('v04-allmanfarlig-vardsloshet',1,'En man somnar med en tänd cigarett i sängen i sin lägenhet i ett flerfamiljshus. Sängen fattar eld och lägenheten blir övertänd. Grannarna måste utrymma huset.','Han har av oaktsamhet, genom att umgås ovarsamt med eld, vållat en brand som innebar fara för andras liv och hälsa.',[
+ [X13.mb,'Mordbrand kräver uppsåt. Han anlade inte branden med avsikt.'],
+ ['@skadegorelse','Skadegörelse kräver uppsåt.'],
+ [X13.und,'Det brottet gäller den som inte redan ansvarar enligt en tidigare bestämmelse i kapitlet och som låter bli att avvärja en fara som han eller hon har insett.']],'13:6');
+tx('v04-allmanfarlig-vardsloshet',2,'En torr och blåsig sommardag eldar en man ris på sin tomt och går sedan in utan att släcka. Elden sprider sig till skogen intill och är nära att nå ett tiotal bostadshus innan räddningstjänsten får stopp på den.','Han har genom att umgås ovarsamt med eld vållat en brand som innebar fara för omfattande förstörelse av annans egendom och för andras liv och hälsa.',[
+ [X13.mb,'Han ville inte att elden skulle sprida sig. Mordbrand kräver uppsåt.'],
+ [X13.ao,'Allmänfarlig ödeläggelse kräver uppsåt och gäller explosion, översvämning och liknande.'],
+ ['Inget brott, eftersom han eldade på sin egen tomt','Det avgörande är att han av oaktsamhet vållade en brand som innebar fara för andra.']],'13:6');
+farre['v04-allmanfarlig-vardsloshet']=FARRE_EGNA;farre['v04-grovt-allmanfarlig-vardsloshet']='Lagtexten anger inga kvalifikationsgrunder för det grova brottet, och ingen praxis är läst. Ett säkert typexempel går inte att ge.';
+ny('v04-grovt-allmanfarlig-vardsloshet',[{t:'ovrigt',n:2,q:'Räknar lagtexten upp några omständigheter som särskilt ska beaktas vid bedömningen av om en allmänfarlig vårdslöshet är grov?',a:[
+ ['Nej, lagtexten anger bara att straffet är fängelse i högst två år om brottet är grovt','13 kap. 6 § andra stycket innehåller ingen uppräkning.'],
+ ['Ja, om gärningen har inneburit fara för flera människor','Den omständigheten räknas upp för grov mordbrand i 13 kap. 2 §, inte i 6 §.'],
+ ['Ja, om gärningsmannen har varit påverkad av alkohol','Den omständigheten räknas upp för grovt vållande till annans död i 3 kap. 7 §, inte i 13 kap. 6 §.'],
+ ['Ja, om gärningen har innefattat ett medvetet risktagande av allvarligt slag','Den omständigheten räknas upp för grovt vållande till annans död i 3 kap. 7 §, inte i 13 kap. 6 §.']],s:'BrB 13:6'}]);
+rk('v05-spridande-av-gift-eller-smitta',2,'På vilka sätt kan spridande av gift eller smitta begås enligt lagtexten, när det framkallar allmän fara för människors liv eller hälsa?','13 kap. 7 §',
+ ['Att förgifta eller infektera livsmedel','Att förgifta eller infektera vatten','Att på annat sätt sprida gift','Att överföra eller sprida allvarlig sjukdom'],
+ [['Att förgifta en enda bestämd person','Det framkallar ingen allmän fara. Gärningen bedöms som ett brott mot den personen, till exempel misshandel eller försök till mord.'],
+  ['Att sprida gift som framkallar allmän fara för djur eller växter','Det är förgöring enligt 13 kap. 8 §.'],
+  ['Att av oaktsamhet förorena en dricksvattentäkt','Oaktsamma gärningar bedöms som vårdslöshet med gift eller smittämne enligt 13 kap. 9 §.']]);
+G('v05-grovt-spridande-av-gift-eller-smitta','13 kap. 7 §','ett spridande av gift eller smitta',['Det har skett med uppsåt att skada annan till liv eller hälsa','Många människor har utsatts för fara'],['Gärningen har begåtts nattetid','Gärningen har orsakat stora kostnader','Gärningsmannen har haft ett ekonomiskt motiv','Giftet har varit svårt att upptäcka']);
+tx('v05-grovt-spridande-av-gift-eller-smitta',3,'En man vill hämnas på invånarna i sin by. Han häller en natt ett starkt bekämpningsmedel i den brunn som förser byns 400 invånare med dricksvatten, för att de ska bli allvarligt sjuka. Mängden är så stor att den som dricker vattnet kan bli allvarligt sjuk.','Han har förgiftat vatten och framkallat allmän fara för människors liv och hälsa. Det har skett med uppsåt att skada andra, och många människor har utsatts för fara. Båda omständigheterna anges som skäl för grovt brott.',[
+ [X13.gift,'Han hade uppsåt att skada, och många människor utsattes för fara. Då är brottet grovt.'],
+ [X13.forg,'Förgöring gäller allmän fara för djur eller växter. Här gäller faran människor.'],
+ [X13.gsab,'Han har inte förstört eller skadat anläggningen så att vattenförsörjningen hindras. Han har förgiftat vattnet.']],'13:7');
+farre['v05-grovt-spridande-av-gift-eller-smitta']=FARRE_EGNA;farre['v05-spridande-av-gift-eller-smitta']='Ingen praxis är läst. De exempel som följer direkt av lagtexten innefattar uppsåt att skada eller fara för många och är därför grova. Typexemplet finns under det grova brottet.';
+rk('v05-forgoring',2,'På vilka sätt kan förgöring begås enligt lagtexten, när det framkallar allmän fara för djur eller växter?','13 kap. 8 §',
+ ['Genom gift','Genom att överföra eller sprida elakartad sjukdom','Genom att sprida skadedjur','Genom att sprida ogräs'],
+ [['Genom att förgifta en grannes hund','Det framkallar ingen allmän fara för djur. Gärningen är ett brott mot grannens egendom och mot djurskyddsreglerna.'],
+  ['Genom att förgifta dricksvatten så att människor utsätts för fara','Det är spridande av gift eller smitta enligt 13 kap. 7 §.']]);
+G('v05-grov-forgoring','13 kap. 8 §','en förgöring',['Det har skett med uppsåt att skada','Egendom av betydande värde har utsatts för fara'],['Gärningen har begåtts nattetid','Gärningsmannen har haft ett ekonomiskt motiv','Människor har utsatts för fara','Gärningen har begåtts i ett naturreservat']);
+farre['v05-forgoring']='Brottet är mycket ovanligt och ingen praxis är läst. Ett uppsåtligt exempel riskerar att vara grovt, och ett oaktsamt hör till 13 kap. 9 §.';farre['v05-grov-forgoring']=FARRE_GRAD;
+rk('v15-inventory-13-9',2,'Vilka påståenden om vårdslöshet med gift eller smittämne stämmer med lagtexten?','13 kap. 9 §',
+ ['Brottet begås av oaktsamhet','Det kan avse en gärning som framkallar allmän fara för människors liv eller hälsa','Det kan avse en gärning som framkallar allmän fara för djur eller växter'],
+ [['Brottet kräver uppsåt','Med uppsåt bedöms gärningen enligt 13 kap. 7 eller 8 §.'],
+  ['Oaktsamheten ska vara grov',INTE('Lagtexten anger oaktsamhet.')],
+  ['Någon människa ska ha blivit sjuk',INTE('Det räcker att allmän fara har framkallats.')]]);
+tx('v15-inventory-13-9',3,'En lantbrukare tömmer av slarv resterna av ett starkt bekämpningsmedel i en bäck utan att tänka på följderna. Bäcken rinner genom flera gårdars betesmarker, där boskapen dricker av vattnet. Fisken i bäcken dör, och djuren på alla gårdarna riskerar att förgiftas.','Han har av oaktsamhet genom gift framkallat allmän fara för djur. Det är straffbart enligt 13 kap. 9 §.',[
+ [X13.forg,'Förgöring kräver uppsåt. Han handlade av oaktsamhet.'],
+ [X13.av,'Allmänfarlig vårdslöshet gäller brand, explosion och liknande ofärd samt vissa skador, inte spridning av gift.'],
+ [X13.gift,'Det brottet kräver uppsåt och allmän fara för människor.']],'13:9');
+farre['v15-inventory-13-9']=FARRE_EGNA;
+rk('v06-underlatenhet-att-avvarja-allmanfara',2,'Vilka rekvisit har underlåtenhet att avvärja allmänfara enligt lagtexten?','13 kap. 10 §',
+ ['Gärningsmannen har själv framkallat fara för brand, annan ofärd eller allmän fara, till exempel vid handhavande av eld, sprängämne eller gift','Gärningsmannen ansvarar inte för detta enligt de tidigare bestämmelserna i kapitlet','Gärningsmannen har kommit till insikt om faran','Gärningsmannen låter bli att göra vad som skäligen kan begäras för att avvärja faran'],
+ [['Det räcker att någon ser en brand som en annan person har anlagt och låter bli att larma','Lagtexten gäller den som själv har framkallat faran.'],
+  ['Gärningsmannen ska ha framkallat faran med uppsåt','Då bedöms gärningen enligt de tidigare bestämmelserna i kapitlet.']]);
+tx('v06-underlatenhet-att-avvarja-allmanfara',3,'En man har tänt ett stearinljus i en stuga i ett tätt stugområde. När han är på väg ut välter en vindpust ljuset, utan att han har varit oaktsam. Han ser att duken och gardinen har börjat glöda men bryr sig inte om det, utan låser och åker därifrån. Stugan brinner ner, och elden är nära att sprida sig till grannstugorna.','Han har utan uppsåt eller oaktsamhet framkallat fara för brand. När han har insett faran låter han bli att göra vad som skäligen kan begäras för att avvärja den. Det är straffbart enligt 13 kap. 10 §.',[
+ [X13.mb,'Han anlade inte branden. Faran uppkom utan hans uppsåt.'],
+ [X13.av,'Han var inte oaktsam när ljuset välte. Det straffbara är att han inte gjorde något när han hade insett faran.'],
+ ['Inget brott, eftersom ljuset välte utan hans skuld','Den som själv har framkallat faran och inser den är skyldig att göra vad som skäligen kan begäras för att avvärja den.']],'13:10');
+farre['v06-underlatenhet-att-avvarja-allmanfara']=FARRE_EGNA;
+
+// ---------- BrB 14 kap. (2.13): förfalskningsbrott ----------
+const X14={uf:'@v03-urkundsforfalskning',fu:'@v03-ringa-urkundsforfalskning',guf:'@v03-grov-urkundsforfalskning',bru:'@v03-brukande-av-falsk-urkund',hub:'@v05-hindrande-av-urkunds-bevisfunktion',sig:'@v05-signaturforfalskning',pf:'@v05-penningforfalskning',obf:'@v05-olovlig-befattning-med-falska-pengar',mf:'@v15-markesforfalskning',ffm:'@v15-forfalskning-av-fast-marke',ose:'@v15-olaga-spridande-av-efterbildning'};
+rk('v03-urkundsforfalskning',1,'Vilka rekvisit har urkundsförfalskning enligt lagtexten?','14 kap. 1 §',
+ ['Åtgärden är obehörig','Gärningsmannen framställer en falsk urkund, till exempel genom att skriva en annan persons namn','Gärningsmannen ändrar eller fyller ut en äkta urkund','Åtgärden innebär fara i bevishänseende'],
+ [['Urkunden ska ha visats upp för någon',INTE('Att använda det förfalskade är ett eget brott enligt 14 kap. 10 §.')],
+  ['Gärningen ska innebära vinning för gärningsmannen',INTE('Vinning är inget rekvisit i 14 kap. 1 §.')],
+  ['Det räcker att någon i sitt eget namn skriver en osann uppgift i en handling','Handlingen är då äkta, eftersom den kommer från den som anges som utställare. En osann uppgift i en äkta handling kan vara osant intygande enligt 15 kap. 11 §.']]);
+rk('v03-urkundsforfalskning',2,'Vad är en urkund enligt lagtexten?','14 kap. 1 §',
+ ['En handling som har upprättats till bevis och som har en utställarangivelse och originalkaraktär','En elektronisk handling som är av betydelse som bevis och har en utställarangivelse som kan kontrolleras på ett tillförlitligt sätt','Ett märke som har ställts ut till bevis om en persons identitet och som har originalkaraktär'],
+ [['Ett anonymt brev utan avsändare','Brevet saknar utställarangivelse.'],
+  ['Ett muntligt löfte','En urkund är en handling, en elektronisk handling eller ett bevismärke.'],
+  ['Ett konstverk med konstnärens signatur','Signaturer på konstverk skyddas av bestämmelsen om signaturförfalskning i 14 kap. 5 §.']]);
+tx('v03-urkundsforfalskning',1,'En kvinna fyller i en låneansökan till en bank och skriver sin mammas namnteckning som borgensman, utan mammans vetskap. Hon lägger ansökan i väskan för att lämna in den nästa dag.','Hon har obehörigen framställt en falsk urkund genom att skriva en annan persons namn, och åtgärden innebär fara i bevishänseende. Brottet är fullbordat redan innan ansökan lämnas in.',[
+ [X14.bru,'Hon har ännu inte åberopat handlingen. Den som själv har förfalskat döms för förfalskningen.'],
+ ['@v03-osant-intygande','Osant intygande gäller en äkta handling med osant innehåll. Här är själva namnteckningen falsk.'],
+ [X14.sig,'Signaturförfalskning gäller signaturer på konstverk och liknande verk.']],'14:1');
+tx('v03-urkundsforfalskning',2,'En man har ett kvitto på 400 kronor från en cykelverkstad. Han skriver dit en fyra framför beloppet så att det står 4 400 kronor, för att kunna visa kvittot för sitt försäkringsbolag.','Han har obehörigen ändrat en äkta urkund, och ändringen innebär fara i bevishänseende.',[
+ [X14.hub,'Han har inte förstört eller dolt kvittot. Han har ändrat dess innehåll.'],
+ ['@v03-osant-intygande','Kvittot är utfärdat av verkstaden, inte av honom. Han har ändrat någon annans handling.'],
+ [X14.fu,'Kvittot ska användas för att få ut för mycket i ersättning. Det är inte en urkund av mindre vikt, och ändringen görs inte för att hjälpa någon till hans eller hennes rätt.']],'14:1');
+farre['v03-urkundsforfalskning']=FARRE_EGNA;
+rk('v03-ringa-urkundsforfalskning',2,'Vad ska enligt lagtexten särskilt beaktas vid bedömningen av om en urkundsförfalskning är ringa, så att den i stället är förvanskning av urkund?','14 kap. 2 §',
+ ['Urkunden är av mindre vikt','Gärningen har begåtts för att hjälpa någon till hans eller hennes rätt'],
+ [['Gärningsmannen har erkänt','Det räknas inte upp i 14 kap. 2 §.'],
+  ['Urkunden har aldrig visats upp för någon','Det räknas inte upp i 14 kap. 2 §.'],
+  ['Gärningsmannen är under arton år','Det räknas inte upp i 14 kap. 2 §.'],
+  ['Förfalskningen är klumpigt gjord','Det räknas inte upp i 14 kap. 2 §.']]);
+tx('v03-ringa-urkundsforfalskning',2,'En man har betalat 1 500 kronor kontant för en begagnad cykel men fick aldrig något kvitto. När säljaren senare påstår att cykeln inte är betald skriver mannen själv ett kvitto på beloppet och undertecknar det med säljarens namn, för att kunna visa att han har betalat.','Han har framställt en falsk urkund, men han har gjort det för att hjälpa sig själv till sin rätt, och kvittot är av mindre vikt. Det är de omständigheter som 14 kap. 2 § anger för ringa brott.',[
+ [X14.uf,'Förfalskningen gjordes för att visa en betalning som verkligen har skett. Det anger lagtexten som skäl för ringa brott.'],
+ ['Inget brott, eftersom han faktiskt hade betalat','Också den som har rätt i sak begår brott genom att förfalska någon annans namnteckning.'],
+ ['@v03-osant-intygande','Innehållet i kvittot är sant. Det falska är säljarens namnteckning.']],'14:2');
+farre['v03-ringa-urkundsforfalskning']=FARRE_EGNA;
+G('v03-grov-urkundsforfalskning','14 kap. 3 §','en urkundsförfalskning',['Förfalskningen har avsett en myndighets arkivhandling av vikt','Förfalskningen har avsett en urkund som är särskilt betydelsefull i den allmänna omsättningen'],['Förfalskningen har gjorts med dator','Urkunden har visats upp för en myndighet','Gärningsmannen har förfalskat en närståendes namnteckning','Förfalskningen har varit svår att upptäcka']);
+farre['v03-grov-urkundsforfalskning']=FARRE_GRAD;
+rk('v03-brukande-av-falsk-urkund',1,'Vilka gärningar är brukande av det förfalskade enligt lagtexten, när åtgärden innebär fara i bevishänseende?','14 kap. 10 §',
+ ['Att åberopa en falsk urkund','Att bjuda ut ett verk med falsk signatur','Att prångla ut en falsk sedel','Att använda ett falskt värde- eller kontrollmärke'],
+ [['Att själv framställa en falsk urkund','Det är urkundsförfalskning enligt 14 kap. 1 §.'],
+  ['Att ha en falsk urkund liggande hemma utan att använda den','Lagtexten gäller den som åberopar eller annars brukar det förfalskade.'],
+  ['Att visa upp en annan persons äkta körkort som sitt eget','Körkortet är äkta. Gärningen är missbruk av urkund enligt 15 kap. 12 §.']]);
+tx('v03-brukande-av-falsk-urkund',1,'En man köper på nätet ett förfalskat utländskt körkort som är utfärdat i hans eget namn. När polisen stoppar honom i en trafikkontroll visar han upp körkortet som bevis på att han får köra bil.','Han åberopar en falsk urkund, och det innebär fara i bevishänseende. Han har inte själv gjort förfalskningen.',[
+ [X14.uf,'Han har inte själv framställt körkortet. Han har köpt det och använder det.'],
+ ['@v06-missbruk-av-urkund','Missbruk av urkund gäller äkta handlingar. Körkortet är falskt.'],
+ ['@v03-olovlig-identitetsanvandning','Körkortet är utfärdat i hans eget namn. Han utger sig inte för att vara någon annan.']],'14:10');
+tx('v03-brukande-av-falsk-urkund',2,'En man har fått en femhundrakronorssedel av en bekant och vet att den är falsk. Han betalar med den i en kiosk.','Den som prånglar ut en falsk sedel döms för brukande av det förfalskade enligt 14 kap. 10 §.',[
+ [X14.pf,'Han har inte själv förfalskat sedeln.'],
+ [X14.obf,'Olovlig befattning gäller den som till exempel tar emot eller förvarar falska pengar för att de ska prånglas ut. Här har han prånglat ut sedeln.'],
+ [X14.ose,'Det brottet gäller sådant som lätt kan förväxlas med sedlar och som sprids utan att användas som betalning.']],'14:10');
+farre['v03-brukande-av-falsk-urkund']=FARRE_EGNA;
+rk('v05-hindrande-av-urkunds-bevisfunktion',2,'Vilka rekvisit har hindrande av urkunds bevisfunktion enligt lagtexten?','14 kap. 4 §',
+ ['Gärningsmannen förstör, gör obrukbar eller döljer en urkund','Gärningsmannen har vid tillfället inte rätt till det','Åtgärden innebär fara i bevishänseende'],
+ [['Gärningsmannen ändrar innehållet i urkunden','Det är urkundsförfalskning enligt 14 kap. 1 §.'],
+  ['Urkunden ska ha ett ekonomiskt värde',INTE('Det avgörande är faran i bevishänseende.')],
+  ['Brottet omfattar också räkenskapsinformation som förstörs i en bokföringsskyldig rörelse','Lagtexten undantar gärningar som är att anse som bokföringsbrott.']]);
+tx('v05-hindrande-av-urkunds-bevisfunktion',2,'En man är skyldig en bekant 50 000 kronor enligt ett skuldebrev som den bekante förvarar i en pärm. Vid ett besök tar mannen i smyg skuldebrevet och bränner det, för att skulden inte ska kunna bevisas. Skuldebrevet var den bekantes enda bevis för skulden.','Han har utan rätt förstört en urkund, och det innebär fara i bevishänseende.',[
+ [X14.uf,'Han har inte framställt eller ändrat någon urkund. Han har förstört den.'],
+ ['@skadegorelse','För urkunder som förstörs så att bevisningen försvåras finns den särskilda bestämmelsen i 14 kap. 4 §.'],
+ ['@stold','Han tog inte skuldebrevet för att tillägna sig det utan för att förstöra det.']],'14:4');
+farre['v05-hindrande-av-urkunds-bevisfunktion']=FARRE_EGNA;
+rk('v05-signaturforfalskning',2,'Vilka rekvisit har signaturförfalskning enligt lagtexten?','14 kap. 5 §',
+ ['Gärningsmannen anbringar olovligen eller förfalskar på annat sätt någon annans namnteckning eller signatur','Det sker på ett alster av konst eller brukskonst eller på ett annat sådant verk','Det ger sken av att den personen har angett sig vara upphovsman till verket'],
+ [['Verket ska ha sålts',INTE('Att bjuda ut eller saluföra verket är brukande av det förfalskade enligt 14 kap. 10 §.')],
+  ['Det räcker att måla i en känd konstnärs stil utan att signera','Lagtexten kräver att en annan persons namnteckning eller signatur anbringas eller förfalskas.'],
+  ['Också en förfalskad namnteckning på ett avtal omfattas','Det är urkundsförfalskning enligt 14 kap. 1 §.']]);
+tx('v05-signaturforfalskning',2,'En man målar en tavla i en känd, levande konstnärs stil och skriver konstnärens signatur i nedre högra hörnet. Tavlan står kvar i hans ateljé.','Han har olovligen anbringat en annan persons signatur på ett konstverk och därigenom gett sken av att konstnären är upphovsman.',[
+ [X14.uf,'En tavla är ingen urkund. För signaturer på konstverk finns den särskilda bestämmelsen i 14 kap. 5 §.'],
+ [X14.bru,'Han har ännu inte bjudit ut eller salufört tavlan.'],
+ ['@bedrageri','Ingen har vilseletts att köpa tavlan.']],'14:5');
+farre['v05-signaturforfalskning']=FARRE_EGNA;
+rk('v05-penningforfalskning',2,'Vilka sedlar och mynt kan en penningförfalskning avse enligt lagtexten?','14 kap. 6 §',
+ ['Sedlar och mynt som gäller i Sverige','Sedlar och mynt som gäller utomlands','Sedlar och mynt som har beslutats för utgivning men ännu inte är gällande'],
+ [['Presentkort','Presentkort är inte sedlar eller mynt.'],
+  ['Sedlar som har upphört att gälla','Lagtexten gäller sedlar som gäller eller som har beslutats för utgivning.'],
+  ['Frimärken','Frimärken är värdemärken och skyddas av bestämmelsen om märkesförfalskning i 14 kap. 8 §.']]);
+tx('v05-penningforfalskning',1,'En man skriver ut tvåhundra femhundrakronorssedlar på en färgskrivare och skär till dem så att de vid en hastig blick ser ut som riktiga sedlar, för att handla med dem.','Han har eftergjort sedlar som gäller i Sverige. Det är penningförfalskning enligt 14 kap. 6 §.',[
+ [X14.obf,'Olovlig befattning gäller den som till exempel tar emot eller förvarar falska pengar. Han har själv tillverkat dem.'],
+ [X14.uf,'För sedlar och mynt finns den särskilda bestämmelsen i 14 kap. 6 §.'],
+ [X14.ose,'Det brottet gäller sådant som lätt kan förväxlas med sedlar men inte är förfalskningar avsedda som betalningsmedel.']],'14:6');
+farre['v05-penningforfalskning']=FARRE_EGNA;
+rk('v05-olovlig-befattning-med-falska-pengar',2,'Vilka sätt att ta befattning med falska sedlar eller mynt räknar lagtexten upp för olovlig befattning med falska pengar, när uppsåtet är att de ska prånglas ut?','14 kap. 7 §',
+ ['Att anskaffa dem','Att lämna dem','Att ta emot dem','Att förvara dem','Att transportera dem'],
+ [['Att tillverka dem','Det är penningförfalskning enligt 14 kap. 6 §.'],
+  ['Att betala med dem','Det är brukande av det förfalskade enligt 14 kap. 10 §.']]);
+tx('v05-olovlig-befattning-med-falska-pengar',2,'En man köper tjugo falska femhundrakronorssedlar av en bekant för 2 000 kronor och lägger dem i en byrålåda. Han tänker handla med dem på en marknad nästa helg.','Han har anskaffat och förvarar falska sedlar med uppsåt att de ska prånglas ut.',[
+ [X14.pf,'Han har inte själv förfalskat sedlarna.'],
+ [X14.bru,'Han har ännu inte betalat med någon av sedlarna.'],
+ ['@v03-haleri','Sedlarna är inte frånhända någon genom brott. De är falska.']],'14:7');
+farre['v05-olovlig-befattning-med-falska-pengar']=FARRE_EGNA;
+rk('v15-markesforfalskning',2,'Vilka gärningar är märkesförfalskning enligt lagtexten, när åtgärden innebär fara i bevishänseende?','14 kap. 8 §',
+ ['Att eftergöra ett gällande frimärke eller annat offentligt värdemärke','Att eftergöra en offentlig kontrollmärkning på mått, vikt eller vara','Att anbringa ett falskt sådant märke','Att obehörigen anbringa ett äkta sådant märke'],
+ [['Att sy fast ett känt klädmärkes logotyp på egna kläder','Ett företags varumärke är inte ett offentligt värde- eller kontrollmärke.'],
+  ['Att flytta ett gränsmärke mellan två fastigheter','Det är förfalskning av fast märke enligt 14 kap. 9 §.']]);
+tx('v15-markesforfalskning',3,'En guldsmed stämplar smycken av förgylld mässing med en eftergjord statlig kontrollstämpel, som ger sken av att smyckena har kontrollerats och är av 18 karats guld.','Han har eftergjort en offentlig kontrollmärkning på en vara och anbringat det falska märket, och det innebär fara i bevishänseende.',[
+ [X14.uf,'För offentliga kontrollmärken på varor finns den särskilda bestämmelsen i 14 kap. 8 §.'],
+ [X14.sig,'Stämpeln är inte en upphovsmans signatur på ett konstverk utan en offentlig kontrollmärkning.'],
+ [X14.ffm,'Fasta märken är till exempel gränsmärken och fixpunkter.']],'14:8');
+farre['v15-markesforfalskning']=FARRE_EGNA;
+rk('v15-forfalskning-av-fast-marke',2,'Vilka gärningar är förfalskning av fast märke enligt lagtexten, när åtgärden innebär fara i bevishänseende?','14 kap. 9 §',
+ ['Att obehörigen flytta ett gällande gränsmärke','Att obehörigen ta bort, skada eller förstöra ett gällande gränsmärke','Att obehörigen anbringa ett föremål som kan förväxlas med ett gällande gränsmärke','Att obehörigen flytta en fixpunkt för höjdmätning'],
+ [['Att flytta ett staket som inte är något gränsmärke','Lagtexten gäller gränsmärken, vattenmärken, fixpunkter och andra märken för plan- eller höjdmätning.'],
+  ['Att eftergöra ett frimärke','Det är märkesförfalskning enligt 14 kap. 8 §.']]);
+tx('v15-forfalskning-av-fast-marke',3,'En markägare gräver upp det gränsrör som markerar gränsen mot grannens fastighet och sätter ner det tio meter in på grannens mark, så att det ser ut som om området är hans.','Han har obehörigen flyttat ett gällande gränsmärke, och det innebär fara i bevishänseende.',[
+ [X14.mf,'Märkesförfalskning gäller värdemärken och offentliga kontrollmärken, inte gränsmärken.'],
+ [X14.uf,'Ett gränsrör är ingen urkund. För gränsmärken finns den särskilda bestämmelsen i 14 kap. 9 §.'],
+ ['@v03-egenmaktigt-forfarande','Det straffbara är att gränsmärket flyttas så att bevisningen om gränsen blir fel.']],'14:9');
+farre['v15-forfalskning-av-fast-marke']=FARRE_EGNA;
+tx('v15-olaga-spridande-av-efterbildning',3,'Ett företag delar ut 5 000 reklamblad på stan. Den ena sidan är tryckt så att den lätt kan förväxlas med en gällande hundrakronorssedel. Bladen är inte tänkta att användas som betalning.','Den som bland allmänheten sprider något som lätt kan förväxlas med en gällande sedel döms enligt 14 kap. 11 §.',[
+ [X14.pf,'Bladen är reklam och inte gjorda för att gå som pengar. För sådana efterbildningar finns den särskilda bestämmelsen i 14 kap. 11 §.'],
+ [X14.bru,'Ingen falsk sedel prånglas ut som betalning.'],
+ [X14.obf,'Det brottet kräver uppsåt att falska pengar ska prånglas ut.']],'14:11');
+farre['v15-olaga-spridande-av-efterbildning']='Brottet har en enda gärningsform, och ett typexempel visar den. Ingen praxis är läst.';
+
+// ---------- BrB 15 kap. (2.13): mened, falskt åtal och annan osann utsaga ----------
+const X15={men:'@v03-mened',gmen:'@v03-grov-mened',opu:'@v06-osann-partsutsaga',ovu:'@v06-ovarsam-utsaga',fat:'@v05-falskt-atal',oat:'@v05-obefogat-atal',fa:'@v03-falsk-angivelse',gfa:'@v04-grov-falsk-angivelse',oa:'@v04-obefogad-angivelse',fb:'@v05-falsk-beskyllning',bf:'@v05-bevisforvanskning',of:'@v03-osann-forsakran',oi:'@v03-osant-intygande',bou:'@v19-brukande-av-osann-urkund',mu:'@v06-missbruk-av-urkund',mh:'@v06-missbruk-av-handling',fu:'@v05-fornekande-av-underskrift'};
+rk('v03-mened',1,'Vilka påståenden om mened stämmer med lagtexten?','15 kap. 1 §',
+ ['Gärningsmannen har avlagt en ed som är föreskriven i lag','Brottet kan begås genom att lämna en osann uppgift','Brottet kan begås genom att förtiga sanningen'],
+ [['Också den som ljuger i ett polisförhör begår mened','I polisförhör avläggs ingen ed.'],
+  ['Också en part som hörs under sanningsförsäkran begår mened','Det är osann partsutsaga enligt 15 kap. 2 §.'],
+  ['Också den som av grov oaktsamhet lämnar en osann uppgift under ed begår mened','Det är ovarsam utsaga enligt 15 kap. 3 §. Mened kräver uppsåt.']]);
+rk('v03-mened',2,'När döms det enligt lagtexten inte till ansvar för mened, trots att en uppgift under ed var osann?','15 kap. 4 §',
+ ['När utsagan är utan betydelse för saken','När uppgiften gällde något som personen hade rätt att vägra yttra sig om och omständigheterna innebär en skälig ursäkt'],
+ [['När vittnet ljög för att hjälpa en vän','Det räknas inte upp i 15 kap. 4 §.'],
+  ['När vittnet var nervöst','Det räknas inte upp i 15 kap. 4 §.'],
+  ['När den tilltalade ändå blev dömd','Det räknas inte upp i 15 kap. 4 §.'],
+  ['När vittnet ångrar sig efter rättegången','Det räknas inte upp i 15 kap. 4 §.']]);
+tx('v03-mened',1,'Ett vittne i en rättegång har avlagt vittnesed. Hon såg tydligt hur hennes vän, den tilltalade, slog målsäganden i ansiktet. För att hjälpa vännen säger hon i förhöret att hon stod bredvid hela tiden och att vännen aldrig rörde målsäganden.','Hon har avlagt en ed som är föreskriven i lag och lämnar därefter med uppsåt en osann uppgift.',[
+ [X15.opu,'Osann partsutsaga gäller en part som hörs under sanningsförsäkran. Hon är vittne och har avlagt ed.'],
+ [X15.ovu,'Ovarsam utsaga gäller grov oaktsamhet. Hon ljuger med uppsåt.'],
+ ['@v03-skyddande-av-brottsling','För osanna uppgifter under ed finns den särskilda bestämmelsen i 15 kap. 1 §.']],'15:1');
+tx('v03-mened',2,'Ett vittne har avlagt vittnesed i en rättegång om en skottlossning. På åklagarens fråga svarar han att han inte såg vem som sköt. I själva verket såg han skytten tydligt och kände igen honom.','Den som efter avlagd ed förtiger sanningen döms på samma sätt som den som lämnar en osann uppgift.',[
+ ['Inget brott, eftersom han inte har pekat ut någon oskyldig','Också den som förtiger sanningen under ed döms.'],
+ [X15.fb,'Han beskyller ingen för brott. Han förtiger vad han såg.'],
+ [X15.opu,'Han är vittne under ed, inte part under sanningsförsäkran.']],'15:1');
+ny('v03-mened',[ibq(2,'En man är åtalad för att ha tagit en cykel. I rättegången förnekar han brottet och säger att han var hemma hela kvällen. Det är inte sant.','Den som är tilltalad hörs varken under ed eller under sanningsförsäkran. Att han ljuger om sin egen skuld är därför inte straffbart enligt 15 kap.',[
+ [X15.men,'Mened kräver att en ed har avlagts. En tilltalad avlägger ingen ed.'],
+ [X15.opu,'Den tilltalade i ett brottmål hörs inte under sanningsförsäkran.'],
+ ['@v03-skyddande-av-brottsling','Skyddande av brottsling gäller den som hjälper någon annan som har begått brott.']],'BrB 15:1 och 15:2')]);
+farre['v03-mened']=FARRE_EGNA;
+G('v03-grov-mened','15 kap. 1 §','en mened',['Det har skett med uppsåt att försvåra eller förhindra utredningen av allvarlig brottslighet eller lagföringen av någon för sådan brottslighet','Det har skett med uppsåt att någon oskyldig ska dömas för allvarlig brottslighet','Det har skett med uppsåt att annars tillfoga någon annan synnerlig skada'],['Vittnet har fått betalt','Vittnet är närstående till den tilltalade','Rättegången har hållits i hovrätt']);
+tx('v03-grov-mened',3,'I en rättegång om en dödsskjutning har ett vittne avlagt ed. Han säger att han såg en namngiven man skjuta offret. Han har hittat på det och vet att mannen är oskyldig, men vill att mannen ska dömas för att ha dödat offret.','Han har lämnat en osann uppgift under ed med uppsåt att någon oskyldig ska dömas för allvarlig brottslighet. Det anger 15 kap. 1 § som skäl för grovt brott.',[
+ [X15.men,'Uppsåtet att en oskyldig ska dömas för allvarlig brottslighet gör brottet grovt.'],
+ [X15.fa,'Han har inte angett mannen till åtal. Han har lämnat en osann uppgift under ed i rättegången.'],
+ [X15.bf,'Han har inte förvanskat eller åberopat något falskt bevis. Han har själv vittnat osant under ed.']],'15:1');
+farre['v03-grov-mened']=FARRE_EGNA;farre['v21-mened-mindre-allvarligt']=FARRE_GRAD;
+tx('v06-osann-partsutsaga',2,'I ett tvistemål om en obetald faktura hörs svaranden under sanningsförsäkran. Han säger att han aldrig beställde arbetet, fast han vet att han gjorde det.','Den som vid förhör under sanningsförsäkran i rättegång lämnar en osann uppgift döms enligt 15 kap. 2 §.',[
+ [X15.men,'Mened kräver att en ed har avlagts. En part hörs under sanningsförsäkran.'],
+ [X15.of,'Osann försäkran gäller uppgifter som lämnas på annat sätt än muntligen.'],
+ [X15.ovu,'Ovarsam utsaga gäller grov oaktsamhet. Han ljuger med uppsåt.']],'15:2');
+farre['v06-osann-partsutsaga']=FARRE_EGNA;farre['v06-ringa-osann-partsutsaga']=FARRE_GRAD;
+tx('v06-ovarsam-utsaga',3,'Ett vittne har avlagt ed. Hon säger tvärsäkert att bilen som körde på cyklisten var röd och uppger ett registreringsnummer. Hon minns egentligen mycket dåligt och har inte försökt skilja på vad hon själv såg och vad hon har hört av andra. Uppgifterna är fel. Hon trodde själv att uppgifterna stämde och hade inte uppsåt att säga något osant, men hon var grovt oaktsam.','Den som av grov oaktsamhet lämnar en osann uppgift under ed döms enligt 15 kap. 3 §.',[
+ [X15.men,'Mened kräver uppsåt. Hon var grovt oaktsam men ljög inte med avsikt.'],
+ [X15.opu,'Hon är vittne under ed, inte part under sanningsförsäkran, och hon saknade uppsåt.'],
+ ['Inget brott, eftersom hon inte ljög med avsikt','Också grov oaktsamhet är straffbar enligt 15 kap. 3 §.']],'15:3');
+farre['v06-ovarsam-utsaga']=FARRE_EGNA;
+tx('v05-falskt-atal',3,'En man väcker själv åtal vid tingsrätten mot sin granne och påstår att grannen har spridit lögner om honom. Han vet att grannen aldrig har sagt något sådant, men vill att grannen ska dömas.','Den som väcker åtal mot en oskyldig med uppsåt att denne ska fällas till ansvar döms enligt 15 kap. 5 §.',[
+ [X15.fa,'Falsk angivelse gäller den som anger någon till åtal hos åklagare eller polis. Han har själv väckt åtalet.'],
+ [X15.oat,'Obefogat åtal gäller den som väcker åtal utan sannolika skäl. Han visste att grannen var oskyldig och ville få honom fälld.'],
+ ['@v03-fortal','Det straffbara är att han väcker åtal mot någon som han vet är oskyldig.']],'15:5');
+farre['v05-falskt-atal']=FARRE_EGNA;
+G('v05-grovt-falskt-atal','15 kap. 5 §','ett falskt åtal',['Åtalet har avsett allvarligt brott','Åtalet har innefattat missbruk av tjänsteställning'],['Åtalet har väckts i hovrätt','Den åtalade har varit närstående till gärningsmannen','Åtalet har ogillats','Gärningsmannen har anlitat ombud']);
+farre['v05-grovt-falskt-atal']=FARRE_GRAD;
+rk('v03-falsk-angivelse',2,'Vilka påståenden om falsk angivelse stämmer med lagtexten?','15 kap. 6 §',
+ ['Gärningsmannen anger en oskyldig till åtal','Gärningsmannen har uppsåt att den oskyldige ska dömas till ansvar','Den som inte insåg men hade skälig anledning att anta att den angivne var oskyldig döms i stället för obefogad angivelse'],
+ [['Angivelsen ska ha lett till att åtal väcktes',INTE('Brottet är fullbordat genom angivelsen.')],
+  ['Den angivne ska ha suttit frihetsberövad',INTE('Lagtexten ställer inget sådant krav.')],
+  ['Brottet begås genom en osann uppgift under ed','Det är mened enligt 15 kap. 1 §.']]);
+tx('v03-falsk-angivelse',2,'En kvinna polisanmäler sin granne och uppger att han har repat lacken på hennes bil med en nyckel. Hon begär att han ska åtalas. Hon har hittat på det, vet att grannen är oskyldig och vill att han ska bli dömd.','Hon anger en oskyldig till åtal med uppsåt att han ska dömas till ansvar.',[
+ [X15.fb,'Falsk beskyllning gäller andra fall. Här anger hon grannen till åtal för att han ska dömas.'],
+ [X15.oa,'Obefogad angivelse gäller den som inte insåg att den angivne var oskyldig. Hon visste det.'],
+ ['@v03-fortal','Hon vänder sig till polisen för att få grannen dömd. För det finns den särskilda bestämmelsen i 15 kap. 6 §.']],'15:6');
+farre['v03-falsk-angivelse']=FARRE_EGNA;
+tx('v04-grov-falsk-angivelse',3,'En kvinna polisanmäler sin tidigare sambo och uppger att han en viss kväll med våld tvingade henne till samlag. Hon begär att han ska åtalas. Hon har hittat på alltihop, vet att han är oskyldig och vill att han ska hamna i fängelse.','Hon anger en oskyldig till åtal med uppsåt att han ska dömas. Angivelsen avser allvarlig brottslighet, vilket 15 kap. 6 § anger som skäl för grovt brott.',[
+ [X15.fa,'Angivelsen avser allvarlig brottslighet. Då är brottet grovt.'],
+ [X15.fb,'Falsk beskyllning gäller andra fall än angivelse till åtal med uppsåt att få någon dömd.'],
+ ['@v03-grovt-fortal','Hon vänder sig till polisen för att få honom dömd. För det finns den särskilda bestämmelsen i 15 kap. 6 §.']],'15:6');
+farre['v04-grov-falsk-angivelse']=FARRE_EGNA;farre['v04-ringa-falsk-angivelse']=FARRE_GRAD;
+rk('v05-falsk-beskyllning',2,'Vilka gärningar är falsk beskyllning enligt lagtexten, när de sker hos åklagare, Polismyndigheten eller en annan myndighet som ska ta upp anmälan i saken?','15 kap. 7 §',
+ ['Att osant beskylla någon annan för en brottslig gärning','Att osant påstå en besvärande omständighet','Att osant förneka en friande eller mildrande omständighet'],
+ [['Att ange en oskyldig till åtal med uppsåt att han eller hon ska dömas','Det är falsk angivelse enligt 15 kap. 6 §.'],
+  ['Att osant peka ut någon som brottslig inför sina grannar','Det är förtal enligt 5 kap. 1 §. Falsk beskyllning förutsätter att uppgiften lämnas till en myndighet.'],
+  ['Att osant förneka sitt eget brott i ett polisförhör','Lagtexten gäller den som beskyller någon annan eller lämnar osanna uppgifter om omständigheter som rör någon annan.']]);
+tx('v05-falsk-beskyllning',2,'Polisen stoppar en bil och misstänker att föraren är påverkad. När polisen kommer fram har de två männen i bilen bytt plats. Båda är kraftigt berusade. I förhör säger den som körde att det var hans namngivne kamrat som körde bilen. Han vill själv slippa undan och bryr sig inte om vad som händer med kamraten.','Han beskyller hos Polismyndigheten osant någon annan för en brottslig gärning. Det är falsk beskyllning enligt 15 kap. 7 §.',[
+ [X15.fa,'Falsk angivelse kräver att någon anges till åtal med uppsåt att personen ska dömas. Han vill slippa undan själv.'],
+ [X15.men,'I polisförhör avläggs ingen ed.'],
+ ['@v03-skyddande-av-brottsling','Skyddande av brottsling gäller den som hjälper någon annan som har begått brott.']],'15:7');
+farre['v05-falsk-beskyllning']=FARRE_EGNA;farre['v05-ringa-falsk-beskyllning']=FARRE_GRAD;
+rk('v05-bevisforvanskning',2,'Vilka gärningar är bevisförvanskning enligt lagtexten, när uppsåtet är att en oskyldig ska fällas till ansvar?','15 kap. 8 §',
+ ['Att förvanska bevis','Att undanröja bevis','Att åberopa falskt bevis'],
+ [['Att undanröja bevis för att skydda den som har begått brottet','Det är skyddande av brottsling enligt 17 kap. 11 §.'],
+  ['Att förstöra ett skuldebrev för att skulden inte ska kunna bevisas','Det är hindrande av urkunds bevisfunktion enligt 14 kap. 4 §.'],
+  ['Att under ed lämna en osann uppgift','Det är mened enligt 15 kap. 1 §.']]);
+tx('v05-bevisforvanskning',3,'En man har brutit sig in i en butik. Innan han lämnar platsen lägger han dit ett par handskar och ett passerkort som han har tagit från en arbetskamrat, för att arbetskamraten ska bli dömd för gärningen.','Han förvanskar bevisningen med uppsåt att en oskyldig ska fällas till ansvar. Det är bevisförvanskning enligt 15 kap. 8 §.',[
+ ['@v03-skyddande-av-brottsling','Skyddande av brottsling gäller den som hjälper någon annan som har begått brott. Här vill han få en oskyldig fälld.'],
+ [X15.fa,'Han har inte angett arbetskamraten till åtal. Han har ordnat falska spår på platsen.'],
+ [X15.fb,'Han har inte lämnat någon uppgift till en myndighet.']],'15:8');
+farre['v05-bevisforvanskning']=FARRE_EGNA;farre['v05-grov-bevisforvanskning']='Lagtexten anger inga kvalifikationsgrunder för det grova brottet, och ingen praxis är läst.';
+rk('v03-osann-forsakran',1,'Vilka rekvisit har osann försäkran enligt lagtexten?','15 kap. 10 §',
+ ['Uppgiften lämnas på annat sätt än muntligen','Gärningsmannen lämnar en osann uppgift eller förtiger sanningen','Uppgiften lämnas enligt lag eller annan författning på heder och samvete eller under en annan liknande försäkran','Åtgärden innebär fara i bevishänseende'],
+ [['Uppgiften ska ha lämnats muntligen under ed','Det är mened enligt 15 kap. 1 §.'],
+  ['Gärningen ska ha inneburit vinning för gärningsmannen',INTE('Vinning är inget rekvisit i 15 kap. 10 §.')],
+  ['Det räcker att uppgiften står i ett privat brev som avslutas med orden ”på heder och samvete”','Försäkran ska vara föreskriven i lag eller annan författning.']]);
+tx('v03-osann-forsakran',2,'En änka är bouppgivare när bouppteckningen efter hennes man upprättas. Hon försäkrar skriftligen på heder och samvete, som lagen föreskriver, att uppgifterna är riktiga och fullständiga. Hon har medvetet låtit bli att ta upp ett bankkonto med 300 000 kronor.','Hon förtiger sanningen i en skriftlig uppgift som enligt lag lämnas på heder och samvete, och det innebär fara i bevishänseende.',[
+ [X15.men,'Mened kräver en avlagd ed och en muntlig utsaga. Här är det en skriftlig försäkran.'],
+ [X15.opu,'Osann partsutsaga gäller förhör under sanningsförsäkran i en rättegång.'],
+ [X15.oi,'För uppgifter som enligt lag lämnas på heder och samvete finns den särskilda bestämmelsen i 15 kap. 10 §.']],'15:10');
+farre['v03-osann-forsakran']=FARRE_EGNA;
+rk('v03-osant-intygande',1,'Vilka gärningar är osant intygande enligt lagtexten, när åtgärden innebär fara i bevishänseende?','15 kap. 11 §',
+ ['Att i ett intyg eller en annan urkund lämna en osann uppgift om vem man är','Att i ett intyg eller en annan urkund lämna en osann uppgift om annat än egna angelägenheter','Att för skens skull upprätta en urkund rörande en rättshandling'],
+ [['Att skriva någon annans namnteckning under ett intyg','Det är urkundsförfalskning enligt 14 kap. 1 §.'],
+  ['Att i ett brev lämna en osann uppgift om sin egen inkomst','Lagtexten gäller osanna uppgifter om vem man är eller om annat än egna angelägenheter.'],
+  ['Att visa upp ett intyg som någon annan har utfärdat med osant innehåll','Det är brukande av osann urkund enligt tredje stycket.']]);
+tx('v03-osant-intygande',1,'En företagare skriver ett anställningsintyg åt sin brorson. I intyget står att brorsonen har arbetat som svetsare i företaget i två år. Brorsonen har aldrig arbetat där, och intyget ska användas när han söker arbete.','Han lämnar i ett intyg en osann uppgift om annat än egna angelägenheter, och det innebär fara i bevishänseende.',[
+ ['@v03-urkundsforfalskning','Intyget är äkta, eftersom det kommer från den som anges som utställare. Det är innehållet som är osant.'],
+ [X15.of,'Intyget lämnas inte på heder och samvete enligt lag eller annan författning.'],
+ [X15.bou,'Brukande av osann urkund begås av den som använder intyget, inte av den som utfärdar det.']],'15:11');
+tx('v03-osant-intygande',2,'Två vänner skriver ett köpekontrakt där det står att den ene har sålt sin båt till den andre för 200 000 kronor. Ingen försäljning har skett och inga pengar har betalats. Kontraktet är till för att båten inte ska kunna utmätas för säljarens skulder.','De har för skens skull upprättat en urkund rörande en rättshandling. Det är osant intygande enligt 15 kap. 11 §.',[
+ ['@v03-urkundsforfalskning','Kontraktet är undertecknat av dem som anges i det. Det är äkta men upprättat för skens skull.'],
+ ['@v03-oredlighet-mot-borgenarer','Båten har inte getts bort eller förts undan. Det som frågan gäller är skenkontraktet.'],
+ [X15.mh,'Missbruk av handling gäller den som osant utger en handling för att vara en riktig kopia av en viss urkund.']],'15:11');
+farre['v03-osant-intygande']=FARRE_EGNA;
+tx('v19-brukande-av-osann-urkund',2,'En man söker arbete som svetsare. Han bifogar ett anställningsintyg som hans farbror har skrivit, där det står att han har arbetat två år i farbroderns företag. Mannen vet att han aldrig har arbetat där.','Han åberopar en urkund med osant innehåll, och det innebär fara i bevishänseende. Det är brukande av osann urkund enligt 15 kap. 11 § tredje stycket.',[
+ [X15.oi,'Osant intygande begås av den som utfärdar intyget. Han använder det.'],
+ ['@v03-brukande-av-falsk-urkund','Intyget är äkta, eftersom farbrodern själv har skrivit det. Det är innehållet som är osant.'],
+ [X15.mu,'Missbruk av urkund gäller den som åberopar till exempel en annan persons identitetshandling som sin egen.']],'15:11');
+farre['v19-brukande-av-osann-urkund']=FARRE_EGNA;
+rk('v06-missbruk-av-urkund',1,'Vilka gärningar är missbruk av urkund enligt lagtexten, när åtgärden innebär fara i bevishänseende?','15 kap. 12 §',
+ ['Att sanningslöst åberopa en annan persons pass som gällande för sig själv','Att sanningslöst åberopa en annan persons betyg som gällande för sig själv','Att sanningslöst åberopa en annan persons identitetshandling som gällande för sig själv','Att lämna ut sin identitetshandling för att någon annan ska åberopa den som sin'],
+ [['Att visa upp ett förfalskat körkort','Det är brukande av det förfalskade enligt 14 kap. 10 §. Missbruk av urkund gäller äkta handlingar.'],
+  ['Att byta ut fotot i ett pass','Det är urkundsförfalskning enligt 14 kap. 1 §.'],
+  ['Att visa upp sitt eget körkort trots att körkortet är återkallat','Det räknas inte upp i 15 kap. 12 §. Bestämmelsen gäller den som åberopar en urkund som är utställd för någon annan.']]);
+tx('v06-missbruk-av-urkund',1,'En sjuttonåring är mycket lik sin nittonåriga syster och lånar hennes körkort. I entrén till en nattklubb med åldersgräns visar hon upp körkortet för vakten och säger att det är hennes.','Hon åberopar sanningslöst en identitetshandling som är utställd för en annan person som gällande för sig själv, och det innebär fara i bevishänseende.',[
+ ['@v03-brukande-av-falsk-urkund','Körkortet är äkta. Det är utställt för systern.'],
+ ['@v03-olovlig-identitetsanvandning','Olovlig identitetsanvändning kräver att användningen är olovlig och ger upphov till skada eller olägenhet för den vars uppgifter används. Systern har själv lånat ut körkortet.'],
+ ['@v03-urkundsforfalskning','Hon har inte ändrat eller framställt någon urkund.']],'15:12');
+tx('v06-missbruk-av-urkund',2,'En nittonåring ger sitt körkort till sin sjuttonåriga syster, som är mycket lik henne, för att systern ska kunna visa upp det som sitt eget och komma in på en nattklubb med åldersgräns.','Också den som lämnar ut en identitetshandling för att den ska missbrukas på det sättet döms enligt 15 kap. 12 §.',[
+ ['Inget brott, eftersom körkortet är hennes eget','Lagtexten straffbelägger uttryckligen att lämna ut urkunden för att den ska missbrukas.'],
+ [X15.oi,'Hon har inte lämnat någon osann uppgift i ett intyg eller en annan urkund.'],
+ ['@v03-urkundsforfalskning','Körkortet är äkta och oförändrat.']],'15:12');
+farre['v06-missbruk-av-urkund']=FARRE_EGNA;farre['v06-grovt-missbruk-av-urkund']='Lagtexten anger inga kvalifikationsgrunder för det grova brottet, och ingen praxis är läst.';
+tx('v06-missbruk-av-handling',3,'En man söker ett arbete och skickar med en inskannad kopia av sitt examensbevis. Innan han skickar kopian har han ändrat betygen i bildfilen, och han uppger att kopian stämmer med originalet.','Han utger sanningslöst en handling för att vara en riktig kopia av en viss urkund, och det innebär fara i bevishänseende. Det är missbruk av handling enligt 15 kap. 12 § andra stycket.',[
+ ['@v03-urkundsforfalskning','En vanlig kopia har inte originalkaraktär och är därför ingen urkund. För oriktiga kopior finns den särskilda bestämmelsen i 15 kap. 12 § andra stycket.'],
+ [X15.mu,'Missbruk av urkund gäller den som åberopar en annan persons äkta urkund som sin egen.'],
+ [X15.oi,'Han har inte utfärdat något intyg med osanna uppgifter. Han har utgett en ändrad kopia för att vara riktig.']],'15:12');
+farre['v06-missbruk-av-handling']=FARRE_EGNA;
+tx('v05-fornekande-av-underskrift',3,'En man har skrivit under ett skuldebrev på 80 000 kronor. När långivaren kräver betalt skriver mannen i ett brev att namnteckningen på skuldebrevet inte är hans, fast han vet att han själv har skrivit den. Skuldebrevet är långivarens enda bevis för skulden.','Den som förnekar sin underskrift på en urkund döms enligt 15 kap. 13 §, om det innebär fara i bevishänseende.',[
+ ['@v03-urkundsforfalskning','Skuldebrevet är äkta. Det straffbara är att han förnekar sin egen underskrift.'],
+ [X15.oi,'Han har inte lämnat någon osann uppgift i ett intyg om annat än egna angelägenheter.'],
+ ['@v15-beho-righetsmissbrk','Behörighetsmissbruk gäller bland annat den som kräver betalt för en skuld som redan är betald.']],'15:13');
+farre['v05-fornekande-av-underskrift']=FARRE_EGNA;
+
+// ---------- BrB 16 kap. (2.13): brott mot allmän ordning ----------
+const X16={upl:'@v15-cover-upplopp',vupl:'@v15-cover-valdsamt-upplopp',oho:'@v03-ohorsamhet-mot-ordningsmakten',stor:'@v05-storande-av-forrattning-eller-av-allman-sammankomst',upv:'@v03-uppvigling',gupv:'@v21-uppvigling-grovt',inv:'@v15-cover-involverande-av-en-underarig-i-brottslighet',hets:'@v03-hets-mot-folkgrupp',od:'@v03-olaga-diskriminering',gf:'@v03-brott-mot-griftefrid',ggf:'@v04-grovt-gravfridsbrott',bp:'@v03-barnpornografibrott',gbp:'@v03-grovt-barnpornografibrott',ovs:'@v15-cover-olaga-valdsskildring',opb:'@v06-otillatet-forfarande-med-pornografisk-bild',dj:'@v03-djurplageri',gdj:'@v03-grovt-djurplageri',fl:'@v06-falskt-larm',ml:'@v06-missbruk-av-larmanordning',fvb:'@v03-forargelsevackande-beteende'};
+rk('v15-cover-upplopp',2,'Vilka påståenden om upplopp stämmer med lagtexten?','16 kap. 1 §',
+ ['En folksamling stör allmän ordning','Folksamlingen visar uppsåt att med förenat våld sätta sig upp mot myndighet eller annars framtvinga eller hindra en viss åtgärd','En vanlig deltagare döms om folksamlingen inte skingrar sig på myndighets befallning','Anstiftare och anförare döms också när folksamlingen skingrar sig på befallning'],
+ [['Folksamlingen ska ha gått till våld mot person eller egendom','Då är brottet våldsamt upplopp enligt 16 kap. 2 §.'],
+  ['Det räcker att en ensam person vägrar lyda en polis','Lagtexten gäller en folksamling.'],
+  ['Deltagarna ska ha varit maskerade',INTE('Lagtexten ställer inget sådant krav.')]]);
+tx('v15-cover-upplopp',2,'Ett hundratal personer samlas utanför ett häkte. De ropar att de ska storma byggnaden och frita en häktad och trycker på mot polisens avspärrning. Polisens insatschef befaller tre gånger i megafon folksamlingen att skingra sig, men den står kvar. Inget våld mot person eller egendom förekommer. En man har ropat med de andra, hör befallningen och stannar kvar i folksamlingen.','Folksamlingen stör allmän ordning och visar uppsåt att med förenat våld sätta sig upp mot myndighet, och den skingrar sig inte på befallning. Den som deltar döms då enligt 16 kap. 1 §.',[
+ [X16.vupl,'Folksamlingen har inte gått till förenat våld mot person eller egendom.'],
+ [X16.oho,'Det brottet gäller bara när folksamlingen inte uppfyller rekvisiten i 16 kap. 1 §. Här visar den uppsåt att med förenat våld sätta sig upp mot myndighet.'],
+ [X16.upv,'Mannen uppmanar ingen till brott. Han deltar i folksamlingen.']],'16:1');
+farre['v15-cover-upplopp']=FARRE_EGNA;
+rk('v15-cover-valdsamt-upplopp',2,'Vilka påståenden om våldsamt upplopp stämmer med lagtexten?','16 kap. 2 §',
+ ['En folksamling har uppsåt att med förenat våld sätta sig upp mot myndighet eller annars framtvinga eller hindra en viss åtgärd','Folksamlingens förenade våld kan vara riktat mot person','Folksamlingens förenade våld kan vara riktat enbart mot egendom','Brottet kan begås även om ingen myndighet var på plats'],
+ [['Folksamlingen ska först ha fått en befallning att skingra sig',INTE('Det kravet gäller upplopp enligt 16 kap. 1 §.')],
+  ['Bara anstiftare och anförare kan dömas','Också andra deltagare i folksamlingens förehavande döms.']]);
+tx('v15-cover-valdsamt-upplopp',2,'Ett femtiotal personer vill hindra kommunfullmäktige från att hålla sitt sammanträde. De går gemensamt till angrepp mot stadshuset, slår in dörrarna, kastar gatsten mot ordningsvakterna och slår sönder inredningen i salen. En man i folksamlingen kastar själv flera stenar.','Folksamlingen har, med uppsåt att hindra en åtgärd, gått till förenat våld mot person och egendom. Den som deltar döms enligt 16 kap. 2 §.',[
+ [X16.upl,'Folksamlingen har gått till förenat våld. Då är det våldsamt upplopp.'],
+ [X16.oho,'Det brottet gäller den som inte lyder en befallning, när det inte är fråga om upplopp.'],
+ [X16.upv,'Mannen uppmanar ingen till brott. Han deltar själv i våldet.']],'16:2');
+farre['v15-cover-valdsamt-upplopp']=FARRE_EGNA;
+rk('v03-ohorsamhet-mot-ordningsmakten',2,'Vilka påståenden om ohörsamhet mot ordningsmakten stämmer med lagtexten?','16 kap. 3 §',
+ ['Gärningsmannen deltar i en folksamling som stör allmän ordning','Brottet kan begås genom att inte efterkomma en befallning som har meddelats för att upprätthålla ordningen','Brottet kan begås genom att tränga in på ett område som har spärrats av för det ändamålet','Bestämmelsen gäller bara när det inte är fråga om upplopp'],
+ [['Också en ensam person som vägrar lyda en polis, utan att någon folksamling stör ordningen, omfattas','Lagtexten gäller deltagare i en folksamling som stör allmän ordning.'],
+  ['Brottet kräver att våld används',INTE('Lagtexten gäller den som inte lyder eller som tränger in på det avspärrade området.')]]);
+tx('v03-ohorsamhet-mot-ordningsmakten',1,'Efter en fotbollsmatch blockerar några hundra supportrar en gata och stör ordningen. De vill fira och visar ingen avsikt att sätta sig upp mot polisen med våld. Polisen befaller dem att lämna gatan. En supporter i folksamlingen vägrar och sätter sig ner mitt i körbanan.','Han deltar i en folksamling som stör allmän ordning och låter bli att efterkomma en befallning som har meddelats för att upprätthålla ordningen. Det är inte fråga om upplopp.',[
+ [X16.upl,'Folksamlingen visar inget uppsåt att med förenat våld sätta sig upp mot myndighet.'],
+ ['@valdsamt-motstand','Han använder inget våld och sätter sig inte till motvärn.'],
+ [X16.fvb,'För den som i en folksamling inte lyder en ordningsbefallning finns den särskilda bestämmelsen i 16 kap. 3 §.']],'16:3');
+farre['v03-ohorsamhet-mot-ordningsmakten']=FARRE_EGNA;
+rk('v05-storande-av-forrattning-eller-av-allman-sammankomst',2,'Vad kan störas på ett straffbart sätt enligt bestämmelsen om störande av förrättning eller av allmän sammankomst?','16 kap. 4 §',
+ ['En allmän gudstjänst','En vigsel eller begravning','En domstols förhandling','En annan statlig eller kommunal förrättning','En allmän sammankomst för överläggning, undervisning eller åhörande av föredrag'],
+ [['En privat middag','Det räknas inte upp i 16 kap. 4 §.'],
+  ['En fotbollsmatch','En idrottstävling är inte en sådan allmän sammankomst som räknas upp i 16 kap. 4 §.']]);
+tx('v05-storande-av-forrattning-eller-av-allman-sammankomst',2,'Under en begravning i en kyrka ställer sig en man upp, skriker oavbrutet skällsord och blåser i en visselpipa så att akten måste avbrytas.','Han stör genom oljud en begravning. Det är straffbart enligt 16 kap. 4 §.',[
+ [X16.fvb,'För den som stör en begravning genom oljud finns den särskilda bestämmelsen i 16 kap. 4 §.'],
+ [X16.gf,'Han har inte rört den döda kroppen, kistan eller graven.'],
+ ['@ofredande','Gärningen riktar sig mot själva akten, och för det finns den särskilda bestämmelsen i 16 kap. 4 §.']],'16:4');
+tx('v05-storande-av-forrattning-eller-av-allman-sammankomst',2,'Under en huvudförhandling i tingsrätten börjar en åhörare skrika och banka i bänken. Han fortsätter trots tillsägelser, och förhandlingen måste avbrytas.','Han stör genom oljud en domstols förhandling. Det är straffbart enligt 16 kap. 4 §.',[
+ ['@v03-overgrepp-i-rattssak','Han angriper ingen med våld eller hot för att personen har vittnat eller fört talan.'],
+ [X16.fvb,'För den som stör en domstolsförhandling finns den särskilda bestämmelsen i 16 kap. 4 §.'],
+ [X16.oho,'Han deltar inte i en folksamling som stör allmän ordning.']],'16:4');
+farre['v05-storande-av-forrattning-eller-av-allman-sammankomst']=FARRE_EGNA;
+rk('v03-uppvigling',2,'Vad kan uppmaningen avse vid uppvigling enligt första stycket i bestämmelsen?','16 kap. 5 §',
+ ['Brottslig gärning','Svikande av medborgerlig skyldighet','Ohörsamhet mot myndighet'],
+ [['Bojkott av ett företags varor','Det räknas inte upp i 16 kap. 5 §.'],
+  ['Att rösta blankt i ett val','Det räknas inte upp i 16 kap. 5 §.'],
+  ['Att delta i en demonstration som har tillstånd','Det räknas inte upp i 16 kap. 5 §.']]);
+tx('v03-uppvigling',2,'En man står på ett torg med en megafon. Inför ett par hundra åhörare uppmanar han dem att gå till en namngiven butik i närheten och krossa dess skyltfönster. Flera i folksamlingen jublar.','Han uppmanar muntligen inför en folksamling till brottslig gärning. Det är uppvigling enligt 16 kap. 5 §.',[
+ [X16.hets,'Uppmaningen riktar sig inte mot en folkgrupp med anspelning på till exempel ursprung eller trosbekännelse.'],
+ ['@v03-olaga-hot','Han uttalar inget hot till butiksägaren. Han uppmanar en folksamling att begå brott.'],
+ [X16.upl,'Han deltar inte i en folksamling som vägrar skingra sig. Han uppmanar åhörarna att begå brott.']],'16:5');
+ny('v03-uppvigling',[ibq(2,'En man säger till en vuxen kamrat när de sitter ensamma i kamratens kök att kamraten borde krossa rutorna på en namngiven butik. Kamraten gör inget.','Uppvigling kräver att uppmaningen framförs inför menighet eller folksamling, i en skrift som sprids eller i ett annat meddelande till allmänheten. Kamraten begick heller inget brott som mannen kan ha anstiftat.',[
+ [X16.upv,'Uppmaningen framfördes till en enda person i enrum, inte till allmänheten.'],
+ [X16.inv,'Det brottet gäller den som involverar någon under arton år i brottslighet.'],
+ ['@skadegorelse','Inga rutor har krossats.']],'BrB 16:5')]);
+farre['v03-uppvigling']=FARRE_EGNA;
+tx('v21-uppvigling-grovt',3,'En man skriver i en öppen grupp på nätet med 20 000 medlemmar: ”I kväll klockan 21 samlas vi vid polishuset och bränner ner det. Ta med bensin.” Polishuset ligger i ett kvarter med bostäder.','Han söker i ett meddelande till allmänheten förleda till ett allvarligt brott. Det anger 16 kap. 5 § som skäl för att brottet är grovt.',[
+ [X16.upv,'Han söker förleda till ett allvarligt brott. Då är brottet grovt.'],
+ [X16.fl,'Han lämnar ingen oriktig uppgift om en fara. Han uppmanar andra att begå brottet.'],
+ [X16.hets,'Meddelandet riktar sig inte mot en folkgrupp med anspelning på till exempel ursprung eller trosbekännelse.']],'16:5');
+farre['v21-uppvigling-grovt']=FARRE_EGNA;
+rk('v15-cover-involverande-av-en-underarig-i-brottslighet',1,'På vilka sätt kan någon involvera en person under arton år i brott eller brottslig verksamhet enligt lagtexten?','16 kap. 5 a §',
+ ['Att anlita den unge','Att betala den unge','Att instruera den unge','Att överlämna egendom till den unge'],
+ [['Att umgås med den unge utan att det har med brott att göra','Lagtexten kräver att den unge involveras i brott eller brottslig verksamhet.'],
+  ['Att anlita en nittonåring för ett brott','Bestämmelsen gäller den som inte har fyllt arton år.']]);
+tx('v15-cover-involverande-av-en-underarig-i-brottslighet',1,'En 25-årig man ger en femtonårig pojke 3 000 kronor och en påse med färdiga portionspåsar kokain. Han instruerar pojken att stå vid en viss port och sälja påsarna åt honom.','Han betalar, instruerar och överlämnar egendom till någon under arton år och involverar därigenom pojken i brottslig verksamhet. Det är straffbart enligt 16 kap. 5 a §.',[
+ ['@v05-forledande-av-ungdom','Det brottet gäller den som sprider skrifter, bilder eller upptagningar bland barn och ungdom.'],
+ [X16.upv,'Han vänder sig inte till allmänheten utan till en enskild pojke.'],
+ ['@v03-manniskoexploatering','Han använder inget olaga tvång eller vilseledande och utnyttjar inte pojken i tvångsarbete eller tiggeri.']],'16:5 a');
+ny('v15-cover-involverande-av-en-underarig-i-brottslighet',[{t:'vem',n:2,q:'En man anlitar en sjuttonåring för att förvara olagliga skjutvapen åt honom. Han trodde att pojken var arton år men hade skäl att misstänka att han var yngre. Kan mannen dömas för involverande av en underårig i brottslighet?',a:[
+ ['Ja, det räcker att han var oaktsam i fråga om pojkens ålder','Det följer av 16 kap. 5 a § första stycket andra meningen.'],
+ ['Nej, brottet kräver uppsåt till åldern','Lagtexten anger att också den som är oaktsam i fråga om åldern döms.'],
+ ['Nej, bestämmelsen gäller bara barn under femton år','Bestämmelsen gäller den som inte har fyllt arton år.'],
+ ['Ja, men bara om pojken själv döms för brott','Lagtexten ställer inget sådant krav.']],s:'BrB 16:5 a'}]);
+farre['v15-cover-involverande-av-en-underarig-i-brottslighet']=FARRE_EGNA;
+rk('v03-hets-mot-folkgrupp',1,'Vilka grunder räknar lagtexten upp för hets mot folkgrupp?','16 kap. 8 §',
+ ['Ras eller hudfärg','Nationellt eller etniskt ursprung','Trosbekännelse','Sexuell läggning','Könsöverskridande identitet eller uttryck'],
+ [['Politisk åsikt','Det räknas inte upp i 16 kap. 8 §.'],
+  ['Ålder','Det räknas inte upp i 16 kap. 8 §.'],
+  ['Yrke','Det räknas inte upp i 16 kap. 8 §.']]);
+rk('v03-hets-mot-folkgrupp',2,'Vad kan ett uttalande eller meddelande som sprids innehålla för att vara hets mot folkgrupp enligt första stycket?','16 kap. 8 §',
+ ['En uppmaning till våld mot gruppen','Ett hot mot gruppen','Ett uttryck för missaktning för gruppen','Ett uttryck för missaktning för en enskild i gruppen, med anspelning på till exempel ursprung'],
+ [['Saklig kritik av en religions läror','Saklig kritik är inte hot eller missaktning i lagtextens mening.'],
+  ['Ett uttalande som bara fälls i ett samtal mellan två personer i hemmet','Lagtexten kräver ett uttalande eller meddelande som sprids.']]);
+tx('v03-hets-mot-folkgrupp',1,'En man delar ut flygblad till förbipasserande på ett torg. På bladen står att människor av ett visst namngivet etniskt ursprung är ”smutsiga parasiter som inte hör hemma bland människor”.','Han uttrycker i ett meddelande som sprids missaktning för en folkgrupp med anspelning på etniskt ursprung.',[
+ ['@v03-forolampning','Flygbladen riktar sig inte mot en enskild person utan sprids till allmänheten och gäller en hel grupp.'],
+ [X16.od,'Olaga diskriminering gäller den som i till exempel näringsverksamhet vägrar att gå någon till handa på samma villkor som andra.'],
+ ['@v03-fortal','Ingen enskild person pekas ut som brottslig eller klandervärd.']],'16:8');
+ny('v03-hets-mot-folkgrupp',[ibq(2,'En man säger till sin fru, när de sitter ensamma vid köksbordet hemma, att människor av ett visst etniskt ursprung är ”parasiter”. Ingen annan hör det.','Hets mot folkgrupp kräver ett uttalande eller meddelande som sprids. Ett uttalande i ett helt privat samtal sprids inte.',[
+ [X16.hets,'Uttalandet fälldes i ett privat samtal och spreds inte.'],
+ ['@v03-forolampning','Uttalandet riktades inte mot frun eller mot någon annan enskild person.'],
+ [X16.upv,'Han uppmanar ingen till brott.']],'BrB 16:8')]);
+farre['v03-hets-mot-folkgrupp']=FARRE_EGNA;
+G('v19-grov-hets-mot-folkgrupp','16 kap. 8 §','en hets mot folkgrupp',['Meddelandet har haft ett särskilt hotfullt eller kränkande innehåll','Meddelandet har spritts till ett stort antal personer på ett sätt som varit ägnat att väcka betydande uppmärksamhet'],['Gärningsmannen har varit medlem i en organisation','Meddelandet har spritts på nätet','Meddelandet har riktats mot en religiös grupp','Gärningsmannen har tidigare dömts för liknande brott']);
+farre['v19-grov-hets-mot-folkgrupp']=FARRE_GRAD;farre['v19-ringa-hets-mot-folkgrupp']=FARRE_GRAD;
+rk('v03-olaga-diskriminering',2,'Vilka kan dömas för olaga diskriminering enligt lagtexten?','16 kap. 9 §',
+ ['En näringsidkare i sin verksamhet','Den som är anställd i näringsverksamhet','Den som är anställd i allmän tjänst','Anordnaren av en allmän sammankomst eller offentlig tillställning'],
+ [['En privatperson som säljer sin begagnade bil','Lagtexten gäller näringsidkare, anställda, den som har allmän tjänst eller allmänt uppdrag och anordnare av allmänna sammankomster och offentliga tillställningar.'],
+  ['En privatperson som väljer gäster till en privat fest','En privat fest är ingen allmän sammankomst eller offentlig tillställning.']]);
+tx('v03-olaga-diskriminering',2,'En krögare har sagt till sin dörrvakt att inte släppa in romer. När ett sällskap romer kommer till entrén nekar vakten dem inträde och säger att det beror på deras ursprung. Andra gäster släpps in som vanligt.','En näringsidkare och den som handlar på näringsidkarens vägnar får inte på grund av etniskt ursprung vägra att gå någon till handa på de villkor som gäller för andra.',[
+ [X16.hets,'Inget uttalande eller meddelande sprids. Sällskapet nekas en tjänst på grund av sitt ursprung.'],
+ ['@v03-forolampning','Det straffbara är att sällskapet nekas inträde på de villkor som gäller för andra.'],
+ ['@ofredande','Det straffbara är att sällskapet nekas inträde på de villkor som gäller för andra.']],'16:9');
+farre['v03-olaga-diskriminering']=FARRE_EGNA;
+rk('v03-brott-mot-griftefrid',1,'Vilka gärningar är gravfridsbrott enligt lagtexten?','16 kap. 10 §',
+ ['Att obehörigen flytta ett lik','Att obehörigen skada eller skymfligen behandla ett lik eller en avliden persons aska','Att obehörigen öppna en grav','Att förstöra, skada eller göra ofog på en kista, urna, grav eller gravvård'],
+ [['Att med oljud störa en begravning','Det är störande av förrättning eller av allmän sammankomst enligt 16 kap. 4 §.'],
+  ['Att sprida osanna uppgifter om en avliden','Det kan vara förtal av avliden enligt 5 kap. 4 §.']]);
+tx('v03-brott-mot-griftefrid',1,'Två ungdomar går en natt in på en kyrkogård, välter två gravstenar och ritar på dem med tuschpenna.','De har skadat och gjort ofog på gravvårdar. Det är gravfridsbrott enligt 16 kap. 10 §.',[
+ ['@skadegorelse','För skador och ofog på gravar och gravvårdar finns den särskilda bestämmelsen i 16 kap. 10 §.'],
+ [X16.fvb,'För ofog på gravar och gravvårdar finns den särskilda bestämmelsen i 16 kap. 10 §.'],
+ [X16.ggf,'Det rör sig om två gravstenar. Det är ingen omfattande förstörelse, och inget lik har skadats.']],'16:10');
+farre['v03-brott-mot-griftefrid']=FARRE_EGNA;
+G('v04-grovt-gravfridsbrott','16 kap. 10 §','ett gravfridsbrott',['Gärningsmannen har tillfogat ett lik en svår skada','Gärningen har inneburit omfattande förstörelse','Gärningen har annars varit av särskilt hänsynslös eller farlig art'],['Gärningen har begåtts nattetid','Gärningen har begåtts av flera personer','Den avlidne var närstående till gärningsmannen']);
+ny('v04-grovt-gravfridsbrott',[{t:'typ',k:'e',n:2,q:'En kvinna har avlidit. Hennes sambo sågar isär kroppen i flera delar och gräver ner delarna på olika platser i en skog, för att kroppen inte ska hittas. Vilket brott begår han genom det han gör med kroppen?',a:[
+ [X16.ggf,'Han har obehörigen flyttat och skadat ett lik. Att tillfoga ett lik en svår skada anger 16 kap. 10 § som skäl för grovt brott.'],
+ [X16.gf,'Han har tillfogat kroppen en svår skada genom att såga isär den. Då är brottet grovt.'],
+ ['@v03-skyddande-av-brottsling','Frågan gäller det han gör med kroppen. För det finns den särskilda bestämmelsen i 16 kap. 10 §.'],
+ ['@v05-hindrande-av-urkunds-bevisfunktion','En kropp är ingen urkund.']],s:'BrB 16:10'}]);
+farre['v04-grovt-gravfridsbrott']=FARRE_EGNA;
+rk('v03-barnpornografibrott',1,'Vilka gärningar med en pornografisk bild av barn är barnpornografibrott enligt lagtexten?','16 kap. 10 a §',
+ ['Att skildra barn i en sådan bild','Att sprida eller förevisa en sådan bild','Att förvärva eller bjuda ut en sådan bild','Att inneha en sådan bild','Att betrakta en sådan bild som man har berett sig tillgång till'],
+ [['Att för eget bruk teckna en sådan bild som inte är avsedd att göras tillgänglig för andra','Det undantas i 16 kap. 10 b §.'],
+  ['Att inneha en pornografisk bild av en vuxen person','Lagtexten gäller bilder av barn.']]);
+tx('v03-barnpornografibrott',1,'Vid en husrannsakan hittar polisen fyrtio pornografiska bilder av barn i tolv- till fjortonårsåldern på en mans dator. Han har själv laddat ner bilderna från nätet och sparat dem.','Den som innehar pornografiska bilder av barn döms enligt 16 kap. 10 a § första stycket 5.',[
+ ['@v03-utnyttjande-av-barn-for-sexuell-posering','Han har inte själv främjat eller utnyttjat att barnen poserar. Han har laddat ner och sparat bilderna.'],
+ [X16.opb,'Det brottet gäller den som skyltar med pornografiska bilder på allmän plats eller skickar dem utan beställning.'],
+ [X16.ovs,'Det brottet gäller skildringar av sexuellt våld eller tvång och närgångna skildringar av grovt våld.']],'16:10 a');
+farre['v03-barnpornografibrott']=FARRE_EGNA;farre['v21-barnpornografibrott-ringa']=FARRE_GRAD;
+G('v03-grovt-barnpornografibrott','16 kap. 10 a §','ett barnpornografibrott',['Brottet har begåtts yrkesmässigt eller i vinstsyfte','Brottet har utgjort ett led i brottslig verksamhet som utövats systematiskt eller i större omfattning','Brottet har avsett en särskilt stor mängd bilder','Brottet har avsett bilder där barnen är särskilt unga','Brottet har avsett bilder där barnen utsätts för våld eller tvång'],['Bilderna har förvarats på en dator','Gärningsmannen har tidigare dömts för sexualbrott','Bilderna har laddats ner från utlandet']);
+tx('v03-grovt-barnpornografibrott',2,'En man driver i flera år en betalsajt där kunder köper tillgång till ett arkiv med över 200 000 pornografiska bilder och filmer av barn. Många av barnen är under fem år och utsätts för våld i filmerna. Han tjänar flera miljoner kronor på verksamheten.','Brottet har begåtts i vinstsyfte och systematiskt, avser en särskilt stor mängd bilder och gäller särskilt unga barn som utsätts för våld. Alla omständigheterna räknas upp som skäl för grovt brott.',[
+ [X16.bp,'Flera av de omständigheter som lagtexten räknar upp för grovt brott finns här.'],
+ [X16.ovs,'För pornografiska bilder av barn finns den särskilda bestämmelsen i 16 kap. 10 a §.'],
+ ['@v03-grovt-koppleri','Koppleri gäller den som främjar eller utnyttjar att någon företar sexuella handlingar mot ersättning. Här säljs bilder och filmer.']],'16:10 a');
+farre['v03-grovt-barnpornografibrott']=FARRE_EGNA;
+rk('v15-cover-olaga-valdsskildring',2,'Vilka gärningar är olaga våldsskildring enligt lagtexten, när de inte är försvarliga?','16 kap. 10 c §',
+ ['Att i bild skildra sexuellt våld eller tvång med uppsåt att bilden sprids','Att sprida en bild som skildrar sexuellt våld eller tvång','Att i rörliga bilder närgånget eller utdraget skildra grovt våld mot människor med uppsåt att bilderna sprids','Att sprida en närgången eller utdragen skildring i rörliga bilder av grovt våld mot djur'],
+ [['Att för eget bruk inneha en film med grovt våld','Lagtexten gäller den som skildrar med uppsåt att sprida eller som sprider.'],
+  ['Att i text beskriva grovt våld i en roman','Lagtexten gäller skildringar i bild.']]);
+tx('v15-cover-olaga-valdsskildring',3,'En man filmar närgånget och i flera minuter hur hans kamrater sparkar en liggande man i huvudet tills han blir medvetslös. Han lägger sedan ut filmen öppet på nätet som underhållning.','Han har i rörliga bilder närgånget och utdraget skildrat grovt våld mot en människa och spridit skildringen. Att sprida den som underhållning är inte försvarligt.',[
+ ['@v03-olaga-integritetsintrang','Frågan gäller spridningen av en utdragen skildring av grovt våld. För det finns den särskilda bestämmelsen i 16 kap. 10 c §.'],
+ [X16.upv,'Han uppmanar ingen till brott.'],
+ ['@v05-forledande-av-ungdom','Det brottet gäller den som sprider skrifter, bilder eller upptagningar bland barn eller ungdom.']],'16:10 c');
+farre['v15-cover-olaga-valdsskildring']=FARRE_EGNA;
+rk('v06-otillatet-forfarande-med-pornografisk-bild',2,'Vilka gärningar är otillåtet förfarande med pornografisk bild enligt lagtexten?','16 kap. 11 §',
+ ['Att på eller vid allmän plats genom skyltning förevisa en pornografisk bild på ett sätt som är ägnat att väcka allmän anstöt','Att med posten sända någon en pornografisk bild utan föregående beställning'],
+ [['Att sälja pornografiska tidningar inne i en butik till vuxna som frågar efter dem','Det räknas inte upp i 16 kap. 11 §.'],
+  ['Att inneha en pornografisk bild av en vuxen','Det räknas inte upp i 16 kap. 11 §.'],
+  ['Att inneha en pornografisk bild av ett barn','Det är barnpornografibrott enligt 16 kap. 10 a §.'],
+  ['Att skicka en pornografisk bild till någon som har beställt den','Lagtexten gäller bilder som skickas utan föregående beställning.']]);
+tx('v06-otillatet-forfarande-med-pornografisk-bild',2,'En butiksägare sätter upp stora pornografiska affischer i sitt skyltfönster mot en gågata, fullt synliga för alla som går förbi.','Han förevisar genom skyltning vid allmän plats pornografiska bilder på ett sätt som är ägnat att väcka allmän anstöt.',[
+ [X16.fvb,'För skyltning med pornografiska bilder finns den särskilda bestämmelsen i 16 kap. 11 §.'],
+ ['@v03-sexuellt-ofredande','Affischerna riktar sig inte mot någon bestämd person.'],
+ [X16.bp,'Bilderna föreställer vuxna.']],'16:11');
+farre['v06-otillatet-forfarande-med-pornografisk-bild']=FARRE_EGNA;
+rk('v03-djurplageri',1,'Vilka påståenden om djurplågeri stämmer med lagtexten?','16 kap. 13 §',
+ ['Gärningsmannen utsätter otillbörligen ett djur för lidande','Det kan ske genom misshandel','Det kan ske genom överansträngning eller vanvård','Brottet kan begås uppsåtligen eller av grov oaktsamhet'],
+ [['Det räcker med oaktsamhet som inte är grov','Lagtexten kräver uppsåt eller grov oaktsamhet.'],
+  ['Bara sällskapsdjur skyddas','Lagtexten gäller djur.'],
+  ['Djuret ska tillhöra någon annan än gärningsmannen',INTE('Också den som plågar sitt eget djur döms.')]]);
+tx('v03-djurplageri',1,'En man blir arg på sin hund för att den skäller. Han slår den flera gånger hårt över ryggen med ett läderkoppel. Hunden gnyr av smärta och haltar i några dagar.','Han har uppsåtligen genom misshandel otillbörligen utsatt ett djur för lidande.',[
+ ['@skadegorelse','Hunden är hans egen. Skadegörelse gäller någon annans egendom.'],
+ ['@misshandel','Misshandel gäller gärningar mot människor.'],
+ [X16.gdj,'Lidandet var övergående, och gärningen gällde ett enda djur. Inget av det som lagtexten räknar upp för grovt brott finns här.']],'16:13');
+farre['v03-djurplageri']=FARRE_EGNA;
+G('v03-grovt-djurplageri','16 kap. 13 §','ett djurplågeri',['Gärningen har inneburit allvarligt lidande för djuret eller djuren','Gärningen har omfattat ett större antal djur','Gärningen har annars varit av särskilt hänsynslös eller farlig art'],['Djuret har tillhört någon annan','Gärningen har begåtts i näringsverksamhet','Gärningsmannen har tidigare haft djurförbud']);
+tx('v03-grovt-djurplageri',2,'En lantbrukare slutar under en vinter att ge sina fyrtio nötkreatur foder och vatten, trots att han vet att de svälter. När länsstyrelsen kommer dit efter flera veckor har tolv djur dött av svält, och de övriga är så utmärglade att de måste avlivas.','Han har uppsåtligen genom vanvård utsatt djuren för lidande. Lidandet var allvarligt, och gärningen omfattade ett större antal djur. Båda omständigheterna anges som skäl för grovt brott.',[
+ [X16.dj,'Allvarligt lidande och ett större antal djur gör brottet grovt.'],
+ ['@v05-forgoring','Förgöring gäller den som framkallar allmän fara för djur genom till exempel gift eller smitta.'],
+ ['@grov-skadegorelse','Djuren är hans egna. Skadegörelse gäller någon annans egendom.']],'16:13');
+farre['v03-grovt-djurplageri']=FARRE_EGNA;
+rk('v06-falskt-larm',1,'Vilka rekvisit har falskt larm enligt lagtexten?','16 kap. 15 §',
+ ['Gärningsmannen lämnar en oriktig uppgift om att det finns fara för en eller flera människors liv eller hälsa','Det räcker också med en oriktig uppgift om fara för omfattande förstörelse av egendom','Uppgiften föranleder en onödig säkerhetsåtgärd'],
+ [['Det räcker att uppgiften lämnas, även om ingen åtgärd vidtas','Lagtexten kräver att uppgiften föranleder en onödig säkerhetsåtgärd.'],
+  ['Också den som utan anledning trycker på en brandlarmsknapp begår falskt larm','Det är missbruk av larmanordning enligt tredje stycket.'],
+  ['Också en osann anmälan om en stulen cykel omfattas','En sådan uppgift gäller inte fara för liv, hälsa eller omfattande förstörelse av egendom.']]);
+tx('v06-falskt-larm',1,'En elev vill slippa ett prov. Han ringer anonymt till skolans expedition och säger att det ligger en bomb i matsalen. Skolan utryms, och polisen söker igenom lokalerna i flera timmar. Någon bomb har aldrig funnits.','Han har genom en oriktig uppgift om fara för människors liv föranlett en onödig säkerhetsåtgärd.',[
+ [X16.ml,'Missbruk av larmanordning gäller den som missbrukar ett larm eller en nödsignal. Här lämnas en oriktig uppgift om fara.'],
+ ['@v03-olaga-hot','Han uppger osant att en fara finns för att skolan ska utrymmas. Han hotar inte någon med att själv begå en gärning.'],
+ [X16.upv,'Han uppmanar ingen till brott.']],'16:15');
+farre['v06-falskt-larm']=FARRE_EGNA;farre['v06-grovt-falskt-larm']='Lagtexten anger inga kvalifikationsgrunder för det grova brottet, och ingen praxis är läst.';
+tx('v06-missbruk-av-larmanordning',1,'En berusad man krossar på skoj glaset till en brandlarmsknapp i ett köpcentrum och trycker på knappen. Det brinner inte. Räddningstjänsten rycker ut med två bilar.','Han har genom missbruk av ett larm föranlett en onödig utryckning av räddningstjänsten.',[
+ [X16.fl,'Falskt larm gäller den som lämnar en oriktig uppgift om fara. Här har han missbrukat en larmanordning.'],
+ ['@v04-sabotage-mot-blaljusverksamhet','Gärningen är inte ägnad att allvarligt hindra utryckningsverksamheten. Han har orsakat en onödig utryckning.'],
+ [X16.fvb,'För onödiga utryckningar genom missbruk av larm finns den särskilda bestämmelsen i 16 kap. 15 §.']],'16:15');
+farre['v06-missbruk-av-larmanordning']=FARRE_EGNA;
+rk('v03-forargelsevackande-beteende',1,'Vilka påståenden om förargelseväckande beteende stämmer med lagtexten?','16 kap. 16 §',
+ ['Brottet kan begås genom att föra oljud på allmän plats','Brottet kan begås genom att annars offentligen bete sig på ett sätt som är ägnat att väcka förargelse hos allmänheten','Straffet är penningböter'],
+ [['Någon ska faktiskt ha blivit förargad',INTE('Det räcker att beteendet är ägnat att väcka förargelse.')],
+  ['Också högljudda gräl inne i den egna bostaden omfattas','Lagtexten gäller allmän plats och beteenden som sker offentligen.'],
+  ['Det räcker att vara berusad på allmän plats','Berusning är inte i sig ett sådant beteende som lagtexten avser.']]);
+tx('v03-forargelsevackande-beteende',1,'En man ställer sig mitt på dagen och urinerar mot en husvägg vid ett torg, fullt synlig för alla som går förbi.','Han beter sig offentligen på ett sätt som är ägnat att väcka förargelse hos allmänheten.',[
+ ['@v03-sexuellt-ofredande','Han blottar sig inte för någon på ett sätt som är ägnat att väcka obehag eller kränka någons sexuella integritet.'],
+ ['@ofredande','Gärningen riktar sig inte mot någon bestämd person.'],
+ ['@ringa-skadegorelse','Inget säger att väggen har skadats.']],'16:16');
+tx('v03-forargelsevackande-beteende',1,'En man står en natt mitt på ett torg i centrum och vrålar och sjunger i en megafon i en halvtimme. Boende runt torget vaknar.','Han för oljud på allmän plats. Det är förargelseväckande beteende enligt 16 kap. 16 §.',[
+ [X16.stor,'Han stör ingen gudstjänst, förrättning eller allmän sammankomst.'],
+ ['@ofredande','Oljudet riktar sig inte mot någon bestämd person.'],
+ [X16.oho,'Han deltar inte i en folksamling och har inte fått någon befallning.']],'16:16');
+farre['v03-forargelsevackande-beteende']=FARRE_EGNA;
+
+// ---------- BrB 18–20 kap. (2.13): högmålsbrott, brott mot Sveriges säkerhet, tjänstefel m.m. ----------
+const X18={upr:'@v05-uppror',vh:'@v15-cover-vapnat-hot-mot-laglig-ordning',kar:'@v15-cover-olovlig-karverksamhet',bmf:'@v15-cover-brott-mot-medborgerlig-frihet',sf:'@v15-cover-svikande-av-forsvarsplikt',hf:'@v15-cover-hogforraderi',sp:'@v03-spioneri',gsp:'@v03-grovt-spioneri',usp:'@v15-cover-utlandsspioneri',ob:'@v03-obehorig-befattning-med-hemlig-uppgift',gob:'@v15-cover-grov-obehorig-befattning-med-hemlig-uppgift',vs:'@v15-vardsloshet-hemlig-uppgift',ous:'@v15-cover-olovlig-underrattelseverksamhet-mot-sverige',ouf:'@v15-cover-olovlig-underrattelseverksamhet-mot-frammande-makt',oup:'@v15-cover-olovlig-underrattelseverksamhet-mot-person',ov:'@v15-cover-olovlig-varvning',tuu:'@v15-cover-tagande-av-utlandskt-understod',tf:'@v03-tjanstefel',gtf:'@v03-grovt-tjanstefel',mos:'@v13-missbruk-offentlig-stallning',bt:'@v03-brott-mot-tystnadsplikt',gbt:'@v04-grovt-brott-mot-tystnadsplikt'};
+rk('v05-uppror',2,'Vilka påståenden om uppror stämmer med lagtexten?','18 kap. 1 §',
+ ['Uppsåtet kan vara att statsskicket ska omstörtas med vapenmakt eller andra våldsamma medel','Uppsåtet kan vara att ett beslut av regeringen eller riksdagen ska framtvingas eller hindras med sådana medel','Gärningsmannen företar en handling som innebär fara för att uppsåtet förverkligas','Bestämmelsen gäller bara när gärningen inte är högförräderi'],
+ [['Statsskicket ska faktiskt ha omstörtats',INTE('Det räcker med en handling som innebär fara för att uppsåtet förverkligas.')],
+  ['Gärningen ska ske med utländskt bistånd',INTE('Utländskt bistånd hör till högförräderi enligt 19 kap. 1 §.')],
+  ['Det räcker att offentligt kritisera regeringen','Lagtexten kräver uppsåt att med våldsamma medel omstörta statsskicket eller tvinga fram eller hindra beslut.']]);
+tx('v05-uppror',2,'En grupp på fyrtio beväpnade personer tränger in i riksdagshuset under en pågående votering. De spärrar utgångarna och förklarar att ledamöterna inte släpps ut förrän riksdagen har röstat nej till ett visst lagförslag. Gruppen har inget samröre med någon annan stat.','Med uppsåt att med vapenmakt hindra ett beslut av riksdagen företar de en handling som innebär fara för att uppsåtet förverkligas.',[
+ [X18.hf,'Högförräderi förutsätter främmande makt eller utländskt bistånd. Här finns inget sådant inslag.'],
+ [X18.bmf,'Gärningen riktar sig mot riksdagens beslut och sker med vapenmakt. Då är det den strängare bestämmelsen i 18 kap. 1 § som gäller.'],
+ ['@v15-cover-valdsamt-upplopp','Det är ingen folksamling som stör ordningen, utan en beväpnad grupp som vill hindra riksdagens beslut.']],'18:1');
+farre['v05-uppror']=FARRE_EGNA;
+rk('v15-cover-vapnat-hot-mot-laglig-ordning',2,'På vilka sätt kan väpnat hot mot laglig ordning begås enligt lagtexten, om uppsåtet är att brott ska förövas mot allmän säkerhet eller medborgares frihet?','18 kap. 3 §',
+ ['Att samla eller anföra väpnat manskap','Att hålla väpnat manskap samlat','Att förse manskap med vapen, ammunition eller liknande utrustning','Att öva manskap i vapens bruk'],
+ [['Att ensam inneha ett vapen utan tillstånd','Det räknas inte upp i 18 kap. 3 §.'],
+  ['Att bära uniform vid en demonstration','Det räknas inte upp i 18 kap. 3 §.'],
+  ['Att skriva en debattartikel om väpnat motstånd','Det räknas inte upp i 18 kap. 3 §.']]);
+farre['v15-cover-vapnat-hot-mot-laglig-ordning']='Brottet är mycket ovanligt och ingen praxis är läst. Ett säkert typexempel går inte att ge utan att gränsen mot uppror och olovlig kårverksamhet blir en bedömning.';
+rk('v15-cover-olovlig-karverksamhet',2,'Vilka gärningar är olovlig kårverksamhet enligt lagtexten, när det gäller en sammanslutning som är avsedd att utgöra eller lätt kan utvecklas till ett maktmedel som militär trupp eller polisstyrka, och som inte med tillstånd förstärker försvaret eller ordningsmakten?','18 kap. 4 §',
+ ['Att bilda en sådan sammanslutning','Att delta i en sådan sammanslutning','Att ta befattning med vapen eller ammunition för sammanslutningen','Att upplåta lokal eller mark för dess verksamhet','Att understödja den med pengar'],
+ [['Att delta i hemvärnet','Lagtexten undantar sammanslutningar som med vederbörligt tillstånd förstärker försvaret eller ordningsmakten.'],
+  ['Att vara medlem i en skytteförening som tävlar i sportskytte','En sådan förening är inte avsedd att utgöra ett maktmedel som militär trupp eller polisstyrka.']]);
+tx('v15-cover-olovlig-karverksamhet',2,'En man bildar en uniformerad kår med ett sextiotal medlemmar. Kåren har befälsgrader, övar formering och strid i skogen varje helg och ska enligt stadgarna ”ta över ordningen på gatorna när polisen inte räcker till”. Kåren har inget tillstånd. Ingen har ännu planerat något bestämt brott.','Han har bildat en sammanslutning som är avsedd att utgöra ett maktmedel som en polisstyrka och som inte med tillstånd förstärker ordningsmakten.',[
+ [X18.vh,'Det brottet kräver uppsåt att brott ska förövas mot allmän säkerhet eller medborgares frihet. Här finns ingen sådan plan.'],
+ [X18.upr,'Kåren har inget uppsåt att omstörta statsskicket eller tvinga fram beslut.'],
+ [X18.ov,'Olovlig värvning gäller den som värvar någon till främmande krigstjänst.']],'18:4');
+farre['v15-cover-olovlig-karverksamhet']=FARRE_EGNA;
+rk('v15-cover-brott-mot-medborgerlig-frihet',2,'Vilka påståenden om brott mot medborgerlig frihet stämmer med lagtexten?','18 kap. 5 §',
+ ['Gärningsmannen övar olaga tvång eller olaga hot','Uppsåtet kan vara att påverka den allmänna åsiktsbildningen','Uppsåtet kan vara att inkräkta på handlingsfriheten inom en politisk organisation eller en yrkes- eller näringssammanslutning','Gärningen sätter yttrande-, församlings- eller föreningsfriheten i fara'],
+ [['Det räcker att hota en granne för att få honom att flytta sin bil','Lagtexten kräver uppsåt att påverka åsiktsbildningen eller inkräkta på handlingsfriheten inom en organisation.'],
+  ['Brottet kan bara begås av den som har en offentlig tjänst','Lagtexten gäller var och en.']]);
+tx('v15-cover-brott-mot-medborgerlig-frihet',3,'En grupp skickar brev till alla styrelseledamöter i ett politiskt partis lokalavdelning. I breven står att ledamöternas hus kommer att brännas ner om avdelningen inte lägger ner sin verksamhet och ställer in sina möten. Flera ledamöter avgår, och avdelningen ställer in sina möten.','Gruppen övar tvång genom hot om brott, med uppsåt att inkräkta på handlingsfriheten inom en politisk organisation, och sätter därigenom förenings- och församlingsfriheten i fara.',[
+ ['@v03-olaga-tvang','Syftet är att inkräkta på handlingsfriheten inom en politisk organisation, och föreningsfriheten sätts i fara. Då gäller den strängare bestämmelsen i 18 kap. 5 §.'],
+ ['@v03-olaga-hot','Syftet är att inkräkta på handlingsfriheten inom en politisk organisation, och föreningsfriheten sätts i fara. Då gäller den strängare bestämmelsen i 18 kap. 5 §.'],
+ [X18.upr,'Gruppen har inget uppsåt att omstörta statsskicket eller tvinga fram beslut av statsmakterna.']],'18:5');
+farre['v15-cover-brott-mot-medborgerlig-frihet']=FARRE_EGNA;
+rk('v15-cover-svikande-av-forsvarsplikt',2,'På vilka sätt kan svikande av försvarsplikt begås enligt lagtexten?','18 kap. 6 §',
+ ['Att genom stympning göra sig oduglig till den tjänstgöring man är skyldig att fullgöra för rikets försvar','Att på annat sätt göra sig oduglig till tjänstgöringen, också för kortare tid','Att undandra sig tjänstgöringsskyldigheten genom att föregiva sjukdom','Att undandra sig tjänstgöringsskyldigheten genom annat vilseledande'],
+ [['Att öppet vägra att inställa sig utan att vilseleda någon','Det räknas inte upp i 18 kap. 6 §.'],
+  ['Att som krigsman lämna sitt förband utan lov','Det är olovlig avvikelse av krigsman enligt 21 kap. 7 §.']]);
+tx('v15-cover-svikande-av-forsvarsplikt',2,'En man är inkallad till grundutbildning med värnplikt. För att slippa tjänstgöringen lämnar han in ett läkarintyg som han har fått genom att inför läkaren spela att han har svåra ryggsmärtor. Han är frisk. Han befrias från tjänstgöringen.','Han har genom att föregiva sjukdom undandragit sig den tjänstgöring han var skyldig att fullgöra för rikets försvar.',[
+ ['@v03-osant-intygande','Intyget är utfärdat av läkaren. Mannen har inte själv lämnat osann uppgift i en urkund.'],
+ ['@bedrageri','Han har inte förmått någon till en disposition som innebär ekonomisk vinning och skada.'],
+ ['@v19-brukande-av-osann-urkund','För den som genom vilseledande undandrar sig försvarsplikten finns den särskilda bestämmelsen i 18 kap. 6 §.']],'18:6');
+farre['v15-cover-svikande-av-forsvarsplikt']=FARRE_EGNA;
+// 19 kap.
+rk('v15-cover-hogforraderi',2,'Vilka påståenden om högförräderi stämmer med lagtexten?','19 kap. 1 §',
+ ['Uppsåtet kan vara att riket eller en del av det ska läggas under främmande makt eller bringas i beroende av en sådan makt','Uppsåtet kan vara att en del av riket ska lösryckas','Uppsåtet kan vara att ett beslut av regeringen eller riksdagen ska framtvingas eller hindras med utländskt bistånd','Gärningsmannen företar en handling som innebär fara för att uppsåtet förverkligas'],
+ [['Riket ska faktiskt ha lagts under främmande makt',INTE('Det räcker med en handling som innebär fara för att uppsåtet förverkligas.')],
+  ['Brottet kan bara begås i krig','Lagtexten ställer inget sådant krav.'],
+  ['Det räcker att lämna hemliga uppgifter till en främmande makt','Det är spioneri enligt 19 kap. 5 §.']]);
+farre['v15-cover-hogforraderi']='Brottet är mycket ovanligt och ingen praxis är läst. Rekvisiten övas med frågan om vad lagtexten anger.';
+rk('v15-cover-krigsanstiftan',2,'Vilka påståenden om krigsanstiftan stämmer med lagtexten?','19 kap. 2 §',
+ ['Gärningsmannen framkallar fara för att riket ska invecklas i krig eller andra fientligheter','Det sker med våldsamma medel','Det kan också ske med utländskt bistånd','Bestämmelsen gäller bara när gärningen inte är högförräderi'],
+ [['Riket ska faktiskt ha kommit i krig',INTE('Det räcker att fara för det framkallas.')],
+  ['Det räcker att i en tidningsartikel förespråka krig','Lagtexten kräver våldsamma medel eller utländskt bistånd.']]);
+farre['v15-cover-krigsanstiftan']='Brottet är mycket ovanligt och ingen praxis är läst. Rekvisiten övas med frågan om vad lagtexten anger.';
+rk('v15-cover-troloshet-vid-forhandling-med-frammande-makt',2,'Vilka påståenden om trolöshet vid förhandling med främmande makt stämmer med lagtexten?','19 kap. 3 §',
+ ['Gärningsmannen har fått i uppdrag att för riket förhandla med främmande makt eller annars bevaka rikets angelägenheter','Gärningsmannen missbrukar sin behörighet att företräda riket eller annars sin förtroendeställning','Riket orsakas avsevärt men'],
+ [['Gärningsmannen ska ha tagit emot en muta',INTE('Lagtexten ställer inget sådant krav.')],
+  ['Det räcker att riket orsakas ett obetydligt men','Lagtexten kräver avsevärt men.'],
+  ['Vem som helst som på eget initiativ förhandlar med en främmande makt kan dömas för brottet','Lagtexten gäller den som har fått uppdraget. Den som utger sig för att vara ombud kan dömas enligt 19 kap. 4 §.']]);
+farre['v15-cover-troloshet-vid-forhandling-med-frammande-makt']='Brottet är mycket ovanligt och ingen praxis är läst. Rekvisiten övas med frågan om vad lagtexten anger.';
+rk('v15-cover-egenmaktighet-vid-forhandling-med-frammande-makt',3,'Vilka gärningar är egenmäktighet vid förhandling med främmande makt enligt lagtexten?','19 kap. 4 §',
+ ['En svensk medborgare låter utan regeringens tillstånd bruka sig som ombud för främmande makt i en diplomatisk angelägenhet som rör riket','Någon ger sig, i föregiven egenskap av behörigt ombud, in i underhandling om en sådan angelägenhet med någon som företräder främmande makts intresse'],
+ [['En svensk företagare förhandlar om ett affärskontrakt med ett utländskt statligt bolag','En affärsförhandling är ingen diplomatisk angelägenhet som rör riket.'],
+  ['En svensk medborgare tar anställning som tolk vid en utländsk ambassad','Det räknas inte upp i 19 kap. 4 §.'],
+  ['En riksdagsledamot kritiserar regeringens utrikespolitik i utländsk press','Det räknas inte upp i 19 kap. 4 §.'],
+  ['En svensk medborgare träffar en utländsk diplomat på en mottagning','Det räknas inte upp i 19 kap. 4 §.']]);
+farre['v15-cover-egenmaktighet-vid-forhandling-med-frammande-makt']='Brottet är mycket ovanligt och ingen praxis är läst. Rekvisiten övas med frågan om vad lagtexten anger.';
+rk('v03-spioneri',1,'Vilka rekvisit har spioneri enligt lagtexten?','19 kap. 5 §',
+ ['Gärningsmannen handlar för att gå en främmande makt eller motsvarande till handa','Gärningsmannen anskaffar, befordrar, lämnar eller röjer obehörigen en uppgift','Uppgiftens uppenbarande för en främmande makt kan medföra men för Sveriges säkerhet','Det räcker också att i samma syfte obehörigen ta befattning med en skrift eller ett föremål som innefattar en sådan uppgift'],
+ [['Uppgiften ska vara hemligstämplad',INTE('Det avgörande är om uppenbarandet kan medföra men för Sveriges säkerhet.')],
+  ['Uppgiften ska faktiskt ha nått den främmande makten',INTE('Redan att obehörigen anskaffa uppgiften i syftet räcker.')],
+  ['Gärningsmannen ska ha fått betalt',INTE('Lagtexten ställer inget sådant krav.')]]);
+tx('v03-spioneri',1,'En tekniker vid ett försvarsföretag fotograferar i smyg ritningar över ett nytt radarsystem som Försvarsmakten ska använda. För att hjälpa en annan stat lämnar han bilderna till en underrättelseofficer vid den statens ambassad. Uppgifterna kan skada Sveriges försvarsförmåga om den andra staten får dem. Han arbetade bara med systemets kablage och hade inte anförtrotts ritningarna.','Han har, för att gå en främmande makt till handa, obehörigen anskaffat och lämnat uppgifter vars uppenbarande för en främmande makt kan medföra men för Sveriges säkerhet.',[
+ [X18.ob,'Det brottet gäller den som handlar utan syfte att gå en främmande makt till handa. Här lämnas uppgifterna till en annan stats underrättelseofficer.'],
+ [X18.ous,'Han har anskaffat och lämnat ut uppgifterna. Då är det spioneri och inte bara verksamhet som syftar till att anskaffa uppgifter.'],
+ ['@v03-brott-mot-tystnadsplikt','Den bestämmelsen gäller bara när gärningen inte är belagd med straff enligt någon annan bestämmelse.']],'19:5');
+farre['v03-spioneri']=FARRE_EGNA;
+G('v03-grovt-spioneri','19 kap. 6 §','ett spioneri',['Gärningen var av synnerligen farlig beskaffenhet med hänsyn till pågående krig','Gärningen rörde förhållande av stor betydelse','Den brottslige röjde vad som på grund av allmän eller enskild tjänst betrotts honom eller henne'],['Gärningsmannen fick betalt','Gärningsmannen är utländsk medborgare','Uppgifterna lämnades över digitalt']);
+farre['v03-grovt-spioneri']=FARRE_GRAD;
+rk('v15-cover-utlandsspioneri',3,'Vilka rekvisit har utlandsspioneri enligt lagtexten?','19 kap. 6 a §',
+ ['Gärningsmannen handlar för att gå en främmande makt eller motsvarande till handa','Gärningen gäller en hemlig uppgift som förekommer inom ramen för ett samarbete med en annan stat eller en mellanfolklig organisation','Uppgiftens uppenbarande är ägnat att medföra allvarligt men för Sveriges förhållande till någon annan stat eller en mellanfolklig organisation','Gärningen är inte brott om den med hänsyn till syftet och övriga omständigheter är försvarlig'],
+ [['Uppgiftens uppenbarande ska kunna medföra men för Sveriges säkerhet','Då är det spioneri enligt 19 kap. 5 §. Utlandsspioneri gäller andra fall.'],
+  ['Gärningen ska ha begåtts utomlands',INTE('Lagtexten ställer inget sådant krav.')]]);
+farre['v15-cover-utlandsspioneri']='Brottet är nytt och ingen praxis är läst. Rekvisiten övas med frågan om vad lagtexten anger.';
+G('v15-cover-grovt-utlandsspioneri','19 kap. 6 b §','ett utlandsspioneri',['Gärningen var av synnerligen farlig beskaffenhet med hänsyn till pågående krig','Gärningen rörde något förhållande av stor betydelse','Gärningsmannen röjde vad som på grund av allmän eller enskild tjänst betrotts honom eller henne'],['Gärningsmannen fick betalt','Uppgiften publicerades i en tidning','Gärningen begicks tillsammans med andra']);
+farre['v15-cover-grovt-utlandsspioneri']=FARRE_GRAD;
+rk('v03-obehorig-befattning-med-hemlig-uppgift',2,'Vilka påståenden om obehörig befattning med hemlig uppgift stämmer med lagtexten?','19 kap. 7 §',
+ ['Gärningsmannen handlar utan syfte att gå en främmande makt eller motsvarande till handa','Gärningsmannen anskaffar, befordrar, lämnar eller röjer obehörigen en sådan uppgift som avses i bestämmelsen om spioneri','Uppgiften rör något förhållande av hemlig natur'],
+ [['Gärningsmannen ska ha handlat av grov oaktsamhet','Det är vårdslöshet med hemlig uppgift enligt 19 kap. 9 §.'],
+  ['Uppgiften ska ha lämnats till en främmande makt',INTE('Det räcker att uppgiften obehörigen anskaffas, befordras, lämnas eller röjs.')],
+  ['Det räcker att uppgiften är känslig för ett företag','Lagtexten gäller uppgifter vars uppenbarande kan medföra men för Sveriges säkerhet.']]);
+tx('v03-obehorig-befattning-med-hemlig-uppgift',2,'En officer vill imponera på en bekant och berättar vid en middag i detalj var Försvarsmaktens hemliga ledningsplatser ligger och hur de är bemannade. Uppgifterna är hemliga och skulle kunna skada Sveriges säkerhet om en främmande makt fick dem. Han vet det men har ingen tanke på att hjälpa någon annan stat.','Han har uppsåtligen och obehörigen röjt uppgifter av hemlig natur vars uppenbarande kan medföra men för Sveriges säkerhet, utan syfte att gå en främmande makt till handa.',[
+ [X18.sp,'Spioneri kräver att gärningsmannen handlar för att gå en främmande makt till handa.'],
+ [X18.vs,'Han röjde uppgifterna med uppsåt, inte av grov oaktsamhet.'],
+ ['@v03-brott-mot-tystnadsplikt','Den bestämmelsen gäller bara när gärningen inte är belagd med straff enligt någon annan bestämmelse.']],'19:7');
+farre['v03-obehorig-befattning-med-hemlig-uppgift']=FARRE_EGNA;
+G('v15-cover-grov-obehorig-befattning-med-hemlig-uppgift','19 kap. 8 §','en obehörig befattning med hemlig uppgift',['Gärningen innefattade tillhandagående av en främmande makt eller motsvarande','Gärningen var av synnerligen farlig beskaffenhet med hänsyn till pågående krig','Gärningen rörde något förhållande av stor betydelse','Gärningsmannen röjde vad som på grund av allmän eller enskild tjänst betrotts honom eller henne'],['Gärningsmannen fick betalt','Gärningen begicks av grov oaktsamhet','Uppgiften röjdes för en närstående']);
+farre['v15-cover-grov-obehorig-befattning-med-hemlig-uppgift']=FARRE_GRAD;
+tx('v15-vardsloshet-hemlig-uppgift',2,'En tjänsteman vid en försvarsmyndighet tar med sig en pärm med hemliga uppgifter om landets krigsplanläggning för att läsa på tåget, trots att han vet att det är förbjudet. Han glömmer pärmen på sätet när han stiger av. En annan resenär hittar den och bläddrar igenom den.','Han har av grov oaktsamhet obehörigen röjt uppgifter av hemlig natur vars uppenbarande kan medföra men för Sveriges säkerhet.',[
+ [X18.ob,'Han röjde inte uppgifterna med uppsåt. Han var grovt oaktsam.'],
+ [X18.sp,'Han handlade inte för att gå en främmande makt till handa.'],
+ [X18.tf,'Han åsidosatte inte vad som gäller vid myndighetsutövning. För grovt oaktsamt röjande av sådana uppgifter finns den särskilda bestämmelsen i 19 kap. 9 §.']],'19:9');
+farre['v15-vardsloshet-hemlig-uppgift']=FARRE_EGNA;
+rk('v15-cover-rojande-av-hemlig-uppgift-i-internationellt-samarbete',3,'Vilka påståenden om röjande av hemlig uppgift i internationellt samarbete stämmer med lagtexten?','19 kap. 9 a §',
+ ['Gärningsmannen deltar för Sveriges räkning i ett samarbete med en annan stat eller en mellanfolklig organisation, eller tjänstgör i en mellanfolklig organisation där Sverige är medlem','Gärningsmannen röjer obehörigen en hemlig uppgift som förekommer inom ramen för samarbetet eller i organisationen','Uppgiftens uppenbarande är ägnat att störa Sveriges förhållande till någon annan stat eller en mellanfolklig organisation','Också den som begår gärningen av grov oaktsamhet döms'],
+ [['Vem som helst som får del av uppgiften kan dömas för brottet','Lagtexten gäller den som deltar i samarbetet för Sveriges räkning eller tjänstgör i organisationen.'],
+  ['Gärningsmannen ska ha handlat för att gå en främmande makt till handa',INTE('Lagtexten ställer inget sådant krav.')]]);
+farre['v15-cover-rojande-av-hemlig-uppgift-i-internationellt-samarbete']='Brottet är nytt och ingen praxis är läst. Rekvisiten övas med frågan om vad lagtexten anger.';
+rk('v15-cover-olovlig-underrattelseverksamhet-mot-sverige',2,'Vilka påståenden om olovlig underrättelseverksamhet mot Sverige stämmer med lagtexten?','19 kap. 10 §',
+ ['Gärningsmannen handlar för att gå en främmande makt eller motsvarande till handa','Verksamheten bedrivs hemligen eller med användande av svikliga medel','Verksamhetens syfte är att anskaffa uppgifter vars uppenbarande för en främmande makt kan medföra men för Sveriges säkerhet','Också den som medverkar till verksamheten mer än tillfälligt döms'],
+ [['Någon uppgift ska faktiskt ha anskaffats',INTE('Det räcker att verksamheten har det syftet.')],
+  ['Det räcker att tillfälligt medverka till verksamheten','Lagtexten kräver medverkan mer än tillfälligt.']]);
+farre['v15-cover-olovlig-underrattelseverksamhet-mot-sverige']='Ingen praxis är läst, och gränsen mot spioneri kräver en bedömning. Rekvisiten övas med frågan om vad lagtexten anger.';
+rk('v15-cover-olovlig-underrattelseverksamhet-mot-frammande-makt',3,'Vilka påståenden om olovlig underrättelseverksamhet mot främmande makt stämmer med lagtexten?','19 kap. 10 a §',
+ ['Gärningsmannen handlar för att gå en främmande makt eller motsvarande till handa','Verksamheten bedrivs här i landet','Verksamhetens syfte är att anskaffa uppgifter vars uppenbarande kan medföra men för en annan främmande makts säkerhet','Brottet får inte åtalas utan regeringens förordnande'],
+ [['Verksamheten ska bedrivas hemligen eller med svikliga medel',INTE('Det kravet finns i 19 kap. 10 § och 10 b § men inte i 10 a §.')],
+  ['Uppgifterna ska kunna medföra men för Sveriges säkerhet','Då gäller 19 kap. 10 §.']]);
+farre['v15-cover-olovlig-underrattelseverksamhet-mot-frammande-makt']='Ingen praxis är läst. Rekvisiten övas med frågan om vad lagtexten anger.';
+rk('v15-cover-olovlig-underrattelseverksamhet-mot-person',2,'Vilka påståenden om olovlig underrättelseverksamhet mot person stämmer med lagtexten?','19 kap. 10 b §',
+ ['Gärningsmannen har uppsåt att gå en främmande makt eller motsvarande till handa','Verksamheten bedrivs här i landet','Verksamheten bedrivs hemligen eller med användande av svikliga eller otillbörliga medel','Verksamhetens syfte är att anskaffa uppgifter om någon annans personliga förhållanden'],
+ [['Uppgifterna ska kunna medföra men för Sveriges säkerhet',INTE('Det kravet gäller 19 kap. 10 §.')],
+  ['Det räcker att en privatdetektiv kartlägger en person åt en svensk uppdragsgivare','Lagtexten kräver uppsåt att gå en främmande makt eller motsvarande till handa.']]);
+tx('v15-cover-olovlig-underrattelseverksamhet-mot-person',2,'En man i Sverige har under två år på uppdrag av en annan stats säkerhetstjänst i hemlighet kartlagt landsmän som har flytt till Sverige. Han har gått på deras möten under falsk identitet, fotograferat dem och rapporterat deras adresser, familjeförhållanden och politiska åsikter till sin uppdragsgivare.','Han har, med uppsåt att gå en främmande makt till handa, här i landet hemligen och med svikliga medel bedrivit verksamhet för att anskaffa uppgifter om andras personliga förhållanden.',[
+ [X18.sp,'Uppgifterna gäller enskildas personliga förhållanden, inte förhållanden vars uppenbarande kan medföra men för Sveriges säkerhet.'],
+ [X18.ous,'Uppgifterna gäller enskildas personliga förhållanden, inte förhållanden vars uppenbarande kan medföra men för Sveriges säkerhet.'],
+ ['@v03-olovlig-identitetsanvandning','Han har inte använt en annan verklig persons identitetsuppgifter så att den personen har lidit skada.']],'19:10 b');
+farre['v15-cover-olovlig-underrattelseverksamhet-mot-person']=FARRE_EGNA;
+rk('v15-cover-olovlig-varvning',2,'Vilka påståenden om olovlig värvning stämmer med lagtexten?','19 kap. 12 §',
+ ['Gärningsmannen värvar någon annan till främmande krigstjänst eller därmed jämförlig tjänst','Värvningen sker här i landet','Värvningen sker utan regeringens tillstånd','Brottet får inte åtalas utan regeringens förordnande'],
+ [['Också den som själv tar värvning i en annan stats armé döms för brottet','Lagtexten gäller den som värvar någon annan.'],
+  ['Den värvade ska ha deltagit i strid',INTE('Lagtexten ställer inget sådant krav.')]]);
+tx('v15-cover-olovlig-varvning',2,'En man hyr en lokal i en svensk stad och håller informationsmöten där han skriver kontrakt med unga män om tjänstgöring som soldater i en annan stats armé. Han ordnar deras resor dit. Han har inget tillstånd av regeringen.','Han värvar här i landet utan regeringens tillstånd andra till främmande krigstjänst.',[
+ [X18.kar,'Han bildar ingen kår här. Han värvar till en annan stats armé.'],
+ [X18.tuu,'Det brottet gäller den som tar emot pengar från utlandet för att påverka den allmänna meningen.'],
+ ['@v15-cover-involverande-av-en-underarig-i-brottslighet','Inget säger att de värvade är under arton år eller att de involveras i brott.']],'19:12');
+farre['v15-cover-olovlig-varvning']=FARRE_EGNA;
+rk('v15-cover-tagande-av-utlandskt-understod',3,'Vilka påståenden om tagande av utländskt understöd stämmer med lagtexten?','19 kap. 13 §',
+ ['Gärningsmannen tar emot pengar eller annan egendom','Egendomen kommer från en främmande makt eller från utlandet av någon som handlar för att gå en främmande makt till handa','Syftet är att påverka den allmänna meningen genom skrifter eller på annat sätt','Påverkan gäller grunderna för Sveriges statsskick eller en angelägenhet av betydelse för Sveriges säkerhet som riksdagen eller regeringen beslutar om'],
+ [['Det räcker att ta emot bidrag från en utländsk privatperson som handlar för egen räkning','Lagtexten kräver en främmande makt eller någon som handlar för att gå en sådan till handa.'],
+  ['Påverkan kan gälla vilken politisk fråga som helst','Lagtexten begränsar brottet till statsskickets grunder och angelägenheter av betydelse för Sveriges säkerhet.']]);
+farre['v15-cover-tagande-av-utlandskt-understod']='Brottet är mycket ovanligt och ingen praxis är läst. Rekvisiten övas med frågan om vad lagtexten anger.';
+// 20 kap.
+rk('v03-tjanstefel',1,'Vilka påståenden om tjänstefel stämmer med lagtexten?','20 kap. 1 §',
+ ['Gärningen begås vid myndighetsutövning','Gärningsmannen åsidosätter vad som gäller för uppgiften','Brottet kan begås genom handling eller underlåtenhet','Brottet kan begås uppsåtligen eller av oaktsamhet','Det döms inte till ansvar om gärningen är att anse som ringa'],
+ [['Brottet kräver att någon har lidit skada',INTE('Lagtexten ställer inget sådant krav.')],
+  ['Också en ledamot av kommunfullmäktige kan dömas för hur han eller hon röstar','Ledamöter av beslutande statliga och kommunala församlingar är undantagna för åtgärder i den egenskapen.'],
+  ['Brottet kräver att gärningsmannen har velat skaffa sig en förmån',INTE('Lagtexten ställer inget sådant krav.')]]);
+tx('v03-tjanstefel',1,'En åklagare häver klockan 9 anhållandet av en man och meddelar vakthavande befäl på polisstationen att mannen omedelbart ska friges. Befälet lägger beskedet åt sidan och glömmer det. Mannen sitter kvar inlåst i arresten till klockan 19 samma dag.','Befälet har vid myndighetsutövning av oaktsamhet åsidosatt vad som gäller för uppgiften. En frihetsberövad ska friges omedelbart när anhållandet har hävts, och tio timmars felaktigt frihetsberövande är inte ringa. Så bedömde HD ett liknande fall, där en anhållen blev kvar ett dygn (NJA 1992 s. 310).',[
+ ['@v03-olaga-frihetsberovande','Befälet höll inte kvar mannen med uppsåt. Det berodde på glömska.'],
+ [X18.mos,'Det brottet gäller andra fall än myndighetsutövning och kräver att syftet är en otillbörlig förmån eller att missgynna någon.'],
+ [X18.gtf,'Grovt tjänstefel kräver att brottet har begåtts uppsåtligen.']],'20:1');
+tx('v03-tjanstefel',2,'En handläggare på en kommuns socialförvaltning får in en ansökan om ekonomiskt bistånd. Hon tycker illa om den sökande och låter med flit ansökan ligga i fyra månader utan att fatta något beslut, trots att hon vet att ärendet ska avgöras skyndsamt. Den sökande blir under tiden utan pengar till hyran.','Hon har vid myndighetsutövning uppsåtligen genom underlåtenhet åsidosatt vad som gäller för uppgiften.',[
+ [X18.bt,'Hon har inte röjt någon uppgift.'],
+ ['@v03-troloshet-mot-huvudman','Hon har inte missbrukat en förtroendeställning så att huvudmannen har skadats. Hon har åsidosatt vad som gäller vid myndighetsutövning mot en enskild.'],
+ ['@v03-tagande-av-muta','Hon har inte tagit emot eller begärt någon förmån.']],'20:1');
+ny('v03-tjanstefel',[ibq(2,'En kommunalt anställd vaktmästare på en skola struntar i sin chefs instruktion att sopa skolgården varje morgon. Skolgården blir skräpig.','Tjänstefel kräver att gärningen begås vid myndighetsutövning. Att sköta en skolgård är inte myndighetsutövning. Saken får hanteras arbetsrättsligt.',[
+ [X18.tf,'Att sopa en skolgård är inte myndighetsutövning.'],
+ [X18.mos,'Han bryter inte mot lag eller annan författning för att skaffa någon en otillbörlig förmån eller missgynna någon.'],
+ ['@v03-troloshet-mot-huvudman','Han har ingen sådan förtroendeställning som den bestämmelsen kräver.']],'BrB 20:1')]);
+farre['v03-tjanstefel']=FARRE_EGNA;
+rk('v03-grovt-tjanstefel',2,'Vilka påståenden om grovt tjänstefel stämmer med lagtexten?','20 kap. 1 §',
+ ['Brottet ska ha begåtts uppsåtligen','Det ska särskilt beaktas om gärningsmannen allvarligt har missbrukat sin ställning','Det ska särskilt beaktas om gärningen har medfört avsevärd skada eller olägenhet för det allmänna eller någon enskild','Det ska särskilt beaktas om gärningen har medfört betydande otillbörlig förmån för det allmänna eller någon enskild'],
+ [['Också ett tjänstefel av grov oaktsamhet kan vara grovt tjänstefel','Lagtexten kräver att brottet har begåtts uppsåtligen.'],
+  ['Det ska särskilt beaktas om gärningsmannen har lång tjänstetid','Det räknas inte upp i 20 kap. 1 §.'],
+  ['Det ska särskilt beaktas om gärningen har uppmärksammats i medierna','Det räknas inte upp i 20 kap. 1 §.']]);
+farre['v03-grovt-tjanstefel']=FARRE_GRAD;
+rk('v13-missbruk-offentlig-stallning',2,'Vilka påståenden om missbruk av offentlig ställning stämmer med lagtexten?','20 kap. 2 §',
+ ['Gärningen begås vid utövandet av offentlig tjänst, offentligt uppdrag eller annan offentlig verksamhet','Gärningsmannen vidtar eller underlåter att vidta en åtgärd i strid med lag eller annan författning','Syftet kan vara att gärningsmannen själv eller någon annan ska få en otillbörlig förmån','Syftet kan vara att otillbörligt missgynna någon annan','Bestämmelsen gäller andra fall än tjänstefel'],
+ [['Gärningen ska ha begåtts vid myndighetsutövning',INTE('Bestämmelsen gäller i annat fall än som avses i 20 kap. 1 §.')],
+  ['Det räcker att åtgärden är olämplig, även om den inte strider mot någon författning','Lagtexten kräver att åtgärden vidtas eller underlåts i strid med lag eller annan författning.'],
+  ['Brottet kan begås av oaktsamhet','Lagtexten kräver att gärningsmannen handlar för att uppnå en otillbörlig förmån eller för att missgynna någon.']]);
+tx('v13-missbruk-offentlig-stallning',3,'En inköpschef i en kommun ska köpa in städtjänster för tjugo miljoner kronor. Lagen om offentlig upphandling kräver att köpet annonseras så att alla företag kan lämna anbud. Han vet det, men för att hans brors städföretag ska få affären skriver han avtal direkt med broderns företag utan någon annonsering. Priset är marknadsmässigt, och han får själv ingenting för det.','Han har vid utövandet av offentlig tjänst, i annat fall än myndighetsutövning, i strid med lag vidtagit en åtgärd för att någon annan ska få en otillbörlig förmån.',[
+ [X18.tf,'Att köpa in tjänster är inte myndighetsutövning.'],
+ ['@v03-tagande-av-muta','Han har inte tagit emot, godtagit ett löfte om eller begärt någon förmån.'],
+ ['@v03-troloshet-mot-huvudman','Priset var marknadsmässigt, så kommunen har inte skadats.']],'20:2');
+farre['v13-missbruk-offentlig-stallning']=FARRE_EGNA;
+G('v13-grovt-missbruk-offentlig-stallning','20 kap. 2 §','ett missbruk av offentlig ställning',['Gärningen har innefattat missbruk av särskilt ansvarsfull ställning','Gärningen har begåtts inom ramen för verksamhet av särskild vikt','Värdet av förmånen har varit betydande','Gärningen har medfört betydande vinning eller avsevärd skada','Gärningen har ingått i en brottslighet som utövats i organiserad form eller systematiskt'],['Gärningen har begåtts vid myndighetsutövning','Gärningsmannen har varit anställd länge','Gärningen har begåtts i en liten kommun']);
+farre['v13-grovt-missbruk-offentlig-stallning']=FARRE_GRAD;
+rk('v03-brott-mot-tystnadsplikt',1,'Vilka påståenden om brott mot tystnadsplikt stämmer med lagtexten?','20 kap. 3 §',
+ ['Gärningsmannen röjer en uppgift som han eller hon är skyldig att hemlighålla enligt lag eller annan författning','Också den som olovligen utnyttjar en sådan hemlighet döms','Också den som begår gärningen av oaktsamhet döms, om gärningen inte är ringa','Bestämmelsen gäller bara när gärningen inte är belagd med straff enligt någon annan bestämmelse'],
+ [['Också en tystnadsplikt som bara följer av ett anställningsavtal hos ett privat företag omfattas','Lagtexten kräver att tystnadsplikten följer av lag eller annan författning eller av förordnande eller förbehåll med stöd av sådan.'],
+  ['Brottet kräver att uppgiften har spridits till en större krets',INTE('Det räcker att uppgiften röjs.')],
+  ['Bara anställda hos staten kan begå brottet','Lagtexten gäller var och en som har en sådan tystnadsplikt.']]);
+tx('v03-brott-mot-tystnadsplikt',1,'En sjuksköterska på en vårdcentral berättar vid en middag för sina vänner att en namngiven granne har varit på mottagningen och fått diagnosen hiv. Uppgiften omfattas av sekretess i hälso- och sjukvården.','Hon har röjt en uppgift som hon är skyldig att hemlighålla enligt lag.',[
+ ['@v03-fortal','För den som röjer en uppgift i strid med en tystnadsplikt enligt lag finns bestämmelsen i 20 kap. 3 §.'],
+ ['@v03-dataintrang','Hon har inte olovligen berett sig tillgång till uppgiften. Hon fick den i sitt arbete och röjde den.'],
+ [X18.tf,'Att berätta om en patient vid en middag är inte myndighetsutövning.']],'20:3');
+tx('v03-brott-mot-tystnadsplikt',2,'En polis får i tjänsten veta att en husrannsakan ska göras hos en misstänkt nästa morgon. Uppgiften omfattas av förundersökningssekretess. På kvällen ringer han en kamrat som känner den misstänkte och berättar vad som ska hända, så att kamraten kan varna honom.','Han har röjt en uppgift som han är skyldig att hemlighålla enligt lag.',[
+ [X18.tf,'Han har inte åsidosatt vad som gäller för en uppgift vid myndighetsutövning. Han har röjt en sekretessbelagd uppgift.'],
+ ['@v03-dataintrang','Han fick uppgiften i tjänsten. Han har inte olovligen berett sig tillgång till den.'],
+ [X18.ob,'Uppgiften gäller en förundersökning, inte förhållanden vars uppenbarande kan medföra men för Sveriges säkerhet.']],'20:3');
+farre['v03-brott-mot-tystnadsplikt']=FARRE_EGNA;
+G('v04-grovt-brott-mot-tystnadsplikt','20 kap. 3 §','ett brott mot tystnadsplikt',['Gärningen har kunnat medföra allvarlig skada','Gärningen har avsett ett stort antal uppgifter','Gärningen har annars varit av särskilt farlig art'],['Gärningsmannen har haft en chefsställning','Uppgiften har röjts för en journalist','Gärningsmannen har fått betalt']);
+farre['v04-grovt-brott-mot-tystnadsplikt']=FARRE_GRAD;
+
+// ---------- BrB 21–22 kap. (2.13): brott av krigsmän, landsförräderi m.m. ----------
+const X21={ly:'@v15-war-lydnadsbrott',gly:'@v15-war-grovt-lydnadsbrott',av:'@v15-war-olovlig-avvikelse-av-krigsman',gav:'@v15-war-grov-olovlig-avvikelse-av-krigsman',vf:'@v15-war-vald-eller-hot-mot-forman',sam:'@v15-war-samrore-med-fienden',und:'@v15-war-undergravande-av-stridsviljan',fk:'@v15-war-forsummande-av-krigsforberedelse',kap:'@v15-war-obehorig-kapitulation',sf:'@v15-war-stridsforsumlighet',tj:'@v15-war-tjanstebrott',lf:'@v15-inventory-22-1',ls:'@v15-war-landssvek',lv:'@v15-war-landsskadlig-vardsloshet',ry:'@v15-inventory-22-5',kem:'@v15-war-olovlig-befattning-med-kemiska-vapen',min:'@v15-war-olovlig-befattning-med-minor'};
+const FARRE_KRIG='Bestämmelsen gäller bara när riket är i krig eller regeringen har föreskrivit att den ska tillämpas. Ingen praxis är läst, och rekvisiten övas med frågan om vad lagtexten anger.';
+rk('v15-war-lydnadsbrott',1,'Vilka påståenden om lydnadsbrott stämmer med lagtexten?','21 kap. 5 §',
+ ['Gärningsmannen är krigsman','Brottet kan begås genom att vägra eller underlåta att lyda en förmans order','Brottet kan begås genom att otillbörligen dröja med att fullgöra ordern','Det döms inte till ansvar om det är uppenbart att ordern inte angår tjänsten'],
+ [['Bestämmelsen gäller också värnpliktiga i fredstid, utan särskild föreskrift','21 kap. tillämpas när riket kommer i krig eller när regeringen har föreskrivit det.'],
+  ['Brottet kräver att ordern har getts skriftligen',INTE('Lagtexten ställer inget sådant krav.')],
+  ['Brottet kräver att ordervägran har lett till skada',INTE('Lagtexten ställer inget sådant krav.')]]);
+ny('v15-war-lydnadsbrott',[{t:'vem',n:2,q:'Vilka räknas som krigsmän när 21 kap. brottsbalken tillämpas?',m:1,a:[
+ ['Alla som är tjänstgöringsskyldiga vid Försvarsmakten','Det anges i 21 kap. 3 §.',1],
+ ['Polismän som är skyldiga att delta i rikets försvar','Det anges i 21 kap. 3 §.',1],
+ ['Skyddsvakter som har förordnats med stöd av skyddslagen','Det anges i 21 kap. 3 §.',1],
+ ['Medlemmar av den organiserade motståndsrörelsen','Det anges i 21 kap. 3 §.',1],
+ ['Ordningsvakter','De räknas inte upp i 21 kap. 3 §.',0],
+ ['Alla svenska medborgare mellan 16 och 70 år','Totalförsvarsplikten gör inte var och en till krigsman. De räknas inte upp i 21 kap. 3 §.',0],
+ ['Väktare i bevakningsföretag','De räknas inte upp i 21 kap. 3 §.',0]],s:'BrB 21:3'}]);
+tx('v15-war-lydnadsbrott',2,'Sverige är i krig. En soldat får av sin plutonchef order att bära fram ammunition till en förrådsplats långt bakom fronten. Han svarar att han inte tänker göra det och går och lägger sig i sitt tält. Ingen strid pågår i närheten.','En krigsman som vägrar att lyda en förmans order döms enligt 21 kap. 5 §.',[
+ [X21.av,'Han har inte avvikit eller uteblivit från tjänstgöringen. Han har vägrat att lyda en order.'],
+ [X21.sf,'Det brottet gäller plikten att främja krigföringen under eller i anslutning till strid.'],
+ [X21.vf,'Han har inte använt våld eller hot om våld mot plutonchefen.']],'21:5');
+farre['v15-war-lydnadsbrott']=FARRE_KRIG;
+G('v15-war-grovt-lydnadsbrott','21 kap. 6 §','ett lydnadsbrott',['Gärningen har begåtts under strid','Gärningen har begåtts då brott mot krigslydnaden annars medför särskild fara'],['Ordern gavs av en högre officer','Gärningsmannen har själv befälsgrad','Flera krigsmän vägrade samtidigt','Ordern gavs skriftligen']);
+farre['v15-war-grovt-lydnadsbrott']=FARRE_KRIG;
+rk('v15-war-olovlig-avvikelse-av-krigsman',2,'Vilka påståenden om olovlig avvikelse av krigsman stämmer med lagtexten?','21 kap. 7 §',
+ ['Brottet begås av en krigsman som olovligen avviker från tjänstgöringen','Brottet begås också av en krigsman som olovligen uteblir från tjänstgöringen','För grovt brott ska särskilt beaktas om krigsmannen har avvikit under eller i anslutning till strid','För grovt brott ska särskilt beaktas om krigsmannen har gått över till fienden eller annars frivilligt överlämnat sig till denne'],
+ [['Brottet kräver att krigsmannen har lämnat landet',INTE('Lagtexten ställer inget sådant krav.')],
+  ['Brottet kräver att frånvaron har varat minst en vecka',INTE('Lagtexten anger ingen sådan tid.')]]);
+tx('v15-war-olovlig-avvikelse-av-krigsman',2,'Sverige är i krig. En soldat vid ett förband långt från fronten får avslag på sin begäran om permission. Han lämnar ändå förläggningen på natten och åker hem till sin familj, där militärpolisen hittar honom en vecka senare.','En krigsman som olovligen avviker från tjänstgöringen döms enligt 21 kap. 7 §.',[
+ [X21.ly,'Han har inte låtit bli att lyda en bestämd order. Han har lämnat tjänstgöringen.'],
+ ['@v15-cover-svikande-av-forsvarsplikt','Det brottet gäller den som gör sig oduglig till tjänstgöring eller undandrar sig den genom vilseledande.'],
+ [X21.gav,'Han avvek inte under eller i anslutning till strid och gick inte över till fienden.']],'21:7');
+farre['v15-war-olovlig-avvikelse-av-krigsman']=FARRE_KRIG;
+tx('v15-war-grov-olovlig-avvikelse-av-krigsman',2,'Sverige är i krig. Under en pågående strid lämnar en soldat sin ställning, går över till fiendens linjer med händerna över huvudet och överlämnar sig frivilligt.','Han har olovligen avvikit under strid och frivilligt överlämnat sig till fienden. Båda omständigheterna anges i 21 kap. 7 § som skäl för grovt brott.',[
+ [X21.av,'Han avvek under strid och överlämnade sig frivilligt till fienden. Då är brottet grovt.'],
+ [X21.kap,'Det brottet gäller den som är chef för en avdelning och ger sig och sin avdelning åt fienden.'],
+ [X21.sam,'Han har inte bara trätt i förbindelse med fienden. Han har lämnat tjänstgöringen och överlämnat sig.']],'21:7');
+farre['v15-war-grov-olovlig-avvikelse-av-krigsman']=FARRE_KRIG;
+rk('v15-war-vald-eller-hot-mot-forman',2,'Vilka påståenden om våld eller hot mot förman stämmer med lagtexten?','21 kap. 8 §',
+ ['Gärningsmannen är krigsman','Gärningsmannen förgriper sig med våld eller hot om våld mot en förman i dennes tjänsteutövning','Våldet eller hotet kan också användas för att tvinga förmannen till eller hindra honom från en tjänsteåtgärd','Med förmän likställs vaktposter och andra krigsmän som tjänstgör för bevakning eller upprätthållande av ordning'],
+ [['Också förolämpningar mot en förman omfattas','Lagtexten kräver våld eller hot om våld.'],
+  ['Brottet kräver att förmannen har skadats',INTE('Lagtexten ställer inget sådant krav.')]]);
+farre['v15-war-vald-eller-hot-mot-forman']=FARRE_KRIG;
+G('v15-war-grovt-vald-eller-hot-mot-forman','21 kap. 8 §','ett våld eller hot mot förman',['Gärningen har begåtts under strid','Gärningen har begåtts då brott mot krigslydnaden annars medför särskild fara'],['Förmannen har hög grad','Gärningen har begåtts inför andra krigsmän','Gärningsmannen har varit berusad','Gärningen har begåtts med tillhygge']);
+farre['v15-war-grovt-vald-eller-hot-mot-forman']=FARRE_KRIG;
+rk('v15-war-samrore-med-fienden',2,'Vilka påståenden om samröre med fienden stämmer med lagtexten?','21 kap. 9 §',
+ ['Gärningsmannen är krigsman','Brottet kan begås genom att obehörigen avsända ett meddelande till någon som tillhör fiendens krigsmakt','Brottet kan begås genom att annars obehörigen träda i förbindelse med någon som tillhör fiendens krigsmakt','Det räcker också att mottagaren vistas på fiendens område'],
+ [['Meddelandet ska innehålla hemliga uppgifter',INTE('Lagtexten ställer inget sådant krav.')],
+  ['Brottet kräver uppsåt att hjälpa fienden',INTE('Lagtexten ställer inget sådant krav.')]]);
+farre['v15-war-samrore-med-fienden']=FARRE_KRIG;
+rk('v15-war-undergravande-av-stridsviljan',2,'Vilka påståenden om undergrävande av stridsviljan stämmer med lagtexten?','21 kap. 10 §',
+ ['Gärningsmannen är krigsman','Gärningen begås under strid eller då brott mot krigslydnaden annars medför särskild fara','Brottet kan begås genom att råda andra krigsmän att ge sig åt fienden','Brottet kan begås genom att i andra krigsmäns närvaro obehörigen företa något som är ägnat att framkalla trolöshet eller modlöshet'],
+ [['Någon ska faktiskt ha gett sig åt fienden',INTE('Det räcker att gärningsmannen råder till det.')],
+  ['Också civila som sprider modlöshet bland krigsmän döms för brottet','Lagtexten gäller krigsmän. För andra kan 22 kap. 5 § gälla.']]);
+farre['v15-war-undergravande-av-stridsviljan']=FARRE_KRIG;
+rk('v15-war-forsummande-av-krigsforberedelse',2,'Vad kan en krigsman enligt lagtexten ha underlåtit vid försummande av krigsförberedelse, i vad som ankommer på honom eller henne?','21 kap. 11 §',
+ ['Att sätta en försvarsanläggning i stridsberedskap','Att göra en avdelning stridsberedd','Att anskaffa egendom','Att på annat sätt förbereda en krigshandling'],
+ [['Att lyda en förmans order om vilken som helst tjänsteåtgärd','Det är lydnadsbrott enligt 21 kap. 5 §.'],
+  ['Att inställa sig till tjänstgöring','Det är olovlig avvikelse av krigsman enligt 21 kap. 7 §.']]);
+farre['v15-war-forsummande-av-krigsforberedelse']=FARRE_KRIG;
+rk('v15-war-obehorig-kapitulation',2,'Vilka påståenden om obehörig kapitulation stämmer med lagtexten?','21 kap. 12 §',
+ ['Gärningsmannen är krigsman och tjänstgör som chef för en avdelning av Försvarsmakten','Brottet kan begås genom att obehörigen överlämna en stridsställning till fienden','Brottet kan begås genom att obehörigen överlämna krigsmateriel eller annat av avsevärd betydelse för krigföringen till fienden','Brottet kan begås genom att ge sig och sin avdelning åt fienden'],
+ [['Också en enskild soldat som ger sig åt fienden döms för brottet','Lagtexten gäller den som tjänstgör som chef för en avdelning.'],
+  ['Brottet kräver att chefen har fått betalt av fienden',INTE('Lagtexten ställer inget sådant krav.')]]);
+farre['v15-war-obehorig-kapitulation']=FARRE_KRIG;
+rk('v15-war-stridsforsumlighet',2,'Vilka påståenden om stridsförsumlighet stämmer med lagtexten?','21 kap. 13 §',
+ ['Gärningsmannen är krigsman','Gärningen begås under eller i anslutning till strid','Gärningsmannen underlåter att till det yttersta uppfylla sin plikt att främja krigföringen'],
+ [['Gärningsmannen ska ha varit chef för en avdelning',INTE('Lagtexten gäller krigsmän.')],
+  ['Gärningsmannen ska ha gått över till fienden',INTE('Lagtexten ställer inget sådant krav.')],
+  ['Bestämmelsen gäller också försummelser långt före striden, i fredstid','Lagtexten gäller under eller i anslutning till strid.']]);
+farre['v15-war-stridsforsumlighet']=FARRE_KRIG;
+rk('v15-war-tjanstebrott',2,'Vilka påståenden om tjänstebrott enligt 21 kap. stämmer med lagtexten?','21 kap. 14 §',
+ ['Gärningsmannen är krigsman','Gärningsmannen åsidosätter vad som åligger honom eller henne','Det sker uppsåtligen eller av grov oaktsamhet','Felet är av allvarlig natur','Bestämmelsen gäller inte om straff för gärningen är föreskrivet i någon annan bestämmelse i kapitlet'],
+ [['Det räcker med oaktsamhet som inte är grov','Lagtexten kräver uppsåt eller grov oaktsamhet.'],
+  ['Också mindre fel omfattas','Lagtexten kräver att felet är av allvarlig natur.'],
+  ['Gärningen ska ha begåtts vid myndighetsutövning',INTE('Det kravet gäller tjänstefel enligt 20 kap. 1 §.')]]);
+farre['v15-war-tjanstebrott']=FARRE_KRIG;
+// 22 kap.
+rk('v15-inventory-22-1',2,'Vilka gärningar kan vara landsförräderi enligt lagtexten, när riket är i krig och gärningen är ägnad att medföra avsevärt men för totalförsvaret eller innefattar avsevärt bistånd åt fienden?','22 kap. 1 §',
+ ['Att hindra, missleda eller förråda dem som är verksamma för rikets försvar','Att förleda dem som är verksamma för rikets försvar till myteri, trolöshet eller modlöshet','Att förråda, förstöra eller skada egendom som är av betydelse för totalförsvaret','Att åt fienden anskaffa krigsfolk, egendom eller tjänster'],
+ [['Att offentligt kritisera regeringens sätt att föra kriget','Det räknas inte upp i 22 kap. 1 §.'],
+  ['Att vägra att betala skatt','Det räknas inte upp i 22 kap. 1 §.'],
+  ['Att lämna landet för att undgå kriget','Det räknas inte upp i 22 kap. 1 §.']]);
+tx('v15-inventory-22-1',2,'Sverige är i krig. En civil järnvägstekniker spränger med flit den enda järnvägsbron som Försvarsmakten använder för att föra fram förband och förnödenheter till fronten. Han vill hjälpa fienden. Transporterna stoppas i flera veckor.','Han har, när riket är i krig, förstört egendom av betydelse för totalförsvaret, och gärningen är ägnad att medföra avsevärt men för totalförsvaret.',[
+ ['@v03-grovt-sabotage','När riket är i krig och gärningen är ägnad att medföra avsevärt men för totalförsvaret är det den strängare bestämmelsen i 22 kap. 1 § som gäller.'],
+ [X21.ls,'Landssvek gäller när gärningen bara i mindre mån är ägnad att medföra men för totalförsvaret. Här stoppas transporterna till fronten i flera veckor.'],
+ [X21.lv,'Han handlade med uppsåt, inte av oaktsamhet.']],'22:1');
+farre['v15-inventory-22-1']=FARRE_KRIG;
+rk('v15-war-landssvek',2,'Vilka påståenden om landssvek stämmer med lagtexten?','22 kap. 2 §',
+ ['Gärningen är endast i mindre mån ägnad att medföra men för totalförsvaret','Gärningen innefattar ringare bistånd åt fienden än vad som krävs för landsförräderi','Det är samma slags gärningar som i bestämmelsen om landsförräderi'],
+ [['Landssvek begås av oaktsamhet','Det är landsskadlig vårdslöshet enligt 22 kap. 3 §.'],
+  ['Landssvek kan begås också när riket inte är i krig','Bestämmelsen gäller gärningar som avses i 22 kap. 1 §, alltså då riket är i krig.'],
+  ['Landssvek kan bara begås av krigsmän','Lagtexten gäller var och en.']]);
+farre['v15-war-landssvek']=FARRE_KRIG;
+rk('v15-war-landsskadlig-vardsloshet',2,'Vilka påståenden om landsskadlig vårdslöshet stämmer med lagtexten?','22 kap. 3 §',
+ ['Gärningen är en sådan som avses i bestämmelserna om landsförräderi och landssvek','Gärningen begås av oaktsamhet','Bestämmelsen gäller då riket är i krig'],
+ [['Gärningen ska ha begåtts av grov oaktsamhet',INTE('Lagtexten kräver oaktsamhet.')],
+  ['Gärningen ska ha begåtts med uppsåt att hjälpa fienden','Då är det landsförräderi eller landssvek.'],
+  ['Bara krigsmän kan begå brottet','Lagtexten gäller var och en.']]);
+farre['v15-war-landsskadlig-vardsloshet']=FARRE_KRIG;
+rk('v15-inventory-22-5',2,'Vilka gärningar är ryktesspridning till fara för rikets säkerhet enligt lagtexten, då riket är i krig?','22 kap. 5 §',
+ ['Att bland allmänheten sprida falska rykten som är ägnade att framkalla fara för rikets säkerhet','Att till främmande makt framföra osanna påståenden som är ägnade att framkalla fara för rikets säkerhet','Att bland krigsmän sprida falska rykten som är ägnade att framkalla trolöshet eller modlöshet'],
+ [['Att sprida sanna uppgifter om krigsläget','Lagtexten gäller falska rykten och andra osanna påståenden.'],
+  ['Att i fredstid sprida falska rykten om Försvarsmakten','Lagtexten gäller då riket är i krig.'],
+  ['Att sprida ett falskt rykte om en grannes privatliv','Ett sådant rykte är inte ägnat att framkalla fara för rikets säkerhet.']]);
+farre['v15-inventory-22-5']=FARRE_KRIG;
+rk('v15-war-olovlig-befattning-med-kemiska-vapen',2,'Vilka gärningar är olovlig befattning med kemiska vapen enligt lagtexten?','22 kap. 6 a §',
+ ['Att utveckla, producera eller på annat sätt förvärva kemiska vapen','Att lagra eller bibehålla kemiska vapen','Att överföra kemiska vapen till någon','Att använda kemiska vapen','Att delta i militära förberedelser för användning av kemiska vapen','Att använda ämnen för kravallbekämpning som en metod för krigföring'],
+ [['Att som polis använda tårgas vid ett upplopp i fredstid','Lagtexten förbjuder ämnen för kravallbekämpning som en metod för krigföring.'],
+  ['Att inneha en pepparsprej utan tillstånd','Det kan vara vapenbrott men är inte kemiska vapen enligt konventionen som lagtexten hänvisar till.']]);
+farre['v15-war-olovlig-befattning-med-kemiska-vapen']='Brottet är mycket ovanligt och ingen praxis är läst. Rekvisiten övas med frågan om vad lagtexten anger.';
+G('v15-war-grov-olovlig-befattning-med-kemiska-vapen','22 kap. 6 a §','en olovlig befattning med kemiska vapen',['Gärningen har varit ägnad att i väsentlig grad bidra till utveckling, produktion eller spridning av kemiska vapen','Gärningen har varit ägnad att i väsentlig grad bidra till att sådana vapen används mot människor'],['Gärningen har begåtts i vinstsyfte','Gärningen har begåtts av en krigsman','Gärningen har begåtts utomlands','Vapnen har förvarats i ett bostadsområde']);
+farre['v15-war-grov-olovlig-befattning-med-kemiska-vapen']=FARRE_GRAD;
+rk('v15-war-olovlig-befattning-med-minor',2,'Vilka gärningar med antipersonella minor (truppminor) är olovlig befattning med minor enligt lagtexten?','22 kap. 6 b §',
+ ['Att använda sådana minor','Att utveckla eller tillverka sådana minor','Att förvärva eller inneha sådana minor','Att överlåta sådana minor'],
+ [['Sådan befattning med minor som är tillåten enligt konventionen om förbud mot truppminor','Den undantas uttryckligen i 22 kap. 6 b §.'],
+  ['Att inneha en stridsvagnsmina','Bestämmelsen gäller bara antipersonella minor som avses i konventionen.']]);
+tx('v15-war-olovlig-befattning-med-minor',2,'Vid en husrannsakan hos en vapensamlare hittar polisen fyra skarpa truppminor av en typ som är förbjuden enligt den internationella konventionen om antipersonella minor. Han har köpt dem utomlands och förvarar dem i källaren.','Den som förvärvar och innehar antipersonella minor som omfattas av konventionen döms enligt 22 kap. 6 b §.',[
+ [X21.kem,'Minorna är inga kemiska vapen.'],
+ ['@v03-allmanfarlig-odelaggelse','Han har inte åstadkommit någon explosion. Han har förvärvat och innehar minorna.'],
+ ['@v15-cover-vapnat-hot-mot-laglig-ordning','Han har inte samlat eller utrustat något väpnat manskap.']],'22:6 b');
+farre['v15-war-olovlig-befattning-med-minor']=FARRE_EGNA;
+ny('v15-war-grov-olovlig-befattning-med-minor',[{t:'rekv',n:2,q:'Vilken omständighet ska enligt lagtexten särskilt beaktas vid bedömningen av om en olovlig befattning med minor är grov?',a:[
+ ['Gärningen har väsentligt bidragit till att minor har kommit att användas på ett sätt som inneburit fara för många människors liv eller hälsa','Det anges i 22 kap. 6 b § fjärde stycket.'],
+ ['Gärningen har begåtts i vinstsyfte','Det räknas inte upp i 22 kap. 6 b §.'],
+ ['Gärningen har begåtts yrkesmässigt','Det räknas inte upp i 22 kap. 6 b §.'],
+ ['Minorna har förvarats i ett bostadsområde','Det räknas inte upp i 22 kap. 6 b §.']],s:'BrB 22:6 b'}]);
+farre['v15-war-grov-olovlig-befattning-med-minor']=FARRE_GRAD;
+
+// ---------- Kompletteringar i BrB 15, 16 och 23 kap. (2.13) ----------
+const R1=(id,n,q,c,cw,d,s)=>ny(id,[{t:'rekv',n,q,a:[[c,cw],...d],s}]);
+rk('v15-cover-myteri',2,'Vilka påståenden om myteri stämmer med lagtexten?','16 kap. 6 §',
+ ['Brottet begås av en samling av krigsmän','Krigsmännen hotar gemensamt att med våld sätta sig upp mot förman','Straffet är strängare om deltagarna gemensamt har brukat våld mot person eller egendom','Anstiftare och anförare döms strängare än andra deltagare'],
+ [['En ensam krigsman som vägrar lyda order begår myteri','Lagtexten kräver en samling av krigsmän. En ensam ordervägran kan vara lydnadsbrott enligt 21 kap. 5 §.'],
+  ['Brottet kräver att våld faktiskt har använts',INTE('Det räcker att krigsmännen gemensamt hotar att med våld sätta sig upp mot förman.')],
+  ['Brottet kan begås av civila anställda vid ett företag','Lagtexten gäller krigsmän.']]);
+farre['v15-cover-myteri']=FARRE_KRIG.replace('Bestämmelsen gäller bara när riket är i krig eller regeringen har föreskrivit att den ska tillämpas.','Brottet kan bara begås av krigsmän och är mycket ovanligt.');
+rk('v15-cover-otillaten-utlamning-av-teknisk-upptagning',2,'Vilka påståenden om otillåten utlämning av teknisk upptagning stämmer med lagtexten?','16 kap. 10 d §',
+ ['Upptagningen lämnas ut till någon som är under femton år','Utlämningen sker i yrkesmässig verksamhet eller annars i förvärvssyfte','Upptagningen innefattar ingående skildringar av verklighetstrogen karaktär som återger våld eller hot om våld mot människor eller djur','Brottet kan begås uppsåtligen eller av grov oaktsamhet'],
+ [['Också en förälder som visar en sådan film för sitt eget barn hemma döms','Lagtexten kräver yrkesmässig verksamhet eller förvärvssyfte.'],
+  ['Bestämmelsen gäller också filmer som Mediemyndigheten har godkänt för barn under femton år','Sådana upptagningar undantas i andra stycket.'],
+  ['Bestämmelsen gäller också offentliga förevisningar på bio','Offentliga förevisningar undantas i andra stycket.']]);
+tx('v15-cover-otillaten-utlamning-av-teknisk-upptagning',2,'En butiksägare säljer en skräckfilm på skiva till en tolvårig pojke, trots att han ser att pojken är ett barn. Filmen innehåller långa, verklighetstrogna närbilder av hur människor torteras och styckas. Den har inte godkänts av Mediemyndigheten för någon åldersgrupp av barn.','Han har uppsåtligen i yrkesmässig verksamhet lämnat ut en upptagning med ingående, verklighetstrogna skildringar av våld mot människor till någon under femton år.',[
+ ['@v15-cover-olaga-valdsskildring','Det brottet gäller spridning av skildringar av sexuellt våld och av närgånget eller utdraget grovt våld oavsett mottagarens ålder. För utlämning till barn under femton år finns den särskilda bestämmelsen i 16 kap. 10 d §.'],
+ ['@v05-forledande-av-ungdom','För den som i yrkesmässig verksamhet lämnar ut en film med ingående våldsskildringar till ett barn under femton år finns den särskilda bestämmelsen i 16 kap. 10 d §.'],
+ ['@v06-otillatet-forfarande-med-pornografisk-bild','Filmen är inte pornografisk, och han har inte skyltat med den.']],'16:10 d');
+farre['v15-cover-otillaten-utlamning-av-teknisk-upptagning']=FARRE_EGNA;
+rk('v05-forledande-av-ungdom',2,'Vilka påståenden om förledande av ungdom stämmer med lagtexten?','16 kap. 12 §',
+ ['Gärningsmannen sprider en skrift, bild eller teknisk upptagning','Spridningen sker bland barn eller ungdom','Innehållet kan verka förråande','Det räcker också att innehållet annars kan medföra allvarlig fara för de ungas sedliga fostran'],
+ [['Spridningen ska ske i förvärvssyfte',INTE('Lagtexten ställer inget sådant krav.')],
+  ['Bara spridning till barn under femton år omfattas','Lagtexten gäller barn eller ungdom.'],
+  ['Det ska visas att någon ung faktiskt har tagit skada',INTE('Det räcker att innehållet kan verka förråande.')]]);
+farre['v05-forledande-av-ungdom']='Om ett innehåll kan verka förråande är en bedömning, och ingen praxis är läst. Ett säkert typexempel går inte att ge.';
+R1('v05-obefogat-atal',2,'Vad skiljer obefogat åtal från falskt åtal enligt lagtexten?','Vid obefogat åtal väcker någon åtal utan att ha sannolika skäl för det. Falskt åtal kräver åtal mot en oskyldig med uppsåt att denne ska fällas','Det följer av 15 kap. 5 § första och tredje styckena.',[
+ ['Obefogat åtal gäller åtal för ringa brott, falskt åtal åtal för allvarliga brott','Lagtexten gör ingen sådan skillnad. Att åtalet avsett allvarligt brott kan göra ett falskt åtal grovt.'],
+ ['Obefogat åtal kan bara begås av åklagare, falskt åtal bara av enskilda','Lagtexten gör ingen sådan skillnad.'],
+ ['Obefogat åtal kräver att den åtalade har frikänts, falskt åtal att den åtalade har dömts','Lagtexten ställer inga sådana krav.']],'BrB 15:5');
+farre['v05-obefogat-atal']='Om sannolika skäl fanns är en bedömning, och ingen praxis är läst. Ett säkert typexempel går inte att ge.';
+R1('v04-obefogad-angivelse',2,'Vad krävs i fråga om gärningsmannens insikt för obefogad angivelse?','Gärningsmannen insåg inte, men hade skälig anledning att anta, att den som angavs var oskyldig','Det anges i 15 kap. 6 § tredje stycket.',[
+ ['Gärningsmannen visste att den som angavs var oskyldig och ville få honom eller henne dömd','Då är det falsk angivelse enligt första stycket.'],
+ ['Gärningsmannen hade ingen anledning alls att tvivla på att den angivne var skyldig','Då är angivelsen inte brottslig.'],
+ ['Gärningsmannens insikt saknar betydelse, om den angivne senare frikänns','Lagtexten kräver att gärningsmannen hade skälig anledning att anta att den angivne var oskyldig.']],'BrB 15:6');
+tx('v04-obefogad-angivelse',3,'En kvinna hittar inte sin cykel på gården. Hennes man har samma morgon sagt att han har ställt in den i deras källarförråd, men hon tittar inte efter där. Hon går till polisen, uppger att grannen har tagit cykeln och begär att han åtalas. Hon tror själv på det hon säger. Cykeln står i källarförrådet.','Hon har angett en oskyldig till åtal. Hon insåg inte att grannen var oskyldig, men efter mannens besked hade hon skälig anledning att anta det.',[
+ ['@v03-falsk-angivelse','Falsk angivelse kräver uppsåt att en oskyldig ska bli dömd. Hon trodde själv att grannen hade tagit cykeln.'],
+ ['@v05-falsk-beskyllning','Hon angav grannen till åtal, och hon sade inte medvetet något osant.'],
+ ['@v03-fortal','För den som utan fog anger en oskyldig till åtal finns den särskilda bestämmelsen i 15 kap. 6 §.']],'15:6');
+farre['v04-obefogad-angivelse']=FARRE_EGNA;
+R1('v05-vardslos-beskyllning',2,'Vad krävs i fråga om gärningsmannens insikt för vårdslös beskyllning?','Gärningsmannen insåg inte, men hade skälig anledning att anta, att utsagan var osann','Det anges i 15 kap. 7 § tredje stycket.',[
+ ['Gärningsmannen visste att utsagan var osann','Då är det falsk beskyllning enligt första stycket.'],
+ ['Gärningsmannen hade ingen anledning alls att tvivla på att utsagan var sann','Då är utsagan inte brottslig.'],
+ ['Gärningsmannens insikt saknar betydelse, om utsagan visar sig vara osann','Lagtexten kräver att gärningsmannen hade skälig anledning att anta att utsagan var osann.']],'BrB 15:7');
+farre['v05-vardslos-beskyllning']='Om någon hade skälig anledning att anta att utsagan var osann är en bedömning, och ingen praxis är läst. Ett säkert typexempel går inte att ge.';
+R1('v19-vardslos-forsakran',2,'Vad skiljer vårdslös försäkran från osann försäkran enligt lagtexten?','Vårdslös försäkran begås av grov oaktsamhet, osann försäkran med uppsåt','Det följer av 15 kap. 10 § första och tredje styckena.',[
+ ['Vårdslös försäkran gäller muntliga uppgifter, osann försäkran skriftliga','Båda gäller uppgifter som lämnas på annat sätt än muntligen.'],
+ ['Vårdslös försäkran kräver inte att åtgärden innebär fara i bevishänseende','Det kravet gäller också vårdslös försäkran, som avser en sådan gärning som anges i första stycket.'],
+ ['Vårdslös försäkran begås av oaktsamhet av vilken grad som helst','Lagtexten kräver grov oaktsamhet.']],'BrB 15:10');
+farre['v19-vardslos-forsakran']='Om oaktsamheten är grov är en bedömning, och ingen praxis är läst. Ett säkert typexempel går inte att ge.';
+rk('v05-underlatenhet-att-avvarja-rattsfel',3,'Vilka påståenden om underlåtenhet att avvärja rättsfel stämmer med lagtexten?','15 kap. 9 §',
+ ['Gärningsmannen har genom en sådan åtgärd som avses i kapitlet framkallat fara för att någon annan ska bli dömd utan laga skäl eller annars lida avsevärt förfång','Gärningsmannen har inte ådragit sig ansvar enligt någon tidigare bestämmelse i kapitlet','Gärningsmannen har kommit till insikt om faran','Gärningsmannen underlåter att göra vad som skäligen kan begäras för att avvärja faran'],
+ [['Också den som bara har hört talas om någon annans osanna vittnesmål är skyldig att ingripa','Lagtexten gäller den som själv har framkallat faran genom sin åtgärd.'],
+  ['Brottet kräver att någon faktiskt har blivit oskyldigt dömd',INTE('Det räcker att fara för det har framkallats.')]]);
+tx('v05-underlatenhet-att-avvarja-rattsfel',3,'En man vittnar under ed i ett brottmål och pekar i god tro ut den tilltalade som gärningsman. Han har inte varit vårdslös. Den tilltalade döms till fängelse, till stor del på grund av utpekandet. En månad senare ser vittnet en annan man och förstår med säkerhet att han pekade ut fel person. Han kan enkelt kontakta åklagaren men väljer att tiga för att slippa besvär.','Han har genom sin utsaga, utan att ha ådragit sig ansvar för mened eller ovarsam utsaga, framkallat fara för att en annan blir dömd utan laga skäl. När han har insett det och låter bli att göra vad som skäligen kan begäras döms han enligt 15 kap. 9 §.',[
+ ['@v03-mened','När han vittnade trodde han att uppgiften var sann. Mened kräver uppsåt.'],
+ ['@v06-ovarsam-utsaga','Han var inte grovt oaktsam när han vittnade.'],
+ ['@v03-skyddande-av-brottsling','Han döljer inte den verklige gärningsmannen eller hjälper honom att undkomma. Det straffbara är att han inte avvärjer det rättsfel som hans egen utsaga har orsakat.']],'15:9');
+farre['v05-underlatenhet-att-avvarja-rattsfel']=FARRE_EGNA;
+rk('v20-underlatenhet-att-avsloja-brott',2,'Vilka påståenden om underlåtenhet att avslöja eller förhindra brott stämmer med lagtexten?','23 kap. 6 §',
+ ['Underlåtenhet att avslöja brott är straffbar bara i de fall det är särskilt föreskrivet','En förälder eller annan uppfostrare kan dömas för att inte ha hindrat den som står under hans eller hennes vård eller lydnad från att begå brott','Gärningen ska ha fortskridit så långt att den är straffbar','Brottet ska kunna avslöjas eller förhindras utan fara för den handlande eller för någon annan','En förälder behöver inte göra anmälan till myndighet för att hindra barnets brott'],
+ [['Var och en är skyldig att anmäla alla brott som han eller hon får kännedom om','Skyldigheten gäller bara där det är särskilt föreskrivet och bara förestående eller pågående brott.'],
+  ['Också ett redan avslutat brott måste anmälas','Lagtexten gäller förestående eller pågående brott.'],
+  ['Den som underlåter att avslöja ett brott döms alltid till samma straff som gärningsmannen','Straffet bestäms som för den som medverkat endast i mindre mån, och högst fängelse i två år.']]);
+ny('v20-underlatenhet-att-avsloja-brott',[{t:'typ',k:'e',n:2,q:'En pappa ser från köksfönstret hur hans fjortonårige son, som bor hos honom, står på gården och med stenar krossar ruta efter ruta i grannens växthus. Sonen vet inte att pappan ser honom. Pappan kan utan fara gå ut och stoppa sonen, som brukar lyda honom, men väljer att sitta kvar och titta. Hur ska pappans handlande bedömas?',a:[
+ ['@v20-underlatenhet-att-avsloja-brott','En förälder som underlåter att hindra den som står under hans eller hennes vård från att begå brott döms enligt 23 kap. 6 § tredje stycket. Brottet kunde hindras utan fara och utan anmälan till myndighet.'],
+ ['Medhjälp till skadegörelse','Pappan har inte främjat gärningen med råd eller dåd. Sonen visste inte ens att han såg på.'],
+ ['@skadegorelse','Pappan har inte själv skadat växthuset.'],
+ ['Inget brott','En förälder är enligt 23 kap. 6 § tredje stycket skyldig att hindra den som står under hans eller hennes vård från att begå brott.']],s:'BrB 23:6'}]);
+ny('v20-underlatenhet-att-avsloja-brott',[ibq(2,'En man ser från sitt fönster hur en okänd person bryter upp en parkerad bil och kör iväg med den. Mannen bryr sig inte om att ringa polisen.','Det finns ingen allmän skyldighet att anmäla brott. Underlåtenhet att avslöja brott är straffbar bara där det är särskilt föreskrivet, och det är det inte för tillgrepp av fortskaffningsmedel.',[
+ ['@v20-underlatenhet-att-avsloja-brott','Underlåtenhet att avslöja brott är straffbar bara där det är särskilt föreskrivet. Det är det inte för detta brott.'],
+ ['@v03-skyddande-av-brottsling','Han döljer inte gärningsmannen och hjälper honom inte att undkomma. Han förhåller sig bara passiv.'],
+ ['Medhjälp till tillgrepp av fortskaffningsmedel','Han har inte främjat gärningen med råd eller dåd.']],'BrB 23:6')]);
+farre['v20-underlatenhet-att-avsloja-brott']=FARRE_EGNA;
+
+// ---------- Typexempel ur praxis för de nya kapitlen (2.13) ----------
+// Bara avgöranden som är lästa i sin helhet enligt källbladen kallor/blad/brb-5.json … brb-20.json.
+const px=(id,n,q,why,d,s,fr)=>ny(id,[{t:'typ',k:'p',n,q:q+(fr||' Vilket brott?'),a:[['@'+id,why],...d],s}]);
+px('v03-forolampning',2,'En kvinna som har kommit till Sverige som flykting går ensam längs en väg en kväll. En bil stannar bredvid henne, och en man i passagerarsätet ropar ”jävla svartskalle” till henne. Bara hon och de som sitter i bilen hör det.','Tillmälet syftar till och är ägnat att kränka hennes självkänsla. HD bedömde ett sådant tillmäle som förolämpning (NJA 1989 s. 374).',[
+ ['@v03-hets-mot-folkgrupp','Hets mot folkgrupp kräver ett uttalande eller meddelande som sprids. Här riktades tillmälet till henne ensam.'],
+ ['@ofredande','HD bedömde tillmälet som ett ärekränkningsbrott och inte som ett fridsbrott (NJA 1989 s. 374).'],
+ ['@v03-fortal','Förtal kräver att en uppgift om någon lämnas till andra. Här riktades ett skällsord direkt till henne.']],'NJA 1989 s. 374; BrB 5:3');
+ny('v03-fortal',[{t:'ovrigt',n:2,q:'Förtal kräver att någon lämnar en uppgift om en annan person. En man visar för sina bekanta en film som han i smyg har spelat in av ett samlag med en kvinna. Kan han därigenom anses ha lämnat en uppgift om henne?',a:[
+ ['Ja, den som visar en film lämnar de uppgifter om personen som filmen förmedlar','Så bedömde HD saken i NJA 1992 s. 594. Filmen gav dessutom det felaktiga intrycket att kvinnan kände till filmningen, och det var nedsättande för henne.'],
+ ['Nej, en uppgift kan bara lämnas i tal eller skrift','En uppgift kan också lämnas genom bild eller film (NJA 1992 s. 594).'],
+ ['Nej, eftersom det som filmen visar är sant','Också en sann uppgift kan vara förtal. Sanningen har betydelse först om det var försvarligt att lämna uppgiften.'],
+ ['Ja, men bara om han samtidigt säger något nedsättande om henne','Det räcker att filmen förmedlar uppgifterna (NJA 1992 s. 594).']],s:'NJA 1992 s. 594; BrB 5:1'}]);
+px('v05-egenmaktighet-med-barn',2,'Ett gift par har gemensam vårdnad om sin sexåriga dotter, som alltid har bott med dem båda. Äktenskapet är stormigt. En dag hämtar pappan dottern utan mammans vetskap, flyttar med henne och en del av bohaget till en lägenhet på en annan ort och skriver in henne i förskolan där. Inget tyder på att dottern skulle ha farit illa hos mamman.','Den som har gemensam vårdnad och utan beaktansvärt skäl egenmäktigt för bort barnet döms enligt 7 kap. 4 §. Om skälet är beaktansvärt bedöms utifrån barnets bästa, och här fanns ingen risk för barnet hos mamman (NJA 1983 s. 750).',[
+ ['@v03-olaga-frihetsberovande','Dottern är inte inspärrad eller berövad friheten. Det straffbara är att hon skiljs från den andra vårdnadshavaren.'],
+ ['@v03-egenmaktigt-forfarande','Det brottet gäller saker och besittning, inte barn.'],
+ ['@v05-grov-egenmaktighet-med-barn','Barnet har flyttats till en annan ort i Sverige och gått i förskola där. Inget särskilt försvårande har kommit fram.']],'NJA 1983 s. 750; BrB 7:4');
+px('v15-olovligt-brkande',2,'En kvinna hyr en personbil för en vecka. När hyrestiden har gått ut lämnar hon inte tillbaka bilen utan fortsätter att köra den i fyra veckor till. Hon har aldrig tänkt behålla bilen för gott, och hon gömmer den inte för uthyraren.','Hon har olovligen brukat någon annans sak och därigenom vållat olägenhet. HD dömde för olovligt brukande när hyrbilar brukades tre och fyra veckor efter hyrestidens utgång (NJA 1987 s. 388).',[
+ ['@v03-tillgrepp-av-fortskaffningsmedel','Hon har inte tagit bilen. Hon hade den lovligen i sin besittning genom hyresavtalet.'],
+ ['@v03-forskingring','Hon har inte tillägnat sig bilen eller annars åsidosatt en redovisningsskyldighet. Hon har brukat den för länge.'],
+ ['@v03-olovligt-forfogande','Hon har inte vidtagit någon åtgärd som berövar uthyraren äganderätten, som att sälja eller gömma bilen.']],'NJA 1987 s. 388; BrB 10:7');
+px('v04-grovt-tagande-av-muta',3,'En besiktningstekniker beslutar självständigt om bilar ska godkännas vid kontrollbesiktningen. Vid tretton tillfällen under fyra månader tar han emot mellan 500 och 4 000 kronor från bilägare och utfärdar i gengäld protokoll där bilarna godkänns, trots att de aldrig har varit inne för besiktning.','Besiktningen är myndighetsutövning med självständig beslutanderätt av stor betydelse för trafiksäkerheten. Gärningarna innefattade därför missbruk av en särskilt ansvarsfull ställning och hade en viss systematik. HD bedömde brotten som grova trots de låga beloppen (NJA 2025 s. 1114).',[
+ ['@v03-tagande-av-muta','Missbruket av en särskilt ansvarsfull ställning och systematiken gör brotten grova, trots att beloppen var låga (NJA 2025 s. 1114).'],
+ ['@v04-grovt-givande-av-muta','Det brottet begår den som lämnar förmånen, inte den som tar emot den.'],
+ ['@v03-troloshet-mot-huvudman','Frågan gäller att han tar emot betalning för sin tjänsteutövning. För det finns bestämmelserna om tagande av muta.']],'NJA 2025 s. 1114; BrB 10:5 c',' Vilket brott begår han genom att ta emot betalningen?');
+px('v03-tagande-av-muta',2,'En besiktningsman vid en bilprovning får under flera år en flaska whisky i gåva två till tre gånger om året av en anställd vid en bilfirma som regelbundet besiktar sina bilar hos honom. Av anställda vid två andra bilfirmor får han vid upprepade tillfällen köpa öl, vin och sprit till lågt pris och få varorna levererade till sig. Inget visar att han har godkänt någon bil felaktigt.','Förmånerna hade sin grund i tjänsten, förfarandet upprepades och tjänsten innefattade myndighetsutövning. Det krävs inte att förmånen har påverkat hans beslut. HD bedömde förmånerna som otillbörliga (NJA 2008 s. 812).',[
+ ['@v03-givande-av-muta','Det brottet begår de som lämnar förmånerna, inte den som tar emot dem.'],
+ ['@v03-tjanstefel','Inget visar att han har åsidosatt vad som gäller för besiktningen. Det straffbara är att han tar emot otillbörliga förmåner för sin tjänsteutövning.'],
+ ['@v03-troloshet-mot-huvudman','Inget visar att han har missbrukat sin ställning så att arbetsgivaren har skadats.']],'NJA 2008 s. 812; BrB 10:5 a');
+px('v06-otillborligt-gynnande-av-borgenar',3,'En man äger och företräder ett aktiebolag som driver ett bageri. Bolaget är på obestånd, och han vet det. Han har arbetat i bolaget en tid utan att ta ut lön. Månaden före konkursen betalar han ut den upparbetade lönen, 200 000 kronor, till sig själv. Lönen är marknadsmässig. Övriga borgenärer får därför betydligt mindre i konkursen.','Han har på obestånd och i otillbörligt syfte betalat en förfallen skuld till en viss borgenär, sig själv, med påtaglig fara för att andra borgenärers rätt förringas avsevärt (NJA 2013 s. 822).',[
+ ['@v03-oredlighet-mot-borgenarer','Att betala ut upparbetad marknadsmässig lön är inget avhändande av bolagets egendom genom gåva eller liknande. HD ogillade åtalet i den delen (NJA 2013 s. 822).'],
+ ['@v03-forskingring','Han har inte fått egendomen i besittning för någon annan med redovisningsskyldighet. Han har betalat en verklig skuld.'],
+ ['@v03-troloshet-mot-huvudman','Lönen var upparbetad och marknadsmässig. De som drabbas är de andra borgenärerna, och för det finns bestämmelsen i 11 kap. 4 §.']],'NJA 2013 s. 822; BrB 11:4');
+px('v04-sabotage-mot-blaljusverksamhet',2,'En polisbil med påslagna blåljus följer efter en bil som inte har stannat på polisens uppmaning. En man som vill hjälpa den flyende kör då med sin lastbil ut i en korsning framför polisbilen och stannar där. En kort stund senare kör han rakt mot polisbilen på en bensinstation för att spärra vägen. Polisen måste väja båda gångerna men kan fortsätta.','Han har stört polisens verksamhet genom en otillbörlig åtgärd som var ägnad att allvarligt försvåra eller hindra utryckningsverksamhet. Det krävs inte att verksamheten faktiskt hindrades (NJA 2021 s. 457).',[
+ ['@valdsamt-motstand','Han är inte själv föremål för ingripandet och sätter sig inte till motvärn mot en tjänsteåtgärd som riktas mot honom.'],
+ ['@v03-sabotage','Det brottet gäller egendom och funktioner av betydelse för till exempel försvaret, folkförsörjningen och den allmänna samfärdseln. För angrepp på polisens utryckningsverksamhet finns den särskilda bestämmelsen i 13 kap. 5 c §.'],
+ ['@v03-ohorsamhet-mot-ordningsmakten','Det brottet gäller den som i en folksamling inte lyder en befallning.']],'NJA 2021 s. 457; BrB 13:5 c');
+px('v04-grovt-sabotage-mot-blaljusverksamhet',3,'Polisen har spärrat av en park för att en allmän sammankomst med tillstånd ska kunna hållas. En stor folksamling går till angrepp mot poliserna. Under mer än två timmar kastas stenar mot poliser, polishundar och polisfordon, och flera polisbilar sätts i brand. Polisen tvingas till slut lämna platsen, och sammankomsten ställs in. En man deltar hela tiden, kastar upprepade gånger stenar mot poliserna och sparkar på en polisbuss. Han vet hur omfattande angreppet är.','Hans gärningar var ägnade att allvarligt hindra polisens verksamhet. De ingick i ett omfattande och hänsynslöst angrepp som han kände till och som riktades mot polisens arbete med att möjliggöra en grundlagsskyddad sammankomst. HD bedömde brottet som grovt (NJA 2023 s. 114).',[
+ ['@v04-sabotage-mot-blaljusverksamhet','Angreppets omfattning, den höga graden av våld, tiden det pågick och att det riktades mot en grundlagsskyddad sammankomst gjorde brottet grovt (NJA 2023 s. 114).'],
+ ['@v15-cover-valdsamt-upplopp','Rekvisiten för det brottet är också uppfyllda, men det grova brottet mot blåljusverksamheten konsumerar det (NJA 2023 s. 114).'],
+ ['@v03-ohorsamhet-mot-ordningsmakten','Folksamlingen har gått till våld mot poliserna. Det är långt mer än att inte lyda en befallning.']],'NJA 2023 s. 114; BrB 13:5 c',' Vilket brott ska han i första hand dömas för, vid sidan av våldet mot enskilda poliser?');
+px('v03-urkundsforfalskning',2,'En sjuttonåring vill komma in på ett diskotek med åldersgränsen 20 år. Han fyller i en beställning av identitetskort i en tjugoårig bekants namn och skriver under med den bekantes namnteckning, för att få ett kort med sitt eget foto och den bekantes ålder.','Genom att underteckna beställningen med en annan persons namn har han framställt en falsk urkund, och åtgärden innebär fara i bevishänseende (NJA 1996 s. 63).',[
+ ['@v03-osant-intygande','Han har inte bara lämnat en osann uppgift om vem han är i en urkund under eget namn. Han har skrivit en annan persons namn, och då är urkunden falsk (NJA 1996 s. 63).'],
+ ['@v06-missbruk-av-urkund','Det brottet gäller den som använder en äkta handling som är utställd för någon annan och ger sig ut för att vara den personen.'],
+ ['@v03-osann-forsakran','Beställningen lämnas inte på heder och samvete, och urkunden är falsk, inte bara osann.']],'NJA 1996 s. 63; BrB 14:1');
+px('v05-falsk-beskyllning',3,'En man hämtas till förhör som misstänkt för en väskryckning med våld. Han förnekar gärningen men uppger att han heter som en bekant och lämnar dennes personnummer. Det finns omständigheter som talar starkt mot den som förhörs, och mannen anhålls och häktas i den bekantes namn.','Genom att uppge den bekantes namn fick han de besvärande omständigheterna att belasta den bekante, och det måste han ha insett. HD dömde för falsk tillvitelse, som brottet då hette (NJA 1994 s. 518).',[
+ ['@v03-falsk-angivelse','Han har inte angett den bekante till åtal med uppsåt att denne ska bli dömd.'],
+ ['@v03-skyddande-av-brottsling','Det brottet gäller den som hjälper någon annan som har begått brott att undkomma.'],
+ ['@v03-osant-intygande','Han har inte lämnat en osann uppgift i en urkund. Han har lämnat uppgiften muntligen vid förhöret.']],'NJA 1994 s. 518; BrB 15:7');
+px('v03-ohorsamhet-mot-ordningsmakten',2,'Drygt tvåhundra personer vill stoppa ett motorvägsbygge. De går in på arbetsplatsen och sätter sig ner så att arbetet inte kan fortsätta. Polisen uppmanar dem att lämna platsen. En kvinna hör uppmaningen men sitter kvar tillsammans med de andra. Ingen använder våld eller visar avsikt att göra det.','Folksamlingen störde allmän ordning genom att avsiktligt göra arbetet omöjligt, och polisens uppmaning var en befallning för att upprätthålla ordningen. Den som inte följer den döms enligt 16 kap. 3 § (NJA 1989 s. 308).',[
+ ['@v15-cover-upplopp','Folksamlingen visar inget uppsåt att med förenat våld sätta sig upp mot myndighet.'],
+ ['@valdsamt-motstand','Hon använder inget våld. Hon låter bli att lyda.'],
+ ['@v03-forargelsevackande-beteende','För den som i en folksamling inte lyder en ordningsbefallning finns den särskilda bestämmelsen i 16 kap. 3 §.']],'NJA 1989 s. 308; BrB 16:3');
+px('v03-olaga-diskriminering',2,'En man äger en hyresfastighet med tolv lägenheter som han hyr ut. En kvinna ringer om en ledig lägenhet, och han är först intresserad av att hyra ut till henne. När han får veta att hennes sambo, som ska bo där med henne, är mörkhyad säger han nej av det skälet.','En näringsidkare får inte på grund av någons hudfärg vägra att gå en person till handa på de villkor som gäller för andra. HD dömde fastighetsägaren (NJA 1994 s. 511).',[
+ ['@v03-hets-mot-folkgrupp','Han sprider inget uttalande eller meddelande. Han vägrar att hyra ut.'],
+ ['@v03-forolampning','Det straffbara är att han vägrar att hyra ut på grund av sambons hudfärg, inte att han riktar ett nedsättande uttalande mot någon.'],
+ ['@ofredande','Det straffbara är att han vägrar att hyra ut på de villkor som gäller för andra.']],'NJA 1994 s. 511; BrB 16:9');
+px('v03-olaga-diskriminering',3,'Två bröder driver ett lågprisvaruhus. För att förebygga brott i butiken inför de ett förbud för personer i ”vida, långa och tunga kjolar” att komma in. Förbudet träffar i praktiken bara romska kvinnor i traditionell klädsel, och det vet bröderna. En romsk kvinna i sådan kjol nekas att komma in.','Särbehandlingen grundades på ett typiskt uttryck för en folkgrupps kulturmönster och var därför diskriminering på grund av etniskt ursprung. Att syftet var att förebygga brott gjorde den inte godtagbar (NJA 1999 s. 556).',[
+ ['@v03-hets-mot-folkgrupp','Inget uttalande eller meddelande med hot eller missaktning sprids. Kvinnan nekas inträde.'],
+ ['@v03-olaga-tvang','Hon tvingas inte genom våld eller hot att göra, tåla eller underlåta något.'],
+ ['@v03-forolampning','Det straffbara är att hon nekas inträde på de villkor som gäller för andra.']],'NJA 1999 s. 556; BrB 16:9');
+px('v03-hets-mot-folkgrupp',3,'En man går omkring bland folk på en gata i centrum. På jackärmen har han ett märke med en örn och en lagerkrans, utfört på samma sätt som Nazitysklands statssymbol, och flera andra märken som används av nationalsocialistiska rörelser. Han säger ingenting till någon.','Att bära emblem som otvetydigt förknippas med en åsiktsriktning kan vara ett meddelande som sprids. Märkena förmedlade missaktning för andra folkgrupper, och HD dömde för hets mot folkgrupp (NJA 1996 s. 577).',[
+ ['@v03-forargelsevackande-beteende','Märkena förmedlar missaktning för folkgrupper, och för det finns den särskilda bestämmelsen i 16 kap. 8 §.'],
+ ['@v03-forolampning','Märkena riktar sig inte mot någon bestämd person.'],
+ ['@v03-uppvigling','Han uppmanar ingen att begå brott.']],'NJA 1996 s. 577; BrB 16:8');
+ny('v15-vardsloshet-hemlig-uppgift',[{t:'grans',n:3,q:'En säkerhetschef på ett byggföretag förvarar hemliga försvarshandlingar i ett godkänt säkerhetsskåp. Reservnyckeln lägger han, i strid med säkerhetsföreskrifterna, i ett vanligt träskåp i samma rum. Vid ett inbrott bryter tjuven upp träskåpet, öppnar säkerhetsskåpet med nyckeln och tar två vapen som också låg där. Det går inte att klarlägga om tjuven har rört eller läst handlingarna. Hur ska säkerhetschefens handlande bedömas?',a:[
+ ['Inget brott','Han var grovt oaktsam, men brottet kräver att uppgiften röjs. Det förutsätter att uppgiften har blivit tillgänglig för en obehörig på ett sådant sätt att man måste räkna med att denne tar del av den. Det var inte visat här (NJA 1991 s. 103).'],
+ ['@v15-vardsloshet-hemlig-uppgift','Brottet kräver att uppgiften har befordrats, lämnats eller röjts. Det är inte visat att tjuven tog någon befattning med handlingarna (NJA 1991 s. 103).'],
+ ['@v03-obehorig-befattning-med-hemlig-uppgift','Det brottet kräver uppsåt. Han har inte heller röjt någon uppgift.'],
+ ['@v03-brott-mot-tystnadsplikt','Han har inte röjt någon uppgift, varken med uppsåt eller av oaktsamhet.']],s:'NJA 1991 s. 103; BrB 19:9'}]);
+
+const FARRE_PRAXIS='Typexemplen bygger på lagtexten och på de avgöranden som är lästa i sin helhet för brottet. Fler exempel skulle kräva praxis som inte är läst eller bedömningar som lagtexten inte avgör.';
+for(const id of ['v03-fortal','v03-forolampning','v05-egenmaktighet-med-barn','v15-olovligt-brkande','v04-grovt-tagande-av-muta','v03-tagande-av-muta','v06-otillborligt-gynnande-av-borgenar','v04-sabotage-mot-blaljusverksamhet','v04-grovt-sabotage-mot-blaljusverksamhet','v03-urkundsforfalskning','v05-falsk-beskyllning','v03-ohorsamhet-mot-ordningsmakten','v03-olaga-diskriminering','v03-hets-mot-folkgrupp','v15-vardsloshet-hemlig-uppgift','v03-tjanstefel'])if(farre[id]&&/[Ii]ngen praxis/.test(farre[id]))farre[id]=FARRE_PRAXIS;
+
 // ---------- Strukna efter den oberoende granskningen av 2.11 ----------
 // Granskaren fann ett annat svar försvarbart eller att rättsläget har ändrats sedan avgörandet. Frågorna tas bort ur alla pass.
-const STRUKNA211=["En man vill ha betalt av en affärsbekant och ger en okänd pe", "En man följer efter en kvinna som går hem genom en park. Han", "En förälder badar sin ettåring i badkaret. Föräldern lämnar ", "En kvinna kliver en sommarkväll ner i en gammal eka med lågt", "En man kapar nattetid signalkablarna längs en järnväg för at", "I en gruppchatt skriver en man till en annan deltagare: ”Gå ", "Två vänner har tillbringat natten tillsammans och är påverka", "En starkt berusad 19-åring gör sällskap med en äldre man en ", "På en fest där alla är mer eller mindre alkoholpåverkade häl", "En gymnasieelev grips under en lektion. I bältet har han en ", "Någon går in i en främmande lägenhet genom en olåst dörr och", "Två poliser bryter upp en mans armar på ryggen för att sätta", "Sex eller sju ungdomar i ett gäng bestämmer sig hemma hos en", "En man slår sin sambo med knuten hand i ansiktet så att hon ", "En elev vägrar följa lärarens tillsägelser och fäller grovt ", "En man som vet att han bär på hiv har under flera år oskydda", "En man misstänks för att ha använt narkotika och blir enligt", "Vilka omständigheter har betydelse för om ett människorov är", "Vad är en utgångspunkt för bedömningen av om ett barnfridsbr"];
+// Strukna efter den oberoende granskningen av 2.13: fyra exempel där gränsen mellan två brott inte är klar.
+const STRUKNA211=["En god man har hand om en dement kvinnas bankkonton. Under t","Ett åkeri leasar två lastbilar och en grävmaskin som tillsam","Den verkställande direktören i ett bolag betalar ut 20 miljo","En man har ett kvitto på 400 kronor från en cykelverkstad. H","En man vill ha betalt av en affärsbekant och ger en okänd pe", "En man följer efter en kvinna som går hem genom en park. Han", "En förälder badar sin ettåring i badkaret. Föräldern lämnar ", "En kvinna kliver en sommarkväll ner i en gammal eka med lågt", "En man kapar nattetid signalkablarna längs en järnväg för at", "I en gruppchatt skriver en man till en annan deltagare: ”Gå ", "Två vänner har tillbringat natten tillsammans och är påverka", "En starkt berusad 19-åring gör sällskap med en äldre man en ", "På en fest där alla är mer eller mindre alkoholpåverkade häl", "En gymnasieelev grips under en lektion. I bältet har han en ", "Någon går in i en främmande lägenhet genom en olåst dörr och", "Två poliser bryter upp en mans armar på ryggen för att sätta", "Sex eller sju ungdomar i ett gäng bestämmer sig hemma hos en", "En man slår sin sambo med knuten hand i ansiktet så att hon ", "En elev vägrar följa lärarens tillsägelser och fäller grovt ", "En man som vet att han bär på hiv har under flera år oskydda", "En man misstänks för att ha använt narkotika och blir enligt", "Vilka omständigheter har betydelse för om ett människorov är", "Vad är en utgångspunkt för bedömningen av om ett barnfridsbr"];
 for(const id of Object.keys(sets))sets[id]=sets[id].filter(q=>!STRUKNA211.some(p=>q.q.startsWith(p)));
 
 // ---------- Skäl för färre än sex typexempel, efter utbyggnaden ----------
@@ -6474,5 +8269,5 @@ const TV=[
 for(let i=TV.length-1;i>=0;i--)if(STRUKNA211.some(p=>TV[i].q.startsWith(p)))TV.splice(i,1);
 const SKAL211=' Ett typexempel ströks efter den oberoende granskningen av 2.11, eftersom ett annat svar var försvarbart.';
 for(const id of ['v04-ringa-tillgrepp-av-fortskaffningsmedel','v03-vallande-till-annans-dod','v05-barnfridsbrott','v03-valdtakt'])farre[id]=(farre[id]||'Fem typexempel.')+SKAL211;
-window.BK_OVNING_DATA26={tvang:TV,checked:'2026-12-30',skipAuto:['knivbrott','grovt-knivbrott','v04-arbetsmiljobrott'],sets,farre,lawHash:{"stold":"12re47o","ringa-stold":"ezxvqs","grov-stold":"1o4zpwa","inbrottsstold":"1lslh8a","ran":"gkb4qv","grovt-ran":"ie2h2q","v03-tillgrepp-av-fortskaffningsmedel":"ki26pu","v04-ringa-tillgrepp-av-fortskaffningsmedel":"18xnk76","v03-grovt-tillgrepp-av-fortskaffningsmedel":"1wsiglq","v03-egenmaktigt-forfarande":"aewgz0","v03-grovt-egenmaktigt-forfarande":"1kdyb8i","v03-sjalvtakt":"znn1wy","v03-olovlig-energiavledning":"3uerkq","v03-grov-olovlig-energiavledning":"1pjowi8","knivbrott":"eztiga","grovt-knivbrott":"1o4fe5a","v03-mord":"12xkom","v03-drap":"103qnjx","v03-barnadrap":"p31vty","misshandel":"4jx6cq","ringa-misshandel":"nvuoyy","grov-misshandel":"doituk","synnerligen-grov-misshandel":"1tvagkh","v03-vallande-till-annans-dod":"rl7qpf","v03-grovt-vallande-till-annans-dod":"1forh93","v03-vallande-till-kroppsskada-eller-sjukdom":"1x5cm81","v03-grovt-vallande-till-kroppsskada-eller-sjukdom":"1ao36qr","v03-framkallande-av-fara-for-annan":"lzsjb3","v04-arbetsmiljobrott":"9jbmjt","skadegorelse":"otaob1","ringa-skadegorelse":"1042wlx","grov-skadegorelse":"1aq2hxn","v03-averkan":"dnqt41","v03-tagande-av-olovlig-vag":"1yiyvzs","vald-hot-tjansteman":"11slseb","grovt-vald-hot-tjansteman":"1qrsshp","v05-angrepp-mot-tjansteman":"1k2owdx","v05-grovt-angrepp-mot-tjansteman":"wga18","forolampning-tjansteman":"16v0myr","valdsamt-motstand":"1t9h2n7","v03-overgrepp-i-rattssak":"11uixd8","v03-grovt-overgrepp-i-rattssak":"1kgpjon","v03-skyddande-av-brottsling":"mqatc9","v04-grovt-skyddande-av-brottsling":"m1y6u","v04-rymning":"1gixzca","v04-grov-rymning":"11wtik6","v03-framjande-av-flykt":"1y5jom8","v04-grovt-framjande-av-rymning-eller-flykt":"wf3efq","v15-cover-overtradelse-av-myndighets-bud":"15d3mhy","v15-cover-hindrande-av-forrattning":"1at1365","v03-foregivande-av-allman-stallning":"1rybgtp","v21-foregivande-av-allman-stallning-grovt":"1l3glxp","v05-otillborligt-verkande-vid-rostning":"1mnyjbz","v05-grovt-otillborligt-verkande-vid-rostning":"16kz9c1","v06-tagande-av-otillborlig-forman-vid-rostning":"1mnyjbz","v06-brott-mot-rosthemlighet":"t11fbl","v03-manniskorov":"1khe4qa","v21-manniskorov-mindre-grovt":"1bb5eyc","v03-manniskohandel":"2azynu","v21-manniskohandel-mindre-grovt":"ugt2xi","v03-manniskoexploatering":"1t7kj4y","v04-grov-manniskoexploatering":"1o52iq8","v27-olaga-nyttjande-av-tjanst":"o9snnq","v03-olaga-frihetsberovande":"qto98o","v15-olaga-frihetsberovande-mindre-grovt":"gevhww","v05-barnfridsbrott":"1se291g","v05-grovt-barnfridsbrott":"nxui4o","v05-ringa-barnfridsbrott":"hgh5ok","v03-grov-fridskrankning":"1lv504b","v03-grov-kvinnofridskrankning":"1lv504b","v03-olaga-forfoljelse":"9wnwu9","v15-family-aktenskapstvang":"11ma1f4","v15-family-barnaktenskapsbrott":"11ma1f4","v15-family-aktenskapsresebrott":"9d37v1","v15-family-aktenskapsresebrott-mot-barn":"9d37v1","v15-hedersfortryck":"1ip86ms","v03-olaga-tvang":"1juubgc","v03-grovt-olaga-tvang":"1cgf46h","v15-oskuldskontroll":"1919bqz","v15-intygande-av-sexuell-oskuld":"gh3rph","v03-olaga-hot":"11b8pnw","v03-grovt-olaga-hot":"skndef","v03-krankande-fotografering":"ip1cts","v03-olovlig-identitetsanvandning":"17n32yy","v03-olaga-integritetsintrang":"1wcj09b","v03-grovt-olaga-integritetsintrang":"5w2mhn","hemfridsbrott":"1igo4ky","grovt-hemfridsbrott":"bmzqyv","olaga-intrang":"1igo4ky","grovt-olaga-intrang":"bmzqyv","v15-uppmaning-till-sjalvmord":"1kbd8pp","v15-oaktsam-uppmaning-till-sjalvmord":"a2vtbx","psykiskt-vald":"4bxcxy","ofredande":"yfnzb1","v03-brytande-av-post-eller-telehemlighet":"oi7pjv","v03-intrang-i-forvar":"9n1fw","v03-olovlig-avlyssning":"15mh0fx","v15-brb4-9b":"1rh5e0w","v03-dataintrang":"1pir9ke","v03-grovt-dataintrang":"w8kcv1","bedrageri":"1n9dvm9","ringa-bedrageri":"wb3gqg","grovt-bedrageri":"29iy9v","v04-grovt-fordringsbedrageri":"2ehi9v","v05-olovlig-befattning-med-betalningsverktyg":"1yzd9nq","v05-grov-olovlig-befattning-med-betalningsverktyg":"meel3n","v04-foretagskapning":"n4e9ux","v03-utpressning":"1d9vou9","v04-ringa-utpressning":"1knvv4w","v03-grov-utpressning":"r2ai07","v03-ocker":"1qs45u4","v04-grovt-ocker":"1selgc9","v03-haleri":"1sini0s","v03-grovt-haleri":"xgfytc","v03-haleriforseelse":"1o67k5v","v04-utforselhaleri":"6z3roy","v04-grovt-utforselhaleri":"fagxme","v05-oredligt-forfarande":"d2098x","v05-svindleri":"140egj0","v05-ringa-svindleri":"v9my24","v05-grovt-svindleri":"5ffnzk","v05-ockerpantning":"9wc7s5","v03-valdtakt":"t3ar6n","v21-valdtakt-mindre-grovt":"1bz522t","v03-grov-valdtakt":"7rcrim","v03-oaktsam-valdtakt":"1lcvrx4","v03-sexuellt-overgrepp":"sdwdv3","v21-sexuellt-overgrepp-mindre-grovt":"1xnksg4","v03-grovt-sexuellt-overgrepp":"1w9uv61","v03-oaktsamt-sexuellt-overgrepp":"13mp1c3","v03-valdtakt-mot-barn":"swewmw","v03-grov-valdtakt-mot-barn":"1g5rev","v03-sexuellt-utnyttjande-av-barn":"1avxo8z","v03-sexuellt-overgrepp-mot-barn":"f3mlxb","v21-sexuellt-overgrepp-mot-barn-mindre-grovt":"1awrwtq","v04-grovt-sexuellt-overgrepp-mot-barn":"l2ihj9","v15-family-samlag-med-avkomling":"zsnaxu","v15-family-samlag-med-syskon":"zsmj7l","v03-utnyttjande-av-barn-for-sexuell-posering":"9mo0vt","v04-grovt-utnyttjande-av-barn-for-sexuell-posering":"1c74vd3","v04-utnyttjande-av-barn-genom-kop-av-sexuell-handling":"mfuuun","v21-utnyttjande-av-barn-kop-mindre-grovt":"15bjsua","v03-sexuellt-ofredande":"61s14p","v04-grovt-sexuellt-ofredande":"ul10tp","v04-sexuellt-ofredande-mot-barn":"1kpirb6","v04-grovt-sexuellt-ofredande-mot-barn":"ul10tp","v04-kontakt-for-att-traffa-ett-barn-i-sexuellt-syfte":"153nm0m","v03-kop-av-sexuell-tjanst":"117qsaq","v03-koppleri":"11nq54b","v03-grovt-koppleri":"yk0449"}};
+window.BK_OVNING_DATA26={tvang:TV,checked:'2026-12-30',skipAuto:['knivbrott','grovt-knivbrott','v04-arbetsmiljobrott','v03-brukande-av-falsk-urkund','v15-cover-upplopp','v15-cover-valdsamt-upplopp','v15-cover-svikande-av-forsvarsplikt','v15-cover-hogforraderi','v15-cover-egenmaktighet-vid-forhandling-med-frammande-makt','v15-cover-olovlig-varvning','v15-cover-myteri'],sets,farre,lawHash:{"stold":"12re47o","ringa-stold":"ezxvqs","grov-stold":"1o4zpwa","inbrottsstold":"1lslh8a","ran":"gkb4qv","grovt-ran":"ie2h2q","v03-tillgrepp-av-fortskaffningsmedel":"ki26pu","v04-ringa-tillgrepp-av-fortskaffningsmedel":"18xnk76","v03-grovt-tillgrepp-av-fortskaffningsmedel":"1wsiglq","v03-egenmaktigt-forfarande":"aewgz0","v03-grovt-egenmaktigt-forfarande":"1kdyb8i","v03-sjalvtakt":"znn1wy","v03-olovlig-energiavledning":"3uerkq","v03-grov-olovlig-energiavledning":"1pjowi8","knivbrott":"eztiga","grovt-knivbrott":"1o4fe5a","v03-mord":"12xkom","v03-drap":"103qnjx","v03-barnadrap":"p31vty","misshandel":"4jx6cq","ringa-misshandel":"nvuoyy","grov-misshandel":"doituk","synnerligen-grov-misshandel":"1tvagkh","v03-vallande-till-annans-dod":"rl7qpf","v03-grovt-vallande-till-annans-dod":"1forh93","v03-vallande-till-kroppsskada-eller-sjukdom":"1x5cm81","v03-grovt-vallande-till-kroppsskada-eller-sjukdom":"1ao36qr","v03-framkallande-av-fara-for-annan":"lzsjb3","v04-arbetsmiljobrott":"9jbmjt","skadegorelse":"otaob1","ringa-skadegorelse":"1042wlx","grov-skadegorelse":"1aq2hxn","v03-averkan":"dnqt41","v03-tagande-av-olovlig-vag":"1yiyvzs","vald-hot-tjansteman":"11slseb","grovt-vald-hot-tjansteman":"1qrsshp","v05-angrepp-mot-tjansteman":"1k2owdx","v05-grovt-angrepp-mot-tjansteman":"wga18","forolampning-tjansteman":"16v0myr","valdsamt-motstand":"1t9h2n7","v03-overgrepp-i-rattssak":"11uixd8","v03-grovt-overgrepp-i-rattssak":"1kgpjon","v03-skyddande-av-brottsling":"mqatc9","v04-grovt-skyddande-av-brottsling":"m1y6u","v04-rymning":"1gixzca","v04-grov-rymning":"11wtik6","v03-framjande-av-flykt":"1y5jom8","v04-grovt-framjande-av-rymning-eller-flykt":"wf3efq","v15-cover-overtradelse-av-myndighets-bud":"15d3mhy","v15-cover-hindrande-av-forrattning":"1at1365","v03-foregivande-av-allman-stallning":"1rybgtp","v21-foregivande-av-allman-stallning-grovt":"1l3glxp","v05-otillborligt-verkande-vid-rostning":"1mnyjbz","v05-grovt-otillborligt-verkande-vid-rostning":"16kz9c1","v06-tagande-av-otillborlig-forman-vid-rostning":"1mnyjbz","v06-brott-mot-rosthemlighet":"t11fbl","v03-manniskorov":"1khe4qa","v21-manniskorov-mindre-grovt":"1bb5eyc","v03-manniskohandel":"2azynu","v21-manniskohandel-mindre-grovt":"ugt2xi","v03-manniskoexploatering":"1t7kj4y","v04-grov-manniskoexploatering":"1o52iq8","v27-olaga-nyttjande-av-tjanst":"o9snnq","v03-olaga-frihetsberovande":"qto98o","v15-olaga-frihetsberovande-mindre-grovt":"gevhww","v05-barnfridsbrott":"1se291g","v05-grovt-barnfridsbrott":"nxui4o","v05-ringa-barnfridsbrott":"hgh5ok","v03-grov-fridskrankning":"1lv504b","v03-grov-kvinnofridskrankning":"1lv504b","v03-olaga-forfoljelse":"9wnwu9","v15-family-aktenskapstvang":"11ma1f4","v15-family-barnaktenskapsbrott":"11ma1f4","v15-family-aktenskapsresebrott":"9d37v1","v15-family-aktenskapsresebrott-mot-barn":"9d37v1","v15-hedersfortryck":"1ip86ms","v03-olaga-tvang":"1juubgc","v03-grovt-olaga-tvang":"1cgf46h","v15-oskuldskontroll":"1919bqz","v15-intygande-av-sexuell-oskuld":"gh3rph","v03-olaga-hot":"11b8pnw","v03-grovt-olaga-hot":"skndef","v03-krankande-fotografering":"ip1cts","v03-olovlig-identitetsanvandning":"17n32yy","v03-olaga-integritetsintrang":"1wcj09b","v03-grovt-olaga-integritetsintrang":"5w2mhn","hemfridsbrott":"1igo4ky","grovt-hemfridsbrott":"bmzqyv","olaga-intrang":"1igo4ky","grovt-olaga-intrang":"bmzqyv","v15-uppmaning-till-sjalvmord":"1kbd8pp","v15-oaktsam-uppmaning-till-sjalvmord":"a2vtbx","psykiskt-vald":"4bxcxy","ofredande":"yfnzb1","v03-brytande-av-post-eller-telehemlighet":"oi7pjv","v03-intrang-i-forvar":"9n1fw","v03-olovlig-avlyssning":"15mh0fx","v15-brb4-9b":"1rh5e0w","v03-dataintrang":"1pir9ke","v03-grovt-dataintrang":"w8kcv1","bedrageri":"1n9dvm9","ringa-bedrageri":"wb3gqg","grovt-bedrageri":"29iy9v","v04-grovt-fordringsbedrageri":"2ehi9v","v05-olovlig-befattning-med-betalningsverktyg":"1yzd9nq","v05-grov-olovlig-befattning-med-betalningsverktyg":"meel3n","v04-foretagskapning":"n4e9ux","v03-utpressning":"1d9vou9","v04-ringa-utpressning":"1knvv4w","v03-grov-utpressning":"r2ai07","v03-ocker":"1qs45u4","v04-grovt-ocker":"1selgc9","v03-haleri":"1sini0s","v03-grovt-haleri":"xgfytc","v03-haleriforseelse":"1o67k5v","v04-utforselhaleri":"6z3roy","v04-grovt-utforselhaleri":"fagxme","v05-oredligt-forfarande":"d2098x","v05-svindleri":"140egj0","v05-ringa-svindleri":"v9my24","v05-grovt-svindleri":"5ffnzk","v05-ockerpantning":"9wc7s5","v03-valdtakt":"t3ar6n","v21-valdtakt-mindre-grovt":"1bz522t","v03-grov-valdtakt":"7rcrim","v03-oaktsam-valdtakt":"1lcvrx4","v03-sexuellt-overgrepp":"sdwdv3","v21-sexuellt-overgrepp-mindre-grovt":"1xnksg4","v03-grovt-sexuellt-overgrepp":"1w9uv61","v03-oaktsamt-sexuellt-overgrepp":"13mp1c3","v03-valdtakt-mot-barn":"swewmw","v03-grov-valdtakt-mot-barn":"1g5rev","v03-sexuellt-utnyttjande-av-barn":"1avxo8z","v03-sexuellt-overgrepp-mot-barn":"f3mlxb","v21-sexuellt-overgrepp-mot-barn-mindre-grovt":"1awrwtq","v04-grovt-sexuellt-overgrepp-mot-barn":"l2ihj9","v15-family-samlag-med-avkomling":"zsnaxu","v15-family-samlag-med-syskon":"zsmj7l","v03-utnyttjande-av-barn-for-sexuell-posering":"9mo0vt","v04-grovt-utnyttjande-av-barn-for-sexuell-posering":"1c74vd3","v04-utnyttjande-av-barn-genom-kop-av-sexuell-handling":"mfuuun","v21-utnyttjande-av-barn-kop-mindre-grovt":"15bjsua","v03-sexuellt-ofredande":"61s14p","v04-grovt-sexuellt-ofredande":"ul10tp","v04-sexuellt-ofredande-mot-barn":"1kpirb6","v04-grovt-sexuellt-ofredande-mot-barn":"ul10tp","v04-kontakt-for-att-traffa-ett-barn-i-sexuellt-syfte":"153nm0m","v03-kop-av-sexuell-tjanst":"117qsaq","v03-koppleri":"11nq54b","v03-grovt-koppleri":"yk0449","v03-fortal":"1lkayq1","v03-grovt-fortal":"1tiy6x9","v03-forolampning":"1u9oxni","v05-tvegifte":"1r1oico","v05-olovligt-ingaende-av-aktenskap":"1r1oico","v05-otillborligt-utverkande-av-samtycke-eller-tillstand-till-adoption-av-barn":"w78wim","v05-forvanskande-av-familjestallning":"1bdjho3","v05-egenmaktighet-med-barn":"ttnit1","v05-grov-egenmaktighet-med-barn":"1bu2k76","v03-forskingring":"1lcgypi","v03-ringa-forskingring":"h6z8k1","v03-grov-forskingring":"1kjxyur","v03-olovligt-forfogande":"86pvtz","v04-grovt-olovligt-forfogande":"az0hr1","v03-troloshet-mot-huvudman":"1caj18f","v03-grov-troloshet-mot-huvudman":"1auc2vg","v03-tagande-av-muta":"1am67lv","v03-givande-av-muta":"1jel1ht","v04-grovt-tagande-av-muta":"qp5go1","v04-grovt-givande-av-muta":"qp5go1","v03-handel-med-inflytande":"1x7ajjv","v04-vardslos-finansiering-av-mutbrott":"1rhuo9w","v15-beho-righetsmissbrk":"wt0t8f","v15-olovligt-brkande":"15ero3o","v15-grovt-olovligt-brkande":"kwvcxm","v15-yndo-rseelse":"1e2ntwr","v03-oredlighet-mot-borgenarer":"1k88w7y","v15-grov-oredlighet-mot-borgenarer":"u7fopu","v15-additional-forsvarande-av-konkurs-eller-exekutiv-forrattning":"1ezh9vx","v15-additional-grovt-forsvarande-av-konkurs-eller-exekutiv-forrattning":"f2m3ap","v03-vardsloshet-mot-borgenarer":"5tjyp5","v06-otillborligt-gynnande-av-borgenar":"5adyuf","v03-bokforingsbrott":"gmktiw","v03-grovt-bokforingsbrott":"ryh35y","v04-ringa-bokforingsbrott":"14fg7nc","v03-mordbrand":"1r2b1ty","v03-grov-mordbrand":"x1rfrd","v21-mordbrand-mindre-allvarligt":"dznvts","v21-allmanfarlig-odelaggelse-mindre-allvarligt":"106o2eo","v03-allmanfarlig-odelaggelse":"e876fq","v04-grov-allmanfarlig-odelaggelse":"1xpixzn","v03-sabotage":"hczav9","v03-grovt-sabotage":"1ilizjp","v15-additional-kapning":"1h5y23w","v15-additional-grov-kapning":"1w81m0a","v15-additional-grovt-sjo-eller-luftfartssabotage":"1w81m0a","v15-additional-sjo-eller-luftfartssabotage":"1h5y23w","v15-additional-flygplatssabotage":"nktsmg","v15-additional-grovt-flygplatssabotage":"1xi1iqu","v04-sabotage-mot-blaljusverksamhet":"1qt49hk","v04-grovt-sabotage-mot-blaljusverksamhet":"797ls6","v04-allmanfarlig-vardsloshet":"9qtl0q","v04-grovt-allmanfarlig-vardsloshet":"13w95wq","v05-spridande-av-gift-eller-smitta":"2680d2","v05-grovt-spridande-av-gift-eller-smitta":"i281p0","v05-forgoring":"154b7jr","v05-grov-forgoring":"2krl5a","v15-inventory-13-9":"2gk1oa","v06-underlatenhet-att-avvarja-allmanfara":"1knak9y","v03-urkundsforfalskning":"kudsyy","v03-ringa-urkundsforfalskning":"1plsdij","v03-grov-urkundsforfalskning":"1clhqyn","v03-brukande-av-falsk-urkund":"79zy5g","v05-hindrande-av-urkunds-bevisfunktion":"de9wy0","v05-signaturforfalskning":"a5prux","v05-penningforfalskning":"adn34n","v05-olovlig-befattning-med-falska-pengar":"if4z7b","v15-markesforfalskning":"fr489y","v15-forfalskning-av-fast-marke":"16mm14d","v15-olaga-spridande-av-efterbildning":"ncogz7","v03-mened":"gha3f4","v03-grov-mened":"90iz7v","v06-osann-partsutsaga":"1huad8z","v06-ovarsam-utsaga":"3b22wd","v05-falskt-atal":"1h3pu9h","v05-grovt-falskt-atal":"cu3mrl","v03-falsk-angivelse":"417lmx","v04-grov-falsk-angivelse":"llexh","v05-falsk-beskyllning":"1dnm09q","v05-bevisforvanskning":"1qlj630","v03-osann-forsakran":"11p2usa","v03-osant-intygande":"1p5flc4","v19-brukande-av-osann-urkund":"1p5flc4","v06-missbruk-av-urkund":"o0b22k","v06-missbruk-av-handling":"o0b22k","v05-fornekande-av-underskrift":"gts1pf","v15-cover-upplopp":"7ws7xv","v15-cover-valdsamt-upplopp":"1sg0xr0","v03-ohorsamhet-mot-ordningsmakten":"v6safb","v05-storande-av-forrattning-eller-av-allman-sammankomst":"12eq64a","v03-uppvigling":"1hp36we","v21-uppvigling-grovt":"bm52ya","v15-cover-involverande-av-en-underarig-i-brottslighet":"1qgqc7k","v03-hets-mot-folkgrupp":"ykavpj","v19-grov-hets-mot-folkgrupp":"1so5b4j","v03-olaga-diskriminering":"221jp1","v03-brott-mot-griftefrid":"14e9lbb","v04-grovt-gravfridsbrott":"1gqiurg","v03-barnpornografibrott":"19esv5c","v03-grovt-barnpornografibrott":"v8obp0","v15-cover-olaga-valdsskildring":"1o6gign","v06-otillatet-forfarande-med-pornografisk-bild":"7jqlr3","v03-djurplageri":"9h84fw","v03-grovt-djurplageri":"1yylksx","v06-falskt-larm":"ucxo1i","v06-missbruk-av-larmanordning":"6j8syo","v03-forargelsevackande-beteende":"1i3j7f","v05-uppror":"q3zma1","v15-cover-vapnat-hot-mot-laglig-ordning":"11ihqik","v15-cover-olovlig-karverksamhet":"1hsyfmo","v15-cover-brott-mot-medborgerlig-frihet":"1cmld8r","v15-cover-svikande-av-forsvarsplikt":"s681z4","v15-cover-hogforraderi":"nk4v89","v15-cover-krigsanstiftan":"xd30wf","v15-cover-troloshet-vid-forhandling-med-frammande-makt":"g9gc92","v15-cover-egenmaktighet-vid-forhandling-med-frammande-makt":"l6kmqr","v03-spioneri":"pqar7f","v03-grovt-spioneri":"shmzo8","v15-cover-utlandsspioneri":"1f94giz","v15-cover-grovt-utlandsspioneri":"jt9luv","v03-obehorig-befattning-med-hemlig-uppgift":"1jfeyxa","v15-cover-grov-obehorig-befattning-med-hemlig-uppgift":"yih4af","v15-vardsloshet-hemlig-uppgift":"v0l2f6","v15-cover-rojande-av-hemlig-uppgift-i-internationellt-samarbete":"vngy40","v15-cover-olovlig-underrattelseverksamhet-mot-sverige":"1glvcif","v15-cover-olovlig-underrattelseverksamhet-mot-frammande-makt":"lafttf","v15-cover-olovlig-underrattelseverksamhet-mot-person":"s11lat","v15-cover-olovlig-varvning":"1ni7367","v15-cover-tagande-av-utlandskt-understod":"1a95m5h","v03-tjanstefel":"1o3oc6v","v03-grovt-tjanstefel":"18e4lyo","v13-missbruk-offentlig-stallning":"3t8czs","v13-grovt-missbruk-offentlig-stallning":"1g92hy9","v03-brott-mot-tystnadsplikt":"7n9p87","v04-grovt-brott-mot-tystnadsplikt":"rue9ac","v15-war-lydnadsbrott":"1bqpjtn","v15-war-grovt-lydnadsbrott":"1n4nm4c","v15-war-olovlig-avvikelse-av-krigsman":"nn5b1d","v15-war-grov-olovlig-avvikelse-av-krigsman":"1ubi6k","v15-war-vald-eller-hot-mot-forman":"1s4979w","v15-war-grovt-vald-eller-hot-mot-forman":"1wyovmp","v15-war-samrore-med-fienden":"1f91nvn","v15-war-undergravande-av-stridsviljan":"sui44v","v15-war-forsummande-av-krigsforberedelse":"1b56pn2","v15-war-obehorig-kapitulation":"xyl0t3","v15-war-stridsforsumlighet":"bzhbs9","v15-war-tjanstebrott":"1x44aor","v15-inventory-22-1":"vso8n9","v15-war-landssvek":"11prbqd","v15-war-landsskadlig-vardsloshet":"d8957m","v15-inventory-22-5":"i1ejtm","v15-war-olovlig-befattning-med-kemiska-vapen":"1y2hxfj","v15-war-grov-olovlig-befattning-med-kemiska-vapen":"d4osc","v15-war-olovlig-befattning-med-minor":"1faq2ce","v15-war-grov-olovlig-befattning-med-minor":"140h0d7","v15-cover-myteri":"9x99fy","v15-cover-otillaten-utlamning-av-teknisk-upptagning":"mbyesm","v05-forledande-av-ungdom":"c7rkv0","v05-obefogat-atal":"1auouol","v04-obefogad-angivelse":"86iso9","v05-vardslos-beskyllning":"12qm40u","v19-vardslos-forsakran":"11p2usa","v05-underlatenhet-att-avvarja-rattsfel":"1fy8taw","v20-underlatenhet-att-avsloja-brott":"w66ud4"}};
 })();

@@ -1,0 +1,936 @@
+{
+ "kapitel": "BrB 20 kap.",
+ "register": "kallor/register-brb.json",
+ "gallrat": "2026-12-31",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till kapitlet. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst och därför inte använt i någon fråga. Bara avgöranden med status last får åberopas i frågorna.",
+ "fall": {
+  "ad/1996:21": {
+   "namn": "AD 1996 nr 21",
+   "lagrum": [
+    "20:1",
+    "20:3"
+   ],
+   "rubrik": "Sedan en polisman åtalats för viss gärning men åtalet ogillats på den grunden att gärningen inte var brottslig, avskedar arbetsgivaren polismannen enligt 11 kap. 2 § första meningen lagen (1976:600) om offentlig anställning (1976 års LOA) under åberopande av att gärningen utgjort grov tjänsteförseelse som visat att polismannen uppenbarligen var olämplig att inneha sin anställning. - Fråga huruvida",
+   "status": "olast"
+  },
+  "ad/1998:107": {
+   "namn": "AD 1998 nr 107",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Fråga om en kommun har haft saklig grund för uppsägning av en trafikövervakare. I målet uppkommer särskilt frågan om betydelsen av att kommunen vidtog uppsägningen utan att dessförinnan ha klargjort för trafikövervakaren att han enligt kommunens mening inte skötte sina arbetsuppgifter på ett tillfredsställande sätt och att han måste ändra sitt beteende.",
+   "status": "olast"
+  },
+  "ad/2000:14": {
+   "namn": "AD 2000 nr 14",
+   "lagrum": [
+    "20:1",
+    "20:3"
+   ],
+   "rubrik": "Fråga om det förelegat laglig grund för avskedande av en polisman som bl.a. dömts för brott mot tystnadsplikt.",
+   "status": "olast"
+  },
+  "ad/2009:41": {
+   "namn": "AD 2009 nr 41",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Fråga om en kommun har haft saklig grund för att säga upp en biståndshandläggare som påstås ha haft samarbetsproblem samt ha handlagt biståndsärenden felaktigt. Arbetsdomstolen finner att uppsägningen inte var sakligt grundad därför att kommunen inte har fullgjort sin omplaceringsskyldighet.",
+   "status": "olast"
+  },
+  "hfd/2026:19": {
+   "namn": "HFD 2026 ref. 19",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "En regions beslut att inom ramen för ett valfrihetssystem och i enlighet med ingånget avtal ta ut ett vite från en leverantör utgör inte myndighetsutövning mot enskild.",
+   "status": "olast"
+  },
+  "nja/1982s143": {
+   "namn": "NJA 1982 s. 143",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Försök till olaga tvång som är grovt? 4 kap 4 och 10 §§ BrB. - Tillika fråga om tillämpning av 33 kap 9 § BrB.",
+   "status": "olast"
+  },
+  "nja/1984s80": {
+   "namn": "NJA 1984 s. 80",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Underlåtenhet av domare att lämna underrättelse om begånget fel från domstolens sida har ansetts ej utgöra myndighetsutövning och därför inte kunna medföra straffansvar enligt 20 kap 1 § BrB. På motsvarande sätt har bedömts meddelande till parterna om ifrågasatt rättelse enligt 17 kap 15 § RB. Fråga också huruvida visst handläggningsfel - företagande av tvistemål till omedelbar huvudförhandling i ",
+   "status": "olast"
+  },
+  "nja/1985s502": {
+   "namn": "NJA 1985 s. 502",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Fråga om oriktig myndighetsutövning har medfört förfång som ej är ringa. 20 kap 1 § BrB.",
+   "status": "olast"
+  },
+  "nja/1987s215": {
+   "namn": "NJA 1987 s. 215",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Fråga huruvida hos polismyndighet anställda stämningsmän, vilka vid sidan av tjänsten mot betalning utfört för myndigheten avsedda delgivningsuppdrag, gjort sig skyldiga till brott. Trolöshet mot huvudman eller myndighetsmissbruk?",
+   "status": "olast"
+  },
+  "nja/1988s26": {
+   "namn": "NJA 1988 s. 26",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Sedan fullmäktige i en kommun beslutat att lämna ekonomiskt stöd åt ett enskilt företag genom köp av en maskin, förordnade KammarR:n efter överklagande att beslutet tills vidare inte skulle gälla. Kommunstyrelsen beslöt trots detta att godkänna avtal angående köpet. I mål om ansvar för myndighetsmissbruk, alternativt vårdslös myndighetsutövning, har kommunstyrelsens förfarande ansetts inte utgöra ",
+   "status": "olast"
+  },
+  "nja/1988s665": {
+   "namn": "NJA 1988 s. 665",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Åklagare yrkade ansvar å två polismän för vårdslös myndighetsutövning, bestående däri att de provocerat andra personer att begå narkotikabrott. HovR:n dömde polismännen för anstiftan av och medhjälp till narkotikabrott. Med hänsyn till det sätt på vilket åklagaren bestämt sin talan har HovR:n inte ägt att till prövning uppta frågan, om polismännen gjort sig skyldiga till medverkan till narkotikabr",
+   "status": "olast"
+  },
+  "nja/1990s542": {
+   "namn": "NJA 1990 s. 542",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Fråga om vårdslös myndighetsutövning vid häktningsbeslut.",
+   "status": "olast"
+  },
+  "nja/1992s310": {
+   "namn": "NJA 1992 s. 310",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Tjänstefel av vakthavande polisbefäl genom bristfällig kontroll över frihetsberövande.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Vakthavande polisbefäl brast av oaktsamhet i kontrollen över frihetsberövanden; en anhållen blev kvar ett dygn i stället för att friges efter tre timmar: tjänstefel, inte ringa."
+  },
+  "nja/1992s555": {
+   "namn": "NJA 1992 s. 555",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Fråga om tjänstefel vid beslut om förtida omhändertagande enligt 9 kap 10 § 2 st RB.",
+   "status": "olast"
+  },
+  "nja/1992s812": {
+   "namn": "NJA 1992 s. 812",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Fråga vid åtal för tjänstefel om gärningen är att anse som ringa.",
+   "status": "olast"
+  },
+  "nja/1992s838": {
+   "namn": "NJA 1992 s. 838",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Tjänstefel av vakthavande polisbefäl genom bristfällig handläggning av frihetsberövande.",
+   "status": "olast"
+  },
+  "nja/1993s216": {
+   "namn": "NJA 1993 s. 216",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Dröjsmål med att lämna ut allmän handling har inte medfört ansvar, då det berott på förbiseende och ingen sådan omständighet förelegat som talat för att ändå döma till ansvar.",
+   "status": "olast"
+  },
+  "nja/1993s360": {
+   "namn": "NJA 1993 s. 360",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Frågor i mål angående ansvar för tjänstefel om det funnits lagligt stöd för polismans beslut om frihetsberövande av personer som hämtats eller medtagits till förhör (I och II) resp om omhändertagande enligt 13 § polislagen (III).",
+   "status": "olast"
+  },
+  "nja/1994s108": {
+   "namn": "NJA 1994 s. 108",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "En präst, som vigt en senildement person, har med hänsyn till omständigheterna ansetts inte böra fällas till ansvar för tjänstefel.",
+   "status": "olast"
+  },
+  "nja/1994s304": {
+   "namn": "NJA 1994 s. 304",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Tjänstefel av domare i hovrätt genom förverkande utan laglig grund av villkorligt medgiven frihet.",
+   "status": "olast"
+  },
+  "nja/1994s325": {
+   "namn": "NJA 1994 s. 325",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "I mål mot en polisinspektör angående ansvar för tjänstefel uppkommer fråga, om polisinspektörens handlande skett vid myndighetsutövning. - Dessutom fråga, om tjänstefel varit grovt. 20 kap 1 § BrB, 9 § polislagen (1984:387)",
+   "status": "olast"
+  },
+  "nja/1996s237": {
+   "namn": "NJA 1996 s. 237",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Fråga om ansvar för tjänstefel för domare sedan rätten självmant tagit upp och prövat fråga om häktning i anledning av en gärning för vilken åtal ännu inte hade väckts. 20 kap 1 § BrB och 24 kap 17 § RB.",
+   "status": "olast"
+  },
+  "nja/1996s307": {
+   "namn": "NJA 1996 s. 307",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Domare i tingsrätt, vilken av oaktsamhet underlåtit att förordna att ett fängelsestraff till viss tid skulle anses verkställt i anstalt, har åtalats för tjänstefel. Fråga om gärningen är att anse som ringa.",
+   "status": "olast"
+  },
+  "nja/1996s343": {
+   "namn": "NJA 1996 s. 343",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Fråga huruvida det är uppenbart att talan är ogrundad och, då denna fråga besvarats nekande, huruvida målet, som avgjorts utan att stämning utfärdats, skall återförvisas till TR:n. 47 kap 5 § och 51 kap 28 § RB.",
+   "status": "olast"
+  },
+  "nja/1996s806": {
+   "namn": "NJA 1996 s. 806",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Tjänstefel. Domare i HovR har bifallit talan enligt 28 kap 8 § BrB om undanröjande av skyddstillsyn och dömt till fängelse. Härvid har de av oaktsamhet underlåtit att förordna om att fängelsestraffet till viss tid skulle anses verkställt i anstalt. Fråga om gärningen är att anse som ringa. 20 kap 1 § 1 st BrB.",
+   "status": "olast"
+  },
+  "nja/1997s186": {
+   "namn": "NJA 1997 s. 186",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Domare i hovrätt som av oaktsamhet förordnat om häktning utan laglig grund har åtalats för tjänstefel. Fråga om gärningen är att anse som ringa.",
+   "status": "olast"
+  },
+  "nja/1997s368": {
+   "namn": "NJA 1997 s. 368",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Fråga om ansvar för tjänstefel på grund av underlåtenhet att hålla omhäktningsförhandling. 20 kap 1 § BrB och 24 kap 18 § 3 st RB.",
+   "status": "olast"
+  },
+  "nja/2001s35": {
+   "namn": "NJA 2001 s. 35",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Fråga om ansvar för tjänstefel av domare som bl.a. dröjt med att färdigställa tidigare avkunnade domar. Dessutom fråga om tillämpning av artikel 6 i Europakonventionen om de mänskliga rättigheterna angående rätten till en rättegång inom skälig tid.",
+   "status": "olast"
+  },
+  "nja/2001s813": {
+   "namn": "NJA 2001 s. 813",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Fråga om en nämndeman, som åtalats för brott mot tystnadsplikt, har begått brottet i utövningen av uppdraget och om åtalet därför skall väckas omedelbart i hovrätt. 2 kap. 2 § första stycket rättegångsbalken.",
+   "status": "olast"
+  },
+  "nja/2002s188": {
+   "namn": "NJA 2002 s. 188",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Fråga om ansvar för tjänstefel med anledning av oriktig avhysning på grund av dom som inte vunnit laga kraft.",
+   "status": "olast"
+  },
+  "nja/2002s336": {
+   "namn": "NJA 2002 s. 336",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Fråga om ansvar för tjänstefel av domare.",
+   "status": "olast"
+  },
+  "nja/2002s342": {
+   "namn": "NJA 2002 s. 342",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Åtal har beträffande häktad väckts endast för andra brott än som låg till grund för beslutet om häktning. Fråga om ansvar för tjänstefel av åklagare respektive domare som inte hävt häktningsbeslutet.",
+   "status": "olast"
+  },
+  "nja/2003s291": {
+   "namn": "NJA 2003 s. 291",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Fråga om ansvar för tjänstefel av domare som, efter att åtal väckts för misshandel av normalgraden, dömt för ringa misshandelsbrott till dagsböter trots att det brottet var preskriberat.",
+   "status": "olast"
+  },
+  "nja/2004s164": {
+   "namn": "NJA 2004 s. 164",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Fråga om ansvar för tjänstefel för domare som utan laglig grund har förklarat villkorligt medgiven frihet förverkad.",
+   "status": "olast"
+  },
+  "nja/2005s385": {
+   "namn": "NJA 2005 s. 385",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Fråga om ansvar för tjänstefel för polisintendent som har beslutat om avlägsnande enligt 13 c § polislagen (1984:387).",
+   "status": "olast"
+  },
+  "nja/2006s145": {
+   "namn": "NJA 2006 s. 145",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Fråga om en polis gjort sig skyldig till vapenbrott och brott mot lagen (1988:868) om brandfarliga och explosiva varor, alternativt tjänstefel, med avseende på vapen och explosiva varor som han haft hand om i tjänsten.",
+   "status": "olast"
+  },
+  "nja/2008/not/40": {
+   "namn": "NJA 2008 not 40",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "M.K. och M.K.R. mot M.G. angående grovt tjänstefel alternativt tjänstefel m.m.",
+   "status": "olast"
+  },
+  "nja/2008s470": {
+   "namn": "NJA 2008 s. 470",
+   "lagrum": [
+    "20:1",
+    "20:5"
+   ],
+   "rubrik": "Åklagare har ansetts behörig att åtala polisman för förolämpning när åklagaren påstått att polismannen genom gärningen åsidosatt vad som ålegat honom vid utövningen av tjänsten. 20 kap. 5 § första stycket brottsbalken.",
+   "status": "olast"
+  },
+  "nja/2008s567": {
+   "namn": "NJA 2008 s. 567",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Fängelse i straffskalan för tjänstefel enligt 20 kap. 1 § brottsbalken har inte ansetts förutsätta att de normer som beaktas vid bedömningen om den tilltalade har åsidosatt vad som gäller för uppgiften har beslutats i den ordning som enligt regeringsformen gäller för straffbestämmelser med fängelsepåföljd.",
+   "status": "olast"
+  },
+  "nja/2010/not/7": {
+   "namn": "NJA 2010 not 7",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "C.N. mot M.J. angående tillstånd till prövning i hovrätt av mål om fordran.",
+   "status": "olast"
+  },
+  "nja/2011/not/24": {
+   "namn": "NJA 2011 not 24",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "P.S. mot Riksåklagaren angående tjänstefel.",
+   "status": "olast"
+  },
+  "nja/2012/not/40": {
+   "namn": "NJA 2012 not 40",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "T.B. mot Riksåklagaren angående tjänstefel.",
+   "status": "olast"
+  },
+  "nja/2012s307": {
+   "namn": "Trafikinspektörens mutbrott (NJA 2012 s. 307)",
+   "lagrum": [
+    "20:1",
+    "20:2"
+   ],
+   "rubrik": "Brottsrubricering och påföljd i mål om mutbrott och bestickning.",
+   "status": "olast"
+  },
+  "nja/2013s336": {
+   "namn": "NJA 2013 s. 336",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "En polis som planerade en prejning genom trängning utan att dessförinnan rapportera det till vakthavande befäl har dömts för tjänstefel.",
+   "status": "olast"
+  },
+  "nja/2014s910": {
+   "namn": "NJA 2014 s. 910",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "En anmälan enligt 14 kap. 1 § socialtjänstlagen (orosanmälan) från en förskola eller från den som är verksam där sker vid myndighetsutövning.",
+   "status": "olast"
+  },
+  "nja/2016s453": {
+   "namn": "NJA 2016 s. 453",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "En åklagare och en domare som inte uppmärksammade att förutsättningar för häktning inte längre förelåg har dömts för tjänstefel.",
+   "status": "olast"
+  },
+  "nja/2017s491": {
+   "namn": "Polishunden (NJA 2017 s. 491)",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Tjänstefel. Fråga om en polisman av oaktsamhet har åsidosatt vad som gällde för uppgiften när han använt tjänstehund för att stoppa en misstänkt som flyr från brottsplatsen.",
+   "status": "olast"
+  },
+  "nja/2017s842": {
+   "namn": "96-timmarsfristen (NJA 2017 s. 842)",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Tjänstefel. Domare har ansetts skyldig att, när den s.k. 96-timmarsfristen överskridits, initiera att anhållningsbeslut hävs. Något felaktigt frihetsberövande har dock inte ansetts föreligga sedan häktningsförhandling hållits och beslut om häktning meddelats.",
+   "status": "olast"
+  },
+  "nja/2021s83": {
+   "namn": "Lagmannens ansvar (NJA 2021 s. 83)",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "En tingsrättslagman har dömts för tjänstefel på grund av sin underlåtenhet att vidta åtgärder för att komma till rätta med en rådmans långsamma handläggning av mål.",
+   "status": "olast"
+  },
+  "nja/2023s446": {
+   "namn": "Strängnäs Resecentrum (NJA 2023 s. 446)",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Enbart det förhållandet att en polis vid genomförande av en kroppsvisitation har möjlighet att se intima delar av den utsatte personens kropp innebär inte att det blir fråga om en kroppsbesiktning.",
+   "status": "olast"
+  },
+  "nja/2025s1037": {
+   "namn": "Polisingripandet I -II (NJA 2025 s. 1037)",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Fråga om när en polisman ska anses ha åsidosatt vad som gäller för uppgiften såvitt avser rapporteringsskyldighet (I) respektive förföljande av tvåhjuligt motorfordon (II). Tillika fråga om när en gärning som utgör tjänstefel ska anses som ringa.",
+   "status": "olast"
+  },
+  "nja/2025s1114": {
+   "namn": "Bilbesiktarens mutbrott (NJA 2025 s. 1114)",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Tagande av muta i samband med bilbesiktning har bedömts som grovt brott.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Besiktningstekniker tog vid 13 tillfällen emot 500–4 000 kr för att godkänna bilar som inte besiktats. Myndighetsutövning med självständig beslutanderätt av betydelse för trafiksäkerheten = särskilt ansvarsfull ställning; viss systematik: grovt tagande av muta trots låga belopp."
+  },
+  "ra/1993:38": {
+   "namn": "RÅ 1993 ref. 38",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Enligt 2 kap 12 § lagen (1988:950) om kulturminnen m.m. får länsstyrelsen lämna tillstånd till ingrepp i fast fornlämning. Som villkor för sådant tillstånd får länsstyrelsen ställa upp skäliga krav på särskild undersökning för att dokumentera fornlämningen. Av 2 kap. 8 § lagen framgår att länsstyrelsen eller Riksantikvarieämbetet och Statens historiska muséer (RAÄ) får utföra sådan undersökning. N",
+   "status": "olast"
+  },
+  "ra/2003:99": {
+   "namn": "RÅ 2003 ref. 99",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "En kommun har inte ansetts skattskyldig till mervärdesskatt för tillhandahållande av parkeringsplatser på gatumark mot avgift. Förhandsbesked angående mervärdesskatt.",
+   "status": "olast"
+  },
+  "rh/1993:45": {
+   "namn": "RH 1993:45",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "En polischef fattade efter föredragning i telefon beslut om avvisning av en \"koreansk\" familj utan att förvissa sig om huruvida utlänningarna, vilka var medborgare i Republiken Korea, kom från ett land för vars medborgare gällde viseringsplikt. Underlåtenheten har bedömts som ett ej ringa tjänstefel.",
+   "status": "olast"
+  },
+  "rh/1994:70": {
+   "namn": "RH 1994:70",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Fråga om polisman handlat vid myndighetsutövning.",
+   "status": "olast"
+  },
+  "rh/1994:86": {
+   "namn": "RH 1994:86",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "En häktad person har skadats till döds under biltransport inom kriminalvården. Det har befunnits att transportledare, transportförare och bilförare gjort sig skyldiga till tjänstefel.",
+   "status": "olast"
+  },
+  "rh/1995:144": {
+   "namn": "RH 1995:144",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Polisman, som åsidosatt föreskrifter om tillsyn av omhändertagna, har dömts för tjänstefel. Fråga om tillämpningsföreskrifternas grundlagsenlighet samt huruvida fullgörandet av tillsynen krävde att polismannen gick in i cellen till den omhändertagne.",
+   "status": "olast"
+  },
+  "rh/1996:133": {
+   "namn": "RH 1996:133",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Straffansvar för dataintrång är uteslutet om gärningen i fråga är belagd med straff i brottsbalken.",
+   "status": "olast"
+  },
+  "rh/1996:24": {
+   "namn": "RH 1996:24",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "En polisman ingrep tillsammans med en kollega mot en person, som hade gjort sig skyldig till olaga intrång, genom att med bil föra bort denne en längre sträcka från platsen för brottet. Polismannen, som liksom kollegan hade dömts av tingsrätten för olaga frihetsberövande, dömdes av hovrätten för tjänstefel. Även fråga om tillämpningen av 51 kap. 23 a § beträffande kollegan.",
+   "status": "olast"
+  },
+  "rh/1997:117": {
+   "namn": "RH 1997:117",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Fråga om nyttjande av tjänstebil för privata körningar har varit att betrakta som olovligt brukande har besvarats nekande, eftersom det varit förutsatt att bilen skulle kunna nyttjas som en förmånsbil och det inte förelegat uppsåt att använda den olovligt.",
+   "status": "olast"
+  },
+  "rh/1997:23": {
+   "namn": "RH 1997:23",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Tingsfiskal som utan laglig grund förverkat villkorligt medgiven frihet har dömts för tjänstefel. Underlåtenhet att i samma mål förordna att det ådömda fängelsestraffet till en dag skulle anses verkställt i anstalt har - då oaktsamheten bedömts som ringa - inte föranlett ansvar för tjänstefel.",
+   "status": "olast"
+  },
+  "rh/1997:73": {
+   "namn": "RH 1997:73",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Vid verkställighet av polismyndighets beslut om omhändertagande enligt lagen (1991:1128) om psykiatrisk tvångsvård har polisens insatschef beslutat sätta in tårgas. Insatschefen har dömts för tjänstefel.",
+   "status": "olast"
+  },
+  "rh/2000:90": {
+   "namn": "RH 2000:90",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Tjänstefel eller dataintrång? Även fråga om beviskrav.",
+   "status": "olast"
+  },
+  "rh/2003:45": {
+   "namn": "RH 2003:45",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "En vårdare på ett häkte har på begäran av en intagen, som varit underkastad restriktioner, ringt ett telefonsamtal. Fråga om gärningen är att anse som ringa och därför inte skall föranleda ansvar.",
+   "status": "olast"
+  },
+  "rh/2004:42": {
+   "namn": "RH 2004:42",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Underlåtenhet av ordningsvakt att rapportera ett fall av misstänkt misshandel, som han fått kännedom om, till polisen i enlighet med bestämmelsen i 4 § ordningsvaktsförordningen har ansetts vara tjänstefel. Brottet bedömdes dock som ringa och åtalet ogillades.",
+   "status": "olast"
+  },
+  "rh/2007:31": {
+   "namn": "RH 2007:31",
+   "lagrum": [
+    "20:1",
+    "20:3"
+   ],
+   "rubrik": "Fråga om styrelseordförande, rektor och avdelningschef vid universitet har gjort sig skyldiga till tjänstefel vid handläggning av ärenden om utlämnande av allmän handling.",
+   "status": "olast"
+  },
+  "rh/2007:40": {
+   "namn": "RH 2007:40",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Polisens förföljande av en personbil slutade med att personbilen kolliderade med ett träd och en person avled. K.H., som tjänstgjorde som befäl vid Polismyndighetens i Skåne länskommunikationscentral (LKC) vid tiden för händelsen och som beslutat att förföljandet skulle fortsätta, åtalades för tjänstefel. Tingsrätten ogillade åtalet. Hovrätten fastställde tingsrättens domslut och uttalade att det ",
+   "status": "olast"
+  },
+  "rh/2007:46": {
+   "namn": "RH 2007:46",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "En tilltalad som dömts till ett kortvarigt fängelsestraff jämte utvisning har suttit frihetsberövad på häkte utan laga grund. Fråga om polismästare gjort sig skyldig till tjänstefel genom att underlåta att meddela ett förvarsbeslut beträffande den tilltalade och/eller genom att underlåta att försätta denne på fri fot.",
+   "status": "olast"
+  },
+  "rh/2007:51": {
+   "namn": "RH 2007:51",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "En polisman har under tjänstetid och iklädd polisuniform ställt frågor om sin sons stulna cykel till personer som han mött. Han har även besökt ett klassrum i en skola, i vilket undervisning pågick, och frågat skolbarnen om cykeln. Polismannen har ansetts ha inlett och ägnat sig åt förundersökning genom de av honom vidtagna spaningsåtgärderna. Han var dock inte behörig att vidta förundersökningsåt",
+   "status": "olast"
+  },
+  "rh/2008:51": {
+   "namn": "RH 2008:51",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Överförmyndare har godkänt årsräkning från god man avseende godmanskap enligt 11 kap. 4 § föräldrabalken. Av årsräkningen framgick förekomsten av vissa penninggåvor i strid med föräldrabalkens bestämmelser. Då gärningen inte varit att anse som ringa har överförmyndaren dömts för tjänstefel.",
+   "status": "olast"
+  },
+  "rh/2008:62": {
+   "namn": "RH 2008:62",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "En ledamot i en socialnämnd har i samband med beslut om yttrande till en tingsrätt i två adoptionsärenden röstat och reserverat sig emot majoritetens beslut att tillstyrka adoptionerna. Hennes ställningstaganden har delvis grundats på att det rört sig om två föräldrar av samma kön. Fråga om de sökande genom ledamotens ställningstaganden blivit utsatta för direkt diskriminering eller trakasserier e",
+   "status": "olast"
+  },
+  "rh/2010:57": {
+   "namn": "RH 2010:57",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Hittegodslagen har inte ansetts vara tillämplig på en båt som legat på en uppläggningsplats för båtar i anslutning till en båthamn. Ett enskilt anspråk har ansetts kunna bifallas, trots att det förts utan annan grund än åtal för bl.a. tjänstefel och åtalet ogillats.",
+   "status": "olast"
+  },
+  "rh/2011:27": {
+   "namn": "RH 2011:27",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Ansvar för tjänstefel för en chef inom socialtjänsten som, vid tillämpning av lagen om vård av missbrukare i vissa fall, för sent inlett utredning och för sent vidtagit åtgärder för ett omedelbart omhändertagande av en man med tungt narkotikamissbruk.",
+   "status": "olast"
+  },
+  "rh/2011:31": {
+   "namn": "RH 2011:31",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Förare av polisbil, som dagtid på gator i centrala Stockholm med påslagna sirener och blåljus förföljt en undflyende personbil, har åtalats för tjänstefel. Handlandet, som bedömts innefatta viss oaktsamhet, har befunnits utgöra en gärning som är att anse som ringa varför åtalet ogillats.",
+   "status": "olast"
+  },
+  "rh/2025:12": {
+   "namn": "RH 2025:12",
+   "lagrum": [
+    "20:1"
+   ],
+   "rubrik": "Hovrätten har ogillat ett åtal för tjänstefel mot en polisman som under ledig tid underlåtit att träda i tjänst för att ingripa mot sin sambo med anledning av misstanke om grovt rattfylleri.",
+   "status": "olast"
+  },
+  "ad/2001:24": {
+   "namn": "AD 2001 nr 24",
+   "lagrum": [
+    "20:2"
+   ],
+   "rubrik": "En kommun avskedade ett vid hemtjänsten anställt vårdbiträde som inte informerat arbetsgivaren om att en vårdtagare, för vilken hon var kontaktperson, upprättat ett testamente till förmån för henne. Fråga om det förelegat grund för avskedandet.",
+   "status": "olast"
+  },
+  "ad/2010:50": {
+   "namn": "AD 2010 nr 50",
+   "lagrum": [
+    "20:2"
+   ],
+   "rubrik": "Under pågående skadereglering har en gruppchef vid ett försäkringsbolag köpt en skoter till rabatterat pris av försäkringstagaren, ett företag som bl.a. säljer motorfordon. Fråga om förfarandet har utgjort grund för avskedande med hänsyn till den anställdes allmänna lojalitetsplikt mot arbetsgivaren samt försäkringsbolagets interna etiska regler. Arbetsdomstolen har funnit att det inte visats att ",
+   "status": "olast"
+  },
+  "nja/1981s1174": {
+   "namn": "NJA 1981 s. 1174",
+   "lagrum": [
+    "20:2"
+   ],
+   "rubrik": "Ett byggföretag inbjöd några förtroendemän och tjänstemän i en kommun i Skåne att företa en studieresa till Stockholm för att studera ett byggprojekt med olika lösningar för energi- och värmeförsörjning av bostadshus. Resan bekostades av byggföretaget och omfattade en och en halv dag med övernattning i Stockholm samt lunch och middag. Frågor om ansvar för besticknings- och mutbrott.",
+   "status": "olast"
+  },
+  "nja/1981s477": {
+   "namn": "NJA 1981 s. 477",
+   "lagrum": [
+    "20:2"
+   ],
+   "rubrik": "Fråga om mutbrotts- och bestickningsansvar för julgåvor som en företagare lämnat kommunala tjänstemän.",
+   "status": "olast"
+  },
+  "nja/1985s477": {
+   "namn": "NJA 1985 s. 477",
+   "lagrum": [
+    "20:2"
+   ],
+   "rubrik": "Föreståndaren för ett servicehus medverkade till att en i huset boende person upprättade testamente till hennes förmån och mottog den testamenterade egendomen, sedan testator avlidit. Mutbrott har ansetts föreligga.",
+   "status": "olast"
+  },
+  "nja/1987s604": {
+   "namn": "NJA 1987 s. 604",
+   "lagrum": [
+    "20:2"
+   ],
+   "rubrik": "En äldre man testamenterade sin fädernegård och övrig egendom till ett vårdbiträde, som utfört hemtjänst åt honom. Sedan han avlidit, tog vårdbiträdet emot den testamenterade egendomen. I mål mot henne om ansvar för mutbrott har det, med hänsyn till den utredning som förekommit om den särskilda bakgrunden till testamentet, inte ansetts visat att hon tagit emot egendomen såsom belöning i den mening",
+   "status": "olast"
+  },
+  "nja/1988s696": {
+   "namn": "NJA 1988 s. 696",
+   "lagrum": [
+    "20:2"
+   ],
+   "rubrik": "En person, som åtalats för mutbrott på den grund att han tagit emot viss testamenterad egendom, hade dessförinnan rådfrågat en advokat, som inte hade funnit något rättsligt hinder mot mottagandet. Försvararjäv enligt 21 kap 3 § 3 st RB har ansetts föreligga, när samme advokat uppträdde som den tilltalades ombud i brottmålsprocessen.",
+   "status": "olast"
+  },
+  "nja/1998s228": {
+   "namn": "NJA 1998 s. 228",
+   "lagrum": [
+    "20:2"
+   ],
+   "rubrik": "Fråga om jäv enligt 4 kap 13 § 10 RB.",
+   "status": "olast"
+  },
+  "nja/2008s705": {
+   "namn": "Älgjakten (NJA 2008 s. 705)",
+   "lagrum": [
+    "20:2"
+   ],
+   "rubrik": "Verkställande direktören i ett skogsbolag inbjöd en landshövding att delta i älgjakt. Jakten pågick under en och en halv dag och bolaget bekostade övernattning i en jaktvilla, två middagar samt en lunch i fält. Fråga om ansvar för mutbrott och bestickning.",
+   "status": "olast"
+  },
+  "nja/2008s812": {
+   "namn": "NJA 2008 s. 812",
+   "lagrum": [
+    "20:2"
+   ],
+   "rubrik": "Besiktningsman vid Svensk Bilprovning har av anställda vid bilföretag som regelbundet besiktigade fordon vid bilprovningen dels fått alkoholdrycker i gåva, dels fått köpa i Tyskland inhandlad alkohol till inköpspris eller något högre pris och fått alkoholen levererad till sig. Fråga om förfarandet utgjort lämnande och mottagande av otillbörlig belöning i den mening som avses i bestämmelserna i 17 ",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Besiktningsman fick whisky i gåva och fick köpa billig alkohol levererad av anställda vid bilföretag som regelbundet besiktade hos honom. Upprepat, sambandet grundat i tjänsten, myndighetsutövning: otillbörlig belöning (mutbrott respektive bestickning)."
+  },
+  "nja/2009s751": {
+   "namn": "NJA 2009 s. 751",
+   "lagrum": [
+    "20:2"
+   ],
+   "rubrik": "En person har till sin fars offentlige försvarare överlämnat en gåva. Fråga om bestickning och mutbrott.",
+   "status": "olast"
+  },
+  "nja/2012s826": {
+   "namn": "Företagsboten och fängelsestraffet (NJA 2012 s. 826)",
+   "lagrum": [
+    "20:2",
+    "20:3"
+   ],
+   "rubrik": "1. En person har tagit ut pengar från ett bolags konto och förmedlat dessa vidare till bolagets ledning, som underlät att bokföra transaktionerna. Personen har inte genom sitt förfarande ansetts främja bokföringsbrottet.2. När ett brott som kan ligga till grund för ett beslut om företagsbot har begåtts av en enskild näringsidkare och föranleder fängelse bör den straffrättsliga påföljden kunna ges ",
+   "status": "olast"
+  },
+  "nja/2019s611": {
+   "namn": "NJA 2019 s. 611",
+   "lagrum": [
+    "20:2"
+   ],
+   "rubrik": "Utlämning för lagföring. Hinder mot utlämning till Kina har ansetts föreligga enligt 7 § utlämningslagen. En utlämning till Kina har också ansetts vara oförenlig med artiklarna 2, 3 och 6 i Europakonventionen.",
+   "status": "olast"
+  },
+  "nja/2020s241": {
+   "namn": "Musikmiddagarna (NJA 2020 s. 241)",
+   "lagrum": [
+    "20:2"
+   ],
+   "rubrik": "Straffansvaret för givande och tagande av muta ska avgränsas till handlingar som klart ligger utanför gränsen för det godtagbara och grundas på en helhetsbedömning av om en förmån är otillbörlig.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Musikmiddagarna: bara slutet läst. Middagarna var inte otillbörliga förmåner."
+  },
+  "rh/1993:74": {
+   "namn": "RH 1993:74",
+   "lagrum": [
+    "20:2"
+   ],
+   "rubrik": "A, kommunalråd, och B, anställd i ett av kommunen helägt aktiebolag, har i sin tjänsteutövning bjudits på utlandsresor av ett företag. A:s resa har ansetts som en otillbörlig förmån i den mening som avses i 20 kap. 2 § brottsbalken. B har i förevarande sammanhang ansetts vara att betrakta som offentlig funktionär. Åtalet mot B har dock ogillats, eftersom det inte blivit styrkt, att B varit införst",
+   "status": "olast"
+  },
+  "rh/1995:99": {
+   "namn": "RH 1995:99",
+   "lagrum": [
+    "20:2"
+   ],
+   "rubrik": "Det har inte ansetts att en person, som kandiderade för uppdrag som riksdagsledamot, gjort sig skyldig till mutbrott genom att erbjuda ett tjugotal företag konsulttjänster under kommande mandatperiod avseende politisk information, rådgivning och service mot viss närmare angiven ersättning eller genom att, sedan han valts till riksdagsledamot, under mandatperioden mot ersättning utföra sådana tjäns",
+   "status": "olast"
+  },
+  "rh/1996:30": {
+   "namn": "RH 1996:30",
+   "lagrum": [
+    "20:2"
+   ],
+   "rubrik": "Fråga om påföljd - fängelse eller villkorlig dom - för bestickning och mutbrott. Även fråga om huruvida mutbrottet var att anse som grovt.",
+   "status": "olast"
+  },
+  "rh/1997:33": {
+   "namn": "RH 1997:33",
+   "lagrum": [
+    "20:2"
+   ],
+   "rubrik": "Det har inte ansetts att fyra personer, som varit kommunala befattningshavare, gjort sig skyldiga till mutbrott genom att under pågående upphandlingsförfarande låta sig bjudas på lunch, middag och inträdesbiljett till VM-tävlingar i friidrott 1995 i Göteborg av ett företag som lämnat anbud till kommunen. Även fråga om ansvar för bestickning.",
+   "status": "olast"
+  },
+  "rh/1997:43": {
+   "namn": "RH 1997:43",
+   "lagrum": [
+    "20:2"
+   ],
+   "rubrik": "Fråga om påföljd - fängelse eller villkorlig dom - för bestickning och mutbrott; tillika fråga om mutbrottet var att anse som grovt.",
+   "status": "olast"
+  },
+  "rh/2009:16": {
+   "namn": "RH 2009:16",
+   "lagrum": [
+    "20:2"
+   ],
+   "rubrik": "Läkare lät samla in pengar från leverantörsföretag för personalresa. Dömda för mutbrott. Även fråga om ansvar för bestickning.",
+   "status": "olast"
+  },
+  "rh/2010:5": {
+   "namn": "RH 2010:5",
+   "lagrum": [
+    "20:2"
+   ],
+   "rubrik": "Förhållandet mellan en journalist/jurist och ett mediabolag har reglerats genom ett avtal som betecknats Uppdragsavtal. Journalisten/juristen har inte ansetts som arbetstagare i den mening som avses i 20 kap. 2 § första stycket brottsbalken. Åtal för mutbrott har därför ogillats redan på den grunden.",
+   "status": "olast"
+  },
+  "rh/2012:6": {
+   "namn": "RH 2012:6",
+   "lagrum": [
+    "20:2"
+   ],
+   "rubrik": "Hovrätten har - till skillnad från tingsrätten - inte bedömt ett mutbrott som grovt brott. Brottet har därmed varit preskriberat, och hovrätten lämnade åtalet utan bifall.",
+   "status": "olast"
+  },
+  "ad/2006:118": {
+   "namn": "AD 2006 nr 118",
+   "lagrum": [
+    "20:3"
+   ],
+   "rubrik": "Fråga om saklig grund för uppsägning förelegat av en behandlingsassistent på ett privat behandlingshem. Enligt arbetsgivarparterna har arbetstagaren brutit sin lojalitetsplikt samt sin avtalade och lagstadgade tystnadsplikt samt därutöver uppträtt oprofessionellt och olämpligt mot en patient. Arbetsdomstolen finner att arbetstagaren brutit mot tystnadsplikten vid två tillfällen och agerat klanderv",
+   "status": "olast"
+  },
+  "ad/2019:15": {
+   "namn": "AD 2019 nr 15",
+   "lagrum": [
+    "20:3"
+   ],
+   "rubrik": "Fråga om det funnits laga grund för avskedande av en generaldirektör. Tvisten har rört om generaldirektören gjort sig skyldig till vårdslöshet med hemlig uppgift, om hennes agerande, även om handlandet inte utgjort straffbar gärning, varit sådant att skäl för avskedande funnits, om de faktiska omständigheterna får läggas till grund för bedömningen om avskedandet varit lagligen grundat, om staten a",
+   "status": "olast"
+  },
+  "hd/Ö10937-25/2026-12-02": {
+   "namn": "Ö 10937-25",
+   "lagrum": [
+    "20:3"
+   ],
+   "rubrik": "”Advokaten och telefonsamtalen”",
+   "status": "olast"
+  },
+  "hfd/2012:12": {
+   "namn": "HFD 2012 ref. 12",
+   "lagrum": [
+    "20:3"
+   ],
+   "rubrik": "Beslut av Skatteverket om s.k. generell tredjemansrevision hos bank för att hämta in uppgifter på klientmedelskonton har ansetts oproportionerligt eftersom det saknas effektiva möjligheter att från granskning undanta uppgifter om vad advokaters klientuppdrag avser.",
+   "status": "olast"
+  },
+  "nja/2003s447": {
+   "namn": "NJA 2003 s. 447",
+   "lagrum": [
+    "20:3"
+   ],
+   "rubrik": "Riksskatteverket har till Domstolsverket översänt hemställan om förtursbehandling av vissa skattemål. Vid åtal mot tjänsteman vid Riksskatteverket för brott mot tystnadsplikt fråga dels om uppgifter i hemställan omfattats av s.k. skattesekretess, dels om det i så fall varit tillåtet att ändå lämna ut uppgifterna.",
+   "status": "olast"
+  },
+  "nja/2003s533": {
+   "namn": "NJA 2003 s. 533",
+   "lagrum": [
+    "20:3"
+   ],
+   "rubrik": "Prövningstillstånd i hovrätt. En tilltalad dömdes för försvårande av miljökontroll till böter och ålades därvid betala avgift enligt 1 § lagen (1994:419) om brottsofferfond. Fråga har uppkommit om fängelse kan anses ha ingått i straffskalan enligt 29 kap. 5 § miljöbalken när den straffbelagda överträdelsen avser föreskrifter som meddelats av en förvaltningsmyndighet; jfr 8 kap. 7 § andra stycket r",
+   "status": "olast"
+  },
+  "nja/2005s33": {
+   "namn": "Blankettstraffbudet och Skogsstyrelsens föreskrifter (NJA 2005 s. 33)",
+   "lagrum": [
+    "20:3"
+   ],
+   "rubrik": "Grundlagskonform tillämpning av blankettstraffstadgande som har fängelse i straffskalan och som fylls ut av myndighetsföreskrifter.",
+   "status": "olast"
+  },
+  "nja/2015s298": {
+   "namn": "Minneskortet och ubåtsjakten (NJA 2015 s. 298)",
+   "lagrum": [
+    "20:3"
+   ],
+   "rubrik": "Lagprövning. Yttrandefrihetsgrundlagarnas anskaffarfrihet har ansetts hindra en tillämpning av skyddslagens bestämmelse om beslag.",
+   "status": "olast"
+  },
+  "nja/2016s702": {
+   "namn": "Vildsvinet (NJA 2016 s. 702)",
+   "lagrum": [
+    "20:3"
+   ],
+   "rubrik": "När en straffbestämmelse föreskriver ansvar för den som underlåter att fullgöra något, t.ex. en anmälningsskyldighet, krävs subjektiv täckning i förhållande till att det förelåg en skyldighet att handla.",
+   "status": "olast"
+  },
+  "nja/2021s722": {
+   "namn": "Partsinsyn och förbehåll (NJA 2021 s. 722)",
+   "lagrum": [
+    "20:3"
+   ],
+   "rubrik": "Ett beslut om förbehåll vid tillämpning av rätten till partsinsyn enligt rättegångsbalken får inte överklagas särskilt, utan endast i samband med dom eller slutligt beslut i målet.",
+   "status": "olast"
+  },
+  "nja/2026s364": {
+   "namn": "Quras begäran (NJA 2026 s. 364)",
+   "lagrum": [
+    "20:3"
+   ],
+   "rubrik": "Frågor om sekretess och förbehåll enligt offentlighets- och sekretesslagen i en situation där ett företag begärt ut ett större antal domar och andra handlingar och begäran avsett handlingar i såväl brottmål som andra typer av mål.",
+   "status": "olast"
+  },
+  "ra/1994/not/566": {
+   "namn": "RÅ 1994 not 566",
+   "lagrum": [
+    "20:3"
+   ],
+   "rubrik": "Uppgifter för forskningsändamål från Säkerhetspolisens sak- och personakter",
+   "status": "olast"
+  },
+  "ra/2003:83": {
+   "namn": "RÅ 2003 ref. 83",
+   "lagrum": [
+    "20:3"
+   ],
+   "rubrik": "Rätten att ta del av allmänna handlingar har ansetts omfatta även ett aktiebolag. Handlingar som getts in till Revisorsnämnden i ett disciplinärende rörande revision av bolaget har inte ansetts kunna lämnas ut till detta ens med förbehåll.",
+   "status": "olast"
+  },
+  "ra/2010:59": {
+   "namn": "RÅ 2010 ref. 59",
+   "lagrum": [
+    "20:3"
+   ],
+   "rubrik": "Vissa handlingar med uppgifter om Säkerhetspolisens underrättelseverksamhet avseende ärenden med anknytning till dåvarande Tyska Demokratiska Republiken (DDR) har lämnats ut med förbehåll om bl.a. tystnadsplikt till en professor som leder ett forskningsprojekt för vilket uppgifterna är av betydelse.",
+   "status": "olast"
+  },
+  "rh/1997:48": {
+   "namn": "RH 1997:48",
+   "lagrum": [
+    "20:4"
+   ],
+   "rubrik": "Riksdagsledamot har dömts för två fall av grovt bedrägeri till villkorlig dom och böter. Hovrätten har med stöd av 4 kap. 7 § tredje stycket regeringsformen förordnat att han skall skiljas från uppdraget som riksdagsledamot.",
+   "status": "olast"
+  },
+  "rh/2021:4": {
+   "namn": "RH 2021:4",
+   "lagrum": [
+    "20:5"
+   ],
+   "rubrik": "Att kalla ett vittne \"hora\" eller \"hund\" har inte ansetts vara ett sådant handlande som är kriminaliserat som övergrepp i rättssak utan enbart som förolämpning.",
+   "status": "olast"
+  }
+ },
+ "forarbeten": {},
+ "anm": "Inga förarbeten är lästa för kapitlet."
+}

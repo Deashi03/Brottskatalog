@@ -1,0 +1,312 @@
+{
+ "kapitel": "BrB 13 kap.",
+ "register": "kallor/register-brb.json",
+ "gallrat": "2026-12-31",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till kapitlet. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst och därför inte använt i någon fråga. Bara avgöranden med status last får åberopas i frågorna.",
+ "fall": {
+  "nja/1981s604": {
+   "namn": "NJA 1981 s. 604",
+   "lagrum": [
+    "13:1"
+   ],
+   "rubrik": "Brand har anlagts i ett bostadshus varvid lös egendom - utgörande ett hem - med en återanskaffningskostnad av 60 000 kr förstörts. Gärningen har bedömts som mordbrand med hänsyn bl a till det väsentliga värde av ideell natur som ett hem har för ägaren.",
+   "status": "olast"
+  },
+  "nja/1998s204": {
+   "namn": "NJA 1998 s. 204",
+   "lagrum": [
+    "13:1"
+   ],
+   "rubrik": "I mål om mordbrand har åklagaren som bevisning åberopat bl a en videoinspelning med uppgift att videobandet visar gärningsmannen i anslutning till brandplatsen vid tiden för branden. Videobandet, som lämnats över av en anonym person, utgör kopia av en originalinspelning, vars tillkomst inte har kunnat klarläggas. Angivna förhållanden har ej ansetts hindra att videoinspelningen åberopas som bevis. ",
+   "status": "olast"
+  },
+  "nja/2004s247": {
+   "namn": "NJA 2004 s. 247",
+   "lagrum": [
+    "13:1",
+    "13:2"
+   ],
+   "rubrik": "Ett försäkringsbolag för vilket åklagaren i tingsrätt utfört talan angående enskilt anspråk har först i hovrätten, dit målet överklagats endast i skadeståndsdelen, åberopat att den tilltalade hade försäkringsskydd. Giltig ursäkt?",
+   "status": "olast"
+  },
+  "nja/2008s423": {
+   "namn": "NJA 2008 s. 423",
+   "lagrum": [
+    "13:1"
+   ],
+   "rubrik": "Fråga om mordbrand är att bedöma enligt första eller andra stycket i 13 kap. 1 § brottsbalken.",
+   "status": "olast"
+  },
+  "nja/2009s149": {
+   "namn": "NJA 2009 s. 149",
+   "lagrum": [
+    "13:1"
+   ],
+   "rubrik": "Mordbrand - fråga om uppsåt (likgiltighetsuppsåt) hos två femtonåringar.",
+   "status": "olast"
+  },
+  "nja/2011s611": {
+   "namn": "Lastbilssläpet (NJA 2011 s. 611)",
+   "lagrum": [
+    "13:1",
+    "13:6"
+   ],
+   "rubrik": "Fråga om ansvar för allmänfarlig vårdslöshet när åklagaren i mål om åtal för mordbrand åberopat straffbestämmelsen i 13 kap. 6 § brottsbalken om allmänfarlig vårdslöshet först sedan preskriptionstiden för ansvar enligt första stycket, men inte för grovt brott enligt andra stycket, gått ut.",
+   "status": "olast"
+  },
+  "nja/2017s531": {
+   "namn": "Bussen i Östberga (NJA 2017 s. 531)",
+   "lagrum": [
+    "13:1",
+    "13:12"
+   ],
+   "rubrik": "Försök till mordbrand. Fråga om försökspunkten uppnåtts. Också frågor om gradindelning och gränsen mellan medgärningsmannaskap och medhjälp.",
+   "status": "olast"
+  },
+  "nja/2019s492": {
+   "namn": "Kvantumbranden (NJA 2019 s. 492)",
+   "lagrum": [
+    "13:1",
+    "13:2"
+   ],
+   "rubrik": "Mordbrand. Rubricering och straffvärdebedömning.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Kvantumbranden: bara slutet läst. Mordbrand av normalgraden."
+  },
+  "rh/1993:128": {
+   "namn": "RH 1993:128",
+   "lagrum": [
+    "13:1"
+   ],
+   "rubrik": "Fråga om samhällstjänst som brottspåföljd vid våld mot tjänsteman.",
+   "status": "olast"
+  },
+  "rh/1995:51": {
+   "namn": "RH 1995:51",
+   "lagrum": [
+    "13:1"
+   ],
+   "rubrik": "Påföljd för mordbrand.",
+   "status": "olast"
+  },
+  "rh/1996:147": {
+   "namn": "RH 1996:147",
+   "lagrum": [
+    "13:1",
+    "13:2"
+   ],
+   "rubrik": "En sextonårig yngling har i sitt bostadsrum, på sluten avdelning i en institution där ungdomar vistades på grund av samhällsingripanden, anlagt en brand. Gärningen har bedömts som grov mordbrand. -- Även fråga om påföljd för ynglingen.",
+   "status": "olast"
+  },
+  "rh/1996:53": {
+   "namn": "RH 1996:53",
+   "lagrum": [
+    "13:1",
+    "13:12"
+   ],
+   "rubrik": "Fråga, i mål om försök till mordbrand, om försökspunkten är uppnådd.",
+   "status": "olast"
+  },
+  "rh/2015:61": {
+   "namn": "RH 2015:61",
+   "lagrum": [
+    "13:1"
+   ],
+   "rubrik": "Ett mordbrandsbrott har bedömts som mindre allvarligt. Även fråga om straffvärde.",
+   "status": "olast"
+  },
+  "nja/2004/not/72": {
+   "namn": "NJA 2004 not 72",
+   "lagrum": [
+    "13:2"
+   ],
+   "rubrik": "Framställning om utlämning till Tyskland av H.N.",
+   "status": "olast"
+  },
+  "nja/1995s311": {
+   "namn": "NJA 1995 s. 311",
+   "lagrum": [
+    "13:3",
+    "13:6"
+   ],
+   "rubrik": "Våldsamt upplopp?",
+   "status": "olast"
+  },
+  "nja/1998s310": {
+   "namn": "Sprängladdningen på skolan (NJA 1998 s. 310)",
+   "lagrum": [
+    "13:3"
+   ],
+   "rubrik": "Fråga om förutsättningar förelegat för rätt till kränkningsersättning. 1 kap 3 § skadeståndslagen.",
+   "status": "olast"
+  },
+  "nja/2009s599": {
+   "namn": "Kronvittnet (NJA 2009 s. 599)",
+   "lagrum": [
+    "13:3"
+   ],
+   "rubrik": "Tillämpning av billighetsskälen enligt 29 kap. 5 § första stycket 3 och 8 brottsbalken vid påföljdsbestämning, särskilt frågan om den omständigheten att en tilltalad avslöjat medtilltalades delaktighet kan utgöra skäl för strafflindring.",
+   "status": "olast"
+  },
+  "nja/2011s627": {
+   "namn": "Polisbomberna (NJA 2011 s. 627)",
+   "lagrum": [
+    "13:3",
+    "13:12"
+   ],
+   "rubrik": "Förberedelse till brott. En samling föremål, avsedd att användas vid tillverkning av bomber med vilka brott skulle begås, har ansetts utgöra ett sådant hjälpmedel som avses i 23 kap. 2 § första stycket 2 brottsbalken. Även fråga om gärningsmannens uppsåt.",
+   "status": "olast"
+  },
+  "nja/2025s1167": {
+   "namn": "De tre sprängningarna (NJA 2025 s. 1167)",
+   "lagrum": [
+    "13:3"
+   ],
+   "rubrik": "Straffvärdebedömning med tillämpning av 29 kap. 2 a § brottsbalken avseende sprängningar som innefattat bland annat grov allmänfarlig ödeläggelse, försök till mord och medhjälp till grov allmänfarlig ödeläggelse. Sprängdåden har utgjort en del av en konflikt mellan grupper i ett kriminellt nätverk. Tre tilltalade har på olika sätt medverkat vid ett eller flera av sprängdåden.",
+   "status": "olast"
+  },
+  "nja/2025s761": {
+   "namn": "Klimatblockaden (NJA 2025 s. 761)",
+   "lagrum": [
+    "13:4",
+    "13:5 c"
+   ],
+   "rubrik": "Fråga om straffansvar för sabotage i samband med en demonstration som hindrat trafiken.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Klimatblockaden: bara bedömningen i det enskilda fallet läst. Vägblockad 50 minuter var inte sabotage."
+  },
+  "rh/2006:14": {
+   "namn": "RH 2006:14",
+   "lagrum": [
+    "13:4"
+   ],
+   "rubrik": "I mål om ansvar för försök till utpressning och för sabotage har aktualiserats bl.a. frågan om försökspunkterna har passerats och frågor om uppsåt och brottskonkurrens.",
+   "status": "olast"
+  },
+  "nja/1990s484": {
+   "namn": "NJA 1990 s. 484",
+   "lagrum": [
+    "13:5 a"
+   ],
+   "rubrik": "Frågor i ärenden om utlämning till Sovjetunionen för kapning av luftfartyg huruvida hinder mot utlämning förelåg enligt 7 § (II och III) eller 8 § (I, II och III) lagen (1957:668) om utlämning för brott.",
+   "status": "olast"
+  },
+  "rh/2009:93": {
+   "namn": "RH 2009:93",
+   "lagrum": [
+    "13:5 a"
+   ],
+   "rubrik": "Luftfartssabotage. Fråga om innebörden av rekvisitet \"åtgärd som är ägnad att framkalla fara för ett luftfartygs säkerhet under flygning\". Även fråga om tillämpning av 51 kap. 23 a § rättegångsbalken och 2 kap. 5 § andra stycket brottsbalken.",
+   "status": "olast"
+  },
+  "rh/2023:3": {
+   "namn": "RH 2023:3",
+   "lagrum": [
+    "13:5 a"
+   ],
+   "rubrik": "En befälhavares befogenhet enligt luftfartslagen att ingripa mot ordningsstörande agerande ombord på ett flygplan har ansetts gälla även då flygplanet har stått parkerat på marken inför ombordstigning och följande avgång och inte endast då flygplanet har varit under färd. Passagerare som inte hörsammat befälhavarens tillsägelser att sätta sig på sina platser har dömts för brott mot luftfartslagen.",
+   "status": "olast"
+  },
+  "nja/2021s457": {
+   "namn": "Polisjakten i Älvdalen (NJA 2021 s. 457)",
+   "lagrum": [
+    "13:5 c"
+   ],
+   "rubrik": "Sabotage mot blåljusverksamhet? (I och II)",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "II: Förare av lastbil körde två gånger ut framför en polisbil med påslagna blåljus under ett efterföljande för att blockera dess färd; polisen fick väja. Annan otillbörlig åtgärd, ägnad att allvarligt försvåra utryckningsverksamhet: sabotage mot blåljusverksamhet. Typisk ohörsamhet eller motvärn vid ingripande faller utanför (p. 8). Bara II läst i sin helhet."
+  },
+  "nja/2023s114": {
+   "namn": "Påskupploppet i Örebro (NJA 2023 s. 114)",
+   "lagrum": [
+    "13:5 c"
+   ],
+   "rubrik": "Två personer som inför en allmän sammankomst har angripit polisen med bland annat stenkastning har dömts för grovt sabotage mot blåljusverksamhet. De har ansetts straffrättsligt ansvariga enbart för de delar av händelseförloppet som konkret kunnat kopplas till deras eget agerande. Vid bedömningen av gärningarnas allvar har det emellertid tillmätts stor vikt att de vidtogs i ett sammanhang då även ",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Två personer kastade under mer än två timmar sten mot poliser och polisfordon i ett omfattande angrepp från en stor folksamling mot polisens arbete med att möjliggöra en tillståndsgiven allmän sammankomst: grovt sabotage mot blåljusverksamhet, som konsumerar våldsamt upplopp. Ansvar bara för egna gärningar och sådant som gjorts tillsammans och i samförstånd."
+  },
+  "nja/1985s529": {
+   "namn": "NJA 1985 s. 529",
+   "lagrum": [
+    "13:6"
+   ],
+   "rubrik": "Fråga om vid utbyte av elektriska starkströmsledningar den för arbetet ansvarige elinstallatören genom underlåtenhet att utöva överinseende över arbetet och tillsyn beträffande kontrollen gjort sig skyldig till förseelse mot 3 § 2 st elinstallatörsförordningen (1975:967) och till allmänfarlig vårdslöshet.",
+   "status": "olast"
+  },
+  "nja/1988s572": {
+   "namn": "NJA 1988 s. 572",
+   "lagrum": [
+    "13:6"
+   ],
+   "rubrik": "Tilltalad i brottmål fälldes mot sitt bestridande till ansvar av TR:n utan att ha hörts vid huvudförhandling i målet. I sin vadeinlaga förutsatte han att förhandling skulle äga rum i HovR:n. Detta har av HovR:n bort uppfattas som en begäran om huvudförhandling. Sådan förhandling har inte ansetts vara uppenbart obehövlig, varvid bl a beaktats en dom av Europadomstolen i liknande fall. HovR:ns avgör",
+   "status": "olast"
+  },
+  "nja/1993s86": {
+   "namn": "NJA 1993 s. 86",
+   "lagrum": [
+    "13:6"
+   ],
+   "rubrik": "Fråga om ansvar för vållande till annans död och allmänfarlig vårdslöshet, när en lokförare under färd brustit i uppmärksamhet på ljussignaler utmed banan och underlåtit att nedbringa tågets hastighet i enlighet med gällande säkerhetsföreskrifter och därigenom orsakat tågolycka och annans död.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Lokförare brast i uppmärksamhet på signaler och hade inte satt sig in i säkerhetsföreskrifter vid balisfel; tågolycka med dödsfall: vållande till annans död och allmänfarlig vårdslöshet."
+  },
+  "nja/2011/not/50": {
+   "namn": "NJA 2011 not 50",
+   "lagrum": [
+    "13:6"
+   ],
+   "rubrik": "A.A. mot Riksåklagaren angående beslut i hovrätt om återställande av försutten tid m.m.",
+   "status": "olast"
+  },
+  "rh/2012:58": {
+   "namn": "RH 2012:58",
+   "lagrum": [
+    "13:6"
+   ],
+   "rubrik": "Allmänfarlig vårdslöshet. Oaktsamhetsbedömning avseende tilltalad som led av allvarlig psykisk störning när hon orsakade brand i bostadslägenhet.",
+   "status": "olast"
+  },
+  "nja/1995s119": {
+   "namn": "NJA 1995 s. 119",
+   "lagrum": [
+    "13:7",
+    "13:12"
+   ],
+   "rubrik": "Fråga om eventuellt uppsåt vid åtal för grov misshandel och försök till sådant brott när HIV-smittad person haft samlag med andra. Ansvar också för spridande av smitta?",
+   "status": "olast"
+  },
+  "rh/1999:85": {
+   "namn": "RH 1999:85",
+   "lagrum": [
+    "13:8",
+    "13:9"
+   ],
+   "rubrik": "Hästar på ett ridcenter fick - eller riskerade få - foder som var skadligt. Gärningen bedömdes som djurplågeri men inte som förgöring eller vårdslöshet med gift.",
+   "status": "olast"
+  },
+  "nja/2003s659": {
+   "namn": "NJA 2003 s. 659",
+   "lagrum": [
+    "13:9",
+    "13:11"
+   ],
+   "rubrik": "Fråga om ett utsläpp av dieselolja har kunnat medföra sådana hälsorisker för människor eller sådana skador på djur eller växter som inte är av ringa betydelse. 29 kap. 2 § MB.",
+   "status": "olast"
+  },
+  "nja/2006s188": {
+   "namn": "NJA 2006 s. 188",
+   "lagrum": [
+    "13:9"
+   ],
+   "rubrik": "Ett bolag som har tillstånd att till vatten släppa ut en viss mängd fosfatfosfor angivet dels som ett riktvärde per dygn avseende medelvärde per månad, dels som ett gränsvärde per dygn avseende medeltal för kalenderår, har till följd av olika omständigheter släppt ut omkring en tredjedel av tillåten årsmängd under loppet av något dygn. Eftersom meddelade villkor inte överträtts har ansvar för våll",
+   "status": "olast"
+  }
+ },
+ "forarbeten": {},
+ "anm": "Inga förarbeten är lästa för kapitlet."
+}

@@ -6,7 +6,7 @@ Du är oberoende granskare av {{ANTAL}} flervalsfrågor i svensk straffrätt och
 
 Gör två saker för var och en av de {{ANTAL}} frågorna:
 
-1. **Svara.** Välj det alternativ (A, B, C eller D) som är rätt enligt gällande svensk rätt den 31 december 2026. Frågor som är märkta `"flerval": true` har sex till åtta alternativ (A–H), och där är minst två alternativ rätt: ange då alla rätta bokstäver. Utgå från lagtexten nedan. Den är aktuell och gäller före det du minns, eftersom flera bestämmelser har ändrats de senaste åren (bland annat straffskalor). Du får använda det du vet om förarbeten och rättspraxis, och du får slå upp källor om du kan.
+1. **Svara.** Välj det alternativ (A, B, C eller D) som är rätt enligt gällande svensk rätt den 1 januari 2027. Frågor som är märkta `"flerval": true` har sex till åtta alternativ (A–H), och där är minst två alternativ rätt: ange då alla rätta bokstäver. Utgå från lagtexten nedan. Den är aktuell och gäller före det du minns, eftersom flera bestämmelser har ändrats de senaste åren (bland annat straffskalor). Du får använda det du vet om förarbeten och rättspraxis, och du får slå upp källor om du kan.
 2. **Granska.** Säg ifrån om frågan inte har exakt ett rätt svar (eller, i en flervalsfråga, om det är oklart vilka alternativ som är rätt). Det gäller om två alternativ går att försvara, om frågetexten saknar en uppgift som behövs för att avgöra saken, om frågan ligger i en gråzon där kunniga jurister kunde komma till olika slutsatser, eller om inget alternativ är rätt.
 
 ## Regler

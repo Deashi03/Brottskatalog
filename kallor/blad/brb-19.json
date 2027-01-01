@@ -1,0 +1,86 @@
+{
+ "kapitel": "BrB 19 kap.",
+ "register": "kallor/register-brb.json",
+ "gallrat": "2026-12-31",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till kapitlet. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst och därför inte använt i någon fråga. Bara avgöranden med status last får åberopas i frågorna.",
+ "fall": {
+  "nja/2009s729": {
+   "namn": "NJA 2009 s. 729",
+   "lagrum": [
+    "19:1"
+   ],
+   "rubrik": "Utlämning. Om den bevisning som anges ligga till grund för ett häktningsbeslut visats vara ohållbar måste det anses att beslutet är behäftat med sådant fel att det ska anses vara uppenbart oriktigt i den mening som avses i 9 § tredje stycket lagen (1957:668) om utlämning för brott.",
+   "status": "olast"
+  },
+  "nja/2025s1396": {
+   "namn": "Internetförtalet (NJA 2025 s. 1396)",
+   "lagrum": [
+    "19:1",
+    "19:3"
+   ],
+   "rubrik": "Svensk domstol har ansetts behörig att pröva ett åtal för förtal avseende uppgifter som publicerats på internet från utlandet.",
+   "status": "olast"
+  },
+  "rh/2021:3": {
+   "namn": "RH 2021:3",
+   "lagrum": [
+    "19:5",
+    "19:7",
+    "19:8",
+    "19:10 b"
+   ],
+   "rubrik": "Fråga om ansvar för grov obehörig befattning med hemlig uppgift. Befattningen avsåg uppgifter om 37 försvarsanläggningar som lagrats i digitala filer. Även fråga om straffvärde och betydelsen av brottslighetens art vid påföljdsvalet.",
+   "status": "olast"
+  },
+  "rh/2024:45": {
+   "namn": "RH 2024:45",
+   "lagrum": [
+    "19:5",
+    "19:7"
+   ],
+   "rubrik": "Obehörig befattning med hemlig uppgift. En sammanställning av icke-hemliga uppgifter har bedömts inte kunna utgöra en uppgift som rör något förhållande av hemlig natur i den mening som avses i 19 kap. 7 § brottsbalken.",
+   "status": "olast"
+  },
+  "ad/2019:15": {
+   "namn": "AD 2019 nr 15",
+   "lagrum": [
+    "19:7",
+    "19:9"
+   ],
+   "rubrik": "Fråga om det funnits laga grund för avskedande av en generaldirektör. Tvisten har rört om generaldirektören gjort sig skyldig till vårdslöshet med hemlig uppgift, om hennes agerande, även om handlandet inte utgjort straffbar gärning, varit sådant att skäl för avskedande funnits, om de faktiska omständigheterna får läggas till grund för bedömningen om avskedandet varit lagligen grundat, om staten a",
+   "status": "olast"
+  },
+  "nja/1988s118": {
+   "namn": "NJA 1988 s. 118",
+   "lagrum": [
+    "19:7",
+    "19:9"
+   ],
+   "rubrik": "Tryckfrihetsmål. Åtal för otillåtet offentliggörande i tryckt skrift innebärande vårdslöshet med hemlig uppgift.",
+   "status": "olast"
+  },
+  "nja/1991s103": {
+   "namn": "NJA 1991 s. 103",
+   "lagrum": [
+    "19:7",
+    "19:9"
+   ],
+   "rubrik": "Fråga om innebörden av uttrycket \"röjer uppgift\" i 19 kap 9 § BrB(vårdlöshet med hemlig uppgift).",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Säkerhetschefer förvarade reservnycklar till säkerhetsskåp med hemliga handlingar i ett träskåp; inbrott. Grov oaktsamhet, men ”röjer” kräver att uppgiften blivit tillgänglig för obehörig så att man måste räkna med att denne tar del av den. Inte visat: åtalet för vårdslöshet med hemlig uppgift ogillat."
+  },
+  "nja/2025s761": {
+   "namn": "Klimatblockaden (NJA 2025 s. 761)",
+   "lagrum": [
+    "19:15"
+   ],
+   "rubrik": "Fråga om straffansvar för sabotage i samband med en demonstration som hindrat trafiken.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Klimatblockaden: bara bedömningen i det enskilda fallet läst. Vägblockad 50 minuter var inte sabotage."
+  }
+ },
+ "forarbeten": {},
+ "anm": "Inga förarbeten är lästa för kapitlet."
+}

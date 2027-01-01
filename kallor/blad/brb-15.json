@@ -1,0 +1,532 @@
+{
+ "kapitel": "BrB 15 kap.",
+ "register": "kallor/register-brb.json",
+ "gallrat": "2026-12-31",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till kapitlet. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst och därför inte använt i någon fråga. Bara avgöranden med status last får åberopas i frågorna.",
+ "fall": {
+  "nja/1981s1057": {
+   "namn": "NJA 1981 s. 1057",
+   "lagrum": [
+    "15:1",
+    "15:6"
+   ],
+   "rubrik": "L beslutar i samråd med ett par kamrater att i överlåtelsesyfte köpa ett parti narkotika av G som han tidigare förhandlat med. G:s uppsåt var emellertid från början att bedra L och vid köpet levererar G inte narkotika utan falsk vara. Åtal mot L för stämpling till narkotikabrott har lämnats utan bifall på den grund att faran för narkotikabrottets fullbordan ansetts ringa. 23 kap 2 § BrB och 4 § na",
+   "status": "olast"
+  },
+  "nja/1982s836": {
+   "namn": "NJA 1982 s. 836",
+   "lagrum": [
+    "15:1"
+   ],
+   "rubrik": "Fråga i mål om åtal för mened om ansvarsfrihet jämlikt 15 kap 4 § BrB. Den tilltalade, som frikändes, har jämlikt 31 kap 2 § RB tillerkänts ersättning av allmänna medel för försvararkostnader för privat försvarare, men målets beskaffenhet har inte ansetts motivera högre sådan ersättning än vad som skulle ha tillerkänts en offentlig försvarare med tillämpning av brottmålstaxan och timkostnadsnormen",
+   "status": "olast"
+  },
+  "nja/1984s851": {
+   "namn": "NJA 1984 s. 851",
+   "lagrum": [
+    "15:1"
+   ],
+   "rubrik": "I syfte att tillmötesgå utländsk domstols beviskrav i ett ärende om utlämning till Sverige av en person som ställts under åtal här anordnar en TR på begäran av åklagare ett förfarande, i vilket målsäganden, en medtilltalad, åklagare, polismän och sakkunniga företräder inför TR:n och efter avläggande av ed bekräftar riktigheten av tidigare gjorda och i skrift nedtecknade utsagor samt undertecknar d",
+   "status": "olast"
+  },
+  "nja/1985s774": {
+   "namn": "NJA 1985 s. 774",
+   "lagrum": [
+    "15:1",
+    "15:4"
+   ],
+   "rubrik": "I mål om ansvar för mened har ansetts att den tilltalade, då han i det tidigare målet hördes som vittne, inte hade rätt enligt 36 kap 6 § RB att vägra yttra sig på den grunden att han kunde röja att han begått brottslig handling, när ansvaret för handlingen var preskriberat. Vittnet har ansetts kunna gå fri från straff för mened på grund av bestämmelserna i 15 kap 4 § BrB endast om fallet objektiv",
+   "status": "olast"
+  },
+  "nja/1994s268": {
+   "namn": "NJA 1994 s. 268",
+   "lagrum": [
+    "15:1",
+    "15:15"
+   ],
+   "rubrik": "I mål om ansvar för grov våldtäkt uppkommer fråga om bevisvärdet av uppgifter från en två år och åtta månader gammal flicka. - Även spörsmål om verkan av utformningen av gärningsbeskrivningen.",
+   "status": "olast"
+  },
+  "nja/1996s757": {
+   "namn": "NJA 1996 s. 757",
+   "lagrum": [
+    "15:1"
+   ],
+   "rubrik": "Fråga om påföljd för yngling som vid 17 års ålder gjort sig skyldig till mened.",
+   "status": "olast"
+  },
+  "nja/1999s561": {
+   "namn": "Meneden om misshandeln i Bjuv (NJA 1999 s. 561)",
+   "lagrum": [
+    "15:1"
+   ],
+   "rubrik": "Påföljden för två flickor, av vilka den ena vid 16 års ålder gjort sig skyldig till mened och den andra vid 20 års ålder till anstiftan av meneden, har i betraktande av bl a omständigheterna vid brotten bestämts till villkorlig dom resp skyddstillsyn, i båda fallen i förening med samhällstjänst.",
+   "status": "olast"
+  },
+  "nja/2001s183": {
+   "namn": "NJA 2001 s. 183",
+   "lagrum": [
+    "15:1",
+    "15:4"
+   ],
+   "rubrik": "Fråga om ansvarsfrihet enligt 15 kap. 4 § 2 st. brottsbalken i mål om mened.",
+   "status": "olast"
+  },
+  "nja/2001s563": {
+   "namn": "NJA 2001 s. 563",
+   "lagrum": [
+    "15:1",
+    "15:4"
+   ],
+   "rubrik": "Den som ålagts edgångsskyldighet enligt 6 kap. 5 § andra stycket konkurslagen har ansetts äga rätt att vägra beediga uppgifter som skulle avslöja att han har begått ett brott och som kan användas som bevis i en kommande rättegång mot honom. Tillika fråga om omständigheterna inneburit skälig ursäkt för en person att i ett sådant fall lämna osanna uppgifter under ed.",
+   "status": "olast"
+  },
+  "nja/2001s913": {
+   "namn": "NJA 2001 s. 913",
+   "lagrum": [
+    "15:1"
+   ],
+   "rubrik": "Fråga om påföljd för en flicka som före arton års ålder gjort sig skyldig till mened.",
+   "status": "olast"
+  },
+  "nja/2007s624": {
+   "namn": "NJA 2007 s. 624",
+   "lagrum": [
+    "15:1"
+   ],
+   "rubrik": "Val av påföljd för två ungdomar som vid 15 respektive 18 års ålder gjort sig skyldiga till mened.",
+   "status": "olast"
+  },
+  "nja/2017s966": {
+   "namn": "NJA 2017 s. 966",
+   "lagrum": [
+    "15:1",
+    "15:3",
+    "15:4"
+   ],
+   "rubrik": "Straffbestämmelsen om övergrepp i rättssak har ansetts omfatta samtliga uppgifter i en utsaga och inte enbart sådana som har betydelse för utredningen",
+   "status": "olast"
+  },
+  "nja/2018s1151": {
+   "namn": "Sönernas edgång (NJA 2018 s. 1151)",
+   "lagrum": [
+    "15:1"
+   ],
+   "rubrik": "Edgångsskyldighet enligt 6 kap. 3 § och 5 § konkurslagen för gäldenären och annan omfattar bara bouppteckningens uppgifter om tillgångar, skulder och räkenskapsmaterial med tillägg och ändringar. Skyldigheten kan inte användas i utredningssyfte.",
+   "status": "olast"
+  },
+  "nja/2019s294": {
+   "namn": "Alibit (NJA 2019 s. 294)",
+   "lagrum": [
+    "15:1",
+    "15:7"
+   ],
+   "rubrik": "Det utgör inte skyddande av brottsling att i polisförhör lämna falska uppgifter till förmån för någon som har gjort sig skyldig till ett brott, när uppgifterna endast kan påverka bevisläget mot den personen.",
+   "status": "olast"
+  },
+  "nja/2022s1063": {
+   "namn": "Sovplatsen (NJA 2022 s. 1063)",
+   "lagrum": [
+    "15:1",
+    "15:7"
+   ],
+   "rubrik": "Falsk tillvitelse. När det görs en direkt beskyllning om brott som inte påstås eller visas vara osann är utrymmet begränsat för att anse att en annan osann uppgift som lämnas utgör en besvärande omständighet. Uppgiften måste i så fall ta sikte på själva gärningen och medföra att den har framstått som allvarligare än den skulle ha gjort om den osanna uppgiften inte hade lämnats.",
+   "status": "olast"
+  },
+  "nja/2025s1195": {
+   "namn": "Ljudupptagningen (NJA 2025 s. 1195)",
+   "lagrum": [
+    "15:1"
+   ],
+   "rubrik": "En ljudupptagning av en berättelse som ett vittne har lämnat i en tidigare rättegång har fått användas som bevis i en senare brottmålsrättegång med stöd av 35 kap. 14 § första stycket 4 rättegångsbalken.",
+   "status": "olast"
+  },
+  "ra/1994/not/700": {
+   "namn": "RÅ 1994 not 700",
+   "lagrum": [
+    "15:1"
+   ],
+   "rubrik": "Ansökan av Fikret K. om resning i ett ärende ang. uppehållstillstånd m.m",
+   "status": "olast"
+  },
+  "rh/1994:58": {
+   "namn": "RH 1994:58",
+   "lagrum": [
+    "15:1"
+   ],
+   "rubrik": "Påföljden för mened har med hänsyn till gärningens art bestämts till fängelse, oaktat att gärningsmannen var 19 år då gärningen begicks. Gärningsmannens ungdom har beaktats vid bestämmandet av fängelsestraffets längd.",
+   "status": "olast"
+  },
+  "rh/1995:83": {
+   "namn": "RH 1995:83",
+   "lagrum": [
+    "15:1",
+    "15:4"
+   ],
+   "rubrik": "Fråga om medtilltalad, som vid förhör under ed angående annan tilltalad lämnat oriktig uppgift, skall dömas för mened och, i så fall, om omständigheterna har inneburit skälig ursäkt.",
+   "status": "olast"
+  },
+  "rh/1996:19": {
+   "namn": "RH 1996:19",
+   "lagrum": [
+    "15:1"
+   ],
+   "rubrik": "Synnerliga skäl har ansetts föreligga att bestämma påföljden till fängelse för en 17-årig yngling som gjort sig skyldig till mened.",
+   "status": "olast"
+  },
+  "rh/2000:48": {
+   "namn": "RH 2000:48",
+   "lagrum": [
+    "15:1",
+    "15:4"
+   ],
+   "rubrik": "Vittnes vägran att under ed uppge vem den verklige gärningsmannen var har bedömts ej innefatta ett förtigande i menedsreglernas mening.",
+   "status": "olast"
+  },
+  "rh/2007:13": {
+   "namn": "RH 2007:13",
+   "lagrum": [
+    "15:1"
+   ],
+   "rubrik": "Fråga om antalet timmar ungdomstjänst för yngling som vid 16 års ålder gjort sig skyldig till mened.",
+   "status": "olast"
+  },
+  "rh/2007:63": {
+   "namn": "RH 2007:63",
+   "lagrum": [
+    "15:1",
+    "15:4"
+   ],
+   "rubrik": "En person som åtalades för mened har ansetts ha haft rätt att vägra yttra sig eftersom hon annars skulle ha röjt en brottslig handling.",
+   "status": "olast"
+  },
+  "rh/2015:55": {
+   "namn": "RH 2015:55",
+   "lagrum": [
+    "15:1",
+    "15:4"
+   ],
+   "rubrik": "Förutsättningar för ansvarsfrihet enligt 15 kap. 4 § andra stycket brottsbalken för mened har inte ansetts föreligga när den tilltalade själv tagit initiativ till att lämna osann vittnesutsaga i mål om trafiknykterhetsbrott, oaktat att han rätteligen varit att anse som närstående till den i trafikmålet tilltalade och därmed enligt 36 kap. 13 § rättegångsbalken inte bort avlägga ed. Även fråga om n",
+   "status": "olast"
+  },
+  "rh/2018:25": {
+   "namn": "RH 2018:25",
+   "lagrum": [
+    "15:1",
+    "15:4"
+   ],
+   "rubrik": "En tidigare konkursgäldenär åtalades för att ha undanhållit och förtigit behållning på ett utländskt bankkonto för konkursförvaltningen och vid edgångssammanträdet. Omständigheterna har inte ansetts vara sådana att den tilltalade var befriad från ansvar enligt ansvarsfrihetsregeln i 11 kap. 2 § tredje stycket andra ledet brottsbalken. Även fråga om förhållandet mellan straffbestämmelserna om oredl",
+   "status": "olast"
+  },
+  "rh/2006:11": {
+   "namn": "RH 2006:11",
+   "lagrum": [
+    "15:2"
+   ],
+   "rubrik": "Fråga i mål angående osann partsutsaga om osanna uppgifter som lämnats av part under sanningsförsäkran varit av så liten betydelse för saken att brottet är att bedöma som ringa.",
+   "status": "olast"
+  },
+  "nja/1997s359": {
+   "namn": "NJA 1997 s. 359",
+   "lagrum": [
+    "15:3"
+   ],
+   "rubrik": "Fråga om en manlig officer genom att fälla vissa yttranden till en kvinnlig värnpliktig gjort sig skyldig till sexuellt ofredande enligt 6 kap 7 § 3 st BrB.",
+   "status": "olast"
+  },
+  "nja/1982s98": {
+   "namn": "NJA 1982 s. 98",
+   "lagrum": [
+    "15:5",
+    "15:7"
+   ],
+   "rubrik": "Stadgandet i 20 kap 10 § RB i dess intill d 1 jan 1982 gällande lydelse har ansetts ej kunna vare sig direkt eller analogiskt tillämpas i fråga om förtalsbrott.",
+   "status": "olast"
+  },
+  "ad/2003:51": {
+   "namn": "AD 2003 nr 51",
+   "lagrum": [
+    "15:6",
+    "15:9"
+   ],
+   "rubrik": "Fråga om en kommun haft grund för att skilja en hälsovårdsinspektör från anställningen. Hälsovårdsinspektören avskedades sedan han gjort mot kommunens miljöförvaltning riktade anmälningar till åklagarmyndighet och arbetsmiljöinspektion.",
+   "status": "olast"
+  },
+  "rh/2007:57": {
+   "namn": "RH 2007:57",
+   "lagrum": [
+    "15:6"
+   ],
+   "rubrik": "Fråga om påföljd för falsk angivelse.",
+   "status": "olast"
+  },
+  "nja/1989s862": {
+   "namn": "NJA 1989 s. 862",
+   "lagrum": [
+    "15:7",
+    "15:11"
+   ],
+   "rubrik": "Fråga vid åtal för sakhäleri avseende pengar om beviskravet beträffande förbrottet. Tilltalad, som överklagat HovR:ns fällande dom i skuldfrågan, har avlidit efter huvudförhandlingen i HD men innan HD meddelat dom i målet. Skuldfrågan har prövats genom domen utan att den tilltalades anhöriga beretts tillfälle att yttra sig.",
+   "status": "olast"
+  },
+  "nja/1994s518": {
+   "namn": "Häktad i annans namn (NJA 1994 s. 518)",
+   "lagrum": [
+    "15:7"
+   ],
+   "rubrik": "En person som misstänkts för brott har vid polisförhör uppgivit en annan persons identitet samtidigt som han förnekat brott. Har han härigenom gjort sig skyldig till falsk tillvitelse? 15 kap 7 § 1 st BrB.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Misstänkt uppgav vid polisförhör en bekants namn och förnekade brott; anhölls och häktades i bekantens namn. Han föregav därmed besvärande omständigheter för den bekante: falsk tillvitelse (numera falsk beskyllning)."
+  },
+  "nja/2005s864": {
+   "namn": "NJA 2005 s. 864",
+   "lagrum": [
+    "15:7"
+   ],
+   "rubrik": "När det i ett brottmål efter huvudförhandlingens avslutande åberopats ny bevisning som bedöms kunna vara betydelsefull för utgången i målet, har det ansetts föreligga förutsättningar för att med stöd av bestämmelsen i 46 kap. 17 § rättegångsbalken besluta om ny huvudförhandling.",
+   "status": "olast"
+  },
+  "nja/2015s1008": {
+   "namn": "NJA 2015 s. 1008",
+   "lagrum": [
+    "15:7",
+    "15:14"
+   ],
+   "rubrik": "Falsk tillvitelse. Straffvärde och brottslighetens art. Även fråga om kränkningsersättningens storlek.",
+   "status": "olast"
+  },
+  "rh/1994:57": {
+   "namn": "RH 1994:57",
+   "lagrum": [
+    "15:7",
+    "15:13"
+   ],
+   "rubrik": "En borgensman som påstått att en annan förfalskat hans namnteckning har dömts för falsk tillvitelse men inte samtidigt för förnekande av underskrift.",
+   "status": "olast"
+  },
+  "rh/1995:61": {
+   "namn": "RH 1995:61",
+   "lagrum": [
+    "15:7"
+   ],
+   "rubrik": "En gärningsbeskrivning angående falsk tillvitelse har ansetts ej innefatta sådana konkreta uppgifter om gärningsomständigheterna att den brottsliga gärningen kan identifieras.",
+   "status": "olast"
+  },
+  "rh/2003:57": {
+   "namn": "RH 2003:57",
+   "lagrum": [
+    "15:7"
+   ],
+   "rubrik": "Straffmätning i mål om falsk tillvitelse.",
+   "status": "olast"
+  },
+  "rh/2010:39": {
+   "namn": "RH 2010:39",
+   "lagrum": [
+    "15:7"
+   ],
+   "rubrik": "Vid prövning av arvode till konkursförvaltare för nedlagt arbete på brottsutredning och brottsanmälan har frågor uppkommit dels om hur långt förvaltarens utredningsskyldighet sträcker sig när det hos myndighet redan genomförts eller pågår en revision, dels hur långt förvaltarens anmälningsskyldighet sträcker sig när brottsanmälan redan är gjord, dels ock vem som bör ansvara för att förvaltaren ska",
+   "status": "olast"
+  },
+  "hfd/2025:34": {
+   "namn": "HFD 2025 ref. 34",
+   "lagrum": [
+    "15:10"
+   ],
+   "rubrik": "Fråga om förutsättningarna för att brottslig verksamhet ska inkomst- och mervärdesbeskattas.",
+   "status": "olast"
+  },
+  "nja/2021s56": {
+   "namn": "Högskoleprovet (NJA 2021 s. 56)",
+   "lagrum": [
+    "15:10"
+   ],
+   "rubrik": "En deltagare i högskoleprovet har avgett en försäkran på heder och samvete att han inte använt några otillåtna hjälpmedel. I själva verket har han använt otillåtna hjälpmedel av tekniskt avancerat slag. Gärningen har ansetts som osann försäkran, grovt brott.",
+   "status": "olast"
+  },
+  "nja/2022s118": {
+   "namn": "Avstängningen från högskoleprovet (NJA 2022 s. 118)",
+   "lagrum": [
+    "15:10"
+   ],
+   "rubrik": "En deltagare i ett högskoleprov har använt otillåtna hjälpmedel och därför avstängts från att under viss tid delta i nya prov. Det har ansetts inte stå i strid med förbudet mot dubbel lagföring och dubbla straff att deltagaren även åtalats för osann försäkran.",
+   "status": "olast"
+  },
+  "rh/2019:2": {
+   "namn": "RH 2019:2",
+   "lagrum": [
+    "15:10"
+   ],
+   "rubrik": "Uppgifter om besök och telefonsamtal som en god man lämnat i en arbetsredogörelse på heder och samvete har inte lämnats under straffansvar. De har därför inte tillmätts större betydelse än huvudmannens uppgifter. När den gode mannen inte närmare bemött huvudmannens påstående om att några besök och telefonsamtal inte ägt rum, har den gode mannens arvode avseende uppdraget att sörja för person satts",
+   "status": "olast"
+  },
+  "nja/1981s392": {
+   "namn": "NJA 1981 s. 392",
+   "lagrum": [
+    "15:11"
+   ],
+   "rubrik": "Sedan allmän åklagare väckt talan mot flera personer med yrkande om ansvar för osant intygande och stämning utfärdats, finner TR:n att gärningarna är att bedöma som bokföringsbrott eller medhjälp till sådant brott och avvisar - utan huvudförhandling - åtalet, eftersom den i 1 1 kap 8 § 2 st BrB angivna åtalsförutsättningen inte visats föreligga. Bedömningen av om de tilltalade gjort sig skyldiga t",
+   "status": "olast"
+  },
+  "nja/1983s441": {
+   "namn": "NJA 1983 s. 441",
+   "lagrum": [
+    "15:11"
+   ],
+   "rubrik": "Frågor rörande bedrägeri och trolöshet mot huvudman. Tillika spörsmål beträffande den s k specialitetsprincipen vid utlämning.",
+   "status": "olast"
+  },
+  "nja/1989s796": {
+   "namn": "NJA 1989 s. 796",
+   "lagrum": [
+    "15:11"
+   ],
+   "rubrik": "Fråga om skyldighet att ersätta ren förmögenhetsskada som orsakats av brott (osant intygande). Tillika fråga om jämkning av skadeståndet på grund av medvållande. 2 kap 4 § samt 6 kap 1 § 2 och 3 st skadeståndslagen (1972:207).",
+   "status": "olast"
+  },
+  "nja/1991s456": {
+   "namn": "Förvärvstidpunkten (NJA 1991 s. 456)",
+   "lagrum": [
+    "15:11"
+   ],
+   "rubrik": "Det förhållandet att en dom i tvistemål innehållit oriktigt uttalande om ett sakförhållande har inte ansetts medföra att domen utgör en sådan osann urkund som avses i 15 kap 11 § 2 st BrB.",
+   "status": "olast"
+  },
+  "nja/1993s687": {
+   "namn": "Bredäng Städ (NJA 1993 s. 687)",
+   "lagrum": [
+    "15:11"
+   ],
+   "rubrik": "En person upprättade osanna fakturor som användes i bokföringen för ett bolag. Brottsligheten har bedömts som medhjälp till bokföringsbrott som är att anse som grovt. Tillika fråga om påföljd för brottsligheten.",
+   "status": "olast"
+  },
+  "nja/1994s688": {
+   "namn": "NJA 1994 s. 688",
+   "lagrum": [
+    "15:11"
+   ],
+   "rubrik": "En advokat, som låtit upprätta fakturor med felaktigt innehåll, har ansetts ha förfarit oredligt och har på grund därav uteslutits ur Sveriges advokatsamfund.",
+   "status": "olast"
+  },
+  "nja/1996s443": {
+   "namn": "NJA 1996 s. 443",
+   "lagrum": [
+    "15:11"
+   ],
+   "rubrik": "Polismän, som under förundersökning bl a framställt falsk urkund, har till sitt fredande åberopat nöd. Åtgärden har ansetts oförsvarlig.",
+   "status": "olast"
+  },
+  "nja/1996s63": {
+   "namn": "NJA 1996 s. 63",
+   "lagrum": [
+    "15:11",
+    "15:12"
+   ],
+   "rubrik": "Undertecknande med annans namn av formulär för beställning av identitetskort har ansetts utgöra urkundsförfalskning och inte osant intygande. 14 kap 1 § BrB. Med hänsyn till att brotten begåtts av personer som varit 16 resp 17 år gamla har påföljden med tillämpning av 29 kap 7 § BrB bestämts till dagsböter.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Sexton- och sjuttonåringar undertecknade beställning av identitetskort med annans namn för att få legitimation som visade högre ålder: urkundsförfalskning, inte osant intygande."
+  },
+  "nja/2005s833": {
+   "namn": "NJA 2005 s. 833",
+   "lagrum": [
+    "15:11"
+   ],
+   "rubrik": "Osant intygande enligt 15 kap. 11 § brottsbalken som skett mot vederlag har ansetts kunna utgöra förbrott till penninghäleri.",
+   "status": "olast"
+  },
+  "nja/2009s111": {
+   "namn": "De vita korten (NJA 2009 s. 111)",
+   "lagrum": [
+    "15:11"
+   ],
+   "rubrik": "En person har fört över information om nummer hänförliga till kreditkort till magnetremsor på plastkort. Fråga om förfarandet är att bedöma som urkundsförfalskning.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Kortnummer fördes över till magnetremsor på blanka plastkort. Att utställaren bara kan utläsas maskinellt hindrar inte att korten är urkunder: urkundsförfalskning."
+  },
+  "nja/2013/not/23": {
+   "namn": "NJA 2013 not 23",
+   "lagrum": [
+    "15:11"
+   ],
+   "rubrik": "M.K. mot Riksåklagaren angående avvisande av talan.",
+   "status": "olast"
+  },
+  "nja/2018s512": {
+   "namn": "Anmälan till Skatteverket (NJA 2018 s. 512)",
+   "lagrum": [
+    "15:11"
+   ],
+   "rubrik": "Förberedelse till brott (I och II).",
+   "status": "olast"
+  },
+  "nja/2023s446": {
+   "namn": "Strängnäs Resecentrum (NJA 2023 s. 446)",
+   "lagrum": [
+    "15:11"
+   ],
+   "rubrik": "Enbart det förhållandet att en polis vid genomförande av en kroppsvisitation har möjlighet att se intima delar av den utsatte personens kropp innebär inte att det blir fråga om en kroppsbesiktning.",
+   "status": "olast"
+  },
+  "nja/2024s208": {
+   "namn": "Det utbytta körkortet (NJA 2024 s. 208)",
+   "lagrum": [
+    "15:11"
+   ],
+   "rubrik": "Med hänsyn till legalitetsprincipen har ansvar för brukande av osann urkund respektive olovlig körning inte ansetts kunna ådömas när ett formellt giltigt körkort visat sig ha utfärdats på grundval av vilseledande uppgifter.",
+   "status": "olast"
+  },
+  "rh/2005:51": {
+   "namn": "RH 2005:51",
+   "lagrum": [
+    "15:11"
+   ],
+   "rubrik": "Två personer har medverkat som bud och vittnen vid budröstning trots att förutsättningar härför inte förelegat enligt vallagen (1997:157). Fråga om ansvar för otillbörligt verkande vid röstning. Även fråga om ansvar för osant intygande.",
+   "status": "olast"
+  },
+  "nja/1990s115": {
+   "namn": "NJA 1990 s. 115",
+   "lagrum": [
+    "15:12"
+   ],
+   "rubrik": "Fråga om ansvar enligt 96 § 2 st 4 utlänningslagen (1980:376), numera 10 kap 5 § utlänningslagen (1989:529). Vinningssyfte?",
+   "status": "olast"
+  },
+  "nja/1993s480": {
+   "namn": "NJA 1993 s. 480",
+   "lagrum": [
+    "15:12"
+   ],
+   "rubrik": "Tillgrepp av pass har ansetts inte utgöra stöld utan egenmäktigt förfarande.",
+   "status": "olast"
+  },
+  "nja/2007s319": {
+   "namn": "NJA 2007 s. 319",
+   "lagrum": [
+    "15:12"
+   ],
+   "rubrik": "Fråga om missbruk av pass vid resa mellan länder utgör grovt brott enligt 15 kap. 12 § brottsbalken.",
+   "status": "olast"
+  },
+  "nja/2016s95": {
+   "namn": "Förarprovet (NJA 2016 s. 95)",
+   "lagrum": [
+    "15:12"
+   ],
+   "rubrik": "Missbruk av urkund i samband med förarprov. Gradindelning, straffvärde och brottslighetens art.",
+   "status": "olast"
+  },
+  "nja/2009s3": {
+   "namn": "NJA 2009 s. 3",
+   "lagrum": [
+    "15:14"
+   ],
+   "rubrik": "En revisor har avgett s.k. ren revisionsberättelse. Fråga om detta har kunnat innebära medverkan till bokföringsbrott avseende årsredovisningen för det granskade räkenskapsåret.",
+   "status": "olast"
+  }
+ },
+ "forarbeten": {},
+ "anm": "Inga förarbeten är lästa för kapitlet."
+}

@@ -1,5 +1,17 @@
 # Ändringslogg – Brottskatalog
 
+## 2.13 – 2026-12-31
+
+### Lär dig brotten: hela brottsbalken
+- **Nya kapitel.** BrB 5 kap. (ärekränkning), 7 kap. (brott mot familj), 10 kap. (förskingring, trolöshet och mutbrott), 11 kap. (brott mot borgenärer), 13 kap. (allmänfarliga brott), 14 kap. (förfalskningsbrott), 15 kap. (mened och osann utsaga), 16 kap. (brott mot allmän ordning), 18 kap. (högmålsbrott), 19 kap. (brott mot Sveriges säkerhet), 20 kap. (tjänstefel m.m.), 21 kap. (brott av krigsmän) och 22 kap. (landsförräderi m.m.), samt underlåtenhet att avslöja eller förhindra brott (23:6). Lär dig brotten går från 150 till 314 brott.
+- **Rekvisitfrågor för alla grundbrott.** Varje grundbrott har en flervalsfråga där man markerar det som står i lagtexten. De grova brotten med uppräknade omständigheter har en flervalsfråga om dessa. 63 sådana frågor har kommit till för de kapitel som redan fanns (3, 4, 6, 8, 9, 12 och 17 kap. och knivlagen).
+- **Typexempel.** Fem brott som saknade typexempel har fått det. I de nya kapitlen är de flesta typexemplen egna och följer direkt av lagtexten.
+- **Praxis för de nya kapitlen.** De 632 avgöranden som lagen.nu knyter till de nya kapitlen är förtecknade i källbladen `kallor/blad/brb-5.json` till `brb-22.json`. 23 avgöranden från Högsta domstolen är lästa i sin helhet (domstolens egna skäl och domslutet), och 17 frågor bygger på dem, bland annat NJA 2023 s. 114 och NJA 2021 s. 457 (sabotage mot blåljusverksamhet), NJA 2025 s. 1114 och NJA 2008 s. 812 (tagande av muta), NJA 1989 s. 308 (ohörsamhet mot ordningsmakten), NJA 1996 s. 577 (hets mot folkgrupp), NJA 1994 s. 511 och NJA 1999 s. 556 (olaga diskriminering), NJA 1996 s. 63 (urkundsförfalskning) och NJA 1994 s. 518 (falsk beskyllning). Övriga avgöranden är märkta som olästa och används inte. Inga förarbeten är lästa för de nya kapitlen.
+- **Brott utan typexempel.** 64 brott har inget typexempel: gradformer som avgörs av en samlad bedömning (mindre grova, ringa och vissa grova brott), brott som bara gäller i krig och några mycket ovanliga brott mot Sveriges säkerhet. De övas med frågor om rekvisit och kvalifikationsgrunder. Gradformer utan uppräknade omständigheter och utan säkert typexempel har inga egna frågor.
+- Totalt 1 447 handskrivna frågor, varav 280 flervalsfrågor och 699 typexempel.
+- De nya frågorna är skrivna mot den lydelse som gäller den 1 januari 2027.
+- **Oberoende granskning.** De 413 nya och ändrade frågorna besvarades blint av en oberoende granskare. 409 svar stämde med facit. Fyra exempel är strukna eftersom gränsen mellan två brott inte var klar (förskingring mot trolöshet mot huvudman i två fall, olovligt förfogande mot förskingring, urkundsförfalskning mot förvanskning av urkund). Ett exempel på förskingring är omskrivet så att pengarna tydligt är i gärningspersonens besittning, och exemplet på våldsamt upplopp riktar sig inte längre mot polisen, eftersom sabotage mot blåljusverksamhet annars kan gå före. Ett trettiotal frågor och svarsalternativ är förtydligade efter granskarens anmärkningar, till exempel fara i bevishänseende, vårdnad, allmän fara och uppsåt.
+
 ## 2.12 – 2026-12-31
 
 ### Lagändringar från den 1 januari 2027

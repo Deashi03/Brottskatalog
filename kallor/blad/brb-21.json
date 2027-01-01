@@ -1,0 +1,92 @@
+{
+ "kapitel": "BrB 21 kap.",
+ "register": "kallor/register-brb.json",
+ "gallrat": "2026-12-31",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till kapitlet. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst och därför inte använt i någon fråga. Bara avgöranden med status last får åberopas i frågorna.",
+ "fall": {
+  "nja/1981s474": {
+   "namn": "NJA 1981 s. 474",
+   "lagrum": [
+    "21:1"
+   ],
+   "rubrik": "Straffmätning vid lydnadsbrott. 21 kap 1 § BrB.",
+   "status": "olast"
+  },
+  "nja/1983s262": {
+   "namn": "NJA 1983 s. 262",
+   "lagrum": [
+    "21:1"
+   ],
+   "rubrik": "Fråga om val av påföljd (disciplinstraff eller böter) i militärt brottmål när den brottslige, som ådömts disciplinstraff, fullföljt talan och hunnit avsluta sin tjänstgöring vid försvarsmakten innan HovR:n avgjort målet.",
+   "status": "olast"
+  },
+  "nja/1983s897": {
+   "namn": "NJA 1983 s. 897",
+   "lagrum": [
+    "21:1"
+   ],
+   "rubrik": "Påföljd för lydnadsbrott vid s k totalvägran första gången.",
+   "status": "olast"
+  },
+  "nja/1983s899": {
+   "namn": "NJA 1983 s. 899",
+   "lagrum": [
+    "21:1"
+   ],
+   "rubrik": "Straffmätning vid lydnadsbrott i form av vägran andra gången att fullgöra militär grundutbildning. Straffet har bestämts med ledning av tidigare rättstillämpning utan att påverkas av de ändringar som skett i reglerna om villkorlig frigivning. Av såväl åklagaren som den tilltalade fullföljd talan mot den påföljd som TR:n bestämt har ej lett till ändring av TR:ns dom. Den tilltalade har förpliktats ",
+   "status": "olast"
+  },
+  "nja/2021s303": {
+   "namn": "Krigsposeringarna (NJA 2021 s. 303)",
+   "lagrum": [
+    "21:5"
+   ],
+   "rubrik": "Krigsförbrytelse mot person. Även döda personer inbegrips i begreppet skyddade personer enligt allmän folkrätt och omfattas av definitionen i 3 § lagen om straff för folkmord, brott mot mänskligheten och krigsförbrytelser. De kan därmed bli föremål för förödmjukande eller nedsättande behandling. Krigsförbrytelse mot person är i regel ett brott av sådan art att fängelse normalt ska följa.",
+   "status": "olast"
+  },
+  "nja/1983s198": {
+   "namn": "NJA 1983 s. 198",
+   "lagrum": [
+    "21:11",
+    "21:12"
+   ],
+   "rubrik": "Rymning eller undanhållande.",
+   "status": "olast"
+  },
+  "nja/1989s31": {
+   "namn": "NJA 1989 s. 31",
+   "lagrum": [
+    "21:11",
+    "21:12"
+   ],
+   "rubrik": "Fråga om påföljd för den som underlåtit att inställa sig till civilförsvarstjänstgöring.",
+   "status": "olast"
+  },
+  "nja/1989s847": {
+   "namn": "NJA 1989 s. 847",
+   "lagrum": [
+    "21:11"
+   ],
+   "rubrik": "Fråga vid åtal för värnpliktsbrott huruvida olovlig utevaro från tjänstgöring varit ägnad att medföra avsevärt men för utbildningen eller tjänsten i övrigt. Tillika fråga om påföljden. (I och II). 39 § värnpliktslagen (1941:967).",
+   "status": "olast"
+  },
+  "nja/1981s1252": {
+   "namn": "NJA 1981 s. 1252",
+   "lagrum": [
+    "21:12"
+   ],
+   "rubrik": "Värnpliktig som uteblivit från militär grundutbildning har dömts för rymning och inte för undanhållande, trots att han senare frikallats från värnplikt på grund av omständigheter som förelegat även vid gärningstillfället. Påföljden har bestämts till böter. 21 kap 12 § BrB.",
+   "status": "olast"
+  },
+  "nja/1984s745": {
+   "namn": "NJA 1984 s. 745",
+   "lagrum": [
+    "21:12"
+   ],
+   "rubrik": "När det vid rymning inte kommer i fråga att välja en icke frihetsberövande påföljd, har fjorton dagars fängelse ansetts vara en i flertalet fall tillräcklig påföljd.",
+   "status": "olast"
+  }
+ },
+ "forarbeten": {},
+ "anm": "Inga förarbeten är lästa för kapitlet."
+}

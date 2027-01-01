@@ -1,0 +1,744 @@
+{
+ "kapitel": "BrB 16 kap.",
+ "register": "kallor/register-brb.json",
+ "gallrat": "2026-12-31",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till kapitlet. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst och därför inte använt i någon fråga. Bara avgöranden med status last får åberopas i frågorna.",
+ "fall": {
+  "nja/1995s311": {
+   "namn": "NJA 1995 s. 311",
+   "lagrum": [
+    "16:1",
+    "16:2"
+   ],
+   "rubrik": "Våldsamt upplopp?",
+   "status": "olast"
+  },
+  "nja/2023s114": {
+   "namn": "Påskupploppet i Örebro (NJA 2023 s. 114)",
+   "lagrum": [
+    "16:1",
+    "16:2"
+   ],
+   "rubrik": "Två personer som inför en allmän sammankomst har angripit polisen med bland annat stenkastning har dömts för grovt sabotage mot blåljusverksamhet. De har ansetts straffrättsligt ansvariga enbart för de delar av händelseförloppet som konkret kunnat kopplas till deras eget agerande. Vid bedömningen av gärningarnas allvar har det emellertid tillmätts stor vikt att de vidtogs i ett sammanhang då även ",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Två personer kastade under mer än två timmar sten mot poliser och polisfordon i ett omfattande angrepp från en stor folksamling mot polisens arbete med att möjliggöra en tillståndsgiven allmän sammankomst: grovt sabotage mot blåljusverksamhet, som konsumerar våldsamt upplopp. Ansvar bara för egna gärningar och sådant som gjorts tillsammans och i samförstånd."
+  },
+  "rh/2017:46": {
+   "namn": "RH 2017:46",
+   "lagrum": [
+    "16:1",
+    "16:2",
+    "16:3"
+   ],
+   "rubrik": "För ansvar för våldsamt upplopp krävs att en folksamling gått till förenat våld å person som bestått i antingen misshandel eller kroppsligt betvingande.",
+   "status": "olast"
+  },
+  "nja/2002s198": {
+   "namn": "Göteborgskravallerna I (NJA 2002 s. 198)",
+   "lagrum": [
+    "16:2"
+   ],
+   "rubrik": "Fråga om påföljdsval och straffmätning för våldsamt upplopp.",
+   "status": "olast"
+  },
+  "nja/2002s489": {
+   "namn": "Sambandscentralen (NJA 2002 s. 489)",
+   "lagrum": [
+    "16:2"
+   ],
+   "rubrik": "Medhjälp till våldsamt upplopp. Fråga om de tilltalade, som befann sig i en lägenhet i Göteborg, tillsammans och i samförstånd främjat våldsamma upplopp i samband med EU-toppmötet i juni 2001 genom att systematiskt samla in och vidarebefordra uppgifter om polisens verksamhet.",
+   "status": "olast"
+  },
+  "nja/2002s533": {
+   "namn": "Göteborgskravallerna III (NJA 2002 s. 533)",
+   "lagrum": [
+    "16:2"
+   ],
+   "rubrik": "Straffmätning för våldsamt upplopp i samband med EU-toppmöte I och II.",
+   "status": "olast"
+  },
+  "rh/1994:112": {
+   "namn": "RH 1994:112",
+   "lagrum": [
+    "16:2"
+   ],
+   "rubrik": "Påföljden för våldsamt upplopp har bestämts till fängelse.",
+   "status": "olast"
+  },
+  "rh/1996:4": {
+   "namn": "RH 1996:4",
+   "lagrum": [
+    "16:2"
+   ],
+   "rubrik": "I mål om ansvar för våldsamt upplopp har deltagare i folksamlingen ansetts ha anslutit sig till dess förehavanden. Det har härvid inte krävts att det kunnat visas att man som deltagare direkt främjat den våldsanvändning som förekommit.",
+   "status": "olast"
+  },
+  "hd/B6142-25/2026-12-22": {
+   "namn": "B 6142-25",
+   "lagrum": [
+    "16:3"
+   ],
+   "rubrik": "En person som deltagit i en demonstration har dömts för ohörsamhet mot ordningsmakten när hon inte följt polisens uppmaning att lämna en plats där tillträdesförbud rådde.",
+   "status": "olast"
+  },
+  "nja/1989s308": {
+   "namn": "NJA 1989 s. 308",
+   "lagrum": [
+    "16:3"
+   ],
+   "rubrik": "En folksamling på drygt 200 personer hade tagit sig in på en arbetsplats för ett motorvägsbygge i syfte att hindra bygget. Deltagare i folksamlingen, som vägrat att följa uppmaning från polisen att lämna arbetsplatsen, har dömts för ohörsamhet mot ordningsmakten.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Drygt 200 personer satte sig på arbetsplatsen för ett motorvägsbygge för att hindra arbetet och följde inte polisens uppmaning att lämna platsen. Folksamlingen störde allmän ordning: ohörsamhet mot ordningsmakten. Inte nöd."
+  },
+  "nja/2025s761": {
+   "namn": "Klimatblockaden (NJA 2025 s. 761)",
+   "lagrum": [
+    "16:3"
+   ],
+   "rubrik": "Fråga om straffansvar för sabotage i samband med en demonstration som hindrat trafiken.",
+   "status": "delvis",
+   "last": "delvis",
+   "slutsats": "Klimatblockaden: bara bedömningen i det enskilda fallet läst. Vägblockad 50 minuter var inte sabotage."
+  },
+  "rh/2005:30": {
+   "namn": "RH 2005:30",
+   "lagrum": [
+    "16:3"
+   ],
+   "rubrik": "En grupp ungdomar uppehöll sig vid ingången till en porrbutik. Ungdomarna vägrade följa uppmaning från polisen att lämna platsen. De har bedömts därvid ha stört den allmänna ordningen.",
+   "status": "olast"
+  },
+  "nja/1993s360": {
+   "namn": "NJA 1993 s. 360",
+   "lagrum": [
+    "16:4"
+   ],
+   "rubrik": "Frågor i mål angående ansvar för tjänstefel om det funnits lagligt stöd för polismans beslut om frihetsberövande av personer som hämtats eller medtagits till förhör (I och II) resp om omhändertagande enligt 13 § polislagen (III).",
+   "status": "olast"
+  },
+  "nja/2023s583": {
+   "namn": "Interpellationsdebatten (NJA 2023 s. 583)",
+   "lagrum": [
+    "16:4"
+   ],
+   "rubrik": "Fråga om en grupp personer som från riksdagens åhörarläktare tillsammans kortvarigt visat sitt missnöje i samband med en interpellationsdebatt ska dömas för störande av förrättning.",
+   "status": "olast"
+  },
+  "rh/2006:79": {
+   "namn": "RH 2006:79",
+   "lagrum": [
+    "16:4"
+   ],
+   "rubrik": "En person har ådömts böter för rättegångsförseelse för att han uttalat sig otillbörligt under rättegången genom att uttala ett dödshot mot motparten. Detta har ansetts utgöra hinder för ett senare väckt åtal för olaga hot avseende samma dödshot (ne bis in idem).",
+   "status": "olast"
+  },
+  "nja/2011/not/23": {
+   "namn": "NJA 2011 not 23",
+   "lagrum": [
+    "16:5"
+   ],
+   "rubrik": "Framställning om utlämning till Republiken Uzbekistan av A.N.B.",
+   "status": "olast"
+  },
+  "ad/2007:20": {
+   "namn": "AD 2007 nr 20",
+   "lagrum": [
+    "16:8"
+   ],
+   "rubrik": "Fråga om det förelegat grund för avskedande alternativt saklig grund för uppsägning av en polis på grund av innehållet i två e-postmeddelanden som polisen skickat till företrädare för Malmö stad. Staten har gjort gällande att agerandet har varit ägnat att på ett mycket allvarligt sätt skada förtroendet för honom som polis och allmänhetens förtroende för polisen. Arbetsdomstolen, som konstaterar at",
+   "status": "olast"
+  },
+  "nja/1982s128": {
+   "namn": "NJA 1982 s. 128",
+   "lagrum": [
+    "16:8"
+   ],
+   "rubrik": "En person har vid infarten till en campingplats satt upp en skylt, på vilken anges att zigenare ej får beträda campingplatsen. Gärningen har bedömts som hets mot folkgrupp. Tillika fråga huruvida brottet är ringa. 16 kap 8 § BrB.",
+   "status": "olast"
+  },
+  "nja/1996s577": {
+   "namn": "De otillåtna märkena (NJA 1996 s. 577)",
+   "lagrum": [
+    "16:8"
+   ],
+   "rubrik": "En person, som bland människor på allmän plats burit vissa märken på sin klädsel med anknytning till nationalsocialistiska rörelser, har dömts för hets mot folkgrupp.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Man bar bland människor på allmän plats märken med anknytning till nationalsocialismen, bland annat örn med lagerkrans. Att bära emblem kan vara ett meddelande som sprids: hets mot folkgrupp."
+  },
+  "nja/1999s702": {
+   "namn": "Uttalandena på bussen (NJA 1999 s. 702)",
+   "lagrum": [
+    "16:8"
+   ],
+   "rubrik": "Uttalanden som innefattat missaktning för folkgrupp genom anspelning på hudfärg eller etniskt ursprung har inte ansetts utgöra hets mot folkgrupp enligt 16 kap 8 § brottsbalken, eftersom uttalandena inte spritts i den mening som avses i denna bestämmelse.",
+   "status": "olast"
+  },
+  "nja/2000s355": {
+   "namn": "Den inspelade föreläsningen (NJA 2000 s. 355)",
+   "lagrum": [
+    "16:8"
+   ],
+   "rubrik": "En föreläsning vid ett universitet har spelats in på videogram för offentliggörande. Uttalanden vid föreläsningen som bedömts innefatta hets mot folkgrupp har inte ansetts åtnjuta meddelarskydd enligt yttrandefrihetsgrundlagen.",
+   "status": "olast"
+  },
+  "nja/2002s281": {
+   "namn": "NJA 2002 s. 281",
+   "lagrum": [
+    "16:8"
+   ],
+   "rubrik": "Fråga vem som avses med den som låter framställa den tekniska upptagningen (filmen) i 4 kap. 1 § yttrandefrihetsgrundlagen.",
+   "status": "olast"
+  },
+  "nja/2002s583": {
+   "namn": "NJA 2002 s. 583",
+   "lagrum": [
+    "16:8"
+   ],
+   "rubrik": "Kopior av videogram har efter annonsering successivt framställts och tillhandahållits efter hand som beställningar inkommit. Fråga om yttrandefrihetsgrundlagen är tillämplig på förfarandet. 1 kap. 10 § yttrandefrihetsgrundlagen.",
+   "status": "olast"
+  },
+  "nja/2004s574": {
+   "namn": "NJA 2004 s. 574",
+   "lagrum": [
+    "16:8"
+   ],
+   "rubrik": "Fråga om ansvar enligt yttrandefrihetsgrundlagen för innehållet på en webbplats.",
+   "status": "olast"
+  },
+  "nja/2005s805": {
+   "namn": "Predikan i Borgholm (NJA 2005 s. 805)",
+   "lagrum": [
+    "16:8"
+   ],
+   "rubrik": "I en predikan har gjorts nedsättande uttalanden om homosexuella. Åtal för hets mot folkgrupp har ogillats med hänvisning till Europakonventionens artiklar 9 och 10.",
+   "status": "olast"
+  },
+  "nja/2006s467": {
+   "namn": "Flygbladen på skolan (NJA 2006 s. 467)",
+   "lagrum": [
+    "16:8"
+   ],
+   "rubrik": "Ett flygblad som spritts i en skola har innehållit uttalanden om homosexuella. Fråga om spridningen är att bedöma som hets mot folkgrupp. (Jfr NJA 2005 s. 805.)",
+   "status": "olast"
+  },
+  "nja/2006s683": {
+   "namn": "NJA 2006 s. 683",
+   "lagrum": [
+    "16:8"
+   ],
+   "rubrik": "Ett universitet har vid antagningen av nybörjare på juris kandidatprogrammet höstterminen 2003 reserverat tio procent av platserna för sökande med \"bägge föräldrar utrikes födda\", i syfte att öka den etniska och sociala mångfalden inom programmet. Samtliga sökande som antogs enligt denna urvalsgrund hade sämre meriter än andra sökande som inte blev antagna, däribland A och B. Universitetet har int",
+   "status": "olast"
+  },
+  "nja/2007s805": {
+   "namn": "Den elektroniska anslagstavlan (NJA 2007 s. 805)",
+   "lagrum": [
+    "16:8"
+   ],
+   "rubrik": "Fråga om ansvar för hets mot folkgrupp; enligt brottsbalken beträffande den som underlåtit att ta bort meddelanden från en elektronisk anslagstavla (I=B 2673-06) och enligt yttrandefrihetsgrundlagen beträffande utgivaren av en webbplats (II=B 2115-06). Även fråga om underlåtenhet att ta bort meddelanden från en elektronisk anslagstavla kan utgöra medhjälp till hets mot folkgrupp eller brott mot la",
+   "status": "olast"
+  },
+  "nja/2010s168": {
+   "namn": "NJA 2010 s. 168",
+   "lagrum": [
+    "16:8"
+   ],
+   "rubrik": "Fråga om det svenska systemet med dubbla sanktioner (skattetillägg och brottspåföljd) och två förfaranden för oriktiga uppgifter i skatteförfarandet är förenligt med det i artikel 4 i det sjunde tilläggsprotokollet till Europakonventionen upptagna förbudet mot dubbla förfaranden (ne bis in idem). (I=B 5498-09 och II= 2509-09)",
+   "status": "olast"
+  },
+  "nja/2019s72": {
+   "namn": "Flaggan (NJA 2019 s. 72)",
+   "lagrum": [
+    "16:8"
+   ],
+   "rubrik": "Bevisbörda och beviskrav i mål om allmänt åtal för tryckfrihetsbrott vid invändning om att spridning kan ha skett obehörigen eller vid ett tidigare tillfälle. Justitiekanslern måste förebringa så mycket bevisning att invändningen framstår som obefogad",
+   "status": "olast"
+  },
+  "nja/2020s1083": {
+   "namn": "Kommentaren i Facebookgruppen (NJA 2020 s. 1083)",
+   "lagrum": [
+    "16:8"
+   ],
+   "rubrik": "En kommentar med nedsättande innehåll som spridits via sociala medier var enligt sin formulering riktad mot en enskild individ. Meddelandet har ändå ansetts uttrycka missaktning för en religiös grupp och har medfört ansvar för hets mot folkgrupp.",
+   "status": "olast"
+  },
+  "nja/2020s917": {
+   "namn": "Bilderna som låg kvar (NJA 2020 s. 917)",
+   "lagrum": [
+    "16:8"
+   ],
+   "rubrik": "Olaga integritetsintrång och förtal är inte perdurerande brott. Underlåtenhet att ta bort integritetskränkande bilder på internet har ansetts inte medföra straffansvar för olaga integritetsintrång.",
+   "status": "olast"
+  },
+  "nja/2021s498": {
+   "namn": "Filmen från Christchurch (NJA 2021 s. 498)",
+   "lagrum": [
+    "16:8",
+    "16:10 a",
+    "16:10 c"
+   ],
+   "rubrik": "Yttrandefrihetsbrottet olaga våldsskildring. Tillhandahållandet på en webbplats av en film från ett terrordåd har bedömts ha skett inom ramen för nyhetsförmedling. Fråga om gärningen med hänsyn till detta har varit försvarlig.",
+   "status": "olast"
+  },
+  "nja/2023s246": {
+   "namn": "Anförandet i fullmäktige (NJA 2023 s. 246)",
+   "lagrum": [
+    "16:8"
+   ],
+   "rubrik": "Ett uttalande som har gjorts inom ramen för en debatt i en politisk församling har ansetts inte vara straffbart som hets mot folkgrupp.",
+   "status": "olast"
+  },
+  "rh/1997:28": {
+   "namn": "RH 1997:28",
+   "lagrum": [
+    "16:8"
+   ],
+   "rubrik": "Bärande av armbindel med nazistiskt hakkors har i och för sig ansetts kunna innebära meddelande som avses i 16 kap. 8 § brottsbalken. Åtal för hets mot folkgrupp har dock ogillats, då det inte visats att meddelandet spritts till mer än ett fåtal.",
+   "status": "olast"
+  },
+  "rh/1997:53": {
+   "namn": "RH 1997:53",
+   "lagrum": [
+    "16:8"
+   ],
+   "rubrik": "Nazistisk demonstration med nazistiska symboler, romerska hälsningar, Sieg-Heil-rop och tal har befunnits utgöra spridning av ett budskap som uttrycker missaktning och hot mot andra folkgrupper (hets mot folkgrupp). Fängelsestraff har utdömts.",
+   "status": "olast"
+  },
+  "rh/1998:77": {
+   "namn": "RH 1998:77",
+   "lagrum": [
+    "16:8"
+   ],
+   "rubrik": "Fråga om rasistiskt meddelande, förmedlat genom bärande av en armbindel med nazistisk symbol, har spritts i den mening som avses i 16 kap. 8 § brottsbalken.",
+   "status": "olast"
+  },
+  "rh/2000:72": {
+   "namn": "RH 2000:72",
+   "lagrum": [
+    "16:8"
+   ],
+   "rubrik": "En person har uttryckt missaktning för andra folkgrupper än den egna genom att tillsammans och i samråd med tre andra personer skrika Sieg Heil och göra nazisthälsningar på en gata i ett bostadsområde. Fråga huruvida uttalandena spritts på sådant sätt som krävs för att föranleda straffansvar för hets mot folkgrupp.",
+   "status": "olast"
+  },
+  "rh/2002:40": {
+   "namn": "RH 2002:40",
+   "lagrum": [
+    "16:8"
+   ],
+   "rubrik": "Omständigheten att skriften Judefrågan publicerats år 1936 har ansetts sakna betydelse för den straffrättsliga bedömningen vid ny publicering år 2000.",
+   "status": "olast"
+  },
+  "rh/2017:14": {
+   "namn": "RH 2017:14",
+   "lagrum": [
+    "16:8"
+   ],
+   "rubrik": "Hets mot folkgrupp. I ett inlägg på ett politiskt partis lokala facebook-sida publicerades ett inlägg som uttryckte missaktning av muslimer som grupp. Tingsrätten ansåg att inlägget, mot bakgrund av Europadomstolens praxis, fick anses falla inom ramen för vad som bör få bemötas i en fri debatt och ogillade åtalet. Hovrätten kom till motsatt slut. Hovrätten framhöll att straffbestämmelsen om hets m",
+   "status": "olast"
+  },
+  "rh/2025:16": {
+   "namn": "RH 2025:16",
+   "lagrum": [
+    "16:8"
+   ],
+   "rubrik": "En person har i tingsrätten dömts för hets mot folkgrupp för att ha uttalat ”Jag kan identifiera mig som Hitler” och gjort en s.k. Hitler-hälsning under en lektion i samhällskunskap. Hovrätten frikände personen eftersom det inte var ställt utom rimligt tvivel att personen i gärningsögonblicket hade uppsåt att genom sitt handlande sprida ett uttryck för missaktning för någon folkgrupp.",
+   "status": "olast"
+  },
+  "nja/1985s226": {
+   "namn": "NJA 1985 s. 226",
+   "lagrum": [
+    "16:9"
+   ],
+   "rubrik": "En företrädare för ett kommunalt bostadsföretag har nekat en zigenare att hyra en lägenhet i ett visst bostadsområde. Fråga om olaga diskriminering. 16 kap 9 § BrB.",
+   "status": "olast"
+  },
+  "nja/1994s511": {
+   "namn": "NJA 1994 s. 511",
+   "lagrum": [
+    "16:9"
+   ],
+   "rubrik": "Ägare till hyresfastighet, som vägrat en kvinna att hyra en lägenhet i fastigheten på grund av att kvinnans sambo var färgad, har dömts för olaga diskriminering. Även fråga om påföljd.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Ägare till hyresfastighet ändrade sig och vägrade hyra ut när han fick veta att hyresgästens sambo var färgad: olaga diskriminering."
+  },
+  "nja/1995s84": {
+   "namn": "Skrantahallen (NJA 1995 s. 84)",
+   "lagrum": [
+    "16:9",
+    "16:16"
+   ],
+   "rubrik": "Bestämmelsen om olaga intrång har ansetts inte vara tillämplig då en person, som av affärsinnehavare förbjudits att besöka hans affärslokal, trots förbudet gått in i lokalen.",
+   "status": "olast"
+  },
+  "nja/1996s768": {
+   "namn": "NJA 1996 s. 768",
+   "lagrum": [
+    "16:9"
+   ],
+   "rubrik": "Olaga diskriminering? 16 kap 9 § BrB.",
+   "status": "olast"
+  },
+  "nja/1999s556": {
+   "namn": "NJA 1999 s. 556",
+   "lagrum": [
+    "16:9"
+   ],
+   "rubrik": "Ett varuhus har i brottsförebyggande syfte uppställt förbud för personer klädda i vida, långa och tunga kjolar att komma in i varuhuset. Förbudet har ansetts innebära olaga diskriminering av zigenare.",
+   "status": "last",
+   "last": "Domstolens egna skäl och domslutet",
+   "slutsats": "Varuhus förbjöd inträde för personer i vida, långa och tunga kjolar i brottsförebyggande syfte. Förbudet träffade praktiskt taget bara finska romska kvinnor: olaga diskriminering på grund av etniskt ursprung."
+  },
+  "nja/1999s639": {
+   "namn": "NJA 1999 s. 639",
+   "lagrum": [
+    "16:9"
+   ],
+   "rubrik": "Olaga diskriminering?",
+   "status": "olast"
+  },
+  "nja/2010/not/29": {
+   "namn": "NJA 2010 not 29",
+   "lagrum": [
+    "16:9"
+   ],
+   "rubrik": "H.C. och M.C. mot B.-E.H. angående skadestånd.",
+   "status": "olast"
+  },
+  "rh/2008:62": {
+   "namn": "RH 2008:62",
+   "lagrum": [
+    "16:9"
+   ],
+   "rubrik": "En ledamot i en socialnämnd har i samband med beslut om yttrande till en tingsrätt i två adoptionsärenden röstat och reserverat sig emot majoritetens beslut att tillstyrka adoptionerna. Hennes ställningstaganden har delvis grundats på att det rört sig om två föräldrar av samma kön. Fråga om de sökande genom ledamotens ställningstaganden blivit utsatta för direkt diskriminering eller trakasserier e",
+   "status": "olast"
+  },
+  "nja/2003s113": {
+   "namn": "NJA 2003 s. 113",
+   "lagrum": [
+    "16:10"
+   ],
+   "rubrik": "Fråga om beviskravet i mål om brott mot griftefrid.",
+   "status": "olast"
+  },
+  "rh/1997:54": {
+   "namn": "RH 1997:54",
+   "lagrum": [
+    "16:10"
+   ],
+   "rubrik": "Ungdomar har på kyrkogårdar haft omkull eller sönderbrutit gravvårdar m.m. samt klottrat på gravvårdar och kyrkobyggnader. Klottret har bestått av ord eller symboler som kan sättas i samband med satanism. Grov skadegörelse, skadegörelse eller brott mot griftefrid?",
+   "status": "olast"
+  },
+  "rh/1997:79": {
+   "namn": "RH 1997:79",
+   "lagrum": [
+    "16:10"
+   ],
+   "rubrik": "En tidigare obduktionstekniker, som planerade att öppna en chiropraktorskola och som i denna verksamhet vidtagit åtgärder med två till forskningsändamål donerade människolik, har dömts för brott mot griftefrid då någon behörig överlåtelse av liken inte förelegat. Påföljden har bestämts till villkorlig dom jämte böter.",
+   "status": "olast"
+  },
+  "rh/2011:81": {
+   "namn": "RH 2011:81",
+   "lagrum": [
+    "16:10"
+   ],
+   "rubrik": "Straffmätning för mord, dråp och försök till dessa brott - summariska referat.",
+   "status": "olast"
+  },
+  "nja/2002s265": {
+   "namn": "NJA 2002 s. 265",
+   "lagrum": [
+    "16:10 a"
+   ],
+   "rubrik": "Vid grovt barnpornografibrott har brottslighetens art ansetts utgöra skäl att ådöma fängelse.",
+   "status": "olast"
+  },
+  "nja/2003s307": {
+   "namn": "NJA 2003 s. 307",
+   "lagrum": [
+    "16:10 a"
+   ],
+   "rubrik": "Fråga om påföljd vid barnpornografibrott.",
+   "status": "olast"
+  },
+  "nja/2005s80": {
+   "namn": "NJA 2005 s. 80",
+   "lagrum": [
+    "16:10 a"
+   ],
+   "rubrik": "I mål om ansvar för barnpornografibrott har ansetts att den tilltalades vetskap om att målsägandena varit under 18 år inte utgjort en sådan omständighet kring bilderna som avses i straffbestämmelsens definition av \"barn\". 16 kap. 10 a § andra stycket BrB.",
+   "status": "olast"
+  },
+  "nja/2011s386": {
+   "namn": "NJA 2011 s. 386",
+   "lagrum": [
+    "16:10 a"
+   ],
+   "rubrik": "Fråga om presumtion för fängelse vid utnyttjande av barn för sexuell posering och barnpornografibrott.",
+   "status": "olast"
+  },
+  "nja/2012s400": {
+   "namn": "NJA 2012 s. 400",
+   "lagrum": [
+    "16:10 a",
+    "16:11"
+   ],
+   "rubrik": "Innehav av mangateckningar med ett barnpornografiskt innehåll men icke verklighetstrogna bilder har, med hänvisning till yttrandefriheten och informationsfriheten i regeringsformen, ansetts inte vara straffbart.",
+   "status": "olast"
+  },
+  "nja/2014s14": {
+   "namn": "NJA 2014 s. 14",
+   "lagrum": [
+    "16:10 a"
+   ],
+   "rubrik": "Lagen (1994:1478) om förverkande av barnpornografi är tillämplig på lagringsmedel, såsom minneskort till mobiltelefon och hårddisk, som innehåller barnpornografi.",
+   "status": "olast"
+  },
+  "nja/2025s943": {
+   "namn": "Barnpornografiinnehavet I–III (NJA 2025 s. 943)",
+   "lagrum": [
+    "16:10 a"
+   ],
+   "rubrik": "Innehav av barnpornografi. Gradindelning och straffvärde (I–III).",
+   "status": "olast"
+  },
+  "rh/1996:87": {
+   "namn": "RH 1996:87",
+   "lagrum": [
+    "16:10 a",
+    "16:10 b"
+   ],
+   "rubrik": "Vid tolkning av begreppet \"barn\" i 16 kap. 10 a § brottsbalken har den av Sverige tillträdda FN-konventionen om barnets rättigheter tillagts betydelse. Tillika fråga om innebörden av det i samma lagrum angivna kravet på spridning, av begreppet \"sexuellt våld eller tvång\" i 16 kap. 10 b § brottsbalken och om påföljden för barnpornografibrott.",
+   "status": "olast"
+  },
+  "rh/1998:22": {
+   "namn": "RH 1998:22",
+   "lagrum": [
+    "16:10 a",
+    "16:10 b"
+   ],
+   "rubrik": "Yttrandefrihetsbrottet olaga våldsskildring ansågs inte vara artbrott. Hovrätten bestämde påföljden till villkorlig dom och böter.",
+   "status": "olast"
+  },
+  "rh/2001:30": {
+   "namn": "RH 2001:30",
+   "lagrum": [
+    "16:10 a"
+   ],
+   "rubrik": "Innehav av 5 490 bilder och 38 filmer med barnpornografiskt material har inte ansetts vara grovt barnpornografibrott. Även fråga om försvarligheten av innehav.",
+   "status": "olast"
+  },
+  "rh/2003:69": {
+   "namn": "RH 2003:69",
+   "lagrum": [
+    "16:10 a"
+   ],
+   "rubrik": "Innehav av ca 140 000 pornografiska bilder som skildrar barn har inte ansetts vara grovt barnpornografibrott.",
+   "status": "olast"
+  },
+  "rh/2011:3": {
+   "namn": "RH 2011:3",
+   "lagrum": [
+    "16:10 a"
+   ],
+   "rubrik": "Sexuell handling har ansetts jämförlig med samlag.",
+   "status": "olast"
+  },
+  "rh/2012:86": {
+   "namn": "RH 2012:86",
+   "lagrum": [
+    "16:10 a"
+   ],
+   "rubrik": "Straffvärdet för grovt barnpornografibrott har ansetts motsvara fem års fängelse. Brottet har innefattat innehav och spridning av en utomordentligt stor mängd barnpornografiskt material samt egen framställning av sådant material. Materialet har innehållit skildringar av verkliga sexuella övergrepp, i några fall mot spädbarn, i form av vaginala, anala och orala samlag. Övergreppen har i många fall ",
+   "status": "olast"
+  },
+  "rh/2013:49": {
+   "namn": "RH 2013:49",
+   "lagrum": [
+    "16:10 a"
+   ],
+   "rubrik": "En man med visst psykiatriskt funktionshinder berövade en nioårig flicka friheten under 18 timmar. Fråga dels om gärningen var att bedöma som människorov eller olaga frihetsberövande, dels om straffmätning. Även fråga om bedömningen av barnpornografibrott.",
+   "status": "olast"
+  },
+  "rh/2017:62": {
+   "namn": "RH 2017:62",
+   "lagrum": [
+    "16:10 a"
+   ],
+   "rubrik": "Skildring av barn i pornografisk bild?",
+   "status": "olast"
+  },
+  "ra/1996:4": {
+   "namn": "RÅ 1996 ref. 4",
+   "lagrum": [
+    "16:10 b"
+   ],
+   "rubrik": "Fråga om våldsskildringar i två filmsekvenser om vardera ca 50 sekunder i en tre timmar lång film kan verka förråande i den mening som avses i lagen (1990:886) om granskning och kontroll av filmer och videogram.",
+   "status": "olast"
+  },
+  "rh/2000:97": {
+   "namn": "RH 2000:97",
+   "lagrum": [
+    "16:10 b"
+   ],
+   "rubrik": "Påföljden för yttrandefrihetsbrottet olaga våldsskildring har med hänsyn till brottets art bestämts till villkorlig dom med föreskrift om samhällstjänst. - Även fråga om vilket antal timmar samhällstjänst som skall följa med beaktande av reglerna om förbud mot reformatio in pejus.",
+   "status": "olast"
+  },
+  "ad/2011:13": {
+   "namn": "AD 2011 nr 13",
+   "lagrum": [
+    "16:11"
+   ],
+   "rubrik": "Fråga huvudsakligen om en arbetsledare genom vissa uttalanden och en teckning utsatt två arbetstagare för dels diskriminering i form av etniska trakasserier, trakasserier på grund av kön och sexuella trakasserier, dels repressalier.",
+   "status": "olast"
+  },
+  "hfd/2017:5": {
+   "namn": "HFD 2017 ref. 5",
+   "lagrum": [
+    "16:13"
+   ],
+   "rubrik": "Ett djurförbud som meddelats en lantbrukare som gjort sig skyldig till brottet djurplågeri har ansetts oproportionerligt.",
+   "status": "olast"
+  },
+  "nja/2006s339": {
+   "namn": "NJA 2006 s. 339",
+   "lagrum": [
+    "16:13"
+   ],
+   "rubrik": "Brottslighetens art har i ett fall av djurplågeri inte ansetts utgöra skäl att ådöma fängelsestraff.",
+   "status": "olast"
+  },
+  "rh/1993:163": {
+   "namn": "RH 1993:163",
+   "lagrum": [
+    "16:13"
+   ],
+   "rubrik": "En kopplad hund har råkat i slagsmål med en löst springande hund. Den kopplade hundens ägare har lyft den andra hunden i nackskinnet och kastat den i marken med skador som följd. Åtgärden har ansetts utgöra djurplågeri, förövat av grov oaktsamhet. Frågor om gärningens straffrihet på grund av nöd och om jämkning av skadestånd på grund av den andre hundägarens medvållande har besvarats nekande.",
+   "status": "olast"
+  },
+  "rh/1993:22": {
+   "namn": "RH 1993:22",
+   "lagrum": [
+    "16:13"
+   ],
+   "rubrik": "Lantbrukare med svinuppfödningsverksamhet har anbringat en 20 cm lång ståltråd i trynet på ett svin varefter ståltråden tvinnats för att ej trilla av. Genom åtgärden har lantbrukaren velat hindra att svinet bet andra svin i svansen. Djurplågeri eller förseelse mot djurskyddslagen?",
+   "status": "olast"
+  },
+  "rh/1993:94": {
+   "namn": "RH 1993:94",
+   "lagrum": [
+    "16:13"
+   ],
+   "rubrik": "Bevisvärdering och påföljdsbestämning i mål angående djurplågeri.",
+   "status": "olast"
+  },
+  "rh/1994:1": {
+   "namn": "RH 1994:1",
+   "lagrum": [
+    "16:13"
+   ],
+   "rubrik": "Stallägares ansvar för inhyst djur.",
+   "status": "olast"
+  },
+  "rh/1995:140": {
+   "namn": "RH 1995:140",
+   "lagrum": [
+    "16:13"
+   ],
+   "rubrik": "Disciplinansvar, som meddelats veterinär i hans yrkesutövning, har inte ansetts utgöra något hinder mot att allmän domstol prövar frågan om straffansvar för samma gärning.",
+   "status": "olast"
+  },
+  "rh/1999:85": {
+   "namn": "RH 1999:85",
+   "lagrum": [
+    "16:13"
+   ],
+   "rubrik": "Hästar på ett ridcenter fick - eller riskerade få - foder som var skadligt. Gärningen bedömdes som djurplågeri men inte som förgöring eller vårdslöshet med gift.",
+   "status": "olast"
+  },
+  "rh/2005:31": {
+   "namn": "RH 2005:31",
+   "lagrum": [
+    "16:13"
+   ],
+   "rubrik": "Fråga om travkusk, som i tävlingssammanhang under en sträcka av cirka 220 meter gett hästen omkring 14 spöslag mot kroppen, gjort sig skyldig till djurplågeri alternativt brott mot djurskyddslagen.",
+   "status": "olast"
+  },
+  "rh/2011:19": {
+   "namn": "RH 2011:19",
+   "lagrum": [
+    "16:13"
+   ],
+   "rubrik": "I två fall av djurplågeri, där gärningsmännen uppsåtligen utsatt två kaniner för otillbörligt lidande genom att i det ena fallet antända djuret och i det andra fallet bl.a. hetsa en hund mot det har hovrätten ansett straffvärdet för respektive gärning motsvara fängelse sex månader.",
+   "status": "olast"
+  },
+  "rh/2018:1": {
+   "namn": "RH 2018:1",
+   "lagrum": [
+    "16:13"
+   ],
+   "rubrik": "Djurplågeri av flera hästar genom bl.a. undermålig fodertillgång och bristande tillsyn. Även brott mot djurskyddslagen i vissa hänseenden. Fråga om vem som bär djurhållningsansvaret.",
+   "status": "olast"
+  },
+  "rh/2018:12": {
+   "namn": "RH 2018:12",
+   "lagrum": [
+    "16:13"
+   ],
+   "rubrik": "Påföljden har inte ansetts kunna stanna vid böter för djurplågeri som bestått i att en hund vid ett tillfälle utsatts för lidande genom misshandel i form av sparkar, knytnävsslag och slag med tillhygge. Påföljden bestämdes till villkorlig dom och dagsböter.",
+   "status": "olast"
+  },
+  "nja/2001s627": {
+   "namn": "NJA 2001 s. 627",
+   "lagrum": [
+    "16:15"
+   ],
+   "rubrik": "Fråga om olaga hot och falskt larm skall anses som grova brott. Tillika fråga om skadestånd för myndighets merkostnad för åtgärder föranledda av falskt larm.",
+   "status": "olast"
+  },
+  "rh/2014:36": {
+   "namn": "RH 2014:36",
+   "lagrum": [
+    "16:15"
+   ],
+   "rubrik": "Fråga om falskt larm har varit att bedöma som grovt brott (bombhot i centrala Stockholm).",
+   "status": "olast"
+  },
+  "rh/2017:18": {
+   "namn": "RH 2017:18",
+   "lagrum": [
+    "16:15"
+   ],
+   "rubrik": "En person har åtalats för olaga hot och falskt larm. Åtalet för olaga hot, som enligt gärningsbeskrivningen riktats mot elever och personal på skolor i en stad, har ogillats eftersom det inte ansågs ha riktats mot någon eller några enskilda personer utan mot en obestämd krets människor.",
+   "status": "olast"
+  },
+  "nja/1981s1010": {
+   "namn": "NJA 1981 s. 1010",
+   "lagrum": [
+    "16:16"
+   ],
+   "rubrik": "Enbart det förhållandet att någon på allmän plats och i andras åsyn dricker sprit har ej ansetts utgöra förargelseväckande beteende.",
+   "status": "olast"
+  },
+  "rh/1997:24": {
+   "namn": "RH 1997:24",
+   "lagrum": [
+    "16:16"
+   ],
+   "rubrik": "Under firandet av Sveriges nationaldag och svenska flaggans dag har en person ställt sig högst upp på en kulle väl synlig för deltagarna i festligheten och svängt med en svensk flagga som till största delen bestått av ett vikingahuvud i profil, ett solhjul och en yxa. Förfarandet har ansetts straffbart som förargelseväckande beteende.",
+   "status": "olast"
+  },
+  "rh/2015:49": {
+   "namn": "RH 2015:49",
+   "lagrum": [
+    "16:16"
+   ],
+   "rubrik": "Parkeringsanmärkning. Begreppet allmän plats i 3 kap. 48 § första stycket trafikförordningen (1998:1276) har getts samma innebörd som i plan- och bygglagen (2010:900) vid parkeringsförbud på allmän plats i terräng inom tättbebyggt område.",
+   "status": "olast"
+  }
+ },
+ "forarbeten": {},
+ "anm": "Inga förarbeten är lästa för kapitlet."
+}

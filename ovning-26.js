@@ -304,5 +304,5 @@ function init(all,lagar,help,root){
 }
 /** Knappen till höger om rubriken Viktigast i fliken Lagar. */
 const button=()=>Object.keys(D.sets).length?'<button type="button" class="ova26-open" data-ova-open>Lär dig brotten</button>':'';
-window.BK_OVNING26={release:'2.12',SRC,init,render,button,tree,questionsFor,autoQuestions,tvangQuestions,buildSession,buildTvang,tvangAll,start,hash,fx,KIND,get state(){return S;}};
+window.BK_OVNING26={release:'2.13',SRC,init,render,button,tree,questionsFor,autoQuestions,tvangQuestions,buildSession,buildTvang,tvangAll,start,hash,fx,KIND,get state(){return S;}};
 })();

@@ -22,16 +22,16 @@ try{
  // Hela lagen med ett tryck.
  await page.locator('.ova26-law').nth(1).locator('.ova26-check').first().click();
  assert.match(await page.locator('.ova26-len span').innerText(),/^2 brott · \d+ frågor$/);
- // Öppna brottsbalken, välj hela 8 kap. (fjärde kapitlet i listan, efter 3, 4 och 6 kap.), öppna kapitlet och ta bort ett brott.
+ // Öppna brottsbalken, välj hela 8 kap. (sjätte kapitlet i listan, efter 3–7 kap.), öppna kapitlet och ta bort ett brott.
  await page.locator('[data-ova-toggle]').first().click();
- await page.locator('.ova26-row.sub').nth(3).locator('.ova26-check').click();
+ await page.locator('.ova26-row.sub').nth(5).locator('.ova26-check').click();
  assert.match(await page.locator('.ova26-len span').innerText(),/^16 brott/);
- await page.locator('.ova26-row.sub').nth(3).locator('[data-ova-toggle]').click();
+ await page.locator('.ova26-row.sub').nth(5).locator('[data-ova-toggle]').click();
  assert.equal(await page.locator('.ova26-row.leaf').count(),14);
  await fits('väljaren');await snap('2-valj');
  await page.locator('.ova26-row.leaf .ova26-check').first().click();
  assert.match(await page.locator('.ova26-len span').innerText(),/^15 brott/);
- assert.equal(await page.locator('.ova26-row.sub').nth(3).locator('.ova26-check').getAttribute('aria-checked'),'mixed');
+ assert.equal(await page.locator('.ova26-row.sub').nth(5).locator('.ova26-check').getAttribute('aria-checked'),'mixed');
  await page.locator('.ova26-row.leaf .ova26-check').first().click();
  // 2.7: Avmarkera alla i det öppnade kapitlet, välj två brott och markera sedan alla igen.
  await page.locator('.ova26-leaves [data-ova-set][data-on="0"]').click();
