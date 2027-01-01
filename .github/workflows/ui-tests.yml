@@ -911,5 +911,7 @@ jobs:
         run: node scripts/v27_lagandringar_test.mjs
       - name: Verify 2.9 Öva tvångsmedel (form, sources, coverage of RB 23-28 and a session on iPhone)
         run: node scripts/v29_tvang_test.mjs
+      - name: Verify 3.0 step-by-step learning, repetition intervals and question selection
+        run: node scripts/v30_test.mjs
       - name: Verify 2.7 source registers (case law, JO decisions and bills per section)
         run: python3 scripts/kallregister.py --check

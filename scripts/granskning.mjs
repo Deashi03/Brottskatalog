@@ -19,6 +19,7 @@ if(mode==='--skapa'){
   for(const[id,list]of Object.entries(window.BK_OVNING_DATA26.sets))for(const q of list)out.push({crime:id,kap:kap[id]||'',t:q.t,k:q.k||'',m:q.m?1:0,q:q.q,s:q.s,a:q.a.map(x=>[x[0][0]==='@'?by[x[0].slice(1)].title:x[0],x[1],q.m?x[2]:0])});
   for(const q of window.BK_OVNING_DATA26.tvang||[])out.push({crime:'_tvang',kap:'RB:23-28',t:'tvang',k:q.k||'',q:q.q,s:q.s,a:q.a});
   return out;});
+ const titlar=new Set(await p.evaluate(()=>window.BK_APP17.crimes.map(c=>c.title)));
  await b.close();
  if(a4){const re=new RegExp(a4);for(let i=qs.length-1;i>=0;i--)if(!re.test(qs[i].kap+' '+qs[i].crime))qs.splice(i,1);}
  const sig=(q,alts)=>q+'|'+alts.slice().sort().join('|');
@@ -27,9 +28,12 @@ if(mode==='--skapa'){
  order.forEach((q,i)=>{const id='F'+String(i+1).padStart(3,'0'),opts=shuffle(q.a.map((x,k)=>({text:x[0],ok:q.m?!!x[2]:k===0,why:x[1]})),r);
   fragor.push({id,...(q.m?{flerval:true}:{}),fraga:q.q,alternativ:Object.fromEntries(opts.map((o,k)=>[L[k],o.text]))});
   facit.push({id,crime:q.crime,t:q.t,k:q.k,q:q.q,s:q.s,m:q.m,ratt:opts.map((o,k)=>o.ok?L[k]:'').join(''),alternativ:Object.fromEntries(opts.map((o,k)=>[L[k],o.text])),forklaring:Object.fromEntries(opts.map((o,k)=>[L[k],o.why]))});});
+ // Del 2: för varje brott de situationsfrågor där brottet finns bland alternativen. Det avslöjar inte vad som är rätt.
+ const grupper={};fragor.forEach((f,i)=>{const t=facit[i].t;if(t!=='typ'&&t!=='grans')return;for(const x of Object.values(f.alternativ))if(titlar.has(x))(grupper[x]??=[]).push(f.id);});
+ const del2=Object.entries(grupper).filter(([,v])=>v.length>2).sort(([a],[b])=>a.localeCompare(b,'sv')).map(([k,v])=>k+': '+v.join(' ')).join('\n');
  const lag=(a3||'lagtext-brb8-knivlagen.txt').split(',').map(f=>fs.readFileSync(path.join(root,'kallor/granskning',f.trim()),'utf8').trim()).join('\n\n');
  const mall=fs.readFileSync(path.join(root,'kallor/granskning/instruktion.md'),'utf8');
- const md=mall.replaceAll('{{NAMN}}',a1).replaceAll('{{ANTAL}}',String(fragor.length)).replace('{{LAGTEXT}}',lag).replace('{{FRAGOR}}',JSON.stringify(fragor,null,1));
+ const md=mall.replaceAll('{{NAMN}}',a1).replaceAll('{{ANTAL}}',String(fragor.length)).replace('{{GRUPPER}}',()=>del2).replace('{{LAGTEXT}}',()=>lag).replace('{{FRAGOR}}',()=>'[\n'+fragor.map(f=>JSON.stringify(f)).join(',\n')+'\n]');
  fs.mkdirSync(a2,{recursive:true});fs.writeFileSync(path.join(a2,a1+'-fragor.md'),md);fs.writeFileSync(path.join(a2,a1+'-facit.json'),JSON.stringify({namn:a1,skapad:new Date().toISOString().slice(0,10),facit},null,1));
  console.log('Skrev '+fragor.length+' frågor: '+path.join(a2,a1+'-fragor.md')+' ('+Math.round(md.length/1024)+' kB)');
 }else if(mode==='--ratta'){
@@ -39,7 +43,7 @@ if(mode==='--skapa'){
  const fel=[],flaggor=[];let ratt=0;
  for(const f of F){const s=by[f.id];if(!s)continue;const v=(Array.isArray(s.svar)?s.svar.join(''):String(s.svar||'')).toUpperCase().replace(/[^A-H]/g,'').split('').sort().join(''),txt=x=>x.split('').map(c=>c+': '+(f.alternativ[c]||'?')).join(' | ')||'(inget giltigt svar)';
   if(v===f.ratt)ratt++;else fel.push({id:f.id,crime:f.crime,t:f.t,k:f.k,fraga:f.q,facit:txt(f.ratt),granskaren:txt(v),sakerhet:s.sakerhet,kanner_till:s.kanner_till_avgorandet,kommentar:s.kommentar||'',kalla:f.s});
-  if(v===f.ratt&&((s.flera_forsvarbara||[]).length||s.otydlig||s.gra_zon))flaggor.push({id:f.id,crime:f.crime,fraga:f.q,facit:txt(f.ratt),flera_forsvarbara:s.flera_forsvarbara||[],otydlig:!!s.otydlig,gra_zon:!!s.gra_zon,kommentar:s.kommentar||''});}
+  if(v===f.ratt&&((s.flera_forsvarbara||[]).length||s.otydlig||s.gra_zon||s.skenrekvisit))flaggor.push({id:f.id,crime:f.crime,fraga:f.q,facit:txt(f.ratt),flera_forsvarbara:s.flera_forsvarbara||[],otydlig:!!s.otydlig,gra_zon:!!s.gra_zon,skenrekvisit:s.skenrekvisit||'',kommentar:s.kommentar||''});}
  console.log(JSON.stringify({fragor:F.length,besvarade:F.length-saknas.length,samma_som_facit:ratt,avviker:fel.length,flaggade_trots_ratt:flaggor.length,saknas,okanda,allmant:svar.allmant||''},null,1));
- console.log('\n=== AVVIKELSER ===\n'+JSON.stringify(fel,null,1)+'\n\n=== FLAGGADE ===\n'+JSON.stringify(flaggor,null,1));
+ console.log('\n=== AVVIKELSER ===\n'+JSON.stringify(fel,null,1)+'\n\n=== FLAGGADE ===\n'+JSON.stringify(flaggor,null,1)+'\n\n=== MÖNSTER (skenrekvisit) ===\n'+JSON.stringify(svar.monster||[],null,1));
 }else{console.error('Använd --skapa eller --ratta');process.exit(2);}
