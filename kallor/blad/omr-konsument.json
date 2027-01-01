@@ -1,0 +1,82 @@
+{
+ "lag": "Handel, kredit och konsumentskydd",
+ "omrade": "konsument",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "KuL": {
+   "sfs": "1973:1173",
+   "lydelse": "2026:1056",
+   "brott": 2,
+   "avgoranden": 2
+  },
+  "Inkassolagen": {
+   "sfs": "1974:182",
+   "lydelse": "2024:801",
+   "brott": 1,
+   "avgoranden": 1
+  },
+  "FML": {
+   "sfs": "2021:516",
+   "lydelse": "2022:1030",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Timesharelagen": {
+   "sfs": "2011:914",
+   "lydelse": "2011:914",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Begagnatlagen": {
+   "sfs": "1999:271",
+   "lydelse": "2014:730",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Mästarbrevsförordningen": {
+   "sfs": "1995:1256",
+   "lydelse": "2025:1194",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om ackreditering och teknisk kontroll": {
+   "sfs": "2011:791",
+   "lydelse": "2022:1127",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Viktmärkningslagen": {
+   "sfs": "1932:55",
+   "lydelse": "2000:768",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "rh/1999:88": {
+   "namn": "RH 1999:88",
+   "lagrum": [
+    "KuL P19"
+   ],
+   "rubrik": "Näringsidkare, som inför en eventuell, framtida rättegång inhämtat kreditupplysning beträffande en kund, har dömts till ansvar enligt 19 § andra stycket kreditupplysningslagen (1973:1173).",
+   "status": "olast"
+  },
+  "rh/2017:17": {
+   "namn": "RH 2017:17",
+   "lagrum": [
+    "KuL P19"
+   ],
+   "rubrik": "Näringsidkare som brutit mot 9 § första stycket kreditupplysningslagen (1973:1173) har ålagts företagsbot.",
+   "status": "olast"
+  },
+  "rh/2007:70": {
+   "namn": "RH 2007:70",
+   "lagrum": [
+    "Inkassolagen P17"
+   ],
+   "rubrik": "Två män har vid ett oaviserat besök i en persons kombinerade arbetsplats och bostad sagt att denne var skyldig en annan man pengar. Besöket har upplevts som mycket obehagligt och framkallat rädsla hos den boende. De två männens agerande har ansetts utgöra tillståndspliktig inkassoverksamhet i inkassolagens mening.",
+   "status": "olast"
+  }
+ }
+}

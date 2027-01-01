@@ -1,0 +1,82 @@
+{
+ "lag": "Bevakning, larm och skyddsobjekt",
+ "omrade": "bevakning",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "SkyddsL": {
+   "sfs": "2010:305",
+   "lydelse": "2026:1582",
+   "brott": 5,
+   "avgoranden": 2
+  },
+  "Bevakningsföretagslagen": {
+   "sfs": "1974:191",
+   "lydelse": "2023:496",
+   "brott": 1,
+   "avgoranden": 1
+  },
+  "Ordningsvaktslagen": {
+   "sfs": "2023:421",
+   "lydelse": "2026:1357",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Larmlagen": {
+   "sfs": "1983:1097",
+   "lydelse": "2014:587",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Dyrkverktygslagen": {
+   "sfs": "1979:357",
+   "lydelse": "2014:585",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Tjänstekortsförordningen": {
+   "sfs": "1958:272",
+   "lydelse": "2026:2000",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Lagen om skydd för geografisk information": {
+   "sfs": "2016:319",
+   "lydelse": "2026:1378",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om försvarsuppfinningar": {
+   "sfs": "1971:1078",
+   "lydelse": "1971:1078",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "ad/2018:28": {
+   "namn": "AD 2018 nr 28",
+   "lagrum": [
+    "SkyddsL P30"
+   ],
+   "rubrik": "En civilanställd hos Försvarsmakten tog med sig sin flickvän in i den anläggning, ett militärt skyddsobjekt, där han arbetade. Flickvännen hade inte något särskilt tillträdestillstånd, vilket är ett krav för att utomstående ska få besöka anläggningen. Fråga om det förelegat saklig grund för uppsägning.",
+   "status": "olast"
+  },
+  "nja/2015s298": {
+   "namn": "Minneskortet och ubåtsjakten (NJA 2015 s. 298)",
+   "lagrum": [
+    "SkyddsL P30"
+   ],
+   "rubrik": "Lagprövning. Yttrandefrihetsgrundlagarnas anskaffarfrihet har ansetts hindra en tillämpning av skyddslagens bestämmelse om beslag.",
+   "status": "olast"
+  },
+  "rh/1994:120": {
+   "namn": "RH 1994:120",
+   "lagrum": [
+    "Bevakningsföretagslagen P14"
+   ],
+   "rubrik": "Lagen (1974:191) om bevakningsföretag har inte ansetts tillämplig vid utförande av obevakad värdetransport.",
+   "status": "olast"
+  }
+ }
+}

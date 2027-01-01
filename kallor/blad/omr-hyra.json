@@ -1,0 +1,202 @@
+{
+ "lag": "Hyra, bostadsrätt och fastigheter",
+ "omrade": "hyra",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "JB": {
+   "sfs": "1970:994",
+   "lydelse": "2026:1498",
+   "brott": 5,
+   "avgoranden": 18
+  },
+  "BRL": {
+   "sfs": "1991:614",
+   "lydelse": "2026:1931",
+   "brott": 1,
+   "avgoranden": 1
+  },
+  "Lagen om lägenhetsförteckning i bostadsföreningar": {
+   "sfs": "1983:1046",
+   "lydelse": "1983:1046",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "FBL": {
+   "sfs": "1970:988",
+   "lydelse": "2020:921",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Fideikommisslagen": {
+   "sfs": "1963:583",
+   "lydelse": "1999:1042",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Ägofredslagen": {
+   "sfs": "1933:269",
+   "lydelse": "2019:844",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "HSV_ÖH2075_17": {
+   "namn": "RH 2017:51",
+   "lagrum": [
+    "JB K12P65a"
+   ],
+   "rubrik": "Hyresnämndsmål. Hovrätten har funnit, mot bakgrund av vad som i övrig gäller enligt 12 kap. jordabalken, att det vid återbetalning enligt 12 kap. 55 e § jordabalken inte krävs ett särskilt yrkande från hyresgästen för att ränta ska utgå på beloppet.",
+   "status": "olast"
+  },
+  "nja/1987s968": {
+   "namn": "NJA 1987 s. 968",
+   "lagrum": [
+    "JB K12P65a"
+   ],
+   "rubrik": "Brott enligt bestämmelsen i 12 kap 65 a § 4 st JB - som funnits tillämplig även när hyresavtal avser en bostadsrättslägenhet - har med hänsyn till bestämmelsens ordalydelse ansetts inte kunna begås förrän efter det att det föreligger ett hyresavtal mellan parterna.",
+   "status": "olast"
+  },
+  "nja/1990s412": {
+   "namn": "NJA 1990 s. 412",
+   "lagrum": [
+    "JB K12P65"
+   ],
+   "rubrik": "Fråga om tillämpningen av 12 kap 65 § JB vid byte av andel i bostadsförening mot hyresrätt.",
+   "status": "olast"
+  },
+  "nja/1995s613": {
+   "namn": "NJA 1995 s. 613",
+   "lagrum": [
+    "JB K12P65"
+   ],
+   "rubrik": "Fråga om överlåtelse av andel i bostadsförening mot särskild ersättning stred mot förbudet i 12 kap 65 § JB.",
+   "status": "olast"
+  },
+  "nja/2015s811": {
+   "namn": "Z Service (NJA 2015 s. 811)",
+   "lagrum": [
+    "JB K12P65a"
+   ],
+   "rubrik": "Underlåtenhet att bokföra olagliga affärshändelser. För frågan om bokföringsbrott förekommit saknar det betydelse om affärshändelserna företagits som en integrerad del i en annars laglig näringsverksamhet liksom om det har bedrivits annan näringsverksamhet.",
+   "status": "olast"
+  },
+  "nja/2016s540": {
+   "namn": "NJA 2016 s. 540",
+   "lagrum": [
+    "JB K12P65",
+    "JB K12P65a"
+   ],
+   "rubrik": "Två personer har i stor omfattning bedrivit olaglig förmedling av bostadslägenheter. Frågor om straffvärde och brottslighetens art vid brott mot 12 kap. 65 a § jordabalken. Även fråga om bestämmande av gemensam påföljd för flera brott när det finns ett påtagligt samband mellan brotten.",
+   "status": "olast"
+  },
+  "nja/2017s446": {
+   "namn": "Biosalongen (NJA 2017 s. 446)",
+   "lagrum": [
+    "JB K12P65a"
+   ],
+   "rubrik": "Upphovsrättsintrång är inte sådan brottslighet att dess art utgör skäl för fängelse. Också fråga om brottslighetens straffvärde.",
+   "status": "olast"
+  },
+  "nja/2022s858": {
+   "namn": "Sambons ombildade bostad (NJA 2022 s. 858)",
+   "lagrum": [
+    "JB K12P65"
+   ],
+   "rubrik": "En sambo som vid ombildning av en lägenhet från hyresrätt till bostadsrätt ingår ett upplåtelseavtal med bostadsrättsföreningen förvärvar därigenom en tillgång som blir samboegendom, om förvärvet har skett för gemensam användning. Bostadsrätten ska i sådant fall ingå i en bodelning enligt sambolagen.",
+   "status": "olast"
+  },
+  "ra/2009:79": {
+   "namn": "RÅ 2009 ref. 79",
+   "lagrum": [
+    "JB K12P65"
+   ],
+   "rubrik": "Ersättning från en hyresvärd till en bostadshyresgäst för att denne avstår från sin hyresrätt har ansetts skattepliktig. Inkomsttaxering 2006.",
+   "status": "olast"
+  },
+  "rh/1993:26": {
+   "namn": "RH 1993:26",
+   "lagrum": [
+    "JB K12P65"
+   ],
+   "rubrik": "Fråga om tillämpningen av 12 kap. 65 § JB vid byte av en bostadsrätt mot en hyresrätt till en bostadslägenhet. - Bestämmelsen har tillämpats trots att part till grund för sin talan inte åberopat att motparten uppsåtligen uppställt villkor om särskild ersättning för överlåtelse av hyresrätten.",
+   "status": "olast"
+  },
+  "rh/1995:146": {
+   "namn": "RH 1995:146",
+   "lagrum": [
+    "JB K12P65",
+    "JB K12P65a"
+   ],
+   "rubrik": "Återbetalning av otillåten ersättning för anvisning av bostadslägenhet; fråga om den s.k. falska bevisbördan.",
+   "status": "olast"
+  },
+  "rh/1995:54": {
+   "namn": "RH 1995:54",
+   "lagrum": [
+    "JB K12P65",
+    "JB K12P65a"
+   ],
+   "rubrik": "Gärningar, som innebar att yrkesmässigt bedriven olaglig handel med lägenheter främjades i två fall, har bedömts som grova brott enligt 12 kap. 65 a § jordabalken. Med hänsyn till brottens karaktär har påföljden bestämts till fängelse.",
+   "status": "olast"
+  },
+  "rh/2004:5": {
+   "namn": "RH 2004:5",
+   "lagrum": [
+    "JB K12P65"
+   ],
+   "rubrik": "Hyresnämndsmål. En bostadshyresgäst har uppställt villkor om ersättning vid byte av lägenheten. Hyresgästen har ansetts härigenom ha åsidosatt sina förpliktelser i så hög grad att hyresavtalet inte skäligen borde förlängas.",
+   "status": "olast"
+  },
+  "rh/2005:22": {
+   "namn": "RH 2005:22",
+   "lagrum": [
+    "JB K12P65"
+   ],
+   "rubrik": "Hyresnämndsmål. Hyresgäster har lämnat hyresrätten till en bostadslägenhet i byte, när en av dem skulle köpa en villafastighet. Fråga om hyresgästerna - med hänsyn främst till köpeskillingen för villafastigheten - har ställt upp ett villkor om särskild ersättning för överlåtelse av hyresrätten och om de därigenom har åsidosatt sina förpliktelser i så hög grad att hyresavtalet skäligen inte borde förlängas.",
+   "status": "olast"
+  },
+  "rh/2006:19": {
+   "namn": "RH 2006:19",
+   "lagrum": [
+    "JB K12P65"
+   ],
+   "rubrik": "Hyresnämndsmål. En hyresgäst har förklarat att hon ville ha ekonomisk ersättning för att överlåta sin hyresrätt, dock utan att nämna något belopp. Det har ansetts att hon har i hyreslagens mening uppställt ett villkor om ersättning för att överlåta hyresrätten och att hon därigenom så allvarligt åsidosatt sina skyldigheter mot hyresvärden att det inte var oskäligt att låta hyresavtalet upphöra.",
+   "status": "olast"
+  },
+  "rh/2017:51": {
+   "namn": "RH 2017:51",
+   "lagrum": [
+    "JB K12P65a"
+   ],
+   "rubrik": "Hyresnämndsmål. Hovrätten har funnit, mot bakgrund av vad som i övrig gäller enligt 12 kap. jordabalken, att det vid återbetalning enligt 12 kap. 55 e § jordabalken inte krävs ett särskilt yrkande från hyresgästen för att ränta ska utgå på beloppet.",
+   "status": "olast"
+  },
+  "rh/2021:48": {
+   "namn": "RH 2021:48",
+   "lagrum": [
+    "JB K12P65a"
+   ],
+   "rubrik": "Påföljd för grovt flygfylleri. Med hänsyn till brottets art har påföljden bestämts till fängelse.",
+   "status": "olast"
+  },
+  "rh/2023:17": {
+   "namn": "RH 2023:17",
+   "lagrum": [
+    "JB K12P65",
+    "JB K12P65a"
+   ],
+   "rubrik": "Hyresnämndsmål. När den hyresgäst, till vars lägenhet sökanden i ett bytesärende enligt 12 kap. 35 § jordabalken avser att flytta, själv har fått avslag på sin ansökan hos hyresnämnden, finns ingen tillgänglig byteslägenhet för sökanden och bytet kan då inte genomföras enligt ansökan. Sökandens ansökan har avslagits redan av detta skäl.",
+   "status": "olast"
+  },
+  "nja/2019s94": {
+   "namn": "Gamla vägen (NJA 2019 s. 94)",
+   "lagrum": [
+    "BRL K10P3"
+   ],
+   "rubrik": "Ren förmögenhetsskada. En bostadsrättsförening har ansetts skyldig att ersätta en förvärvare av en bostadsrätt för skada som orsakats genom att föreningen lämnat felaktiga uppgifter om pantsättning i ett utdrag ur lägenhetsförteckningen.",
+   "status": "olast"
+  }
+ }
+}

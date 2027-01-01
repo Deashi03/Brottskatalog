@@ -1,0 +1,39 @@
+{
+ "lag": "Sanktioner och exportkontroll",
+ "omrade": "sanktion",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "Sanktionslagen": {
+   "sfs": "2025:327",
+   "lydelse": "2025:327",
+   "brott": 4,
+   "avgoranden": 0
+  },
+  "Frysningslagen": {
+   "sfs": "2023:677",
+   "lydelse": "2025:330",
+   "brott": 3,
+   "avgoranden": 0
+  },
+  "PDA-lagen": {
+   "sfs": "2000:1064",
+   "lydelse": "2024:840",
+   "brott": 7,
+   "avgoranden": 0
+  },
+  "Krigsmateriellagen": {
+   "sfs": "1992:1300",
+   "lydelse": "2026:1371",
+   "brott": 5,
+   "avgoranden": 0
+  },
+  "Tortyrvarulagen": {
+   "sfs": "2006:1329",
+   "lydelse": "2024:854",
+   "brott": 3,
+   "avgoranden": 0
+  }
+ },
+ "fall": {}
+}

@@ -1,0 +1,124 @@
+{
+ "lag": "Totalförsvar och kris",
+ "omrade": "forsvar",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "TfpL": {
+   "sfs": "1994:1809",
+   "lydelse": "2026:1944",
+   "brott": 3,
+   "avgoranden": 3
+  },
+  "Förfogandelagen": {
+   "sfs": "1978:262",
+   "lydelse": "2024:805",
+   "brott": 3,
+   "avgoranden": 0
+  },
+  "Ransoneringslagen": {
+   "sfs": "1978:268",
+   "lydelse": "2024:806",
+   "brott": 4,
+   "avgoranden": 0
+  },
+  "Lagen om utrymning och inkvartering": {
+   "sfs": "2006:546",
+   "lydelse": "2026:1006",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Lagen om undanförsel och förstöring": {
+   "sfs": "1992:1402",
+   "lydelse": "2024:820",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Lagen om skyddsrum och skyddade utrymmen": {
+   "sfs": "2026:440",
+   "lydelse": "2026:440",
+   "brott": 3,
+   "avgoranden": 0
+  },
+  "Lagen om arbetsförmedlingstvång": {
+   "sfs": "1994:2077",
+   "lydelse": "2026:1945",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om deltagande i totalförsvarsplaneringen": {
+   "sfs": "1982:1004",
+   "lydelse": "2019:859",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Elberedskapslagen": {
+   "sfs": "1997:288",
+   "lydelse": "2026:1288",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om lagring för försörjningsberedskap": {
+   "sfs": "1976:295",
+   "lydelse": "1980:234",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Oljekrislagen": {
+   "sfs": "1975:197",
+   "lydelse": "2014:718",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Prisregleringslagen": {
+   "sfs": "1989:978",
+   "lydelse": "2024:814",
+   "brott": 5,
+   "avgoranden": 0
+  },
+  "Krigshandelslagen": {
+   "sfs": "1964:19",
+   "lydelse": "2024:793",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Fraktfartslagen": {
+   "sfs": "1940:176",
+   "lydelse": "2000:851",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om förbud mot överlåtelse av fartyg": {
+   "sfs": "1939:299",
+   "lydelse": "2024:789",
+   "brott": 3,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "nja/1997s329": {
+   "namn": "NJA 1997 s. 329",
+   "lagrum": [
+    "TfpL K10P2"
+   ],
+   "rubrik": "Påföljden för vägran att utföra vapenfri tjänst har bestämts till villkorlig dom och böter, trots att den dömde tidigare stått under åtal för liknande brott och därvid frikänts på grund av en brist i åklagarens gärningsbeskrivning.",
+   "status": "olast"
+  },
+  "nja/1997s862": {
+   "namn": "NJA 1997 s. 862",
+   "lagrum": [
+    "TfpL K10P2"
+   ],
+   "rubrik": "Påföljden för brott mot totalförsvarsplikten har ansetts böra bestämmas utan hänsyn till de möjligheter till alternativ verkställighet av korta fängelsestraff som tillskapats genom lagen (1994:451) om försöksverksamhet med intensivövervakning med elektronisk kontroll. Nya bestämmelser om skyldighet för tilltalad att ersätta staten kostnad för offentlig försvarare har ansetts inte böra tillämpas i fall då offentlig försvarare förordnats före de nya bestämmelsernas ikraftträdande.",
+   "status": "olast"
+  },
+  "rh/2000:19": {
+   "namn": "RH 2000:19",
+   "lagrum": [
+    "TfpL K10P2"
+   ],
+   "rubrik": "De numera gällande bestämmelserna om samhällstjänst har ansetts inte föranleda avsteg från tidigare etablerad påföljdspraxis vid brott mot totalförsvarsplikten.",
+   "status": "olast"
+  }
+ }
+}

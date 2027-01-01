@@ -1,0 +1,894 @@
+{
+ "lag": "Skatt och folkbokföring",
+ "omrade": "skatt",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "SkBrL": {
+   "sfs": "1971:69",
+   "lydelse": "2026:1531",
+   "brott": 9,
+   "avgoranden": 99
+  },
+  "FbfL": {
+   "sfs": "1991:481",
+   "lydelse": "2026:1613",
+   "brott": 3,
+   "avgoranden": 2
+  }
+ },
+ "fall": {
+  "hfd/2013/not/81": {
+   "namn": "HFD 2013 not 81",
+   "lagrum": [
+    "SkBrL P4"
+   ],
+   "rubrik": "Ne bis in idem (skäl att bevilja resning förelåg inte när de oriktiga uppgifter som låg till grund för dom på grovt skattebrott inte var desamma som de som låg till grund för beslut om skattetillägg)",
+   "status": "olast"
+  },
+  "hfd/2013:71": {
+   "namn": "HFD 2013 ref. 71",
+   "lagrum": [
+    "SkBrL P4"
+   ],
+   "rubrik": "När en skattskyldig har åtalats för skattebrott får beslut inte fattas om skattetillägg som grundas på samma oriktiga uppgifter som åtalet (ne bis in idem).",
+   "status": "olast"
+  },
+  "hfd/2014/not/7": {
+   "namn": "HFD 2014 not 7",
+   "lagrum": [
+    "SkBrL P4"
+   ],
+   "rubrik": "Skäl att inhämta förhandsavgörande av EU-domstolen förelåg inte / Eftersom det inte fanns någon osäkerhet om EU-rättens tillämpningsområde och innebörd i fråga om överträdelse av förbudet mot dubbelbestraffning / Skäl att bevilja resning förelåg inte när de oriktiga uppgifter som låg till grund för ogillat åtal för bl.a. grovt skattebrott inte var desamma som de som låg till grund för beslut om skattetillägg",
+   "status": "olast"
+  },
+  "hfd/2014:35": {
+   "namn": "HFD 2014 ref. 35",
+   "lagrum": [
+    "SkBrL P2"
+   ],
+   "rubrik": "Resning har beviljats i mål där en skattskyldig påförts skattetillägg avseende samma oriktiga uppgifter som legat till grund för ett tidigare åtal för skattebrott (ne bis in idem).",
+   "status": "olast"
+  },
+  "hfd/2014:43": {
+   "namn": "HFD 2014 ref. 43",
+   "lagrum": [
+    "SkBrL P5"
+   ],
+   "rubrik": "Beslut om skattetillägg har fattats innan åtal väckts för skattebrott avseende samma oriktiga uppgifter. När åtalet lett till en lagakraftvunnen dom men förfarandet rörande skattetillägg ännu inte avslutats har skattetilläggen undanröjts (ne bis in idem).",
+   "status": "olast"
+  },
+  "hfd/2014:65": {
+   "namn": "HFD 2014 ref. 65",
+   "lagrum": [
+    "SkBrL P10",
+    "SkBrL P4"
+   ],
+   "rubrik": "Beslut om skattetillägg har fattats efter det att åtal väckts avseende samma faktiska omständigheter. Skattetillägget har undanröjts trots att åtalet inte kom att prövas av tingsrätten (ne bis in idem).",
+   "status": "olast"
+  },
+  "hfd/2015/not/3": {
+   "namn": "HFD 2015 not 3",
+   "lagrum": [
+    "SkBrL P4"
+   ],
+   "rubrik": "Ne bis in idem (resning beviljades till den del förfarandet avseende skattetillägg inte avslutats innan det svenska systemet blev oförenligt med tilläggsprotokollets förbud mot dubbelbestraffning)",
+   "status": "olast"
+  },
+  "hfd/2018/not/33": {
+   "namn": "HFD 2018 not 33",
+   "lagrum": [
+    "SkBrL P2"
+   ],
+   "rubrik": "Dom den 19 oktober 2018 i mål 2259-18",
+   "status": "olast"
+  },
+  "nja/1981s277": {
+   "namn": "NJA 1981 s. 277",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P5"
+   ],
+   "rubrik": "När avgiven allmän självdeklaration innehåller flera oriktiga uppgifter, har hela det oriktiga förfarandet enligt deklarationen ansetts skola i skattebrottsligt hänseende bedömas som ett t brott, oavsett om samtliga oriktiga uppgifter avgivits uppsåtligen eller det beträffande vissa av dem endast kunnat styrkas grov oaktsamhet. - Brottspåföljden har bestämts, på grundval av en samlad bedömning av hela den ådagalagda brottsligheten, inom den strängaste av de strafflatituder som är stadgade i de tillämpliga straffbuden. - Vid prövningen, om de oriktiga uppgifter beträffande vilka grov oaktsamhet befunnits föreligga skall föranleda ansvar för vårdslös skatteuppgift, har hänsyn tagits till att dessa uppgifter tillsammans med övriga oriktiga uppgifter i deklarationen sammanlagt rört betydande belopp. 5 § skattebrottslagen.",
+   "status": "olast"
+  },
+  "nja/1983s163": {
+   "namn": "NJA 1983 s. 163",
+   "lagrum": [
+    "SkBrL P4"
+   ],
+   "rubrik": "Fråga om bestämmande av straff för gärningar som har föranlett näringsförbud.",
+   "status": "olast"
+  },
+  "nja/1983s374": {
+   "namn": "NJA 1983 s. 374",
+   "lagrum": [
+    "SkBrL P5"
+   ],
+   "rubrik": "Grov oaktsamhet i skattebrottslagens mening?",
+   "status": "olast"
+  },
+  "nja/1983s479": {
+   "namn": "NJA 1983 s. 479",
+   "lagrum": [
+    "SkBrL P10"
+   ],
+   "rubrik": "Åtal för försvårande av skattekontroll enligt 10 § skattebrottslagen (1971:69). Fråga dels om konkurrens mellan nämnda bestämmelse och straffbestämmelser i brottsbalken dels om utgångspunkten för beräkning av preskriptionstiden vid försvårande av skattekontroll.",
+   "status": "olast"
+  },
+  "nja/1983s659": {
+   "namn": "NJA 1983 s. 659",
+   "lagrum": [
+    "SkBrL P2"
+   ],
+   "rubrik": "Sedan inskrivningsmyndigheten fastställt stämpelskatt för förvärv av två fastigheter, begär köparen att inskrivningsmyndigheten skall besluta om ytterligare stämpelskatt för förvärven med påstående att köparen efter beslutet har erlagt ytterligare köpeskilling i form av \"premier\" till säljaren enligt särskilda avtal härom. I avsaknad av stöd i lag har ytterligare stämpelskatt funnits ej kunna uttagas.",
+   "status": "olast"
+  },
+  "nja/1984s384": {
+   "namn": "NJA 1984 s. 384",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P6"
+   ],
+   "rubrik": "Fråga om gränsdragningen mellan skattebedrägeri och skatteförseelse.",
+   "status": "olast"
+  },
+  "nja/1984s520": {
+   "namn": "NJA 1984 s. 520",
+   "lagrum": [
+    "SkBrL P5"
+   ],
+   "rubrik": "En tilltalad, som av HovR:n dömts för vårdslös skatteuppgift jämte andra brott till gemensam påföljd och ålagts näringsförbud, har i sin revisionsinlaga yrkat frikännande från ansvar för vissa av brotten samt i vart fall ändring av påföljden. HD har meddelat prövningstillstånd i frågan om ansvar för vårdslös skatteuppgift samt påföljden. Sedan den tilltalade vid huvudförhandlingen yrkat frikännande från ansvar även för andra brott, av vilka vissa angivits i revisionsinlagan, och upphävande av näringsförbudet, har hans talan avvisats i de delar där prövningstillstånd ej meddelats. I fråga om åtal för vårdslös skatteuppgift, som avsett ett flertal mervärdeskattedeklarationer, anses felaktiga uppgifter som hänför sig till en och samma redovisningsperiod skola bedömas som en gärning för sig. Beträffande rekvisitet \"betydande belopp\" i 5 § skattebrottslagen - som funnits skola avgöras för varje gärning utan beaktande av om gärningen upprepats - har gränsen ansetts i allmänhet kunna sättas vid ungefär ett basbelopp.",
+   "status": "olast"
+  },
+  "nja/1985s281": {
+   "namn": "NJA 1985 s. 281",
+   "lagrum": [
+    "SkBrL P2"
+   ],
+   "rubrik": "Fråga om betydelsen av rättsvillfarelse i mål om ansvar för varusmuggling (I och II). Tillika fråga om påföljdseftergift enligt 33 kap 4§ 3 st BrB (II).",
+   "status": "olast"
+  },
+  "nja/1986s105": {
+   "namn": "NJA 1986 s. 105",
+   "lagrum": [
+    "SkBrL P2"
+   ],
+   "rubrik": "En åkeriägare har, efter att vid flera tillfällen ha satt kilometerräknaren i sin lastbil ur funktion, till trafiksäkerhetsverket ingett avstämplingskort upptagande oriktiga körsträckor, i följd varav kilometerskatt genom automatisk databehandling påförts honom med för låga belopp. Avstämplingskorten har ansetts avgivna till ledning för myndighets beslut i den mening som avses i 2 § 1 st skattebrottslagen. För varje skatteperiod för vilken avstämplingskort avgetts har ett skattebedrägeribrott ansetts föreligga. Tillika fråga om brotten kunde anses som ringa samt om påföljden.",
+   "status": "olast"
+  },
+  "nja/1986s243": {
+   "namn": "NJA 1986 s. 243",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P6"
+   ],
+   "rubrik": "Fråga om påföljd för försök till skattebedrägeri beträffande bl a den som vid tiden för gärningen var under 21 år.",
+   "status": "olast"
+  },
+  "nja/1986s652": {
+   "namn": "NJA 1986 s. 652",
+   "lagrum": [
+    "SkBrL P10"
+   ],
+   "rubrik": "Val av påföljd för försvårande av skattekontroll och bokföringsbrott. 10 § skattebrottslagen (1971:69) och 11 kap 5 § BrB.",
+   "status": "olast"
+  },
+  "nja/1987s130": {
+   "namn": "NJA 1987 s. 130",
+   "lagrum": [
+    "SkBrL P10"
+   ],
+   "rubrik": "Val av påföljd för försvårande av skattekontroll och bokföringsbrott. 10 § skattebrottslagen och 11 kap 5 § BrB.",
+   "status": "olast"
+  },
+  "nja/1987s194": {
+   "namn": "NJA 1987 s. 194",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P5"
+   ],
+   "rubrik": "Då åtal väckts för skattebedrägeri har frågan om ansvar för vårdslös skatteuppgift inte ansetts kunna komma under bedömande utan att åtalet justerats före utgången av preskriptionstiden för sistnämnda brott.",
+   "status": "olast"
+  },
+  "nja/1987s201": {
+   "namn": "NJA 1987 s. 201",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P4"
+   ],
+   "rubrik": "Grovt skattebedrägeri? Tillika fråga när skattebrott, som påverkat i skattelängden redovisat beslut, har fullbordats.",
+   "status": "olast"
+  },
+  "nja/1987s802": {
+   "namn": "NJA 1987 s. 802",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P4",
+    "SkBrL P6"
+   ],
+   "rubrik": "En person hade alltsedan år 1972 underlåtit att avge självdeklaration och därför varje år blivit skönstaxerad för inkomst. Vid prövning av åtal för försök till skattebrott avseende åren 1980-1982 har fara ansetts föreligga för att han vid skönstaxeringarna under dessa år skulle komma att påföras lägre inkomst än vad han tidigare hade skönstaxerats för. Vid skönstaxeringarna, som avsåg inkomst av rörelse, hade föreskrivna egenavgifter debiterats honom. Sedan det framkommit att han rätteligen varit anställd, blev han i stället eftertaxerad för inkomst av tjänst. Vid prövning av om och i vad mån fullbordat skattebrott förelåg har de debiterade egenavgifterna räknats honom till godo.",
+   "status": "olast"
+  },
+  "nja/1988s248": {
+   "namn": "NJA 1988 s. 248",
+   "lagrum": [
+    "SkBrL P4",
+    "SkBrL P6"
+   ],
+   "rubrik": "Fråga om påföljd för grova skattebedrägeribrott och bokföringsbrott.",
+   "status": "olast"
+  },
+  "nja/1988s292": {
+   "namn": "NJA 1988 s. 292",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P4"
+   ],
+   "rubrik": "Fråga i mål om ansvar för skattebedrägeri om bedömningen av invändning av den tilltalade att han haft kostnader som inte godtagits som avdragsgilla när mervärdeskatt påfördes. 2 och 4 §§ skattebrottslagen (1971:69).",
+   "status": "olast"
+  },
+  "nja/1988s383": {
+   "namn": "NJA 1988 s. 383",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P4"
+   ],
+   "rubrik": "Revisor, som vid utförandet av sitt uppdrag varit oaktsam och avgett s k rena revisionsberättelser, har fällts till ansvar för medhjälp till bokföringsbrott som begåtts under följande räkenskapsår.",
+   "status": "olast"
+  },
+  "nja/1988s481": {
+   "namn": "Eda Bil (NJA 1988 s. 481)",
+   "lagrum": [
+    "SkBrL P10"
+   ],
+   "rubrik": "Fråga huruvida bokföringsbrott var att anse som grovt. Tillika fråga om val av påföljd för bokföringsbrott och försvårande av skattekontroll.",
+   "status": "olast"
+  },
+  "nja/1989s464": {
+   "namn": "NJA 1989 s. 464",
+   "lagrum": [
+    "SkBrL P10",
+    "SkBrL P2",
+    "SkBrL P4",
+    "SkBrL P6"
+   ],
+   "rubrik": "Fråga om påföljd för grovt skattebedrägeri m m.",
+   "status": "olast"
+  },
+  "nja/1989s469": {
+   "namn": "NJA 1989 s. 469",
+   "lagrum": [
+    "SkBrL P4"
+   ],
+   "rubrik": "Åtal för grovt skattebedrägeri har ansetts inte vara styrkt och därför ogillats. - Yrkande om ansvar för medhjälp till grovt skattebedrägeri, vilket först i HD framställts som alternativ till ogillat åtal för grovt skattebedrägeri, har avvisats. - Sådan justering av åtal för medhjälp till grovt skattebedrägeri som inneburit ökning av det belopp som påståtts vara undandraget från beskattning har ansetts inte kunna ske efter utgången av preskriptionstiden för brottet.",
+   "status": "olast"
+  },
+  "nja/1991s739": {
+   "namn": "NJA 1991 s. 739",
+   "lagrum": [
+    "SkBrL P2"
+   ],
+   "rubrik": "Ett av trafiksäkerhetsverket utfärdat stämpelkort, som efter mekanisk hantering i en kilometerräknare skall ligga till grund för debitering av kilometerskatt, har ansetts utgöra en sådan urkund som avses i 14 kap 1 § BrB. Att någon obehörigt ingriper i denna mekaniska procedur har bedömts som urkundsförfalskning, vare sig det sker genom manipulering med räknaren eller genom att annan räknare än den avsedda används för stämplingen.",
+   "status": "olast"
+  },
+  "nja/1992s150": {
+   "namn": "NJA 1992 s. 150",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P3"
+   ],
+   "rubrik": "Sedan åtal väckts för skattebedrägeri har den tilltalade dömts för skatteförseelse, Fråga huruvida åtalet skolat ogillas med hänsyn till bestämmelsen i 13 § skattebrottslagen (1971:69) att åtal för skatteförseelse endast får väckas om det är påkallat av särskilda skäl.",
+   "status": "olast"
+  },
+  "nja/1992s202": {
+   "namn": "NJA 1992 s. 202",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P4",
+    "SkBrL P7"
+   ],
+   "rubrik": "Bestämmelsen i 2 § 2 st skattebrottslagen (1971:69) har inte ansetts tillämplig vid underlåtenhet att avge deklaration för arbetsgivaravgifter.",
+   "status": "olast"
+  },
+  "nja/1992s691": {
+   "namn": "NJA 1992 s. 691",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P4"
+   ],
+   "rubrik": "Ett aktiebolags registrerade aktiekapital har ökats genom apportemission. Åtal har väckts för svindleri på den grund att emissionsanmälan till Patent- och registreringsverket, vilken upptagit riktiga uppgifter om värdet av apportegendomen, ej åtföljts av en redogörelse för vissa finansiella transaktioner som föregått nyemissionen. Underlåtenhet att lämna en sådan redogörelse har ansetts ej kunna grunda ansvar för svindleri. (HD:s prövning begränsad till prejudikatfråga.) 9 kap 9 § 2 st BrB.",
+   "status": "olast"
+  },
+  "nja/1994s277": {
+   "namn": "NJA 1994 s. 277",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P3",
+    "SkBrL P4",
+    "SkBrL P6"
+   ],
+   "rubrik": "Skattskyldig som i eftertaxeringsmål lämnat oriktiga uppgifter i inlagor till domstol har dömts för försök till grovt skattebedrägeri.",
+   "status": "olast"
+  },
+  "nja/1995s226": {
+   "namn": "Narkotikaleveranserna till Målilla (NJA 1995 s. 226)",
+   "lagrum": [
+    "SkBrL P4"
+   ],
+   "rubrik": "Tilltalad överklagar en fällande brottmålsdom endast beträffande brottet, rubricering och påföljden. Fråga om HovR:n skall ingå i prövning av skuldfrågan. 51 kap 23 a § RB.",
+   "status": "olast"
+  },
+  "nja/1997s401": {
+   "namn": "NJA 1997 s. 401",
+   "lagrum": [
+    "SkBrL P7"
+   ],
+   "rubrik": "I en koncern med ett för koncernbolagen gemensamt likvidkonto lät ställföreträdaren för ett dotterbolag som var på obestånd två fakturor från moderbolaget gå i avräkning mot dotterbolagets fordringar på moderbolaget. Mannamån mot borgenärer? 11 kap 4 § 1 st andra meningen BrB.",
+   "status": "olast"
+  },
+  "nja/1997s808": {
+   "namn": "NJA 1997 s. 808",
+   "lagrum": [
+    "SkBrL P10"
+   ],
+   "rubrik": "En person har fört in 4 liter skattepliktig sprit från Danmark till Sverige utan att anmäla införseln till Tullverket. Förseelsen har bedömts inte vara ringa och har därmed föranlett straffansvar. Dessutom fråga om straffmätning. 9 § lagen (1994:1565) om beskattning av privatinförsel av alkoholdrycker och tobaksvaror från land som är medlem i Europeiska unionen.",
+   "status": "olast"
+  },
+  "nja/1998s283": {
+   "namn": "NJA 1998 s. 283",
+   "lagrum": [
+    "SkBrL P2"
+   ],
+   "rubrik": "Vid val av påföljd för skattebedrägeri har beaktats att lång tid förflutit sedan brottet begicks.",
+   "status": "olast"
+  },
+  "nja/1999s215": {
+   "namn": "NJA 1999 s. 215",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P6",
+    "SkBrL P7"
+   ],
+   "rubrik": "En rättslig kvalificering varigenom en gärning bedöms vara straffri har ansetts falla utanför tillämpningsområdet för 51 kap 23 a § RB. Även frågor om analogisk tillämpning av strafflag och om strafflags tillämplighet i tiden.",
+   "status": "olast"
+  },
+  "nja/1999s769": {
+   "namn": "NJA 1999 s. 769",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P4"
+   ],
+   "rubrik": "Fråga om påföljd för artbrottslighet (bokföringsbrott, grovt brott, och skattebedrägeri) med ett straffvärde av fängelse tio månader.",
+   "status": "olast"
+  },
+  "nja/2000s190": {
+   "namn": "NJA 2000 s. 190",
+   "lagrum": [
+    "SkBrL P2"
+   ],
+   "rubrik": "Vid skattebrott med ett straffvärde om fängelse tre månader har särskilda skäl ansetts föreligga att döma till villkorlig dom med föreskrift om samhällstjänst.",
+   "status": "olast"
+  },
+  "nja/2000s372": {
+   "namn": "NJA 2000 s. 372",
+   "lagrum": [
+    "SkBrL P2"
+   ],
+   "rubrik": "Fråga om ansvar för medhjälp till skattebedrägeri alternativt för fordringshäleri.",
+   "status": "olast"
+  },
+  "nja/2000s622": {
+   "namn": "NJA 2000 s. 622",
+   "lagrum": [
+    "SkBrL P4"
+   ],
+   "rubrik": "Skattskyldig har jämlikt 5 kap. taxeringslagen (1990:324) påförts skattetillägg. Fråga om han därefter kan ådömas påföljd för skattebedrägeri.",
+   "status": "olast"
+  },
+  "nja/2001s623": {
+   "namn": "NJA 2001 s. 623",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P7"
+   ],
+   "rubrik": "Resningsärende. Fråga om en dom innebär en analogisk tillämpning av ett straffbud (7 § skattebrottslagen 1971:69 i dess lydelse före den 1 juli 1996) och därmed uppenbart strider mot lag.",
+   "status": "olast"
+  },
+  "nja/2003s390": {
+   "namn": "NJA 2003 s. 390",
+   "lagrum": [
+    "SkBrL P2"
+   ],
+   "rubrik": "Den som döms för skattebrott har ansetts inte vara skyldig att utge skadestånd till staten för undandragen skatt enligt 2 kap. 2 § skadeståndslagen (1972:207).",
+   "status": "olast"
+  },
+  "nja/2003s499": {
+   "namn": "NJA 2003 s. 499",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P4"
+   ],
+   "rubrik": "Skattebrott. Frågor om rubricering och påföljd.",
+   "status": "olast"
+  },
+  "nja/2004s510": {
+   "namn": "NJA 2004 s. 510",
+   "lagrum": [
+    "SkBrL P5"
+   ],
+   "rubrik": "Grov oaktsamhet i skattebrottslagens mening? Även fråga om tillämpning av dubbelbestraffningsförbudet i artikel 4 i protokoll nr 7 till den europeiska konventionen om skydd för de mänskliga rättigheterna och de grundläggande friheterna. (I = B 3811-03 och II B 4661-03).",
+   "status": "olast"
+  },
+  "nja/2004s692": {
+   "namn": "Bosse Sanering (NJA 2004 s. 692)",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P4"
+   ],
+   "rubrik": "Frågor om förutsättningar och beviskrav för s.k. frivillig rättelse enligt 12 § skattebrottslagen (1971:69). Tillika fråga om påföljdsbestämning sedan tilltalad till följd av nöjdförklaring undergått större delen av ett av hovrätt bestämt fängelsestraff.",
+   "status": "olast"
+  },
+  "nja/2005s252": {
+   "namn": "Taxirörelsens bokföring (NJA 2005 s. 252)",
+   "lagrum": [
+    "SkBrL P10"
+   ],
+   "rubrik": "Underlåtenhet att bevara verifikationer avseende varje enskilt köruppdrag i taxirörelse har stått i strid med bokföringslagen, men har inte ansetts medföra att rörelsens förlopp inte i huvudsak kunnat bedömas med ledning av bokföringen. Åtal för bokföringsbrott har därför ogillats.",
+   "status": "olast"
+  },
+  "nja/2005s833": {
+   "namn": "NJA 2005 s. 833",
+   "lagrum": [
+    "SkBrL P10",
+    "SkBrL P2",
+    "SkBrL P4"
+   ],
+   "rubrik": "Osant intygande enligt 15 kap. 11 § brottsbalken som skett mot vederlag har ansetts kunna utgöra förbrott till penninghäleri.",
+   "status": "olast"
+  },
+  "nja/2005s856": {
+   "namn": "NJA 2005 s. 856",
+   "lagrum": [
+    "SkBrL P5"
+   ],
+   "rubrik": "Påföljd för vårdslös skatteuppgift.",
+   "status": "olast"
+  },
+  "nja/2006s118": {
+   "namn": "NJA 2006 s. 118",
+   "lagrum": [
+    "SkBrL P2"
+   ],
+   "rubrik": "En offentlig försvarare, som till hovrätten överklagat en dom i brottmål, beviljades anstånd med att utveckla grunderna för överklagandet och förelades samtidigt att komma in med rättegångsfullmakt. Sedan en komplettering av överklagandet givits in men däremot inte någon fullmakt, avvisade hovrätten överklagandet. Avvisningsbeslutet har undanröjts, eftersom det med hänsyn till omständigheterna och de följder det skulle få för den tilltalade om tingsrättens dom vann laga kraft fanns skäl för hovrätten att ge försvararen ytterligare en möjlighet att förete fullmakt.",
+   "status": "olast"
+  },
+  "nja/2006s346": {
+   "namn": "NJA 2006 s. 346",
+   "lagrum": [
+    "SkBrL P4"
+   ],
+   "rubrik": "Särskilda skäl har i visst fall ansetts föreligga mot att näringsförbud meddelas med stöd av presumtionsregeln i 3 § 2 st lagen (1986:436) om näringsförbud.",
+   "status": "olast"
+  },
+  "nja/2007s929": {
+   "namn": "Medhjälpen till skattebrottet (NJA 2007 s. 929)",
+   "lagrum": [
+    "SkBrL P10",
+    "SkBrL P2",
+    "SkBrL P4"
+   ],
+   "rubrik": "Uppsåtskravet vid medhjälp till skattebrott.",
+   "status": "olast"
+  },
+  "nja/2008s697": {
+   "namn": "NJA 2008 s. 697",
+   "lagrum": [
+    "SkBrL P10"
+   ],
+   "rubrik": "Fråga om en person som åtagit sig uppdrag att utföra viss bokföring åt en företagare har främjat bokföringsbrott och försvårande av skattekontroll genom att föra in uppgifter i bokföringen på grundval av ett bristfälligt underlag.",
+   "status": "olast"
+  },
+  "nja/2009/not/55": {
+   "namn": "NJA 2009 not 55",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P4"
+   ],
+   "rubrik": "Framställning om utlämning av V.G. till Vitryssland.",
+   "status": "olast"
+  },
+  "nja/2010s168": {
+   "namn": "NJA 2010 s. 168",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P4",
+    "SkBrL P5"
+   ],
+   "rubrik": "Fråga om det svenska systemet med dubbla sanktioner (skattetillägg och brottspåföljd) och två förfaranden för oriktiga uppgifter i skatteförfarandet är förenligt med det i artikel 4 i det sjunde tilläggsprotokollet till Europakonventionen upptagna förbudet mot dubbla förfaranden (ne bis in idem). (I=B 5498-09 och II= 2509-09)",
+   "status": "olast"
+  },
+  "nja/2010s306": {
+   "namn": "NJA 2010 s. 306",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P7",
+    "SkBrL P8"
+   ],
+   "rubrik": "En förutsättning för ansvar för skattebrott enligt 2 § skattebrottslagen (1971:69) har, trots lagtextens utformning, ansetts vara att den tilltalade haft uppsåt till skatteundandragande (eget eller annans).",
+   "status": "olast"
+  },
+  "nja/2011s444": {
+   "namn": "NJA 2011 s. 444",
+   "lagrum": [
+    "SkBrL P4"
+   ],
+   "rubrik": "Fråga om inhämtande av förhandsavgörande från EU-domstolen om tolkningen av förbudet mot dubbla förfaranden (ne bis in idem) i artikel 50 i EU:s stadga i ett mål där en tilltalad som tidigare påförts skattetillägg dömts för skattebrott.",
+   "status": "olast"
+  },
+  "nja/2012/not/1": {
+   "namn": "NJA 2012 not 1",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P4"
+   ],
+   "rubrik": "Framställning om utlämning till Vitryssland av B.M., medborgare i Vitryssland.",
+   "status": "olast"
+  },
+  "nja/2012/not/5": {
+   "namn": "NJA 2012 not 5",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P4",
+    "SkBrL P5"
+   ],
+   "rubrik": "M.E. och D.Ö. mot Riksåklagaren angående grovt skattebrott m.m.",
+   "status": "olast"
+  },
+  "nja/2012s247": {
+   "namn": "Vildvittra (NJA 2012 s. 247)",
+   "lagrum": [
+    "SkBrL P10",
+    "SkBrL P2"
+   ],
+   "rubrik": "Rubricering av och påföljd för bokföringsbrott. Även fråga om tillämpning av 29 kap. 3 § brottsbalken.",
+   "status": "olast"
+  },
+  "nja/2013/not/20": {
+   "namn": "NJA 2013 not 20",
+   "lagrum": [
+    "SkBrL P5"
+   ],
+   "rubrik": "E.G.Z. mot Riksåklagaren angående vårdslös skatteuppgift.",
+   "status": "olast"
+  },
+  "nja/2013/not/21": {
+   "namn": "NJA 2013 not 21",
+   "lagrum": [
+    "SkBrL P2"
+   ],
+   "rubrik": "S.L., C.L. och B.O. mot Riksåklagaren angående skattebrott.",
+   "status": "olast"
+  },
+  "nja/2013/not/23": {
+   "namn": "NJA 2013 not 23",
+   "lagrum": [
+    "SkBrL P2"
+   ],
+   "rubrik": "M.K. mot Riksåklagaren angående avvisande av talan.",
+   "status": "olast"
+  },
+  "nja/2013s1067": {
+   "namn": "NJA 2013 s. 1067",
+   "lagrum": [
+    "SkBrL P10",
+    "SkBrL P2"
+   ],
+   "rubrik": "Ansvar för försvårande av skattekontroll förutsätter att åsidosättandet av bokföringsskyldigheten leder till fara för att myndighetens kontrollverksamhet allvarligt försvåras i den bokföringspliktiga rörelsen.",
+   "status": "olast"
+  },
+  "nja/2013s502": {
+   "namn": "Juniavgörandet (NJA 2013 s. 502)",
+   "lagrum": [
+    "SkBrL P10",
+    "SkBrL P2",
+    "SkBrL P4"
+   ],
+   "rubrik": "Ne bis in idem. Det svenska systemet vid oriktiga uppgifter i skatteförfarandet med dubbla sanktioner (skattetillägg och brottspåföljd) i två olika förfaranden mot en och samma person är oförenligt med rätten att inte bli lagförd eller straffad två gånger för samma brott enligt artikel 4 i Europakonventionens sjunde tilläggsprotokoll och artikel 50 i Europeiska unionens stadga om de grundläggande rättigheterna. (Jfr NJA 2010 s. 168 och NJA 2011 s. 444.) (Målet avgjort av HD i dess helhet och antecknat i HD:s minnesbok.)",
+   "status": "olast"
+  },
+  "nja/2013s746": {
+   "namn": "Juliavgörandet (NJA 2013 s. 746)",
+   "lagrum": [
+    "SkBrL P2"
+   ],
+   "rubrik": "Extraordinärt rättsmedel. En person har dömts för skattebrott, trots att han personligen hade påförts ett skattetillägg avseende samma oriktiga uppgift innan åtalet väcktes. Högsta domstolen har senare slagit fast att en sådan rättstillämpning är oförenlig med rätten att inte bli lagförd eller straffad två gånger för samma brott (gärning) och därför strider mot bl.a. artikel 4 i Europakonventionens sjunde tilläggsprotokoll. Det har ansetts vara möjligt att - med stöd av artikel 13 i Europakonventionen och i övrigt enligt de regler som gäller för resning - ta upp brottmålet på nytt, när det behövs för att avbryta en pågående rättighetskränkning i form av frihetsberövande eller om ett återupptagande utgör en betydligt mer ändamålsenlig gottgörelse än de andra alternativ som står till buds.",
+   "status": "olast"
+  },
+  "nja/2014s103": {
+   "namn": "NJA 2014 s. 103",
+   "lagrum": [
+    "SkBrL P2"
+   ],
+   "rubrik": "När en ansökan om resning i vissa delar tar sikte på frågor som slutligt har avgjorts av tingsrätten och i andra delar på frågor som slutligt har avgjorts av hovrätten samt frågorna har ett sådant direkt faktiskt och rättsligt samband att en uppdelning framstår som opraktisk och olämplig, så har dels ansökningen i dess helhet prövats av Högsta domstolen, dels vid bifall förordnats att målet i dess helhet ska tas upp på nytt av tingsrätten.",
+   "status": "olast"
+  },
+  "nja/2014s377": {
+   "namn": "NJA 2014 s. 377",
+   "lagrum": [
+    "SkBrL P10"
+   ],
+   "rubrik": "Ne bis in idem. En person som har bedrivit näringsverksamhet under enskild firma har lämnat oriktiga uppgifter i sina inkomstdeklarationer genom att utelämna vissa inkomster. Beslut om skattetillägg beträffande inkomstskatt har ansetts inte hindra en prövning av åtal för bokföringsbrott avseende samma oriktiga uppgifter i bokföringen.",
+   "status": "olast"
+  },
+  "nja/2014s854": {
+   "namn": "NJA 2014 s. 854",
+   "lagrum": [
+    "SkBrL P3"
+   ],
+   "rubrik": "Resning. En tilltalad har dömts för flera liknande brott som sammantagna har ansetts vara grova. Målet ska resas i fråga om en del av dem. Om en fördelaktigare bedömning av dessa delar hade gjorts redan i brottmålet, skulle de återstående delarna sannolikt ha hänförts till en mildare straffbestämmelse. Resning har därför ansetts kunna ske också för bedömning av vilken brottsbeteckning och straffbestämmelse som ska tillämpas i de återstående delarna. En särskild åtalsprövning har beaktats och föranlett resning inte bara i frågan hur gärningarna ska bedömas utan i hela ansvarsfrågan i aktuella delar.",
+   "status": "olast"
+  },
+  "nja/2014s873": {
+   "namn": "NJA 2014 s. 873",
+   "lagrum": [
+    "SkBrL P2"
+   ],
+   "rubrik": "Ett handelsbolag har påförts skattetillägg. Skatteverkets övervägande om personlig betalningsskyldighet för bolagsmännen avseende skattetillägget har ansetts inte utgöra hinder mot att bolagsmännen åtalas för skattebrott.",
+   "status": "olast"
+  },
+  "nja/2016s891": {
+   "namn": "NJA 2016 s. 891",
+   "lagrum": [
+    "SkBrL P10",
+    "SkBrL P2",
+    "SkBrL P4"
+   ],
+   "rubrik": "Det åligger allmän domstol att självständigt ta ställning till frågor om skattskyldighet även om saken har prövats inom ramen för en skatteprocess. Vid prövning av åtal för grovt skattebrott har fara för skatteundandragande förelegat, trots att förutsättningarna för eftertaxering inte var uppfyllda avseende de aktuella beloppen.",
+   "status": "olast"
+  },
+  "nja/2017s690": {
+   "namn": "Kompanjonens ansvar (NJA 2017 s. 690)",
+   "lagrum": [
+    "SkBrL P10"
+   ],
+   "rubrik": "Bokföringsbrott och försvårande av skattekontroll. Fråga om en hälftendelägare i ett fåmansaktiebolag har varit faktisk företrädare för bolaget.",
+   "status": "olast"
+  },
+  "nja/2017s94": {
+   "namn": "NJA 2017 s. 94",
+   "lagrum": [
+    "SkBrL P6"
+   ],
+   "rubrik": "En stadfäst förlikning ska tolkas objektivt. Om det i en förlikning finns otydligheter eller ofullständigheter som kan leda till problem vid verkställigheten, bör rätten försöka avhjälpa detta genom frågor och påpekanden. \tEn arbetsgivare har genom att göra skatteavdrag vid utbetalning av en förlikningsersättning till arbetstagaren fullgjort sin betalningsskyldighet enligt den stadfästa förlikningen.",
+   "status": "olast"
+  },
+  "nja/2018/not/19": {
+   "namn": "NJA 2018 not 19",
+   "lagrum": [
+    "SkBrL P2"
+   ],
+   "rubrik": "B.I. mot Riksåklagaren angående skattebrott m.m.",
+   "status": "olast"
+  },
+  "nja/2018s512": {
+   "namn": "Anmälan till Skatteverket (NJA 2018 s. 512)",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P4"
+   ],
+   "rubrik": "Förberedelse till brott (I och II).",
+   "status": "olast"
+  },
+  "nja/2018s634": {
+   "namn": "De upprepade skattebrotten (NJA 2018 s. 634)",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P4"
+   ],
+   "rubrik": "Enbart det förhållandet att ett likartat förfarande upprepas medför inte att brottsligheten bedöms vara systematisk på det sätt som krävs för att det ska vara fråga om grova skattebrott. - Även fråga om näringsförbud.",
+   "status": "olast"
+  },
+  "nja/2018s704": {
+   "namn": "Ädelmetallerna (NJA 2018 s. 704)",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P4",
+    "SkBrL P5"
+   ],
+   "rubrik": "När innebörden av ett straffbud framgår av annan lagstiftning måste tolkning av den lagstiftningen ske på ett sätt som uppfyller den straffrättsliga legalitetsprincipens krav. Fråga om ett yrkande om avdrag för ingående mervärdesskatt har utgjort en oriktig uppgift i skattebrottslagens mening i ett fall där avdragsrätt inte har funnits.",
+   "status": "olast"
+  },
+  "nja/2020s734": {
+   "namn": "Skattetillägg och billighetsskäl (NJA 2020 s. 734)",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P4"
+   ],
+   "rubrik": "Det förhållandet att skattetillägg tas ut för en viss gärning ska - med tillämpning av 29 kap. 5 § första stycket 8 BrB - beaktas vid bestämmande av påföljd för samma gärning.",
+   "status": "olast"
+  },
+  "nja/2021s99": {
+   "namn": "Det otillåtna preparatet (NJA 2021 s. 99)",
+   "lagrum": [
+    "SkBrL P10",
+    "SkBrL P2"
+   ],
+   "rubrik": "En person som yrkesmässigt sålt ett läkemedel, trots att tillstånd saknats, har inom ramen för ett brottmål ansetts vara såväl mervärdesskatte- och inkomstskatteskyldig som bokföringsskyldig för verksamheten.",
+   "status": "olast"
+  },
+  "nja/2025s1153": {
+   "namn": "Den oriktiga individuppgiften (NJA 2025 s. 1153)",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P5",
+    "SkBrL P7"
+   ],
+   "rubrik": "Tillämpningen av begreppet tillgodoräknas i 2 § skattebrottslagen.",
+   "status": "olast"
+  },
+  "nja/2026s490": {
+   "namn": "Frisörsalongen (NJA 2026 s. 490)",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P4"
+   ],
+   "rubrik": "Näringspenningtvätt. När den tilltalade kan överblicka de förhållanden som avgör om pengar eller annan egendom härrör från brott eller brottslig verksamhet – och på grund av sin särskilda kunskap om dessa förhållanden vid gärningstillfället vet att egendomen inte har sådant ursprung – kan åtgärden inte skäligen antas vara vidtagen i penningtvättssyfte.",
+   "status": "olast"
+  },
+  "ra/2001:67": {
+   "namn": "RÅ 2001 ref. 67",
+   "lagrum": [
+    "SkBrL P4"
+   ],
+   "rubrik": "Fråga om de begränsningar i advokats vittnesplikt som följer av 36 kap. 5 § rättegångsbalken ger stöd för undantag från föreläggande att lämna uppgifter för skattekontroll. - Undantag har medgivits beträffande uppgifter om vad vissa betalningar, som gjorts från ett depåkonto hos en fondkommissionär till en advokatbyrå, avsåg samt, om uppgifterna avsåg klient, om och hur betalning till denne skett (I). Däremot har uppgifter i fakturor, som en advokatbyrå tillställt klienter, om klienternas identitet och debiterade belopp - till skillnad från uppgifter om klienternas motparter och om vad uppdragen avsett - inte ansetts omfattas av sådant undantag (II).",
+   "status": "olast"
+  },
+  "ra/2002:79": {
+   "namn": "RÅ 2002 ref. 79",
+   "lagrum": [
+    "SkBrL P2"
+   ],
+   "rubrik": "En skattskyldig har, sedan länsrätten påfört honom skattetillägg, dömts för skattebedrägeri avseende samma oriktiga uppgift som föranlett tillägget. Det har ansetts inte stå i strid med förbudet mot dubbelbestraffning, sådant det kommer till uttryck i artikel 4 i sjunde tilläggsprotokollet till Europakonventionen, att låta skattetillägget bestå då det i konventionens mening inte varit fråga om samma brott.",
+   "status": "olast"
+  },
+  "ra/2009:94": {
+   "namn": "RÅ 2009 ref. 94",
+   "lagrum": [
+    "SkBrL P3"
+   ],
+   "rubrik": "En skattskyldig har av allmän domstol dömts för skatteförseelse och därefter av Skatteverket påförts skattetillägg för samma oredovisade ersättning. Detta har inte ansetts stå i strid med förbudet mot dubbelbestraffning i artikel 4.1 i sjunde tilläggsprotokollet till Europakonventionen.",
+   "status": "olast"
+  },
+  "ra/2010:117": {
+   "namn": "RÅ 2010 ref. 117",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P4"
+   ],
+   "rubrik": "En skattskyldig har inte befriats från skattetillägg när han för samma oredovisade ersättningar dömts för skattebrott till villkorlig dom och samhällstjänst.",
+   "status": "olast"
+  },
+  "rh/1993:136": {
+   "namn": "RH 1993:136",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P5",
+    "SkBrL P6"
+   ],
+   "rubrik": "Utelämnande av en inkomst på 90 000 kr i en år 1990 angiven självdeklaration, vilket förfarande om det fullbordats skulle ha medfört att omkring 60 000 kr undandragits beskattning, har - trots att kontrolluppgift varit tillgänglig för skattemyndigheten - bedömts som försök till skattebedrägeri och ansetts böra föranleda fängelse. Tillika frågor om gärningsidentitet och om gränsen mellan skattebedrägeri och skatteförseelse samt om fullbordanspunkt vid åtal med avseende på att en inkomst utlämnats i en avgiven mervärdeskattedeklaration.",
+   "status": "olast"
+  },
+  "rh/1993:6": {
+   "namn": "RH 1993:6",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P4"
+   ],
+   "rubrik": "Ansvar för s.k. aktivt skattebedrägeri har ansetts inte kunna komma ifråga när skatt och avgift till följd av oriktig uppgift påförts fel person men till rätt belopp.",
+   "status": "olast"
+  },
+  "rh/1994:5": {
+   "namn": "RH 1994:5",
+   "lagrum": [
+    "SkBrL P7"
+   ],
+   "rubrik": "Åtal för vårdslös uppbördsredovisning avseende arbetsgivaravgifter har ogillats, enär gärningen inte avsett skatt eller avgift som innehållits för annan.",
+   "status": "olast"
+  },
+  "rh/1994:65": {
+   "namn": "RH 1994:65",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P4"
+   ],
+   "rubrik": "I mål om grovt skattebedrägeri har följande frågor prövats. Vistelse i riket har inte ansetts stadigvarande i den mening som avses i kommunalskattelagen. Däremot har förelegat sådan väsentlig anknytning till riket att skattskyldighet inträtt. Invändning om skatterättslig domicil även i annat land. - Sådana omständigheter har inte framkommit att, som hävdats, räntefordringar inte varit tillgängliga för lyftning. - Förbehåll om att självdeklarationer i vissa avseenden är ofullständiga har inte ansetts vara kännetecknande av sådan tydlighet att förbehållen givit skattemyndigheterna anledning att få deklarationerna fullständigade. Oriktiga uppgifter har därför ansetts föreligga.",
+   "status": "olast"
+  },
+  "rh/1996:56": {
+   "namn": "RH 1996:56",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P4"
+   ],
+   "rubrik": "Åklagaren har, sedan mer än tio år förflutit från det att påstått grovt skattebedrägeri fullbordats, justerat gärningsbeskrivningen från att ha avsett s.k. passivt skattebedrägeri till att avse s.k. aktivt sådant. Den justerade gärningsbeskrivningen har inte ansetts kunna innefattas av den ursprungliga och då justeringen har skett efter det att preskriptionstiden för brottet löpt ut, har åtalet ogillats.",
+   "status": "olast"
+  },
+  "rh/2003:12": {
+   "namn": "RH 2003:12",
+   "lagrum": [
+    "SkBrL P7"
+   ],
+   "rubrik": "Fråga om gärning som innefattar skatteredovisningsbrott är att anse som ringa och därför inte skall föranleda ansvar.",
+   "status": "olast"
+  },
+  "rh/2005:26": {
+   "namn": "RH 2005:26",
+   "lagrum": [
+    "SkBrL P10"
+   ],
+   "rubrik": "En näringsidkare som bedrivit taxirörelse har bl.a. av oaktsamhet underlåtit att bevara körpassrapporterna i fullständigt skick. Frågan om hans oaktsamhet kunde betraktas som grov i skattebrottslagens mening har besvarats nekande.",
+   "status": "olast"
+  },
+  "rh/2005:52": {
+   "namn": "RH 2005:52",
+   "lagrum": [
+    "SkBrL P2",
+    "SkBrL P4"
+   ],
+   "rubrik": "Skattskyldig har påförts skattetillägg enligt 5 kap. taxeringslagen (1990:324). Detta har ej befunnits utgöra hinder för att därefter pröva åtal för grovt skattebrott.",
+   "status": "olast"
+  },
+  "rh/2007:56": {
+   "namn": "RH 2007:56",
+   "lagrum": [
+    "SkBrL P10",
+    "SkBrL P2",
+    "SkBrL P5"
+   ],
+   "rubrik": "En person som mot ersättning åtagit sig att vara ensam styrelseledamot i ett aktiebolag med omfattande verksamhet och vars huvudsakliga deltagande i bolagets verksamhet inskränkt sig till att han undertecknat bolagets skattedeklarationer har dömts för bokföringsbrott, försvårande av skattekontroll och vårdslös skatteuppgift.",
+   "status": "olast"
+  },
+  "rh/2008:24": {
+   "namn": "RH 2008:24",
+   "lagrum": [
+    "SkBrL P10"
+   ],
+   "rubrik": "I mål om bokföringsbrott och försvårande av skattekontroll har ett flertal frågor prövats, bl.a. tillämpningen av det s.k. huvudsakskriteriet i 11 kap. 5 § första stycket brottsbalken och brottens svårhetsgrad. Även frågor om val av påföljd, straffmätning och näringsförbud har behandlats.",
+   "status": "olast"
+  },
+  "rh/2016:48": {
+   "namn": "RH 2016:48",
+   "lagrum": [
+    "SkBrL P10",
+    "SkBrL P4"
+   ],
+   "rubrik": "En tilltalad har dömts för grovt skattebrott och för försvårande av skattekontroll, grovt brott, samt meddelats näringsförbud. Påföljden har bestämts till fängelse. Ett den tilltalade närstående aktiebolag har ålagts att betala företagsbot. Näringsförbudet och företagsboten har inverkat vid bestämmandet av påföljd för den tilltalade. Påföljden för den tilltalade har däremot inte påverkat storleken av företagsboten.",
+   "status": "olast"
+  },
+  "rh/2020:36": {
+   "namn": "RH 2020:36",
+   "lagrum": [
+    "SkBrL P2"
+   ],
+   "rubrik": "En enskild persons handel med bitcoin har vid prövning av åtal för skattebrott ansetts utgöra näringsverksamhet.",
+   "status": "olast"
+  },
+  "nja/2022s287": {
+   "namn": "Provboendet (NJA 2022 s. 287)",
+   "lagrum": [
+    "FbfL P42"
+   ],
+   "rubrik": "En person som underlåtit att anmäla byte av bostad i samband med provboende hos sin flickvän har dömts för folkbokföringsbrott.",
+   "status": "olast"
+  },
+  "nja/2025s13": {
+   "namn": "Den särskilda postadressen (NJA 2025 s. 13)",
+   "lagrum": [
+    "FbfL P42"
+   ],
+   "rubrik": "Preskriptionsavbrott. När en särskild postadress har registrerats i folkbokföringen är det där som en gäldenär har skäl att bevaka sin post. En borgenär som i ett sådant fall skickar ett kravbrev till gäldenärens folkbokföringsadress kan inte räkna med att brevet kommer gäldenären till handa.",
+   "status": "olast"
+  }
+ }
+}

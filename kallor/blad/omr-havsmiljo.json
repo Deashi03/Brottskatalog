@@ -1,0 +1,51 @@
+{
+ "lag": "Havet: utsläpp och ekonomisk zon",
+ "omrade": "havsmiljo",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "LÅFF": {
+   "sfs": "1980:424",
+   "lydelse": "2026:508",
+   "brott": 5,
+   "avgoranden": 0
+  },
+  "Barlastvattenlagen": {
+   "sfs": "2009:1165",
+   "lydelse": "2018:835",
+   "brott": 5,
+   "avgoranden": 0
+  },
+  "Lagen om den internationella fonden för farliga och skadliga ämnen": {
+   "sfs": "2018:1854",
+   "lydelse": "2018:1854",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om uppgiftsskyldighet rörande mottagande av olja": {
+   "sfs": "1975:1083",
+   "lydelse": "2018:1858",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om Sveriges ekonomiska zon": {
+   "sfs": "1992:1140",
+   "lydelse": "2026:833",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Kontinentalsockellagen": {
+   "sfs": "1966:314",
+   "lydelse": "2026:401",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Kontinentalsockelförordningen": {
+   "sfs": "1966:315",
+   "lydelse": "2026:1040",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {}
+}

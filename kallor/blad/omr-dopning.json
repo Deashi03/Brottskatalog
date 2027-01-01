@@ -1,0 +1,120 @@
+{
+ "lag": "Dopning och hälsofarliga varor",
+ "omrade": "dopning",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "Dopningslagen": {
+   "sfs": "1991:1969",
+   "lydelse": "2025:641",
+   "brott": 3,
+   "avgoranden": 8
+  },
+  "Hälsofarliga varor-lagen": {
+   "sfs": "1999:42",
+   "lydelse": "2024:835",
+   "brott": 2,
+   "avgoranden": 3
+  },
+  "Lustgaslagen": {
+   "sfs": "2025:621",
+   "lydelse": "2025:621",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "nja/1995s89": {
+   "namn": "NJA 1995 s. 89",
+   "lagrum": [
+    "Dopningslagen P3"
+   ],
+   "rubrik": "Fråga om påföljd för dopningsbrott (I och II).",
+   "status": "olast"
+  },
+  "nja/2003s229": {
+   "namn": "NJA 2003 s. 229",
+   "lagrum": [
+    "Dopningslagen P3"
+   ],
+   "rubrik": "Grov misshandel?",
+   "status": "ej",
+   "sedan": "brb-8.json"
+  },
+  "nja/2003s473": {
+   "namn": "Lägenhetsförvaringen (NJA 2003 s. 473)",
+   "lagrum": [
+    "Dopningslagen P3"
+   ],
+   "rubrik": "En person som hyr ut ett rum i sin lägenhet får kännedom om att hyresgästen förvarar narkotika i rummet. Fråga om hyresvärden genom att förhålla sig helt passiv har gjort sig skyldig till narkotikabrott eller medverkan till sådant brott.",
+   "status": "olast"
+  },
+  "nja/2006s535": {
+   "namn": "Akallarånet (NJA 2006 s. 535)",
+   "lagrum": [
+    "Dopningslagen P3"
+   ],
+   "rubrik": "Två personer, som åtalats för grovt rån tillsammans och i samråd med andra personer, har ansetts inte kunna fällas till ansvar som gärningsmän när det inte varit utrett att de deltagit vid själva genomförandet av rånet och det inte funnits underlag för slutsatsen att någon av dem haft en sådan ställning i förhållande till andra medverkande att han ändå kunnat betraktas som gärningsman enligt principerna om utvidgat gärningsmannaansvar.",
+   "status": "last",
+   "sedan": "brb-8.json"
+  },
+  "nja/2012s510": {
+   "namn": "Bagageutrymmesdomen (NJA 2012 s. 510)",
+   "lagrum": [
+    "Dopningslagen P3"
+   ],
+   "rubrik": "Brottsrubricering och straffvärdebedömning av narkotikabrott (4 973 tabletter ecstasy)",
+   "status": "olast"
+  },
+  "nja/2012s650": {
+   "namn": "Andra mefedrondomen (NJA 2012 s. 650)",
+   "lagrum": [
+    "Dopningslagen P3"
+   ],
+   "rubrik": "Narkotikabrott (mefedron). Gränsdragningen mellan brott av normalgraden och brott som är att anse som ringa. Även fråga om påföljdsval.",
+   "status": "olast"
+  },
+  "nja/2016s859": {
+   "namn": "Flyttkartongen (NJA 2016 s. 859)",
+   "lagrum": [
+    "Dopningslagen P3",
+    "Dopningslagen P3a"
+   ],
+   "rubrik": "Grovt dopningsbrott. Rubricering, straffvärde och påföljd.",
+   "status": "olast"
+  },
+  "nja/2025s1006": {
+   "namn": "Kollisionen på Krusegatan (NJA 2025 s. 1006)",
+   "lagrum": [
+    "Dopningslagen P3"
+   ],
+   "rubrik": "En bilförare har till följd av ett abstinensrelaterat epileptiskt anfall orsakat en trafikolycka med kroppsskador för en medtrafikant som följd. Bilföraren har bedömts vara omedvetet oaktsam genom att köra bil med vetskap om att han vid ett tidigare tillfälle i abstinensfas drabbats av ett liknande anfall.",
+   "status": "delvis",
+   "sedan": "brb-3.json"
+  },
+  "nja/2011s799": {
+   "namn": "NJA 2011 s. 799",
+   "lagrum": [
+    "Hälsofarliga varor-lagen P4"
+   ],
+   "rubrik": "Straffvärdebedömning avseende organiserad narkotikahandel via internet (mefedron och MDPV).",
+   "status": "olast"
+  },
+  "rh/2009:36": {
+   "namn": "RH 2009:36",
+   "lagrum": [
+    "Hälsofarliga varor-lagen P4"
+   ],
+   "rubrik": "Överträdelse av brott mot lagen (1999:42) om förbud mot vissa hälsofarliga varor genom innehav av 1,5 liter GBL, delvis i överlåtelsesyfte, har bedömts utgöra brott av sådan art att fängelsestraff normalt ska utdömas. Påföljden har, då särskilda skäl förelegat, bestämts till villkorlig dom med samhällstjänst.",
+   "status": "olast"
+  },
+  "rh/2009:37": {
+   "namn": "RH 2009:37",
+   "lagrum": [
+    "Hälsofarliga varor-lagen P4"
+   ],
+   "rubrik": "Straffvärde och påföljdsval vid brott mot lagen (1999:42) om förbud mot vissa hälsofarliga varor.",
+   "status": "olast"
+  }
+ }
+}

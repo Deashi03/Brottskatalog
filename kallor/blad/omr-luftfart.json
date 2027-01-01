@@ -1,0 +1,75 @@
+{
+ "lag": "Luftfart och rymd",
+ "omrade": "luftfart",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "LFL": {
+   "sfs": "2010:500",
+   "lydelse": "2025:1061",
+   "brott": 8,
+   "avgoranden": 4
+  },
+  "LFF": {
+   "sfs": "2010:770",
+   "lydelse": "2026:2059",
+   "brott": 4,
+   "avgoranden": 0
+  },
+  "Luftfartygsregisterförordningen": {
+   "sfs": "1986:172",
+   "lydelse": "2023:226",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Flygarbetstidslagen": {
+   "sfs": "2005:426",
+   "lydelse": "2014:740",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om rymdverksamhet": {
+   "sfs": "1982:963",
+   "lydelse": "2021:1025",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "rh/2013:21": {
+   "namn": "RH 2013:21",
+   "lagrum": [
+    "LFL K13P2"
+   ],
+   "rubrik": "Den tilltalade (styrman), som ingick i besättningen för en flygning, har inför flygningen gått ombord på det aktuella planet och där satt på sig en gul väst varefter han gått ned på marken igen där han, mot sitt bestridande, befunnits ha påbörjat en utvändig säkerhetskontroll av planet. Vid en nykterhetskontroll strax härefter har han haft en alkoholkoncentration i utandningsluften om 0,48 milligram per liter. Då hans agerande har bedömts innebära att han ombord på ett luftfartyg påbörjat fullgörandet av en uppgift av väsentlig betydelse för flygsäkerheten har han dömts för flygfylleri, varvid påföljden bestämts till villkorlig dom.",
+   "status": "olast"
+  },
+  "rh/2018:31": {
+   "namn": "RH 2018:31",
+   "lagrum": [
+    "LFL K13P2",
+    "LFL K13P3"
+   ],
+   "rubrik": "Brottslighetens art vid ett fall av grovt flygfylleri har inte ansetts utgöra skäl att ådöma fängelsestraff.",
+   "status": "olast"
+  },
+  "rh/2021:48": {
+   "namn": "RH 2021:48",
+   "lagrum": [
+    "LFL K13P1",
+    "LFL K13P2",
+    "LFL K13P3"
+   ],
+   "rubrik": "Påföljd för grovt flygfylleri. Med hänsyn till brottets art har påföljden bestämts till fängelse.",
+   "status": "olast"
+  },
+  "rh/2023:3": {
+   "namn": "RH 2023:3",
+   "lagrum": [
+    "LFL K13P4"
+   ],
+   "rubrik": "En befälhavares befogenhet enligt luftfartslagen att ingripa mot ordningsstörande agerande ombord på ett flygplan har ansetts gälla även då flygplanet har stått parkerat på marken inför ombordstigning och följande avgång och inte endast då flygplanet har varit under färd. Passagerare som inte hörsammat befälhavarens tillsägelser att sätta sig på sina platser har dömts för brott mot luftfartslagen.",
+   "status": "olast"
+  }
+ }
+}

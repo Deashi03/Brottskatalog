@@ -1,0 +1,124 @@
+{
+ "lag": "Bidrag och välfärdsbrott",
+ "omrade": "bidrag",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "BidrBrL": {
+   "sfs": "2007:612",
+   "lydelse": "2026:1322",
+   "brott": 4,
+   "avgoranden": 9
+  },
+  "Subventionsbrottslagen": {
+   "sfs": "2025:1267",
+   "lydelse": "2026:1325",
+   "brott": 6,
+   "avgoranden": 0
+  },
+  "SFB": {
+   "sfs": "2010:110",
+   "lydelse": "2026:1658",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Sjuklönelagen": {
+   "sfs": "1991:1047",
+   "lydelse": "2025:938",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "LAK": {
+   "sfs": "1997:239",
+   "lydelse": "2024:510",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Transportbidragsförordningen": {
+   "sfs": "2000:281",
+   "lydelse": "2026:59",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "ad/2013:63": {
+   "namn": "AD 2013 nr 63",
+   "lagrum": [
+    "BidrBrL P2",
+    "BidrBrL P4"
+   ],
+   "rubrik": "En arbetsgivare har krävt att en arbetstagare som anmält ledighet med tillfällig föräldrapenning ska uppvisa läkarintyg avseende barnets sjukdom. Sedan arbetstagaren motsatt sig detta och har hon tilldelats en varning, bl.a. för olovlig frånvaro den aktuella dagen. Arbetsdomstolen har funnit att arbetstagaren har missgynnats i strid med 16 § föräldraledighetslagen.",
+   "status": "olast"
+  },
+  "ad/2021:17": {
+   "namn": "AD 2021 nr 17",
+   "lagrum": [
+    "BidrBrL P2"
+   ],
+   "rubrik": "Kollektivavtalstolkning. I ett kollektivavtal för besöksnäringen finns en reglering om att arbetstagare tjänar in s.k. extra ledighetsdagar när de t.ex. arbetar vissa helgdagar, att läggas ut senare. Kollektivavtalsparterna är oeniga om vad som gäller enligt kollektivavtalet om arbetstagaren blir sjuk en sådan utlagd extra ledighetsdag, om utläggningen av dagen ska återtas eller inte. Arbetsdomstolen har funnit att arbetsgivaren inte brutit mot kollektivavtalet när arbetsgivaren för en arbetstagare inte återtog utläggningen av två extra ledighetsdagar, trots att arbetstagaren kom att bli sjuk de utlagda dagarna. Arbetsdomstolen har även funnit att arbetstagaren inte har rätt till sjuklön för dessa dagar.",
+   "status": "olast"
+  },
+  "hd/B3736-25/2026-11-04": {
+   "namn": "B 3736-25",
+   "lagrum": [
+    "BidrBrL P2"
+   ],
+   "rubrik": "Värdegränsen mellan ringa bidragsbrott och brott av normalgraden bör vara densamma som vid stöldbrott. Även fråga om betydelsen av 23 kap. 5 § brottsbalken vid bedömningen av gradindelning och straffvärde.",
+   "status": "olast"
+  },
+  "nja/2007s973": {
+   "namn": "Socialbidragen (NJA 2007 s. 973)",
+   "lagrum": [
+    "BidrBrL P3"
+   ],
+   "rubrik": "En person har åtalats för att vid 25 tillfällen med ungefärliga tidsintervaller om en månad genom vilseledande ha föranlett att socialbidrag oriktigt har utbetalats till honom. Varje gärning har bedömts som ett särskilt fall av bedrägeri enligt normalgraden. (Gärningarna var begångna innan bidragsbrottslagen (2007:612) trätt i kraft.)",
+   "status": "last",
+   "sedan": "brb-9.json"
+  },
+  "nja/2011/not/41": {
+   "namn": "NJA 2011 not 41",
+   "lagrum": [
+    "BidrBrL P4"
+   ],
+   "rubrik": "I.S. mot Riksåklagaren och Mariestads kommun angående tillstånd till prövning i hovrätt av mål om vårdslöst bidragsbrott m.m.",
+   "status": "olast"
+  },
+  "nja/2012s886": {
+   "namn": "NJA 2012 s. 886",
+   "lagrum": [
+    "BidrBrL P2",
+    "BidrBrL P3"
+   ],
+   "rubrik": "Fråga om ansvar för bedrägeri och bidragsbrott. Underlåten anmälan till Försäkringskassan om ändrade förhållanden som har haft betydelse för rätt till sjukersättning (förtidspension) har ansetts utgöra en gärning vid varje utbetalningstillfälle. Bevisningen om att den tilltalade, som led av bl.a. Huntingtons sjukdom, hade uppsåt har bedömts vara otillräcklig.",
+   "status": "last",
+   "sedan": "brb-9.json"
+  },
+  "nja/2013s369": {
+   "namn": "NJA 2013 s. 369",
+   "lagrum": [
+    "BidrBrL P2",
+    "BidrBrL P4"
+   ],
+   "rubrik": "Grov oaktsamhet i bidragsbrottslagens mening?",
+   "status": "olast"
+  },
+  "rh/2010:45": {
+   "namn": "RH 2010:45",
+   "lagrum": [
+    "BidrBrL P2"
+   ],
+   "rubrik": "Åtal för bidragsbrott genom underlåtenhet att anmäla ändrade förhållanden har ogillats när anmälningsskyldighet inte följer av lag eller förordning.",
+   "status": "olast"
+  },
+  "rh/2011:65": {
+   "namn": "RH 2011:65",
+   "lagrum": [
+    "BidrBrL P2",
+    "BidrBrL P3"
+   ],
+   "rubrik": "Det har inte ansetts möjligt att rubricera grovt bedrägeri som grovt bidragsbrott, när brottet begåtts innan lagen om bidragsbrott trädde i kraft.",
+   "status": "olast"
+  }
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "lag": "Alkohol, tobak och nikotin",
+ "omrade": "alkohol",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "AlkL": {
+   "sfs": "2010:1622",
+   "lydelse": "2026:511",
+   "brott": 11,
+   "avgoranden": 1
+  },
+  "Tobakslagen": {
+   "sfs": "2018:2088",
+   "lydelse": "2024:888",
+   "brott": 4,
+   "avgoranden": 2
+  },
+  "Nikotinproduktlagen": {
+   "sfs": "2022:1257",
+   "lydelse": "2024:897",
+   "brott": 3,
+   "avgoranden": 0
+  },
+  "Förordningen om beteckning för vissa slag av vin": {
+   "sfs": "1933:78",
+   "lydelse": "1933:78",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "nja/2023s593": {
+   "namn": "Vinhandeln på internet (NJA 2023 s. 593)",
+   "lagrum": [
+    "AlkL K11P3"
+   ],
+   "rubrik": "Ett danskt aktiebolag har marknadsfört alkoholdrycker och genom e-handel sålt vin till konsumenter i Sverige. Köparna har erbjudits leverans till Sverige med en transportör som det danska bolaget anlitat. Bolaget var ett helägt dotterbolag till ett svenskt aktiebolag och köpte tjänster av det bolaget avseende bl.a. ekonomi, it och kundtjänst. Bolagen har ansetts inte bedriva detaljhandel i strid med den svenska alkohollagen och har inte förbjudits att marknadsföra alkoholdryckerna.",
+   "status": "olast"
+  },
+  "nja/2022s264": {
+   "namn": "Norra Vägens Livs (NJA 2022 s. 264)",
+   "lagrum": [
+    "Tobakslagen K10P2"
+   ],
+   "rubrik": "Uppsåtsbedömning vid s.k. företagaransvar.",
+   "status": "olast"
+  },
+  "rh/2020:30": {
+   "namn": "RH 2020:30",
+   "lagrum": [
+    "Tobakslagen K10P1"
+   ],
+   "rubrik": "Två personer som sålt tobak utan att ha fått erforderligt tillstånd till det har gjort sig skyldiga till oaktsam olovlig tobaksförsäljning. Förverkande vid sådant brott har vidare ansetts kunna ske av tobaksvaror redan då dessa hållits i lager och bjudits ut till försäljning i butik. Även fråga om företagsbot.",
+   "status": "olast"
+  }
+ }
+}

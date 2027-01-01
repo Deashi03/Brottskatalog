@@ -417,10 +417,11 @@ function stegHtml(c,i){
 const omradeFor=k=>window.BK_OMRADE31?.texter[k]||null;
 const ordI=x=>[x.namn,x.ingress,...x.delar.flatMap(d=>[d[0],...d[1]]),...x.begrepp.flat()].join(' ').split(/\s+/).filter(w=>/[\p{L}\d]/u.test(w)).length;
 const lasTid=k=>'cirka '+Math.max(1,Math.round(ordI(omradeFor(k))/200))+' minuter';
-/** Första brottet ur en lag med en text: texten visas före brottet, om den inte redan är läst eller överhoppad i den här inlärningen. */
+/** Första brottet ur ett rättsområde med en text: texten visas före brottet, om den inte redan är läst eller överhoppad i den här inlärningen. Flera lagar kan dela en text. */
 const lagAv=(L,i)=>G.lawKey(byId[L.ids[i]]);
-const forstI=(L,i=L.i)=>!!omradeFor(lagAv(L,i))&&L.ids.findIndex((_,j)=>lagAv(L,j)===lagAv(L,i))===i;
-const visaOmr=L=>L.steg===0&&forstI(L)&&!(L.sedd||[]).includes(lagAv(L,L.i));
+const sammaOmr=(a,b)=>!!omradeFor(a)&&omradeFor(a)===omradeFor(b);
+const forstI=(L,i=L.i)=>!!omradeFor(lagAv(L,i))&&L.ids.findIndex((_,j)=>sammaOmr(lagAv(L,j),lagAv(L,i)))===i;
+const visaOmr=L=>L.steg===0&&forstI(L)&&!(L.sedd||[]).some(k=>sammaOmr(k,lagAv(L,L.i)));
 let omrVal=null;
 function omradeHtml(k){
  const x=omradeFor(k);
@@ -456,7 +457,7 @@ function larNasta(kan){
  else{L.i++;L.steg=0;}
  write('lar',L);render();top0();
 }
-function larBak(){const L=larState();if(!L)return;larRikt=-1;if(L.steg)L.steg--;else if(forstI(L)&&!visaOmr(L))L.sedd=L.sedd.filter(k=>k!==lagAv(L,L.i));else if(L.i){L.i--;L.steg=STEG.length-1;}write('lar',L);render();top0();}
+function larBak(){const L=larState();if(!L)return;larRikt=-1;if(L.steg)L.steg--;else if(forstI(L)&&!visaOmr(L))L.sedd=L.sedd.filter(k=>!sammaOmr(k,lagAv(L,L.i)));else if(L.i){L.i--;L.steg=STEG.length-1;}write('lar',L);render();top0();}
 const top0=()=>{const m=app.querySelector('main');if(m)m.scrollTop=0;};
 /** Repetera på brotten: vad som ska repeteras, och brotten som ingår. */
 function repView(){

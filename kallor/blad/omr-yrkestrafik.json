@@ -1,0 +1,122 @@
+{
+ "lag": "Yrkestrafik, taxi och farligt gods",
+ "omrade": "yrkestrafik",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "YtL": {
+   "sfs": "2012:210",
+   "lydelse": "2024:1093",
+   "brott": 3,
+   "avgoranden": 1
+  },
+  "TtL": {
+   "sfs": "2012:211",
+   "lydelse": "2024:1094",
+   "brott": 5,
+   "avgoranden": 0
+  },
+  "YKB-lagen": {
+   "sfs": "2007:1157",
+   "lydelse": "2024:412",
+   "brott": 2,
+   "avgoranden": 1
+  },
+  "Färdskrivarlagen": {
+   "sfs": "2026:1274",
+   "lydelse": "2026:1274",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Kör- och vilotidsförordningen": {
+   "sfs": "2004:865",
+   "lydelse": "2026:2008",
+   "brott": 2,
+   "avgoranden": 1
+  },
+  "AETR-förordningen": {
+   "sfs": "1993:185",
+   "lydelse": "2026:1276",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Förordningen om internationella vägtransporter inom EES": {
+   "sfs": "1998:786",
+   "lydelse": "2026:1738",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Vägarbetstidslagen": {
+   "sfs": "2005:395",
+   "lydelse": "2005:395",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Biluthyrningslagen": {
+   "sfs": "1998:492",
+   "lydelse": "2013:317",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Farligt gods-lagen": {
+   "sfs": "2006:263",
+   "lydelse": "2022:1119",
+   "brott": 1,
+   "avgoranden": 2
+  },
+  "Förordningen om högsta pris för vissa lastbilstransporter": {
+   "sfs": "1979:1036",
+   "lydelse": "2000:1378",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Bemyndigandelagen för trafikföreskrifter": {
+   "sfs": "1975:88",
+   "lydelse": "2010:1556",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "rh/2022:38": {
+   "namn": "RH 2022:38",
+   "lagrum": [
+    "YtL K5P4"
+   ],
+   "rubrik": "Fråga om företagsbotens storlek när denna grundas på överträdelse av yrkestrafiklagen och lagen om straff för vissa trafikbrott.",
+   "status": "olast"
+  },
+  "rh/2023:49": {
+   "namn": "RH 2023:49",
+   "lagrum": [
+    "YKB-lagen K11P1"
+   ],
+   "rubrik": "Fråga om påföljdsbestämning i mål angående brott mot lagen om yrkesförarkompetens.",
+   "status": "olast"
+  },
+  "rh/2026:12": {
+   "namn": "RH 2026:12",
+   "lagrum": [
+    "Kör- och vilotidsförordningen K9P1"
+   ],
+   "rubrik": "Fråga om företagsbotens storlek vid brott mot 9 kap. 1 § förordningen (2004:865) om kör- och vilotider samt färdskrivare.",
+   "status": "olast"
+  },
+  "nja/2025s1128": {
+   "namn": "IMDG-koden (NJA 2025 s. 1128)",
+   "lagrum": [
+    "Farligt gods-lagen P16"
+   ],
+   "rubrik": "Transportstyrelsens bemyndigande att meddela föreskrifter om transport av farligt gods omfattar föreskriftsrätt avseende fordonstransporter av sådant gods i en hamn.",
+   "status": "olast"
+  },
+  "rh/2012:65": {
+   "namn": "RH 2012:65",
+   "lagrum": [
+    "Farligt gods-lagen P16"
+   ],
+   "rubrik": "En orangefärgad skylt som, på en transportenhet med farligt gods, placerats på insidan av fordonets framruta har varken ansetts vara placerad framtill eller ansetts vara tydligt synlig. Skylten har därför enligt gällande föreskrifter inte varit rätt placerad.",
+   "status": "olast"
+  }
+ }
+}

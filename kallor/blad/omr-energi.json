@@ -1,0 +1,57 @@
+{
+ "lag": "El, gas och energi",
+ "omrade": "energi",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "Elsäkerhetslagen": {
+   "sfs": "2016:732",
+   "lydelse": "2026:1972",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Lagen om elektriska ledningar": {
+   "sfs": "2026:1283",
+   "lydelse": "2026:1283",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Elmarknadslagen": {
+   "sfs": "2026:1281",
+   "lydelse": "2026:1281",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "EMC-lagen": {
+   "sfs": "1992:1512",
+   "lydelse": "2022:1110",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Naturgaslagen": {
+   "sfs": "2005:403",
+   "lydelse": "2026:1290",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Rörledningslagen": {
+   "sfs": "1978:160",
+   "lydelse": "2026:402",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Elcertifikatslagen": {
+   "sfs": "2011:1200",
+   "lydelse": "2026:1292",
+   "brott": 3,
+   "avgoranden": 0
+  },
+  "Förordningen om oljeeldade kraftverk": {
+   "sfs": "1994:795",
+   "lydelse": "1998:880",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {}
+}

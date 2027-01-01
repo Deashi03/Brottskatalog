@@ -1,4 +1,6 @@
-# Brottskatalog 3.1 (1 januari 2027)
+# Brottskatalog 3.2 (1 januari 2027)
+
+3.2 lägger grunden för resten av specialstraffrätten i Lär dig brotten: 42 nya texter om rättsområden för de 315 författningar som ännu saknar övningsfrågor, källblad med de avgöranden som ska läsas och en kontroll av kortens lagtext mot riksdagens. Texterna visas när lagarna får frågor. Planen finns i [docs/SPECIALSTRAFFRATT-PLAN.md](docs/SPECIALSTRAFFRATT-PLAN.md).
 
 3.1 blandar frågorna mellan brotten, lägger frågor om andra brott senare i passet, gör inlärningen mer levande med ljud och rörelser och inleder fem lagar utanför brottsbalken med en text om rättsområdet. Häktningsvyn omfattar nu bara RB 24:1–3.
 

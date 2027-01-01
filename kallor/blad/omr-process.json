@@ -1,0 +1,94 @@
+{
+ "lag": "Domstol, fängelse och utredning",
+ "omrade": "process",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "RB": {
+   "sfs": "1942:740",
+   "lydelse": "2026:2177",
+   "brott": 6,
+   "avgoranden": 3
+  },
+  "FPL": {
+   "sfs": "1971:291",
+   "lydelse": "2020:922",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "FängL": {
+   "sfs": "2010:610",
+   "lydelse": "2010:610",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Lagen om förhör hos säkerhetstjänstkommissionen": {
+   "sfs": "1999:988",
+   "lydelse": "2010:15",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "LUO": {
+   "sfs": "1990:712",
+   "lydelse": "2014:725",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Förordningen om undersökning av olyckor": {
+   "sfs": "1990:717",
+   "lydelse": "2025:1090",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "LSO": {
+   "sfs": "2003:778",
+   "lydelse": "2025:1077",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Statistiklagen": {
+   "sfs": "2001:99",
+   "lydelse": "2022:250",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Förordningen om auktorisation av tolkar och översättare": {
+   "sfs": "1985:613",
+   "lydelse": "2018:946",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Fasit-lagen": {
+   "sfs": "2019:508",
+   "lydelse": "2026:1383",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "nja/1985s622": {
+   "namn": "NJA 1985 s. 622",
+   "lagrum": [
+    "RB K9P2"
+   ],
+   "rubrik": "Fråga huruvida ombud gjort sig skyldig till rättegångsförseelse. 9 kap 2 och 4 §§ RB.",
+   "status": "olast"
+  },
+  "nja/2009s342": {
+   "namn": "NJA 2009 s. 342",
+   "lagrum": [
+    "RB K9P2"
+   ],
+   "rubrik": "Rättegångskostnad. Tingsrätten avvisade en talan och förpliktade käranden att ersätta svarandens rättegångskostnad. Sedan käranden överklagat beslutet har hon slutligt bestämt sitt yrkande till att avse enbart rättegångskostnaden vid tingsrätten. Det har ansetts att hovrätten i ett sådant fall skall lägga tingsrättens avvisningsbeslut till grund för sin överprövning av kostnadsfördelningen utan att göra någon egen bedömning av avvisningsfrågan. Även fråga om tillämpning av 18:3 RB.",
+   "status": "olast"
+  },
+  "nja/2024s502": {
+   "namn": "TV4:s minneskort (NJA 2024 s. 502)",
+   "lagrum": [
+    "RB K9P5a"
+   ],
+   "rubrik": "Yttrandefrihet. Ett beslag av ett minneskort med journalistiskt material med stöd av straffbestämmelsen om fotograferingsförbud i och in i en rättssal har inte stått i strid med den grundlags­skyddade anskaffarfriheten. Beslaget har däremot ansetts utgöra en hindrande åtgärd enligt 1 kap. 11 § yttrandefrihetsgrundlagen.",
+   "status": "olast"
+  }
+ }
+}

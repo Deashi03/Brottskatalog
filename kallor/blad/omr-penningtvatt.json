@@ -1,0 +1,248 @@
+{
+ "lag": "Penningtvätt och olovliga finansiella tjänster",
+ "omrade": "penningtvatt",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "PTBL": {
+   "sfs": "2014:307",
+   "lydelse": "2014:307",
+   "brott": 6,
+   "avgoranden": 22
+  },
+  "Lagen om straff för olovlig finansiell verksamhet": {
+   "sfs": "2026:56",
+   "lydelse": "2026:56",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Betaltjänstlagen": {
+   "sfs": "2010:751",
+   "lydelse": "2026:2170",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om elektroniska pengar": {
+   "sfs": "2011:755",
+   "lydelse": "2026:1069",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om kryptotillgångar": {
+   "sfs": "2024:1159",
+   "lydelse": "2026:336",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om uppgiftsskyldighet för vissa e-legitimationsföretag": {
+   "sfs": "2026:333",
+   "lydelse": "2026:333",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "hd/T2545-25/2026-09-09": {
+   "namn": "Bilbranden i Malmö (T 2545-25)",
+   "lagrum": [
+    "PTBL P3",
+    "PTBL P7"
+   ],
+   "rubrik": "Ett försäkringsbolag har ansetts inte vara skyldigt att betala ut försäkringsersättning vid ett inträffat försäkringsfall, när utbetalningen skulle kunna leda till att anställda hos bolaget begår en straffbar handling i form av näringspenningtvätt. – Även fråga om bevisbörda och beviskrav.",
+   "status": "olast"
+  },
+  "nja/2017s1053": {
+   "namn": "Det utlånade kontot (NJA 2017 s. 1053)",
+   "lagrum": [
+    "PTBL P3",
+    "PTBL P5"
+   ],
+   "rubrik": "Skadeståndsskyldighet vid penningtvättsbrott.",
+   "status": "olast"
+  },
+  "nja/2018s1010": {
+   "namn": "Penningtvättshjälpen I-III (NJA 2018 s. 1010)",
+   "lagrum": [
+    "PTBL P3",
+    "PTBL P4",
+    "PTBL P5"
+   ],
+   "rubrik": "Penningtvättsbrott. Rubricering och straffvärdebedömning (I-III).",
+   "status": "olast"
+  },
+  "nja/2019s305": {
+   "namn": "Tavelbedrägeriet (NJA 2019 s. 305)",
+   "lagrum": [
+    "PTBL P3",
+    "PTBL P5"
+   ],
+   "rubrik": "Penningtvättsbrott. Rubricering och straffvärdebedömning när förbrottet bestått av ett bedrägeri som medfört att målsäganden betalat drygt 2,7 miljoner kr till fel konto.",
+   "status": "olast"
+  },
+  "nja/2020s344": {
+   "namn": "Mottagarkontona (NJA 2020 s. 344)",
+   "lagrum": [
+    "PTBL P3",
+    "PTBL P5",
+    "PTBL P6"
+   ],
+   "rubrik": "Skadestånd vid penningtvättsbrottslighet. Mottagandet av pengar på ett konto har inte ansetts grunda skadeståndsskyldighet. Även fråga om tillämpningen av tilltrosreglerna i Högsta domstolen.",
+   "status": "olast"
+  },
+  "nja/2020s545": {
+   "namn": "15 000 kronor (NJA 2020 s. 545)",
+   "lagrum": [
+    "PTBL P3",
+    "PTBL P6",
+    "PTBL P7"
+   ],
+   "rubrik": "Frågor om ansvar för penningtvättsförseelse enligt 6 § andra stycket lagen om straff för penningtvättsbrott och för brott enligt 7 § tredje stycket andra meningen samma lag.",
+   "status": "olast"
+  },
+  "nja/2022s264": {
+   "namn": "Norra Vägens Livs (NJA 2022 s. 264)",
+   "lagrum": [
+    "PTBL P3",
+    "PTBL P4",
+    "PTBL P5"
+   ],
+   "rubrik": "Uppsåtsbedömning vid s.k. företagaransvar.",
+   "status": "olast"
+  },
+  "nja/2022s42": {
+   "namn": "Näringspenningtvätten i Dackom Bygg (NJA 2022 s. 42)",
+   "lagrum": [
+    "PTBL P3",
+    "PTBL P7"
+   ],
+   "rubrik": "Fråga vid näringspenningtvätt om den tilltalade har medverkat till åtgärder som skäligen kan antas ha vidtagits i penningtvättssyfte. Fråga också om rubricering och straffvärdebedömning.",
+   "status": "olast"
+  },
+  "nja/2022s633": {
+   "namn": "Studentens banktransaktioner (NJA 2022 s. 633)",
+   "lagrum": [
+    "PTBL P3",
+    "PTBL P7"
+   ],
+   "rubrik": "Näringspenningtvätt. Verksamhet som bedrivs vanemässigt eller annars i större omfattning?",
+   "status": "olast"
+  },
+  "nja/2022s675": {
+   "namn": "Förväxlingen (NJA 2022 s. 675)",
+   "lagrum": [
+    "PTBL P3",
+    "PTBL P4",
+    "PTBL P5"
+   ],
+   "rubrik": "En person som har gett annan i uppdrag att begå ett mord har dömts för anstiftan av mord, trots att gärningsmannen på grund av förväxling dödat en annan person än det tilltänkta offret. Även fråga om den som har lämnat uppdraget kan dömas för, utöver anstiftan av mord på det faktiska offret, anstiftan av försök till mord på det tilltänkta offret.",
+   "status": "last",
+   "sedan": "brb-3.json"
+  },
+  "nja/2023s1043": {
+   "namn": "Förverkandebeslaget av bilen (NJA 2023 s. 1043)",
+   "lagrum": [
+    "PTBL P3",
+    "PTBL P4",
+    "PTBL P5"
+   ],
+   "rubrik": "När en domstol meddelat en frikännande dom och ogillat ett förverkandeyrkande får det som huvudregel anses uteslutet för en domstol att, efter ett överklagande men före den slutliga prövningen, på nytt besluta om ett förverkandebeslag. Även fråga om proportionalitetsbedömningen vid förverkandebeslag och om möjligheten att besluta om sådant beslag på en ny grund med hänvisning till ett preskriberat brott.",
+   "status": "olast"
+  },
+  "nja/2023s708": {
+   "namn": "Advokatens överföringar (NJA 2023 s. 708)",
+   "lagrum": [
+    "PTBL P3",
+    "PTBL P4",
+    "PTBL P5",
+    "PTBL P7"
+   ],
+   "rubrik": "Fråga om två överföringar från klientmedelskontot som en advokat, i enlighet med klientens anvisningar, låtit utföra har utgjort brott enligt lagen om straff för penningtvättsbrott.",
+   "status": "olast"
+  },
+  "nja/2024s255": {
+   "namn": "Banköverföringarna (NJA 2024 s. 255)",
+   "lagrum": [
+    "PTBL P3"
+   ],
+   "rubrik": "Innebörden av rekvisitet ”härrör från brott eller brottslig verksamhet” vid penningtvättsbrott samt bevisfrågor i anslutning till detta.",
+   "status": "olast"
+  },
+  "nja/2024s642": {
+   "namn": "Mammans näringspenningtvätt (NJA 2024 s. 642)",
+   "lagrum": [
+    "PTBL P7"
+   ],
+   "rubrik": "Hur hänsyn bör tas till barnets bästa när påföljden för en förälder bestäms. Även fråga om straffvärde vid näringspenningtvätt.",
+   "status": "olast"
+  },
+  "nja/2024s737": {
+   "namn": "Aktersnurrans överklagande (NJA 2024 s. 737)",
+   "lagrum": [
+    "PTBL P3"
+   ],
+   "rubrik": "En åklagare är behörig att överklaga en brottmålsdom beträffande ett enskilt anspråk utan att samtidigt överklaga i ansvarsdelen, om den tilltalade har överklagat domen såvitt avser ansvar för det brott som det enskilda anspråket grundas på.",
+   "status": "olast"
+  },
+  "nja/2026s145": {
+   "namn": "Kontanterna i förrådet (NJA 2026 s. 145)",
+   "lagrum": [
+    "PTBL P3",
+    "PTBL P5"
+   ],
+   "rubrik": "Tillämpningen av kravet på penningtvättssyfte vid självtvätt.",
+   "status": "olast"
+  },
+  "nja/2026s161": {
+   "namn": "Brevinkastet II (NJA 2026 s. 161)",
+   "lagrum": [
+    "PTBL P3",
+    "PTBL P5"
+   ],
+   "rubrik": "Bestämmelserna i 34 kap. brottsbalken ska inte tillämpas vid påföljdsbestämningen i hovrätten när den tilltalade döms för fler brott än enligt tingsrättens delvis fällande dom och den tilltalade – därefter men innan hovrätten slutligen prövar målet – har lagförts för brottslighet i ett annat mål.",
+   "status": "olast"
+  },
+  "nja/2026s490": {
+   "namn": "Frisörsalongen (NJA 2026 s. 490)",
+   "lagrum": [
+    "PTBL P3",
+    "PTBL P7"
+   ],
+   "rubrik": "Näringspenningtvätt. När den tilltalade kan överblicka de förhållanden som avgör om pengar eller annan egendom härrör från brott eller brottslig verksamhet – och på grund av sin särskilda kunskap om dessa förhållanden vid gärningstillfället vet att egendomen inte har sådant ursprung – kan åtgärden inte skäligen antas vara vidtagen i penningtvättssyfte.",
+   "status": "olast"
+  },
+  "nja/2026s526": {
+   "namn": "Pärmen (NJA 2026 s. 526)",
+   "lagrum": [
+    "PTBL P3",
+    "PTBL P5"
+   ],
+   "rubrik": "Fråga om resning när nya omständigheter gör det sannolikt att den tilltalade, efter justering av åtalet, i stället skulle ha dömts enligt ett alternativt brottsrekvisit i samma straffbestämmelse.",
+   "status": "olast"
+  },
+  "rh/2017:29": {
+   "namn": "RH 2017:29",
+   "lagrum": [
+    "PTBL P3",
+    "PTBL P4"
+   ],
+   "rubrik": "Åtal för grovt penningtvättsbrott avseende bl.a. en större mängd kontanter har ogillats. I avsaknad av konkreta omständigheter som tyder på brottslighet av viss typ har egendomen inte ansetts härröra från brottslig verksamhet i den mening som avses i lagen om straff för penningtvättsbrott. Den tilltalades befattning med egendomen, vilken om påståendet om brottslig verksamhet hade godtagits skulle ha förutsatts härröra från egen brottslighet, har inte heller bedömts utgöra penningtvättsåtgärder med penningtvättssyfte.",
+   "status": "olast"
+  },
+  "rh/2023:13": {
+   "namn": "RH 2023:13",
+   "lagrum": [
+    "PTBL P3"
+   ],
+   "rubrik": "Pengar från ett ryskt förtag var avsedda för ett italienskt företag men kom till ett bankkonto som innehades av en svensk privatperson. Dennes hantering av pengarna tydde på penningtvätt, men orsaken till överföringen kunde inte utredas. Förbrott ansågs inte styrkt.",
+   "status": "olast"
+  },
+  "rh/2024:9": {
+   "namn": "RH 2024:9",
+   "lagrum": [
+    "PTBL P5"
+   ],
+   "rubrik": "Hovrätten har dömt för grova penningtvättsbrott när förbrotten i vissa fall utgjorts av delvis preskriberad skattebrottslighet som inte varit föremål för åtal.",
+   "status": "olast"
+  }
+ }
+}

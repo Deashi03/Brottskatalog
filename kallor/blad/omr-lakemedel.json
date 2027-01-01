@@ -1,0 +1,48 @@
+{
+ "lag": "Läkemedel och sprutor",
+ "omrade": "lakemedel",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "LmL": {
+   "sfs": "2015:315",
+   "lydelse": "2026:497",
+   "brott": 2,
+   "avgoranden": 1
+  },
+  "LHL": {
+   "sfs": "2009:366",
+   "lydelse": "2026:1347",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Lagen om handel med vissa receptfria läkemedel": {
+   "sfs": "2009:730",
+   "lydelse": "2024:859",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Narkotikakontrollagen": {
+   "sfs": "1992:860",
+   "lydelse": "2024:818",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om sprutor och kanyler": {
+   "sfs": "2012:595",
+   "lydelse": "2024:871",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "nja/2021s99": {
+   "namn": "Det otillåtna preparatet (NJA 2021 s. 99)",
+   "lagrum": [
+    "LmL K16P1"
+   ],
+   "rubrik": "En person som yrkesmässigt sålt ett läkemedel, trots att tillstånd saknats, har inom ramen för ett brottmål ansetts vara såväl mervärdesskatte- och inkomstskatteskyldig som bokföringsskyldig för verksamheten.",
+   "status": "olast"
+  }
+ }
+}

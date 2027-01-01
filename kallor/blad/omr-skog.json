@@ -1,0 +1,125 @@
+{
+ "lag": "Skog, mineral och rennäring",
+ "omrade": "skog",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "Skogsvårdslagen": {
+   "sfs": "1979:429",
+   "lydelse": "2026:1239",
+   "brott": 2,
+   "avgoranden": 7
+  },
+  "Timmerlagen": {
+   "sfs": "2014:1009",
+   "lydelse": "2024:877",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Minerallagen": {
+   "sfs": "1991:45",
+   "lydelse": "2025:1044",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Mineralförordningen": {
+   "sfs": "1992:285",
+   "lydelse": "2025:1048",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Rennäringslagen": {
+   "sfs": "1971:437",
+   "lydelse": "2018:364",
+   "brott": 2,
+   "avgoranden": 2
+  },
+  "Flottningslagen": {
+   "sfs": "1919:426",
+   "lydelse": "2018:413",
+   "brott": 3,
+   "avgoranden": 0
+  },
+  "Lagen om allmän flottled": {
+   "sfs": "1983:294",
+   "lydelse": "1983:294",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "nja/1999s760": {
+   "namn": "NJA 1999 s. 760",
+   "lagrum": [
+    "Skogsvårdslagen P38"
+   ],
+   "rubrik": "Fråga huruvida avverkning av ädellövskog har krävt tillstånd av skogsvårdsstyrelsen.",
+   "status": "olast"
+  },
+  "nja/2005s33": {
+   "namn": "Blankettstraffbudet och Skogsstyrelsens föreskrifter (NJA 2005 s. 33)",
+   "lagrum": [
+    "Skogsvårdslagen P38"
+   ],
+   "rubrik": "Grundlagskonform tillämpning av blankettstraffstadgande som har fängelse i straffskalan och som fylls ut av myndighetsföreskrifter.",
+   "status": "olast"
+  },
+  "nja/2006/not/29": {
+   "namn": "NJA 2006 not 29",
+   "lagrum": [
+    "Skogsvårdslagen P38"
+   ],
+   "rubrik": "E.J. mot riksåklagaren angående förseelse mot fiskelagen.",
+   "status": "olast"
+  },
+  "nja/2006s293": {
+   "namn": "NJA 2006 s. 293",
+   "lagrum": [
+    "Skogsvårdslagen P38"
+   ],
+   "rubrik": "Fråga vid åtal för otillåten miljöverksamhet om gärningen är att anses som ringa (I). Dessutom fråga om blankettstraffstadgande med fängelse i straffskalan som fyllts ut av myndighetsföreskrifter (I och II). (Jfr beträffande den senare frågan NJA 2005 s. 33)",
+   "status": "olast"
+  },
+  "rh/2005:8": {
+   "namn": "RH 2005:8",
+   "lagrum": [
+    "Skogsvårdslagen P38"
+   ],
+   "rubrik": "Förvaltningsmyndighet har utfyllt ett s.k. blankettstraffstadgande i skogsvårdslagen som innehåller fängelsepåföljd genom att föreskriva viss rapporteringsskyldighet för fastighetsägare. Fråga om ansvar kan ådömas för medhjälp till sådant brott mot skogsvårdslagen.",
+   "status": "olast"
+  },
+  "rh/2007:83": {
+   "namn": "RH 2007:83",
+   "lagrum": [
+    "Skogsvårdslagen P38"
+   ],
+   "rubrik": "I samband med att en stiftelse, som ägare av en fastighet, upplät avverkningsrätt i fastigheten till en ekonomisk förening avtalades att föreningen skulle fullgöra den skyldighet att göra avverkningsanmälan till Skogsstyrelsen som enligt 14 § skogsvårdslagen (1979:429) åvilar skogsmarkens ägare. Hovrätten har funnit att det inte är förenligt med legalitetsprincipen att ge ett sådant avtalsvillkor den verkan att det straffrättsliga ansvaret som enligt 38 § första stycket 5 skogsvårdslagen kan uppkomma för skogsmarkens ägare vid underlåtenhet att göra avverkningsanmälan, överförs till förvärvaren av avverkningsrätten. Eftersom det därmed saknats en avgörande objektiv förutsättning för utdömande av straffansvar har åtalet ogillats.",
+   "status": "olast"
+  },
+  "rh/2013:43": {
+   "namn": "RH 2013:43",
+   "lagrum": [
+    "Skogsvårdslagen P38",
+    "Skogsvårdslagen P38a"
+   ],
+   "rubrik": "I samband med att ägare av fastighet upplät avverkningsrätt i fastigheten till en skogsägarförening avtalades det att föreningen skulle fullgöra den skyldighet att göra avverkningsanmälan till Skogsstyrelsen som enligt 14 § skogsvårdslagen (1979:429) åvilar skogsmarkens ägare. Föreningen fullgjorde inte anmälningsskyldigheten beträffande samtliga områden som skulle avverkas. Fastighetsägarna har inte ansetts ha förfarit oaktsamt när de förlitat sig på att föreningen gjort anmälan och inte själva sett till eller kontrollerat att anmälan gjorts.",
+   "status": "olast"
+  },
+  "mmd/ÖM17821-25/2026-06-22": {
+   "namn": "ÖM 17821-25",
+   "lagrum": [
+    "Rennäringslagen P94"
+   ],
+   "rubrik": "MÖD har bedömt att en sameby har klagorätt avseende en anmälan för samråd enligt 12 kap. 6 § miljöbalken som avser åtgärder som kan påverka rennäringen i området. Med hänsyn till parternas inställning har målet avseende en av de anmälda åtgärderna återförvisats till länsstyrelsen för fortsatt behandling.",
+   "status": "olast"
+  },
+  "ra/2010/not/6": {
+   "namn": "RÅ 2010 not 6",
+   "lagrum": [
+    "Rennäringslagen P94"
+   ],
+   "rubrik": "Uppförande av mindre byggnader för turistnäringen i område av riksintresse för rennäringen krävde inte detaljplaneläggning / Uppförande av mindre byggnader för turistnäringen i område av riksintresse för rennäringen bedömdes varken direkt eller indirekt försvåra rennäringens bedrivande",
+   "status": "olast"
+  }
+ }
+}

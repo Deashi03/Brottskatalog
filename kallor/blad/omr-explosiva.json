@@ -1,0 +1,38 @@
+{
+ "lag": "Brandfarliga och explosiva varor",
+ "omrade": "explosiva",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "LBE": {
+   "sfs": "2010:1011",
+   "lydelse": "2026:1584",
+   "brott": 6,
+   "avgoranden": 2
+  },
+  "Prekursorlagen": {
+   "sfs": "2014:799",
+   "lydelse": "2024:875",
+   "brott": 2,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "nja/2012s510": {
+   "namn": "Bagageutrymmesdomen (NJA 2012 s. 510)",
+   "lagrum": [
+    "LBE P29"
+   ],
+   "rubrik": "Brottsrubricering och straffvärdebedömning av narkotikabrott (4 973 tabletter ecstasy)",
+   "status": "olast"
+  },
+  "nja/2020s703": {
+   "namn": "GPS-puckarna (NJA 2020 s. 703)",
+   "lagrum": [
+    "LBE P29a"
+   ],
+   "rubrik": "Straffvärdebedömningen vid förberedelse till mord. Även fråga om ersättning till den offentlige försvararen.",
+   "status": "olast"
+  }
+ }
+}

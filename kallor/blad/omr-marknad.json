@@ -1,0 +1,131 @@
+{
+ "lag": "Värdepapper, bank och försäkring",
+ "omrade": "marknad",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "Marknadsmissbrukslagen": {
+   "sfs": "2016:1307",
+   "lydelse": "2026:1324",
+   "brott": 5,
+   "avgoranden": 3
+  },
+  "REMIT-lagen": {
+   "sfs": "2013:385",
+   "lydelse": "2026:1293",
+   "brott": 8,
+   "avgoranden": 0
+  },
+  "LVM": {
+   "sfs": "2007:528",
+   "lydelse": "2026:1066",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "LVF": {
+   "sfs": "2004:46",
+   "lydelse": "2026:1930",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "LAIF": {
+   "sfs": "2013:561",
+   "lydelse": "2026:1070",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "LBF": {
+   "sfs": "2004:297",
+   "lydelse": "2026:2211",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "FRL": {
+   "sfs": "2010:2043",
+   "lydelse": "2026:2214",
+   "brott": 3,
+   "avgoranden": 0
+  },
+  "Lagen om tjänstepensionsföretag": {
+   "sfs": "2019:742",
+   "lydelse": "2026:641",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Lagen om utländska försäkringsgivares och tjänstepensionsinstituts verksamhet i Sverige": {
+   "sfs": "1998:293",
+   "lydelse": "2023:670",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Konglomeratlagen": {
+   "sfs": "2006:531",
+   "lydelse": "2026:633",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "PEPP-lagen": {
+   "sfs": "2022:1746",
+   "lydelse": "2025:192",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om clearing och avveckling av betalningar": {
+   "sfs": "2024:114",
+   "lydelse": "2026:335",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om värdepapperscentraler och kontoföring av finansiella instrument": {
+   "sfs": "1998:1479",
+   "lydelse": "2025:317",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om gräsrotsfinansiering": {
+   "sfs": "2021:899",
+   "lydelse": "2026:207",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Tillsynslagen": {
+   "sfs": "2014:968",
+   "lydelse": "2026:1081",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Valutaregleringslagen": {
+   "sfs": "1992:1602",
+   "lydelse": "2024:821",
+   "brott": 4,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "hd/B3687-22/2026-12-09": {
+   "namn": "B 3687-22",
+   "lagrum": [
+    "Marknadsmissbrukslagen K2P1"
+   ],
+   "rubrik": "Två personer som med kännedom om ett tilldelningsbeslut i en offentlig upphandling sålde aktier i ett bolag innan bolaget hade offentliggjort information om beslutet har dömts för insiderbrott. Att beslutet vid tidpunkten för aktieaffärerna hade blivit tillgängligt enligt offentlighetsprincipen innebar inte att informationen förlorat sin karaktär av insiderinformation.",
+   "status": "olast"
+  },
+  "nja/2022s730": {
+   "namn": "Aktietransaktionen i Acosense (NJA 2022 s. 730)",
+   "lagrum": [
+    "Marknadsmissbrukslagen K2P4"
+   ],
+   "rubrik": "Bestämmelsen om preskription i 5 kap. 14 § första stycket lagen med kompletterande bestämmelser till EU:s marknadsmissbruksförordning är tillämplig när frågan om utdömande av sanktionsavgift prövas av domstol på talan av Finansinspektionen. I en sådan situation ska 35 kap. 1 § brottsbalken inte tillämpas analogt.",
+   "status": "olast"
+  },
+  "nja/2026s240": {
+   "namn": "Bankdirektörens intervjuer (NJA 2026 s. 240)",
+   "lagrum": [
+    "Marknadsmissbrukslagen K2P4"
+   ],
+   "rubrik": "Tillämpningen av tryckfrihetsförordningen och yttrandefrihetsgrundlagen vid åtal för svindleri avseende uttalanden som gjorts vid intervjuer i media.",
+   "status": "delvis",
+   "sedan": "brb-9.json"
+  }
+ }
+}

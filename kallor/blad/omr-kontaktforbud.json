@@ -1,0 +1,97 @@
+{
+ "lag": "Kontaktförbud och skyddsorder",
+ "omrade": "kontaktforbud",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "Kontaktförbudslagen": {
+   "sfs": "1988:688",
+   "lydelse": "2026:1666",
+   "brott": 5,
+   "avgoranden": 9
+  },
+  "Lagen om europeisk skyddsorder": {
+   "sfs": "2015:642",
+   "lydelse": "2015:642",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "nja/1996s741": {
+   "namn": "NJA 1996 s. 741",
+   "lagrum": [
+    "Kontaktförbudslagen P24"
+   ],
+   "rubrik": "Skyddstillsyn med föreskrift om samhällstjänst har ådömts 19-åring för misshandelsbrott av normalgraden.",
+   "status": "olast"
+  },
+  "nja/2004s757": {
+   "namn": "Bilderna i skolan (NJA 2004 s. 757)",
+   "lagrum": [
+    "Kontaktförbudslagen P24"
+   ],
+   "rubrik": "Fråga huruvida, sedan åtal väckts för sexuellt ofredande, domstolen - med hänsyn till bestämmelserna om åtalsprövning och angivelse av målsäganden - ägt pröva om den tilltalade gjort sig skyldig till förtalsbrott.",
+   "status": "olast"
+  },
+  "nja/2007s675": {
+   "namn": "NJA 2007 s. 675",
+   "lagrum": [
+    "Kontaktförbudslagen P24"
+   ],
+   "rubrik": "Fråga om prövningstillstånd i hovrätt. Den tilltalade har mot åtal för överträdelse av besöksförbud invänt att beslutet om besöksförbud saknar laglig grund. Ansvarsfrihet på den åberopade grunden har ansetts kunna komma i fråga endast i sådana speciella situationer som när den myndighet som utfärdat förbudet överträtt sin behörighet eller när beslutet annars kan betraktas som en nullitet. Tillstånd till målets prövning i hovrätten har inte meddelats.",
+   "status": "olast"
+  },
+  "nja/2013s1227": {
+   "namn": "Den månadslånga övervakningen (NJA 2013 s. 1227)",
+   "lagrum": [
+    "Kontaktförbudslagen P24"
+   ],
+   "rubrik": "Olaga förföljelse?",
+   "status": "last",
+   "sedan": "brb-4.json"
+  },
+  "nja/2023s956": {
+   "namn": "Den avklippta fotbojan (NJA 2023 s. 956)",
+   "lagrum": [
+    "Kontaktförbudslagen P25"
+   ],
+   "rubrik": "En person åtalades för hindrande av elektronisk övervakning avseende ett utvidgat kontaktförbud. Han hade i Norge avlägsnat den elektroniska utrustningen och därmed hindrat att den elektroniska övervakningen i Sverige kunde fortgå. Den brottsliga effekten har ansetts inträffa i Sverige och svensk domstol har därför varit behörig att döma över brottet.",
+   "status": "last",
+   "sedan": "brb-17.json"
+  },
+  "nja/2024s632": {
+   "namn": "Den grova kvinnofridskränkningen II (NJA 2024 s. 632)",
+   "lagrum": [
+    "Kontaktförbudslagen P24"
+   ],
+   "rubrik": "Grov kvinnofridskränkning. Tre misshandelsgärningar begångna inom loppet av ett drygt år har ansetts utgöra grov kvinnofridskränkning.",
+   "status": "last",
+   "sedan": "brb-4.json"
+  },
+  "rh/1993:24": {
+   "namn": "RH 1993:24",
+   "lagrum": [
+    "Kontaktförbudslagen P24"
+   ],
+   "rubrik": "Fråga om överträdelse av besöksförbud kunde bedömas som ringa.",
+   "status": "olast"
+  },
+  "rh/2001:43": {
+   "namn": "RH 2001:43",
+   "lagrum": [
+    "Kontaktförbudslagen P24"
+   ],
+   "rubrik": "Åtal för överträdelser av besöksförbud ogillat på grund av att förutsättningar för besöksförbudet inte längre förelegat då de påstådda överträdelserna begicks.",
+   "status": "olast"
+  },
+  "rh/2013:51": {
+   "namn": "RH 2013:51",
+   "lagrum": [
+    "Kontaktförbudslagen P24"
+   ],
+   "rubrik": "En person har åtalats för olaga förföljelse huvudsakligen bestående av ett antal fall av överträdelse av kontaktförbud. Kontaktförbudet har inte varit ett utvidgat sådant. Flera fall då den åtalade har uppehållit sig bl.a. nära bostaden till den som förbudet avsåg att skydda och i vissa fall i samband med detta stirrat mot bostaden har inte bedömts innebära att han tagit kontakt med alternativt följt efter den andra personen i den mening som avses i lagen om kontaktförbud. Kvarvarande gärningar har dock bedömts utgöra olaga förföljelse.",
+   "status": "olast"
+  }
+ }
+}

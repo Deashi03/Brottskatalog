@@ -1,0 +1,997 @@
+{
+ "lag": "Miljöbrott, kemikalier och avfall",
+ "omrade": "miljo",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "MB": {
+   "sfs": "1998:808",
+   "lydelse": "2026:2125",
+   "brott": 19,
+   "avgoranden": 54
+  },
+  "Lagen om införande av miljöbalken": {
+   "sfs": "1998:811",
+   "lydelse": "2025:513",
+   "brott": 2,
+   "avgoranden": 60
+  },
+  "Utsläppshandelslagen": {
+   "sfs": "2020:1173",
+   "lydelse": "2025:908",
+   "brott": 5,
+   "avgoranden": 0
+  },
+  "Avgasreningslagen": {
+   "sfs": "2011:318",
+   "lydelse": "2022:1124",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om buller och avgaser från mobila maskiner": {
+   "sfs": "1998:1707",
+   "lydelse": "2022:1115",
+   "brott": 3,
+   "avgoranden": 0
+  },
+  "Drivmedelslagen": {
+   "sfs": "2011:319",
+   "lydelse": "2025:574",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Bilskrotningsförordningen": {
+   "sfs": "2007:186",
+   "lydelse": "2026:1698",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Förordningen om producentansvar för bilar": {
+   "sfs": "2023:132",
+   "lydelse": "2026:697",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Förordningen om producentansvar för elutrustning": {
+   "sfs": "2022:1276",
+   "lydelse": "2026:1446",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Brunnsborrningslagen": {
+   "sfs": "1975:424",
+   "lydelse": "1985:245",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Antarktislagen": {
+   "sfs": "2006:924",
+   "lydelse": "2024:852",
+   "brott": 3,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "mmd/M10229-25/2026-11-09": {
+   "namn": "M 10229-25",
+   "lagrum": [
+    "MB K29P2"
+   ],
+   "rubrik": "Strandskyddsdispens i efterhand. MÖD har konstaterat att det avgörande för att få uppföra ersättningsåtgärder är att de nya byggnationerna uppförts i nära anslutning till att de äldre togs bort. Tidpunkten för när dispensansökan gavs in saknar betydelse för bedömningen.",
+   "status": "olast"
+  },
+  "mmd/M13124-23/2025-03-03": {
+   "namn": "M 13124-23",
+   "lagrum": [
+    "MB K29P4"
+   ],
+   "rubrik": "Tillstånd till avloppsreningsanläggning. MÖD har funnit att tillståndet ska omfatta behandling av avloppsvatten med en maximal genomsnittlig veckobelastning under kalenderåret som är lägre än den MMD föreskrivit. Det har inte funnits skäl att begränsa tillståndet genom att även ange ett maximalt årsmedelvärde för inkommande BOD-belastning.",
+   "status": "olast"
+  },
+  "mmd/M15371-22/2025-06-02": {
+   "namn": "M 15371-22",
+   "lagrum": [
+    "MB K29P4"
+   ],
+   "rubrik": "MÖD har bedömt att anläggandet av ett fjärrvärmeverk med hamn, som förutsätter bland annat muddring i ett vattenskyddsområde där det i bottensedimenten finns föroreningar, kräver dispens från de av länsstyrelsen utfärdade vattenskyddsföreskrifterna. Med hänsyn till att verksamheten, trots skyddsåtgärder, medför risk för att vattentäkten förorenas och då en dispens inte skulle vara förenlig med föreskrifternas syfte att bevara en god kvalité på råvattnet, har MÖD bedömt att det saknats förutsättningar att ge dispens från föreskrifterna.",
+   "status": "olast"
+  },
+  "mmd/M6524-26/2026-12-21": {
+   "namn": "M 6524-26",
+   "lagrum": [
+    "MB K29P4"
+   ],
+   "rubrik": "Återkallelse av avverkningsanmälan. MÖD har bedömt att Skogsstyrelsens s.k. noll-beslut förlorat sin betydelse när skogsägaren återkallat sin avverkningsanmälan. Eftersom det inte framkommit att en naturskyddsförening (som var klagande i målet) haft ett befogat intresse av att ändå få saken prövad har målet skrivits av och underinstansernas avgöranden, liksom MÖD:s tidigare interimistiska beslut, upphävts. Miljöorganisationers rätt till rättslig prövning enligt Århuskonventionen har inte föranlett någon annan bedömning.",
+   "status": "olast"
+  },
+  "mmd/M9179-25/2026-11-09": {
+   "namn": "M 9179-25",
+   "lagrum": [
+    "MB K29P2"
+   ],
+   "rubrik": "Strandskyddsdispens i efterhand. MÖD har konstaterat att det avgörande för att få uppföra en ersättningsbrygga är att den nya bryggan uppförts i nära anslutning till att den äldre bryggan togs bort. Tidpunkten för när dispensansökan gavs in saknar betydelse för bedömningen.",
+   "status": "olast"
+  },
+  "mod/2005:54": {
+   "namn": "MÖD 2005:54",
+   "lagrum": [
+    "MB K29P4"
+   ],
+   "rubrik": "Tillstånd till djurhållning och fodertillverkning ----- Minkuppfödning hade bedrivits på platsen sedan 1940-talet. År 1997 lämnade Koncessionsnämnden för miljöskydd (KN) ett tidsbegränsat tillstånd till verksamheten då oklarhet rådde om den kunde fortsätta att bedrivas på platsen p g a förekomsten av flugor och lukt. Strax innan tillståndstiden gick ut sökte bolaget om ett nytt tidsobegränsat tillstånd hos länsstyrelsen, som avslog ansökan. Miljödomstolen bedömde att tillstånd kunde lämnas och återförvisade målet till länsstyrelsen. Miljööverdomstolen (MÖD) fann efter överklagande från länsstyrelsen och närboende att bolaget, trots att det gått åtta år efter KN:s beslut, inte hade lyckats visa att det gick att nedbringa störningarna på ett godtagbart sett. MÖD bedömde att verksamheten innebar en olägenhet av väsentlig betydelse för människors hälsa och miljön och fann därför och med hänsyn till övriga i domen redovisade omständigheter att det inte fanns förutsättningar att lämna tillstånd.",
+   "status": "olast"
+  },
+  "mod/2006:62": {
+   "namn": "MÖD 2006:62",
+   "lagrum": [
+    "MB K29P4"
+   ],
+   "rubrik": "Buller från en skjutbana ----- Närboende hade yrkat att skjutverksamheten skulle förbjudas eller omlokaliseras. Miljööverdomstolen, lika med underinstanserna, godtog verksamheten eftersom den bedrivits länge på samma plats och var relativt begränsad (4 500 skott/år). Vidare bedömdes det vara praktiskt möjligt att med åtgärder på skjutbanan klara ett högsta impulsljud om 70 dB(A) vid närmaste bostad som låg 150 m från banan.",
+   "status": "olast"
+  },
+  "mod/2006:63": {
+   "namn": "MÖD 2006:63",
+   "lagrum": [
+    "MB K29P7",
+    "MB K29P9"
+   ],
+   "rubrik": "Föreläggande att ta hand om avfall ----- Ett markägande bolag anmälde till en kommunal nämnd att okända personer olovligen tippat avfall på bolagets mark. Kommunen svarade med att förelägga anmälaren att själv ta bort avfallet. Länsstyrelsen och miljödomstolen som åberopade en fastighetsägares ansvar för förvaring av miljöfarligt avfall ändrade inte föreläggandet. Miljööverdomstolen (MÖD) ansåg däremot att förvaring av avfall på en fastighet inte automatiskt medför ansvar för en fastighetsägare om denne inte accepterat verksamheten. Tvärtom hade bolaget i detta fall agerat när man fick reda på uppläggningen genom att kontakta kommunen. Därmed ansåg MÖD att bolaget inte kunde betraktas som verksamhetsutövare och åläggas vidta åtgärder med avfallet. Underinstansernas avgöranden upphävdes.",
+   "status": "olast"
+  },
+  "mod/2009:2": {
+   "namn": "MÖD 2009:2",
+   "lagrum": [
+    "MB K29P4"
+   ],
+   "rubrik": "Utformning av villkor med angivande av begränsningsvärde ----- Användningen av begreppen gränsvärde och riktvärde bör utmönstras i villkor som innehåller begränsningsvärden. Dessa villkor bör i stället preciseras genom att kontrollen av dem fastställs så att åtminstone kraven i 22 kap. 25 § miljöbalken uppfylls. Hur noggrant kontrollen i övrigt ska anges är en avvägningsfråga. Det kan av praktiska skäl vara lämpligt att överlämna detaljerna i kontrollen till kontrollprogrammet. (Se även dom samma dag i mål MÖD 2009:9 (M 3792-07).)",
+   "status": "olast"
+  },
+  "mod/2009:5": {
+   "namn": "MÖD 2009:5",
+   "lagrum": [
+    "MB K29P6",
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "Villkor för kemikaliehantering ----- En fråga i målet gällde utformningen av ett kemikalievillkor som förbjuder användning av sådana kemikalier för vilka det saknas viss kunskap om risker för olägenheter för hälsa och miljö. Bolaget hade åtagit sig ett villkor motsvarande vad Miljööverdomstolen (MÖD) föreskrivit i mål M 4317-06 om Akzo Nobel AB, sedan Högsta domstolen återförvisat det målet till MÖD (NJA 2006 s. 310). Naturvårdsverket anförde att villkoret var oklart, och att en hänvisning i villkoret till artikel 31 i Reach inte innebar en tillräcklig precisering av vilken kunskap som fordras. MÖD konstaterade att de krav som ställs på leverantörer av kemikalier att lämna information genom säkerhetsdatablad, genom villkoret motsvaras av ett krav på kemikalieanvändaren att införskaffa den kunskapen. Eftersom bestämmelserna riktade mot kemikalieleverantörer ansetts tillräckligt preciserade för att grunda straffansvar (29 kap. 6 § 4. miljöbalken) fann MÖD att de även var tillräckligt preciserade för att föreskrivas som villkor.",
+   "status": "olast"
+  },
+  "mod/2009:9": {
+   "namn": "MÖD 2009:9",
+   "lagrum": [
+    "MB K29P4"
+   ],
+   "rubrik": "Utformning av villkor med angivande av begränsningsvärde ----- Användningen av begreppen gränsvärde och riktvärde bör utmönstras i villkor som innehåller begränsningsvärden. Dessa villkor bör i stället preciseras genom att kontrollen av dem fastställs så att åtminstone kraven i 22 kap. 25 § miljöbalken uppfylls. Hur noggrant kontrollen i övrigt ska anges är en avvägningsfråga. Det kan av praktiska skäl vara lämpligt att överlämna detaljerna i kontrollen till kontrollprogrammet. I målet hade ett gränsvärde för ett utsläpp till vatten satts så lågt att verksamhetsutövaren inte haft varken faktisk eller rättslig möjlighet att följa villkoret. Frågan om vilket begränsningsvärde som borde gälla sköts upp under en prövotid. (Se även dom samma dag i mål MÖD 2009:2 (M 1303-07)).",
+   "status": "olast"
+  },
+  "mod/2014:10": {
+   "namn": "MÖD 2014:10",
+   "lagrum": [
+    "MB K29P4"
+   ],
+   "rubrik": "Ansökan enligt miljöbalken om tillstånd till ändrad och utökad verksamhet avseende hantering av avfall i Hässleholms kommun ----- I målet som gällde flera olika villkor för utsläpp av lakvatten från en avfallsanläggning, yrkade verksamhetsutövaren bl.a. att bräddning av otillräckligt renat lakvatten- som inte uppfyller fastlagda villkor om föroreningshalter- i extrema situationer skulle få släppas ut till recipienten efter tillsynsmyndighetens godkännande. Mark- och miljööverdomstolen konstaterade att det endast är den som med uppsåt eller av oaktsamhet bryter mot villkor som kan bli dömd för otillåten miljöverksamhet. Det kan därför inte anses straffbart om det i samband med extrema situationer skulle ske en bräddning, under förutsättning att gällande krav på dimensionering av lakvattenanläggningen är uppfyllda. Det fanns därmed inte något behov av en sådan föreskrift om bräddning som bolaget yrkat. Yrkandet avslogs.",
+   "status": "olast"
+  },
+  "mod/2014:41": {
+   "namn": "MÖD 2014:41",
+   "lagrum": [
+    "MB K29P7"
+   ],
+   "rubrik": "Utdömande av vite ----- Sedan ett skepp körts på grund i havet förelade miljönämnden skeppets ägare att vid äventyr av vite inom viss tid avlägsna skeppet från platsen och omhänderta det som avfall eller bärga det. Sedan tid för fullgörande gått ut ansökte nämnden hos mark- och miljödomstolen om utdömande av vitet. Mark- och miljödomstolen avslog ansökan på den grunden att skeppets ägare inte gjort sig skyldig till nedskräpning och att föreläggandet därför inte var lagligen grundat. Nämnden överklagade domen till Mark- och miljööverdomstolen som anförde följande. Av utredningen i målet framgår att skeppet efter grundstötningen har legat kvar på platsen, synlig för allmänheten, under flera års tid. Skeppet har vidare kommit att förfalla till en sådan grad att det får anses obrukbart och sakna värde. Mot bakgrund av detta och utifrån skeppsägarens egna uppgifter står det klart att skeppet är övergivet och kvarlämnat. Enligt Mark- och miljööverdomstolens bedömning är det således fråga om en sådan nedskräpningssituation som avses i 15 kap. 30 § miljöbalken. Mark- och miljööverdomstolen fann mot denna bakgrund att vitesföreläggandet var lagligen grundat och undanröjde därför mark- och miljödomstolens dom och återförvisade målet till mark- och miljödomstolen för prövning av om förutsättningar i övrigt föreligger för att döma ut vitet.",
+   "status": "olast"
+  },
+  "mod/2024:32": {
+   "namn": "MÖD 2024:32",
+   "lagrum": [
+    "MB K29P4"
+   ],
+   "rubrik": "Tillstånd till ny täkt av berg m.m. ----- Mark och miljööverdomstolen har funnit det miljömässigt motiverat och rimligt att förena ett tillstånd till ny täkt av berg med ett villkor om eldrift från fasta elnätet.",
+   "status": "olast"
+  },
+  "mod/2024:53": {
+   "namn": "MÖD 2024:53",
+   "lagrum": [
+    "MB K29P2"
+   ],
+   "rubrik": "Strandskyddsdispens för enbostadshus ----- Mark- och miljööverdomstolen har funnit att det inte krävs strandskyddsdispens för ett enbostadshus uppfört utanför strandskyddsområdet.",
+   "status": "olast"
+  },
+  "mod/2025:17": {
+   "namn": "MÖD 2025:17",
+   "lagrum": [
+    "MB K29P4"
+   ],
+   "rubrik": "Överklagbart beslut ----- Mark- och miljööverdomstolen har konstaterat att det med hänsyn till det straffansvar som kan följa av att efter en anmälan enligt 12 kap. 6 § miljöbalken påbörja en verksamhet eller åtgärd utan att följa föreskriven tidsfrist är viktigt att en tillsynsmyndighet är tydlig med om sexveckorsfristen i bestämmelsen förlängs. Skogsstyrelsens kommunicering med fastighetsägaren under löpande sexveckorsfrist har enligt Mark- och miljööverdomstolen inte inneburit att myndigheten förlängt fristen. Fristen har därför löpt ut och Skogsstyrelsens underlåtenhet att fatta beslut under sexveckorsfristen har enligt Mark- och miljööverdomstolen utgjort ett överklagbart förvaltningsbeslut. Mark- och miljödomstolen borde därmed inte ha avvisat naturskyddsföreningens överklagande. Mark- och miljööverdomstolen har undanröjt mark- och miljödomstolens avvisningsbeslut och återförvisat målet dit för fortsatt behandling.",
+   "status": "olast"
+  },
+  "mod/2025:2": {
+   "namn": "MÖD 2025:2",
+   "lagrum": [
+    "MB K29P4"
+   ],
+   "rubrik": "Avhjälpandeansvar för allvarlig miljöskada ----- En otillåten muddring genomfördes i en grund vik 2019. Muddermassorna lades upp på land i den inre delen av viken. Den som låtit utföra muddringen förelades om återställande genom att lägga tillbaka de upplagda massorna i det muddrade området. Med hänsyn till att flera år förflutit sedan muddringen utfördes har Mark- och miljööverdomstolen konstaterat att det var fråga om sådana avhjälpandeåtgärder som förutsätter att en allvarlig miljöskada kan konstateras enligt 10 kap. miljöbalken. Vattenmiljön i det muddrade området hade återhämtat sig på ett sådant sätt att någon allvarlig miljöskada i vart fall inte längre förelåg. Även med utgångspunkt i att en allvarlig miljöskada hade uppkommit genom muddringen och att denna till viss del kvarstod, var en återutfyllnad, med hänsyn till den återhämtning som skett, inte miljömässigt motiverad. Föreläggandet har därför upphävts.",
+   "status": "olast"
+  },
+  "mod/2026:21": {
+   "namn": "MÖD 2026:21",
+   "lagrum": [
+    "MB K29P4"
+   ],
+   "rubrik": "Förbud enligt miljöbalken att anlägga en solcellspark ----- Enligt 12 kap. 6 § tredje stycket miljöbalken får en verksamhet eller åtgärd som ska anmälas för samråd enligt bestämmelsen som utgångspunkt påbörjas tidigast sex veckor efter det att anmälan har gjorts. Med utgångspunkt från bestämmelsens ordalydelse har en anmälare rätt att påbörja en anmäld verksamhet eller åtgärd om sexveckorsfristen har löpt ut och myndigheten inte dessförinnan har beslutat att förlänga denna. Av bestämmelsen kan däremot inte utläsas att myndigheten därefter skulle vara förhindrad att ingripa till skydd för naturmiljön med ett föreläggande eller förbud mot en anmäld verksamhet eller åtgärd med stöd av dess fjärde stycke. Mark- och miljööverdomstolen har bedömt att sexveckorsfristen alltså inte kan anses utgöra en yttersta gräns för när ett förbud eller föreläggande enligt bestämmelsen får meddelas inom ramen för ett anmälningsärende. Det förhållandet att sexveckorsfristen i anmälningsärendet hade passerats när länsstyrelsen förbjöd anläggandet av den anmälda solcellsparken har därför inte utgjort grund för att upphäva beslutet.",
+   "status": "olast"
+  },
+  "nja/2001s579": {
+   "namn": "NJA 2001 s. 579",
+   "lagrum": [
+    "MB K29P1",
+    "MB K29P2"
+   ],
+   "rubrik": "Fråga om ansvar för miljöbrottslighet och åläggande av företagsbot på grund av dammning i samband med tillverkning av torvbriketter.",
+   "status": "olast"
+  },
+  "nja/2002s607": {
+   "namn": "NJA 2002 s. 607",
+   "lagrum": [
+    "MB K29P4"
+   ],
+   "rubrik": "Fråga om otillåten miljöverksamhet varit att anse som ringa.",
+   "status": "olast"
+  },
+  "nja/2003s533": {
+   "namn": "NJA 2003 s. 533",
+   "lagrum": [
+    "MB K29P5"
+   ],
+   "rubrik": "Prövningstillstånd i hovrätt. En tilltalad dömdes för försvårande av miljökontroll till böter och ålades därvid betala avgift enligt 1 § lagen (1994:419) om brottsofferfond. Fråga har uppkommit om fängelse kan anses ha ingått i straffskalan enligt 29 kap. 5 § miljöbalken när den straffbelagda överträdelsen avser föreskrifter som meddelats av en förvaltningsmyndighet; jfr 8 kap. 7 § andra stycket regeringsformen. Det har ansetts vara av vikt för ledning av rättstillämpningen att frågan prövas av högre rätt.",
+   "status": "olast"
+  },
+  "nja/2003s599": {
+   "namn": "NJA 2003 s. 599",
+   "lagrum": [
+    "MB K29P5",
+    "MB K29P6"
+   ],
+   "rubrik": "Ett företag som utövade miljöfarlig verksamhet med tillstånd enligt miljöbalken har försatts i konkurs, varvid konkursboet övertagit driften av verksamheten. Fråga om konkursförvaltaren kan åläggas straffansvar för att miljörapport avseende kalenderåret före konkursutbrottet inte inlämnats i tid. 26 kap. 20 § samt 29 kap. 5 och 11 §§ MB. När tilltalad som begärt ersättning av allmänna medel för rättegångskostnader i lägre rätt dömts till ansvar av den rätten men frikänns av högre rätt, har den högre rätten oberoende av ändringsyrkande ansetts kunna pröva yrkandet om ersättning för rättegångskostnader i den lägre rätten. (Jfr beträffande den senare frågan 1994 s. 515)",
+   "status": "olast"
+  },
+  "nja/2003s659": {
+   "namn": "NJA 2003 s. 659",
+   "lagrum": [
+    "MB K29P1",
+    "MB K29P2"
+   ],
+   "rubrik": "Fråga om ett utsläpp av dieselolja har kunnat medföra sådana hälsorisker för människor eller sådana skador på djur eller växter som inte är av ringa betydelse. 29 kap. 2 § MB.",
+   "status": "olast"
+  },
+  "nja/2004s552": {
+   "namn": "NJA 2004 s. 552",
+   "lagrum": [
+    "MB K29P1",
+    "MB K29P2",
+    "MB K29P3"
+   ],
+   "rubrik": "Bolag förvärvar fastighet på vilken det finns miljöfarliga ämnen. Fråga om bolagets företrädare därefter skall anses förvara ämnena i den mening som avses i 29 kap. 1 § första stycket 2 miljöbalken. Tillika fråga om förvaringen av ämnena har skett på sådant sätt som anges i paragrafen.",
+   "status": "olast"
+  },
+  "nja/2004s840": {
+   "namn": "NJA 2004 s. 840",
+   "lagrum": [
+    "MB K29P3",
+    "MB K29P4"
+   ],
+   "rubrik": "Fråga om ett slutligt beslut om miljösanktionsavgift utgör hinder för senare prövning av åtal för samma gärning (I= B 948-03 och II= B 2600-02). Dessutom fråga om bedömning av om viss gärning är ringa och därför fri från ansvar kan ske utan hinder av 51 kap. 23 a § rättegångsbalken (I= B 948-03) samt om åtalad gärning är att anse som ringa (I= B 948-03 och II= B 2600-02) och om förutsättningar föreligger för att meddela påföljdseftergift (I= B 948-03).",
+   "status": "olast"
+  },
+  "nja/2005s109": {
+   "namn": "NJA 2005 s. 109",
+   "lagrum": [
+    "MB K29P4"
+   ],
+   "rubrik": "Fråga i mål om ansvar för brott mot vattenlagen (1983:291) huruvida ett visst vattenföretag varit tillståndspliktigt.",
+   "status": "olast"
+  },
+  "nja/2005s263": {
+   "namn": "NJA 2005 s. 263",
+   "lagrum": [
+    "MB K29P1"
+   ],
+   "rubrik": "Fråga om förorening av mark, vatten och luft var att anse som grovt miljöbrott samt om påföljd för brottet.",
+   "status": "olast"
+  },
+  "nja/2006/not/27": {
+   "namn": "NJA 2006 not 27",
+   "lagrum": [
+    "MB K29P5"
+   ],
+   "rubrik": "B.B. och S.R. angående verkställighet av utländskt avgörande angående underhållsskyldighet till barn.",
+   "status": "olast"
+  },
+  "nja/2006s188": {
+   "namn": "NJA 2006 s. 188",
+   "lagrum": [
+    "MB K29P1",
+    "MB K29P2"
+   ],
+   "rubrik": "Ett bolag som har tillstånd att till vatten släppa ut en viss mängd fosfatfosfor angivet dels som ett riktvärde per dygn avseende medelvärde per månad, dels som ett gränsvärde per dygn avseende medeltal för kalenderår, har till följd av olika omständigheter släppt ut omkring en tredjedel av tillåten årsmängd under loppet av något dygn. Eftersom meddelade villkor inte överträtts har ansvar för vållande till miljöstörning inte ansetts föreligga och ett yrkande om att bolaget skulle åläggas företagsbot har ogillats.",
+   "status": "olast"
+  },
+  "nja/2006s293": {
+   "namn": "NJA 2006 s. 293",
+   "lagrum": [
+    "MB K29P4",
+    "MB K29P5"
+   ],
+   "rubrik": "Fråga vid åtal för otillåten miljöverksamhet om gärningen är att anses som ringa (I). Dessutom fråga om blankettstraffstadgande med fängelse i straffskalan som fyllts ut av myndighetsföreskrifter (I och II). (Jfr beträffande den senare frågan NJA 2005 s. 33)",
+   "status": "olast"
+  },
+  "nja/2006s310": {
+   "namn": "NJA 2006 s. 310",
+   "lagrum": [
+    "MB K29P4"
+   ],
+   "rubrik": "Villkor i tillstånd enligt miljöbalken om att verksamhetsutövaren i produktionen inte får använda sådana råvaror eller insatskemikalier för vilka det saknas dokumenterad kunskap om risken för vissa olägenheter för hälsa och miljön har ansetts inte vara godtagbart bl.a. från rättssäkerhetssynpunkt med hänsyn till att det inte av villkoret framgår hur djupgående kunskaper som krävs eller hur de skall vara dokumenterade.",
+   "status": "olast"
+  },
+  "nja/2006s662": {
+   "namn": "NJA 2006 s. 662",
+   "lagrum": [
+    "MB K29P1"
+   ],
+   "rubrik": "Konkursförvaltares utlägg för försäkring av egendom och för omhändertagande av miljöfarligt avfall har inte ansetts vara ersättningsgilla som konkurskostnad enligt 14 kap. 1 § konkurslagen.",
+   "status": "olast"
+  },
+  "nja/2010s516": {
+   "namn": "NJA 2010 s. 516",
+   "lagrum": [
+    "MB K29P6"
+   ],
+   "rubrik": "Utformning av tillståndsvillkor enligt miljöbalken, särskilt när det gäller krav på verksamhetsutövarens kunskaper om de kemikalier som används i verksamheten.",
+   "status": "olast"
+  },
+  "nja/2011s39": {
+   "namn": "NJA 2011 s. 39",
+   "lagrum": [
+    "MB K29P1"
+   ],
+   "rubrik": "Oaktsamt miljöbrott.",
+   "status": "olast"
+  },
+  "nja/2012s281": {
+   "namn": "Duvhöken (NJA 2012 s. 281)",
+   "lagrum": [
+    "MB K29P2b"
+   ],
+   "rubrik": "Artskyddsbrott avseende en uppstoppad duvhök. Ringa fall?",
+   "status": "olast"
+  },
+  "nja/2016s1093": {
+   "namn": "NJA 2016 s. 1093",
+   "lagrum": [
+    "MB K29P3",
+    "MB K29P5"
+   ],
+   "rubrik": "Skyldigheten att anmäla införsel av kemiska produkter till Kemikalieinspektionens produktregister har ansetts förenlig med EU:s Reachförordning och bestämmelserna om förbud mot kvantitativa importrestriktioner i fördraget om Europeiska unionens funktionssätt.",
+   "status": "olast"
+  },
+  "nja/2016s680": {
+   "namn": "Vargskinnen (NJA 2016 s. 680)",
+   "lagrum": [
+    "MB K29P2b"
+   ],
+   "rubrik": "Artskyddsbrott. En person har åtalats för att han salufört skinn av prärievarg (canis latrans) under förespegling att det var exemplar av varg (canis lupus). Varg är, i motsats till prärievarg, en skyddad art. Utformningen av den i målet tillämpliga delen av straffbestämmelsen om artskyddsbrott i 29 kap. 2 b § miljöbalken, som i aktuellt avseende hänvisar till den s.k. CITES-förordningen, har ansetts strida mot det i legalitetsprincipen ingående kravet på att straffbestämmelser måste vara i tillräcklig grad tydliga. Personen har därför frikänts.",
+   "status": "olast"
+  },
+  "nja/2016s746": {
+   "namn": "Avfallstransporten till Ghana (NJA 2016 s. 746)",
+   "lagrum": [
+    "MB K29P4a"
+   ],
+   "rubrik": "Otillåten avfallstransport. Tillika fråga om försök till oaktsamhetsbrott.",
+   "status": "olast"
+  },
+  "nja/2022s341": {
+   "namn": "De uttjänta fordonen (NJA 2022 s. 341)",
+   "lagrum": [
+    "MB K29P1"
+   ],
+   "rubrik": "Ne bis in idem. En ansökan om utdömande av vite grundat på ett föreläggande att frakta bort uttjänta fordon har inte hindrat ett åtal för miljöbrott avseende förvaringen av fordonen i tiden före föreläggandet.",
+   "status": "olast"
+  },
+  "nja/2023s291": {
+   "namn": "Tjäderspelet i Malsättra (NJA 2023 s. 291)",
+   "lagrum": [
+    "MB K29P2b"
+   ],
+   "rubrik": "En markägare som inte har kunnat avverka ett skogsområde om 22 hektar på grund av bestämmelserna i 4 § artskyddsförordningen har tillerkänts ersättning från staten.",
+   "status": "olast"
+  },
+  "rh/2001:18": {
+   "namn": "RH 2001:18",
+   "lagrum": [
+    "MB K29P8"
+   ],
+   "rubrik": "Annonsering som är förbjuden enligt artskyddsförordningen har ansetts inte vara straffbar enligt miljöbalken.",
+   "status": "olast"
+  },
+  "rh/2003:22": {
+   "namn": "RH 2003:22",
+   "lagrum": [
+    "MB K29P4"
+   ],
+   "rubrik": "Otillåten miljöverksamhet?",
+   "status": "olast"
+  },
+  "rh/2003:28": {
+   "namn": "RH 2003:28",
+   "lagrum": [
+    "MB K29P4"
+   ],
+   "rubrik": "Otillåten miljöverksamhet bestående av ej godkänt bekämpningsmedel i näringsverksamhet har inte bedömts som ringa.",
+   "status": "olast"
+  },
+  "rh/2003:44": {
+   "namn": "RH 2003:44",
+   "lagrum": [
+    "MB K29P4"
+   ],
+   "rubrik": "Lantbrukare har bedrivit vattenverksamhet genom att utföra åtgärder för att avvattna mark i syfte att öka sin fastighets lämplighet för skogsbruk, varvid han - på myrar som är upptagna i en särskild myrskyddsplan - utvidgat och förstorat befintliga diken och bäckar. Fråga dels om åtgärderna utgjort tillståndspliktig markavvattning, dels om gärningen är att anse som ringa och därför inte skall föranleda ansvar.",
+   "status": "olast"
+  },
+  "rh/2003:46": {
+   "namn": "RH 2003:46",
+   "lagrum": [
+    "MB K29P4"
+   ],
+   "rubrik": "Fastighetsägare har färdigställt och tagit i bruk en värmepumpanläggning utan att dessförinnan ha anmält inrättandet av anläggningen till den kommunala miljönämnden. Fråga om gärningen är att anse som ringa och därför inte skall föranleda ansvar.",
+   "status": "olast"
+  },
+  "rh/2003:7": {
+   "namn": "RH 2003:7",
+   "lagrum": [
+    "MB K29P8"
+   ],
+   "rubrik": "I mål om ansvar för brott mot miljöbalken har den åtalade gärningen bedömts som ringa, varför åtalet har ogillats.",
+   "status": "olast"
+  },
+  "rh/2004:54": {
+   "namn": "RH 2004:54",
+   "lagrum": [
+    "MB K29P4"
+   ],
+   "rubrik": "Förverkande enligt 36 kap. 4 § brottsbalken i miljöbrottmål.",
+   "status": "olast"
+  },
+  "rh/2009:17": {
+   "namn": "RH 2009:17",
+   "lagrum": [
+    "MB K29P1",
+    "MB K29P2"
+   ],
+   "rubrik": "En man som tidigare bedrev tvätteriverksamhet hade i verksamheten tillstånd att använda det hälsofarliga ämnet tetrakloreten. Ämnet påvisades senare i en kommunal vattentäkt intill mannens fastighet. I avsaknad av utredning som visar på vilket sätt det hälsofarliga ämnet kommit ner i grundvattnet har fråga uppkommit om det kunde anses klarlagt att mannen förorsakat föroreningen och om verkan av s.k. eliminationsbevisning.",
+   "status": "olast"
+  },
+  "rh/2009:82": {
+   "namn": "RH 2009:82",
+   "lagrum": [
+    "MB K29P4"
+   ],
+   "rubrik": "Ägaren till ett kraftverk med damm i en å har rensat dammens botten och i samband därmed tillfälligt sänkt vattennivån. Fråga dels om rensningen varit sådan som avses i 11 kap. 15 § miljöbalken och således inte krävt tillstånd, dels om sänkningen av vattennivån krävt tillstånd enligt 11 kap. 2 § 1 eller 4 samma balk.",
+   "status": "olast"
+  },
+  "rh/2011:54": {
+   "namn": "RH 2011:54",
+   "lagrum": [
+    "MB K29P1"
+   ],
+   "rubrik": "En näringsidkares underlåtenhet att förebygga miljöbrott i verksamheten har föranlett företagsbot.",
+   "status": "olast"
+  },
+  "rh/2012:25": {
+   "namn": "RH 2012:25",
+   "lagrum": [
+    "MB K29P1"
+   ],
+   "rubrik": "I syfte att bortskaffa mer än 2 000 liter lösningsmedel har ett antal fat med sådant medel penetrerats, välts och stuckits i brand i en grustäkt. Gärningen har bedömts som grovt miljöbrott. Även fråga om straffmätning.",
+   "status": "olast"
+  },
+  "rh/2013:48": {
+   "namn": "RH 2013:48",
+   "lagrum": [
+    "MB K29P1"
+   ],
+   "rubrik": "Två personer har dömts för upprepade utsläpp av bekämpningsmedel i ett grusområde. Gärningarna har i förhållande till en av de tilltalade bedömts som grovt miljöbrott. Det grova miljöbrottet har ansetts vara ett brott av sådan art att det föreligger en presumtion för att påföljden ska bestämmas till fängelse. Även fråga om företagsbot.",
+   "status": "olast"
+  },
+  "rh/2014:19": {
+   "namn": "RH 2014:19",
+   "lagrum": [
+    "MB K29P2b"
+   ],
+   "rubrik": "I ett mål om artskyddsbrott har hovrätten funnit att brottet, mot bakgrund av bl.a. det intresse som är avsett att skyddas genom straffbestämmelsen och det förhållandet att gärningen skett i vinstsyfte inom en kommersiell verksamhet, har ett relativt högt straffvärde. Även med beaktande av den företagsbot som dömts ut har hovrätten därför kommit fram till att det av tingsrätten utdömda dagsbotsantalet inte bör sättas ned.",
+   "status": "olast"
+  },
+  "rh/2015:51": {
+   "namn": "RH 2015:51",
+   "lagrum": [
+    "MB K29P2b"
+   ],
+   "rubrik": "Artskyddsbrott avseende huggormar? Även fråga om straffrättsvillfarelse.",
+   "status": "olast"
+  },
+  "mmd/M10196-24/2025-09-24": {
+   "namn": "M 10196-24",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Omprövning för moderna miljövillkor. MMD avslog ansökan med hänvisning till att vattenverksamheten saknade tillstånd för produktion av vattenkraftsel. MÖD har bedömt att vattenverksamheten bedrivs med stöd av ett tillstånd enligt 1880 års vattenrättsförordning och återförvisat målet till MMD för fortsatt behandling.",
+   "status": "olast"
+  },
+  "mmd/M10328-24/2025-06-25": {
+   "namn": "M 10328-24",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "MÖD har fastställt lämnat tillstånd till vattenverksamhet. MÖD har bedömt att det saknas skäl att utreda fiskvägens funktionalitet under en prövotid. I stället ska detta ske under en kontrollperiod om två år efter utförande inom ramen för egenkontrollprogrammet. Mindre justeringar av utformningen av de provisoriska föreskrifterna för vattenhushållningen har gjorts. Ett högsta och minsta flöde i den västra fåran har fastställts. I stället för ett villkor om att endast inerta massor får tillföras ska det villkoras vilka föroreningshalter som får förekomma i tillförda massor för anläggningsarbeten.",
+   "status": "olast"
+  },
+  "mmd/M1104-25/2026-06-25": {
+   "namn": "M 1104-25",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "MMÖD har fastställt tillstånd till utökad kalkbrytning på Gotland och meddelat villkor för att skapa och restaurera nya funktionella livsmiljöer för vissa fjärilsarter. MÖD har även meddelat dispens enligt artskyddsförordningen och därvid bedömt att den aktuella verksamheten tillgodoser ett allt överskuggande allmänintresse",
+   "status": "olast"
+  },
+  "mmd/M12633-23/2025-04-11": {
+   "namn": "M 12633-23",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "MÖD, har till skillnad från MMD, inte funnit skäl att tidsbegränsa ett tillstånd till uttag av vatten för kommunal dricksvattenförsörjning.",
+   "status": "olast"
+  },
+  "mmd/M13077-25/2026-09-09": {
+   "namn": "M 13077-25",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "Länsstyrelsen hade förelagt två personer att ansöka om tillstånd till utförd vattenverksamhet avseende anläggande av en brygga alternativt ta bort hela bryggan. MÖD upphävde föreläggandet då det inte ansågs proportionerligt när bryggan redan återställts till den storlek och utformning som den hade innan åtgärderna vidtogs.",
+   "status": "olast"
+  },
+  "mmd/M15083-25/2026-07-01": {
+   "namn": "M 15083-25",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Länsstyrelsen hade förelagt en fastighetsägare att vid vite bl.a. ansöka om tillstånd för vattenverksamhet för reglering av en damm. Sedan länsstyrelsen ansökt om utdömande av vitet har bl.a. fråga om hävd finns för vattenanläggningen uppkommit. MÖD har ansett att fastighetsägaren inte förmått göra sannolikt att vattenverksamheten bedrivs med stöd av urminnes hävd.",
+   "status": "olast"
+  },
+  "mmd/M15217-23/2025-03-13": {
+   "namn": "M 15217-23",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "I tillsynsmål fann MÖD att det inte var visat att reglering av en damm orsakar översvämning av en åker uppströms.",
+   "status": "olast"
+  },
+  "mmd/M17526-25/2026-09-23": {
+   "namn": "M 17526-25",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "I ett tillstånd till uttag av grundvatten reglerades maximalt uttag per år, månad och timme. Mark- och miljööverdomstolen har ändrat villkoret om maximalt uttag per timme till maximalt uttag per dygn.",
+   "status": "olast"
+  },
+  "mmd/M2496-24/2026-05-29": {
+   "namn": "M 2496-24",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Omprövning för moderna miljövillkor av Vifors kraftverk; bl.a. prövning av rättskraftigt tillstånd, faktisk möjlighet att utföra nödvändiga åtgärder, utredningens omfattning samt påverkan på miljökvalitetsnormer och Natura 2000-områden. MÖD har, med justering av ett villkor avseende en av fiskvägarna, funnit att de förbättrande åtgärder som bolaget föreslagit och MMD fastställt som nya villkor innebär att verksamheten i tillräcklig omfattning bedrivs i enlighet med de moderna miljökrav som finns.",
+   "status": "olast"
+  },
+  "mmd/M8765-25/2026-05-06": {
+   "namn": "M 8765-25",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "MÖD har ändrat ett villkor för ett vattenkraftverk som omprövats för moderna miljövillkor. Enligt villkoret behöver en fiskavledare endast hållas öppen under perioder då kraftverket är i drift.",
+   "status": "olast"
+  },
+  "mmd/ÖM10528-23/2025-03-13": {
+   "namn": "ÖM 10528-23",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "MMD har avvisat en ansökan om omprövning för moderna miljövillkor på den grunden att sökanden inte visat att vattenverksamheten bedrivs med stöd av urminnes hävd. Mot bakgrund av att det inte är uppenbart att det inte är fråga om en sådan rättighet som kan ligga till grund för en omprövning för moderna miljövillkor har MÖD undanröjt avvisningsbeslutet och återförvisat målet till MMD för fortsatt behandling.",
+   "status": "olast"
+  },
+  "mmd/ÖM2170-24/2025-06-04": {
+   "namn": "ÖM 2170-24",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "Avvisad ansökan om omprövning för moderna miljövillkor. MÖD bedömt att sökanden inte gjort sannolikt att verksamheten omfattas av urminnes hävd eller någon annan särskild rättighet enligt 2 kap. 41 § ÄVL som kan bli föremål för omprövning. Överklagandet har därför avslagits.",
+   "status": "olast"
+  },
+  "mmd/ÖM3253-24/2025-04-01": {
+   "namn": "ÖM 3253-24",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "MMD har avvisat en ansökan om omprövning för moderna miljövillkor på den grunden att sökanden inte visat att vattenverksamheten bedrivs med stöd av tillstånd eller annan rättighet. Mot bakgrund av att det inte är uppenbart att det inte är fråga om ett sådant tillstånd eller annan rättighet som kan ligga till grund för en omprövning för moderna miljövillkor har MÖD undanröjt avvisningsbeslutet och återförvisat målet till MMD för fortsatt behandling.",
+   "status": "olast"
+  },
+  "mod/2002:10": {
+   "namn": "MÖD 2002:10",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Förbud enligt naturvårdslagen att uppföra vindkraftverk ----- Miljööverdomstolen fastställde det av en länsstyrelse meddelade förbudet då vindkraftverken skulle medföra väsentlig ändring av och skada på naturmiljön genom betydande påverkan på landskapsbilden i ett område med starka bevarandeintressen.",
+   "status": "olast"
+  },
+  "mod/2003:134": {
+   "namn": "MÖD 2003:134",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Förbud mot utsläpp av avloppsvatten från enskild avloppsanläggning ----- Frågan i målet gällde om rättskraftregeln 24 kap. 1 § miljöbalken utgjorde hinder för tillståndsmyndigheten att meddela förbud mot utsläpp från en enskild avloppsanordning som år 1984 fått tillstånd enligt hälsoskyddslagen. Miljööverdomstolen fann att rättskraftregeln inte utgjorde hinder och delade också underinstansernas bedömning att det var motiverat att meddela förbud mot utsläpp.",
+   "status": "olast"
+  },
+  "mod/2003:27": {
+   "namn": "MÖD 2003:27",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "Avvisad ansökan om laglighetsförklaring ----- Miljödomstolen ansåg att miljökonsekvensbeskrivningen i målet inte var tillfredsställande och förelade sökanden att komplettera. När detta inte efterföljdes avvisades ansökan. Efter överklagande fastställde Miljööverdomstolen underrättens beslut och uttalade att de uppgifter som lämnats inte räckte för att uppfylla ens mycket lågt ställda krav på en miljökonsekvensbeskrivning.",
+   "status": "olast"
+  },
+  "mod/2003:36": {
+   "namn": "MÖD 2003:36",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Föreläggande om återställande av bottennivå ----- Länsstyrelsen hade förelagt en markägare att återställa en dikesrensning med hänvisning till tillståndet för dikningen från 1906 hade förfallit och att ett nytt naturtillstånd hade inträtt. Efter överklagande från markägaren upphävde miljödomstolen föreläggandet och domen fastställdes av Miljööverdomstolen (MÖD), som uttalade att frågan om ett vattenföretag är övergivet får avgöras med hänsyn till omständigheterna i det enskilda fallet (jfr NJA 1984 s. 790). Eftersom länsstyrelsen inte kunde vederlägga uppgifterna från markägaren att rensningar hade genomförts regelbundet och en större rensning hade skett så sent som år 1992, kunde vattenföretaget inte anses övergivet och tillstånd till de underhållsåtgärder i utloppskanalen som bolaget genomförde år 1999 krävdes inte. MÖD fann följaktligen att det saknades laglig grund för föreläggandet.",
+   "status": "olast"
+  },
+  "mod/2005:11": {
+   "namn": "MÖD 2005:11",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "Avvisad ansökan om lagligförklaring av två pirar ----- Ett servitutsavtal har ansetts ge sådan rådighet över ett vattenområde att en ansökan om lagligförklaring skall kunna prövas.",
+   "status": "olast"
+  },
+  "mod/2005:29": {
+   "namn": "MÖD 2005:29",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Föreläggande enligt miljöbalken att följa villkor i beslut om tillstånd enligt miljöskyddslagen ----- Ett konkursbo, som lämnat fastigheten där en miljöfarlig verksamhet bedrivits, har ansetts inte vara ansvarigt för markundersökningar eftersom verksamheten avslutats före konkursutbrottet och inte återupptagits därefter.",
+   "status": "olast"
+  },
+  "mod/2005:34": {
+   "namn": "MÖD 2005:34",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Strandskyddsdispens för ett flygplatsbolag avseende avverkning av träd inom strandskyddsområde. ----- Bolaget hade ålagts av Luftfartsinspektionen att avverka träd för att uppnå hindersfrihet vid start och landning. Länsstyrelsen beviljade bolaget dispens från strandskyddsbestämmelserna enligt 7 kap. 18 § miljöbalken för nödvändiga trädfällningar. Miljödomstolen fann, efter överklagande av Naturvårdsverket och Svenska Naturskyddsföreningen, med beaktande av bl.a. 7 kap. 25 och 26 §§ miljöbalken att de omständigheter som bolaget åberopat till stöd för sin begäran om dispens inte hade sådan tyngd att de kunde utgöra särskilda skäl enligt 7 kap. 18 § miljöbalken. Miljödomstolen upphävde därför länsstyrelsens beslut och avslog dispensansökningen. Miljööverdomstolen fann att strandskyddsdispens inte krävdes eftersom bolaget hade ett tillstånd från år 1997 beviljat av Koncessionsnämnden för miljöskydd att bedriva verksamhet vid flygplatsen. Vid denna prövning bedömdes platsen vara lämplig för verksamheten, även när det gällde flygvägar, start- och landningsförfarande. Förbudet i 7 kap. 16 § 5 miljöbalken gäller inte verksamheter till vilka tillstånd har lämnats enligt balken. Hindersfrihet är en säkerhetsfråga och en förutsättning för att verksamheten skall kunna bedrivas i enlighet med givet tillstånd. När Koncessionsnämnden prövade verksamheten fanns det inte heller någon förbudsbestämmelse som kunde tillämpas avseende avverkning inom strandskyddsområde.",
+   "status": "olast"
+  },
+  "mod/2005:44": {
+   "namn": "MÖD 2005:44",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Föreläggande enligt 26 kap. 9 § miljöbalken att begränsa användningen av viss kemikalie ----- I samband med ett omprövningsärende vid Koncessionsnämnden (KN) berördes frågan huruvida bolagets användning av kemikalien TDI omfattades av tillståndet till verksamheten. Bolaget uppgav att det förbrukade 100 ton TDI per år. KN angav i skälen till beslutet att gällande tillstånd fick anses omfatta TDI-användningen, att denna användning reglerades av det allmänna villkoret samt att nämnden inte fann skäl att meddela något särskilt villkor om TDI-användningen. Miljööverdomstolen (MÖD) fann att det av det allmänna villkoret i KN:s beslut i omprövningsärendet fick anses följa en rätt för bolaget att hantera i vart fall 100 ton TDI per år. MÖD fann vidare att det allmänna villkorets utformning på två sätt gav en viss marginal utöver angiven mängd. Dels skulle verksamheten bedrivas i huvudsaklig överensstämmelse med vad bolaget uppgett, dels fanns utrymme för mindre ändringar, som inte bedömdes medföra ökade störningar till omgivningarna. MÖD fann att frågan om hur stora avvikelser som kunde godtas inte kunde anges generellt och beaktade å ena sidan ämnets farlighet och den oro hanteringen skapade hos närboende samt, å andra sidan, att bolaget borde tillåtas att ha en viss flexibilitet av sin produktion inom tillståndsgiven mängd. MÖD förelade bolaget att vid vite begränsa användningen av TDI till högst 120 ton per år.",
+   "status": "olast"
+  },
+  "mod/2005:60": {
+   "namn": "MÖD 2005:60",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "Lagligförklaring av bro ----- Miljööverdomstolen (MÖD) fann att det var motiverat att dimensionera en bro för ett flöde som tog hänsyn till framtida klimatförändringar. SMHI ansåg att av dem beräknade flöden skulle behöva ökas med 10 procent med hänsyn härtill och MÖD delade den uppfattningen.",
+   "status": "olast"
+  },
+  "mod/2006:5": {
+   "namn": "MÖD 2006:5",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Tillstånd till täktverksamhet ----- Att frakta bort upplag av tidigare uttaget material från en tillståndsgiven täkt som ett led i efterbehandling av denna är inte att anse som ny tillståndspliktig täktverksamhet.",
+   "status": "olast"
+  },
+  "mod/2007:23": {
+   "namn": "MÖD 2007:23",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Föreläggande om upptagning av avloppstub ----- En tubledning med tillstånd från år 1957 användes inte längre för sitt förutsatta ändamål. Föreläggande med stöd av 26 kap. 9 § miljöbalken (MB) att ta upp den uttjänta tuben ansågs inte lagligen kunna meddelas då tuben omfattades av rättskraft enligt 24 kap. 1 § MB. Miljööverdomstolen hänvisade till bestämmelserna i 24 kap. 3 § MB med möjlighet för länsstyrelsen att ansöka om återkallelse av tillstånd.",
+   "status": "olast"
+  },
+  "mod/2007:32": {
+   "namn": "MÖD 2007:32",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Anmälan av ett sänkningsföretag om rensning ----- Ett sänkningsföretag anmälde till länsstyrelsen att det ville utföra underhållsrensning av en å. Länsstyrelsen bedömde att ett nytt naturtillstånd hade etablerats och att sänkningsföretaget var övergivet, eftersom det inte hade skett några årensningar under 80 år. Länsstyrelsen ansåg att sänkningsföretagets tillstånd hade förfallit och förbjöd rensningen. Miljödomstolen delade, mot bakgrund av att inga rensningsarbeten utförts under de senaste 80 åren, länsstyrelsens bedömning att ett nytt naturtillstånd inträtt och att tillstånd därför krävdes för att utföra rensningen. Miljööverdomstolen uttalade, att den omständigheten att lång tid förflutit utan att rensningsarbeten förekommit inte ensamt är avgörande för frågan om företaget ska anses övergivet. Även behovet av rensning måste vägas in liksom hur lång tid som förflutit sedan sådant behov uppstått. Då miljödomstolen inte prövat frågan om sänkningsföretaget skulle betraktas som övergivet visades målet åter till miljödomstolen för fortsatt behandling.",
+   "status": "olast"
+  },
+  "mod/2007:55": {
+   "namn": "MÖD 2007:55",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "Tillstånd till hamnverksamhet ----- Enligt Miljööverdomstolen (MÖD) kan som huvudregel inte krav uppställas på fartyg som anlöper en allmän svensk hamn. En verksamhetsutövare av hamnverksamhet är dock, enligt vad som gäller om prövningens omfattning, ansvarig för samtliga olägenheter inom sitt verksamhetsområde som utgörs av hamnområdet inklusive dithörande vattenområde, vilket inkluderar olägenheter av fartygsdrift. MÖD bedömde därför att verksamhetsutövaren i detta fall torde ha möjligheter att avtalsvägen förmå de aktuella rederierna att vidta åtgärder på de trafikerande fartygen, för att minska olägenheter för de närboende t.ex. genom åtgärder på fartygen omfattande ljuddämpning av fartygsfläktar, ramper och anordningar för el-anslutning på land. Förutsättningarna att genom sådana avtal med trafikerande rederier minska bulleremissionerna skulle redovisas inom ramen för ett förlängt prövotidsförordnande.",
+   "status": "olast"
+  },
+  "mod/2010:52": {
+   "namn": "MÖD 2010:52",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Tillstånd till upprustning och effektivisering av vattenkraftverk ----- Ett kraftbolag hade tillstånd enligt äldre lag till verksamheten vid ett vattenkraftverk. Verksamheten medförde tidvis att allt vatten kunde ledas genom kraftverkets turbiner varvid vattendragets naturliga fåra nedströms den närbelägna regleringsdammen inte försågs med något vatten alls. Miljödomstolen lämnade bolaget tillstånd, mot myndigheters och kommunens erinringar, att ersätta en av turbinerna och installera en ny med större slukförmåga samt att genom kraftverket leda den större vattenmängd som därmed kunde tillgodogöras för elproduktion. Myndigheterna och kommunen hade invänt att den naturliga fåran skulle förbli torr under en ännu längre tid av året samt att miljökonsekvensbeskrivningen och prövningen borde omfatta all verksamhet vid vattenkraftverket för att bl.a. meddela villkor om minimitappning. Miljööverdomstolen, som konstaterade att målet inte gällde ett s.k. ändringstillstånd eller ett omprövningsförfarande, godtog miljökonsekvensbeskrivningen och prövningens omfattning. Miljööverdomstolen övervägde härefter förutsättningarna för minimitappning hänförlig till den ökade vattenmängd som skulle ledas genom kraftverket efter turbinbytet, men fann att minimitappningsmängden inte skulle ge tillräcklig miljömässig nytta och att skäl därmed inte fanns att ändra miljödomstolens domslut.",
+   "status": "olast"
+  },
+  "mod/2011:15": {
+   "namn": "MÖD 2011:15",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "Lagligförklaring av vattenanläggning ----- Lagligförklaring av rester av en vattenanläggning har ansetts rättsenligt, trots att ansökan inte omfattats av tillstånd till den tidigare tillståndsgivna bedrivna vattenverksamheten.",
+   "status": "olast"
+  },
+  "mod/2011:16": {
+   "namn": "MÖD 2011:16",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Ersättning för produktionsbortfall ----- Fråga om principer för beräkning av ersättningsberättigad förlust vid omprövning av tillstånd till vattenverksamhet.",
+   "status": "olast"
+  },
+  "mod/2011:4": {
+   "namn": "MÖD 2011:4",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "Villkor och prövningsavgift i mål om lagligförklaring av grundvattentäkt och tillstånd till grundvattenuttag. ----- Miljödomstolen lagligförklarade en grundvattenbrunn och lämnade tillstånd att ur brunnen leda bort viss mängd vatten. I ett av villkoren föreskrev miljödomstolen att sökanden före beslut om det reviderade vattenskyddsområdets omfattning skulle redovisa en detaljerad hydrogeologisk undersökning till tillsynsmyndigheten. Kommunen överklagade och yrkade att villkoret skulle upphävas. Miljööverdomstolen fann att det inte är möjligt att inom ramen för prövning av en vattenverksamhet enligt 11 kap. miljöbalken meddela ett sådant villkor som miljödomstolen gjort. Villkoret upphävdes därför. I målet uppkom också fråga om prövningsavgiftens storlek.",
+   "status": "olast"
+  },
+  "mod/2012:26": {
+   "namn": "MÖD 2012:26",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17",
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Tillsynsbeslut om förbud mot fortsatt vattenverksamhet ----- Mark- och miljööverdomstolen fann att länsstyrelsens beslut att förbjuda utövare av vattenverksamhet avseende vattenkraftproduktion, som saknade tillstånd men som hade visat att de hade rätt enligt privilegiebrev att förfoga över vattnet vid anläggningen, att bedriva verksamheten var alltför ingripande. Länsstyrelsen bör dock, för att kunna fullgöra sin skyldighet att utöva tillsyn, kunna förelägga en verksamhetsutövare att ansöka om tillstånd till bedrivande av vattenverksamheten för fastställande av villkor för densamma. Målet återförvisades därför till länsstyrelsen för fortsatt handläggning.",
+   "status": "olast"
+  },
+  "mod/2012:27": {
+   "namn": "MÖD 2012:27",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "Tillsynsbeslut om förbud mot fortsatt vattenverksamhet ----- Mark- och miljööverdomstolen fann att länsstyrelsens beslut att förbjuda utövare av vattenverksamhet avseende vattenkraftproduktion, som saknade tillstånd men som hade visat att de hade rätt enligt privilegiebrev att förfoga över vattnet vid anläggningen, att bedriva verksamheten var alltför ingripande. Länsstyrelsen bör dock, för att kunna fullgöra sin skyldighet att utöva tillsyn, kunna förelägga en verksamhetsutövare att ansöka om tillstånd till bedrivande av vattenverksamheten för fastställande av villkor för densamma. Målet återförvisades därför till länsstyrelsen för fortsatt handläggning.",
+   "status": "olast"
+  },
+  "mod/2012:28": {
+   "namn": "MÖD 2012:28",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "Tillsynsbeslut om förbud mot fortsatt vattenverksamhet ----- Mark- och miljööverdomstolen fann att länsstyrelsens beslut att förbjuda utövare av vattenverksamhet avseende vattenkraftproduktion, som saknade tillstånd men som hade visat att de bl.a. hade rätt enligt privilegiebrev att förfoga över vattnet vid anläggningen, att bedriva verksamheten var alltför ingripande. Länsstyrelsen bör dock, för att kunna fullgöra sin skyldighet att utöva tillsyn, kunna förelägga en verksamhetsutövare att ansöka om tillstånd till bedrivande av vattenverksamheten för fastställande av villkor för densamma. Målet återförvisades därför till länsstyrelsen för fortsatt handläggning.",
+   "status": "olast"
+  },
+  "mod/2013:39": {
+   "namn": "MÖD 2013:39",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "Tidsbegränsat tillstånd för uttag av grundvatten för jordbruksbevattning ----- Mark- och miljööverdomstolen har i två fall begränsat tillstånd till uttag av grundvatten för jordbruksbevattning att gälla i 25 år. Omständigheterna i de bägge tillståndsansökningarna som enligt 16 kap 2 § första stycket miljöbalken påkallade tidsbegränsning fann domstolen vara osäkerhet om kunskapsläget beträffande grundvattenbildning, effekten av klimatförändringar och konkurrerande verksamheter om samma grundvattenuttag samt att användningen av jordbruksmark kan förändras över tiden.",
+   "status": "olast"
+  },
+  "mod/2013:50": {
+   "namn": "MÖD 2013:50",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17",
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Tillstånd enligt miljöbalken till ombyggnad och drift av kraftverk ----- Mark- och miljödomstolen hade avslagit ansökan om tillstånd till ombyggnad och effektivisering av kraftverket med motiveringen att det samtidigt krävdes prövning av den befintliga anläggningens laglighet och att sökanden inte ansökt om lagligförklaring. Mark- och miljööverdomstolen fastställde domen med motiveringen att verksamhetsutövaren inte visat att en dom från år 1889, angående tillstånd att anlägga en damm, innefattade tillstånd att anlägga och driva kraftverket och att den nu aktuella ansökan därför borde omfatta ansökan om lagligförklaring av kraftverket och dess anordningar.",
+   "status": "olast"
+  },
+  "mod/2013:7": {
+   "namn": "MÖD 2013:7",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Avvisad ansökan om tillstånd till uppförande av vindkraftverk m.m. inom område med förordnande om landskapsbildsskydd ----- Ett vindkraftverk skulle uppföras i ett område som omfattas av ett förordnande om landskapsbildsskydd meddelat enligt naturvårdslagen. Enligt naturvårdslagen krävdes inte ett tillstånd enligt förordnandet om en tillåtlighetsprövning i stället skedde enligt miljöskyddslagen. Mark- och miljööverdomstolen fann, i likhet med mark- och miljödomstolen, att tillåtligheten av ett vindkraftverk som är anmälningspliktigt enligt 9 kap. miljöbalken prövas inom ramen för anmälningsärendet och att prövningen motsvarar en tillåtlighetsprövning enligt miljöskyddslagen. Mark- och miljööverdomstolen, som konstaterade att något särskilt tillstånd enligt förordnandet om landskapsbildsskydd därmed inte krävs, fastställde mark- och miljödomstolens dom. I målet var även fråga om länsstyrelsen haft rätt att överklaga mark- och miljödomstolens dom. Mark- och miljööverdomstolen konstaterade först att eftersom det var kommunen som till förmån för allmänna intressen hade överklagat länsstyrelsens beslut får länsstyrelsen inte ställning som part i processen med stöd av 5 kap. 2 § lagen om mark- och miljödomstolar. Länsstyrelsens intresse av att få prövat om en anmälningspliktig vindkraftverksamhet ska prövas enligt ett förordnande om landsskapsbildsskydd, ansågs dock röra länsstyrelsen på ett sådant sätt att klagorätt förelåg enligt 16 kap. 12 § miljöbalken.",
+   "status": "olast"
+  },
+  "mod/2014:44": {
+   "namn": "MÖD 2014:44",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "Förordnande om när tillstånd blir gällande gentemot verksamhetsutövaren i mål om tillstånd till fortsatt och utökad gruvverksamhet ----- Mark- och miljödomstolen har meddelat förordnande med innebörd att tillståndet ska träda i kraft och villkoren börja gälla den dag tillståndet vunnit laga kraft, oberoende av om och när verksamhetsutövaren väljer att ta tillståndet i anspråk. Mark- och miljööverdomstolen har funnit att förordnandet strider mot gällande praxis som innebär att det är verksamhetsutövaren som avgör om och när ett nytt tillstånd ska tas i anspråk. Däremot finns inget som hindrar att verksamhetsutövaren inom ramen för tillståndsprövningen medger att ett gammalt tillstånd upphävs och ersätts med ett nytt. Mark- och miljööverdomstolen har inte heller funnit skäl att tillämpa en särskild ordning för tillstånd till befintlig verksamhet. Mark- och miljödomstolens förordnande har därför upphävts.",
+   "status": "olast"
+  },
+  "mod/2015:51": {
+   "namn": "MÖD 2015:51",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Ansökan om återkallelse av tillstånd enligt miljöbalken gällande Långforsens kraftverk ----- Ansökan avsåg återkallelse av tillstånd för vattenanläggning i form av äldre kraftverk med dämningsrätt. Kraftverket hade anlagts och vattenverksamhet bedrevs, med stöd av tillstånd från 1918 enligt äldre vattenlagstiftning (1880 års vattenrättsförordning). Anläggningarna var i behov av underhåll. Verksamhetsutövaren hade dock för avsikt att vidta sådana underhållsåtgärder att verksamheten kunde bedrivas enligt 1918 års tillstånd. Mark- och miljödomstolen avslog ansökan om återkallelse. Domen överklagades varvid det bl.a. anfördes att verksamheten inte bedrevs enligt tillståndet, att tillståndet förfallit p.g.a. av bristande underhåll, och att tillståndet innebar hinder för att uppfylla Sveriges åtagande gentemot EU vad avsåg Natura 2000-områden och miljökvalitetsnormer. Mark- och miljööverdomstolen bedömde att kraftverket och dämningen i allt väsentligt överensstämde med tillståndet och att underhållit inte försummats i sådan omfattning att anläggningen utgjorde en fara. Domstolen fann vidare att efter tillståndet tillkomna krav på hänsyn till Natura 2000-områden och miljökvalitetsnormer inte innebar att verksamheten var förbjuden och att kraven kunde tillgodoses genom de skyddsåtgärder som verksamhetsutövaren skulle vidta. Mark- och miljööverdomstolen bedömde därför sammanfattningsvis att det inte fanns tillräckliga skäl för att återkalla tillståndet och avslog överklagandet av mark- och miljödomstolens dom. (jfr MÖD 2015:52)",
+   "status": "olast"
+  },
+  "mod/2016:7": {
+   "namn": "MÖD 2016:7",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17",
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Föreläggande att söka tillstånd för bedrivande av vattenverksamhet m.m. ----- Tillståndsresolution från 1850-talet, privilegiebrev och urminnes hävd har inte utgjort hinder för länsstyrelsen att förelägga ägare av äldre kraftverk att ansöka om tillstånd enligt miljöbalken för framtida drift av kraftverket. Jfr samma dag meddelade domar i mål nr M 7539-15 och M 7542-15.",
+   "status": "olast"
+  },
+  "mod/2017:19": {
+   "namn": "MÖD 2017:19",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "Lagligförklaring av vattenanläggningar ----- MÖD konstaterar att vattenanläggningarna i fråga och vattenverksamheten som de används till har ett direkt samband med varandra. Det är därför enligt MÖD nödvändigt att prövningen av verksamheten och anläggningarna görs på sådant sätt att det kan föreskrivas ändamålsenliga villkor för både verksamheten och vattenanläggningarna. För att kunna föreskriva lämpliga villkor för vattenhushållning m.m. krävs det, enligt MÖD, att vattenanläggningarnas laglighet prövas tillsammans med tillståndet till vattenverksamhet. Mot bakgrund av att sökandebolaget gjort gällande att det inte avser att söka tillstånd till vattenverksamhet har MÖD avvisat ansökan om lagligförklaring.",
+   "status": "olast"
+  },
+  "mod/2017:45": {
+   "namn": "MÖD 2017:45",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "Lagligförklaring ----- En person hade ansökt om lagligförklaring av en damm som inte användes för vattenkraft eller liknande verksamhet. MÖD fann att dammen var en anläggning som syftade till att förändra vattnets djup och läge. Redan på denna grund ansåg MÖD att vattenanläggningen medförde att vattenverksamhet bedrevs. Prövningen borde därför gjorts på sådant sätt att det kunde föreskrivas ändamålsenliga villkor för både verksamheten och anläggningen. Frågan om lagligheten av vattenanläggningen borde enligt MÖD ha prövats tillsammans med en ansökan om tillstånd för vattenverksamheten. Någon tillståndsansökan fanns inte i målet och MÖD undanröjde därför beslutet om lagligförklaring och återförvisade målet till mark- och miljödomstolen för fortsatt handläggning.",
+   "status": "olast"
+  },
+  "mod/2018:14": {
+   "namn": "MÖD 2018:14",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17",
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Föreläggande att ansöka om lagligförklaring alternativt tillstånd för kraftverk och damm samt tillstånd att bedriva vattenverksamheten ----- Mark- och miljööverdomstolen har bedömt att det genom ett domstolsutslag från 1911 finns ett gällande tillstånd omfattande damm och kraftstation samt tillhörande vattenverksamhet. Med hänsyn härtill har Mark- och miljööverdomstolen upphävt ett av länsstyrelsen utfärdat föreläggande riktat till kraftverksägaren om att ansöka om lagligförklaring och tillstånd att bedriva verksamheten.",
+   "status": "olast"
+  },
+  "mod/2018:24": {
+   "namn": "MÖD 2018:24",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Anmälan om ändring av tillståndspliktig verksamhet ----- Länsstyrelsen ansåg att en anmäld ändring av en miljöfarlig verksamhet var tillståndspliktig och förbjöd bolaget att genomföra den anmälda ändringen innan tillstånd hade erhållits. Mark- och miljödomstolen ansåg att den anmälda verksamheten kunde anses inrymmas i företagets grundtillstånd som hade lämnats 1979 enligt miljöskyddslagen och upphävde beslutet. Mark- och miljööverdomstolen bedömde att den ändrade verksamheten inom denna industripark, som gällde transport av stora mängder avfall och farligt avfall från ett annat företag inom industriområdet fram till hamnen och utlastning till fartyg, inte kunde rymmas inom tillståndet från 1979 och att verksamheten kunde medföra olägenhet av betydelse för människors hälsa eller miljön. Ändringen var därmed tillståndspliktig enligt 1 kap. 4 § första stycket 2 miljöprövningsförordningen. MÖD fastställde länsstyrelsens beslut.",
+   "status": "olast"
+  },
+  "mod/2018:28": {
+   "namn": "MÖD 2018:28",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "Tillstånd till åtgärder som riskerar att leda till försämrad ytvattenstatus ----- Tillstånd har getts för bl.a. grävningsarbeten i en vattenförekomst i Mölndalsån trots att åtgärderna riskerar att leda till en försämring av vattenförekomstens status. Vid bedömningen har MÖD funnit att rimlighetsavvägningen enligt 2 kap. 7 § miljöbalken ska ske med beaktande av de krav som följer av art. 4.7 i ramdirektivet för vatten och att omständigheterna i fallet - där syftet med åtgärderna var att förebygga samhällsskadliga översvämningar - var sådana att det fanns förutsättningar för tillstånd trots att åtgärderna kunde leda till försämrad ytvattenstatus.",
+   "status": "olast"
+  },
+  "mod/2020:17": {
+   "namn": "MÖD 2020:17",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "Villkor om svavelåtervinning m.m. ----- Efter överklagande från Naturvårdsverket bedömde Mark- och miljööverdomstolen att en delegation åt tillsynsmyndigheten, utan annan begränsning än att åtgärderna ska vara framtagna inom ramen för energihushållningsplanen och rimliga, kunde godtas.",
+   "status": "olast"
+  },
+  "mod/2024:38": {
+   "namn": "MÖD 2024:38",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Tillsyn avseende vattenkraftverk ----- Länsstyrelsen har förelagt en utövare av vattenverksamhet - som omfattas av nationella planen för moderna miljövillkor och som inte är försenad med att ge in ansökan om prövning enligt planen - att ansöka om tillstånd för befintliga vattenkraftverk och dammar samt för den verksamhet som bedrivs vid anläggningarna idag alternativt att riva ut anläggningarna. Mark- och miljööverdomstolen har bedömt att föreläggandet inte varit proportionerligt. Med ändring av mark- och miljödomstolens dom har beslutet om föreläggande därför upphävts.",
+   "status": "olast"
+  },
+  "mod/2024:51": {
+   "namn": "MÖD 2024:51",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "Ansökan om godkännande i efterhand ----- Sökanden har, under tiden som ansökan om tillstånd för vattenverksamhet handlades hos mark- och miljödomstolen, vidtagit restaureringsåtgärder som delvis omfattades av tillståndsansökan och ansökt om godkännande i efterhand för dessa åtgärder. Mark- och miljööverdomstolen har, till skillnad från mark- och miljödomstolen, inte godkänt alla åtgärder som vidtagits och återförvisat målet för prövning av tillstånd i efterhand för den kvarvarande delen.",
+   "status": "olast"
+  },
+  "mod/2024:67": {
+   "namn": "MÖD 2024:67",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17",
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Föreläggande att riva ut damm m.m. ----- Mark- och miljööverdomstolen har ansett att ett föreläggande om att riva ut en damm m.m., som varit allmän egendom i en allmän – numera avlyst – flottled, inte kan riktas mot ett kraftbolag som visserligen hade nyttjat dammen för sin verksamhet men inte övertagit den.",
+   "status": "olast"
+  },
+  "mod/2024:70": {
+   "namn": "MÖD 2024:70",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Omprövning av vattenverksamhet, moderna miljövillkor för produktion av vattenkraftsel ----- Den befintliga vattenverksamheten har bedömts bedrivas med stöd av ett avgörande enligt 1880 års vattenrättsförordning. Avgörandet är ett sådant tillstånd för vattenverksamheten som genom omprövning kan förses med moderna miljövillkor.\n\nUtifrån bl.a. den vida tillståndsgivna rätten att dämma utan föreskriven sänkningsgräns har Mark- och miljööverdomstolen ansett att sänkningsgränser kan beslutas i enlighet med hur verksamheten har bedrivits historiskt och vad sökanden nu yrkat. Sökanden behöver inte visa rådighet för den verksamhet som redan har tillåtits genom häradsrättens avgörande. Frågan om sökanden har tillgång till det vatten, den mark och de andra utrymmen som behövs för att genomföra och efterleva de nya miljövillkoren, liksom om anpassningarna kan ske utan negativ påverkan på någon annans rätt, ingår dock i sakprövningen.",
+   "status": "olast"
+  },
+  "mod/2025:12": {
+   "namn": "MÖD 2025:12",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Avvisad ansökan om omprövning av vattenverksamhet ----- Mark- och miljööverdomstolen har bedömt att delar av vattenverksamheten bedrivs med stöd av ett avgörande enligt 1880 års vattenrättsförordning. Avgörandet utgör ett sådant tillstånd som har meddelats med stöd av äldre bestämmelser och som enligt 5 § lagen (1998:811) om införande av miljöbalken ska anses meddelat med stöd av miljöbalken. Mark- och miljööverdomstolen har vidare bedömt att övriga delar av vattenverksamheten bedrivs med stöd av urminnes hävd och att sökanden gjort sannolikt att de förändringar av verksamheten som skett över tid inte medfört några väsentliga förändringar av anläggningens läge, funktion eller inverkan på vattenförhållandena. I dessa delar ska därmed verksamheten i enlighet med 5 a § samma lag anses bedrivas med stöd av en rättighet som har tillkommit enligt miljöbalken. Verksamheten i sin helhet kan därmed bli föremål för omprövning. Mark- och miljööverdomstolen har därför undanröjt avvisningsbeslutet och återförvisat målet till mark- och miljödomstolen för fortsatt behandling.",
+   "status": "olast"
+  },
+  "mod/2025:23": {
+   "namn": "MÖD 2025:23",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Omprövning av vattenverksamhet för elproduktion för moderna villkor ----- Mark- och miljööverdomstolen har funnit att sökanden gjort sannolikt att anläggningen och verksamheten vid ett vattenkraftverk inte i något väsentligt avseende skiljer sig från hur de kan antas ha bedrivits före 1882. De omfattas således av urminnes hävd och den rättigheten kan omprövas för moderna miljövillkor. Den beviljade omprövningen utifrån urminnes hävd syftar till att förena den äldre rättigheten med moderna miljövillkor och utgör inte en fullständig tillståndsprövning. Omprövningen bör därför inte uttryckas som en rätt till fortsatt tillstånd.",
+   "status": "olast"
+  },
+  "mod/2025:24": {
+   "namn": "MÖD 2025:24",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Rättegångskostnader ----- Sökanden yrkade i mark- och miljödomstolen i första hand omprövning av sin vattenverksamhet för moderna miljövillkor och i andra hand tillstånd för vattenverksamheten. Mark- och miljödomstolen ansåg att förstahandsyrkandet inte gick att pröva men prövade andrahandsyrkandet och beviljade tillstånd. Mark- och miljööverdomstolen har fastställt mark- och miljödomstolens beslut att sökanden ska svara för motpartens rättegångskostnader enligt bestämmelsen för ansökningsmål om vattenverksamhet (25 kap. 2 § miljöbalken). Undantaget från sökandens rättgångskostnadsansvar som gäller för mål om omprövning för moderna miljövillkor (25 kap. 1 § miljöbalken) har inte varit tillämpligt.",
+   "status": "olast"
+  },
+  "mod/2025:39": {
+   "namn": "MÖD 2025:39",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "Tillstånd till yttre flytande vågbrytare m.m. ----- Med utgångspunkt i de faktiska förhållandena på platsen har tillstånd i efterhand getts till ett båtvarvs vattenverksamhet i form av två befintliga flytbryggor med tillhörande anordningar. Ansökan om tillstånd till att utöka verksamheten har nekats då utökningen skulle innebära ett äventyrande av miljökvalitetsnormen i aktuell vattenförekomst.",
+   "status": "olast"
+  },
+  "nja/2000s57": {
+   "namn": "NJA 2000 s. 57",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Genom kungl brev 1810 och 1812 ålades Götha Canal Bolag att anlägga och för all framtid underhålla en vindbrygga över kanalen. Fråga om denna skyldighet utgör ett servitut och om den kan upphävas genom fastighetsreglering.",
+   "status": "olast"
+  },
+  "nja/2008s3": {
+   "namn": "NJA 2008 s. 3",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "Fråga om tillstånd för minikraftverk. Vid prövning av den samhällsekonomiska tillåtligheten har intäkter av elcertifikat tillgodoräknats kraftproduktionen.",
+   "status": "olast"
+  },
+  "nja/2010s246": {
+   "namn": "NJA 2010 s. 246",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "Laglighetsprövning av en vattenanläggning förutsätter inte att sökanden har rådighet över vatten, såsom är fallet vid tillståndsprövning för vattenverksamhet. 17 § lagen (1998:811) om införande av miljöbalken.",
+   "status": "olast"
+  },
+  "nja/2010s77": {
+   "namn": "NJA 2010 s. 77",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "Ett tillstånd till utvidgning av verksamheten vid Stockholm-Arlanda flygplats med en tredje rullbana förenades med villkor, bl.a. beträffande utsläpp av koldioxid. Fråga om förutsättningarna för att på talan av tillståndshavaren mildra ett sådant villkor. Tillika fråga om betydelsen av att sökanden åtagit sig att inge en ny tillståndsansökan.",
+   "status": "olast"
+  },
+  "nja/2020s285": {
+   "namn": "Det lagligförklarade vattenkraftverket (NJA 2020 s. 285)",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P17"
+   ],
+   "rubrik": "Genom en lagändring utan övergångsbestämmelser infördes en bestämmelse av innebörd att möjligheten att lagligförklara vissa vattenanläggningar togs bort. Den nya bestämmelsen ska inte tillämpas i mål om lagligförklaring som inletts före ikraftträdandet.",
+   "status": "olast"
+  },
+  "nja/2024s800": {
+   "namn": "Gäddeviksås kvarn (NJA 2024 s. 800)",
+   "lagrum": [
+    "Lagen om införande av miljöbalken P5"
+   ],
+   "rubrik": "En vattenverksamhet för produktion av vattenkraftsel kan omfattas av en urminnes hävd eller en annan sådan särskild rättighet som avses i 5 a § lagen om införande av miljöbalken, trots att verksamheten vid införandet av bestämmelsen omfattades av ett lagakraftvunnet och gällande förbud.",
+   "status": "olast"
+  }
+ }
+}

@@ -1,0 +1,507 @@
+{
+ "lag": "Immaterialrätt och företagshemligheter",
+ "omrade": "immaterial",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "URL": {
+   "sfs": "1960:729",
+   "lydelse": "2026:1120",
+   "brott": 4,
+   "avgoranden": 42
+  },
+  "VmL": {
+   "sfs": "2010:1877",
+   "lydelse": "2025:951",
+   "brott": 2,
+   "avgoranden": 9
+  },
+  "Patentlagen": {
+   "sfs": "2024:945",
+   "lydelse": "2024:945",
+   "brott": 2,
+   "avgoranden": 1
+  },
+  "Mönsterskyddslagen": {
+   "sfs": "1970:485",
+   "lydelse": "2025:307",
+   "brott": 3,
+   "avgoranden": 0
+  },
+  "Kretsmönsterlagen": {
+   "sfs": "1992:1685",
+   "lydelse": "2024:822",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Växtförädlarrättslagen": {
+   "sfs": "1997:306",
+   "lydelse": "2024:947",
+   "brott": 3,
+   "avgoranden": 0
+  },
+  "Lagen om företagsnamn": {
+   "sfs": "2018:1653",
+   "lydelse": "2024:887",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "FHL": {
+   "sfs": "2018:558",
+   "lydelse": "2025:1281",
+   "brott": 6,
+   "avgoranden": 0
+  },
+  "Avkodningslagen": {
+   "sfs": "2000:171",
+   "lydelse": "2024:838",
+   "brott": 2,
+   "avgoranden": 1
+  },
+  "Patentombudslagen": {
+   "sfs": "2010:1052",
+   "lydelse": "2010:1052",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om skydd för officiella beteckningar": {
+   "sfs": "1970:498",
+   "lydelse": "2025:950",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om skydd för humanitära kännetecken": {
+   "sfs": "2014:812",
+   "lydelse": "2014:812",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om beteckningen svenskt arkiv": {
+   "sfs": "1990:783",
+   "lydelse": "2024:815",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om namn och bild i reklam": {
+   "sfs": "1978:800",
+   "lydelse": "1978:800",
+   "brott": 1,
+   "avgoranden": 3
+  }
+ },
+ "fall": {
+  "md/2011:29": {
+   "namn": "MD 2011:29",
+   "lagrum": [
+    "URL P57a"
+   ],
+   "rubrik": "Tre bolag har marknadsfört en USB-modul vars enda syfte har varit att kirnggå det upphovsrättsliga skyddet för tekniska åtgärder för att på så sätt möjliggöra olovlig exemplarframställning av videospel. Bolagens handhavande av produkten har befunnits olovligt enligt 52 e och 57 a §§ lagen (1960:729) om upphovsrätt till litterära och konstnärliga verk. Marknadsföringen har därigenom ansetts otillbörlig enligt lagstridighetsprincipen.",
+   "status": "olast"
+  },
+  "nja/1982s633": {
+   "namn": "NJA 1982 s. 633",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Yrkande om vitesföreläggande jämlikt 15 kap 3 § 2 st RB att underlåta åtgärder, som skulle innebära upphovsrättsintrång enligt lagen (1960:729) om upphovsrätt till litterära och konstnärliga verk, har ansetts inte kunna bifallas, eftersom sådant intrång är belagt med straff enligt upphovsrättslagen och denna saknar bestämmelser om förbudsvite.",
+   "status": "olast"
+  },
+  "nja/1984s34": {
+   "namn": "Bootlegskivorna (NJA 1984 s. 34)",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Fråga om bestämmande av skadestånd vid uppsåtligt intrång i upphovsrätt till musikaliska verk med därtill hörande texter, bestående i utbjudande och försäljning av olovligen framställda grammofonskivor. 54 § upphovsrättslagen.",
+   "status": "olast"
+  },
+  "nja/1985s893": {
+   "namn": "Manifestetmålet (NJA 1985 s. 893)",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Intrång i författares upphovsrätt har skett genom kulturpolitisk artikel i daglig tidning. Fråga om begränsning av ansvaret för detta intrång till f ö för motstående yttrandefrihetsintresse.",
+   "status": "olast"
+  },
+  "nja/1985s909": {
+   "namn": "NJA 1985 s. 909",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Fråga om ansvaret för daglig tidnings intrång i upphovsrätt till litterärt verk.",
+   "status": "olast"
+  },
+  "nja/1986s226": {
+   "namn": "NJA 1986 s. 226",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Regeln i 54 § 1 st upphovsrättslagen om vederlag har inte ansetts vara tillämplig när intrång skett i rätt till titel enligt 50 § samma lag.",
+   "status": "olast"
+  },
+  "nja/1986s702": {
+   "namn": "NJA 1986 s. 702",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Vid försäljning i en butik av TV- och radioapparater m m demonstrerades apparaternas ljudåtergivning för kunderna genom att musik spelades under korta stunder, 30 sekunder - en minut. Förfarandet har ansetts innebära intrång i upphovsmännens rätt att göra verken tillgängliga för allmänheten (2 § upphovsrättslagen). En styrelseledamot och firmatecknare - tillika anställd i det aktiebolag som drev butiken - har ansetts handla oaktsamt och till följd härav ålagts att utge skäligt vederlag för det intrång i upphovsrätten som ägt rum i bolagets verksamhet.",
+   "status": "olast"
+  },
+  "nja/1996s74": {
+   "namn": "NJA 1996 s. 74",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Systemoperatör för en BBS (Bulletin Board System), eller elektronisk anslagstavla, har dömts för upphovsrättsintrång avseende datorprogram. HovR:n har förverkat en dator och en däri inmonterad hårddisk med program. I anledning av systemoperatörens överklagande i förverkandedelen har HD fastställt förverkandet av hårddisken, medan förverkandeyrkande ogillats beträffande datorn.",
+   "status": "olast"
+  },
+  "nja/1996s79": {
+   "namn": "NJA 1996 s. 79",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Till en BBS (Bulletin Board System), eller s k elektronisk anslagstavla, har från datorer anslutna till BBS:en överförts kopior av upphovsrättsligt skyddade datorprogram utan upphovsmannens eller hans rättighetshavares samtycke. Andra datoranvändare i BBS-nätet har därefter haft möjlighet att via sina datorer kopiera programmen. Åtal mot den för verksamheten ansvarige systemoperatören för att datorprogrammen funnits tillgängliga i BBS:en så att de har kunnat kopieras har ogillats.",
+   "status": "olast"
+  },
+  "nja/1998s838": {
+   "namn": "Mein Kampf (NJA 1998 s. 838)",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Efter andra världskrigets slut fattades i Tyskland beslut om konfiskering av Adolf Hitlers kvarlåtenskap, bl a upphovsrätten till hans bok Mein Kampf, vilken sedermera överläts till Fristaten Bayern. Sedan ett svenskt förlag 1992 gett ut boken förs talan mot förläggaren angående intrång i den upphovsrätt som Bayern sålunda skall ha förvärvat. Det tyska konfiskationsbeslutet har inte tillerkänts verkan beträffande upphovsrätten i Sverige till boken. Fastän det inte anses klarlagt i målet att Bayern innehar upphovsrätten i Sverige till boken har ansvar för upphovsrättsintrång ådömts.",
+   "status": "olast"
+  },
+  "nja/2000s292": {
+   "namn": "NJA 2000 s. 292",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Fråga om anordnande av länkar till musikfiler på Internet utgör brott mot upphovsrättslagen.",
+   "status": "olast"
+  },
+  "nja/2000s580": {
+   "namn": "NJA 2000 s. 580",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Åtal för brott mot upphovsrättslagen avseende handel med videospel har ogillats, dels därför att videospelen har ansetts inte vara filmverk, dels därför att befattningen med videospelen som datorprogram inte har ansetts innefatta rättshandlingar som är jämförliga med uthyrning.",
+   "status": "olast"
+  },
+  "nja/2005s33": {
+   "namn": "Blankettstraffbudet och Skogsstyrelsens föreskrifter (NJA 2005 s. 33)",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Grundlagskonform tillämpning av blankettstraffstadgande som har fängelse i straffskalan och som fylls ut av myndighetsföreskrifter.",
+   "status": "olast"
+  },
+  "nja/2014s859": {
+   "namn": "Fildelningsbrotten (NJA 2014 s. 859)",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Påföljden för brott mot upphovsrättslagen genom fildelning vid 51 tillfällen har i visst fall bestämts till ett kraftigt bötesstraff.",
+   "status": "olast"
+  },
+  "nja/2015s1097": {
+   "namn": "NJA 2015 s. 1097",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "För att en tv-utsändning av ett idrottsevenemang ska anses ha verkshöjd krävs att innehållet i sändningen i sådan mån går utöver vad som är givet utifrån de förutsättningar som följer av själva matchen eller tävlingen, att innehållet kan betecknas som resultatet av ett eget intellektuellt skapande.",
+   "status": "olast"
+  },
+  "nja/2015s512": {
+   "namn": "Stilo-fåtöljen (NJA 2015 s. 512)",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Utdömande av vite vid upphovsrättsligt intrång. En vitesadressat har tillräknats handlande av en tredje man.",
+   "status": "olast"
+  },
+  "nja/2017s446": {
+   "namn": "Biosalongen (NJA 2017 s. 446)",
+   "lagrum": [
+    "URL P53",
+    "VmL K8P1"
+   ],
+   "rubrik": "Upphovsrättsintrång är inte sådan brottslighet att dess art utgör skäl för fängelse. Också fråga om brottslighetens straffvärde.",
+   "status": "olast"
+  },
+  "nja/2018s725": {
+   "namn": "Det passiva lagrandet (NJA 2018 s. 725)",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Passivt lagrande av datorprogramvara efter licenstiden har ansetts inte utgöra upphovsrättsintrång.",
+   "status": "olast"
+  },
+  "nja/2019s423": {
+   "namn": "Rocktown (NJA 2019 s. 423)",
+   "lagrum": [
+    "URL P53",
+    "VmL K8P1"
+   ],
+   "rubrik": "En butiksägare som olovligen säljer varor med upphovsrättsligt skyddade motiv gör intrång i rättsinnehavarens ensamrätt till spridning också beträffande lagrade varor med likadana motiv, under förutsättning att även dessa är avsedda för försäljning.",
+   "status": "olast"
+  },
+  "nja/2020s1119": {
+   "namn": "Serverbeslaget (NJA 2020 s. 1119)",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Patent- och marknadsdomstol har inte ansetts behörig att pröva åklagares anmälan av beslag rörande upphovsrättsbrott enligt lagen om internationell rättslig hjälp i brottmål.",
+   "status": "olast"
+  },
+  "nja/2023s416": {
+   "namn": "Satellitsändningen (NJA 2023 s. 416)",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Vid tillämpning av 12 § internationella upphovsrättsförordningen har en televisionsutsändning via satellit ansetts gjord i det land där överföringen av de programbärande signalerna initierades.",
+   "status": "olast"
+  },
+  "nja/2025s162": {
+   "namn": "Deckarserien (NJA 2025 s. 162)",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "De särskilda upphovsrättsliga hänsyn som kan behöva tas vid tolkning av upphovsrättsliga avtal ska samverka med vad som gäller för avtalstolkning i allmänhet. Det innebär att sådana särskilda hänsyn får vägas in som preciserande och kompletterande omständigheter vid bedömningen av och avvägningen mellan olika tolkningsfaktorer hänförliga till det enskilda avtalet, men inte i form av att några speciella tolkningsprinciper ska anses gälla.",
+   "status": "olast"
+  },
+  "nja/2025s500": {
+   "namn": "Dreamhost (NJA 2025 s. 500)",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Ersättning för annan än rent ekonomisk skada vid upphovsrättsintrång. Ideell skada bestående i lidande eller annat förfång aktualiseras normalt inte för juridiska personer om det inte finns en nära koppling mellan den juridiska personen och den upphovsman som har skapat verket. Den som begär ersättning måste konkretisera vilka omständigheter som åberopas och, vid behov, bevisa dessa.",
+   "status": "olast"
+  },
+  "pmod/2016:9": {
+   "namn": "PMÖD 2016:9",
+   "lagrum": [
+    "URL P53",
+    "VmL K8P1"
+   ],
+   "rubrik": "Mål om ansvar för brott mot upphovsrättslagen m.m. samt skadestånd på grund av intrång. Patent- och marknadsöverdomstolen har bedömt att det inte är ett upphovsrättsligt relevant förfogande att för kommersiellt ändamål lagra varor försedda med upphovsrättsligt skyddade verk samt att själva lagringen inte heller utgör straffbart försök till brott mot upphovsrättslagen. Den tilltalade har frikänts i viss del. Prövning har skett i vad mån frikännandet påverkat den tilltalades skyldighet att betala skälig ersättning och ersättning för ytterligare skada, när ersättningsyrkandet också grundat sig på varumärkesintrång beträffande samma varor.",
+   "status": "olast"
+  },
+  "pmod/2017:1": {
+   "namn": "PMÖD 2017:1",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "I ett mål om vitesföreläggande enligt 53 b § upphovsrättslagen gjorde ett antal film- och musikbolag gällande att en internetleverantör, genom att ge sina kunder tillgång till tjänsterna The Pirate Bay och Swefilmer via den internetuppkoppling som bolaget tillhandahåller, medverkar till upphovsrättsintrång. Bolagen hade yrkat att internetleverantören vid vite ska förbjudas att medverka till intrången. Patent- och marknadsöverdomstolen har konstaterat att det genom EU-domstolens praxis står klart att det s.k. Infosocdirektivet innebär att det ska vara möjligt med ett föreläggande mot en internetleverantör vars tjänster utnyttjas för att begå upphovrättsintrång även om internetleverantören enbart tillhandahåller sina kunder internetanslutning. Patent- och marknadsöverdomstolen konstaterar också att den svenska upphovsrättslagen ska tolkas i ljuset av EU-rätten och att detta innebär att upphovsrättslagen ska tolkas på så sätt att det inte krävs någon medverkan i straffrättslig mening för att domstolen ska besluta om ett föreläggande. Patent- och marknadsöverdomstolen har också gjort en proportionalitetsbedömning och kommit fram till att det även i övrigt finns förutsättningar att meddela ett föreläggande. Patent- och marknadsöverdomstolen har därför beslutat att internetleverantören ska förbjudas att medverka till intrången på så sätt att bolaget åläggs att genom tekniska blockeringsåtgärder hindra bolagets abonnenters tillgång till tjänsterna The Pirate Bay och Swefilmer via specifikt listade domännamn och webbadresser. Föreläggandet har begränsats till att gälla under tre år.",
+   "status": "olast"
+  },
+  "pmod/2018:2": {
+   "namn": "PMÖD 2018:2",
+   "lagrum": [
+    "URL P57b"
+   ],
+   "rubrik": "Fråga om inskränkningen i ensamrätten avseende tidningar var tillämplig när ett tidningsföretag på sin webbplats och på Twitter återgav fotografier som hämtats från Facebook utan rättighetshavarens tillstånd. Patent- och marknadsöverdomstolen fann att inskränkningen var tillämplig och att fotografiernas rättsinnehavare inte hade rätt till ersättning. I bedömningen ingick bl.a. om fotografierna på Facebook hade överförts till allmänheten, om tidningsföretagets webbplats och användning av Twitter skulle vara att anse som tidningar, om återgivningarna hade skett i samband med en redogörelse för en dagshändelse samt om tidningsföretaget uppfyllt kravet på namn- och källangivelse.",
+   "status": "olast"
+  },
+  "pmod/2018:7": {
+   "namn": "PMÖD 2018:7",
+   "lagrum": [
+    "URL P53",
+    "VmL K8P1"
+   ],
+   "rubrik": "Ett företag registrerat på Isle of Man marknadsförde och sålde över internet kopior av designmöbler m.m. till kunder i bl.a. Sverige. Verksamheten, som var mycket välplanerad och välorganiserad, pågick under flera års tid och omsatte mycket stora belopp. Ett svenskt företag skötte transporter och lagerhållning i Sverige. Patent- och marknadsöverdomstolen bedömde att tre av de tilltalade skulle dömas för brott mot upphovsrättslagen och varumärkesintrång till fängelse i 1,5-2 år. En fjärde tilltalad dömdes för medhjälp till brott mot upphovsrättslagen till villkorlig dom och dagsböter. Bland övriga frågor fanns yrkanden om bl.a. skälig ersättning för det olovliga utnyttjandet av de upphovsrättsligt skyddade verken. Eftersom det fanns brister i målsägandenas utredning bestämde Patent- och marknadsöverdomstolen skadeståndet till den nivå som hade vitsordats av de tilltalade som i och för sig skälig.",
+   "status": "olast"
+  },
+  "pmod/2019:19": {
+   "namn": "PMÖD 2019:19",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Ett bolag som gjort gällande att det innehar rättigheterna till den elektriska ljusstaken Elflugan väckte talan mot ett annat bolag, som marknadsförde och sålde andra modeller av elljusstakar, och gjorde gällande dels upphovsrättsintrång, dels otillbörlig marknadsföring. Patent- och marknadsöverdomstolen har i den upphovsrättsliga bedömningen tillämpat det originalitetskrav som EU-domstolen har slagit fast. Samtidigt har Patent- och marknadsöverdomstolen utgått från att det dubbelskapandekriterium som är etablerat i svensk praxis fortfarande kan användas som en hjälpregel. Patent- och marknadsöverdomstolen har funnit att Elflugan, trots att vissa enskilda formelement förekommit i s.k. prior art, som helhet är tillräckligt originell för upphovsrättsligt skydd. Ett annat bolag hade i ett tidigare mål fört talan i egenskap av innehavare av upphovsrätten. Patent- och marknadsöverdomstolen fann att kärandebolaget ändå var berättigat att föra talan. Utredningen gav visst stöd för att det förekommit dubbla och konkurrerande förfoganden avseende upphovsrätten, men domstolen ansåg att den prioritet som en tidigare förvärvare kan göra gällande inte innebär att en senare förvärvare av upphovsrätten saknar behörighet att föra talan om intrång. Patent- och marknadsöverdomstolen bedömde att tre modeller av elljusstakar gjorde intrång, medan en fjärde modell föll utanför skyddsomfånget. När det gällde denna fjärde modell prövade domstolen om det fanns förutsättningar att meddela vitesförbud på marknadsföringsrättslig grund. Det var emellertid inte visat att Elflugan var tillräckligt känd bland konsumenter under den relevanta tidsperioden. Yrkandet om vitesförbud ogillades alltså beträffande en av fyra modeller. Patent- och marknadsöverdomstolen har tillåtit överklagande till Högsta domstolen.",
+   "status": "olast"
+  },
+  "pmod/2019:27": {
+   "namn": "PMÖD 2019:27",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Patent- och marknadsöverdomstolen har fastställt en dom som innebar att en man dömdes till dagsböter för att ha lagt ut ett fotografi på sin webbplats utan rättighetshavarens tillstånd. Mannen, som påstod att han hämtat fotografiet på en öppen Facebooksida, gjorde bl.a. gällande att hans förfogande var tillåtet på grund av att rättighetshavaren - genom att acceptera användarvillkoren på Facebook eller Instagram - hade gett sitt tillstånd till andra att använda fotografiet. Han gjorde vidare gällande att hans förfogande i vart fall omfattades av undantaget om nyhetsrapportering och därför var tillåtet. Patent- och marknadsöverdomstolen har konstaterat att fotografiet ursprungligen hade publicerats på Instagram och funnit att användarvillkoren för den tjänsten inte haft ett sådant innehåll att målsäganden, genom att acceptera villkoren, kan ha gett sitt tillstånd till tredje man att använda fotografiet. Vidare har Patent- och marknadsöverdomstolen bedömt att det inte funnits förutsättningar att tillämpa undantaget om nyhetsrapportering, eftersom kravet på att källan ska anges inte hade uppfyllts. Patent- och marknadsöverdomstolen har vidare, i likhet med Patent- och marknadsdomstolen, funnit att mannens handlande varit grovt oaktsamt och att han ska förpliktas att betala skadestånd till rättighetshavaren. Patent- och marknadsdomstolens dom har därför fastställts.",
+   "status": "olast"
+  },
+  "pmod/2020:1": {
+   "namn": "PMÖD 2020:1",
+   "lagrum": [
+    "URL P53",
+    "Lagen om namn och bild i reklam P2"
+   ],
+   "rubrik": "Patent- och marknadsöverdomstolen har bedömt att en internetleverantör, i den mening som avses i 53 b § upphovsrättslagen, har medverkat till upphovsrättsintrång genom att ge internetuppkoppling till sina abonnenter som på det sättet fått tillgång till filmverk som olovligen tillgängliggjorts för allmänheten av The Pirate Bay och tre andra tjänster. Patent- och marknadsöverdomstolen har vid vite förbjudit internetleverantören att fortsätta medverka till upphovsrättsintrång samt ålagt denna att med tekniska blockeringsåtgärder hindra sina abonnenter från att få tillgång till tjänsterna via vissa domännamn och webbadresser. Även ytterligare domännamn och webbadresser som har till huvudsakligt syfte att ge tillgång till tjänsterna ska blockeras, om domännamnen och webbadresserna anmäls av något av de filmbolag som fört talan i målet. Patent- och marknadsöverdomstolens dom får inte överklagas.",
+   "status": "olast"
+  },
+  "pmod/2021:4": {
+   "namn": "PMÖD 2021:4",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Ett amerikanskt bolag har ansökt om informationsföreläggande mot en internetleverantör. Bolaget har yrkat att internetleverantören ska ge sökanden information om namn och adress till vissa av internetleverantörens kunder och gjort gällande att bolaget innehar rättigheterna till filmverk som kunder hos internetleverantören olovligen har kopierat och tillgängliggjort för allmänheten. Patent- och marknadsdomstolen, som fann att utredningen inte gav tillräckligt stöd för att sökanden var innehavare av rättigheterna, avslog ansökan. Patent- och marknadsöver­domstolen har uttalat att för att domstolen ska kunna sluta sig till att ansökan avser ett upphovsrättsligt skyddat verk, måste alstrets originalitet i någon mån komma till uttryck i det underlag som sökanden har gett in i ärendet. Patent- och marknadsöverdomstolen har funnit att den utredning som getts in inte ger positivt stöd för slutsatsen att inspelningarna utgör resultat av intellektuellt skapande. Därmed förelåg inte sannolika skäl för upphovsrättsligt skydd för de alster som ansökan avsåg. Patent- och marknadsöverdomstolen har därför avslagit överklagandet. Patent- och marknadsöverdomstolen har inte tillåtit överklagande av beslutet.",
+   "status": "olast"
+  },
+  "pmod/PMB3879-26/2026-12-18": {
+   "namn": "PMB 3879-26",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Patent- och marknadsöverdomstolen har fastställt underinstansens frikännande dom avseende brott mot upphovsrättslagen. Den tilltalade var åtalad för att genom en illegal IPTV-tjänst dels ha olovligen överfört filmverk till allmänheten, dels ha främjat olovlig återutsändning av tv-sändningar som skyddas av signalrätten. Bevisningen till stöd för åtalet bestod väsentligen av indiciebevisning. Även med beaktande av viss ny utredning som åberopades i Patent- och marknadsöverdomstolen var bevisningen inte tillräcklig för att det skulle anses ställt utom rimligt tvivel att den tilltalade hade begått de åtalade gärningarna. Även målsägandenas skadeståndsanspråk ogillades av båda instanserna.",
+   "status": "olast"
+  },
+  "pmod/PMB4826-25/2026-05-11": {
+   "namn": "PMB 4826-25",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Patent- och marknadsöverdomstolen har fastställt underinstansens fällande dom avseende ett åtal för brott mot upphovsrättslagen. Den tilltalade döms för att vid tillhandahållande av en IPTV-tjänst dels som gärningsman ha olovligen överfört filmverk till allmänheten, dels som medhjälpare ha främjat olovlig återutsändning av tv-sändningar som skyddas av den s.k. signalrätten.\n\nPatent- och marknadsöverdomstolen har även överprövat en talan om självständigt förverkande mot en tidigare medtilltalad som frikänts från åtal i underrätten. Åklagarens talan om förverkande har bifallits när det gäller visst kapital och två personbilar, men har ogillats beträffande annat lösöre. En nämndeman var skiljaktig och ansåg att talan om självständigt förverkande skulle ogillas helt.\n\nDomen får överklagas i enlighet med vad som gäller för brottmål.",
+   "status": "olast"
+  },
+  "rh/1994:128": {
+   "namn": "RH 1994:128",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Sedan videofilmkassetter inköpts i och importerats från England och därefter salubjudits här i landet, har de tagits i beslag på grund av misstanke om upphovsrättsintrång. Frågor om EES-avtalets regler om varors fria rörlighet, s.k. parallellimport, konsumtion av upphovsrätt till filmverk, tillämpning av lagvalsregler i EES-lagen, m.m.",
+   "status": "olast"
+  },
+  "rh/1995:128": {
+   "namn": "RH 1995:128",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Brott mot upphovsrättslagen avseende alster av brukskonst (jackor). Fråga om verkshöjd, om det upphovsrättsliga skyddets omfång samt om intrång i upphovsrätten skett uppsåtligen eller av grov oaktsamhet.",
+   "status": "olast"
+  },
+  "rh/1996:158": {
+   "namn": "RH 1996:158",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Påföljden för brott mot upphovsrättslagen -- försäljning av piratkopior av videofilmer -- har bestämts till fängelse.",
+   "status": "olast"
+  },
+  "rh/1996:32": {
+   "namn": "RH 1996:32",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Mångfaldigande av s.k. pressklippstidning och spridning av denna i ca 30 exemplar till olika förvaltningar inom en kommun ansågs inte ha skett för enskilt bruk. Den ansvarige har dömts för brott mot upphovsrättslagen.",
+   "status": "olast"
+  },
+  "rh/2002:69": {
+   "namn": "RH 2002:69",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Fråga om påföljd och skadestånd vid brott mot upphovsrättslagen genom s.k. piratkopiering av mycket stor omfattning av bl.a. dataspel och -program. Även fråga om förbudet mot reformatio in pejus.",
+   "status": "olast"
+  },
+  "rh/2006:80": {
+   "namn": "RH 2006:80",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "En person har arbetat som s.k. cracker inom ett internationellt nätverk med syfte att via Internet hämta hem upphovsrättsligt skyddade datorprogram och kringgå tillverkarnas säkerhetssystem. När programmens säkerhetssystem har kringgåtts har programmen lagts ut på servrar där åtminstone 100 personer kunnat ta del av dem utan begränsning. Hovrätten har funnit att den tilltalade (crackern) gjort sig skyldig till upphovsrättsintrång, dels genom att olovligen framställa exemplar av de aktuella programmen och dels genom att tillsammans och i samförstånd med andra göra programmen tillgängliga för allmänheten.",
+   "status": "olast"
+  },
+  "rh/2012:44": {
+   "namn": "RH 2012:44",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Fråga om beviskrav vid ansökan om intrångsundersökning enligt 56 a § upphovsrättslagen. Hovrätten har funnit att det är tillräckligt att det skäligen kan antas att ett upphovsrättsligt skydd finns för de alster som åberopas i ansökan.",
+   "status": "olast"
+  },
+  "rh/2012:45": {
+   "namn": "RH 2012:45",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "En person som har anordnat och drivit en fildelningstjänst, en så kallad Direct Connect-hubb, har dömts för medhjälp till brott mot upphovsrättslagen.",
+   "status": "olast"
+  },
+  "rh/2013:27": {
+   "namn": "RH 2013:27",
+   "lagrum": [
+    "URL P53"
+   ],
+   "rubrik": "Fråga om straffrättsligt medverkansansvar för upphovsrättsintrång genom tillhandahållande av en fildelningstjänst (The Pirate Bay) inom ett datornätverk och om de medverkandes skyldighet att för intrånget betala ersättning enligt upphovsrättslagen (1960:729).",
+   "status": "olast"
+  },
+  "nja/2014s559": {
+   "namn": "De kinesiska kullagren (NJA 2014 s. 559)",
+   "lagrum": [
+    "VmL K8P1"
+   ],
+   "rubrik": "Varumärkesintrång. Straffvärde och brottslighetens art.",
+   "status": "olast"
+  },
+  "pmod/2018:19": {
+   "namn": "PMÖD 2018:19",
+   "lagrum": [
+    "VmL K8P1"
+   ],
+   "rubrik": "Patent- och marknadsöverdomstolen har, i likhet med tingsrätten, funnit att det varit fråga om varumärkesintrång, genom att intrångsgörararen, gemensamt och i samråd med annan, importerat klockor med kännetecken som är identiska med varumärkesinnehavarens registrerade varumärken för varor av samma slag (s.k. dubbel identitet) i syfte att tillhandahålla dem för försäljning. Patent- och marknadsöverdomstolen har, i förhållande till tingsrättens domslut, begränsat vitesförbudet i fråga om vilka varor och förfoganden som ska omfattas av förbudet. När det gäller förfogandena har Patent- och marknadsöverdomstolen även, med utgångspunkt i den terminologi som används i 1 kap. 10 § andra stycket varumärkeslagen och motsvarande bestämmelse i EU:s varumärkesdirektiv, formulerat om förbudet eftersom detta bidrar till att uppnå bl.a. en enhetlig och förutsebar rättstillämpning. Patent- och marknadsöverdomstolens bedömningar har vidare inneburit att tingsrättens dom ska stå fast i fråga om ersättning för utnyttjande av varumärkena, förstörelse av klockorna m.m. Patent- och marknadsöverdomstolens dom fick inte överklagas.",
+   "status": "olast"
+  },
+  "pmod/2020:4": {
+   "namn": "PMÖD 2020:4",
+   "lagrum": [
+    "VmL K8P1"
+   ],
+   "rubrik": "Tre personer åtalades för brott mot upphovsrättslagen och varumärkesintrång. Enligt åtalet hade de gjort intrång i målsägandens upphovsrätt till ryggsäcken Fjällräven Kånken och i målsägandens registrerade EU-varumärken genom att på en marknad i Hörby olovligen bjuda ut exemplar av ryggsäcken Fjällräven Kånken försedda med och utformade i enlighet med målsägandens varumärken. Patent- och marknadsdomstolen dömde samtliga tre för varumärkesintrång. Däremot ogillade Patent- och marknadsdomstolen åtalet för brott mot upphovsrättslagen eftersom domstolen fann att åklagaren inte visat att ryggsäcken Fjällräven Kånken är upphovsrättsligt skyddad. I frågan om varumärkesintrång har Patent- och marknadsöverdomstolen nu gjort samma bedömning som Patent- och marknadsdomstolen. När det gäller åtalet för brott mot upphovsrättslagen har Patent- och marknadsöverdomstolen däremot funnit att ryggsäcken Fjällräven Kånken är ett konstnärligt verk. Ryggsäcken är därmed skyddad enligt upphovsrättslagen. De tilltalade har därför dömts även för brott mot upphovsrättslagen. Påföljden för brotten har bestämts till dagsböter. De tilltalade har också dömts att betala skadestånd till målsäganden. En ledamot var skiljaktig i skuldfrågan såvitt avsåg åtalet för brott mot upphovsrättslagen.",
+   "status": "olast"
+  },
+  "pmod/PMB1105-25/2026-02-04": {
+   "namn": "PMB 1105-25",
+   "lagrum": [
+    "VmL K8P1"
+   ],
+   "rubrik": "Tre personer åtalades i Patent- och marknadsdomstolen för varumärkesbrott. Enligt åtalet hade de bland annat importerat och sålt s.k. piratkopior av kläder, skor, väskor och andra accessoarer som utan rättighetshavarnas samtycke försetts med olika välkända varumärken. Åklagaren gjorde gällande att gärningarna var att bedöma som grovt varumärkesbrott. Patent- och marknadsöverdomstolen har funnit att de tilltalade har gjort sig skyldiga till de åtalade gärningarna, men har bedömt att gärningarna, trots att det varit fråga om en verksamhet av stor omfattning som pågått under flera års tid, inte har präglats av sådan förslagenhet eller varit av sådan storskalighet som krävs för att de ska bedömas som grovt varumärkesbrott. För en av de tilltalade har påföljden bestämts till fängelse i ett år och fyra månader och för övriga till villkorlig dom i förening med dagsböter. Två av de tilltalade har även meddelats näringsförbud i tre år. De tilltalade har även meddelats vitesförbud samt förpliktats att betala skälig ersättning och ersättning för ytterligare skada till målsägandebolagen.",
+   "status": "olast"
+  },
+  "pmod/PMB9252-24/2025-06-10": {
+   "namn": "PMB 9252-24",
+   "lagrum": [
+    "VmL K8P1"
+   ],
+   "rubrik": "Patent- och marknadsöverdomstolen har dömt en företrädare för ett svenskt företag som marknadsförde och sålde olika produkter till lastbilar för varumärkesbrott. Domstolen har, liksom underinstansen, gjort bedömningen att företagets produkter bland annat ljusförsedda skyltar och emblem, gjorde intrång i Scanias varumärken och att Scania därför hade rätt till skadestånd för intrånget.",
+   "status": "olast"
+  },
+  "pmod/PMT16508-24/2026-11-23": {
+   "namn": "PMT 16508-24",
+   "lagrum": [
+    "Patentlagen K15P1"
+   ],
+   "rubrik": "Patent- och marknadsöverdomstolen har i ett mål om ogiltigförklaring av patent bedömt att uppfinningen (en dammsugare med viss utformning) uppvisade nyhet men saknade uppfinningshöjd i förhållande till känd teknik. Enligt domstolen kunde det enda särskiljande särdraget i förhållande till känd teknik inte anses bidra till uppfinningshöjden, då särdraget inte medförde någon för fackmannen identifierbar teknisk effekt. \nEftersom domstolen kom till slutsatsen att patentet var ogiltigt kunde patenthavarens yrkande om att genom mellandom fastställa ersättningsskyldighet p.g.a. patentintrång inte bifallas.\nEn av ledamöterna var skiljaktig i fråga om motiveringen i uppfinningshöjdsdelen.\nPatent- och marknadsöverdomstolen har inte tillåtit att domen överklagas.",
+   "status": "olast"
+  },
+  "pmod/2021:16": {
+   "namn": "PMÖD 2021:16",
+   "lagrum": [
+    "Avkodningslagen P6"
+   ],
+   "rubrik": "Patent- och marknadsöverdomstolen har fällt två personer till ansvar för brott mot avkodningslagen och intrång i den s.k. signalrätten enligt upphovsrättslagen. Påföljden för dem har bestämts till fängelse i 2 år respektive 1,5 år. En tredje person har dömts för intrång i signalrätten till villkorlig dom och dagsböter. Samtliga har ålagts att betala skälig ersättning för utnyttjandet av tv-utsändningarna. Ersättningen för intrång i signalrätten har bestämts enligt samma principer som vid beräkningen av ersättning enligt avkodningslagen. En person som åtalats för intrång i signalrätten i sin egenskap av återförsäljare i verksamheten har frikänts då denne inte ansågs ha deltagit som medgärningsman i själva återutsändningen eller överföringen av tv-utsändningarna. Vidare har en av dem som åtalats för medhjälp till brott mot avkodningslagen frikänts på grund av bristande bevisning. I målet har även prövats frågor om näringsförbud, företagsbot och kvarstad.",
+   "status": "olast"
+  },
+  "nja/1999s749": {
+   "namn": "Björnes Magasin (NJA 1999 s. 749)",
+   "lagrum": [
+    "Lagen om namn och bild i reklam P2"
+   ],
+   "rubrik": "Bilden av en känd skådespelare har utan dennes samtycke återgivits på baksidan av en periodisk tidskrift tillsammans med text, tidskriftens logotype och prisuppgift. Fråga har ansetts vara om en framställning av utpräglat kommersiell natur utgörande reklam för tidskriften och nyttjandet har medfört ansvar och ersättningsskyldighet enligt lagen om namn och bild i reklam.",
+   "status": "olast"
+  },
+  "rh/1993:20": {
+   "namn": "RH 1993:20",
+   "lagrum": [
+    "Lagen om namn och bild i reklam P2"
+   ],
+   "rubrik": "Fråga om ansvar enligt lagen (1978:800) om namn och bild i reklam för införande av tidningsannons med bild av förre finansministern Kjell-Olof Feldt utan dennes samtycke (I och II).",
+   "status": "olast"
+  }
+ }
+}

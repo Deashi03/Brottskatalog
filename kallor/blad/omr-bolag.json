@@ -1,0 +1,206 @@
+{
+ "lag": "Bolag, konkurs och näringsförbud",
+ "omrade": "bolag",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "ABL": {
+   "sfs": "2005:551",
+   "lydelse": "2026:2212",
+   "brott": 6,
+   "avgoranden": 7
+  },
+  "EFL": {
+   "sfs": "2018:672",
+   "lydelse": "2026:2243",
+   "brott": 3,
+   "avgoranden": 0
+  },
+  "NfL": {
+   "sfs": "2014:836",
+   "lydelse": "2025:1344",
+   "brott": 2,
+   "avgoranden": 4
+  },
+  "KonkL": {
+   "sfs": "1987:672",
+   "lydelse": "2025:796",
+   "brott": 2,
+   "avgoranden": 1
+  },
+  "Lagen om företagsrekonstruktion": {
+   "sfs": "2022:964",
+   "lydelse": "2022:964",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Biträdeslagen": {
+   "sfs": "1985:354",
+   "lydelse": "2026:2206",
+   "brott": 2,
+   "avgoranden": 2
+  },
+  "Bulvanlagen": {
+   "sfs": "1985:277",
+   "lydelse": "2010:28",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "SL": {
+   "sfs": "1994:1220",
+   "lydelse": "2025:801",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Filiallagen": {
+   "sfs": "1992:160",
+   "lydelse": "2026:1059",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "HRL": {
+   "sfs": "1974:157",
+   "lydelse": "2024:1112",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Revisorslagen": {
+   "sfs": "2001:883",
+   "lydelse": "2026:2210",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Tryggandelagen": {
+   "sfs": "1967:531",
+   "lydelse": "2026:624",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om registrering av idéburna organisationer": {
+   "sfs": "2022:900",
+   "lydelse": "2026:1635",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "UB": {
+   "sfs": "1981:774",
+   "lydelse": "2026:1206",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "nja/2015s578": {
+   "namn": "NJA 2015 s. 578",
+   "lagrum": [
+    "ABL K30P1"
+   ],
+   "rubrik": "Låneförbudet i aktiebolagslagen. Vid bedömningen av om ett penninglån har lämnats i strid med låneförbudet är förhållandena vid tidpunkten för låneavtalets ingående avgörande. En styrelsesuppleant ska vid tillämpning av låneförbudet jämställas med en styrelseledamot.",
+   "status": "olast"
+  },
+  "nja/2017s981": {
+   "namn": "Den strukna aktieägaren (NJA 2017 s. 981)",
+   "lagrum": [
+    "ABL K30P1"
+   ],
+   "rubrik": "Styrelsen i ett aktiebolag har, med anledning av uppgifter om att en aktieägare överlåtit sina aktier, på eget initiativ strukit aktieägaren i aktieboken. Strykningen har bedömts sakna laglig grund och aktieägaren har därför behållit sin rätt att föra talan mot stämmobeslut i aktiebolaget.",
+   "status": "olast"
+  },
+  "nja/2021s388": {
+   "namn": "Utbetalningen till majoritetsägaren (NJA 2021 s. 388)",
+   "lagrum": [
+    "ABL K30P1"
+   ],
+   "rubrik": "En utbetalning från ett aktiebolag till en aktieägare har betecknats som \"utdelning\" men har inte beslutats på det sätt som gäller för vinstutdelningar. Utbetalningen har inte ansetts utgöra ett penninglån i aktiebolagslagens mening.",
+   "status": "olast"
+  },
+  "nja/2024s528": {
+   "namn": "Närståendelånet (NJA 2024 s. 528)",
+   "lagrum": [
+    "ABL K30P1"
+   ],
+   "rubrik": "Brott mot aktiebolagslagen bestående i överträdelse av förbudet mot närståendelån har inte ansetts vara av sådan art att fängelse normalt ska ådömas.",
+   "status": "olast"
+  },
+  "rh/2007:2": {
+   "namn": "RH 2007:2",
+   "lagrum": [
+    "ABL K30P1"
+   ],
+   "rubrik": "Företrädare för bolag som under två års tid och i ett mycket stort antal fall överlåtit s.k. lagerbolag genom gäldenärsbyte har dömts till fängelse för brott mot aktiebolagslagen för att uppsåtligen ha lämnat penninglån i strid med låneförbudet enligt 12 kap. 7 § aktiebolagslagen (1975:1385).",
+   "status": "olast"
+  },
+  "rh/2012:50": {
+   "namn": "RH 2012:50",
+   "lagrum": [
+    "ABL K30P1"
+   ],
+   "rubrik": "Fråga om brott mot aktiebolagslagens låneförbud är ett brott av sådan art att påföljden normalt ska bestämmas till fängelse.",
+   "status": "olast"
+  },
+  "rh/2015:66": {
+   "namn": "RH 2015:66",
+   "lagrum": [
+    "ABL K30P1"
+   ],
+   "rubrik": "En person har vid ett stort antal tillfällen förvärvat svårt skuldsatta aktiebolag och uppsåtligen och utan godtagbara skäl åtagit sig uppdrag som styrelseledamot i bolagen trots att han inte haft för avsikt att ta del av sådan verksamhet som enligt lag ankommer på styrelseledamot i ett aktiebolag. Åtgärden har ansetts ha varit ägnad att dölja vem eller vilka som utövar eller har utövat den faktiska ledningen av bolaget. Påföljden har bestämts till villkorlig dom jämte samhällstjänst. Personen har också ålagts näringsförbud.",
+   "status": "olast"
+  },
+  "nja/1997s93": {
+   "namn": "NJA 1997 s. 93",
+   "lagrum": [
+    "NfL P47"
+   ],
+   "rubrik": "Fråga om talan i anledning av en tvist rörande ett avtal bort avvisas därför att avtalet var lagstridigt.",
+   "status": "olast"
+  },
+  "nja/2018s431": {
+   "namn": "Hårförlängningsverksamheten (NJA 2018 s. 431)",
+   "lagrum": [
+    "NfL P47"
+   ],
+   "rubrik": "Överträdelse av näringsförbud. 1.\tInnebörden av att \"återkommande ta emot uppdrag\" i närståendes verksamhet. 2.Överträdelse av näringsförbud har ansetts vara artbrott. 3.Tiden för förlängning av näringsförbud.",
+   "status": "olast"
+  },
+  "nja/2024s642": {
+   "namn": "Mammans näringspenningtvätt (NJA 2024 s. 642)",
+   "lagrum": [
+    "NfL P47"
+   ],
+   "rubrik": "Hur hänsyn bör tas till barnets bästa när påföljden för en förälder bestäms. Även fråga om straffvärde vid näringspenningtvätt.",
+   "status": "olast"
+  },
+  "rh/2018:25": {
+   "namn": "RH 2018:25",
+   "lagrum": [
+    "NfL P47"
+   ],
+   "rubrik": "En tidigare konkursgäldenär åtalades för att ha undanhållit och förtigit behållning på ett utländskt bankkonto för konkursförvaltningen och vid edgångssammanträdet. Omständigheterna har inte ansetts vara sådana att den tilltalade var befriad från ansvar enligt ansvarsfrihetsregeln i 11 kap. 2 § tredje stycket andra ledet brottsbalken. Även fråga om förhållandet mellan straffbestämmelserna om oredlighet mot borgenärer och försvårande av konkurs (11 kap. 1 och 2 §§ brottsbalken) samt om förlängning av näringsförbud.",
+   "status": "olast"
+  },
+  "nja/2004s777": {
+   "namn": "NJA 2004 s. 777",
+   "lagrum": [
+    "KonkL K17P4"
+   ],
+   "rubrik": "Fråga om en konkursförvaltare haft rätt att avstå (abandonera) egendom till förmån för konkursgäldenären och om konkursförvaltaren i så fall kunnat återta beslutet.",
+   "status": "olast"
+  },
+  "nja/1995s505": {
+   "namn": "NJA 1995 s. 505",
+   "lagrum": [
+    "Biträdeslagen P2"
+   ],
+   "rubrik": "Fråga huruvida vissa förfaranden objektivt sett är att hänföra till sådan straffbar rådgivningsverksamhet som avses i 2 § lagen (1985:354) om förbud mot yrkesmässig rådgivning i vissa fall, m m.",
+   "status": "olast"
+  },
+  "nja/2024s445": {
+   "namn": "Strukturen (NJA 2024 s. 445)",
+   "lagrum": [
+    "Biträdeslagen P2"
+   ],
+   "rubrik": "Skadeståndsansvar vid skatterådgivning, särskilt frågan om betydelsen av uppdragsgivarens risktagande och riskmedvetenhet.",
+   "status": "olast"
+  }
+ }
+}

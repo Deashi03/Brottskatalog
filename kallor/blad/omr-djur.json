@@ -1,0 +1,90 @@
+{
+ "lag": "Djurskydd och smittsamma djursjukdomar",
+ "omrade": "djur",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "DjsL": {
+   "sfs": "2018:1192",
+   "lydelse": "2026:1107",
+   "brott": 4,
+   "avgoranden": 0
+  },
+  "Hundlagen": {
+   "sfs": "2007:1150",
+   "lydelse": "2026:296",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Lagen om djurens hälso- och sjukvård": {
+   "sfs": "2009:302",
+   "lydelse": "2026:821",
+   "brott": 3,
+   "avgoranden": 0
+  },
+  "Epizootilagen": {
+   "sfs": "1999:657",
+   "lydelse": "2026:1099",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Zoonoslagen": {
+   "sfs": "1999:658",
+   "lydelse": "2026:1100",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Provtagningslagen": {
+   "sfs": "2006:806",
+   "lydelse": "2026:1103",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Husdjurskontrollagen": {
+   "sfs": "2006:807",
+   "lydelse": "2026:1104",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Bisjukdomslagen": {
+   "sfs": "1974:211",
+   "lydelse": "2012:80",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Införselförordningen för djur": {
+   "sfs": "1994:1830",
+   "lydelse": "2026:604",
+   "brott": 1,
+   "avgoranden": 1
+  },
+  "Utförselförordningen för djur": {
+   "sfs": "1994:542",
+   "lydelse": "2021:254",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om päls av katt och hund": {
+   "sfs": "2008:1049",
+   "lydelse": "2024:857",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Galtstatistikkungörelsen": {
+   "sfs": "1974:661",
+   "lydelse": "2018:934",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "nja/2018s456": {
+   "namn": "Hundsmugglingen (NJA 2018 s. 456)",
+   "lagrum": [
+    "Införselförordningen för djur P20"
+   ],
+   "rubrik": "Tre fall av olovlig införsel av icke rabiesvaccinerade hundar från ett land där det finns en beaktansvärd risk för rabiessmitta har bedömts som tre grova smugglingsbrott. Påföljden har bestämts till fängelse med hänvisning till brottslighetens art.",
+   "status": "olast"
+  }
+ }
+}

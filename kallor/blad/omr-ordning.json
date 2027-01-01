@@ -1,0 +1,128 @@
+{
+ "lag": "Ordning på allmän plats",
+ "omrade": "ordning",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "OL": {
+   "sfs": "1993:1617",
+   "lydelse": "2026:729",
+   "brott": 3,
+   "avgoranden": 7
+  },
+  "Gaturenhållningslagen": {
+   "sfs": "1998:814",
+   "lydelse": "2025:977",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Maskeringslagen": {
+   "sfs": "2005:900",
+   "lydelse": "2024:848",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Vistelseförbudslagen": {
+   "sfs": "2024:7",
+   "lydelse": "2024:7",
+   "brott": 3,
+   "avgoranden": 0
+  },
+  "Tillträdesförbudslagen": {
+   "sfs": "2005:321",
+   "lydelse": "2018:1706",
+   "brott": 1,
+   "avgoranden": 1
+  },
+  "Lagen om tillträdesförbud till butiker": {
+   "sfs": "2021:34",
+   "lydelse": "2022:406",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om skydd för störningskänslig forskning": {
+   "sfs": "2006:449",
+   "lydelse": "2022:493",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Kampsportslagen": {
+   "sfs": "2006:1006",
+   "lydelse": "2024:853",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Lagen om förnödenheter för ordningsmaktens behov": {
+   "sfs": "1932:242",
+   "lydelse": "1998:1553",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "nja/1997s179": {
+   "namn": "NJA 1997 s. 179",
+   "lagrum": [
+    "OL K3P22"
+   ],
+   "rubrik": "Fråga om möjlighet för kommun att meddela lokala föreskrifter för att upprätthålla den allmänna ordningen på offentlig plats. 3 kap 8 och 12 §§ ordningslagen (1993:1617).",
+   "status": "olast"
+  },
+  "nja/2012s634": {
+   "namn": "NJA 2012 s. 634",
+   "lagrum": [
+    "OL K2P29"
+   ],
+   "rubrik": "Fråga om en danstillställning var att jämställa med en offentlig tillställning och därmed krävde tillstånd enligt ordningslagen.",
+   "status": "olast"
+  },
+  "rh/1997:40": {
+   "namn": "RH 1997:40",
+   "lagrum": [
+    "OL K2P29"
+   ],
+   "rubrik": "Fråga om en fest som ungdomar anordnat skall anses som en offentlig danstillställning.",
+   "status": "olast"
+  },
+  "rh/1997:83": {
+   "namn": "RH 1997:83",
+   "lagrum": [
+    "OL K2P29"
+   ],
+   "rubrik": "En danstillställning med ett par hundra deltagare vilken anordnats av en förening och kallats medlemsfest har, med hänsyn till bland annat det sätt på vilket biljetter och medlemskort sålts, ansetts som offentlig tillställning i ordningslagens mening.",
+   "status": "olast"
+  },
+  "rh/1999:35": {
+   "namn": "RH 1999:35",
+   "lagrum": [
+    "OL K3P22"
+   ],
+   "rubrik": "Åtal mot en person som utan tillstånd sålt CD-skivor från en vagn, som varit uppställd på Sergelgatan i Stockholm under en tidsrymd av knappt tre timmar, har ogillats.",
+   "status": "olast"
+  },
+  "rh/2000:12": {
+   "namn": "RH 2000:12",
+   "lagrum": [
+    "OL K2P29"
+   ],
+   "rubrik": "Danstillställning i vilken ett åttiotal personer deltagit har inte ansetts som jämställd med en offentlig tillställning i ordningslagens mening.",
+   "status": "olast"
+  },
+  "rh/2014:60": {
+   "namn": "RH 2014:60",
+   "lagrum": [
+    "OL K5P5"
+   ],
+   "rubrik": "Innehav och användande av s.k. bengalisk eld och rökfackla under en fotbollsmatch har ansetts utgöra ett ringa fall för vilket ansvar för brott mot ordningslagen inte ska dömas ut.",
+   "status": "olast"
+  },
+  "rh/2014:51": {
+   "namn": "RH 2014:51",
+   "lagrum": [
+    "Tillträdesförbudslagen P22"
+   ],
+   "rubrik": "Fråga om delgivning av beslut om tillträdesförbud har skett på lämpligt sätt. Också fråga om straffmätning vid överträdelse av sådant förbud.",
+   "status": "olast"
+  }
+ }
+}
