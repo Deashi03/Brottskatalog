@@ -1,4 +1,4 @@
-/* Brottskatalog 3.0 – Lär dig brotten: övningsfrågor per brottsrubricering.
+/* Brottskatalog 3.1 – Lär dig brotten: övningsfrågor per brottsrubricering.
  * Frågorna ligger i ovning-data-26.js (handskrivna, med en förklaring till varje svarsalternativ).
  * Frågor om straffskalan skapas här ur brottskortens egna uppgifter, så att de aldrig kan avvika från kortet.
  * Frågor om åtalsregeln och häktning skapas på samma sätt ur det som brottskortet visar.
@@ -52,7 +52,7 @@ const ALLA_TYPER=TYPER.map(x=>x[0]);
 const ATAL_ALT=['Allmänt åtal','Fråga om angivelse','Enskilt åtal','Angivelse och allmänt intresse krävs','Allmänt åtal – angivelseregel vid närstående'];
 const ATAL_TEXT={'Allmänt åtal':'Allmänt åtal, utan krav på angivelse','Fråga om angivelse':'Angivelse från målsäganden är huvudregeln','Enskilt åtal':'Enskilt åtal: målsäganden väcker i regel åtalet själv','Angivelse och allmänt intresse krävs':'Både angivelse och att åtal är påkallat från allmän synpunkt krävs','Allmänt åtal – angivelseregel vid närstående':'Allmänt åtal, men med en särskild angivelseregel när gärningspersonen är närstående'};
 const atalText=s=>ATAL_TEXT[s]||s.replace(' – ',', men med ').replace('angivelseregel','en särskild angivelseregel');
-const HAKT=['Huvudregeln i RB 24:1 kan användas, men häktningspresumtion gäller inte','Häktningspresumtion gäller enligt RB 24:1 andra stycket','Häktning är möjlig bara på en särskild grund enligt RB 24:2, till exempel okänd identitet','Häktning är aldrig möjlig för brottet'];
+const HAKT=['Huvudregeln i RB 24:1 kan användas, men häktningspresumtion gäller inte','Häktningspresumtion gäller enligt RB 24:1 andra stycket','Bara generalregeln i RB 24:2 kan användas, till exempel vid okänd identitet','Häktning är aldrig möjlig för brottet'];
 function kortQuestions(c){
  const K=window.BK_KORT30,out=[];if(!K||c.stageType)return out;
  const v=K.atalsregel(c),t=c.title.toLocaleLowerCase('sv'),short=String(v.short||'').trim();
@@ -64,7 +64,7 @@ function kortQuestions(c){
  const x=window.BK_CUSTODY162?window.BK_CUSTODY162.assess(c):null;
  if(x&&typeof x.ordinary==='boolean'&&typeof x.presumption==='boolean'&&fixed(c)){
   const i=x.presumption?1:x.ordinary?0:x.onlyVia24_2?2:-1,pen=c.penalty.toLocaleLowerCase('sv');
-  const why=['Fängelse i ett år eller mer kan följa på brottet ('+pen+'), så huvudregeln räcker. Häktningsskäl och proportionalitet prövas för sig.','Brottet är ett sådant där häktning ska ske om det inte är uppenbart att skäl saknas. Straffskalan är '+pen+'.','Fängelse i ett år eller mer kan inte följa på brottet ('+pen+'). Då krävs en särskild grund: okänd identitet eller att personen saknar hemvist i Sverige och kan antas lämna landet.'];
+  const why=['Fängelse i ett år eller mer kan följa på brottet ('+pen+'), så huvudregeln räcker. Häktningsskäl och proportionalitet prövas för sig.','Brottet är ett sådant där häktning ska ske om det inte är uppenbart att skäl saknas. Straffskalan är '+pen+'.','Fängelse i ett år eller mer kan inte följa på brottet ('+pen+'). Då återstår generalregeln: okänd identitet eller att personen saknar hemvist i Sverige och kan antas lämna landet.'];
   if(i>=0)out.push({t:'hakt',n:2,auto:'ha',q:'En vuxen person är på sannolika skäl misstänkt för '+t+' ('+c.shortRef+'). Vad gäller om häktning?',a:[[HAKT[i],why[i]]].concat(HAKT.filter((_,k)=>k!==i).map(h=>[h,'Det stämmer inte för '+t+'. '+why[i]])),s:'RB 24:1–2; '+c.shortRef});
  }
  return out;
@@ -94,11 +94,35 @@ function tree(){
  }).filter(Boolean);
 }
 /** Väljer frågor per brott bland de valda frågetyperna: minst två typexempel, minst en rekvisitfråga och sedan övriga.
- * Inom varje grupp kommer de som senast blev fel först, sedan nya, sedan de som är dags att repetera. Lättast först i passet. */
+ * Inom varje grupp kommer de som senast blev fel först, sedan nya, sedan de som är dags att repetera. De lättare kommer i stort sett först, se ordna. */
 const PLAN={kort:{typ:2,rekv:0,n:3,tvang:0},normal:{typ:2,rekv:1,n:5,tvang:.25},allt:null};
 const DAYS=[1,3,7,16,35];
 const STRAFF_PER=20;
 const prioFn=(stats,now)=>q=>{const s=stats[q.id];if(!s)return 1;if(!s[2])return 0;const due=s[3]+DAYS[Math.min(Math.max(s[0],1),DAYS.length)-1]*864e5;return now>=due?2:3+(due-now)/864e5;};
+/** Ordnar ett pass (3.1). Brotten blandas, så att samma brott helst inte kommer två gånger i rad.
+ * Frågor där ett annat brott än det man övar är rätt svar kommer tidigast som fjärde fråga och först när ungefär 40 procent av passet är gjort.
+ * list = {q,lan?} i önskad grundordning. */
+const FALLA_FRAN=n=>Math.min(n-1,Math.max(3,Math.ceil(n*.4)));
+const brottI=x=>x.lan||x.q.for||x.q.crime;
+const arFalla=x=>!!x.lan||facit(x.q)==='annat'||!!(x.q.for&&x.q.for!==x.q.crime);
+function ordna(list,rnd=Math.random){
+ const rest=list.filter(x=>!arFalla(x)),traps=list.filter(arFalla),out=[],n=list.length;
+ while(rest.length){
+  const prev=out.length?brottI(out.at(-1)):null,left={};for(const x of rest)left[brottI(x)]=(left[brottI(x)]||0)+1;
+  // Har ett brott så många frågor kvar att de annars hamnar intill varandra i slutet tas det först.
+  const tung=Object.keys(left).find(k=>k!==prev&&left[k]>Math.ceil(rest.length/2));
+  let k=rest.findIndex(x=>brottI(x)!==prev&&(!tung||brottI(x)===tung)&&(out.length||facit(x.q)!=='inget'));
+  if(k<0)k=rest.findIndex(x=>out.length||facit(x.q)!=='inget');
+  out.push(rest.splice(Math.max(0,k),1)[0]);
+ }
+ const from=FALLA_FRAN(n);
+ for(const t of traps){
+  const lo=Math.min(from,out.length),c=[];for(let i=lo;i<=out.length;i++)c.push(i);
+  const fri=c.filter(i=>(!out[i-1]||brottI(out[i-1])!==brottI(t))&&(!out[i]||brottI(out[i])!==brottI(t))),l=fri.length?fri:c;
+  out.splice(l[Math.floor(rnd()*l.length)],0,t);
+ }
+ return out;
+}
 function buildSession(ids,mode,stats,rnd=Math.random,now=Date.now(),types=ALLA_TYPER){
  const plan=PLAN[mode]===undefined?PLAN.normal:PLAN[mode],on=new Set(types),pick=[],tv=[],sk=[],at=[],prio=prioFn(stats,now),mine=new Set(ids);
  const bulk=on.has('typ')||on.has('rekv');// straffskala, åtal och tvångsmedel är få i ett blandat pass
@@ -135,7 +159,7 @@ function buildSession(ids,mode,stats,rnd=Math.random,now=Date.now(),types=ALLA_T
  const few=(list,per)=>list.sort((a,b)=>a.p-b.p||a.r-b.r).slice(0,bulk?Math.floor(pick.length/(per-1)):plan?ids.length*2:Infinity);
  // Högst en fråga om straffskalan och en om åtalsregeln per tjugo frågor i ett blandat pass. Tyngdpunkten ligger på rubricering och rekvisit.
  const extra=few(sk,STRAFF_PER).concat(few(at,STRAFF_PER));
- return pick.concat(extra).sort((a,b)=>a.q.n-b.q.n||a.r-b.r).map(x=>x.lan?{...x.q,for:x.lan}:x.q);
+ return ordna(pick.concat(extra).sort((a,b)=>(a.q.n+a.r*1.5)-(b.q.n+b.r*1.5)),rnd).map(x=>x.lan?{...x.q,for:x.lan}:x.q);
 }
 /** Öva tvångsmedel: fristående frågor om rättegångsbalken 23–28 kap. och JO-beslut, utan koppling till ett visst brott. */
 const TVANG_LEN={kort:10,normal:20,allt:Infinity};
@@ -185,7 +209,7 @@ function buildRep(ids,stats,rnd=Math.random,now=Date.now()){
   const b=k?best(w.filter(x=>skillOf(x.q)===k)):null;
   for(const[x,l]of[[a,first],[b,second]])if(x)l.push({...x.q,for:id});
  }
- return first.concat(second);
+ return ordna(shuffle(first,rnd).concat(shuffle(second,rnd)).map(q=>({q})),rnd).map(x=>x.q);
 }
 const shuffle=(a,rnd=Math.random)=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
 
@@ -260,12 +284,54 @@ const fx={
  },
  /** Fel svar: mjukt, dovt och kort, så att det inte känns som ett straff. */
  wrong(){tone(233,0,.2,{type:'triangle',gain:.32,slideTo:196});tone(155,.13,.34,{type:'triangle',gain:.3,slideTo:123});noise(0,.07,{from:300,gain:.12,type:'lowpass'});},
+ /** Knappljuden nedan är flyttade från Swechan: litet tryck, val, bläddring, ny sida och sparat. */
+ tap(){tone(1400,0,.035,{gain:.09,slideTo:900,attack:.002});noise(0,.02,{from:3500,gain:.05});},
+ pick(on){mallet(note(on?7:2),0,.2,.15);noise(0,.015,{from:3000,gain:.04});},
+ whoosh(back){noise(0,.2,back?{from:2200,to:500,gain:.07}:{from:500,to:2600,gain:.08});},
+ reveal(){mallet(note(7),0,.4,.17);noise(0,.1,{from:900,to:3000,gain:.05});},
+ steg(i){noise(0,.16,{from:500,to:2400,gain:.06});mallet(deg(i+2),.04,.35,.17);},
+ nytt(){[0,7,12].forEach((s,i)=>mallet(note(s),i*.07,.5,.18));},
+ spara(){mallet(note(0),0,.18,.16);mallet(note(7),.07,.35,.18);},
+ ta(){mallet(note(7),0,.18,.14);mallet(note(0),.07,.3,.14);},
  /** Passet är klart: tre klockor uppåt med en baston under den sista. */
  done(){[7,12,16].forEach((s,i)=>bell(note(s),i*.22,1.1,.11));bass(note(-12),.44,1,.18);sparkle(note(24),.5,5,.05);}
 };
 
+// ---------- Partiklar (från Swechan): gnistor vid rätt svar och konfetti när passet är klart ----------
+const lugn=()=>typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+let duk=null,bitar=[],igang=false;
+const STJ=Array.from({length:8},(_,i)=>{const r=i%2?.22:.6;return [Math.cos(i*Math.PI/4)*r,Math.sin(i*Math.PI/4)*r];});
+function rita(list){
+ if(lugn()||typeof document==='undefined'||!document.body)return;
+ bitar.push(...list);if(igang)return;
+ if(!duk){duk=document.createElement('canvas');duk.className='ova31-duk';duk.setAttribute('aria-hidden','true');document.body.appendChild(duk);}
+ const dpr=Math.min(2,window.devicePixelRatio||1),c=duk.getContext('2d');if(!c)return;
+ duk.width=Math.round(innerWidth*dpr);duk.height=Math.round(innerHeight*dpr);duk.style.display='block';igang=true;
+ let prev=performance.now();
+ const ruta=t=>{
+  const dt=Math.max(0,Math.min(40,t-prev))/16.7;prev=t;c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,duk.width,duk.height);
+  bitar=bitar.filter(p=>p.age<p.life);
+  for(const p of bitar){p.age+=dt*16.7;p.vy+=p.g*dt;p.vx*=Math.pow(.985,dt);p.x+=p.vx*dt;p.y+=p.vy*dt;p.r+=p.vr*dt;
+   const k=1-p.age/p.life,co=Math.cos(p.r),si=Math.sin(p.r),z=p.s*dpr*(p.f===2?Math.max(0,k):1);
+   c.setTransform(co,si,-si,co,p.x*dpr,p.y*dpr);c.globalAlpha=Math.max(0,Math.min(1,k*1.6));c.fillStyle=p.c;
+   if(p.f===0)c.fillRect(-z/2,-z/4,z,z/2);else{c.beginPath();if(p.f===1)c.arc(0,0,z/2,0,Math.PI*2);else for(const[x,y]of STJ)c.lineTo(x*z,y*z);c.fill();}}
+  if(bitar.length)requestAnimationFrame(ruta);else{igang=false;duk.style.display='none';}
+ };
+ requestAnimationFrame(ruta);
+}
+const BRA=['#3fbf7c','#8fe3b6','#ffd60a','#ffffff'],FARG=['#e5484d','#f5a524','#30a46c','#3e63dd','#8e4ec6','#ffd60a'];
+function gnistor(el,n=14){
+ if(!el||!el.isConnected)return;const b=el.getBoundingClientRect(),R=Math.random;
+ rita(Array.from({length:n},(_,i)=>{const a=i/n*Math.PI*2+R()*.4,v=2.2+R()*3.2;return {x:b.left+b.width/2+Math.cos(a)*b.width/3,y:b.top+b.height/2+Math.sin(a)*b.height/3,vx:Math.cos(a)*v,vy:Math.sin(a)*v-1.2,s:7+R()*7,r:R()*3,vr:(R()-.5)*.3,c:BRA[i%4],life:520+R()*280,age:0,f:i%3?2:1,g:.12};}));
+}
+function konfetti(){const R=Math.random;
+ rita([-1,1].flatMap(side=>Array.from({length:70},()=>({x:side<0?0:innerWidth,y:innerHeight*.62,vx:-side*(4+R()*9),vy:-(8+R()*12),s:6+R()*7,r:R()*3,vr:(R()-.5)*.5,c:FARG[Math.floor(R()*6)],life:2200+R()*900,age:0,f:R()<.75?0:1,g:.38}))));
+}
+/** En liten skylt var femte rätt i rad. */
+function svit(n){const d=document.createElement('div');d.className='ova31-svit';d.setAttribute('aria-hidden','true');d.innerHTML=H.ic('star','sm')+n+' rätt i rad';document.body.appendChild(d);setTimeout(()=>d.remove(),1600);}
+
 // ---------- Vyer ----------
-// #ova startvyn · #ova/valj brott · #ova/typer frågetyper · #ova/lar inlärning · #ova/pass frågor · #ova/rep repetition · #ova/lista brott i repetitionen · #ova/tvang
+// #ova startvyn · #ova/valj brott · #ova/typer frågetyper · #ova/lar inlärning · #ova/pass frågor · #ova/rep repetition · #ova/lista brott i repetitionen · #ova/tvang · #ova/omrade text om ett rättsområde
 let H=null,app=null,sel=new Set(),open=new Set(),mode=read('len',{10:'kort',20:'normal',0:'allt'}[read('size',20)]||'normal'),S=null,sok='';
 let typer=new Set(read('typer',ALLA_TYPER).filter(t=>ALLA_TYPER.includes(t))),lara=read('lara',true);if(!typer.size)typer=new Set(ALLA_TYPER);
 const LAR_GRUPP=3;
@@ -285,6 +351,7 @@ function box(cs){const on=cs.filter(c=>sel.has(c.id)).length;return on===0?'':on
 const check=(state,attr,text,cls='')=>'<button type="button" class="ova26-check '+cls+' '+state+'" '+attr+' role="'+(cls?'radio':'checkbox')+'" aria-checked="'+(state==='on'?'true':state==='part'?'mixed':'false')+'" aria-label="'+esc(text)+'">'+(state==='on'?H.ic('check','sm'):state==='part'?'<i></i>':'')+'</button>';
 const crimeRow=c=>'<div class="ova26-row leaf">'+check(sel.has(c.id)?'on':'','data-ova-pick="'+esc(c.id)+'"','Välj '+c.title)+'<button type="button" class="ova26-name" data-ova-pick="'+esc(c.id)+'"><b>'+esc(c.title)+'</b><small>'+esc(tailRef(c))+' · '+D.sets[c.id].length+' frågor</small></button></div>';
 const back=(to,text)=>'<div class="detail-header"><button type="button" class="back-button" data-ova-go="'+to+'">'+H.ic('arrow-left')+' '+text+'</button></div>';
+const ljudKnapp=()=>'<button type="button" class="icon-button" data-ova-sound aria-pressed="'+soundOn()+'" aria-label="Ljud">'+SPEAKER(soundOn())+'</button>';
 const nBrott=n=>n+' brott';
 const lenBtns=()=>Object.entries({kort:'Kort',normal:'Normal',allt:'Allt'}).map(([x,l])=>'<button type="button" class="filter '+(mode===x?'active':'')+'" data-ova-size="'+x+'" aria-pressed="'+(mode===x)+'">'+l+'</button>').join('');
 const dagar=(t,now=Date.now())=>{const d=Math.round((dagSlut(t)-dagSlut(now))/DAG);return d<=0?'i dag':d===1?'i morgon':'om '+d+' dagar';};
@@ -310,7 +377,7 @@ function picker(){
   const inner=t.chapters.length?t.chapters.map(ch=>{const k=key+'/'+ch.n,o=open.has(k);
    return '<div class="ova26-row sub">'+check(box(ch.crimes),'data-ova-all="'+esc(ch.crimes.map(c=>c.id).join(','))+'"','Välj hela '+ch.n+' kap.')+'<button type="button" class="ova26-name" data-ova-toggle="'+esc(k)+'" aria-expanded="'+o+'"><b>'+esc(ch.n+' kap. '+ch.head)+'</b><small>'+nBrott(ch.crimes.length)+'</small></button>'+H.ic(o?'chevron-down':'chevron-right','sm')+'</div>'+(o?'<div class="ova26-leaves">'+setAll(ch.crimes)+ch.crimes.map(crimeRow).join('')+'</div>':'');}).join('')
    :'<div class="ova26-leaves">'+setAll(t.crimes)+t.crimes.map(crimeRow).join('')+'</div>';
-  return '<div class="ova26-law"><div class="ova26-row">'+check(box(t.crimes),'data-ova-all="'+esc(t.crimes.map(c=>c.id).join(','))+'"','Välj hela '+l.title)+'<button type="button" class="ova26-name" data-ova-toggle="'+esc(key)+'" aria-expanded="'+isOpen+'"><b>'+esc(l.title)+'</b><small>'+nBrott(t.crimes.length)+' med frågor</small></button>'+H.ic(isOpen?'chevron-down':'chevron-right','sm')+'</div>'+(isOpen?(t.chapters.length?setAll(t.crimes):'')+inner:'')+'</div>';}).join('');
+  return '<div class="ova26-law"><div class="ova26-row">'+check(box(t.crimes),'data-ova-all="'+esc(t.crimes.map(c=>c.id).join(','))+'"','Välj hela '+l.title)+'<button type="button" class="ova26-name" data-ova-toggle="'+esc(key)+'" aria-expanded="'+isOpen+'"><b>'+esc(l.title)+'</b><small>'+nBrott(t.crimes.length)+' med frågor</small></button>'+H.ic(isOpen?'chevron-down':'chevron-right','sm')+'</div>'+(isOpen?(omradeFor(l.k)?'<button type="button" class="ova31-las" data-ova-omr="'+esc(l.k)+'">'+H.ic('book-open')+'<span><b>Läs om rättsområdet</b><small>'+esc(omradeFor(l.k).namn)+' · '+lasTid(l.k)+'</small></span>'+H.ic('chevron-right','sm')+'</button>':'')+(t.chapters.length?setAll(t.crimes):'')+inner:'')+'</div>';}).join('');
  return '<main class="page ova26">'+back('#ova','Lär dig brotten')+
   '<h1 class="lag25-title">Välj brott</h1><p class="lag25-sub">Bocka i hela lagar, kapitel eller enskilda brott. Tryck på namnet för att öppna en rad.</p>'+
   '<div class="ova30-alla"><button type="button" data-ova-alla="1" '+(ids.length===tot?'disabled':'')+'>Markera alla</button><button type="button" data-ova-alla="0" '+(ids.length?'':'disabled')+'>Ta bort alla</button></div>'+
@@ -346,25 +413,50 @@ function stegHtml(c,i){
  const a=K.atal(c),h=K.haktning(c);
  return d.rubrik+d.status+'<h2 class="ova30-h">Åtal: '+esc(a.title)+'</h2><div class="sheet-copy">'+a.body+'</div><p class="ova30-ref">'+esc(a.ref)+'</p><h2 class="ova30-h">Häktning</h2><div class="sheet-copy">'+h.body+'</div><p class="ova30-ref">'+esc(h.ref)+'</p>';
 }
+/** Texterna om rättsområden utanför brottsbalken (rattsomrade-31.js). */
+const omradeFor=k=>window.BK_OMRADE31?.texter[k]||null;
+const ordI=x=>[x.namn,x.ingress,...x.delar.flatMap(d=>[d[0],...d[1]]),...x.begrepp.flat()].join(' ').split(/\s+/).filter(w=>/[\p{L}\d]/u.test(w)).length;
+const lasTid=k=>'cirka '+Math.max(1,Math.round(ordI(omradeFor(k))/200))+' minuter';
+/** Första brottet ur en lag med en text: texten visas före brottet, om den inte redan är läst eller överhoppad i den här inlärningen. */
+const lagAv=(L,i)=>G.lawKey(byId[L.ids[i]]);
+const forstI=(L,i=L.i)=>!!omradeFor(lagAv(L,i))&&L.ids.findIndex((_,j)=>lagAv(L,j)===lagAv(L,i))===i;
+const visaOmr=L=>L.steg===0&&forstI(L)&&!(L.sedd||[]).includes(lagAv(L,L.i));
+let omrVal=null;
+function omradeHtml(k){
+ const x=omradeFor(k);
+ return '<article class="ova31-text"><header class="ova31-hero"><span class="ova31-hjul">'+H.ic('book-open')+'</span><p>Om rättsområdet · '+lasTid(k)+'</p><h1>'+esc(x.namn)+'</h1><p class="in">'+txt(x.ingress)+'</p></header>'+
+  x.delar.map(([h,ps])=>'<section><h2>'+esc(h)+'</h2>'+ps.map(p=>'<p>'+txt(p)+'</p>').join('')+'</section>').join('')+
+  '<section class="beg"><h2>Ord att kunna</h2><dl>'+x.begrepp.map(([t,d])=>'<div><dt>'+esc(t)+'</dt><dd>'+txt(d)+'</dd></div>').join('')+'</dl></section>'+
+  '<section class="kal"><h2>Källor</h2><ul>'+x.kallor.map(([t,u])=>'<li><a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(t)+'</a></li>').join('')+'</ul><p>Kontrollerat '+esc(window.BK_OMRADE31.checked)+'.</p></section></article>';
+}
+function omradeView(k){return '<main class="page ova26 ova31-omr">'+back('#ova/valj','Välj brott')+omradeHtml(k)+'</main>';}
+const STEGIKON=['scale','book-open','list','shield-check'];
 function larView(){
- const L=larState(),c=byId[L.ids[L.i]],last=L.steg===STEG.length-1,slut=(L.i+1)%LAR_GRUPP===0||L.i+1===L.ids.length;
- return '<header class="ova26-top"><button type="button" class="icon-button" data-ova-go="#ova" aria-label="Avsluta inlärningen">'+H.ic('x')+'</button><div class="ova26-progress" role="progressbar" aria-valuemin="0" aria-valuemax="'+L.ids.length+'" aria-valuenow="'+L.i+'"><i style="width:'+Math.round((L.i+L.steg/STEG.length)/L.ids.length*100)+'%"></i></div><span>'+(L.i+1)+'/'+L.ids.length+'</span></header>'+
-  '<main class="page ova26 ova30-lar"><div class="ova30-steg"><span aria-hidden="true">'+STEG.map((_,i)=>'<i class="'+(i<=L.steg?'on':'')+'"></i>').join('')+'</span>Steg '+(L.steg+1)+' av '+STEG.length+' · '+STEG[L.steg]+'</div>'+stegHtml(c,L.steg)+'</main>'+
-  '<div class="ova26-bar"><div class="rad">'+(L.steg||L.i%LAR_GRUPP?'<button type="button" class="ova26-start ghost" data-ova-lar-bak aria-label="Föregående">'+H.ic('arrow-left')+'</button>':'')+'<button type="button" class="ova26-start" data-ova-lar-nasta>'+(!last?'Nästa':slut?'Öva på brotten':'Nästa brott')+'</button></div>'+
+ const L=larState(),c=byId[L.ids[L.i]],last=L.steg===STEG.length-1,slut=(L.i+1)%LAR_GRUPP===0||L.i+1===L.ids.length,omr=visaOmr(L);
+ const topp='<header class="ova26-top"><button type="button" class="icon-button" data-ova-go="#ova" aria-label="Avsluta inlärningen">'+H.ic('x')+'</button><div class="ova26-progress" role="progressbar" aria-valuemin="0" aria-valuemax="'+L.ids.length+'" aria-valuenow="'+L.i+'"><i style="width:'+Math.round((L.i+L.steg/STEG.length)/L.ids.length*100)+'%"></i></div><span>'+(L.i+1)+'/'+L.ids.length+'</span>'+ljudKnapp()+'</header>';
+ const bak=(x)=>'<button type="button" class="ova26-start ghost" data-ova-lar-bak aria-label="'+x+'">'+H.ic('arrow-left')+'</button>';
+ if(omr)return topp+'<main class="page ova26 ova31-omr">'+omradeHtml(lagAv(L,L.i))+'</main><div class="ova26-bar"><div class="rad">'+(L.i%LAR_GRUPP?bak('Föregående brott'):'')+'<button type="button" class="ova26-start" data-ova-omr-klar>Börja med brotten</button></div><button type="button" class="ova30-kan" data-ova-omr-klar>Hoppa över texten</button></div>';
+ return topp+'<main class="page ova26 ova30-lar s'+L.steg+' '+(larRikt<0?'bak':'fram')+'"><div class="ova31-stegrad"><div class="ova31-flikar" role="group" aria-label="Stegen för brottet">'+
+  STEG.map((t,i)=>'<button type="button" data-ova-lar-steg="'+i+'" class="'+(i===L.steg?'nu':i<L.steg?'klar':'')+'" aria-label="'+t+'"'+(i===L.steg?' aria-current="step"':'')+'>'+H.ic(i<L.steg?'check':STEGIKON[i])+'</button>').join('')+'</div><div class="ova30-steg">Steg '+(L.steg+1)+' av '+STEG.length+' · '+STEG[L.steg]+'</div></div><div class="ova31-in">'+stegHtml(c,L.steg)+'</div></main>'+
+  '<div class="ova26-bar"><div class="rad">'+(L.steg||L.i%LAR_GRUPP||forstI(L)?bak('Föregående'):'')+'<button type="button" class="ova26-start" data-ova-lar-nasta>'+(!last?'Nästa':slut?'Öva på brotten':'Nästa brott')+'</button></div>'+
   (L.steg===0?'<button type="button" class="ova30-kan" data-ova-lar-kan>Jag kan redan det här brottet</button>':'')+'</div>';
 }
+let larRikt=1;
+/** Texten om rättsområdet är läst eller överhoppad. */
+function omrKlar(){const L=larState();if(!L)return;L.sedd=[...(L.sedd||[]),lagAv(L,L.i)];larRikt=1;write('lar',L);render();top0();}
+function larSteg(i){const L=larState();if(!L||i===L.steg)return;larRikt=i>L.steg?1:-1;L.steg=i;write('lar',L);render();top0();}
 function larOva(L){// frågor på gruppens brott
  const from=L.i-(L.i%LAR_GRUPP),ids=L.ids.slice(from,L.i+1);
  start(buildSession(ids,mode,stats(),Math.random,Date.now(),L.typer||types()),{lar:{next:L.i+1,tot:L.ids.length}});
 }
 function larNasta(kan){
- const L=larState();if(!L)return;
+ const L=larState();if(!L)return;larRikt=1;
  if(!kan&&L.steg<STEG.length-1)L.steg++;
  else if((L.i+1)%LAR_GRUPP===0||L.i+1===L.ids.length){L.steg=STEG.length-1;write('lar',L);larOva(L);return;}
  else{L.i++;L.steg=0;}
  write('lar',L);render();top0();
 }
-function larBak(){const L=larState();if(!L)return;if(L.steg)L.steg--;else if(L.i){L.i--;L.steg=STEG.length-1;}write('lar',L);render();top0();}
+function larBak(){const L=larState();if(!L)return;larRikt=-1;if(L.steg)L.steg--;else if(forstI(L)&&!visaOmr(L))L.sedd=L.sedd.filter(k=>k!==lagAv(L,L.i));else if(L.i){L.i--;L.steg=STEG.length-1;}write('lar',L);render();top0();}
 const top0=()=>{const m=app.querySelector('main');if(m)m.scrollTop=0;};
 /** Repetera på brotten: vad som ska repeteras, och brotten som ingår. */
 function repView(){
@@ -411,31 +503,32 @@ function sessionView(){
  const after=!done?'':(q.s?'<p class="ova26-src">'+(SRC[q.k]?SRC[q.k]+'. ':'')+'Källa: '+txt(q.s)+'</p>':'')+'<div class="ova26-after">'+(S.all||multi?'':'<button type="button" data-ova-allwhy>Visa alla förklaringar</button>')+'<button type="button" data-ova-flag="'+esc(q.id)+'">'+(read('flags',[]).some(f=>f.id===q.id)?'Flaggad':'Flagga frågan')+'</button></div>';
  const last=S.i+1>=S.qs.length;
  return '<header class="ova26-top"><button type="button" class="icon-button" data-ova-go="#ova" aria-label="Avsluta övningen">'+H.ic('x')+'</button><div class="ova26-progress" role="progressbar" aria-valuemin="0" aria-valuemax="'+S.qs.length+'" aria-valuenow="'+(S.i+(done?1:0))+'"><i style="width:'+Math.round((S.i+(done?1:0))/S.qs.length*100)+'%"></i></div><span>'+(S.i+1)+'/'+S.qs.length+'</span>'+
-  '<button type="button" class="icon-button" data-ova-sound aria-pressed="'+soundOn()+'" aria-label="Ljud">'+SPEAKER(soundOn())+'</button></header><main class="page ova26 pass">'+
+  ljudKnapp()+'</header><main class="page ova26 pass">'+
   '<div class="ova26-card"><div class="kicker">'+(x.again?'Igen · ':'')+esc(KIND[q.t]||'Fråga')+(q.t==='typ'||q.t==='grans'?'':' · '+esc(c?c.title:q.g||'Tvångsmedel'))+'</div><h2>'+txt(q.q)+'</h2>'+(multi?'<p class="ova26-hint">Flera alternativ kan stämma. Markera alla som stämmer.</p>':'')+'<div class="ova26-opts">'+opts+'</div>'+after+'</div></main>'+
   (done?'<div class="ova26-bar">'+fb+'<button type="button" class="ova26-start" data-ova-next>'+(!last?'Nästa':'Visa resultat')+'</button></div>'
    :multi?'<div class="ova26-bar"><button type="button" class="ova26-start" data-ova-submit '+(S.marks.size?'':'disabled')+'>Svara</button></div>':'');
 }
 function resultView(){
  const n=S.n,all=S.right===n,l=S.lar,mer=l&&l.next<l.tot;
- return '<main class="page ova26 result"><div class="ova26-score'+(all?' all':'')+'"><strong>'+S.right+' av '+n+'</strong><span>'+(all?'Alla rätt':S.right/n>=.8?'Bra jobbat':'Fortsätt öva')+'</span></div>'+
+ return '<main class="page ova26 result"><div class="ova26-score'+(all?' all':'')+'"><div class="ova31-medalj'+(S.right/n>=.8?' guld':'')+'" aria-hidden="true"><i></i><i></i><span>'+H.ic(S.right/n>=.8?'star':'check')+'</span></div><strong>'+S.right+' av '+n+'</strong><span>'+(all?'Alla rätt':S.right/n>=.8?'Bra jobbat':'Fortsätt öva')+'</span></div>'+
   (S.ny.length?'<div class="ova30-not">'+(S.ny.length===1?esc(title(S.ny[0]))+' ligger nu i repetitionen.':nBrott(S.ny.length)+' ligger nu i repetitionen.')+'<button type="button" class="ova30-liten" data-ova-go="#ova/lista">Ändra</button></div>':'')+
   (S.missed.length?'<div class="section-heading"><h2>Att repetera</h2><span>'+S.missed.length+'</span></div><div class="ova26-missed">'+S.missed.map(q=>'<div><b>'+esc(qTitle(q))+'</b><p>'+txt(q.q)+'</p><p class="ans">'+txt(rightText(q))+'.'+(q.m?'':' '+txt(q.a[0][1]))+'</p></div>').join('')+'</div>':'')+
   '</main><div class="ova26-bar">'+(S.missed.length?'<button type="button" class="ova26-start ghost" data-ova-retry>Öva på de jag missade</button>':'')+
   (mer?'<button type="button" class="ova26-start" data-ova-lar-fort>Fortsätt med nästa brott</button>':'<button type="button" class="ova26-start" data-ova-go="'+(S.rep?'#ova/rep':'#ova')+'">Klar</button>')+'</div>';
 }
-function render(){
+/** stilla = samma vy ritas om efter ett tryck. Då spelas inte vyns inträde upp igen. */
+function render(stilla){
  if(!app)return;
  const h=location.hash,v=h.slice(5);
- if((v==='pass'&&!S)||(v==='typer'&&!chosen().length)||(v==='lar'&&!larState())){location.replace('#ova');return;}
- app.className='app-shell nav-layout ova26-shell';
- app.innerHTML=v==='valj'?picker():v==='typer'?typView():v==='lar'?larView():v==='rep'?repView():v==='lista'?listaView():v==='tvang'?tvangView():v==='pass'?(S.i>=S.qs.length?resultView():sessionView()):homeView();
+ if((v==='pass'&&!S)||(v==='typer'&&!chosen().length)||(v==='lar'&&!larState())||(v==='omrade'&&!omradeFor(omrVal))){location.replace('#ova');return;}
+ app.className='app-shell nav-layout ova26-shell'+(stilla===true?' stilla':'');
+ app.innerHTML=v==='valj'?picker():v==='typer'?typView():v==='lar'?larView():v==='rep'?repView():v==='lista'?listaView():v==='tvang'?tvangView():v==='omrade'?omradeView(omrVal):v==='pass'?(S.i>=S.qs.length?resultView():sessionView()):homeView();
 }
 /** Ett fel svar gör att frågan kommer tillbaka sist i passet, tills den har besvarats rätt. Resultatet räknar första försöket. */
 function answer(i){
  const x=S.qs[S.i];if(S.chosen!==null)return;
- const m=app.querySelector('main'),y=m.scrollTop,keep=()=>{render();app.querySelector('main').scrollTop=y;};
- if(x.q.m&&i!==-1){S.marks.has(i)?S.marks.delete(i):S.marks.add(i);keep();return;}
+ const m=app.querySelector('main'),y=m.scrollTop,keep=()=>{render(true);app.querySelector('main').scrollTop=y;};
+ if(x.q.m&&i!==-1){S.marks.has(i)?S.marks.delete(i):S.marks.add(i);fx.pick(S.marks.has(i));keep();return;}
  if(x.q.m&&!S.marks.size)return;
  S.chosen=x.q.m?-1:i;const ok=x.q.m?x.opts.every((o,k)=>o.ok===S.marks.has(k)):x.opts[i].ok,st=stats(),s=st[x.q.id]||[0,0,0,0];
  unlock();
@@ -443,7 +536,8 @@ function answer(i){
  else{S.streak=0;if(!x.again){s[1]++;s[2]=0;S.missed.push(x.q);}S.qs.push({q:x.q,opts:optsOf(x.q),again:true});fx.wrong();}
  if(!x.again){s[3]=Date.now();st[x.q.id]=s;write('stats',st);brottSvar(x.q,ok);}
  keep();
- const el=app.querySelector(ok?'.ova26-opt.ok':'.ova26-opt.bad,.ova26-opt.miss');if(el){el.classList.add(ok?'pop':'shake');el.scrollIntoView({block:'nearest',behavior:'smooth'});}
+ const el=app.querySelector(ok?'.ova26-opt.ok':'.ova26-opt.bad,.ova26-opt.miss');if(el){el.classList.add(ok?'pop':'shake');el.scrollIntoView({block:'nearest',behavior:lugn()?'auto':'smooth'});}
+ if(ok){gnistor(el,S.streak%5===0?26:14);if(S.streak%5===0)svit(S.streak);}
 }
 /** Räknar första svaret per brott. I ett repetitionspass får brottet sitt betyg när alla dess frågor är besvarade. */
 function brottSvar(q,ok){
@@ -457,12 +551,32 @@ function avsluta(){
  if(!S.rep&&!S.retry)S.ny=rep.finish(S.res);
  if(S.lar){const L=larState();if(L){if(S.lar.next<L.ids.length)write('lar',{...L,i:S.lar.next,steg:0});else write('lar',null);}}
 }
+/** Varje knapp har ett ljud. Svaren och resultatet har egna, se answer och ovaNext. */
+function knappljud(d){
+ if('ovaAnswer' in d||'ovaSubmit' in d||'ovaSound' in d)return;
+ if('ovaPick' in d)fx.pick(!sel.has(d.ovaPick));
+ else if('ovaTyp' in d)fx.pick(!typer.has(d.ovaTyp));
+ else if('ovaAll' in d)fx.pick(!d.ovaAll.split(',').every(id=>sel.has(id)));
+ else if('ovaSet' in d)fx.pick(d.on==='1');
+ else if('ovaAlla' in d)fx.pick(d.ovaAlla==='1');
+ else if('ovaTypalla' in d)fx.pick(d.ovaTypalla==='1');
+ else if('ovaRepAdd' in d||'ovaRepGamla' in d)fx.spara();
+ else if('ovaRepTa' in d||'ovaClear' in d)fx.ta();
+ else if('ovaLarNasta' in d){const L=larState();L&&L.steg<STEG.length-1?fx.steg(L.steg):fx.nytt();}
+ else if('ovaLarSteg' in d)fx.steg(+d.ovaLarSteg);
+ else if('ovaLarBak' in d)fx.whoosh(true);
+ else if('ovaNext' in d){if(S&&S.i+1<S.qs.length)fx.whoosh();}
+ else if('ovaStart' in d||'ovaLarFort' in d||'ovaTvang' in d||'ovaRepStart' in d||'ovaRetry' in d||'ovaOmrKlar' in d||'ovaLarKan' in d)fx.nytt();
+ else if('ovaNytt' in d||'ovaOmr' in d||'ovaGo' in d)fx.reveal();
+ else fx.tap();
+}
 function click(e){
- if(e.target.closest('[data-ova-open]')){location.hash='#ova';return;}
- const kk=e.target.closest('[data-ova-kort]');if(kk){const id=kk.dataset.ovaKort;rep.has(id)?rep.remove([id]):rep.add([id]);kk.outerHTML=kortKnapp(byId[id]);return;}
+ if(e.target.closest('[data-ova-open]')){unlock();fx.reveal();location.hash='#ova';return;}
+ const kk=e.target.closest('[data-ova-kort]');if(kk){const id=kk.dataset.ovaKort;unlock();rep.has(id)?fx.ta():fx.spara();rep.has(id)?rep.remove([id]):rep.add([id]);kk.outerHTML=kortKnapp(byId[id]);return;}
  const t=e.target.closest('button');
  if(!t||!location.hash.startsWith('#ova'))return;
- const d=t.dataset,keep=()=>{const m=app.querySelector('main'),y=m?m.scrollTop:0;render();const n=app.querySelector('main');if(n)n.scrollTop=y;};
+ const d=t.dataset,keep=()=>{const m=app.querySelector('main'),y=m?m.scrollTop:0;render(true);const n=app.querySelector('main');if(n)n.scrollTop=y;};
+ unlock();knappljud(d);
  if('ovaGo' in d){if(location.hash==='#ova/pass')S=null;if(d.ovaGo==='#ova/lista')sok='';location.hash=d.ovaGo;}
  else if('ovaNytt' in d){sel=new Set();open=new Set();location.hash='#ova/valj';}
  else if('ovaPick' in d){sel.has(d.ovaPick)?sel.delete(d.ovaPick):sel.add(d.ovaPick);keep();}
@@ -481,16 +595,19 @@ function click(e){
  else if('ovaLarNasta' in d){unlock();larNasta(false);}
  else if('ovaLarKan' in d){unlock();larNasta(true);}
  else if('ovaLarBak' in d)larBak();
+ else if('ovaLarSteg' in d)larSteg(+d.ovaLarSteg);
+ else if('ovaOmrKlar' in d)omrKlar();
+ else if('ovaOmr' in d){omrVal=d.ovaOmr;location.hash='#ova/omrade';}
  else if('ovaRepStart' in d){unlock();const ids=d.ovaRepStart==='due'?rep.due():rep.weakest(REP_BROTT);if(ids.length)start(buildRep(ids,stats()),{rep:true});}
  else if('ovaRepGamla' in d){rep.add(ovadeForut());keep();}
  else if('ovaRepAdd' in d){rep.add([d.ovaRepAdd]);keep();}
  else if('ovaRepTa' in d){rep.remove([d.ovaRepTa]);keep();}
  else if('ovaAnswer' in d)answer(+d.ovaAnswer);
  else if('ovaSubmit' in d)answer(-1);
- else if('ovaNext' in d){S.i++;S.chosen=null;S.marks=new Set();S.all=false;if(S.i>=S.qs.length)avsluta();render();top0();if(S.i>=S.qs.length){unlock();fx.done();if(S.right===S.n)app.querySelector('.ova26-score')?.classList.add('burst');}}
+ else if('ovaNext' in d){S.i++;S.chosen=null;S.marks=new Set();S.all=false;if(S.i>=S.qs.length)avsluta();render();top0();if(S.i>=S.qs.length){fx.done();if(S.right/S.n>=.8)konfetti();if(S.right===S.n)app.querySelector('.ova26-score')?.classList.add('burst');}}
  else if('ovaAllwhy' in d){S.all=true;keep();}
  else if('ovaFlag' in d){const f=read('flags',[]),q=S.qs[S.i].q,at=f.findIndex(x=>x.id===q.id);at>=0?f.splice(at,1):f.push({id:q.id,q:q.q,brott:qTitle(q)});write('flags',f);keep();}
- else if('ovaSound' in d){write('sound',!soundOn());keep();}
+ else if('ovaSound' in d){write('sound',!soundOn());unlock();fx.tap();keep();}
  else if('ovaRetry' in d)start(S.missed.slice(),{retry:true,lar:S.lar});
  else if('ovaCopy' in d){const text=read('flags',[]).map(f=>f.brott+' ['+f.id+']: '+f.q).join('\n');navigator.clipboard?.writeText(text).then(()=>{t.textContent='Kopierat';},()=>{});}
  else if('ovaClear' in d){write('flags',[]);keep();}
@@ -506,5 +623,5 @@ function init(all,lagar,help,root){
 }
 /** Knappen till höger om rubriken Viktigast i fliken Lagar. */
 const button=()=>Object.keys(D.sets).length?'<button type="button" class="ova26-open" data-ova-open>Lär dig brotten</button>':'';
-window.BK_OVNING26={release:'3.0',SRC,TYPER,STEG,init,render,button,kortKnapp,stegHtml,tree,questionsFor,autoQuestions,facit,lanade,buildSession,buildTvang,buildRep,tvangAll,rep,start,hash,fx,KIND,get state(){return S;}};
+window.BK_OVNING26={release:'3.1',ordna,arFalla,brottI,FALLA_FRAN,omradeFor,ordI,SRC,TYPER,STEG,init,render,button,kortKnapp,stegHtml,tree,questionsFor,autoQuestions,facit,lanade,buildSession,buildTvang,buildRep,tvangAll,rep,start,hash,fx,KIND,get state(){return S;}};
 })();

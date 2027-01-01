@@ -23,7 +23,7 @@ try{
   // 1.9.1: listan får aldrig bli bredare än skärmen, även med långa lagrum på de nya korten.
   await page.waitForSelector('.crime-card');
   assert.equal(await page.evaluate(()=>{const l=document.querySelector('.crime-list');return l.scrollWidth<=l.clientWidth+1&&[...document.querySelectorAll('.crime-card')].every(c=>c.getBoundingClientRect().right<=innerWidth);}),true,'Hela kortlistan ryms i iPhone-bredd');
-  assert.equal((await page.locator('.bk03-brand span').innerText()).trim(),'3.0','Search header must display current release 3.0');
+  assert.equal((await page.locator('.bk03-brand span').innerText()).trim(),'3.1','Search header must display current release 3.1');
   assert.equal(await page.evaluate(()=>window.BK_DATA.crimes.length),1557,'The V1.5 full database must be loaded');
 
   const custodyAudit=await page.evaluate(()=>{
@@ -418,9 +418,8 @@ try{
   await wait();
   await page.locator('[data-action="custody"]').first().click();
   const fineCustody=page.locator('[role="dialog"] .custody-box');
-  // 1.7: fyra häktningskort plus anhållande, gripande och envarsgripande (RB 24:6–7).
-  assert.equal(await fineCustody.count(),7,'All four RB 24 approaches plus RB 24:6–7 must be separately visible');
-  assert.ok(await fineCustody.nth(6).locator('.custody-mark.no').count(),'Envarsgripande kräver att fängelse kan följa (RB 24:7 andra stycket)');
+  // 3.1: bara de fyra häktningsgrunderna i RB 24:1–3.
+  assert.deepEqual(await fineCustody.locator('.custody-head strong').allInnerTexts(),['Huvudregeln','Häktningspresumtion','Generalregeln','Utredningshäktning'],'Häktningsvyn har de fyra grunderna med rätt namn');
   assert.ok(await fineCustody.nth(0).locator('.custody-mark.no').count(),'Ordinary RB 24:1 threshold cannot apply to fine-only offences');
   assert.ok(await fineCustody.nth(2).locator('.custody-mark.yes').count(),'RB 24:2 does not exclude fine-only offences by statutory range; person-specific criteria still required');
   assert.ok(await fineCustody.nth(3).locator('.custody-mark.yes').count(),'RB 24:3 can be considered via RB 24:2; case-specific conditions remain necessary');
@@ -470,8 +469,8 @@ try{
   await page.locator('.status-block [data-action="custody"]').click();
   assert.ok((await page.locator('[role="dialog"]').innerText()).includes('24:2'),'Identification custody/urgent grip scenario');
   assert.ok((await page.locator('[role="dialog"]').innerText()).includes('Utredningshäktning'),'Custody includes investigative detention at end');
-  // 1.7: anhållande och gripande (RB 24:6–7) visas i ett eget avsnitt efter häktningskorten.
-  assert.ok((await page.locator('[role="dialog"]').innerText()).includes('RB 24:7 andra stycket'),'Envarsgripande visas efter häktningskorten');
+  // 3.1: anhållande och gripande (RB 24:6–7) ingår inte längre i vyn.
+  assert.ok(!(await page.locator('[role="dialog"]').innerText()).includes('RB 24:7'),'Häktningsvyn omfattar bara RB 24:1–3');
 
   // v0.7: coercive-measures statuses are per crime, separate from actual case facts.
   await page.goto(url+'#sok',{waitUntil:'networkidle'});
@@ -595,7 +594,7 @@ try{
   assert.ok(fraudPanel.includes('grov oaktsamhet'),'Alternative fault form for the company alternative is shown');
   await page.goto(url+'#mer',{waitUntil:'networkidle'});
   const settings=await page.locator('body').innerText();
-  assert.ok(settings.includes('Version 3.0 · publicerad 2026-12-31'),'Published version must be visible in settings');
+  assert.ok(settings.includes('Version 3.1 · publicerad 2027-01-01'),'Published version must be visible in settings');
   assert.ok(settings.includes('Grunddata:'),'Source dataset age must be shown in settings');
   assert.ok(settings.includes('LAGKONTROLL'),'Source checker in settings');
   assert.deepEqual(errors,[],'No JS page errors');

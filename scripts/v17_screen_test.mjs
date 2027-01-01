@@ -48,7 +48,7 @@ assert.equal(a(okand).ordinary,null);
 assert.equal(S.label(okand),'Straffskala ej verifierad – kontrollera');
 assert.equal(S.label(fokand),'Straffskala ej verifierad – kontrollera');
 assert.equal(a(fkrig).ordinary,null);assert.equal(a(fkrig).exceptional,null);
-assert.equal(a(ringa).ordinary,false);assert.equal(S.label(ringa),'Endast särskild grund (RB 24:2)');
+assert.equal(a(ringa).ordinary,false);assert.equal(S.label(ringa),'Endast generalregeln (RB 24:2)');
 assert.equal(a(stold).ordinary,true);assert.equal(S.label(stold),'Häktning kan vara möjlig');
 // Presumtion ⇒ huvudregel
 for(const c of crimes){const x=a(c);if(x.presumption===true)assert.equal(x.ordinary,true,c.title);}
@@ -93,12 +93,13 @@ assert.match(crimes.at(-1).penaltyNote,/ringa döms till böter/);
 // Inkoppling, versioner, källor
 assert.ok(html.includes('<script src="./v17-legal-screen.js"></script>'));
 assert.ok(html.indexOf('v17-legal-screen.js')>html.indexOf('coercive-safety-15.js'));
-assert.ok(html.includes("window.BK_RELEASE = '3.0';"));
+assert.ok(html.includes("window.BK_RELEASE = '3.1';"));
 assert.ok(!html.includes('1.6.2'),'Ingen kvarglömd 1.6.2-version i index.html');
-assert.ok(html.includes("card('Envarsgripande','RB 24:7 andra stycket'"));
+// 3.1: häktningsvyn omfattar bara RB 24:1–3.
+assert.ok(!html.includes("card('Envarsgripande'")&&!html.includes("card('Anhållande'"));
 assert.ok(html.includes('ⓘ = ej verifierat'));
-assert.ok(sw.includes("'brottskatalog-v3000-20270101'")&&sw.includes('./v17-legal-screen.js'));
-assert.match(manifest,/Brottskatalog 3\.0/);
+assert.ok(sw.includes("'brottskatalog-v3100-20270101'")&&sw.includes('./v17-legal-screen.js'));
+assert.match(manifest,/Brottskatalog 3\.1/);
 for(const f of fs.readdirSync(root).filter(f=>/\.(js|html)$/.test(f)))
  assert.ok(!read(f).includes('sfs-1942-740framtagen'),'Trasig RB-länk i '+f);
 const t={BK_DATA:{categories:['Alla'],crimes:[]}};vm.runInNewContext(read('traffic-16.js'),{window:t});

@@ -913,5 +913,7 @@ jobs:
         run: node scripts/v29_tvang_test.mjs
       - name: Verify 3.0 step-by-step learning, repetition intervals and question selection
         run: node scripts/v30_test.mjs
+      - name: 3.1 – ordning, rättsområden och häktningsvyn
+        run: node scripts/v31_test.mjs
       - name: Verify 2.7 source registers (case law, JO decisions and bills per section)
         run: python3 scripts/kallregister.py --check

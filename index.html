@@ -11,7 +11,7 @@
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <link rel="apple-touch-icon" href="./icon.svg">
-  <meta name="description" content="Brottskatalog 3.0: svenskt rättsligt uppslagsverk med brott, straffskalor, förstadier och tvångsmedel. Kontrollera gällande rätt.">
+  <meta name="description" content="Brottskatalog 3.1: svenskt rättsligt uppslagsverk med brott, straffskalor, förstadier och tvångsmedel. Kontrollera gällande rätt.">
 
 
 
@@ -454,6 +454,29 @@ html,body{width:100%;max-width:100%;overflow-x:clip;overscroll-behavior-x:none;-
 .ova26-bar .rad{display:flex;gap:9px}.ova26-bar .rad .ova26-start{flex:1}.ova26-bar .rad .ova26-start.ghost{flex:0 0 auto;padding:0 18px}.ova30-kan{justify-self:center;border:0;background:none;color:var(--ink-soft);min-height:36px;font:inherit;font-size:13.5px;font-weight:650;text-decoration:underline;text-underline-offset:3px}
 .ova30-kort{display:flex;align-items:center;gap:10px;width:100%;margin:16px 0 0;padding:13px 15px;border:1px solid var(--line);border-radius:15px;background:var(--surface);color:var(--ink);font:inherit;font-size:14px;font-weight:680;text-align:left}.ova30-kort .ic{color:var(--primary)}
 .ova30-not{margin:16px 0 0;padding:13px 15px;border-radius:15px;background:var(--shade);font-size:14px;line-height:1.5}.ova30-not button{display:block;margin-top:10px}
+/* 3.1: rörelser, steg i inlärningen och texter om rättsområden. Mönster från Swechan. */
+.ova26-shell{--fjader:cubic-bezier(.2,1.35,.35,1);--guld:#f5a524}
+.ova26-shell button{transition:transform .16s var(--fjader),background-color .18s,border-color .18s,color .18s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}.ova26-shell button:not(:disabled):active{transform:scale(.97)}.ova26-shell .ova26-name:active{transform:none}.ova26-shell .icon-button:active,.ova26-shell .ova26-check:active{transform:scale(.86)}
+.ova26-start:not(.ghost){box-shadow:0 3px 0 var(--primary-deep),0 8px 18px rgba(24,59,85,.16)}.ova26-start:not(.ghost):not(:disabled):active{transform:translateY(3px) scale(.985)!important;box-shadow:0 0 0 var(--primary-deep)}:root[data-theme="dark"] .ova26-start:not(.ghost){box-shadow:0 3px 0 var(--primary-deep)}.ova26-start:disabled{box-shadow:none!important}
+.ova26-progress{height:11px;position:relative}.ova26-progress i{position:relative;overflow:hidden;transition:width .45s cubic-bezier(.2,.9,.3,1);box-shadow:inset 0 -3px 0 rgba(0,0,0,.14)}.ova26-progress i::after{content:"";position:absolute;inset:0 auto 0 0;width:54px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.6),transparent);animation:ova31-skimmer .8s ease-out both}
+.ova26-check.on::before{animation:ova31-pop .28s var(--fjader)}
+.ova26-card .ova26-opts>*{animation:ova31-upp .38s var(--fjader) both}.ova26-card .ova26-opts>:nth-child(1){animation-delay:.06s}.ova26-card .ova26-opts>:nth-child(2){animation-delay:.11s}.ova26-card .ova26-opts>:nth-child(3){animation-delay:.16s}.ova26-card .ova26-opts>:nth-child(n+4){animation-delay:.21s}
+.ova26-card{animation:ova31-fram .32s ease-out both}.ova30-val>*{animation:ova31-upp .4s var(--fjader) both}.ova30-val>:nth-child(2){animation-delay:.05s}.ova30-val>:nth-child(3){animation-delay:.1s}.ova30-val>:nth-child(n+4){animation-delay:.15s}
+.stilla .ova26-card,.stilla .ova26-card .ova26-opts>*,.stilla .ova30-val>*,.stilla .ova26-progress i::after,.stilla .ova26-check.on::before{animation:none}.stilla .ova26-card .ova26-opts>.pop{animation:ova31-ratt .5s var(--fjader)}.stilla .ova26-card .ova26-opts>.shake{animation:ova26-shake .4s ease}
+.ova26-opt.ok>.ic{animation:ova31-pop .4s var(--fjader) both}.ova26-bar .ova26-fb{animation:ova31-upp .32s var(--fjader) both}
+.ova31-stegrad{margin:14px 0 20px}.ova31-flikar{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;position:relative}.ova31-flikar button{--st:#3e63dd;position:relative;height:46px;border:1.5px solid var(--line);border-radius:15px;background:var(--surface);color:var(--muted);display:grid;place-items:center}.ova31-flikar button:nth-child(2){--st:#b8650a}.ova31-flikar button:nth-child(3){--st:#1f7a4d}.ova31-flikar button:nth-child(4){--st:#8145b5}
+.ova31-flikar button.klar{color:var(--st);border-color:color-mix(in srgb,var(--st) 40%,var(--line));background:color-mix(in srgb,var(--st) 9%,var(--surface))}.ova31-flikar button.nu{background:var(--st);border-color:var(--st);color:#fff;box-shadow:0 5px 14px color-mix(in srgb,var(--st) 34%,transparent);animation:ova31-pop2 .36s var(--fjader)}:root[data-theme="dark"] .ova31-flikar button{--st:#7f9bff}:root[data-theme="dark"] .ova31-flikar button:nth-child(2){--st:#f0b060}:root[data-theme="dark"] .ova31-flikar button:nth-child(3){--st:#7fd3a4}:root[data-theme="dark"] .ova31-flikar button:nth-child(4){--st:#c9a0ee}:root[data-theme="dark"] .ova31-flikar button.nu{color:#10161b}
+.ova31-stegrad .ova30-steg{margin:12px 2px 0;font-size:13px}.ova30-lar{--st:#3e63dd}.ova30-lar.s1{--st:#b8650a}.ova30-lar.s2{--st:#1f7a4d}.ova30-lar.s3{--st:#8145b5}.ova30-lar .ova30-steg{color:var(--st)}:root[data-theme="dark"] .ova30-lar{--st:#9fb4ff}:root[data-theme="dark"] .ova30-lar.s1{--st:#f0b060}:root[data-theme="dark"] .ova30-lar.s2{--st:#7fd3a4}:root[data-theme="dark"] .ova30-lar.s3{--st:#c9a0ee}
+.ova31-in>*{animation:ova31-fram .42s cubic-bezier(.2,.9,.3,1) both}.ova30-lar.bak .ova31-in>*{animation-name:ova31-bak}.ova31-in>:nth-child(2){animation-delay:.05s}.ova31-in>:nth-child(3){animation-delay:.1s}.ova31-in>:nth-child(n+4){animation-delay:.15s}
+.ova30-lar .penalty-panel,.ova30-lar .accordion,.ova30-lar .status-block{box-shadow:0 10px 26px rgba(24,45,62,.07)}:root[data-theme="dark"] .ova30-lar .penalty-panel,:root[data-theme="dark"] .ova30-lar .accordion,:root[data-theme="dark"] .ova30-lar .status-block{box-shadow:none}.ova30-lar .detail-body{margin-top:20px}.ova30-lar .accordions{border:0}.ova30-lar .accordion{border:1px solid var(--line);border-top:4px solid var(--st);border-radius:18px;background:var(--surface);padding:0 15px 4px}.ova30-lar .accordion>summary>:first-child .ic{color:var(--st)}.ova30-lar .accordion-content{padding-left:0}.ova30-lar h2.ova30-h{display:flex;align-items:center;gap:9px}.ova30-lar h2.ova30-h::before{content:"";width:5px;height:20px;border-radius:9px;background:var(--st)}
+.ova31-hero{position:relative;overflow:hidden;margin:16px 0 8px;padding:22px 20px 21px;border-radius:24px;color:#fff;background:linear-gradient(140deg,#2f6a93,#183b55 70%)}.ova31-hero::after{content:"";position:absolute;right:-50px;top:-60px;width:190px;height:190px;border-radius:50%;background:rgba(255,255,255,.08)}.ova31-hero p{margin:0;font-size:12.5px;font-weight:700;opacity:.86}.ova31-hero h1{margin:5px 0 9px;font-size:26px;line-height:1.14;letter-spacing:-.6px}.ova31-hero .in{font-size:15.5px;font-weight:500;line-height:1.5;opacity:1}.ova31-hjul{display:grid;place-items:center;width:46px;height:46px;margin-bottom:14px;border-radius:15px;background:rgba(255,255,255,.17);animation:ova31-pop .5s var(--fjader) .12s both}
+.ova31-text>*{animation:ova31-upp .45s var(--fjader) both}.ova31-text>:nth-child(2){animation-delay:.08s}.ova31-text>:nth-child(3){animation-delay:.14s}.ova31-text>:nth-child(n+4){animation-delay:.2s}.ova31-text section{padding:0 3px}.ova31-text h2{margin:25px 0 8px;font-size:18.5px;letter-spacing:-.25px}.ova31-text section p{margin:0 0 11px;font-size:16px;line-height:1.62;color:var(--ink);overflow-wrap:anywhere}
+.ova31-text dl{margin:0;border:1px solid var(--line);border-radius:17px;background:var(--surface);overflow:hidden}.ova31-text dl>div{padding:12px 15px;border-top:1px solid var(--line)}.ova31-text dl>div:first-child{border-top:0}.ova31-text dt{font-size:15px;font-weight:740}.ova31-text dd{margin:3px 0 0;font-size:14.5px;line-height:1.5;color:var(--ink-soft)}.ova31-text .kal h2{font-size:14px;margin-top:22px}.ova31-text .kal ul{margin:0;padding-left:18px}.ova31-text .kal li,.ova31-text .kal p{font-size:13px;line-height:1.5;color:var(--muted)}.ova31-text .kal a{color:var(--primary)}.ova31-text .kal p{margin:9px 0 0}
+.ova31-las{display:flex;align-items:center;gap:12px;width:calc(100% - 26px);margin:4px 13px 12px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--accent);color:var(--ink);font:inherit;text-align:left}.ova31-las span{flex:1;min-width:0}.ova31-las b{display:block;font-size:14px}.ova31-las small{display:block;margin-top:2px;color:var(--ink-soft);font-size:12.5px}.ova31-las .ic{flex:none;color:var(--primary)}
+.ova31-medalj{position:relative;width:96px;height:96px;margin:0 auto 12px}.ova26-score .ova31-medalj span{position:absolute;inset:0;border-radius:50%;display:grid;place-items:center;color:#fff;background:linear-gradient(140deg,#3c7ba5,#1d4562);animation:ova31-medalj .7s var(--fjader) both}.ova26-score .ova31-medalj.guld span{background:radial-gradient(circle at 35% 30%,#ffe48a,#f5a524 60%,#c8730a);box-shadow:0 10px 28px rgba(245,165,36,.34)}.ova31-medalj .ic{width:46px;height:46px}.ova31-medalj i{position:absolute;inset:4px;border-radius:50%;border:4px solid rgba(245,165,36,.55);opacity:0}.ova31-medalj.guld i{animation:ova31-ring 1s ease-out .3s}.ova31-medalj.guld i+i{animation-delay:.55s}
+.ova31-duk{position:fixed;inset:0;width:100%;height:100%;z-index:60;pointer-events:none}.ova31-svit{position:fixed;left:50%;top:calc(env(safe-area-inset-top) + 64px);z-index:61;display:flex;align-items:center;gap:6px;padding:7px 15px;border-radius:99px;background:linear-gradient(135deg,#c65a00,#c8383d);color:#fff;font-size:14px;font-weight:750;box-shadow:0 5px 14px rgba(200,80,30,.3);pointer-events:none;white-space:nowrap;animation:ova31-svit 1.5s ease both}
+@keyframes ova31-fram{from{opacity:0;transform:translateX(30px)}}@keyframes ova31-bak{from{opacity:0;transform:translateX(-30px)}}@keyframes ova31-upp{from{opacity:0;transform:translateY(16px) scale(.97)}}@keyframes ova31-pop{from{transform:scale(0)}}@keyframes ova31-pop2{from{transform:scale(.82)}}@keyframes ova31-ratt{35%{transform:scale(1.045)}60%{transform:scale(.985)}}@keyframes ova31-skimmer{from{left:-60px}to{left:100%}}@keyframes ova31-ring{from{opacity:.8;transform:scale(1)}to{opacity:0;transform:scale(1.75)}}@keyframes ova31-medalj{0%{opacity:0;transform:scale(0) rotate(-40deg)}60%{opacity:1;transform:scale(1.15) rotate(8deg)}}@keyframes ova31-svit{0%,100%{opacity:0}15%,80%{opacity:1}0%,100%{transform:translate(-50%,-6px)}15%,80%{transform:translate(-50%,0)}}
+@media(prefers-reduced-motion:reduce){.ova26-shell *,.ova26-shell *::before,.ova26-shell *::after,.ova31-svit{animation:none!important;transition:none!important}.ova31-svit{transform:translateX(-50%)}}
 /* 2.5: fliken Lagar */
 .lag25-box{background:var(--surface);border:1px solid var(--line);border-radius:17px;overflow:hidden}
 .lag25-row{display:flex;align-items:center;gap:10px;width:100%;min-height:54px;padding:9px 13px 9px 16px;border:0;border-top:1px solid var(--line);background:none;color:var(--ink);text-align:left;font:inherit}.lag25-row:first-child{border-top:0}.lag25-row:active{background:var(--shade)}
@@ -470,7 +493,7 @@ html,body{width:100%;max-width:100%;overflow-x:clip;overscroll-behavior-x:none;-
   <title>Brottskatalog · steg 2</title>
 </head>
 <body>
-  <div id="app" class="app-shell nav-layout " data-bk17-hash="a0f71a15a097142321ed8bf4" aria-live="polite"><!--BK17-SHELL--><main class="page"><div class="bk03-brand"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7l-4 6h8L7 7Zm10 0-4 6h8l-4-6ZM6 21h12"></path></svg><strong>Brottskatalog</strong><span>3.0</span></div>
+  <div id="app" class="app-shell nav-layout " data-bk17-hash="afc0819a839471e7ed1a8da6" aria-live="polite"><!--BK17-SHELL--><main class="page"><div class="bk03-brand"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7l-4 6h8L7 7Zm10 0-4 6h8l-4-6ZM6 21h12"></path></svg><strong>Brottskatalog</strong><span>3.1</span></div>
   <label class="search-box" for="crime-search"><svg class="ic lg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="7"></circle><path d="m16 16 5 5"></path></svg><input id="crime-search" type="search" placeholder="T.ex. ringa stöld, BrB 8:2…" inputmode="search" enterkeyhint="search" autocapitalize="off" autocomplete="off" spellcheck="false" value=""><button class="search-clear" data-action="clear-search" aria-label="Rensa sökning" style="display:none"><svg class="ic sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg></button></label>
   <div class="filter-strip" role="group" aria-label="Filtrera brott"><button class="filter active" data-category="Alla" aria-pressed="true">Alla</button><button class="filter " data-category="Tillgrepp" aria-pressed="false">Tillgrepp</button><button class="filter " data-category="Person" aria-pressed="false">Person</button><button class="filter " data-category="Frid" aria-pressed="false">Frid</button><button class="filter " data-category="Sexualbrott" aria-pressed="false">Sexualbrott</button><button class="filter " data-category="Narkotika och alkohol" aria-pressed="false">Narkotika och alkohol</button><button class="filter " data-category="Trafik" aria-pressed="false">Trafik</button><button class="filter " data-category="Förmögenhet" aria-pressed="false">Förmögenhet</button><button class="filter " data-category="Skadegörelse" aria-pressed="false">Skadegörelse</button><button class="filter " data-category="Vapen och explosiva varor" aria-pressed="false">Vapen och explosiva varor</button><button class="filter " data-category="Allmän ordning" aria-pressed="false">Allmän ordning</button><button class="filter " data-category="Allmän verksamhet" aria-pressed="false">Allmän verksamhet</button><button class="filter " data-category="Urkund" aria-pressed="false">Urkund</button><button class="filter " data-category="Rättsväsende" aria-pressed="false">Rättsväsende</button><button class="filter " data-category="Allmänfarliga" aria-pressed="false">Allmänfarliga</button><button class="filter " data-category="Ekonomisk brottslighet" aria-pressed="false">Ekonomisk brottslighet</button><button class="filter " data-category="Smuggling" aria-pressed="false">Smuggling</button><button class="filter " data-category="Utlänningsbrott" aria-pressed="false">Utlänningsbrott</button><button class="filter " data-category="Djur och natur" aria-pressed="false">Djur och natur</button><button class="filter " data-category="Rikets säkerhet" aria-pressed="false">Rikets säkerhet</button></div>
   <div id="quick-area"><div class="section-heading"><h2>Snabbval</h2></div><div class="quick-row"><button type="button" class="quick-chip" data-open="ringa-stold"><svg class="ic sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>Ringa stöld</button><button type="button" class="quick-chip" data-open="misshandel"><svg class="ic sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>Misshandel</button><button type="button" class="quick-chip" data-open="ofredande"><svg class="ic sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>Ofredande</button></div></div>
@@ -666,8 +689,8 @@ window.BK_STATUTES = out;
 </script>
   <script>
 /* Brottskatalog – UI prototype data. No claim of complete coverage or legal verification. */
-window.BK_RELEASE = '3.0';
-window.BK_RELEASE_DATE = '2026-12-31';
+window.BK_RELEASE = '3.1';
+window.BK_RELEASE_DATE = '2027-01-01';
 window.BK_DATA = {
   date: '2026-10-12',
   categories: ['Alla', 'Tillgrepp', 'Person', 'Frid', 'Narkotika'],
@@ -1076,6 +1099,7 @@ D.date='2026-10-12';
 <script src="./ovning-data-26.js"></script>
 <script src="./ovning-data-30.js"></script>
 <script src="./fsrs-30.js"></script>
+<script src="./rattsomrade-31.js"></script>
 <script src="./ovning-26.js"></script>
 <script src="./rubricering-19.js"></script>
 <script src="./enhetlighet-20.js"></script>
@@ -1590,7 +1614,7 @@ function coerciveSection(c){
   const tone=e=>c.applicabilityConditional?'unknown':reg.score(c,e).tone;
   const yesCount=list.filter(e=>tone(e)!=='unknown'&&(reg.eligible?reg.eligible(c,e):reg.score(c,e).tone!=='no')).length;
   const unknownCount=list.filter(e=>tone(e)==='unknown').length;
-  const inside=n===24?'<button class="related" data-action="custody" data-id="'+escapeHtml(c.id)+'">Häktning · öppna fyrakortsöversikt '+ic('chevron-right','sm')+'</button>':list.map(render).join('');
+  const inside=n===24?'<button class="related" data-action="custody" data-id="'+escapeHtml(c.id)+'">Häktning · öppna de fyra grunderna '+ic('chevron-right','sm')+'</button>':list.map(render).join('');
   const status=n===24?'Egen översikt':yesCount+'/'+list.length+' ✓'+(unknownCount?' · '+unknownCount+' ⓘ':'');
   return '<details class="coercive-chapter"><summary><strong>RB '+n+'</strong><span>'+names[n]+'</span><small class="chapter-count">'+status+'</small>'+ic('chevron-down','sm')+'</summary><div>'+inside+'</div></details>';
  }).join('')+'</div>';
@@ -1734,17 +1758,17 @@ function custodyInnehall30(c){
  const stageRule=stage?' För förstadiet gäller det fullbordade brottets straffskala: försök högst som fullbordat brott (BrB 23:1), förberedelse och stämpling under dess högsta straff (BrB 23:2).':'';
  const ordinaryNote=x.ordinary===null?'Appen har inte kunnat verifiera straffskalan för denna post. Grått betyder ”kontrollera själv” – inte att häktning är utesluten. Kontrollera om fängelse i ett år eller mer är föreskrivet.'+stageRule:
    x.ordinary?'Pröva häktningsskäl, proportionalitet och den förväntade påföljden. Häktning enligt 24:1 är förbjuden om endast böter kan förväntas.'+stageRule:
-   'Fängelse i ett år eller mer är inte föreskrivet för brottet. Häktning kan bara ske på särskild grund enligt RB 24:2.';
- const a=card('Huvudregel','RB 24:1',x.ordinary,stage?'Fullbordat brotts max ≥ 1 år':'Straffmax ≥ 1 år','Sannolika skäl',
+   'Fängelse i ett år eller mer är inte föreskrivet för brottet. Häktning kan bara ske enligt generalregeln, RB 24:2.';
+ const a=card('Huvudregeln','RB 24:1 första stycket',x.ordinary,stage?'Fullbordat brotts max ≥ 1 år':'Straffmax ≥ 1 år','Sannolika skäl',
   '<small>MINST ETT HÄKTNINGSSKÄL</small>'+tags(['Flyktfara','Kollusionsfara','Recidivfara']),ordinaryNote);
- const b=card('Häktningspresumtion','RB 24:1 st. 2',x.presumption,
+ const b=card('Häktningspresumtion','RB 24:1 andra stycket',x.presumption,
   stage?'Huvudbrottets straffmin ≥ 4 år':'Straffmin ≥ 1 år 6 mån eller särskilt angivet brott',
   'Sannolika skäl','<small>PRESUMTIONSGRUND</small><p>'+
   (stage?'Straffbart försök, förberedelse eller stämpling till brott med minst fyra års fängelse som lägsta straff.':
    'Brott med minimistraff ett år och sex månader, eller grov fridskränkning, grov kvinnofridskränkning eller hedersförtryck.')+'</p>'+
   (x.privileged?'<p><b>Förbehåll:</b> '+escapeHtml(x.privileged)+' Bedöms gärningen som ett sådant fall gäller inte presumtionen; pröva då huvudregeln.</p>':''),
   (x.presumption===null?'Straffskalan är inte verifierad – kontrollera minimistraffet. ':'')+'Gäller om det inte är uppenbart att skäl till häktning saknas. Proportionalitet och förväntad påföljd måste beaktas.');
- const d=card('Särskilda grunder','RB 24:2',x.exceptional,'Ingen särskild straffskalegräns','Sannolika skäl',
+ const d=card('Generalregeln','RB 24:2',x.exceptional,'Ingen särskild straffskalegräns','Sannolika skäl',
   '<small>MINST EN GRUND</small><p><b>P. 1 · Identitet:</b> Okänd och vägrar ange namn/hemvist eller uppgifterna kan antas osanna.</p><div class="custody-or">ELLER</div><p><b>P. 2 · Hemvist:</b> Saknar hemvist i Sverige och riskerar att lämna landet för att undandra sig lagföring eller straff.</p>',
   (x.exceptional===null?'Brottets tillämplighet är villkorad (t.ex. krigstid) och måste kontrolleras. ':'Grönt visar endast att brottstypen inte utesluter grunden. ')+'Identitet, hemvist och undandraganderisk måste kontrolleras. Proportionalitet (RB 24:1 tredje stycket) ska alltid beaktas.');
  const route=x.onlyVia24_2?'Endast via RB 24:2':x.ordinary===null?'Via RB 24:2 – pröva 24:1 själv':'Via RB 24:1 eller 24:2';
@@ -1752,21 +1776,10 @@ function custodyInnehall30(c){
   '<small>BÅDA KRÄVS</small><p>Övriga villkor enligt RB 24:1 första, tredje och fjärde styckena eller RB 24:2.</p><div class="custody-or">OCH</div><p>Synnerlig vikt att ta personen i förvar i avvaktan på ytterligare utredning.</p>',
   (x.onlyVia24_2?'Endast via 24:2: den särskilda identitets- eller hemvistgrunden måste vara uppfylld.':'Övriga villkor enligt 24:1 eller 24:2 måste vara uppfyllda.')+
   ' Ny häktningsprövning senast inom en vecka (RB 24:19).');
- const arrestState=x.ordinary===true||x.exceptional===true?true:null;
- const f=card('Anhållande','RB 24:6',arrestState,'Som för häktning','Sannolika skäl / skälig misstanke',
-  '<p>Om det finns skäl att häkta någon får han eller hon anhållas i avvaktan på rättens prövning.</p><div class="custody-or">ELLER</div><p>Skäligen misstänkt och synnerlig vikt att personen tas i förvar i avvaktan på ytterligare utredning.</p>',
-  'Beslutas av åklagare. Anhållningsbeslutet ska ange brottet och grunden.');
- const g=card('Gripande av polisman','RB 24:7 första stycket',arrestState,'Som för anhållande','Som för anhållande',
-  '<p>Finns det skäl att anhålla någon får en polisman i brådskande fall gripa honom eller henne utan anhållningsbeslut.</p>',
-  'Den gripne ska så snart som möjligt förhöras, och åklagaren ska skyndsamt underrättas. Efter förhöret beslutar åklagaren omedelbart om anhållande; annars hävs gripandet. Polisen får häva gripandet om det är uppenbart att skäl för fortsatt frihetsberövande saknas (RB 24:8).');
- const h=card('Envarsgripande','RB 24:7 andra stycket',x.arrestByAnyone,'Fängelse kan följa på brottet','Påträffad på bar gärning eller flyende fot',
-  '<p>Den som har begått brott på vilket fängelse kan följa och påträffas på bar gärning eller flyende fot får gripas av envar.</p><div class="custody-or">ELLER</div><p>Den som är efterlyst för brott – oberoende av brottets straffskala.</p>',
-  (x.arrestByAnyone===null?'Straffskalan är inte verifierad – kontrollera att fängelse ingår. ':'')+'Den gripne ska skyndsamt överlämnas till närmaste polisman.');
  const note='Grönt = brottskortet utesluter inte prövning, aldrig ett beslut. Rött = villkoret är inte uppfyllt. Grått = appen kan inte verifiera villkoret – kontrollera själv. För RB 24:2 och 24:3 krävs faktiska omständigheter. Under 18 år krävs synnerliga skäl för häktning (LUL 23 §).';
  return {body:a+b+d+e+
-  '<h3 class="custody-section17">Före häktning: anhållande och gripande</h3>'+f+g+h+
   '<p class="custody-note">'+escapeHtml(note)+'</p>',
-  ref:'RB 24:1–3, 6–8, 19; LUL 23 §; BrB 23:1–2 · Granskat 2026-10-26 (häktning enligt SFS 2026:1319).'};
+  ref:'RB 24:1–3, 19; LUL 23 §; BrB 23:1–2 · Granskat 2026-10-26 (häktning enligt SFS 2026:1319).'};
 }
 // 1.7.1: kort besked vid tryck, fördjupning (när/hur/säger nej) och länk till lagrummet.
 const titleSet171=new Set(crimes.map(x=>x.title.toLocaleLowerCase('sv')));

@@ -104,5 +104,5 @@ try{
  await page.goto(url+'#ova/pass');await ready();await page.waitForSelector('.ova30-val');assert.match(await txt('.ova26-flags b'),/1 flaggad/);
  await page.locator('[data-ova-go="#ova/tvang"]').click();await page.locator('[data-ova-size="normal"]').click();await page.locator('[data-ova-tvang]').click();await page.waitForSelector('.ova26-opt');assert.equal(await O(()=>window.BK_OVNING26.state.qs.length),20);await tap(false);
  assert.deepEqual(errors,[]);
- console.log('PASS v26 UI (3.0)');
+ console.log('PASS v26 UI (3.1)');
 }finally{await browser.close();}

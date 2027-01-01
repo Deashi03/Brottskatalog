@@ -17,7 +17,7 @@ try{
   for(const c of crimes){
    const x=S.custody(c),lab=S.label(c);out.counts[lab]=(out.counts[lab]||0)+1;
    if(x.presumption===true&&x.ordinary!==true)out.presNoOrd.push(c.title);
-   if(x.ordinary===null&&lab==='Endast särskild grund (RB 24:2)')out.unknownNo.push(c.title);
+   if(x.ordinary===null&&lab==='Endast generalregeln (RB 24:2)')out.unknownNo.push(c.title);
    if(c.stageType&&c.stageStatus==='punishable'&&x.onlyVia24_2){
     const p=byId[c.stageParentId],pm=Number(p?.penaltyRange?.max);
     const reaches=c.stageType==='forsok'?(pm>=1||p?.penaltyRange?.life):(pm>1||p?.penaltyRange?.life);
@@ -49,10 +49,10 @@ try{
  assert.equal(r.samples['Försök till grov misshandel'],'Häktning kan vara möjlig');
  assert.equal(r.samples['Förberedelse till rån'],'Häktning kan vara möjlig');
  assert.equal(r.samples['Försök till mord'],'Häktningspresumtion – pröva skäl');
- assert.equal(r.samples['Ringa stöld'],'Endast särskild grund (RB 24:2)');
+ assert.equal(r.samples['Ringa stöld'],'Endast generalregeln (RB 24:2)');
  assert.equal(r.samples['Rån'],'Häktningspresumtion – pröva skäl');
 
- // Gränssnitt: försök till stöld visar grön huvudregel, grå/grön/röd enligt tre lägen, och gripandekort.
+ // Gränssnitt: försök till stöld visar grön huvudregel, grå/grön/röd enligt tre lägen.
  const search=page.locator('#crime-search');
  await search.fill('Försök till stöld');await page.waitForTimeout(400);
  await page.locator('.crime-card').filter({has:page.getByText('Försök till stöld',{exact:true})}).first().click();
@@ -60,8 +60,9 @@ try{
  assert.match(await page.locator('button.status-row[data-action="custody"]').innerText(),/Häktning kan vara möjlig/);
  await page.locator('button.status-row[data-action="custody"]').click();await page.waitForTimeout(300);
  const sheet=await page.locator('#sheet-root').innerText();
- for(const s of ['RB 24:1','RB 24:6','Envarsgripande','Fullbordat brotts max ≥ 1 år'])assert.ok(sheet.includes(s),'Häktningsvyn saknar '+s);
- assert.equal(await page.locator('#sheet-root .custody-mark.yes').count()>=4,true);
+ for(const s of ['RB 24:1','RB 24:2','RB 24:3','Huvudregeln','Häktningspresumtion','Generalregeln','Utredningshäktning','Fullbordat brotts max ≥ 1 år'])assert.ok(sheet.includes(s),'Häktningsvyn saknar '+s);
+ for(const s of ['RB 24:6','RB 24:7','Envarsgripande','Anhållande'])assert.ok(!sheet.includes(s),'Häktningsvyn ska bara ha RB 24:1–3 (3.1), fann '+s);
+ assert.equal(await page.locator('#sheet-root .custody-mark.yes').count(),3,'huvudregeln, generalregeln och utredningshäktning (3.1)');
  assert.deepEqual(errors,[]);
  // 1.7.1: varje straffbart kort har en känd åtalsregel med lagrum som finns offline.
  const pros=await page.evaluate(()=>{const P=window.BK_PROSECUTION171,crimes=window.BK_APP17.crimes,S=window.BK_STATUTES;
