@@ -98,7 +98,7 @@ assert.ok(!html.includes('1.6.2'),'Ingen kvarglömd 1.6.2-version i index.html')
 assert.ok(html.includes("card('Envarsgripande','RB 24:7 andra stycket'"));
 assert.ok(html.includes('ⓘ = ej verifierat'));
 assert.ok(sw.includes("'brottskatalog-v3000-20270101'")&&sw.includes('./v17-legal-screen.js'));
-assert.match(manifest,/Brottskatalog 2\.14/);
+assert.match(manifest,/Brottskatalog 3\.0/);
 for(const f of fs.readdirSync(root).filter(f=>/\.(js|html)$/.test(f)))
  assert.ok(!read(f).includes('sfs-1942-740framtagen'),'Trasig RB-länk i '+f);
 const t={BK_DATA:{categories:['Alla'],crimes:[]}};vm.runInNewContext(read('traffic-16.js'),{window:t});
