@@ -24,7 +24,7 @@ window.BK_FRAGOR32(String.raw`
 2 Ett bolag fäller bokar i en ädellövskog. Chefen vet att det krävs tillstånd men vill inte vänta, eftersom virkespriset är högt just nu.|Avverkningen kräver tillstånd.|sf ti n
 i2 En ägare gallrar sin fjällnära skog så att den växer bättre. Hen tar ner vart femte träd och har inte sökt tillstånd.|Sådan gallring kräver inget tillstånd.|Lagen har ett undantag.|sf bi
 i2 En ägare hugger ner en gran i sin villaträdgård. Den är 20 meter hög, och hen anmäler inte det till Skogsstyrelsen.|Trädgården är ingen sådan skog som reglerna gäller.|Inget tillstånd krävs här.|sf AK
-? 2 Var krävs tillstånd från Skogsstyrelsen för att avverka?|+I fjällnära skog|+I ädellövskog|-I en egen villaträdgård // Det är ingen sådan skog.|-I all skog i hela landet // I vanlig skog räcker det normalt med en anmälan.
+? 2 Var krävs normalt tillstånd från Skogsstyrelsen för att avverka skog som ska ersättas med ny?|+I fjällnära skog|+I ädellövskog|-I en egen villaträdgård // Det är ingen sådan skog.|-I all skog i hela landet // I vanlig skog räcker det normalt med en anmälan.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Det gäller 38 a §.|-Fängelse i högst fyra år // Maxstraffet är sex månader.|-Inget straff // Brottet är straffbart.
 = sf|38 a §
 ! En föreskrift eller anmälan enligt skogsvårdslagen saknas.
@@ -42,8 +42,8 @@ i2 En man plockar torra kvistar i sin egen skog till en brasa. Han fyller en hel
 ! Virket kommer från olaglig avverkning.
 2 En importör säljer tropiskt virke i Sverige. Det höggs i en nationalpark där all avverkning är förbjuden. Importören vet det. EU:s äldre timmerförordning gäller för virket.|Virket kommer från ett skyddat område.|bi SU n
 2 Ett golvföretag för in parkett på marknaden. Träden höggs utan tillstånd i ursprungslandet. Företaget frågade aldrig om papper. EU:s äldre timmerförordning gäller för virket.|Oaktsamhet räcker, och förbudet gäller även trävaror.|n HA sf
-3 Ett sågverk har tillstånd i utlandet att hugga 1 000 träd men hugger 5 000. En svensk firma vet det och säljer virket här. EU:s äldre timmerförordning gäller för virket.|Villkoren i tillståndet har brutits i avverkningslandet.|n sa FU
-2 En möbelkedja säljer nya bord av ett träslag som var fridlyst där det höggs. Inköpschefen såg varningen men beställde ändå. EU:s äldre timmerförordning gäller för virket.|Träden höggs olagligt.|bi SU n
+3 Ett sågverk har tillstånd i utlandet att hugga 1 000 träd men hugger 5 000. En svensk firma vet det, importerar det olagliga virket direkt och säljer det här. EU:s äldre timmerförordning gäller för virket.|Villkoren i tillståndet har brutits i avverkningslandet.|n sa FU
+2 En möbelkedja importerar och säljer bord av träd som höggs olagligt i ett naturreservat utanför EU. Inköpschefen såg varningen men beställde ändå. EU:s äldre timmerförordning gäller för virket.|Träden höggs olagligt.|bi SU n
 i2 Ett företag säljer virke med kontrollerade tillstånd från ursprungslandet. Det kommer från ett land där många andra hugger olagligt.|Avverkningen var laglig.|Försäljningen är tillåten.|sf SU
 i2 En kvinna säljer ett begagnat bord av ek på en loppmarknad. Hon vet inte vilket land träet kommer från.|Hon släpper inte ut nytt virke från olaglig avverkning på marknaden.|Bordet är redan i bruk.|HA sf
 ? 2 Vilket lands regler avgör om avverkningen var olaglig?|+Landet där träden höggs|-Landet där bordet står // Det är landet där träden höggs.|-Alltid Sverige // Det är landet där träden höggs.|-Landet där köparen bor // Det är landet där träden höggs.
@@ -63,7 +63,7 @@ i2 Ett barn samlar fina stenar på en strand. Det tar med sig en hel hink hem oc
 ! Tillståndet finns, men arbetsplanen eller säkerheten saknas.
 2 Ett bolag har undersökningstillstånd för nickel. Det har skickat en arbetsplan till markägaren men chefen låter borra fast hen vet att planen inte gäller än.|En gällande arbetsplan måste finnas.|ml TV n
 2 Ett bolag med undersökningstillstånd och arbetsplan börjar gräva. Chefen vet att lagen också kräver ekonomisk säkerhet men har inte ordnat den.|Säkerheten ska finnas före start.|ml mg n
-3 Ett bolag med undersökningstillstånd har en arbetsplan för en gård. Det börjar borra även på granngården och tror att planen räcker.|Arbetsplanen måste gälla det arbete som görs. Oaktsamhet räcker.|n ml AK
+3 Ett bolag har undersökningstillstånd för två gårdar men en arbetsplan för bara den ena. Det börjar borra även på den andra gården och tror att planen räcker.|Arbetsplanen måste gälla det arbete som görs. Oaktsamhet räcker.|n ml AK
 2 Ett bolag har undersökningstillstånd för litium. Markägaren protesterar mot arbetsplanen, och frågan är inte avgjord. Chefen vet det men låter gräva provgropar.|Planen gäller inte än.|ml TV n
 i2 Ett bolag har undersökningstillstånd, säkerhet och gällande arbetsplan och borrar enligt planen.|Alla krav är uppfyllda.|Arbetet är tillåtet.|ml mg
 i2 En forskare ritar en karta över berget vid ett skrivbord. Hen ska senare kanske söka tillstånd för att borra där.|Inget arbete görs på marken.|Ingen arbetsplan krävs.|ml TV
@@ -116,7 +116,7 @@ i2 En familj åker en egen liten flotte på en sjö på semestern. De har ingen 
 = fu|7 kap. 78 §
 ! Någon i föreningens ledning ljuger eller använder tillgångarna fel.
 2 En ledamot i en flottningsstyrelse skickar en handling till länsstyrelsen. Hen vet att uppgiften om flottledens skulder är falsk. Inget strängare straffbud gäller.|Hen lämnar oriktig uppgift mot bättre vetande.|fs OF n
-2 En revisor i en flottningsförening ser en falsk siffra i styrelsens handling. Hen säger med flit inget om den i sin berättelse. Inget strängare straffbud gäller.|Revisorn måste anmärka på den falska uppgiften.|fs BO n
+2 En revisor i en flottningsförening ser en falsk siffra i styrelsens handling. Hen säger med flit inget om den i den berättelse som läggs fram på föreningens stämma. Inget strängare straffbud gäller.|Revisorn måste anmärka på den falska uppgiften.|fs BO n
 3 En flottningschef använder med flit de flottandes förskott till att reparera en annan förenings damm. Lagen tillåter inte det. Inget strängare straffbud gäller.|Medlen får bara användas till sitt ändamål.|n TH fs
 2 En flottningschef säger på flottningsstämman i en skriftlig rapport att dammen är lagad. Hen vet att den inte är det. Inget strängare straffbud gäller.|Uppgiften är medvetet falsk.|fs OF n
 i2 En flottningschef lägger fram riktiga siffror på flottningsstämman. Föreningen har gått med förlust, och medlemmarna blir arga.|Uppgifterna är riktiga.|Ingenting är fel.|fs OF

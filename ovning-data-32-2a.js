@@ -23,10 +23,10 @@ window.BK_FRAGOR32(String.raw`
 ~av v21-vagavgift-brukande-efter-omhandertagna-skyltar|Brottet gäller ägaren när ett tungt fordon används efter att skyltarna har tagits om hand på grund av obetald vägavgift.
 = tp|14 kap. 1 § och 3 kap. 84 §
 ! En tävling på väg kräver tillstånd.
-1 En klubb bjuder in till ett springlopp på en landsväg. Startavgift tas ut och tiden mäts. Klubben vet att tillstånd krävs men har inte sökt något.|Klubben anordnar en tävling på väg utan tillstånd.|mf va n
+1 En klubb bjuder in till ett cykellopp på en landsväg. Startavgift tas ut och tiden mäts. Klubben vet att tillstånd krävs men har inte sökt något.|Klubben anordnar en tävling på väg utan tillstånd.|mf va n
 1 En bilhandlare ordnar en poängtävling för veteranbilar genom tre byar. Hen vet att det krävs tillstånd men hinner inte söka.|Även en tävling med lugn körning kräver tillstånd.|mf VT n
 2 Ett rullskidlopp har tillstånd för en viss väg mellan klockan 8 och 12. Ledningen vet det men låter loppet hålla på till klockan 16.|Tävlingen ordnas i strid med tillståndet.|n OO va
-2 En förening tror att en annan förening har fixat alla papper inför ett cykellopp. Den kontrollerar inte saken. Inget tillstånd finns.|Oaktsamhet räcker.|n mf VT
+2 En förening tror att en annan förening har fixat alla papper inför ett cykellopp. Den kontrollerar inte saken. Loppet körs på landsvägen, och inget tillstånd finns.|Oaktsamhet räcker.|n mf VT
 3 En grupp vänner lägger ut en inbjudan till en orienteringstävling för bilar på natten. Deltagarna ska köra på vanliga vägar och den snabbaste vinner ett pris. Frågan gäller den som ordnar det hela. Hen vet att det krävs tillstånd men har inte sökt.|Inbjudan, regler och pris visar att det är en anordnad tävling på väg.|VT UV mf
 i2 En klass ordnar ett maratonlopp på banan runt idrottsplatsen. Ingen del av loppet går på väg.|Kravet på tillstånd gäller tävling på väg.|Loppet går inte på någon väg.|mf va
 ? 1 Vem kan dömas för brottet?|+Den som anordnar tävlingen|-Varje åskådare // Bestämmelsen gäller anordnaren.|-Den som bor vid vägen // Bestämmelsen gäller anordnaren.|-Varje deltagare, bara för att hen är med // Bestämmelsen gäller anordnaren.
@@ -35,7 +35,7 @@ i2 En klass ordnar ett maratonlopp på banan runt idrottsplatsen. Ingen del av l
 = vm|8 kap. 4 § och 9 kap. 1 §
 ! Bara väghållaren eller den som hen anlitar får göra sådant med vägmärken.
 1 En man är trött på trafiken förbi huset. Han sätter upp en egen skylt med en röd ring och siffran 30 vid den allmänna gatan.|Skylten kan förväxlas med ett vägmärke.|va FS n
-1 En kvinna vrider ett märke om enkelriktat så att pilen pekar åt fel håll. Märket är helt.|Åtgärder med vägmärken får bara göras av den som ansvarar för dem.|SG va n
+1 En kvinna skruvar ned ett märke om enkelriktat och sätter upp det igen så att pilen pekar åt fel håll. Märket är helt.|Åtgärder med vägmärken får bara göras av den som ansvarar för dem.|SG va n
 2 Ett evenemangsbolag flyttar undan förbudsmärken under en mässa för att gästerna ska kunna parkera. Bolaget tror att det är tillåtet men har inte frågat.|Oaktsamhet räcker.|n va EF
 2 En byalagsordförande målar själv ett övergångsställe på den allmänna vägen genom byn.|Det som målas har samma innebörd som en anordning enligt förordningen.|SG va n
 3 En pensionär byter ut ett slitet vägmärke mot ett nytt som hen har köpt på nätet. Märket är riktigt och sitter på rätt plats. Väghållaren har inte bett om det.|Även en välmenad åtgärd får bara göras av rätt person.|n FS va
@@ -47,9 +47,9 @@ i2 Ett träd faller över en väg i en kurva. En bilist ställer tillfälligt ut
 ! Utbildningen kräver tillstånd, och brottet kan ge fängelse.
 1 En man hyr en lokal och ordnar riskettan för blivande bilförare varje lördag. Han tar betalt och vet att han saknar det tillstånd som krävs.|Han bedriver riskutbildning utan tillstånd.|ts mu n
 2 Ett bolag får sitt tillstånd för riskutbildning återkallat. Ledningen har läst beslutet men fortsätter med kurserna. Frågan gäller själva utbildningen.|Tillståndet finns inte längre när kurserna hålls.|ts OI n
-2 En halkbana i Norrland erbjuder kurser i risktvåan. Ägaren vet att ansökan om tillstånd har avslagits.|Kurserna hålls utan tillstånd.|ts mu tp
+2 En halkbana i Norrland håller kurser i risktvåan varje helg. Ägaren vet att ansökan om tillstånd har avslagits.|Kurserna hålls utan tillstånd.|ts mu tp
 3 Tre lärare delar på arbetet med riskutbildning i en källare. Ingen av dem har tillstånd, och de säger till eleverna att allt är i sin ordning. Frågan gäller själva utbildningen.|De bedriver tillsammans utbildningen utan tillstånd.|BE ts n
-3 En kursledare ordnar riskutbildning för motorcykel på hemlig plats. Tillståndet som hen visar upp gäller en annan person.|Hen har inget eget tillstånd för utbildningen.|FU mu n
+3 En kursledare ordnar i egen firma och utan tillstånd riskutbildning för motorcykel på hemlig plats. Tillståndet som hen visar upp gäller en annan person.|Hen har inget eget tillstånd för utbildningen.|FU mu n
 i2 En förälder pratar med sitt barn om risker i trafiken varje gång de övningskör. Det är ingen kurs.|Samtalen är inte sådan utbildning som kräver tillstånd.|Det är ingen riskutbildning enligt körkortslagen.|ts mu
 ? 2 Vilket straff gäller om brottet är ringa?|+Böter eller fängelse i högst sex månader|-Inget straff // Även ringa brott är straffbart.|-Fängelse i högst två år // Det gäller när brottet inte är ringa.|-Bara varning // Det är inget straff.
 ? 3 Vad gäller för den som har tillstånd men inte följer reglerna?|+Hen kan dömas till böter|-Hen kan dömas till fängelse i högst två år // Det gäller den som saknar tillstånd.|-Hen går alltid fri // Brott mot reglerna ger böter.|-Hen förlorar sitt körkort som straff // Det är inte straffet för brottet.
@@ -58,7 +58,7 @@ i2 En förälder pratar med sitt barn om risker i trafiken varje gång de övnin
 ! Den som med uppsåt hindrar kontrollen kan dömas.
 1 En lastbilschaufför vägrar att öppna skåpet när en bilinspektör ska kontrollera lasten. Chauffören förstår vad kontrollen gäller.|Hen hindrar en kontroll av fordonets last.|HF VM n
 2 En bilist stannar vid en flygande inspektion men låser bilen, lägger nyckeln i fickan och säger att motorn inte får undersökas.|Hen hindrar inspektionen med uppsåt.|HF ou n
-2 En bussägare gömmer två av sina bussar när polisen kommer till garaget för en inspektion. Hen säger att bussarna är sålda.|Även inspektion i företagets lokaler omfattas vid yrkesmässig trafik.|BF ou n
+2 En bussägare gömmer två av de bussar som hen kör betalande resenärer med när polisen kommer till garaget för en inspektion. Hen säger att bussarna är sålda.|Även inspektion i företagets lokaler omfattas vid yrkesmässig trafik.|BF ou n
 3 En förare påstår gång på gång att färdskrivaren är trasig för att dra ut på kontrollen tills inspektören måste åka. Skrivaren fungerar.|Att försvåra kontrollen räcker.|HF n ou
 3 En chaufför låtsas inte förstå svenska eller engelska och startar motorn varje gång inspektören går fram till hjulen. Hen vill att inspektören ska ge upp.|Hen försvårar kontrollen med uppsåt.|VM n HT
 i2 En förare kan inte öppna lastutrymmet vid en kontroll eftersom låset har frusit. Hen gör sitt bästa för att få upp det.|Brottet kräver uppsåt att hindra eller försvåra.|Föraren försöker hjälpa till.|HF OO
@@ -70,7 +70,7 @@ i2 En förare kan inte öppna lastutrymmet vid en kontroll eftersom låset har f
 1 En man ska registreringsbesikta sin ombyggda bil. Han påstår att bromsarna är original. Han har själv bytt dem mot en typ som inte är godkänd.|Uppgiften är oriktig och har betydelse vid besiktningen.|fr ti n
 2 Ett bolag söker typgodkännande för en moped. Det skriver in en lägre bullernivå än vad proverna har visat.|Den oriktiga uppgiften finns i en ansökan om typgodkännande.|ti fr n
 2 En importör uppger fel motoreffekt vid provningen för ett enskilt godkännande. Siffran har betydelse för godkännandet. Hen har gissat i stället för att läsa i papperen.|Oaktsamhet räcker.|n fr fb
-2 En tillverkare utfärdar ett intyg om överensstämmelse. Hen skriver medvetet att släpet klarar en tyngre last än det är godkänt för.|Oriktig uppgift i ett intyg om överensstämmelse omfattas.|ti OI n
+2 En tillverkare utfärdar ett intyg om överensstämmelse. Hen skriver medvetet att släpet klarar en tyngre last än det är godkänt för. Utgå från att inget brott i brottsbalken är begånget.|Oriktig uppgift i ett intyg om överensstämmelse omfattas.|ti OI n
 3 Ett provlabb vill bli utsett till teknisk tjänst. I ansökan påstår det att personalen har en utbildning som ingen av dem har.|Även ansökan om att bli utsedd som teknisk tjänst omfattas.|OF n ti
 i3 En person skriver fel lackfärg i ett papper inför en lämplighetsbesiktning. Färgen har ingen betydelse, och ingen kan bli vilseledd.|En uppgift som saknar betydelse för godkännandet är inte straffbar.|Felet saknar betydelse för frågan om godkännande.|fr ti
 ? 2 Var kan den oriktiga uppgiften ha lämnats?|+I en ansökan om typgodkännande|+Vid registreringsbesiktning|+I ett intyg om överensstämmelse|-I en bilannons // Annonser omfattas inte.|-I ett köpekontrakt // Köpekontrakt omfattas inte av paragrafen.
@@ -87,7 +87,7 @@ i2 En hemmasnickare bygger en enda kärra åt sig själv. Hen har inget typgodk�
 ? 2 Vad ska tillverkaren göra?|+Utfärda intyg om överensstämmelse|+Märka det som tillverkas|+Anmäla om tillverkningen upphör|-Besiktiga kundens bil varje år // Det är inte tillverkarens skyldighet.|-Registrera kunden som ägare // Det är inte en skyldighet enligt dessa regler.
 = fb|2 kap. 12 § och 8 kap. 7 §
 ! Ett gällande förbud har överträtts.
-1 Myndigheten förbjuder försäljning av en viss barnkärra för cykel som räknas som släp och har farliga axlar. En butik känner till beslutet men säljer ändå slut på lagret.|Butiken bryter mot förbudet att sälja.|ti ou n
+1 Myndigheten förbjuder försäljning av en viss typgodkänd släpvagn för personbil som har farliga axlar. En butik känner till beslutet men säljer ändå slut på lagret.|Butiken bryter mot förbudet att sälja.|ti ou n
 2 En bilfirma får veta att en viss bilmodell inte får tas i bruk på grund av farliga utsläpp. Firman börjar ändå använda modellen som hyrbil.|Även att ta fordonet i bruk är förbjudet.|MJ ti n
 2 En verkstad köper in däck av en typ som har förbjudits. Den missar beslutet, trots att det har skickats till verkstaden, och säljer däcken vidare.|Oaktsamhet räcker.|n ti ou
 2 En grossist säljer förbjudna strålkastare till andra företag men inte till privatpersoner. Grossisten känner till beslutet.|Förbudet gäller all försäljning.|n ti BE
@@ -120,12 +120,12 @@ i2 En säljare anmäler ett ägarbyte med alla rätta uppgifter. Köparen ångra
 = sk|6 kap. 1, 3 och 4 §§
 ! Fordonet har använts efter att skyltarna har tagits om hand.
 1 Polisen tar skyltarna från en bil eftersom fordonsskatten inte är betald. Ägaren var med när det hände. Hen kör ändå bilen till arbetet dagen efter.|Ägaren använder bilen trots användningsförbudet.|av fr n
-2 En ägare lånar ut sin bil till en kompis. Hen säger inget om att polisen har tagit skyltarna för obetald skatt.|Ägaren låter bilen användas i strid med förbudet.|av sa OC
-2 Skyltarna på en motorcykel har tagits om hand på grund av skatteskuld. Ägaren tror att skulden är betald men kontrollerar inte saken, och kör iväg.|Oaktsamhet räcker.|n fr av
+2 En ägare lånar ut sin bil till en kompis. Hen säger inget om att polisen har tagit skyltarna för skatt som fortfarande är obetald. Kompisen kör iväg.|Ägaren låter bilen användas i strid med förbudet.|av sa OC
+2 Skyltarna på en motorcykel har tagits om hand på grund av skatteskuld. Skulden är kvar. Ägaren tror att den är betald men kontrollerar inte saken, och kör iväg.|Oaktsamhet räcker.|n fr av
 3 En ägare ställer av sin bil efter att skyltarna har tagits för obetald skatt. Sedan kör hen bilen ändå. Skatten är fortfarande inte betald.|Förbudet gäller även ett avställt fordon i den situationen.|n av fr
 3 En ägare till en skåpbil sätter på skyltarna från en annan bil. Polisen har tagit de egna för obetald skatt. Frågan gäller körningen efter att skyltarna togs.|Ägaren använder fordonet trots förbudet.|n sa av
 i2 En ägare får skyltarna omhändertagna för obetald skatt. Hen betalar allt och får tillbaka skyltarna innan hen kör igen.|Förbudet gäller inte längre.|Skatten är betald och skyltarna är återlämnade.|av fr
-? 3 Vad är följden om skatten är obetald men skyltarna inte har tagits om hand?|+Penningböter|-Fängelse i högst sex månader // Det kräver att skyltarna har tagits om hand.|-Ingen påföljd // Ägaren kan dömas till penningböter.|-Fängelse i lägst sex månader // Någon sådan skala finns inte.
+? 3 Vad är följden om någon kör trots användningsförbudet men skyltarna inte har tagits om hand?|+Penningböter|-Fängelse i högst sex månader // Det kräver att skyltarna har tagits om hand.|-Ingen påföljd // Ägaren kan dömas till penningböter.|-Fängelse i lägst sex månader // Någon sådan skala finns inte.
 ? 2 Vem kan dömas enligt bestämmelsen?|+Fordonsägaren|-Den tidigare ägaren // Bestämmelsen gäller den som äger bilen.|-Polisen som tog skyltarna // Bestämmelsen gäller ägaren.|-Varje passagerare // Bestämmelsen gäller ägaren.
 ## lagen om förbud mot vissa radar- och laserinstrument
 = rv|2 och 3 §§
@@ -166,7 +166,7 @@ i2 En farfar visar sitt barnbarn hur en moped startas på den egna gårdsplanen.
 ! Åtgärden kräver tillstånd.
 1 En lantbrukare gör en ny infart från sin åker till den allmänna vägen. Hen har inte sökt tillstånd hos Trafikverket och inte tagit reda på om det behövs.|En ny anslutning till en allmän väg kräver tillstånd.|vm TV n
 1 En butiksägare vet att hen behöver tillstånd men ställer ändå upp en kiosk på kanten av den allmänna vägen, inom vägområdet.|Byggnader inom vägområdet kräver tillstånd.|vm EF n
-2 En fiberfirma gräver ner kablar längs en allmän väg. Den har fått nej på sin ansökan om tillstånd men fortsätter ändå.|Ledningar inom vägområdet kräver tillstånd.|SG vm n
+2 En fiberfirma gräver ner kablar i diket som hör till en allmän väg. Den har fått nej på sin ansökan om tillstånd men fortsätter ändå.|Ledningar inom vägområdet kräver tillstånd.|SG vm n
 2 En markägare breddar sin befintliga utfart mot landsvägen. Hen har inte kontrollerat om det krävs tillstånd.|Även ändring av en anslutning kräver tillstånd. Oaktsamhet räcker.|n ve vm
 3 En kommuninvånare planterar stora stenar inom vägområdet så att bilar ska sakta ner. Hen har inte frågat väghållaren. Stenarna gör vägen svårare att sköta och farligare.|Åtgärden kan påverka trafiksäkerheten och kräver tillstånd.|vm FF n
 i2 En vattenledning under den allmänna vägen går sönder och måste lagas genast. Ägaren börjar gräva och underrättar väghållaren samma dag.|Vid en brådskande skada får arbetet påbörjas utan tillstånd.|Ledningens ägare har följt undantaget.|SG vm
@@ -174,20 +174,20 @@ i2 En vattenledning under den allmänna vägen går sönder och måste lagas gen
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Även fängelse ingår.|-Fängelse i högst två år // Maxstraffet är sex månader.|-Bara penningböter // Även fängelse ingår.
 = ve|41 och 71 §§
 ! Trafikföreskriften gäller för alla som kör där.
-1 En förare kör lastbil på en enskild väg. Hen har sett skylten som visar att väghållningsmyndigheten har förbjudit tunga lastbilar där.|Hen bryter mot trafikföreskriften för den enskilda vägen.|va tk VT
+1 En förare kör en tung lastbil på en enskild väg. Hen har sett skylten som visar att väghållningsmyndigheten har förbjudit tunga lastbilar där.|Hen bryter mot trafikföreskriften för den enskilda vägen.|va tk VT
 2 Väghållningsmyndigheten har förbjudit motortrafik på en enskild väg nära en korsning. En boende kör där varje morgon ändå.|Förbudet gäller även de som bor där om de inte har undantag.|TV va n
 2 En budfirma kör skåpbil på en enskild väg som bara får användas av traktorer enligt myndighetens beslut. Chauffören har sett skylten.|Föreskriften inskränker trafiken på vägen.|TV VT n
-3 En taxichaufför har undantag för att köra på en avstängd enskild väg fram till klockan 20. Hen kör där klockan 23 för att spara tid.|Undantaget gäller inte den tiden.|n va TV
-i2 En markägare har satt upp en egen skylt om att sopbilar inte får köra på den enskilda vägen. Väghållningsmyndigheten har inte beslutat något. En sopbil kör där.|Brottet gäller föreskrifter som väghållningsmyndigheten har meddelat.|Det finns ingen sådan föreskrift.|va tk
+3 En taxichaufför har undantag från väghållningsmyndighetens förbud och får köra på en avstängd enskild väg fram till klockan 20. Hen kör där klockan 23 för att spara tid.|Undantaget gäller inte den tiden.|n va TV
+i2 En granne har satt upp en egen skylt om att sopbilar inte får köra på en enskild väg som hen inte äger. Väghållningsmyndigheten har inte beslutat något. En sopbil kör där.|Brottet gäller föreskrifter som väghållningsmyndigheten har meddelat.|Det finns ingen sådan föreskrift.|va tk
 i2 En kvinna cyklar på en enskild väg där myndigheten har förbjudit motordrivna fordon. Cykeln har ingen motor.|Föreskriften gäller trafik med motordrivna fordon.|Hon kör inget motordrivet fordon.|TV tk
 ? 1 Vem beslutar om en sådan trafikföreskrift?|+Väghållningsmyndigheten|-Den som äger marken // Det är en myndighet som beslutar.|-Vägföreningen på egen hand // Det är en myndighet som beslutar.|-Regeringen // Det är väghållningsmyndigheten som beslutar.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst sex månader // Det gäller otillåtna åtgärder vid allmän väg.|-Fängelse i högst ett år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
 ## terrängkörningslagen
 = tk|1 och 4 §§
 ! Körningen är förbjuden och inte ringa.
-1 Två kompisar vet att det är förbjudet men kör motocross över en blöt myr en sommardag. De gör det för att det är roligt.|Körning på barmark i terräng är förbjuden för nöjes skull.|TV VT n
+1 Två kompisar vet att det är förbjudet men kör motocross över en blöt myr en sommardag. Markägaren har sagt ja. De gör det för att det är roligt.|Körning på barmark i terräng är förbjuden för nöjes skull.|TV VT n
 1 En turist struntar i en skylt om att terrängkörning är förbjuden och kör sin fyrhjulsdrivna bil långt ut på en gräsbevuxen hed för att kunna tälta vid en sjö.|Körning i terräng på barmark är förbjuden.|TV AK n
-2 En man kör snöskoter genom en snötäckt skog med små granplantor. Han ser topparna sticka upp, och flera går av.|På snötäckt skogsmark med plantskog är körning förbjuden när det finns risk för skada.|AK SG n
+2 En man kör snöskoter genom sin egen snötäckta skog med små granplantor. Han ser topparna sticka upp, och flera går av.|På snötäckt skogsmark med plantskog är körning förbjuden när det finns risk för skada.|AK SG n
 2 En kvinna kör snöskoter över en åker med tunt snötäcke. Hon tänker inte på att grödan under kan skadas.|Oaktsamhet räcker. Det är inte uppenbart att körningen är riskfri.|n TV SG
 3 En jägare känner till förbudet mot körning i terräng men kör fyrhjuling flera kilometer över barmark för att slippa gå till sitt pass. Inget undantag gäller för körningen.|Jakt är inte jordbruk eller skogsbruk.|n TV VT
 i2 En skogsägare kör traktor på barmark för att hämta virke från sin avverkning. Han gör det i tre dagar och har inte sökt någon dispens.|Förbudet gäller inte körning för skogsbruk.|Körningen är en del av skogsbruket.|TV AK
@@ -211,8 +211,8 @@ i2 En pappa kör sin dotter och hennes vän till skolan i familjens bil. Det är
 1 En klubb ordnar folkrace på sin inhägnade bana. Ordföranden vet att det krävs motortävlingsförsäkring men har inte tecknat någon.|Den som anordnar tävlingen ska ha försäkringen.|tp VT n
 2 En klubb ordnar träning med motorcyklar på en inhägnad bana. Den tror att försäkring bara krävs vid riktiga tävlingar.|Träning räknas som tävling enligt lagen.|n tp OC
 2 Ett företag ordnar en uppvisning med monstertruckar på en inhägnad arena. Chefen vet att försäkringen har gått ut.|Uppvisning inom ett inhägnat tävlingsområde omfattas.|tp AM n
-3 En grupp förare kör tävling på en inhägnad bana utan någon anordnare. Banägaren har inte upplåtit banan till någon och har ingen försäkring. Frågan gäller banägaren.|Finns det ingen anordnare ligger plikten på tävlingsområdets ägare.|tp n VT
-3 En markägare har upplåtit sin bana till en klubb för träning. Det finns ingen annan som ordnar träningen. Klubben har ingen försäkring. Frågan gäller klubben.|När området är upplåtet för tävling ligger plikten på den som har fått det.|n tp va
+3 En grupp förare kör biltävling på en inhägnad bana utan någon anordnare. Banägaren har inte upplåtit banan till någon och vet om tävlingen men har ingen försäkring. Frågan gäller banägaren.|Finns det ingen anordnare ligger plikten på tävlingsområdets ägare.|tp n VT
+3 En markägare har upplåtit sin bana till en klubb för träning med motorcyklar på ett inhägnat område. Det finns ingen annan som ordnar träningen. Klubben har ingen försäkring. Frågan gäller klubben.|När området är upplåtet för tävling ligger plikten på den som har fått det.|n tp va
 i2 En idrottsförening ordnar en cykeltävling på en inhägnad bana. Den har ingen motortävlingsförsäkring.|Plikten gäller motordrivna fordon.|Cyklarna har ingen motor.|tp VT
 ? 2 Vilken körning inom ett inhägnat område räknas som tävling?|+Träning|+Övningskörning|+Uppvisning|-Körning på en allmän väg till banan // Den sker inte inom området.|-Körning på en parkering utanför området // Den sker inte inom området.
 ? 1 Vem ska i första hand ha försäkringen?|+Den som anordnar tävlingen|-Varje åskådare // Plikten ligger på anordnaren.|-Kommunen // Plikten ligger på anordnaren.|-Varje förare för sig // Plikten ligger på anordnaren.
@@ -222,7 +222,7 @@ i2 En idrottsförening ordnar en cykeltävling på en inhägnad bana. Den har in
 1 Ett universitet provar en självkörande skåpbil på stadens gator för att utvärdera en ny funktion. Projektledaren vet att det krävs tillstånd men har inte sökt det.|Försök med automatiserade fordon kräver tillstånd.|VT tp n
 2 Ett bolag har tillstånd med villkor om att en människa ska sitta beredd i bilen. För att spara pengar låter ledningen bilen köra tom i några veckor.|Försöken sker i strid med tillståndet.|VT FF n
 2 Ett företag fortsätter sina försök med en självkörande lastbil efter att tillståndet har gått ut. Ingen har kontrollerat datumet.|Oaktsamhet räcker.|n ou VT
-2 En biltillverkare testar en ny automatisk funktion som inte ingår i typgodkännandet. Det sker på landsväg. Ledningen vet att försök kräver tillstånd men har inte sökt det.|Att testa sådana funktioner är försöksverksamhet.|ti ou n
+2 En biltillverkare testar en bil som kör sig själv. Det sker på landsväg. Ledningen vet att försök kräver tillstånd men har inte sökt det.|Att testa sådana funktioner är försöksverksamhet.|ti ou n
 3 Ett bolag får tillstånd för försök i maxfart 30 kilometer i timmen. Det höjer farten till 50 för att få bättre testdata, fast vägen tillåter 70.|Villkoren i tillståndet ska följas även om vägen tillåter högre fart.|n VT ti
 i2 En bilägare använder sin typgodkända bils farthållare och filhållning på motorvägen.|Funktionerna ingår i typgodkännandet och testas inte.|Det är ingen försöksverksamhet.|VT ou
 ? 2 Vad krävs för att få tillstånd?|+Att trafiksäkerheten kan säkerställas|+Att omgivningen inte störs väsentligt|-Att bilen är typgodkänd i Sverige // Det krävs inte för försöket.|-Att försöket leder till en produkt som ska säljas // Det krävs inte.
@@ -232,7 +232,7 @@ i2 En bilägare använder sin typgodkända bils farthållare och filhållning p�
 ! Ägaren borde ha hindrat att fordonet användes.
 1 Polisen tar skyltarna från en tung lastbil för att vägavgiften inte är betald. Ägaren vet om det men skickar ändå ut lastbilen nästa morgon.|Ägaren låter lastbilen användas utan att avgiften är betald.|sk sa n
 2 En åkare vet att skyltarna är tagna på grund av obetald vägavgift. Hen säger inget till sin förare, som kör i väg.|Ägaren har inte gjort det som krävs för att hindra körningen.|sk n OC
-2 En åkeriägare lämnar nycklarna framme i garaget efter att skyltarna har tagits för obetald vägavgift. Hen vet att förarna brukar hämta lastbilen själva.|Oaktsamhet räcker. Ägaren skulle ha hindrat körningen.|n sk fr
+2 En åkeriägare lämnar nycklarna framme i garaget efter att skyltarna har tagits för obetald vägavgift. Hen vet att förarna brukar hämta lastbilen själva. En av dem kör i väg med en lastbil samma dag, fast avgiften är obetald.|Oaktsamhet räcker. Ägaren skulle ha hindrat körningen.|n sk fr
 3 Ett byggbolag hyr en tung lastbil och bestämmer vem som får köra den. Skyltarna tas för obetald vägavgift, men bolaget låter körningen fortsätta. Frågan gäller bolagets chef.|Den som har nyttjanderätt och bestämmer över föraren ansvarar i ägarens ställe.|n sk sa
 3 En man lånar en tung lastbil utan lov. Skyltarna har tagits för obetald vägavgift, vilket han vet. Han kör till en annan stad. Frågan gäller användningen trots omhändertagna skyltar.|Den som använder fordonet utan lov döms i ägarens ställe.|sk n fr
 i2 En åkare har lämnat ett betalningsuppdrag för vägavgiften till banken. Pengarna har inte hunnit bokföras när lastbilen kör.|Förbudet gäller inte när ett betalningsuppdrag har lämnats.|Åkaren har gjort det som krävs.|sk fr

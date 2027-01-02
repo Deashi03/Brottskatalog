@@ -416,8 +416,8 @@ i2 En pappa tar en vanlig bild på sina barn när de badar vid stranden. Han ski
 ~kt traffic16-3|Brottet gäller den som låter en obehörig person köra.
 = kf|3 § andra stycket
 ! Föraren har rätt att köra men bryter mot en föreskrift om den rätten.
-2 En mans körkort har ett villkor: han får bara köra bilar med automatisk växellåda. Han vet det men lånar en väns bil med manuell växellåda.|Han har körkort men bryter mot villkoret.|VT kt n
-2 Lina har körkortstillstånd. Hennes faster lär henne att köra på en landsväg. De vet att en handledare måste vara godkänd men har aldrig ansökt om det. Frågan gäller Lina.|Övningskörningen följer inte föreskrifterna.|n VT kg
+2 En mans körkort har ett villkor: han får bara köra bilar med automatisk växellåda. Han vet det men kör en väns bil med manuell växellåda.|Han har körkort men bryter mot villkoret.|VT kt n
+2 Linas körkort har ett villkor om att hon bara får köra i dagsljus. Hon har inte läst det som står på kortet. En kväll i november kör hon hem från jobbet i mörker.|Villkoret följs inte. Oaktsamhet räcker.|n VT kg
 2 En förare måste enligt sitt körkort ha ett alkolås i bilen. Hen kör sin systers bil utan alkolås och är nykter.|Villkoret om alkolås har inte följts.|RA kg n
 3 En man har tappat bort sina linser men kör ändå till jobbet. Körkortet har ett villkor om glasögon eller linser. Han ser ”rätt bra” ändå.|Villkoret gäller även på korta och vana resor.|n VT kg
 i2 En kvinna kör med de glasögon som körkortet kräver. Det är mörkt, och hon har haft sitt körkort i bara tre veckor.|Villkoret följs.|Hon följer villkoret i körkortet.|kg VT

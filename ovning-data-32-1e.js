@@ -18,7 +18,7 @@ window.BK_FRAGOR32(String.raw`
 ! Det är förbjudet att tillverka sprit utan rätt till det och att ha olovligt tillverkad sprit.
 1 En man kokar mäsk på vinden och får fram åtta liter sprit. Han ska dricka den själv och har inget tillstånd. Frågan gäller spriten.|Det är förbjudet att tillverka sprit utan rätt, även för eget bruk.|sg ja de
 1 En kvinna får fem liter hembränt av sin svåger. Hon vet att den är hemgjord och häller upp den på flaskor till sommarens fester.|Hon förvärvar och innehar olovligt tillverkad sprit.|fo in sm
-2 En man kör tio dunkar hembränt åt sin bror från Dalarna till Uppsala. Han får inget betalt och ska inte dricka något själv. Utgå från att brottet inte är grovt.|Att forsla olovligt tillverkad sprit räcker.|sg an sm
+2 En man kör tio dunkar hembränt åt sin bror från Dalarna till Uppsala. Han får inget betalt och ska inte dricka något själv. Utgå från att brottet inte är grovt. Han vet vad det är.|Att forsla olovligt tillverkad sprit räcker.|sg an sm
 2 En kvinna gömmer sin sambos hembrända sprit i en brunn när polisen är på väg. Hon har inte varit med och tillverkat den. Utgå från att brottet inte är grovt.|Den som döljer sådan sprit begår brott, även om någon annan har gjort den.|de fo n
 2 En kock gör tre liter brännvin av potatis i restaurangens kök efter stängning. Hen ska ge det till sina vänner i julklapp.|Man får inte tillverka sprit utan tillstånd.|sg ja de
 i1 En kvinna köper en flaska snaps på Systembolaget och kryddar den hemma med örter från trädgården.|Hon har köpt spriten lagligt och bara kryddat den. Hon har inte tillverkat sprit.|Spriten är varken olovligt tillverkad eller köpt av någon olovlig tillverkare.|ja de
@@ -38,10 +38,10 @@ i2 Ett destilleri gör 100 000 liter gin om året. Det har godkänts enligt regl
 1 En man har köpt delar och byggt en apparat för hembränning. Den står i pannrummet och är färdig att använda. Han har inte hunnit tillverka någon sprit.|Det räcker att inneha en destillationsapparat i strid med lagen.|sp sg in
 2 En svetsare bygger hembränningsapparater på beställning och säljer dem till bekanta. Han har aldrig gjort någon sprit själv.|Brottet omfattar den som tillverkar och överlåter apparaterna.|sp fo sg
 2 En kvinna har ärvt en gammal hembränningsapparat. Hon vet vad den är och sparar den i källaren utan tillstånd för att kanske sälja den.|Innehavet är förbjudet, även om hon har ärvt den.|sp te n
-2 En man säljer en specialtillverkad kolonn på nätet. Den är gjord för att användas i en hembränningsapparat, och han vet om det. Han säljer bara den delen.|Även delar till en sådan apparat omfattas.|sp in fo
+2 En man säljer en specialtillverkad kolonn på nätet. Den är gjord för att användas i en hembränningsapparat, och varken han eller köparen har rätt att tillverka sprit, vilket han vet. Han säljer bara den delen.|Även delar till en sådan apparat omfattas.|sp in fo
 2 En kvinna lånar hem en färdig hembränningsapparat från sin granne. Hon vet att den inte är tillåten och har inte hunnit använda den när polisen kommer.|Redan innehavet är förbjudet.|sp sg in
 i1 En kvinna har en tryckkokare i köket som hon lagar mat i. En granne tror att den används till sprit.|En vanlig tryckkokare är ingen destillationsapparat.|Hon har ingen destillationsapparat.|sp ja
-? 2 Vilka handlingar med en destillationsapparat är straffbara?|+Att tillverka den|+Att överlåta den|+Att inneha den|-Att anmäla till polisen att någon annan har en // Det är tillåtet.|-Att skriva en artikel om hur den fungerar // Det är inte en befattning med apparaten.
+? 2 Vilka handlingar med en apparat för att göra sprit är straffbara för den som saknar tillstånd?|+Att tillverka den|+Att överlåta den|+Att inneha den|-Att anmäla till polisen att någon annan har en // Det är tillåtet.|-Att skriva en artikel om hur den fungerar // Det är inte en befattning med apparaten.
 ? 2 Måste apparaten ha använts?|+Nej, det räcker till exempel att inneha den i strid med lagen|-Ja, minst en gång // Det krävs inte.|-Ja, för att tillverka sprit till försäljning // Det krävs inte.|-Ja, om den är hemmabyggd // Det krävs inte.
 = fo|11 kap. 3 §
 ! Alkohol får bara säljas i enlighet med alkohollagen.
@@ -49,9 +49,9 @@ i1 En kvinna har en tryckkokare i köket som hon lagar mat i. En granne tror att
 2 En man tar beställningar i en chattgrupp och kör ut öl och vin på kvällarna. Han tar 30 procent mer än butikspriset. Köparna är vuxna. Utgå från att brottet inte är grovt.|Han säljer alkohol utan tillstånd, och det spelar ingen roll att kunderna är vuxna.|fg an in
 2 En krögare har serveringstillstånd. Hen köper vodka av en kamrat som har tagit den från Tyskland och serverar den i baren i stället för att köpa av en godkänd grossist.|Den som serverar alkohol som är anskaffad på fel sätt begår också brottet.|ha te sp
 2 Ägaren av ett kafé tror att tillståndet fortfarande gäller men har fått två brev om att det har dragits in. Hen öppnar dem inte och säljer vin i tre veckor.|Det räcker med oaktsamhet, och hen borde ha läst breven.|ha fg n
-2 En ägare av en biljardhall säljer burköl ur en kyl under disken. Hen har bara tillstånd att sälja läsk och godis.|Försäljning av alkohol kräver tillstånd.|ha an in
+2 En ägare av en biljardhall säljer starköl på burk ur en kyl under disken. Hen har bara tillstånd att sälja läsk och godis.|Försäljning av alkohol kräver tillstånd.|ha an in
 i1 En kvinna bjuder sina vuxna gäster på vin under en middag. Ingen betalar något. En av gästerna blir full och somnar i soffan.|Hon säljer inget, och gästerna är gamla nog.|Ingen försäljning har skett.|an ha
-? 2 Vilka handlingar omfattas av olovlig försäljning av alkohol?|+Att sälja alkohol utan tillstånd|+Att på ett serveringsställe servera sprit som har anskaffats på fel sätt|-Att bjuda vuxna vänner på vin // Det är inte försäljning.|-Att köpa vin på Systembolaget // Det är tillåtet.|-Att servera öl till en vuxen med giltigt tillstånd // Det är tillåtet.
+? 2 Vilka handlingar omfattas av olovlig försäljning av alkohol?|+Att sälja alkohol utan det tillstånd som krävs|+Att på ett serveringsställe servera sprit som har anskaffats på fel sätt|-Att bjuda vuxna vänner på vin // Det är inte försäljning.|-Att köpa vin på Systembolaget // Det är tillåtet.|-Att servera öl till en vuxen med giltigt tillstånd // Det är tillåtet.
 ? 1 Vilken skuld krävs för brott av normalgraden?|+Uppsåt eller oaktsamhet|-Bara uppsåt // Även oaktsamhet räcker.|-Bara grov oaktsamhet // Vanlig oaktsamhet räcker.|-Ingen, det räcker att regeln har brutits // Det krävs uppsåt eller oaktsamhet.
 = fg|11 kap. 4 §
 ! Det är en olovlig försäljning, och den är grov.
@@ -74,8 +74,8 @@ i1 En kvinna sätter 20 liter blåbärsvin i en damejeanne. Vinet är till henne
 ? 2 Vad skiljer brottet från olovlig befattning med sprit?|+Det gäller jästa drycker, inte sprit|-Det har ett högre straff // Det har ett lägre straff.|-Det gäller bara restauranger // Även andra kan begå brottet.|-Det kräver att drycken har sålts // Brottet gäller tillverkningen.
 = in|11 kap. 6 §
 ! Det är straffbart att ha alkohol i syfte att sälja den olovligt.
-2 Polisen stoppar en skåpbil med 90 flak öl på väg till en festival. Föraren har en prislista och växelpengar men har inte sålt något än. Hen saknar tillstånd.|Hen har alkoholen för att sälja den olovligt.|fo fg an
-2 En kvinna har 60 flaskor vodka i en garderob. I hennes telefon finns en annons med texten ”hör av dig för pris”. Ingen har köpt än. Flaskorna är köpta i butik.|Syftet är att sälja utan tillstånd. Det räcker, även innan något har sålts.|sp fo sm
+2 Polisen stoppar en skåpbil med 90 flak starköl på väg till en festival. Föraren har en prislista och växelpengar men har inte sålt något än. Hen saknar tillstånd.|Hen har alkoholen för att sälja den olovligt.|fo fg an
+2 En kvinna har 60 flaskor vodka i en garderob. I hennes telefon finns en annons om att hon säljer vodkan privat. Ingen har köpt än. Flaskorna är köpta i butik.|Syftet är att sälja utan tillstånd. Det räcker, även innan något har sålts.|sp fo sm
 2 Ordföranden i en förening köper in 300 burkar starköl. Hen tänker sälja dem på en danskväll utan att söka tillstånd. Kvällen ställs in samma dag.|Syftet fanns när hen hade burkarna. Att kvällen ställdes in ändrar inte det.|ha an n
 2 En taxiförare har fem flaskor sprit under sätet som hen brukar sälja till nattgäster. När polisen hittar dem har ingen ännu köpt något den kvällen. Frågan gäller flaskorna.|Hen innehar spriten för att sälja den olovligt.|an te sp
 2 En vaktmästare har 80 burkar starköl i skolans förråd. På en lapp står pris per burk inför elevernas avslutningsfest.|Ölen ska säljas olovligt.|fo fg an
@@ -97,7 +97,7 @@ i2 En mamma låter sin 18-åriga dotter smaka ett halvt glas vin till en middag 
 2 En man handlar sprit åt barn i hela kommunen mot en avgift. Under ett år köper han ut 600 flaskor till barn som är 13 till 15 år.|Omfattningen, betalningen och barnens låga ålder gör brottet grovt.|an ha fo
 2 En kvinna driver ett konto där barn kan beställa ”hjälp att handla”. Hon köper ut sprit flera gånger om dagen åt elever på sex högstadieskolor och tar betalt för tjänsten.|Hon skaffar systematiskt alkohol åt mycket unga i stor omfattning.|an in ha
 2 Ett gäng ger varje helg sprit till 13-åringar som är placerade på ett hem. De vill göra barnen beroende av gänget. Det pågår i fyra månader.|Mottagarna är mycket unga och utsatta, och det sker upprepat med ett hänsynslöst syfte.|an uf ha
-2 En kvinna tar emot beställningar från elever på elva skolor. Hon handlar på Systembolaget fem dagar i veckan och tar 100 kronor per flaska.|Det är systematiskt och riktar sig till många barn.|an ha fo
+2 En kvinna tar emot beställningar från elever på elva skolor. Hon handlar åt dem på Systembolaget fem dagar i veckan och tar 100 kronor extra per flaska. Hon vet att de är under 18 år.|Det är systematiskt och riktar sig till många barn.|an ha fo
 i2 En kvinna köper 300 flaskor mousserande vin på Systembolaget till sitt bröllop. Alla gäster är över 20 år.|Gästerna får dricka alkohol, och vinet säljs inte.|Ingen som saknar rätt till alkoholen får den.|an in
 ? 1 Vilket straff har grovt olovligt anskaffande?|+Fängelse i högst fyra år|-Böter eller fängelse i högst två år // Det är skalan för normalgraden.|-Fängelse i lägst sex månader och högst sex år // Det är skalan för grov olovlig försäljning.|-Böter // Böter finns inte i skalan.
 ? 2 Vilka omständigheter talar för att anskaffandet är grovt?|+Det sker ofta och till många|+Mottagarna är mycket unga|-Det gäller en enda flaska folköl till en 17-åring // Det är tvärtom lindrigt.|-Mottagaren är nästan 20 år // Det är tvärtom lindrigare.
@@ -106,8 +106,8 @@ i2 En kvinna köper 300 flaskor mousserande vin på Systembolaget till sitt brö
 1 En bartender serverar en drink till en 16-åring utan att kontrollera åldern. Restaurangen har serveringstillstånd.|Alkohol får serveras bara till den som har fyllt 18 år, och åldern ska kontrolleras.|fo an uf
 1 En kassör på Systembolaget säljer vin till en 19-åring. Hen tittar inte på legitimationen ordentligt.|Åldersgränsen vid försäljning är 20 år. Oaktsamhet räcker.|an fo in
 2 En gäst sluddrar och håller sig i bardisken. Bartendern ser det men häller upp ett glas vin till. Restaurangen har alla tillstånd.|Alkohol får inte lämnas ut till den som är märkbart påverkad.|fo te an
-2 En restaurang har fått ett förbud mot att servera alkohol. Ägaren serverar ändå öl till vuxna gäster samma kväll. Frågan gäller brottet mot förbudet.|Den som serverar i strid med ett meddelat förbud döms för olovlig hantering.|an in n
-2 En servitör ställer fram öl till ett sällskap där två ser ut att vara 15. Hen säger: ”Jag orkar inte fråga.” Restaurangen har tillstånd.|Åldern måste kontrolleras.|fo an uf
+2 En restaurang har fått ett förbud mot att servera alkohol. Ägaren vet om det men serverar ändå starköl till vuxna gäster samma kväll. Frågan gäller brottet mot förbudet.|Den som serverar i strid med ett meddelat förbud döms för olovlig hantering.|an in n
+2 En servitör ställer fram starköl till ett sällskap där två är 15 år. Hen ser att de är unga men säger: ”Jag orkar inte fråga.” Restaurangen har tillstånd.|Åldern måste kontrolleras.|fo an uf
 i1 En bartender serverar öl till en gäst som är 18 år och nykter. Hen har kontrollerat legitimationen.|Vid servering är åldersgränsen 18 år, och gästen är nykter.|Serveringen följer reglerna.|fo an
 ? 1 Vilka åldersgränser gäller?|+20 år för att köpa vin på Systembolaget|+18 år för att köpa folköl i butik|+18 år för att bli serverad alkohol på restaurang|-16 år för att köpa folköl // Gränsen är 18 år.|-25 år för att köpa sprit // Gränsen är 20 år.
 ? 2 Vilka handlingar kan vara olovlig hantering av alkohol?|+Att servera en märkbart berusad gäst|+Att sälja folköl till en 16-åring|-Att neka en berusad gäst mer öl // Det är vad lagen kräver.|-Att be en gäst om legitimation // Det är vad lagen kräver.
@@ -115,7 +115,7 @@ i1 En bartender serverar öl till en gäst som är 18 år och nykter. Hen har ko
 ! För teknisk sprit och alkoholhaltiga preparat finns särskilda regler och straff.
 2 En kemikaliehandlare säljer ren teknisk sprit utan det tillsatta ämne som gör den odrickbar. Hen har inte läst de nya föreskrifterna trots en uppmaning från myndigheten.|Försäljningen bryter mot reglerna om denaturering. Oaktsamhet räcker.|fo sp ha
 2 En butik säljer en hel låda med rakvatten till en man. Biträdet vet att han brukar dricka det och säljer ändå.|Det är förbjudet att med avsikt lämna ut alkoholhaltiga preparat när det finns anledning att anta att de ska användas för berusning.|ha fo an
-2 En grossist säljer teknisk sprit till en köpare. Grossisten vet att föreskrifterna kräver tillstånd och att köparen saknar det.|Den som med avsikt säljer teknisk sprit i strid med föreskrifterna kan dömas till böter.|fo sp in
+2 En grossist säljer teknisk sprit till en köpare. Grossisten vet att föreskrifterna kräver tillstånd och att köparen saknar det. Frågan gäller överträdelsen av föreskrifterna.|Den som med avsikt säljer teknisk sprit i strid med föreskrifterna kan dömas till böter.|fo sp in
 2 Ett laboratorium förvarar teknisk sprit i öppna dunkar i trapphuset. Chefen vet att föreskrifterna kräver låst förråd men struntar i det.|Hanteringen sker med avsikt i strid med föreskrifterna.|sp de n
 2 En mack säljer sex flaskor spolarvätska med alkohol till en man som säger att han ska dricka den. Biträdet skrattar och tar betalt.|Sådant får inte säljas när man vet att det ska drickas.|fo sp ha
 i1 En kvinna köper en flaska handsprit på apoteket inför en resa. Hon är nykter och ska använda den på händerna.|Handspriten säljs för det den är gjord för.|Försäljningen bryter inte mot några regler.|ha fo
@@ -145,7 +145,7 @@ i1 En butik har tillstånd och säljer cigaretter till en 30-årig kund mot legi
 = tg|10 kap. 1 § andra stycket
 ! Det är försäljning utan tillstånd, och den är grov.
 2 En liga vet att tillstånd krävs men säljer cigaretter utan via en egen app i hela landet. De har lager i fyra städer och omsätter 30 miljoner kronor.|Försäljningen är yrkesmässig och i större omfattning.|to ta pr
-2 En man säljer snus till elever på åtta mellanstadieskolor varje dag i ett år. Han har inget tillstånd och ger rabatt till den som värvar en kompis.|Försäljningen är omfattande och inriktad mot underåriga.|to ta ni
+2 En man säljer snus till elever på åtta mellanstadieskolor varje dag i ett år. Han har inget tillstånd och ger rabatt till den som värvar en kompis. Frågan gäller försäljningen utan tillstånd.|Försäljningen är omfattande och inriktad mot underåriga.|to ta ni
 2 Två personer driver tolv kiosker som alla säljer tobak utan tillstånd. De öppnar nya så fort kommunen stänger en. Det pågår i tre år.|Det är en planerad och yrkesmässig verksamhet.|to sm ec
 2 En man har 40 tonåringar som säljer cigaretter åt honom på fritidsgårdar. Ingen har tillstånd. Han tjänar två miljoner kronor på ett år.|Försäljningen är organiserad och riktar sig till unga.|to ta pr
 i2 En butikskedja säljer tobak för 90 miljoner kronor om året. Varje butik har tillstånd och kontrollerar åldern.|All försäljning sker med tillstånd.|Grundbrottet är inte uppfyllt.|to ta
@@ -163,7 +163,7 @@ i1 En butik med tillstånd säljer snus till en 18-åring efter att ha sett hens
 ? 2 Vilka handlingar kan vara olovlig tobakshantering?|+Att sälja snus till en 16-åring|+Att uppsåtligen sälja cigaretter som saknar hälsovarningar|-Att sälja tobak till en vuxen utan tillstånd // Då gäller olovlig tobaksförsäljning.|-Att neka en 16-åring att köpa // Det är vad lagen kräver.
 = ec|10 kap. 3–4 §§
 ! Även för elektroniska cigaretter finns åldersgräns och krav på registrering.
-1 En butik säljer påfyllningsvätska till elektroniska cigaretter till en 15-åring. Biträdet ber inte om legitimation.|Påfyllningsbehållare får inte säljas till den som är under 18 år.|ta ni to
+1 En butik säljer en flaska påfyllningsvätska med nikotin till elektroniska cigaretter till en 15-åring. Biträdet ber inte om legitimation.|Påfyllningsbehållare får inte säljas till den som är under 18 år.|ta ni to
 2 En nätbutik i Sverige säljer elektroniska cigaretter till kunder i Danmark. Ägaren vet att butiken måste registreras för sådan försäljning över gränsen men låter bli.|Registreringsskyldigheten är straffsanktionerad.|to ta tg
 2 En butik har fått ett förbud mot att sälja elektroniska cigaretter efter flera överträdelser. Ägaren fortsätter att sälja dem under disken till vuxna.|Att med avsikt sälja i strid med ett meddelat förbud är straffbart.|nh to ta
 2 En kioskägare ger bort elektroniska cigaretter som en present till 17-åriga kunder som handlar godis.|Produkterna får inte heller lämnas ut på annat sätt i näringsverksamhet till den som är under 18 år.|hv ni n
@@ -194,7 +194,7 @@ i1 En 17-åring ger en nikotinpåse till en jämnårig kompis på skolgården. H
 ! Produkter utan rätt märkning får inte säljas till konsumenter.
 2 En butik köper billiga nikotinpåsar från ett annat land. Det finns ingen hälsovarning på dosorna. Ägaren ser det men ställer ut dem i hyllan. Kunderna är vuxna.|Ägaren tillhandahåller med avsikt produkter utan föreskriven hälsovarning.|fu fb ta
 2 En nätbutik säljer nikotinpåsar där innehållsdeklarationen saknas helt. Ägaren har fått veta det av leverantören men fortsätter.|Kravet på innehållsdeklaration är straffsanktionerat vid uppsåt.|fu to fb
-2 En kiosk packar om nikotinpåsar i egna burkar med en rolig etikett. Ägaren vet att varningen och innehållet inte syns längre.|De nya burkarna saknar den märkning som krävs.|ec hv ta
+2 En kiosk packar om nikotinpåsar i egna burkar med en rolig etikett och säljer dem till kunder. Ägaren vet att varningen och innehållet inte syns längre.|De nya burkarna saknar den märkning som krävs.|ec hv ta
 2 En försäljare på en mässa säljer prover av nikotinpåsar utan text på förpackningen. Hen vet vilka regler som gäller men har bråttom.|Även små förpackningar som säljs till konsumenter måste uppfylla kraven.|fb fu n
 2 En butik säljer nikotinpåsar med all text på kinesiska till sina kunder. Ägaren vet att den svenska hälsovarningen saknas men vill tömma lagret.|Förpackningen uppfyller inte kraven.|fu fb ta
 i1 En butik säljer nikotinpåsar med hälsovarning och fullständig innehållsdeklaration till vuxna kunder.|Produkterna uppfyller kraven.|Märkningen är korrekt.|fu fb
@@ -205,7 +205,7 @@ i1 En butik säljer nikotinpåsar med hälsovarning och fullständig innehållsd
 2 En kommun förbjuder en butik att sälja nikotinpåsar i tre månader. Ägaren tar ner skylten men säljer till stamkunder som är vuxna.|Ägaren säljer med avsikt i strid med förbudet.|fu hn to
 2 En nätbutik har fått försäljningsförbud. Ägaren byter bara namn på webbplatsen och fortsätter att skicka ut nikotinpåsar.|Ett nytt namn ändrar inte att förbudet gäller. Ägaren vet om det.|hn ta ec
 2 En kioskägare läser beslutet om försäljningsförbud, lägger det i en låda och säljer vidare samma dag. Alla produkter är rätt märkta, och kunderna är över 18 år.|Det är förbudet som överträds, inte reglerna om märkning eller ålder.|fu hn n
-2 En macks försäljningsförbud gäller i sex månader. Efter två månader ställer ägaren fram nikotinpåsarna igen: ”Ingen kommer ju hit och kollar.”|Förbudet gäller fortfarande.|fu hn to
+2 En macks försäljningsförbud gäller i sex månader. Efter två månader börjar ägaren sälja nikotinpåsar igen: ”Ingen kommer ju hit och kollar.”|Förbudet gäller fortfarande.|fu hn to
 i2 En butik hade ett försäljningsförbud som gällde till den 1 mars. Den 5 mars börjar butiken sälja nikotinpåsar igen.|Förbudet hade upphört.|Det fanns inget förbud när försäljningen skedde.|fu hn
 ? 2 Vad krävs för ansvar för olovlig försäljning av tobaksfria nikotinprodukter?|+Ett försäljningsförbud har meddelats|+Försäljningen sker med uppsåt i strid med förbudet|-Kunden är under 18 år // Det krävs inte för det här brottet.|-Produkten är skadlig utöver det vanliga // Det krävs inte.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Även fängelse ingår i skalan.|-Fängelse i högst två år // Högsta straffet är sex månader.|-Näringsförbud i tre år // Det är inte straffet enligt bestämmelsen.
@@ -219,10 +219,10 @@ i2 En butik hade ett försäljningsförbud som gällde till den 1 mars. Den 5 ma
 ~of v05-oredligt-forfarande|Brottet kräver vilseledande som medför skada.
 = vi|2 §
 ! Ordet vin får inte användas ensamt för en sådan dryck.
-2 En gård säljer en dryck av hallon till restauranger. På etiketten står bara ”Rött vin”. Gården har tillstånd för tillverkning och försäljning.|Drycken är inte gjord av druvsaft. Det ska framgå tydligt av beteckningen.|be fo ja
+2 En gård säljer ett jäst vin av hallon till restauranger. På etiketten står bara ”Rött vin”. Gården har tillstånd för tillverkning och försäljning.|Drycken är inte gjord av druvsaft. Det ska framgå tydligt av beteckningen.|be fo ja
 2 En importör erbjuder en jäst risdryck som ”Vino bianco”. Hen nämner inte vad den är gjord av. Alla tillstånd finns.|Även ett ord på ett annat språk som betyder vin är förbjudet när råvaran inte framgår.|mf fo be
-2 En tillverkare kallar sin dryck av maskrosor för ”Ädelvin”. Försäljningen är tillåten, men det står inget om maskrosor.|Beteckningen visar inte att drycken är gjord av något annat än druvor.|ja of n
-2 En bryggare säljer en söt dryck av fläderblommor som ”Dessertvin”. Ingenstans står det att den inte är gjord av druvor. Alla tillstånd finns.|Ordet vin får inte användas på det sättet utan förklaring.|be fo ja
+2 En tillverkare kallar sitt jästa vin av maskrosor för ”Ädelvin”. Försäljningen är tillåten, men det står inget om maskrosor.|Beteckningen visar inte att drycken är gjord av något annat än druvor.|ja of n
+2 En bryggare säljer ett sött, jäst vin av fläderblommor som ”Dessertvin”. Ingenstans står det att den inte är gjord av druvor. Alla tillstånd finns.|Ordet vin får inte användas på det sättet utan förklaring.|be fo ja
 i1 En gård säljer en dryck av vinbär med etiketten ”Fruktvin av svarta vinbär”. Gården har de tillstånd som krävs.|Beteckningen visar tydligt att drycken är gjord av annat än druvor.|Beteckningen är tillåten.|be fo
 ? 2 När får ordet vin användas för en dryck av bär?|+När det framgår tydligt att drycken är gjord av annat än druvsaft, till exempel ”fruktvin”|-När drycken smakar som vin // Smaken saknar betydelse.|-När drycken är stark // Styrkan är inte avgörande.|-När den bara säljs på restaurang // Kravet gäller också där.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst sex månader // Skalan är bara böter.|-Fängelse i högst ett år // Skalan är bara böter.|-Inget straff // Den som bryter mot reglerna döms till böter.

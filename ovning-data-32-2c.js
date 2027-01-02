@@ -37,11 +37,11 @@ i2 En familj seglar på semester med sin 10 meter långa fritidsbåt. Den har in
 = be|8 kap. 2 § 5–7
 ! Kraven på bemanning har åsidosatts på ett allvarligt sätt.
 1 Ett beslut säger att fartyget ska ha åtta personer i säkerhetsbesättningen. Kaptenen går ut med fem. Hen har räknat och vet att det är för få.|Kaptenen framför fartyget med uppsåt i strid med beslutet.|bo fo n
-2 En redare får samtal från sin kapten om att två maskinister saknas inför resan. Redaren svarar att fartyget ska gå ändå. Frågan gäller redaren.|Redaren låter med uppsåt bli att hindra resan.|bo sv n
-2 En befälhavare avgår utan att ta reda på om den nya styrmannen kommit ombord. Det har hen inte. Hen har gjort likadant flera gånger och blivit varnad.|Att strunta i kontrollen trots varningar är grovt oaktsamt.|bo n bl
+2 En redare får samtal från sin kapten om att två maskinister saknas inför resan. Redaren svarar att fartyget ska gå ändå, och det gör det. Bemanningen är då för låg enligt beslutet. Frågan gäller redaren.|Redaren låter med uppsåt bli att hindra resan.|bo sv n
+2 En befälhavare avgår utan att ta reda på om den nya styrmannen kommit ombord. Det har hen inte. Styrmannen behövs enligt beslutet om besättningen. Hen har gjort likadant flera gånger och blivit varnad.|Att strunta i kontrollen trots varningar är grovt oaktsamt.|bo n bl
 3 En redare låter ett bemanningsföretag anställa maskinister i säkerhetsbesättningen. Redaren vet att det kräver tillstånd men söker inget.|Säkerhetsbesättningen får inte utan tillstånd anställas av någon annan än redaren eller ägaren.|bo bl n
 i2 En befälhavare har fulltalig besättning enligt beslutet. Kocken, som inte ingår i säkerhetsbesättningen, kommer inte i tid. Fartyget går utan kock.|Kraven på säkerhetsbesättning är uppfyllda.|Ingen som krävs för säkerheten saknas.|bo fo
-i2 En maskinist får en hjärtinfarkt till sjöss och förs bort med helikopter. Befälhavaren går direkt till närmaste hamn med resten av besättningen.|Befälhavaren kunde inte rimligen göra på något annat sätt.|Det finns varken uppsåt eller grov oaktsamhet.|bo sv
+i2 En maskinist får en hjärtinfarkt till sjöss och förs bort med helikopter. Befälhavaren går direkt till närmaste hamn med resten av besättningen, som är stor nog för att köra säkert.|Befälhavaren kunde inte rimligen göra på något annat sätt.|Det finns varken uppsåt eller grov oaktsamhet.|bo sv
 ? 2 Hur skiljer man brottet från det mindre allvarliga bemanningsbrottet?|+Här krävs uppsåt eller grov oaktsamhet vid framförandet|-Här krävs att någon dör // Det krävs ingen skada.|-Här krävs att fartyget är utländskt // Det krävs inte.|-Här räcker vanlig oaktsamhet vid framförandet // Vanlig oaktsamhet leder till det mindre allvarliga brottet.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Det gäller det mindre allvarliga bemanningsbrottet.|-Fängelse i högst två år // Maxstraffet är sex månader.|-Fängelse i lägst sex månader // Det finns inget sådant minimum.
 = lo|8 kap. 2 § 8–10
@@ -57,11 +57,11 @@ i2 En kapten har ett litet fartyg som inte omfattas av lotsplikt. Hen går in i 
 = bs|2 kap., 4 kap. och 8 kap. 3 § 1, 3, 4 och 8–10
 ! Befälhavaren har inte gjort det som hen måste.
 1 En kapten ska ut på en lång resa. Hen ser att dricksvattnet inte räcker men går ut ändå.|Befälhavaren ska se till att vatten och mat räcker.|sv fo n
-2 En ny matros börjar sitt första pass. Kaptenen vet att nya ska få information om säkerheten men har bråttom. Hen visar varken livbåtar eller brandlarm.|Nya ombordanställda ska få veta hur de gör vid en olycka.|be n AM
+2 En ny matros börjar sitt första pass. Kaptenen vet att nya ska få information om säkerheten men har bråttom. Matrosen får inte veta något om varken livbåtar eller brandlarm.|Nya ombordanställda ska få veta hur de gör vid en olycka.|be n AM
 2 En befälhavare känner till åldersgränsen men låter en 14-åring arbeta i maskinrummet på ett lastfartyg hela sommaren. Den unge är inte anställd utan hjälper sin farbror i den yrkesmässiga driften.|Minderåriga som arbetar ombord ska som huvudregel ha fyllt 16 år.|sl2 bo n
 2 En teknisk chef har bråttom och hoppar över kontrollen av brandpumparna före avgång. De är trasiga.|Den tekniska chefen ska före resan se till att brandskyddet fungerar.|n sv lo
 3 En kapten vet vad lastningsföreskrifterna säger men lastar timret två meter högre på däck. Resan går bra.|Det är straffbart att bryta mot lastningsföreskrifterna även om inget händer.|n vs ce
-i2 Ett skyddsombud stoppar ett arbete i en tank. Kaptenen stoppar arbetet direkt och vädrar tanken innan någon får gå ner.|Befälhavaren följer skyddsombudets beslut.|Ingen skyldighet har åsidosatts.|AM fo
+i2 Ett skyddsombud stoppar ett arbete i en tank. Kaptenen stoppar arbetet direkt och låter ingen gå ner förrän skyddsombudet har godkänt tanken.|Befälhavaren följer skyddsombudets beslut.|Ingen skyldighet har åsidosatts.|AM fo
 ? 2 Vad ska befälhavaren se till?|+Att fartyget är sjöklart före resan|+Att nya får säkerhetsinformation|+Att det finns mat och vatten|-Att varje passagerare får en egen hytt // Något sådant krav finns inte här.|-Att lasten är försäkrad // Något sådant krav finns inte här.
 ? 2 Vem mer än befälhavaren kan dömas för att inte ha förberett resan?|+Den tekniska chefen|-Kocken // Ansvaret gäller befälhavaren och den tekniska chefen.|-Passagerarna // De har inget sådant ansvar.|-Hamnarbetaren // Hen har inget sådant ansvar.
 = bo|8 kap. 3 § 5–7
@@ -76,7 +76,7 @@ i2 Kaptenen blir plötsligt medvetslös till sjöss. Styrmannen, som saknar beh�
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst sex månader // Det gäller uppsåtliga och grovt oaktsamma bemanningsbrott.|-Fängelse i högst ett år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
 = hu|5 kap. och 8 kap. 3 § 2 och 11–13
 ! Skyldigheten att registrera, visa eller lämna rätt uppgifter har inte följts.
-1 På resan kräver föreskrifterna att alla ombord registreras. Kaptenen vet det men registrerar ingen.|Ombordvarande ska registreras när föreskrifterna kräver det.|bl bs n
+1 Ett passagerarfartyg ska enligt föreskrifterna registrera alla ombord. Kaptenen vet det men registrerar ingen.|Ombordvarande ska registreras när föreskrifterna kräver det.|bl bs n
 2 En redare säger till inspektören att ett hål i skrovet är lagat. Redaren vet att det inte är sant. Uppgiften lämnas under tillsynen och inte för att få ett certifikat.|Oriktiga uppgifter till tillsynsmyndigheten är straffbara.|ce fo n
 2 En beställare låter bygga om ett fartyg. Ritningarna ska enligt lagen först lämnas till Transportstyrelsen. Hen har inte tagit reda på vad som gäller och lämnar aldrig in dem.|Skyldigheten att lämna in ritningarna har försummats. Oaktsamhet räcker.|n ce bl
 2 Ett fartyg råkar ut för en olycka. Enligt en föreskrift med stöd av 7 kap. 2 § 5 ska den anmälas. Redaren låter bli.|Anmälningsskyldigheten har försummats.|lo n sv
@@ -122,7 +122,7 @@ i2 En matros snubblar och får ett litet blåmärke. Kaptenen frågar om hen beh
 = un|63 §
 ! Den som kunde ha hindrat förseelsen gjorde inte det som krävs.
 2 En redare får mejl om att kaptenen vägrar att ge en svårt sjuk matros vård. Redaren svarar inte. Frågan gäller redaren, som är matrosens arbetsgivare.|Arbetsgivaren har inte gjort det som rimligen krävs för att hindra befälhavarens förseelse.|sl FF n
-2 En mamma vet att hennes 14-åring arbetar på ett lastfartyg i strid med åldersreglerna. Hon är nöjd med lönen och säger inget. Frågan gäller mamman.|Vårdnadshavaren kan dömas om hen känner till förseelsen.|sl AM n
+2 En mamma som är vårdnadshavare vet att hennes 14-åring arbetar på ett lastfartyg i strid med åldersreglerna. Hon är nöjd med lönen och säger inget. Frågan gäller mamman.|Vårdnadshavaren kan dömas om hen känner till förseelsen.|sl AM n
 2 En arbetsgivare struntar i att kontrollera åldern på dem som kaptenen tar in. Flera är 15 år. Frågan gäller arbetsgivaren.|Oaktsamhet räcker när arbetsgivaren borde ha hindrat det.|n sl at
 3 En matros är anställd av ett annat företag än rederiet. Befälhavaren vägrar att ge hen tjänstgöringsbesked. Redaren vet om det men säger att det är det andra företagets problem. Frågan gäller redaren.|Redaren ansvarar för att göra det som rimligen krävs även då.|sl n mo
 2 En redare får veta att kaptenen låter en 14-åring måla skrovet på ett lastfartyg i strid med åldersreglerna. Redaren svarar: ”Bra, då sparar vi en man.” Frågan gäller redaren.|Redaren vet om det men stoppar det inte.|sl FF n
@@ -151,10 +151,10 @@ i2 En matros tar med sin gitarr och några böcker ombord. Kaptenen tycker att d
 ? 1 Vem gäller brottet?|+En sjöman|-En passagerare // Brottet gäller sjömän.|-Ett bud som lämnar varor på kajen // Brottet gäller sjömän.|-Lastens ägare // Brottet gäller sjömän.
 = mv|53, 54 och 66 §§
 ! Våldet eller förvaret går längre än vad som är tillåtet.
-2 En kapten låser in en matros i tre dagar. Matrosen hade kommit för sent till sitt pass.|Förvar ombord får bara användas vid allvarliga brott.|of TF n
-2 Två fulla sjömän skriker i mässen. Befälhavaren slår den ena med ett järnrör fast hen redan har gått därifrån och är lugn.|Våldet behövs inte för att hålla ordning. Frågan gäller missbruket av befälhavarens rätt att använda våld.|TF vf n
-3 En kapten tar en maskinist i förvar för att hen misstänks ha tagit en mobil. Brottet kan inte ge fängelse i minst ett år. Kaptenen har inte kontrollerat reglerna.|Oaktsamhet räcker. Rätten till förvar gäller bara brott som kan ge minst ett års fängelse.|n of sl
-3 En kapten har rätt att hålla en matros i förvar för ett grovt brott. När fartyget når svensk hamn låter kaptenen matrosen sitta kvar en vecka till för att ge en läxa.|Förvaret får inte pågå längre än det behövs.|TF n of
+2 En kapten låser in en matros i tre dagar. Matrosen hade kommit för sent till sitt pass. Frågan gäller missbruket av kaptenens rätt till förvar.|Förvar ombord får bara användas vid allvarliga brott.|of TF n
+2 Två fulla sjömän skriker i mässen. Befälhavaren slår den ena med ett järnrör fast hen redan har gått därifrån och är lugn. Frågan gäller missbruket av befälhavarens rätt att använda våld.|Våldet behövs inte för att hålla ordning.|TF vf n
+3 En kapten tar en maskinist i förvar för att hen misstänks ha tagit en läsk. Brottet kan inte ge fängelse i minst ett år. Kaptenen har inte kontrollerat reglerna.|Oaktsamhet räcker. Rätten till förvar gäller bara brott som kan ge minst ett års fängelse.|n of sl
+3 En kapten har rätt att hålla en matros i förvar för ett grovt brott. När fartyget når svensk hamn låter kaptenen matrosen sitta kvar en vecka till för att ge en läxa. Frågan gäller missbruket av kaptenens rätt till förvar.|Förvaret får inte pågå längre än det behövs.|TF n of
 2 En kock kastar tallrikar omkring sig i köket. Befälhavaren får stopp på det genom att hålla fast kocken. När kocken är lugn slår befälhavaren hen tre gånger i magen. Frågan gäller missbruket av befälhavarens rätt att använda våld.|Våldet går längre än vad som behövs för ordningen.|of TF n
 i2 En matros går till attack med kniv. Befälhavaren håller fast hen och låser in hen i en hytt tills polisen kommer.|Våldet och förvaret är försvarligt.|Befälhavaren använder sin rätt på rätt sätt.|of vf
 ? 2 När får befälhavaren använda våld?|+När det behövs för ordningen och är försvarligt|-Som straff för den som har misskött sig // Våldet får bara användas för att hålla ordning.|-Aldrig // Lagen ger en begränsad rätt.|-Bara mot passagerare // Regeln gäller ordningen ombord.
@@ -167,7 +167,7 @@ i2 En matros går till attack med kniv. Befälhavaren håller fast hen och låse
 3 En lättmatros håller fast styrmannen så att hen inte kan slå larm om att matrosen sovit på vakten.|Våldet används för att hindra en tjänsteåtgärd.|ov of n
 i2 En matros säger till kaptenen att hen är en dålig chef och vägrar att äta lunch med kaptenen.|Kritik är varken våld eller hot om våld.|Inget våld eller hot förekommer.|ov my
 i2 Två matroser skriker åt varandra i mässen. Ingen av dem är den andras förman, och ingen rör den andra.|Brottet gäller våld eller hot mot en förman.|Ingen förman har angripits eller hotats.|my ov
-? 2 I vilka situationer är våld mot förmannen brottsligt enligt bestämmelsen?|+När förmannen utövar sin tjänst|+När sjömannen vill tvinga fram en åtgärd|+När sjömannen hämnas för en åtgärd|-När våldet beror på ett gräl om ett privat lån // Det rör inte tjänsten.|-När båda är på semester och grälar privat // Det rör inte tjänsten.
+? 2 I vilka situationer är våld mot förmannen brottsligt enligt bestämmelsen?|+När förmannen utövar sin tjänst|+När sjömannen vill tvinga fram en åtgärd i tjänsten|+När sjömannen hämnas för en åtgärd i tjänsten|-När våldet beror på ett gräl om ett privat lån // Det rör inte tjänsten.|-När båda är på semester och grälar privat // Det rör inte tjänsten.
 ? 1 Vad gäller för ringa brott?|+Böter eller fängelse i högst sex månader|-Inget straff // Ringa brott är också straffbart.|-Fängelse i högst två år // Det gäller när brottet inte är ringa.|-Bara uppsägning // Det är inget straff.
 = my|68 § första stycket
 ! Sjömännen visar tillsammans att de tänker använda våld mot befälhavarens makt.
@@ -184,7 +184,7 @@ i2 Sex sjömän går tillsammans till kaptenen och kräver bättre mat. De är l
 2 Åtta sjömän slår tillsammans ner kaptenen och styr fartyget mot en annan hamn. Frågan gäller den som ledde dem.|Deltagarna har gått till förenat våld på person.|my vf n
 2 En grupp i besättningen vill avsätta kaptenen och krossar gemensamt dörren till bryggan med yxor. Frågan gäller den som satte i gång det.|Förenat våld på egendom räcker.|my SG n
 3 En grupp tar makten över fartyget. Tre sjömän håller fast kaptenen medan ledaren tar nycklarna. Ledaren rör aldrig kaptenen själv. Frågan gäller ledaren.|Ledaren ansvarar som anförare när gruppen använder våld.|my ov n
-3 En grupp vill ta över fartyget från kaptenen. De binder styrmannen och slår sönder radion för att kaptenen inte ska kunna kalla på hjälp. Frågan gäller anföraren.|Våldet mot både person och egendom ingår i myteriet.|of my SA
+3 En grupp sjömän vill ta över fartyget från kaptenen. De binder styrmannen och slår sönder radion för att kaptenen inte ska kunna kalla på hjälp. Frågan gäller anföraren.|Våldet mot både person och egendom ingår i myteriet.|of my SA
 2 Sex sjömän vill ta makten från kaptenen. De knuffar tillsammans ner kaptenen för en trappa och tar över bryggan. Frågan gäller den som ledde gruppen.|Gruppen har använt våld tillsammans.|my vf n
 i2 Besättningen övar på att försvara fartyget mot pirater. I övningen låtsas de binda kaptenen, som har bestämt allt.|Det är en övning som kaptenen leder.|Ingen sätter sig upp mot befälhavaren.|my of
 ? 2 Vad skiljer brottet från myteri utan våld?|+Deltagarna har gått till förenat våld på person eller egendom|-Deltagarna är fler än hundra // Antalet är inte avgörande.|-Fartyget är utomlands // Platsen är inte avgörande.|-Kaptenen har gjort fel // Det är inte avgörande.
@@ -194,7 +194,7 @@ i2 Besättningen övar på att försvara fartyget mot pirater. I övningen låts
 1 Under en brandövning med riktig rökutveckling får en matros order att stänga brandluckorna. Hen struntar i det och går till sin hytt.|Ordern har betydelse för fartygets säkerhet.|vf my n
 2 En maskinist får order att kontrollera läckaget i maskinrummet. Hen svarar att hen inte tänker göra det och sätter sig och spelar spel.|Hen följer med uppsåt inte en order om säkerheten.|sl my n
 2 En utkik ska enligt föreskrift stanna på sin plats i dimma. Hen går in för att värma sig och struntar i vad som kan hända.|Även föreskrifter som rör säkerheten omfattas.|fg n my
-3 En däcksman vägrar att spänna fast en kranlast som kan falla. Hen säger att det inte är en del av jobbet, fast hen vet att det är det.|Ordern rör säkerheten för lasten och de ombord.|n my fg
+3 En däcksman får en order av sin förman att spänna fast en kranlast som kan falla men vägrar. Hen säger att det inte är en del av jobbet, fast hen vet att det är det.|Ordern rör säkerheten för lasten och de ombord.|n my fg
 i2 En matros vägrar att tvätta kaptenens privata kläder. Kaptenen blir arg och säger att det är en order.|Ordern har ingen betydelse för säkerheten.|Kravet på betydelse för säkerheten är inte uppfyllt.|my vf
 i2 En sjöman hör inte en order i den hårda vinden. När hen får höra den igen gör hen som förmannen säger.|Brottet kräver uppsåt.|Sjömannen hörde inte ordern.|vf my
 ? 2 Vems säkerhet kan ordern gälla?|+Fartygets|+De ombordvarandes|+Lastens|-Redarens ekonomi // Det är inte en fråga om säkerhet.|-Att tidtabellen hålls // Det är inte en fråga om säkerhet.
@@ -202,7 +202,7 @@ i2 En sjöman hör inte en order i den hårda vinden. När hen får höra den ig
 ## mönstringslagen
 = mo|9–14, 24 och 29 §§
 ! Skyldigheten vid mönstring har inte följts.
-1 Ett rederi anställer tre matroser. Personalchefen vet att det ska rapporteras till sjömansregistret men låter bli.|Redaren ska genast rapportera när en sjöman börjar.|sl at n
+1 Tre nya matroser börjar arbeta ombord på ett rederis fartyg. Personalchefen vet att det ska rapporteras till sjömansregistret men låter bli.|Redaren ska genast rapportera när en sjöman börjar.|sl at n
 2 En kapten vet att sjömansrullan ska vara fullständig. Ändå saknas kopior av hälften av tjänstgöringsbeskeden.|Rullan ska innehålla kopior för alla sjömän.|sl n OI
 2 En redare frågar inte om en ny styrman har giltigt läkarintyg. Styrmannen har inget.|Redaren och befälhavaren ska kontrollera kraven innan sjömannen börjar. Oaktsamhet räcker.|n sl at
 3 En maskinist slutar i juni. Rederiet rapporterar det i november, efter en påminnelse.|Rapporten ska lämnas omedelbart.|n sl FT
@@ -215,8 +215,8 @@ i2 Ett rederi rapporterar en ny matros samma dag på ett sätt som myndigheten h
 ! Anställningstillstånd saknas.
 1 Ett rederi har en kock från Filippinerna på ett svenskt fartyg mellan Sverige och Tyskland. Kocken har varken permanent uppehållstillstånd eller anställningstillstånd. Rederiet vet om det. Inget undantag gäller.|Rederiet har en utlänning i tjänst utan det tillstånd som krävs.|mo un n
 2 Ett rederi lovar en indisk maskinist att ordna tillståndet senare. Hen arbetar tre månader på ett svenskt fartyg i trafik mellan Sverige och Polen utan tillstånd. Inget undantag gäller.|Tillståndet måste finnas under anställningen.|n sl mo
-3 Ett rederi har tjugo utländska sjömän utan anställningstillstånd i Östersjötrafik. De får låg lön och vågar inte klaga. Inget undantag gäller. Frågan gäller att de saknar tillstånd.|Omständigheterna är försvårande och kan ge fängelse.|OK n sl
-i2 Ett rederi anställer en matros från Spanien på ett svenskt fartyg. Matrosen har inget anställningstillstånd.|EES-medborgare behöver inget tillstånd.|Matrosen är EES-medborgare.|mo sl
+3 Ett rederi har tjugo utländska sjömän på ett svenskt fartyg som går till Polen. Ledningen vet att de saknar det anställningstillstånd som krävs. De får låg lön och vågar inte klaga. Inget undantag gäller.|Omständigheterna är försvårande och kan ge fängelse.|OK n sl
+i2 Ett rederi anställer en spansk medborgare som matros på ett svenskt fartyg. Matrosen har inget anställningstillstånd.|EES-medborgare behöver inget tillstånd.|Matrosen är EES-medborgare.|mo sl
 i2 Ett svenskt fartyg går nästan bara i fjärrfart mellan Asien och Amerika. En sjöman från Indien saknar anställningstillstånd. Fartyget uppfyller skattelagens krav för sådan fjärrfart.|Det finns ett undantag för sådan fjärrfart.|Tillstånd krävs inte för anställningen.|mo un
 ? 2 Vilka behöver inget anställningstillstånd?|+Norska medborgare|+Medborgare i ett EES-land|+Den som har permanent uppehållstillstånd i Sverige|-Alla som har arbetat till sjöss tidigare // Erfarenhet räcker inte.|-Alla som har visum till Sverige // Visum räcker inte.
 ? 2 När kan straffet bli fängelse?|+När omständigheterna är försvårande|-Alltid // Huvudregeln är böter.|-Aldrig // Det kan ge fängelse i högst ett år.|-När sjömannen är under 25 år // Åldern avgör inte i sig.

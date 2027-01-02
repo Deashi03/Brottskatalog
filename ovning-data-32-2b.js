@@ -38,27 +38,27 @@ window.BK_FRAGOR32(String.raw`
 1 Ett åkeri får sitt trafiktillstånd återkallat. Ägaren vet om det men fortsätter att köra gods åt kunderna i fyra månader.|Trafiken bedrivs med uppsåt utan tillstånd.|yb yk n
 2 En man kör grupper i en stor buss till skidorter varje helg. Resenärerna betalar. Han vet att det krävs tillstånd men tycker att avgiften är för hög.|Persontransport med buss mot betalning är yrkesmässig trafik.|ox ot n
 2 En åkare lånar en kollegas tillstånd. Det är åkaren själv som driver hela rörelsen med egna lastbilar och kunder. Båda vet om upplägget. Frågan gäller åkaren.|Åkaren har inget eget tillstånd för sin trafik.|yb ID n
-3 Två vänner kör flyttlass mot betalning i tung lastbil nästan varje dag. När en kund frågar säger de att det bara är en hobby. De vet att tillstånd krävs.|Omfattningen och betalningen visar att trafiken är yrkesmässig.|n BE et
+3 Två vänner kör flyttlass mot betalning i tung lastbil nästan varje dag. När en kund frågar säger de att det bara är en hobby. De vet att tillstånd krävs men har inget.|Omfattningen och betalningen visar att trafiken är yrkesmässig.|n BE et
 i2 En snickare kör sina egna verktyg i sin lastbil till ett bygge. Hen tar inte betalt för någon transport.|Det är ingen yrkesmässig trafik åt andra.|Transporten är en del av det egna arbetet.|yk yb
 ? 1 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Lagen kräver uppsåt.|-Grov oaktsamhet // Lagen kräver uppsåt.|-Ingen, det räcker att regeln har brutits // Lagen kräver uppsåt.
 ? 2 Vilka omständigheter har betydelse för brottet?|+Att trafiken är yrkesmässig|+Att tillstånd saknas|-Att en olycka har hänt // Det krävs inte.|-Att trafiken går till ett annat land // Det krävs inte.
 = yb|5 kap. 2 §
 ! Beställaren visste eller borde ha kontrollerat att tillstånd fanns.
-1 En byggchef beställer hundra lass jord av en åkare. Åkaren berättar att hen inte har något trafiktillstånd. Chefen beställer ändå. Frågan gäller chefen.|Chefen visste vid beställningen att tillstånd saknades.|oy eb n
+1 En byggchef anlitar en åkare för att köra bort hundra lass av byggets jord. Åkaren berättar att hen inte har något trafiktillstånd. Chefen beställer ändå, och jorden körs bort. Frågan gäller chefen.|Chefen visste vid beställningen att tillstånd saknades.|oy eb n
 2 En grossist anlitar ett nytt åkeri varje vecka. Grossisten frågar aldrig om tillstånd. Flera av åkerierna saknar det. Frågan gäller grossisten.|En yrkesmässig beställare ska göra en rimlig kontroll.|oy n hp
-2 En inköpare på ett företag får ett pris som är en tredjedel av alla andras. Åkaren vill ha kontanter och kan inte visa några papper. Inköparen beställer utan att fråga mer. Åkaren saknar trafiktillstånd. Frågan gäller inköparen.|Inköparen hade skälig anledning att anta att tillstånd saknades.|BE n oy
-2 En inköpare kontrollerar åkeriets tillstånd när avtalet skrivs. Två år senare har det gått ut. Ingen ny kontroll har gjorts trots en varning från branschen. Frågan gäller inköparen.|Kontrollen ska gälla tidpunkten för transporten.|n oy eb
+2 En inköpare på ett företag får ett pris som är en tredjedel av alla andras. Åkaren vill ha kontanter och kan inte visa några papper. Inköparen beställer utan att fråga mer, och åkaren kör godset. Åkaren saknar trafiktillstånd. Frågan gäller inköparen.|Inköparen hade skälig anledning att anta att tillstånd saknades.|BE n oy
+2 En inköpare kontrollerar åkeriets tillstånd när avtalet skrivs. Två år senare har det gått ut, men åkeriet kör fortfarande på företagets beställningar. Ingen ny kontroll har gjorts trots en varning från branschen. Frågan gäller inköparen.|Kontrollen ska gälla tidpunkten för transporten.|n oy eb
 3 En speditör säger till sin personal att inte ställa frågor om tillstånd, eftersom det kan göra frakterna dyrare. En åkare utan tillstånd kör. Frågan gäller speditören.|Speditören låter med uppsåt bli att kontrollera.|oy tb n
 i2 En privatperson anlitar ett flyttföretag till sin egen flytt. Företaget saknar trafiktillstånd. Frågan gäller privatpersonen.|Ansvaret gäller den som beställer yrkesmässigt.|Privatpersonen beställer inte yrkesmässigt.|oy tb
 i3 En beställare kontrollerar åkeriets tillstånd hos myndigheten samma dag som transporten. Registret visar fel, och åkeriet saknar i verkligheten tillstånd. Frågan gäller beställaren.|Beställaren har gjort den kontroll som rimligen kan begäras.|Beställaren hade ingen anledning att misstänka något fel.|oy eb
 ? 1 Vem gäller beställaransvaret?|+Den som yrkesmässigt beställer transporten|-Varje privatperson som flyttar // Beställningen ska vara yrkesmässig.|-Föraren av lastbilen // Regeln gäller beställaren.|-Den som tar emot ett paket hemma // Regeln gäller beställaren.
-? 2 När kan beställaren dömas?|+När hen vet att tillstånd saknas|+När hen borde ha misstänkt det|+När hen har struntat i att kontrollera|-När transporten är privat // Beställningen ska vara yrkesmässig.|-När åkaren har tillstånd men kör för fort // Det är inte beställarens ansvar enligt regeln.
+? 2 När kan beställaren dömas?|+När hen vet att tillstånd saknas|+När hen borde ha misstänkt det|+När hen beställer direkt av åkaren och struntar i att kontrollera|-När transporten är privat // Beställningen ska vara yrkesmässig.|-När åkaren har tillstånd men kör för fort // Det är inte beställarens ansvar enligt regeln.
 = yf|2 kap. 10 och 11 §§ samt 5 kap. 3 och 4 §§
 ! Kravet på rätt körkort har inte följts.
 2 En medborgare i ett land utanför EES kör en svenskregistrerad lastbil åt ett åkeri. Hen har bara körkort från hemlandet och vet att det inte räcker.|Det utländska körkortet ger inte rätt att köra i yrkesmässig trafik.|tu oy n
 2 Ett åkeri låter en anställd köra ett traktortåg med gods åt en kund. Den anställde har bara B-körkort, och chefen har inte frågat. Frågan gäller chefen.|Den som av oaktsamhet låter någon köra utan rätt kan dömas.|n oy yk
 2 En förare kör en tung terrängvagn i yrkesmässig godstransport. Hen har traktorkort men varken C eller CE, och vet vad som krävs.|En tung terrängvagn får i sådan trafik bara köras med C eller CE.|oy vf n
-3 En trafikledare vet att en förare har körkort från ett land utanför EES. Föraren är inte EES-medborgare. Trafikledaren lägger ändå in hen i schemat för svenska lastbilar. Frågan gäller trafikledaren.|Trafikledaren tillåter körningen med uppsåt.|tu n yb
+3 En trafikledare vet att en förare har körkort från ett land utanför EES. Föraren är inte EES-medborgare. Trafikledaren låter ändå hen köra svenska lastbilar åt åkeriet. Frågan gäller trafikledaren.|Trafikledaren tillåter körningen med uppsåt.|tu n yb
 2 En medborgare i Serbien kör lastbil åt ett svenskt åkeri. Hen har kört i 20 år där hemma men vet att körkortet därifrån inte gäller för yrkestrafik här. Lastbilen är svenskregistrerad.|Körkortet räcker inte för yrkesmässig trafik.|tu oy n
 i2 En medborgare i Finland kör en svensk lastbil i yrkesmässig trafik. Hen har finskt körkort med behörigheten CE.|Begränsningen gäller inte EES-medborgare på det sättet.|Föraren har rätt att köra med sitt körkort.|oy tu
 ? 2 Vem kan dömas?|+Föraren, om hen har uppsåt|+Den som uppsåtligen eller av oaktsamhet låter föraren köra|-Den som äger godset men inte vet något // Hen har inte tillåtit körningen.|-Kunden som tar emot godset // Hen har inte tillåtit körningen.
@@ -66,10 +66,10 @@ i2 En medborgare i Finland kör en svensk lastbil i yrkesmässig trafik. Hen har
 ## taxitrafiklagen
 = ox|5 kap. 1 §
 ! Taxitrafik kräver tillstånd.
-1 En man kör folk till flygplatsen i sin egen bil varje dag. Han tar betalt och har fasta kunder. Han vet att han saknar taxitrafiktillstånd.|Han bedriver taxitrafik utan tillstånd.|oy tl n
+1 En man kör folk till flygplatsen i sin egen bil varje dag. Vem som helst kan ringa och boka, och han tar betalt. Han vet att han saknar taxitrafiktillstånd.|Han bedriver taxitrafik utan tillstånd.|oy tl n
 1 Ett taxibolag förlorar sitt tillstånd. Ägaren låter bilarna rulla vidare i ett halvår och vet om beslutet.|Trafiken bedrivs med uppsåt utan tillstånd.|tb tl n
 2 En kvinna har en app där tio förare tar emot kunder. Det är hon som driver verksamheten och äger bilarna. Hon har inget tillstånd och vet att det krävs.|Hon bedriver taxitrafik i organiserad form.|tb oy n
-2 En grupp hyr bilar och kör gäster från krogen hela vintern mot kontanter. De vet att de behöver tillstånd. Utgå från att körningen är så omfattande att den är en verksamhet.|En varaktig verksamhet är taxitrafik och inte bara enstaka körningar.|ot n yk
+2 En grupp hyr bilar och kör gäster från krogen hela vintern mot kontanter. De vet att de behöver tillstånd men har inget. Utgå från att körningen är så omfattande att den är en verksamhet.|En varaktig verksamhet är taxitrafik och inte bara enstaka körningar.|ot n yk
 3 En åkare har tillstånd för godstrafik. Hen börjar köra turister mot betalning i en personbil och vet att det krävs ett annat tillstånd.|Tillstånd för gods ger inte rätt att köra taxi.|oy n tl
 i2 Fyra kollegor samåker till jobbet och delar lika på bränslet. De gör det varje dag, och en av dem kör alltid.|Samåkning med delade kostnader är inte taxitrafik.|Ingen bedriver någon taxitrafik.|ot oy
 ? 2 Vilken skillnad finns mot otillåten taxitrafik?|+Olaga taxitrafik kräver att taxitrafik bedrivs som en verksamhet|-Olaga taxitrafik gäller bara bussar // Den gäller taxi.|-Otillåten taxitrafik har högre straff // Det är tvärtom.|-Det finns ingen skillnad // Brotten har olika krav och straff.
@@ -77,10 +77,10 @@ i2 Fyra kollegor samåker till jobbet och delar lika på bränslet. De gör det 
 = tb|5 kap. 3 §
 ! Beställaren visste eller borde ha kontrollerat att tillstånd fanns.
 1 En hotellreception beställer taxi åt sina gäster från en man som berättar att han kör utan tillstånd. Det är billigare. Frågan gäller hotellchefen som har bestämt det.|Hotellet beställer yrkesmässigt och vet att tillstånd saknas.|ox yb n
-2 Ett företag har avtal om resor för sina anställda. Företaget kontrollerar aldrig om taxiföretaget har tillstånd. Det saknas. Frågan gäller företagets resechef.|Resechefen har varit oaktsam och inte gjort någon rimlig kontroll.|n ox yb
+2 Ett företag beställer varje vecka resor åt sina anställda direkt från ett taxiföretag. Resechefen kontrollerar aldrig om taxiföretaget har tillstånd. Det saknas. Frågan gäller företagets resechef.|Resechefen har varit oaktsam och inte gjort någon rimlig kontroll.|n ox yb
 2 En eventfirma får veta av en orolig kund att firmans förare verkar köra svart. Firman fortsätter att beställa av samma förare, som saknar tillstånd. Frågan gäller firmans ägare.|Ägaren har skälig anledning att anta att tillstånd saknas.|ot ox n
-3 Ett callcenter ordnar skjuts åt sjukhusets patienter mot provision. Chefen har en lista över vilka av chaufförerna som kör svart men ringer dem ändå. Frågan gäller chefen.|Även den som beställer för någon annans räkning kan dömas.|ox n BE
-2 En krögare ringer samma man varje natt när gästerna ska hem. Mannen har sagt att han ”inte är riktig taxi”. Krögaren får en tia per resa. Frågan gäller krögaren.|Hen beställer resorna yrkesmässigt och vet att tillstånd saknas.|ox yb n
+3 Ett callcenter ordnar skjuts åt sjukhusets patienter mot provision. Chefen har en lista över vilka av chaufförerna som saknar taxitrafiktillstånd men ringer dem ändå. Frågan gäller chefen.|Även den som beställer för någon annans räkning kan dömas.|ox n BE
+2 En krögare ringer samma man varje natt när gästerna ska hem. Mannen har sagt att han saknar taxitrafiktillstånd, och det stämmer. Krögaren får en tia per resa. Frågan gäller krögaren.|Hen beställer resorna yrkesmässigt och vet att tillstånd saknas.|ox yb n
 i2 En student beställer en resa hem från en fest. Hen får senare veta att föraren saknade tillstånd. Frågan gäller studenten.|Ansvaret gäller yrkesmässiga beställare.|Studenten beställer inte yrkesmässigt.|ox yb
 ? 2 Vad förutsätter brottet?|+Att taxitrafiken har bedrivits utan tillstånd|+Att beställaren handlar yrkesmässigt|-Att beställaren själv kör // Regeln gäller den som beställer.|-Att passageraren visste att tillstånd saknades // Det krävs inte.
 ? 2 När ska tillståndet kontrolleras?|+Så att det stämmer vid tidpunkten för transporten|-Bara när avtalet skrivs // Tillståndet måste också gälla när resorna utförs.|-Först efter en olycka // Det är för sent.|-Aldrig // En rimlig kontroll krävs.
@@ -97,7 +97,7 @@ i2 En taxiägare kör sin taxibil till verkstaden. Hen har ingen passagerare och
 = ot|5 kap. 2 §
 ! Körningen är straffbar även om den sker en enda gång.
 1 En kvinna skriver i en öppen grupp på nätet att hon kör vem som helst från stationen för hundra kronor. Hon kör en person en kväll. Hon vet att hon saknar tillstånd.|Hon kör mot ersättning efter ett erbjudande till allmänheten.|ox tl n
-2 En man står utanför en konsert och ropar ut skjuts för tvåhundra kronor. Han kör två okända i sin bil. Det är första gången. Han vet att det krävs tillstånd.|Erbjudandet riktas till allmänheten, och han får betalt.|ox oy n
+2 En man står utanför en konsert och ropar ut skjuts för tvåhundra kronor. Han kör två okända i sin bil. Det är första gången. Han vet att det krävs tillstånd och att han inte har något.|Erbjudandet riktas till allmänheten, och han får betalt.|ox oy n
 2 En student sätter upp en lapp på anslagstavlan i en stor matbutik och erbjuder skjuts mot betalning. Hen kör en kund till sjukhuset. Hen vet att tillstånd saknas. Det sker bara en gång.|En lapp till alla kunder är ett erbjudande till allmänheten.|ox n OC
 3 En person lägger ut ett erbjudande om skjuts i en öppen chatt. Kunden betalar med en flaska sprit i stället för pengar. Körningen sker en gång. Föraren vet att hen saknar tillstånd. Frågan gäller själva transporten.|Ersättningen behöver inte vara pengar.|n ox BE
 i2 En granne ber om skjuts till sjukhuset och ger femtio kronor till bensin. Föraren har inte erbjudit körning till allmänheten.|Brottet kräver ett erbjudande till allmänheten.|Det är en tjänst mellan grannar.|ox tl
@@ -106,11 +106,11 @@ i2 En förare skriver i en öppen grupp att hen kan ta med någon gratis till G�
 ? 2 När tillämpas bestämmelsen inte?|+När gärningen är straffbar som olaga taxitrafik|-När kunden har gått med på priset // Det saknar betydelse.|-När föraren har eget företag // Det saknar betydelse.|-När resan är kort // Det saknar betydelse.
 = tu|3 kap. 13 § och 5 kap. 5 och 6 §§
 ! Det utländska körkortet räcker inte.
-2 En man som är medborgare i ett land utanför EES kör taxi i Sverige. Han har taxiförarlegitimation men bara körkort från hemlandet. Han vet att det inte räcker.|Hans körkort ger inte rätt att köra i taxitrafik.|tl ox n
-2 Inför sommaren anställer ett taxibolag en brasiliansk medborgare med brasilianskt körkort. Chefen tror att det går bra och undersöker inte saken. Den anställde får ta en bil direkt. Frågan gäller chefen.|Oaktsamhet räcker för den som låter någon köra.|n ox yf
-2 En trafikledare i ett taxibolag vet att en förare bara har ett körkort från ett land utanför EES. Hen delar ändå ut en svenskregistrerad bil. Frågan gäller trafikledaren.|Trafikledaren överlämnar bilen med uppsåt.|yf n tl
+2 En man som är medborgare i ett land utanför EES kör en svenskregistrerad taxi. Han har taxiförarlegitimation men bara körkort från hemlandet. Han vet att det inte räcker.|Hans körkort ger inte rätt att köra i taxitrafik.|tl ox n
+2 Inför sommaren anställer ett svenskt taxibolag en person som bara är medborgare i Brasilien med brasilianskt körkort. Chefen tror att det går bra och undersöker inte saken. Den anställde får ta en svenskregistrerad bil direkt. Frågan gäller chefen.|Oaktsamhet räcker för den som låter någon köra.|n ox yf
+2 En trafikledare i ett taxibolag vet att en förare inte är EES-medborgare och bara har ett körkort från ett land utanför EES. Hen delar ändå ut en svenskregistrerad bil. Frågan gäller trafikledaren.|Trafikledaren överlämnar bilen med uppsåt.|yf n tl
 3 En förare som inte är EES-medborgare väntar på sitt svenska körkort. Under tiden kör hen taxi med sitt gamla körkort från ett land utanför EES och vet att det inte gäller för taxi.|Det svenska körkortet måste finnas innan hen kör.|n tl ox
-2 En kvinna med medborgarskap i Indien kör taxi tre kvällar i veckan. Hon har taxiförarlegitimation men bara ett indiskt körkort. Hon vet att det inte räcker.|Körkortet måste vara utfärdat inom EES.|tl ox n
+2 En kvinna som bara är medborgare i Indien kör en svenskregistrerad taxi tre kvällar i veckan. Hon har taxiförarlegitimation men bara ett indiskt körkort. Hon vet att det inte räcker.|Körkortet måste vara utfärdat inom EES.|tl ox n
 i2 En turist från ett land utanför EES kör en svenskregistrerad hyrbil på semestern med sitt utländska körkort. Hen kör ingen taxi.|Regeln gäller taxitrafik.|Turisten kör inte i taxitrafik.|yf ox
 ? 2 För vem gäller begränsningen?|+Den som inte är medborgare i ett EES-land|-Alla som är födda utomlands // Det är medborgarskapet och körkortet som räknas.|-Alla danska medborgare // Danmark är med i EES.|-Alla under 25 år // Åldern saknar betydelse.
 ? 2 Vilken skuld krävs?|+Uppsåt för föraren|+Uppsåt eller oaktsamhet för den som låter någon köra|-Grov oaktsamhet för båda // Kraven är olika för de två.|-Ingen skuld alls // Det krävs uppsåt eller oaktsamhet.
@@ -139,7 +139,7 @@ i2 En chaufför berättar på fikarasten för en ny kollega hur man sparar brän
 = fm|11 §
 ! Färdskrivaren eller uppgifterna har manipulerats.
 1 En förare sätter en magnet på givaren till färdskrivaren. Då visar den vila fast lastbilen rullar.|Föraren blockerar uppgifterna.|fp kh n
-2 En chef går in i datorn och tar bort flera veckors körtider som har hämtats från chaufförernas förarkort.|Det är förbjudet att radera uppgifter från förarkort.|DI kh n
+2 En chef tar bort flera veckors körtider direkt från chaufförernas förarkort.|Det är förbjudet att radera uppgifter från förarkort.|DI kh n
 2 En chaufför häller kaffe på ett diagramblad så att det inte går att läsa. Hen gör det för att dölja för lång körtid.|Att göra uppgifterna oläsliga är manipulation.|UR n kh
 2 En förare kör en lastbil som har en inbyggd sändare. Sändaren kan stoppa signalerna till färdskrivaren. Föraren vet om den men har inte tryckt på knappen.|Det är förbjudet att använda ett fordon med sådan utrustning.|fp n hk2
 3 En förare skriver ut sina tider från färdskrivaren före en kontroll. Hen suddar ut två timmar på utskriften och skriver dit andra siffror. Frågan gäller färdskrivarlagen.|Även uppgifter på en utskrift skyddas.|DI n vr
@@ -161,18 +161,18 @@ i2 En butik säljer vanliga kylskåpsmagneter. En kund använder en av dem för 
 ! Den som med uppsåt hindrar kontrollen kan dömas.
 1 En bussförare vägrar att ta ut sitt förarkort när bilinspektören vill kontrollera vilotiderna. Ingen sanktionsavgift kan tas ut.|Föraren hindrar kontrollen.|fm VM n
 2 Ett åkeri får besök av kontrollanter. Chefen säger att datorn är sönder fast den fungerar. Hen vill inte visa körtiderna. Ingen sanktionsavgift kan tas ut.|Chefen försvårar kontrollen med uppsåt.|BE fm n
-2 En förare stannar vid kontrollen men går ifrån lastbilen med nycklarna och kommer inte tillbaka på två timmar. Hen vill att kontrollanterna ska ge upp. Ingen sanktionsavgift kan tas ut.|Att försvåra kontrollen räcker.|n HF vr
-3 En chef lämnar ut tusen osorterade papper och döljer att de viktigaste saknas. Hen vill trötta ut kontrollanten. Ingen sanktionsavgift kan tas ut.|Hen försvårar kontrollen på ett medvetet sätt.|n BF fm
-2 En förare stoppas för kontroll av vilotiderna. Hen river med flit sönder utskriften från färdskrivaren och säger att den är trasig. Inget strängare straffbud gäller.|Hen gör det svårt att kontrollera vilotiderna.|fm VM n
+2 En förare stannar vid en kontroll av vilotiderna men går ifrån lastbilen med nycklarna och kommer inte tillbaka på två timmar. Hen vill att kontrollanterna ska ge upp. Ingen sanktionsavgift kan tas ut.|Att försvåra kontrollen räcker.|n HF vr
+3 Vid en kontroll av vilotiderna på ett åkeri lämnar chefen ut tusen osorterade papper och döljer att de viktigaste saknas. Hen vill trötta ut kontrollanten. Ingen sanktionsavgift kan tas ut.|Hen försvårar kontrollen på ett medvetet sätt.|n BF fm
+2 En förare stoppas för kontroll av vilotiderna. Hen gömmer med flit utskriften från färdskrivaren och säger att den är borta. Inget strängare straffbud gäller.|Hen gör det svårt att kontrollera vilotiderna.|fm VM n
 i2 En förare hittar inte sitt förarkort vid kontrollen. Hen letar i tio minuter, hittar det under sätet och visar det.|Brottet kräver uppsåt att hindra eller försvåra.|Föraren hjälper till så gott hen kan.|fm vr
 ? 2 När döms det inte enligt bestämmelsen?|+När gärningen ger straff enligt brottsbalken|+När överträdelsen kan ge sanktionsavgift|-När föraren till slut visar uppgifterna // Kontrollen kan redan ha försvårats.|-När kontrollen sker på företaget // Även sådana kontroller omfattas.
 ? 1 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Det krävs uppsåt.|-Grov oaktsamhet // Det krävs uppsåt.|-Ingen, det räcker att regeln har brutits // Det krävs uppsåt.
 = kt|9 kap. 2 §
 ! Uppgiften eller förbudet har betydelse för typgodkännandet.
 2 Ett företag söker typgodkännande för en ny färdskrivare. Det skriver att den klarar kyla, fast provet visade motsatsen.|Uppgiften är oriktig och har betydelse för godkännandet.|fm OF n
-2 En ingenjör fyller i en ansökan om typgodkännande av ett förarkort till färdskrivare. Hen slarvar och lämnar siffror från en annan produkt.|Oaktsamhet räcker.|n ou2 fp
+2 En ingenjör fyller i en ansökan om typgodkännande av ett förarkort till färdskrivare. Hen slarvar och lämnar siffror från en annan produkt. De är viktiga för beslutet.|Oaktsamhet räcker.|n ou2 fp
 2 Ett bolag utelämnar ett allvarligt säkerhetshål i sin färdskrivare och skriver att inga kända fel finns i ansökan om typgodkännande.|Påståendet är oriktigt och kan vilseleda.|n BE fm
-3 Ett företag får ett särskilt förbud enligt EU-förordningen som gäller dess färdskrivare. Det bryter mot förbudet för att inte förlora en stor kund.|Även brott mot ett sådant förbud är straffbart.|fp n kh
+3 Ett företag får enligt EU-förordningen ett förbud mot att sälja en viss färdskrivare. Det bryter mot förbudet för att inte förlora en stor kund.|Även brott mot ett sådant förbud är straffbart.|fp n kh
 2 En tillverkare av färdskrivare vet att klockan går fel efter ett år. I ansökan om typgodkännande skriver den att klockan alltid är exakt.|En viktig uppgift är falsk.|fm OF n
 i3 Ett företag skriver fel telefonnummer i en ansökan om typgodkännande. Felet saknar betydelse för godkännandet.|En uppgift utan betydelse för godkännandet är inte straffbar.|Ingen kan bli vilseledd i frågan.|ou2 OF
 ? 2 När är en oriktig uppgift fri från straff?|+När den saknar betydelse för frågan om typgodkännande|-När den lämnas digitalt // Sättet saknar betydelse.|-När företaget har använt en konsult // Det saknar betydelse.|-När felet upptäcks av myndigheten // Det saknar betydelse.
@@ -183,7 +183,7 @@ i3 Ett företag skriver fel telefonnummer i en ansökan om typgodkännande. Fele
 2 En förare kör gods från Turkiet till Sverige i en transport som omfattas av AETR. Polisen begär färdskrivarens utskrifter över vilotiderna. Föraren river med flit sönder dem så att de inte kan kontrolleras.|Föraren försvårar kontrollen av en AETR-transport.|kh VM n
 2 En bussförare på en AETR-resa från Ukraina låser in sina diagramblad och säger att de är kvar hemma. Inspektören ser dem genom rutan.|Föraren hindrar kontrollen med uppsåt.|fm kh n
 2 En chaufför på en AETR-transport kör i väg mitt i kontrollen av vilotiderna för att slippa den. Polisen måste avbryta granskningen och stoppa lastbilen igen.|Det är ett sätt att hindra kontrollen.|SM n kh
-3 Ett åkeri som kör AETR-transporter får besök av kontrollanter. Chefen skickar med flit hem de enda som kan visa papperen, så att kontrollen måste avbrytas.|Även på företaget kan en kontroll hindras.|n kh vf
+3 Ett åkeri som kör AETR-transporter får besök av kontrollanter som ska granska just de transporterna. Chefen skickar med flit hem de enda som kan visa papperen, så att kontrollen måste avbrytas.|Även på företaget kan en kontroll hindras.|n kh vf
 2 En förare på en AETR-transport från Kazakstan hittar på att färdskrivaren är låst med en kod. Hen vet att det inte finns någon kod men vill försena kontrollen. Inspektören får vänta i två timmar.|Hen hindrar kontrollen med en lögn.|kh VM n
 i2 En förare på en AETR-transport talar bara turkiska. Hen förstår inte vad inspektören vill men visar allt hen har när en tolk ringer.|Det saknas uppsåt att hindra.|Föraren samarbetar så snart hen förstår.|kh fm
 ? 2 Vad krävs för att någon ska dömas för att ha hindrat kontrollen?|+Att kontrollen har hindrats eller försvårats|+Uppsåt|-Att reglerna om vilotider också har brutits // Det krävs inte.|-Att kontrollen sker vid gränsen // Kontrollen kan också ske på andra platser.|-Att någon har använt våld // Det krävs inte.
@@ -195,16 +195,16 @@ i2 En förare på en AETR-transport talar bara turkiska. Hen förstår inte vad 
 2 Ett bussbolag startar en linje mellan Malmö och Hamburg. Chefen vet att linjetrafiken kräver ett särskilt tillstånd enligt EU-reglerna men väntar inte på det.|Internationell linjetrafik med buss kräver tillstånd.|oy n ox
 2 Ett utländskt bussbolag kör inrikes linjer i Sverige. Chefen vet att resorna inte uppfyller EU-reglerna om cabotage.|Cabotagetrafiken utförs i strid med EU-förordningen.|eb oy n
 3 En åkare har haft gemenskapstillstånd. Det har löpt ut, vilket hen vet. Hen kör ändå tio lass till Polen innan det nya kommer.|Trafiken drivs utan giltigt tillstånd.|n oy yk
-2 En åkare med svenskt tillstånd får ett jobb till Österrike på fredag. Hen vet att gemenskapstillstånd krävs men tänker att en enda resa inte märks.|Även en enda resa kräver tillståndet.|oy eb n
+2 En åkare med svenskt tillstånd kör ett lass till Österrike. Hen vet att gemenskapstillstånd krävs men har inget. Hen tänker att en enda resa inte märks.|Även en enda resa kräver tillståndet.|oy eb n
 i2 En familj kör sin egen bil på semester till Tyskland. De är borta i tre veckor och har inga särskilda tillstånd med sig.|Kraven gäller vissa yrkesmässiga transporter.|Familjen driver ingen trafik.|oy eb
 ? 2 Vilket kan vara ett brott mot bestämmelsen?|+Att köra internationell godstrafik utan gemenskapstillstånd|+Att köra cabotagetrafik med buss i strid med EU-reglerna|-Att köra privat till Norge // Det kräver inget sådant tillstånd.|-Att köra sina egna möbler till ett hus i Spanien // Det är ingen yrkesmässig trafik.
 ? 1 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Det krävs uppsåt.|-Grov oaktsamhet // Det krävs uppsåt.|-Ingen, det räcker att regeln har brutits // Det krävs uppsåt.
 = eb|6 och 6 a §§
 ! Beställaren visste eller borde ha kontrollerat.
-2 En fabrik beställer transporter till Italien. Åkaren berättar att gemenskapstillståndet saknas. Fabriken bryr sig inte. Frågan gäller fabrikens transportchef.|Transportchefen vet att tillståndet saknas.|et yb n
+2 En fabrik beställer transporter till Italien. Åkaren har först berättat att gemenskapstillståndet saknas. Transportchefen bryr sig inte, och resorna görs. Frågan gäller fabrikens transportchef.|Transportchefen vet att tillståndet saknas.|et yb n
 2 En resebyrå beställer bussresor till Danmark varje vecka. Den kontrollerar aldrig om bussbolaget har tillstånd för internationell trafik. Det har det inte. Frågan gäller resebyråns chef.|Chefen har varit oaktsam och inte kontrollerat.|n et yb
-2 En grossist anlitar ett utländskt åkeri för inrikes körningar. Åkeriet säger öppet att det redan har kört fler gånger än cabotagereglerna tillåter. Frågan gäller grossisten.|Grossisten vet att villkoren för cabotage inte är uppfyllda.|oy n et
-3 En speditör får en skärmbild på ett utgånget gemenskapstillstånd. Hen ser datumet men beställer resan till Lettland ändå. Frågan gäller speditören.|Speditören har skälig anledning att anta att tillstånd saknas.|n FU et
+2 En grossist anlitar ett utländskt åkeri för inrikes körningar. Före beställningen säger åkeriet öppet att det redan har kört fler gånger än cabotagereglerna tillåter. Körningarna utförs. Frågan gäller grossisten.|Grossisten vet att villkoren för cabotage inte är uppfyllda.|oy n et
+3 En speditör får en skärmbild på ett utgånget gemenskapstillstånd. Hen ser datumet men beställer resan till Lettland ändå. Åkeriet kör utan nytt tillstånd. Frågan gäller speditören.|Speditören har skälig anledning att anta att tillstånd saknas.|n FU et
 2 Ett bryggeri anlitar en åkare för leveranser till Belgien. Inköparen frågar aldrig efter gemenskapstillståndet, och det finns inget. Priset är misstänkt lågt.|Beställaren borde ha kontrollerat tillståndet.|et yb n
 i2 En speditör kontrollerar gemenskapstillståndet och cabotagevillkoren samma dag. Allt ser riktigt ut, men åkeriet har lämnat skickligt förfalskade papper. Frågan gäller speditören.|Speditören har gjort en rimlig kontroll.|Det fanns ingen anledning att misstänka något.|et yb
 ? 2 Hur skiljer sig brottet från beställaransvaret i yrkestrafiklagen?|+Det gäller internationella transporter och cabotage|-Det gäller bara taxi // Taxi har egna regler.|-Det gäller bara privatpersoner // Det gäller yrkesmässiga beställare.|-Det kräver alltid uppsåt // Även oaktsamhet räcker.
@@ -212,7 +212,7 @@ i2 En speditör kontrollerar gemenskapstillståndet och cabotagevillkoren samma 
 ## lagen om arbetstid vid visst vägtransportarbete
 = vf|24 och 25 §§
 ! Ett beslut utan vite har överträtts.
-2 Transportstyrelsen förelägger ett åkeri att ge förarna raster. Beslutet har inget vite. Chefen ändrar ingenting.|Chefen bryter mot föreläggandet.|vr AM n
+2 Transportstyrelsen förelägger ett åkeri att ge förarna raster. Beslutet har inget vite. Chefen ändrar ingenting. Frågan gäller att beslutet inte följs.|Chefen bryter mot föreläggandet.|vr AM n
 2 En åkare med egen firma får ett förbud mot att arbeta mer än tillåtet. Inget vite är utsatt. Hen läser inte brevet noga och fortsätter som förut.|Även en egenföretagare kan dömas, och oaktsamhet räcker.|n vr OB
 2 Ett bussbolag ska enligt ett beslut utan vite börja föra register över arbetstiden före en viss dag. Chefen struntar i beslutet. Frågan gäller bara att beslutet inte följs.|Det är ett brott att inte följa föreläggandet.|n BO vr
 3 Ett åkeri har överklagat ett förbud utan vite. Förbudet gäller ändå under tiden. Chefen låter scheman som bryter mot det fortsätta.|Ett beslut som gäller måste följas.|n vr TF
@@ -223,19 +223,19 @@ i2 Ett åkeri bryter mot ett föreläggande som har förenats med vite. Myndighe
 = vr|12, 18, 20, 26 och 26 a §§
 ! Reglerna om arbetstid, raster och register ska följas.
 1 En åkeriägare låter sina förare lasta och köra i åtta timmar utan en enda paus. Det händer varje dag. Inget sanktionsbeslut gäller.|Arbete får inte pågå mer än sex timmar utan rast.|vf AM n
-2 En chef lägger scheman på i snitt 58 timmar i veckan under fyra månader.|Arbetstiden får i genomsnitt vara högst 48 timmar i veckan.|n vf fm
+2 En chef låter lastbilsförare arbeta i snitt 58 timmar i veckan under fyra månader.|Arbetstiden får i genomsnitt vara högst 48 timmar i veckan.|n vf fm
 2 Ett bussbolag skriver aldrig upp hur länge personalen arbetar. Chefen visste inte att det krävdes.|Arbetsgivaren ska föra register. Oaktsamhet räcker.|n BO kh
-3 En förare väntar två timmar varje dag på lastkajen. Chefen räknar inte in den tiden. Med väntan blir snittet 55 timmar i veckan. Föraren måste vara kvar och vara beredd att arbeta. Frågan gäller chefen.|Väntetid räknas när föraren inte fritt kan bestämma över sin tid.|vf n UT
-2 En flyttfirma låter förarna arbeta från sex till fyra utan någon rast. ”Ni kan äta i bilen”, säger chefen.|Reglerna om raster följs inte.|vf AM n
+3 En förare väntar två timmar varje dag på lastkajen. Chefen räknar inte in den tiden. Med väntan blir snittet 55 timmar i veckan under fyra månader. Föraren måste vara kvar och vara beredd att arbeta. Frågan gäller chefen.|Väntetid räknas när föraren inte fritt kan bestämma över sin tid.|vf n UT
+2 En flyttfirma låter förarna av de tunga lastbilarna arbeta från sex till fyra utan någon rast. ”Ni kan äta i bilen”, säger chefen.|Reglerna om raster följs inte.|vf AM n
 i2 En förare arbetar 52 timmar en enda vecka och 40 timmar de andra veckorna. Snittet över fyra månader är 41 timmar.|En enskild vecka får vara längre än 48 timmar men inte över 60.|Snittet ligger under gränsen.|vf fm
 ? 2 Vilka gränser gäller för arbetstiden?|+Högst 48 timmar per vecka i genomsnitt|+Högst 60 timmar en enskild vecka som huvudregel|-Högst 20 timmar per vecka // Gränsen är högre.|-Ingen gräns för egenföretagare // Gränserna gäller även dem.
 ? 2 Hur lång ska rasten minst vara om arbetstiden är över nio timmar?|+45 minuter|-10 minuter // Det är för kort.|-20 minuter // Det är för kort.|-3 timmar // Så lång rast krävs inte.
 ## lagen om biluthyrning
 = bt|20 §
 ! Uthyrningsrörelsen kräver tillstånd.
-1 En man hyr ut åtta bilar via en annonssida. Han lever på inkomsten och vet att han saknar tillstånd.|Han driver uthyrningsrörelse utan tillstånd.|bl ox n
+1 En man hyr ut åtta bilar, några dagar åt gången, via en annonssida. Han lever på inkomsten och vet att han saknar tillstånd.|Han driver uthyrningsrörelse utan tillstånd.|bl ox n
 2 En biluthyrare får sitt tillstånd återkallat. Hen säger till kunderna att allt är som vanligt och hyr ut i två månader till.|Rörelsen drivs med uppsåt utan tillstånd.|BE bl n
-2 En verkstad börjar hyra ut tio lastbilar till byggfirmor. Ägaren har läst att det krävs tillstånd men hoppas att ingen märker något.|Verkstaden driver en egen uthyrningsrörelse.|oy n bl
+2 En verkstad börjar hyra ut tio lastbilar utan förare, några dagar åt gången, till byggfirmor. Ägaren har läst att det krävs tillstånd men hoppas att ingen märker något.|Verkstaden driver en egen uthyrningsrörelse.|oy n bl
 3 Tre syskon delar upp rörelsen så att varje syskon hyr ut fem bilar. De tror att myndigheten då inte upptäcker att de driver en gemensam rörelse utan tillstånd.|Uppdelningen ändrar inte att de driver en rörelse tillsammans.|n fr2 bl
 2 En campingägare börjar hyra ut sex husbilar varje sommar. Hen känner till kravet på tillstånd men vill först se om det går med vinst.|Uthyrningen kräver tillstånd från början.|bl ox n
 i2 En familj lånar ut sin bil till grannen en helg och får betalt för bensinen. Grannen kör 30 mil och betalar 500 kronor för bensinen.|Det är ingen uthyrningsrörelse.|Utlåningen är privat och sker en enda gång.|bl ox
@@ -255,20 +255,20 @@ i2 En kund visar ett giltigt körkort och får en bil. Hen lånar sedan ut bilen
 = fg|2 och 16 §§
 ! Skyddsåtgärderna är otillräckliga på ett straffbart sätt.
 1 En chaufför kör tunnor med frätande syra. Locken är inte stängda ordentligt, och hen vet om det.|Hen vidtar inte de skyddsåtgärder som behövs.|MJ VT n
-2 En fabrik lämnar giftigt avfall till ett åkeri men säger att det är ofarligt spolvatten. Frågan gäller fabrikens chef, som vet vad det är.|Den som lämnar farligt gods för transport ska vidta skyddsåtgärder.|BE n oy
+2 En fabrik lämnar giftigt avfall till ett åkeri men säger att det är ofarligt spolvatten. Frågan gäller fabrikens chef, som vet vad det är och har bestämt vad som ska sägas.|Den som lämnar farligt gods för transport ska vidta skyddsåtgärder.|BE n oy
 2 En lagerchef struntar i flera varningar och låter packa gasflaskor tillsammans med ammunition i en otät låda. Lådan skickas med lastbil.|Lagerchefen är grovt oaktsam.|ak2 n AM
 3 En åkare kör fotogen i dunkar som är gjorda för dricksvatten. Hen har läst att de inte får användas men vill spara pengar. Inget läcker ut.|Förpackningen är olämplig. Det krävs ingen skada.|n MJ oy
-2 En budbil är full av dunkar med klor. Föraren ser att etiketterna om fara har ramlat av men kör vidare genom stan.|Märkningen är ett krav för farligt gods.|MJ VT n
+2 En budbil är full av dunkar med en frätande vätska som är farligt gods. Föraren ser att etiketterna om fara har ramlat av men kör vidare genom stan.|Märkningen är ett krav för farligt gods.|MJ VT n
 i2 En förare kör farligt gods i godkänd tank med rätt skyltar och utbildning. En annan bil kör på tanken och det läcker.|Föraren har gjort det som krävs.|Läckan beror på någon annan.|MJ VT
 ? 2 Vilka har ansvar för skyddsåtgärderna?|+Den som transporterar godset|+Den som lämnar godset för transport|-Den som har försäkrat lastbilen // Försäkringsbolaget har inget sådant ansvar.|-Väghållaren // Väghållaren har inget sådant ansvar.
 ? 3 Vilken skuld krävs för att kunna döma till fängelse?|+Uppsåt eller grov oaktsamhet|-Vanlig oaktsamhet // Den kan ge böter.|-Ingen, det räcker att regeln har brutits // Det krävs uppsåt eller grov oaktsamhet.|-Bara direkt avsikt att skada // Det krävs inte.
 ## förordningen om högsta pris för vissa lastbilstransporter
 = hp|3 §
 ! Priset är högre än det högsta tillåtna.
-2 Ett åkeri vet att det finns ett högsta pris för frakten till Gotland. Det lägger på tio procent i hemlighet.|Priset är högre än föreskriften tillåter.|BE OK n
+2 Ett åkeri vet att det finns ett högsta pris för frakten till Gotland. Det tar i hemlighet ut tio procent mer än så.|Priset är högre än föreskriften tillåter.|BE OK n
 2 Ett transportbolag tar ut en extra avgift för varje pall till Gotland. Med avgiften blir priset högre än det högsta tillåtna. Chefen har läst föreskriften.|Hela priset räknas, även avgifter.|n BE yb
 3 En åkare delar upp en Gotlandsfrakt på två fakturor så att varje faktura ligger under det högsta priset. Tillsammans är de för höga. Hen vet vad som gäller.|Uppdelningen ändrar inte att priset för transporten är för högt.|n BO BE
-3 Ett åkeri kommer överens med kunden om ett pris över det tillåtna för en Gotlandstransport. Båda känner till reglerna. Frågan gäller åkeriets chef.|Kundens samtycke gör inte priset tillåtet.|OK n yb
+3 Ett åkeri kommer överens med kunden om ett pris över det tillåtna för en Gotlandstransport och får betalt. Båda känner till reglerna. Frågan gäller åkeriets chef.|Kundens samtycke gör inte priset tillåtet.|OK n yb
 2 En chef på ett åkeri skriver ”färjetillägg” på en faktura till en Gotlandsbonde. Hen vet att summan då hamnar över det högsta priset.|Det högsta priset får inte överskridas med en avgift.|BE OK n
 i2 Ett åkeri tar ett mycket högt pris för en transport från Malmö till Kiruna. Det finns inget högsta pris för resan.|Brottet gäller bara transporter som omfattas av en föreskrift.|Resan omfattas inte av något högsta pris.|OK BE
 ? 2 Vad krävs för brottet?|+En föreskrift om högsta pris gäller för transporten|+Priset är högre än det tillåtna|-Kunden har klagat på priset // Det krävs inte.|-Transporten har blivit försenad // Det saknar betydelse.
@@ -276,8 +276,8 @@ i2 Ett åkeri tar ett mycket högt pris för en transport från Malmö till Kiru
 ## lagen med bemyndigande att meddela föreskrifter om trafik, transporter och kommunikationer
 = sf|3 §
 ! Den särskilda föreskriften måste följas.
-2 Sverige är i krigsfara. En föreskrift förbjuder utländska fartyg i en viss hamn. En utländsk kapten känner till förbudet men går in för att lossa.|Kaptenen bryter mot föreskriften om sjöfart i krigsfara.|SA ob2 n
-2 Under krig kräver en föreskrift att alla utländska fartyg ska ha tillstånd för en led. En redare skickar sitt fartyg dit utan tillstånd och vet om kravet.|Redaren bryter mot den särskilda föreskriften.|SP n ob2
+2 Sverige är i krigsfara. Regeringen har i en föreskrift förbjudit utländska fartyg i en viss hamn. Kaptenen på ett fartyg från Panama känner till förbudet men går in för att lossa.|Kaptenen bryter mot föreskriften om sjöfart i krigsfara.|SA ob2 n
+2 Under krig kräver en föreskrift att alla utländska fartyg ska ha tillstånd för en led. En redare vet om kravet men låter sitt norska fartyg gå genom leden utan tillstånd.|Redaren bryter mot den särskilda föreskriften.|SP n ob2
 3 Sverige är i krigsfara. Regeringen har därför meddelat en trafikregel som stänger en farled för alla fartyg. Kaptenen på ett svenskt fartyg har läst den men kör genom farleden för att hinna i tid.|Trafikregler för sjötrafiken i krigsfara gäller även svenska fartyg.|n VT SA
 3 Under krig har regeringen begränsat när utländska fartyg får gå in i svenska vatten. En befälhavare går in på natten, då det är förbjudet, och vet om det.|Även tidsbegränsningar ska följas.|ob2 n SP
 2 Det är krig. En föreskrift säger att utländska fartyg måste ha svensk lots i ett sund. En kapten på ett utländskt fartyg kör igenom utan lots för att hinna före kvällen.|Föreskriften följs inte.|SA ob2 n

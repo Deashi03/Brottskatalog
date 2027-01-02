@@ -24,18 +24,18 @@ window.BK_FRAGOR32(String.raw`
 ~mp v21-medicinteknik-produkt-pa-marknaden|Brottet gäller medicintekniska produkter.
 = lf|28 a §
 ! Maten kan vara farlig, vilseleder köparen eller går inte att spåra.
-1 En korvfabrik vet att kylen har varit trasig i fyra dagar. Den säljer ändå korven. Köparna kan bli allvarligt sjuka.|Maten kan vara farlig för hälsan.|le FF n
+1 En korvfabrik vet att kylen har varit trasig i fyra dagar. Den säljer ändå korven. Köparna kan bli allvarligt sjuka. Frågan gäller livsmedelslagen.|Maten kan vara farlig för hälsan.|le FF n
 2 En butikskedja säljer under ett år tolv ton hästkött som ”oxfilé” för att få ut ett högre pris. Ägaren vet vad köttet är. Köttet är inte farligt. Frågan gäller livsmedelslagen.|Märkningen vilseleder köparen. Ingen fara behövs då.|BE le n
 2 En grossist köper två miljoner ägg under ett år. Grossisten vet att papperen ska sparas men slänger alla, så ingen kan se var äggen kommer ifrån.|Mat ska kunna spåras.|BO le n
-3 En bagare glömmer att skriva på en kaka att den innehåller mandel. Ingen blir sjuk, men en allergiker hade kunnat bli det.|Det räcker att maten kan bli farlig. Oaktsamhet räcker.|n le FF
-2 En fiskhandlare säljer gamla musslor som luktar illa. Hen har sett att temperaturen var för hög.|Musslorna kan göra människor sjuka.|le FF n
+3 En bagare glömmer att skriva på 200 förpackade kakor att de innehåller mandel. Ingen blir sjuk, men en allergiker hade kunnat bli det.|Det räcker att maten kan bli farlig. Oaktsamhet räcker.|n le FF
+2 En fiskhandlare säljer gamla musslor som luktar illa. Hen har sett att temperaturen var för hög i flera dagar och vet att man kan bli matförgiftad.|Musslorna kan göra människor sjuka.|le FF n
 i2 En mamma bjuder sina gäster på en paj som är lite bränd. Hon säger att det är ett nytt recept. Ingen blir sjuk.|Pajen är inte farlig, och ingen vilseleds.|Maten är bara misslyckad.|le FF
 i2 Ett bageri märker sina kakor med alla allergener och förvarar dem rätt. Kakorna innehåller både nötter och mjölk.|Maten är säker och rätt märkt.|Företaget följer kraven.|le BE
-? 2 Vad gör brottet allvarligare än andra brott mot livsmedelslagen?|+Att maten kan vara farlig|+Att köparen vilseleds|-Att maten är dyr // Priset avgör inte.|-Att maten kommer från ett annat land // Det avgör inte.
+? 2 Vad gör brottet allvarligare än andra brott mot livsmedelslagen?|+Att maten kan vara farlig|+Att köparen kan vilseledas i större omfattning|-Att maten är dyr // Priset avgör inte.|-Att maten kommer från ett annat land // Det avgör inte.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst två år|-Bara böter // Det gäller de lindrigare brotten i 29 §.|-Fängelse i högst sex år // Maxstraffet är två år.|-Inget straff // Brottet är straffbart.
 = le|10 och 29 §§
 ! En regel om livsmedel har inte följts.
-2 Ägaren till ett café vet att det ska registreras hos kommunen men har låtit bli i två år. Maten är säker och rätt märkt.|Anläggningen måste registreras.|lf BO n
+2 Ägaren till ett café vet att EU-reglerna kräver fasta rutiner för att hålla maten säker. Hen har inte infört några på två år. Maten är säker och rätt märkt.|Livsmedelsföretag måste ha sådana rutiner.|lf BO n
 2 Ett bageri har trots en påminnelse inga rutiner för rengöring, fast EU-reglerna kräver det. Ingen fara för kunderna har uppstått.|Hygienreglerna måste följas även utan konkret fara.|lf AM n
 2 En nätbutik säljer en svamp i pulverform. Ägaren vet att den kräver godkännande som ny mat i EU men att det saknas. Den är inte farlig.|Nya livsmedel kan kräva godkännande.|ll lf n
 3 En importör säljer 9 000 plastmuggar för dryck. De uppfyller inte EU-kraven på material som rör vid livsmedel. Importören har inte läst reglerna. Muggarna är inte farliga.|Lagen gäller också material som kommer i kontakt med livsmedel. Oaktsamhet räcker.|n lf mp
@@ -48,7 +48,7 @@ i2 En man har ett smutsigt kök hemma och lagar mat till sig själv. Han äter s
 = fl|28 a §
 ! Fodret eller resterna kan vara farliga.
 2 Chefen för en kvarn upptäcker mögelgifter i hästfoder men säljer fodret ändå. Hästar kan dö av det.|Fodret är en fara för djurs liv.|fr DJ n
-2 Ett slakteri säljer rester från sjuka kor till en hundfodertillverkare. Det kontrollerar inte smittan.|Rester från djur kan sprida smitta. Oaktsamhet räcker.|lf fr n
+2 Ett slakteri säljer rester från sjuka kor till en hundfodertillverkare. Hundar kan bli sjuka av smittan. Slakteriet kontrollerar inget.|Rester från djur kan sprida smitta. Oaktsamhet räcker.|lf fr n
 2 En bonde ger sina mjölkkor foder med ett bekämpningsmedel. Hen har läst på burken att det kan hamna i mjölken och skada människor.|Även en fara för människor räknas.|lf fr n
 3 En fabrik gör en blandning där koppar har hamnat i fårfoder av misstag. Den har inga kontroller. Fåren kan bli förgiftade, men inget får har ätit det ännu.|Det räcker att fodret kan orsaka fara.|n fr DJ
 2 En fodersäljare byter med flit ut proteinet mot ett billigt ämne. Hen vet att det skadar njurarna på kattungar.|Fodret är farligt för djurens hälsa.|fr DJ n
@@ -61,7 +61,7 @@ i2 En fågelvän ger fåglarna rena solrosfrön i trädgården. Hen gör det var
 2 En jägare säljer kött av vildsvin som hundfoder. Hen vet att lagen kräver att en veterinär besiktigar köttet, men det har inte gjorts. Ingen fara har uppstått.|Vilda djur får bara bli foder efter besiktning.|fl lf n
 2 En foderfirma skickar med flit 400 säckar utan de uppgifter till köparen som föreskrifterna kräver. Fodret är ofarligt.|Upplysningarna är ett krav.|fl le n
 3 Ett företag hämtar slaktrester utan den handling som EU-reglerna kräver vid transporten. Det har glömt pappret vid tio transporter, men ingen fara finns.|EU-reglerna om djurrester måste följas. Oaktsamhet räcker.|n fl FU
-2 Ägaren till en foderfabrik vet att anläggningen ska registreras enligt EU-reglerna men har inte gjort det på ett år. Fodret är ofarligt.|Registreringen är ett krav.|fl lf n
+2 Ägaren till en foderfabrik vet att EU-reglerna kräver att varje parti noteras i ett register. Hen har inte fört något register på ett år. Fodret är ofarligt.|Registret är ett krav.|fl lf n
 i2 En bonde lämnar en död ko till ett godkänt företag enligt föreskrifterna. Kon dog av ålder, och bonden väntar inte med att ringa.|Djuret tas om hand rätt.|Reglerna följs.|fl DJ
 i2 En hundägare ger sin hund rester av sin egen middag. Hunden får potatis och kokt fisk en gång i veckan.|Det är tillåtet i det här fallet.|Ingen föreskrift överträds.|fl DJ
 ? 2 När gäller 29 § i stället för 28 a §?|+När ingen fara eller annan gärning enligt 28 a § finns|-När ett djur har dött av fodret // Då kan 28 a § gälla.|-När fodret är ekologiskt // Det avgör inte.|-När fodret är importerat // Det avgör inte.
@@ -72,7 +72,7 @@ i2 En hundägare ger sin hund rester av sin egen middag. Hunden får potatis och
 2 En samlare har med sig fem levande skalbaggar från Asien till Sverige. Hen vet att de är karantänskadegörare och har inget tillstånd.|Det är förbjudet att föra in dem utan tillstånd.|vr va n
 2 En student odlar upp en farlig växtbakterie, en karantänskadegörare, i sitt kök. Hen vet vad den är och har inget tillstånd.|Det är förbjudet att ha den och låta den bli fler.|vr GI n
 3 Ett laboratorium får ha en karantänskadegörare i ett låst rum. En forskare flyttar den med flit till ett vanligt växthus mot villkoren.|Även brott mot villkoren i ett tillstånd räknas.|n vr vf
-2 En trädgårdsägare köper med flit larver av en karantänskadegörare på nätet för att mata sina ödlor. Hen vet vad de är och har inget tillstånd.|Innehavet kräver tillstånd.|vr va n
+2 En trädgårdsägare köper med flit larver av en karantänskadegörare på nätet och har dem i en burk hemma för att mata sina ödlor. Hen vet vad de är och har inget tillstånd.|Innehavet kräver tillstånd.|vr va n
 i2 Ett laboratorium har tillstånd och håller en karantänskadegörare inlåst enligt villkoren.|Tillståndet finns och följs.|Innehavet är tillåtet.|vr va
 i2 Ett barn har en vanlig nyckelpiga i en burk. Det fångade den på skolgården och släpper ut den på kvällen.|Nyckelpigan är ingen karantänskadegörare.|Inget tillstånd krävs.|vr DJ
 ? 1 Vad kan en karantänskadegörare vara?|+En insekt som kan skada växter allvarligt|-Ett ogräs som är vanligt i Sverige // En karantänskadegörare är reglerad för att den inte ska spridas.|-En smitta som bara drabbar hundar // Ordet gäller skadegörare på växter.|-Ett bekämpningsmedel // Ordet gäller organismer, till exempel insekter.
@@ -81,7 +81,7 @@ i2 Ett barn har en vanlig nyckelpiga i en burk. Det fångade den på skolgården
 ! Växterna eller sakerna kan sprida en karantänskadegörare.
 2 En firma tar in träpallar från ett drabbat land. Den vet att träet inte är behandlat mot en karantänskadegörare som finns där. Ingen insekt har hittats än, men risken är stor.|Det räcker att sättet kan innebära en risk för spridning.|vk vf n
 2 En gårdsägare vet att en karantänskadegörare finns i hens potatis. Hen gör ingenting för att stoppa den. Myndigheten är redan informerad.|Nödvändiga åtgärder måste göras.|va vk n
-3 En trädgårdsfirma kör jord från en drabbad plats till andra kunder. Den har inte frågat varför platsen är avspärrad. En karantänskadegörare på platsen kan följa med jorden.|I näringsverksamhet räcker vanlig oaktsamhet.|n vi va
+3 En trädgårdsfirma kör jord från en drabbad plats till andra kunder. Den har kört förbi tre skyltar om smittrisk men inte brytt sig om att läsa dem. En karantänskadegörare på platsen kan följa med jorden.|I näringsverksamhet räcker vanlig oaktsamhet.|n vi va
 2 En handlare får veta att en leverantör har haft en karantänskadegörare i sitt växthus. Hen undersöker inte krukväxterna därifrån utan kör ut dem till tre marknader.|Skadegöraren kan spridas.|vk vf n
 i2 En plantskola upptäcker en karantänskadegörare, anmäler den och spärrar av partiet enligt reglerna.|Plantskolan gör det som krävs.|Spridningen hindras.|va vk
 i2 En kvinna ger en frisk krukväxt från Sverige till sin granne. Hon har dragit upp växten själv och har inget intyg för den.|Det finns ingen risk för en karantänskadegörare.|Gåvan är tillåten.|vk vi
@@ -101,8 +101,8 @@ i2 En kvinna köper ett äpple med en mask och äter upp resten. Hon köpte det 
 ! Spårningen försvåras eller uppgiften i ansökan om certifikat är fel.
 2 En exportör söker sundhetscertifikat för äpplen. Hen skriver att de kommer från en frisk odling i Skåne, fast hen vet att det är fel.|Uppgiften i ansökan är falsk.|OF vi n
 2 En grossist byter med flit etiketterna på plantor så att en karantänskadegörare inte kan spåras till rätt odling. Inget annat växtskyddsbrott är begånget.|Spårningen av skadegöraren blir svårare.|va vr n
-3 En firma slänger sina listor över köpare av plantor fast reglerna kräver dem. Senare går det inte att spåra en karantänskadegörare. Ingen på firman hade läst reglerna.|I näringsverksamhet räcker vanlig oaktsamhet.|n BO va
-2 En importör blandar växter från tre länder i samma låda och slänger papperen. Hen vet att det blir svårare att spåra en karantänskadegörare. Inget annat växtskyddsbrott är begånget.|Spårningen försvåras.|OF vi n
+3 En firma slänger sina listor över köpare av plantor fast reglerna kräver dem. Senare går det inte att spåra en karantänskadegörare. Ingen på firman hade läst reglerna, trots fyra brev från myndigheten. Ingen sanktionsavgift gäller för bristen.|I näringsverksamhet räcker vanlig oaktsamhet.|n BO va
+2 En importör blandar växter från tre länder i samma låda och slänger papperen. Hen vet att det blir svårare att spåra en karantänskadegörare. Inget annat växtskyddsbrott är begånget. Ingen sanktionsavgift gäller för bristen.|Spårningen försvåras.|OF vi n
 i2 En exportör lämnar rätta uppgifter i en ansökan om sundhetscertifikat. Växterna ska till Norge, och en kontrollant undersöker dem.|Uppgifterna är riktiga.|Ansökan är korrekt.|OF vi
 i2 En hobbyodlare tappar en lapp med namnet på en ros. Hen vet inte längre vad sorten heter när en granne frågar.|Ingen karantänskadegörare blir svårare att spåra.|Lappen saknar den betydelsen.|va vi
 ? 2 Vad visar ett sundhetscertifikat?|+Att växter uppfyller krav på växtskydd|-Att växterna är ekologiska // Det gäller skydd mot skadegörare.|-Att köparen har betalat tull // Det gäller växtskydd.|-Att växterna är av högsta kvalitetsklass // Det gäller skydd mot skadegörare.
@@ -120,7 +120,7 @@ i2 En privatperson ser en skalbagge och förstår inte att den kan vara farlig f
 = vf|5 och 40 §§
 ! En svensk föreskrift eller ett beslut om växtskydd har inte följts.
 2 Myndigheten beslutar att en villaägare inte får flytta löv från sin trädgård, för att stoppa en farlig bagge som äter träd. Hen har läst beslutet men kör bort löven ändå. Inget annat växtskyddsbrott är begånget.|Beslutet måste följas.|vk va n
-2 En föreskrift förbjuder tillfälligt att ta in en viss sorts ved till ett område. En vedhandlare har inte läst den och kör in åtta lass. Inget annat växtskyddsbrott är begånget.|Föreskriften överträds. Oaktsamhet räcker.|n vk SU
+2 En föreskrift förbjuder tillfälligt att ta in en viss sorts ved till ett område. En vedhandlare har fått tre varningsbrev men inte öppnat dem och kör in åtta lass. Ingen sanktionsavgift gäller för detta. Inget annat växtskyddsbrott är begånget.|Föreskriften överträds. Oaktsamhet räcker.|n vk SU
 3 En kommun får beslut om att fälla elva almar före maj för att stoppa en trädsjukdom. Den ansvarige skjuter medvetet upp det till augusti. Inget annat växtskyddsbrott är begånget.|Även tiden i beslutet måste följas.|n va OO
 2 Ett beslut säger att en åker inte får planteras med potatis i fyra år på grund av en smitta i jorden. Bonden vet det men sätter potatis efter två år. Inget annat växtskyddsbrott är begånget.|Beslutet gäller i fyra år.|vk va n
 i2 En markägare fäller de angripna träden i tid enligt beslutet. Det är 40 granar, och han tycker att beslutet är onödigt.|Beslutet följs.|Markägaren gör det som krävs.|vr va
@@ -146,7 +146,7 @@ i2 En odlare anger rätt sort till Jordbruksverket. Kontrollanten tror först at
 2 En bonde säljer egna rapsfrön som utsäde till fem gårdar varje vår. Föreskrifterna kräver certifiering, men det struntar hen i.|Försäljningen är yrkesmässig, och utsädet är inte certifierat.|uo tv2 n
 i2 En handlare säljer certifierat utsäde och har anmält sin verksamhet. En bonde klagar på att bara en del av fröna gror, men det är inom det tillåtna.|Kraven är uppfyllda.|Försäljningen är tillåten.|uo tv2
 i2 En kvinna ger bort några egna bönor till sin vän för odling. Hon har ingen aning om vilken sort det är och har inte anmält något.|Det är ingen yrkesmässig försäljning.|Saluföring gäller bara yrkesmässig verksamhet.|uo tv2
-? 1 Vad är utsäde?|+Frön eller potatis som ska odlas|-Mjöl i en påse // Det ska inte odlas.|-Foder till djur // Det ska ätas av djuren.|-Gödsel // Det ger näring men är inget frö.
+? 1 Vad är utsäde?|+Frön eller potatis som ska odlas, men inte skogsfrön|-Mjöl i en påse // Det ska inte odlas.|-Foder till djur // Det ska ätas av djuren.|-Gödsel // Det ger näring men är inget frö.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst två år // Skalan är bara böter.|-Fängelse i högst ett år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
 ## lagen om EG:s förordningar om jordbruksprodukter
 = ef|12 §
@@ -163,8 +163,8 @@ i2 En pojke säljer några egna äpplen vid vägen och säger att de är ”jät
 ! Uppgiften som ska lämnas enligt jordbruksreglerna är fel eller ofullständig.
 2 En bonde söker stöd enligt EU:s jordbruksförordningar. Hen skriver att hen har 90 kor, fast hen vet att det är 40. Utgå från att inget brott i brottsbalken är begånget.|Uppgiften ska ligga till grund för beslutet.|ef SB n
 2 Ett sockerbolag ska enligt föreskrifterna rapportera sitt lager. Det utelämnar med flit ett helt förråd. Utgå från att inget brott i brottsbalken är begånget.|Även ofullständiga uppgifter är straffbara.|n BO ef
-3 En ägare skriver på en ansökan om EU-stöd som en praktikant har fyllt i. Praktikanten säger att siffrorna är gissade. De är fel. Utgå från att inget brott i brottsbalken är begånget.|Det är grovt oaktsamt att lämna gissade siffror.|n ef OI
-2 En odlare söker EU-stöd för en äppelodling. Hen vet att träden är fällda sedan två år. Utgå från att inget brott i brottsbalken är begånget.|Uppgiften i ansökan är falsk.|ef SB n
+3 En ägare skriver på och skickar in en ansökan om EU-stöd som en praktikant har fyllt i. Praktikanten säger att siffrorna är gissade. De är helt fel. Utgå från att inget brott i brottsbalken är begånget.|Det är grovt oaktsamt att lämna gissade siffror.|n ef OI
+2 En odlare söker EU-stöd för en äppelodling. Hen skriver att träden finns kvar fast hen vet att de är fällda sedan två år. Utgå från att inget brott i brottsbalken är begånget.|Uppgiften i ansökan är falsk.|ef SB n
 i2 En bonde anger rätt antal får i sin ansökan om stöd. Antalet är lägre än förra året, och stödet blir mindre.|Uppgiften är riktig.|Ansökan är korrekt.|ef SB
 i2 En bonde skriver av slarv 101 i stället för 100 hektar i sin ansökan. Hen rättar det samma dag, innan någon har läst den.|I ringa fall döms det inte till ansvar.|Felet är litet och rättas direkt.|ef OF
 ? 2 Vad skiljer brottet från brottet i 12 §?|+Här gäller det uppgifter som lämnas fel|-Här gäller det bara kött // Det gäller jordbruksprodukter i allmänhet.|-Här krävs att någon blir sjuk // Det krävs inte.|-Här är straffet minst två år // Straffet är böter eller högst sex månader.
@@ -183,9 +183,9 @@ i2 En kund tar bort förpackningen från sitt kött hemma före middagen. Hen sl
 = kk|2, 3 och 12 §§
 ! Klassificeraren gör fel när köttet får sin klass.
 2 En klassificerare ger med flit kor från sin brors gård den bästa klassen, fast köttet är sämre.|Hen gör med uppsåt orätt vid klassificeringen.|ku TF n
-2 En klassificerare stämplar kött som inte har godkänts vid besiktningen. Hen vet om det.|Bara godkänt kött får klassificeras och stämplas.|ku kj n
+2 En klassificerare klassificerar och stämplar kött som inte har godkänts vid besiktningen. Hen vet om det.|Bara godkänt kött får klassificeras och stämplas.|ku kj n
 3 En klassificerare låter en lärling stämpla köttet som hen har klassificerat. Hen vet att stämplingen ska kontrolleras men går hem i stället.|Klassificeraren måste vara med och kontrollera när någon annan stämplar.|n ku kj
-2 En klassificerare får 5 000 kronor för att sätta en sämre klass på en konkurrents grisar. Frågan gäller klassificeringen.|Hen gör med flit fel.|ku TF n
+2 En klassificerare tar 5 000 kronor och sätter en sämre klass på en konkurrents grisar än de ska ha. Frågan gäller klassificeringen.|Hen gör med flit fel.|ku TF n
 i2 En klassificerare gör en rimlig bedömning som en kollega inte håller med om. Skillnaden är ett steg i skalan, och bonden får lite mindre betalt.|En bedömning inom reglerna är inget fel med uppsåt eller grov vårdslöshet.|Ingenting tyder på att klassificeraren gör orätt.|ku TF
 i2 En kock säger att köttet i restaurangen är ”bra”. En gäst håller inte med och tycker att köttet är segt.|Kocken är ingen klassificerare.|Det är ingen officiell klassificering.|ku ef
 ? 1 Vem kan begå brottet?|+En godkänd klassificerare|-Varje kund i butiken // Brottet gäller klassificeraren.|-Djurets ägare som står och tittar på // Brottet gäller klassificeraren.|-En restauranggäst // Brottet gäller klassificeraren.
@@ -203,10 +203,10 @@ i2 En bonde har ingen dagbok om vad hen äter. En kontrollant frågar vad bonden
 ## förordningen om trädgårdsväxters sundhet, sortäkthet och kvalitet
 = tv2|1, 2 och 9 §§
 ! Växterna uppfyller inte kraven eller saknar uppgifter.
-2 En blomsterhandel säljer rosor med en växtsjukdom. Ägaren ser det och vet att de inte uppfyller kraven på sundhet.|Sjuka växter får inte säljas yrkesmässigt i det fallet.|vk us n
+2 En blomsterhandel säljer rosenbuskar för plantering med en växtsjukdom. Ägaren ser det och vet att de inte uppfyller kraven på sundhet.|Sjuka växter får inte säljas yrkesmässigt i det fallet.|vk us n
 2 En nätbutik säljer plommonträd som en känd sort, men ägaren vet att träden är av en helt annan sort. Frågan gäller kraven på växterna.|Kravet på sortäkthet är inte uppfyllt.|uo vi n
 3 En grossist skickar häckplantor till andra företag utan uppgift om sort och kvalitet. Hen säger att lappen bara behövs när kunden är privatperson.|Uppgifterna ska finnas i alla led i handeln.|n us vs
-2 En stormarknad säljer hundratals granplantor till trädgårdar utan lapp om sort. Ingen har kontrollerat kraven.|Växterna ska ha uppgift om sort och kvalitet.|vk us n
+2 En stormarknad säljer hundratals fruktträd till trädgårdar utan någon uppgift om sort. Den måste finnas, men ingen har kontrollerat kraven.|Växterna ska ha uppgift om sort och kvalitet.|vk us n
 i2 En plantskola säljer friska körsbärsträd med rätt uppgift om sort och kvalitet. Två träd dör under vintern, och kunden blir besviken.|Kraven är uppfyllda.|Försäljningen är tillåten.|us vi
 i2 En man ger bort en gammal krukväxt till sin dotter. Växten är av dålig kvalitet, och han vet inte vad sorten heter.|Det är ingen yrkesmässig handel.|Kraven gäller den som säljer.|us vi
 ? 2 Vilka krav gäller förordningen?|+Sundhet|+Sortäkthet|+Kvalitet|-Ett lägsta pris // Det är inget krav.|-Att växten är svensk // Det är inget krav.
@@ -216,7 +216,7 @@ i2 En man ger bort en gammal krukväxt till sin dotter. Växten är av dålig kv
 ! Flyghavre riskerar att spridas.
 2 En bonde kör medvetet spannmål med flyghavre på ett öppet släp genom flera byar. Frön blåser av hela vägen.|Transporten innebär fara för att flyghavre sprids.|vk us n
 2 En blomsterhandlare ser att de torra buketterna innehåller axad flyghavre. Hen säljer dem ändå som prydnad.|Sådan prydnad får inte säljas.|tv2 vf n
-3 En maskinfirma lånar ut en vagn som har fraktat säd. Ägaren ser att det finns flyghavre kvar men rengör den inte.|Vagnen får bara lämnas vidare när den är fri från flyghavre.|n vi us
+3 En maskinfirma säljer en vagn till en annan gård som har fraktat säd. Ägaren ser att det finns flyghavre kvar men rengör den inte.|Vagnen får bara lämnas vidare när den är fri från flyghavre.|n vi us
 2 En kvarn har rensat bort flyghavre ur säden. Chefen låter slänga avfallet på en öppen hög bredvid vägen, fast hen vet att det är fullt av frön.|Avfallet ska förstöras så att ogräset inte sprids.|vk us n
 i2 En bonde bränner upp avrens med flyghavre enligt reglerna. Röken stör grannarna, och bonden har inte ringt någon myndighet.|Avfallet förstörs som lagen kräver.|Spridningen hindras.|vf us
 i2 En bonde kör skörden mellan två delar av sin egen sammanhängande gård. Det finns flyghavre på den ena delen, och kärran är inte täckt.|Lagen har ett undantag för transport inom sammanhängande del av gården.|Undantaget gäller.|vf us

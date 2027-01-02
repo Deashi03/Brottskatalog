@@ -50,20 +50,20 @@ i2 En kapten har tydliga rutiner och kontrollerar dem varje dag. En matros tömm
 ? 2 Vad är skillnaden mot det förbjudna utsläppet?|+Här gäller ansvaret bristande tillsyn|-Här måste kaptenen själv tömma oljan // Då gäller utsläppsbrottet.|-Här krävs det att någon skadas // Det krävs inte.|-Här är straffet bara böter // Även fängelse ingår.
 = lf|7 kap. och 10 kap. 3 §
 ! Beslutet eller föreskriften måste följas.
-2 Transportstyrelsen har förbjudit ett fartyg med sprucken oljetank att fortsätta sin resa. Kaptenen har läst beslutet men seglar vidare på natten.|Förbudet mot vidare resa överträds.|fs OB n
+2 Transportstyrelsen har utan vite förbjudit ett fartyg med sprucken oljetank att fortsätta sin resa. Kaptenen har läst beslutet men seglar vidare på natten.|Förbudet mot vidare resa överträds.|fs OB n
 2 Två fartyg för över olja mellan sig till havs. Kaptenerna vet att föreskrifterna förbjuder läktring i området.|Läktring betyder att last förs över mellan fartyg. Den är förbjuden där.|lu ez n
-2 Ett fartyg har gått på grund. Kaptenen får ett föreläggande att inte pumpa om oljan, men läser det inte och pumpar ändå. Ingen olja kommer ut.|Oaktsamhet räcker, och ingen skada krävs.|n lu lt
-3 Ett fartyg får gå till ett varv endast via en viss färdväg enligt ett föreläggande. Kaptenen väljer en kortare väg genom en skyddad skärgård.|Även villkor om färdväg måste följas.|n fo2 ld
-2 Transportstyrelsen bestämmer att en läckande tanker ska ligga kvar vid kaj. Redaren beordrar fartyget att gå ut före gryningen.|Förbudet att avgå följs inte.|fs OB n
+2 Ett fartyg har gått på grund. Kaptenen får ett föreläggande utan vite att inte pumpa om oljan, men läser det inte och pumpar ändå. Ingen olja kommer ut.|Oaktsamhet räcker, och ingen skada krävs.|n lu lt
+3 Ett fartyg får gå till ett varv endast via en viss färdväg enligt ett föreläggande utan vite, så att ingen olja ska spridas. Kaptenen väljer en kortare väg genom en skyddad skärgård.|Även villkor om färdväg måste följas.|n fo2 ld
+2 Transportstyrelsen bestämmer att en läckande tanker ska ligga kvar vid kaj. Inget vite är utsatt. Redaren beordrar fartyget att gå ut före gryningen, och det gör det.|Förbudet att avgå följs inte.|fs OB n
 i2 Ett fartyg väntar i hamnen tills förbudet mot avgång har hävts. Sedan seglar det.|Förbudet gäller inte längre.|Beslutet har följts.|ld fs
 ? 2 Vad kan ett förbud eller föreläggande gälla?|+Att fartyget inte får avgå|+Att en viss utrustning inte får användas|+Att en viss färdväg ska följas|-Hur mycket besättningen får i lön // Det rör inte förorening.|-Vilket pris frakten ska ha // Det rör inte förorening.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst ett år|-Bara böter // Även fängelse ingår.|-Fängelse i högst sex år // Maxstraffet är ett år.|-Inget straff // Brottet är straffbart.
 = ld|10 kap. 4 §
 ! Dagboken, rapporten, certifikatet eller besiktningen saknas.
 2 En kapten ser en lång oljestrimma efter det egna fartyget. Hen vet att föreskrifterna kräver en rapport men låter bli. Frågan gäller rapporten.|Utsläpp ska rapporteras.|lu fk n
-2 Tillsynsmyndigheten har förbjudit att ett fartyg används eftersom oljecertifikatet har gått ut. Kaptenen har läst beslutet men använder fartyget.|Förbudet att använda fartyget överträds.|lo bp n
+2 Ett tankfartyg får inte användas utan giltigt oljecertifikat. Certifikatet har gått ut. Kaptenen vet det men använder fartyget.|Förbudet att använda fartyget överträds.|lo bp n
 2 En redare glömmer att låta besikta fartygets oljeutrustning. Datumet passerade för ett halvår sedan.|Redaren ska se till att besiktningen görs. Oaktsamhet räcker.|n lo bp
-3 En kapten gömmer oljedagboken i sin väska när en inspektör kommer ombord. Alla anteckningar är riktiga.|Dagboken ska hållas tillgänglig. Det är straffbart att med uppsåt låta bli.|n UR bp
+3 En kapten gömmer oljedagboken i sin väska när en inspektör ber att få se den. Alla anteckningar är riktiga.|Dagboken ska hållas tillgänglig. Det är straffbart att med uppsåt låta bli.|n UR bp
 2 En maskinchef skriver i efterhand in en månad av påhittade tömningar i oljedagboken inför en kontroll.|Dagboken ska vara rätt och föras löpande.|lu fk n
 i2 En kapten kan inte visa dagboken, eftersom den blev förstörd i en brand samma morgon.|Det krävs uppsåt för att inte hålla dagboken tillgänglig.|Kaptenen gömmer den inte.|lo bp
 ? 2 Vad kan brottet gälla?|+Dagböcker|+Rapporter om utsläpp|+Besiktning|-Passagerarlistor // De rör andra regler.|-Lönelistor // De rör andra regler.
@@ -71,9 +71,9 @@ i2 En kapten kan inte visa dagboken, eftersom den blev förstörd i en brand sam
 = lo|3 kap. 6 § och 10 kap. 5 §
 ! Brottet gäller något av de tre fallen i paragrafen.
 2 En redare skickar in ett påhittat protokoll om fartygets oljetank för att få ett certifikat. Bara uppgiften till myndigheten prövas.|Den oriktiga uppgiften lämnas för att få certifikatet.|ld bd n
-2 En oljehamn lastar ett fartyg som har vägrat att uppge vilka lösningsmedel som finns i spolvattnet. Lastningen är förbjuden enligt lagen, och chefen vet det.|Ett förbud mot lastning överträds.|lf ld n
+2 En oljehamn vägrar att ta hand om ett fartygs oljehaltiga spolvatten men lastar ändå fartyget med ny olja. Lastningen är då förbjuden enligt lagen, och chefen vet det.|Ett förbud mot lastning överträds.|lf ld n
 3 En kapten märker inte oljan i lasten så som föreskrifterna kräver. Hen trodde att hamnen skulle göra det men frågade inte.|Oaktsamhet räcker när det gäller märkningen.|n ld lf
-3 En redare vill förlänga ett certifikat och säger att fartyget är ombyggt enligt kraven. Ombyggnaden har inte börjat.|Även uppgifter för att förlänga tiden omfattas.|ld n OF
+3 En redare vill förlänga ett certifikat och skriver till Transportstyrelsen att fartyget är ombyggt enligt kraven. Redaren vet att ombyggnaden inte har börjat.|Även uppgifter för att förlänga tiden omfattas.|ld n OF
 2 En teknisk chef skriver till tillsynsmyndigheten att fartygets oljefilter är nytt för att få ett certifikat. Filtret är från 1998, och chefen vet det. Bara uppgiften ska bedömas.|Uppgiften är medvetet fel och lämnas för att få ett certifikat.|ld bd n
 i2 En redare skriver fel datum av misstag i en ansökan om certifikat och rättar det samma dag.|Den oriktiga uppgiften måste lämnas med uppsåt.|Felet var ett misstag.|ld bd
 ? 2 Vilken skuld krävs för den oriktiga uppgiften?|+Uppsåt|-Oaktsamhet // Den räcker inte för uppgiften.|-Grov oaktsamhet // Den räcker inte för uppgiften.|-Ingen, det räcker att regeln har brutits // Brottet kräver uppsåt.
@@ -85,7 +85,7 @@ i2 En redare skriver fel datum av misstag i en ansökan om certifikat och rätta
 2 En matros trycker på fel knapp utan att läsa på panelen. Obehandlat barlastvatten rinner ut. Utgå från att inget strängare straffbud gäller.|Oaktsamhet räcker.|n bt lu
 3 Ett fartyg släpper ut barlastvatten i ett område där regeringen har förbjudit det för den trafiken. Kaptenen har sett förbudet men har bråttom. Utgå från att inget strängare straffbud gäller.|Ett särskilt förbud för området gäller också.|lf ez n
 3 En kapten öppnar själv ventilerna och släpper ut barlastvatten i hamnen. Vattnet har inte behandlats, men hen säger att det är rent eftersom det ser klart ut. Små djur följer med ut. Utgå från att inget strängare straffbud gäller.|Kravet på hantering gäller även när vattnet ser rent ut.|n iv2 bt
-2 En befälhavare byter barlastvatten i Kalmarsund i stället för ute på öppet hav, fast fartyget saknar rening. Hen känner till reglerna men vill spara fyra timmar.|Obehandlat barlastvatten får inte släppas ut där.|lu bd n
+2 En befälhavare släpper ut orenat barlastvatten i Kalmarsund, fast fartyget måste rena det först. Hen känner till reglerna men vill spara fyra timmar.|Obehandlat barlastvatten får inte släppas ut där.|lu bd n
 i2 Ett fartyg behandlar allt barlastvatten med sitt godkända system innan det släpps ut.|Vattnet har hanterats enligt lagen.|Utsläppet är tillåtet.|lu bt
 ? 2 Varför måste barlastvatten behandlas?|+För att främmande djur och växter inte ska spridas|-För att tankarna inte ska rosta // Det är inte syftet.|-För att fartyget ska ligga stabilt // Det är barlastens syfte, inte reningens.|-För att hamnen ska få betalt // Det är inte syftet.
 ? 2 Vilka sätt är tillåtna?|+Behandling med godkänt system|+Att lämna vattnet i en mottagningsanordning|-Att tömma det på natten // Det är ingen hantering.|-Att tömma det långsamt // Det är ingen hantering.
@@ -101,11 +101,11 @@ i2 En kapten kontrollerar reningen varje dag. Ett plötsligt fel i systemet, som
 ? 2 Vad gäller tillsynen?|+Att barlastvatten hanteras rätt|-Att olja inte släpps ut // Den tillsynen finns i en annan lag.|-Att lasten är rätt surrad // Den tillsynen finns i en annan lag.|-Att besättningen får vila // Den tillsynen finns i en annan lag.
 = bf|7 kap. 2 § och 8 kap. 3 §
 ! Ett beslut om barlastvattnet har inte följts.
-2 Myndigheten har förbjudit ett fartyg att släppa ut barlastvatten. Kaptenen känner till förbudet men tömmer tankarna ändå för att kunna lasta. Frågan gäller förbudet.|Ett särskilt förbud överträds.|lf OB n
-2 Ett fartyg får inte använda sitt trasiga barlastsystem enligt ett beslut. Maskinisten hade inte läst beslutet, fast det låg på bordet. Hen använder systemet.|Oaktsamhet räcker.|n bp lf
-3 Ett fartyg har förbjudits att fortsätta sin resa eftersom besättningen inte kan hantera barlastvattnet. Redaren beordrar avresa efter en snabb genomgång, utan att fråga myndigheten.|Förbudet gäller tills myndigheten ändrar det.|n lf bt
-3 Ett fartyg får ett föreläggande enligt barlastvattenlagen om att åtgärda en brist. Kaptenen anser att beslutet är fel, struntar i det och släpper ut vatten.|Den som anser att beslutet är fel får överklaga. Beslutet måste ändå följas.|n lo lf
-2 Ett fartyg får besked om att barlasttankarna ska vara stängda tills ett prov är klart. Styrmannen har läst beslutet men öppnar dem samma kväll för att kunna lasta.|Förbudet gällde tills provet var klart.|lf OB n
+2 Myndigheten har förbjudit ett fartyg att släppa ut barlastvatten, utan att sätta ut något vite. Kaptenen känner till förbudet men tömmer tankarna ändå för att kunna lasta. Frågan gäller förbudet.|Ett särskilt förbud överträds.|lf OB n
+2 Ett fartyg får inte använda sitt trasiga barlastsystem enligt ett beslut utan vite. Maskinisten ansvarar för systemet och har fått beslutet men inte läst det. Hen använder systemet.|Oaktsamhet räcker.|n bp lf
+3 Ett fartyg har förbjudits att fortsätta sin resa eftersom besättningen inte kan hantera barlastvattnet. Inget vite är utsatt. Redaren beordrar ändå avresa efter en snabb genomgång, och fartyget går.|Förbudet gäller tills myndigheten ändrar det.|n lf bt
+3 Ett fartyg får ett föreläggande utan vite enligt barlastvattenlagen om att åtgärda en brist före nästa utsläpp. Kaptenen anser att beslutet är fel, struntar i det och släpper ut vatten.|Den som anser att beslutet är fel får överklaga. Beslutet måste ändå följas.|n lo lf
+2 Ett fartyg får besked om att barlasttankarna ska vara stängda tills ett prov är klart. Inget vite är utsatt. Styrmannen har läst beslutet men öppnar dem samma kväll för att kunna lasta.|Förbudet gällde tills provet var klart.|lf OB n
 i2 Ett fartyg får en varning men inget förbud. Det rättar felet samma dag. Kaptenen tycker att varningen var orättvis och klagar.|Inget förbud eller föreläggande har överträtts.|Felet är rättat.|bp lf
 ? 2 Vad kan ett förbud gälla?|+Fartygets avgång|+Utsläpp av barlastvatten|-Priset på frakten // Det rör inte barlastvattnet.|-Hur många passagerare som får åka med // Det rör inte barlastvattnet.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst ett år|-Bara böter // Även fängelse ingår.|-Fängelse i högst fyra år // Maxstraffet är ett år.|-Inget straff // Brottet är straffbart.
@@ -114,7 +114,7 @@ i2 Ett fartyg får en varning men inget förbud. Det rättar felet samma dag. Ka
 2 En redare struntar i den besiktning av barlastsystemet som måste göras innan ett nytt fartyg sätts i trafik.|Redarens ansvariga företrädare ska se till att besiktningen görs.|ld bd n
 2 Myndigheten har förbjudit att ett fartyg används eftersom det saknar giltigt barlastvattencertifikat. Kaptenen vet det men går ut med fartyget.|Ett sådant användningsförbud överträds.|bf ld n
 2 En styrman följer inte fartygets godkända plan när hen flyttar sediment mellan tankar. Hen har inte läst den. Inget vatten släpps ut.|Planen ska följas. Oaktsamhet räcker.|n bu bd
-3 En kapten säger till inspektören att barlastvattendagboken är försvunnen. Den ligger i kaptenens väska.|Dagboken ska hållas tillgänglig. Här sker det med uppsåt.|bd n ld
+3 En kapten säger till inspektören att barlastvattendagboken är försvunnen. Kaptenen vet att den ligger i hens egen väska.|Dagboken ska hållas tillgänglig. Här sker det med uppsåt.|bd n ld
 2 Ett fartyg har aldrig haft någon godkänd plan för sitt barlastvatten. Rederiets ansvariga chef vet om det men låter fartyget segla ändå.|Rederiets ansvariga ska se till att det finns en godkänd plan.|ld bd n
 i2 Ett fartyg har en godkänd plan, giltigt certifikat och gjord besiktning. Besättningen följer planen.|Alla krav är uppfyllda.|Allt som krävs finns ombord.|bd bf
 ? 2 Vad kan brottet gälla?|+Att hanteringsplanen saknas|+Att planen inte följs|+Att besiktningen inte är gjord|-Att obehandlat vatten har släppts ut // Det är ett annat brott i lagen.|-Att en avgift tas ut för sediment // Det är ett annat brott i lagen.
@@ -123,7 +123,7 @@ i2 Ett fartyg har en godkänd plan, giltigt certifikat och gjord besiktning. Bes
 ! Regeln om dagbok, avgift, certifikat eller rapport har inte följts.
 2 En styrman skriver in barlastvattnet i dagboken först efter tre veckor. Hen vet att föreskrifterna kräver att det sker genast.|Åtgärderna ska antecknas omedelbart.|bp ld n
 2 En hamn tar extra betalt för att ta emot sediment från ett fartyg. Chefen vet att det är förbjudet och att inget undantag finns.|En särskild avgift för sediment är förbjuden.|OK BE n
-3 En redare hävdar att barlastsystemet är testat för att få ett certifikat. Det har aldrig testats. Frågan gäller uppgiften till myndigheten.|Den oriktiga uppgiften lämnas med uppsåt för att få certifikatet.|lo bp n
+3 En redare hävdar att barlastsystemet är testat för att få ett certifikat. Hen vet att det aldrig har testats. Frågan gäller uppgiften till myndigheten.|Den oriktiga uppgiften lämnas med uppsåt för att få certifikatet.|lo bp n
 3 En kapten glömmer att rapportera ett allvarligt fel på barlastsystemet, som enligt föreskrifterna ska rapporteras.|Brister ska rapporteras. Oaktsamhet räcker.|n bt ld
 i2 En hamn tar emot sediment gratis men tar betalt för el och vatten. Räkningen blir på 30 000 kronor, och redaren protesterar.|Ingen avgift tas ut för sedimentet.|De andra avgifterna är tillåtna.|bp OK
 ? 2 Vilka delar kräver uppsåt?|+Förbjuden avgift för sediment|+Oriktig uppgift för att få certifikat|-Fel i dagboken // Där räcker oaktsamhet.|-Utebliven rapport om en olycka // Där räcker oaktsamhet.
@@ -131,8 +131,8 @@ i2 En hamn tar emot sediment gratis men tar betalt för el och vatten. Räkninge
 ## lagen om den internationella fonden för farliga och skadliga ämnen
 = hn|7–10 §§
 ! Uppgiften om lasten är oriktig.
-2 En kemikoncern tar emot stora mängder ammoniak på fartyg. Den uppger bara hälften till Sjöfartsverket för att få lägre avgift. Utgå från att inget brott i brottsbalken är begånget.|Uppgiften om mottagen last är fel.|om SB n
-2 En anställd skriver ton i stället för tusen ton i den årliga uppgiften till fonden. Hen läser inte igenom den. Utgå från att inget brott i brottsbalken är begånget.|Oaktsamhet räcker.|n om fk
+2 En kemikoncern tar varje år emot 60 000 ton ammoniak på fartyg i Sverige. Den uppger bara hälften till Sjöfartsverket för att få lägre avgift. Utgå från att inget brott i brottsbalken är begånget.|Uppgiften om mottagen last är fel.|om SB n
+2 En anställd skriver ton i stället för tusen ton i bolagets årliga uppgift till Sjöfartsverket om ämnen som fonden täcker. Hen skickar den utan att läsa igenom den. Utgå från att inget brott i brottsbalken är begånget.|Oaktsamhet räcker.|n om fk
 3 Ett bolag uppger att dess last av flytande gas togs emot av ett annat bolag. Det är inte sant, och bolaget har uppgiftsskyldighet. Utgå från att inget brott i brottsbalken är begånget.|Även en oriktig uppgift om vem som var mottagare omfattas.|om n OF
 i2 Ett bolag tar emot två små tunnor med kemikalier på ett år. Det behöver inte lämna någon uppgift.|Mängden är för liten för uppgiftsskyldighet.|Ingen uppgift behöver lämnas.|om fk
 i2 Ett bolag lämnar rätt uppgift om sin gasol men en dag för sent. Myndigheten har skickat två påminnelser.|Brottet gäller oriktiga uppgifter.|Uppgiften är riktig.|om fk
@@ -142,11 +142,11 @@ i2 Ett bolag lämnar rätt uppgift om sin gasol men en dag för sent. Myndighete
 = om|2 och 5 §§
 ! Uppgiften om oljan är oriktig.
 2 Ett oljebolag har tagit emot 400 000 ton olja på fartyg. Chefen vet det men uppger 160 000 ton till Sjöfartsverket. Utgå från att inget brott i brottsbalken är begånget.|Mängden är oriktig.|hn SB n
-2 Ett bolag glömmer en hel hamn när det räknar ihop årets olja. Chefen godkänner summan utan att kontrollera. Utgå från att inget brott i brottsbalken är begånget.|Oaktsamhet räcker.|n hn bd
-3 Ett bolag uppger att oljan kom direkt från ett oljefält på land. Den hade i själva verket kommit med fartyg och skulle räknas med. Utgå från att inget brott i brottsbalken är begånget.|Uppgiften döljer olja som ska räknas.|n SU hn
+2 Ett bolag glömmer en hel hamn när det räknar ihop årets olja. Chefen skickar summan till Sjöfartsverket utan att kontrollera den. Utgå från att inget brott i brottsbalken är begånget.|Oaktsamhet räcker.|n hn bd
+3 Chefen för ett bolag uppger med flit i den årliga redovisningen att oljan kom direkt från ett oljefält på land. Den hade i själva verket kommit med fartyg och skulle räknas med. Utgå från att inget brott i brottsbalken är begånget.|Uppgiften döljer olja som ska räknas.|n SU hn
 i2 En villaägare får en liten leverans olja till sin panna. Hen får 800 liter och rapporterar inte det till någon myndighet.|Uppgiftsskyldigheten gäller mycket stora mängder.|Villaägaren behöver inte lämna någon uppgift.|hn br3
 i2 Ett bolag uppger rätt mängd olja till Sjöfartsverket. Det är 400 000 ton, och uppgiften lämnas på sista dagen.|Uppgiften är riktig.|Ingenting är fel i uppgiften.|hn lo
-? 2 Hur mycket olja måste ha tagits emot på ett år för att uppgiften ska lämnas?|+Mer än 150 000 ton|-Mer än 1 500 ton // Gränsen är högre.|-Mer än 15 000 ton // Gränsen är högre.|-Mer än en miljon ton // Gränsen är lägre.
+? 2 Hur mycket olja måste ett fristående företag ha tagit emot på ett år för att uppgiften ska lämnas?|+Mer än 150 000 ton|-Mer än 1 500 ton // Gränsen är högre.|-Mer än 15 000 ton // Gränsen är högre.|-Mer än en miljon ton // Gränsen är lägre.
 ? 1 Vilken skuld krävs?|+Uppsåt eller oaktsamhet|-Bara uppsåt // Även oaktsamhet räcker.|-Bara grov oaktsamhet // Vanlig oaktsamhet räcker.|-Ingen, det räcker att regeln har brutits // Uppsåt eller oaktsamhet krävs.
 ## lagen om Sveriges ekonomiska zon
 = ez|5, 7, 9, 14 och 16 §§
@@ -163,17 +163,17 @@ i2 Ett utländskt fartyg passerar genom den ekonomiska zonen på väg till Finla
 ! Havsbottnen får inte utnyttjas utan lov.
 2 Ett gruvbolag borrar i havsbottnen på den svenska kontinentalsockeln för att leta metaller. Ledningen vet att det krävs tillstånd men att bolaget saknar det.|Utforskning kräver lov.|kf ez n
 2 Ett bolag får ta upp 10 000 kubikmeter sand från havsbottnen. Chefen vet att mängden är ett villkor men tar 50 000. Frågan gäller lagen om kontinentalsockeln.|Villkoren i tillståndet överträds.|ez n ST
-3 Ett bolag måste rapportera hur mycket sand det tar från havsbottnen. Det uppger med avsikt en mycket lägre mängd till tillsynsmyndigheten.|Oriktiga uppgifter är straffbara vid uppsåt eller grov oaktsamhet.|fk kf n
+3 Ett bolag har tillstånd att ta sand på kontinentalsockeln och måste rapportera hur mycket det tar. Det uppger med avsikt en mycket lägre mängd till tillsynsmyndigheten.|Oriktiga uppgifter är straffbara vid uppsåt eller grov oaktsamhet.|fk kf n
 3 Ett bolag tar med en borrigg och förbereder provborrning på kontinentalsockeln. Ledningen vet att tillståndet inte är klart. Det har inte börjat borra.|Även åtgärder för utforskning omfattas.|n kf ks
 i2 Ett bolag tar upp grus från havsbottnen enligt sitt tillstånd och följer villkoren.|Bolaget har lov.|Utvinningen är tillåten.|ez kf
 ? 2 Vad gäller lagen?|+Havsbottnen utanför kusten och dess naturtillgångar|-Floder i andra länder // Lagen gäller den svenska kontinentalsockeln.|-Sjöbottnar i insjöar // Lagen gäller havsbottnen.|-Luften över havet // Lagen gäller havsbottnen.
 ? 2 Vilken skuld krävs för en oriktig uppgift?|+Uppsåt eller grov oaktsamhet|-Vanlig oaktsamhet // Den måste vara grov.|-Ingen, det räcker att regeln har brutits // Uppsåt eller grov oaktsamhet krävs.|-Bara uppsåt // Även grov oaktsamhet räcker.
 = ks|6 § och 11 § tredje stycket
 ! Säkerhetszonen har överträtts.
-1 En man kör sin motorbåt ända fram till en borrplattform på kontinentalsockeln för att visa den för sina barn. Han har sett kartan med säkerhetszonen.|Det är förbjudet att segla in i zonen.|ko OB n
-2 En kapten tar medvetet en genväg genom säkerhetszonen vid en gasanläggning på kontinentalsockeln. Ingen skadas.|Ingen skada krävs.|n lf ez
+1 En man kör sin motorbåt ända fram till en borrplattform på kontinentalsockeln för att visa den för sina barn. Han har sett kartan med säkerhetszonen. Ägaren till plattformen har inte gett lov.|Det är förbjudet att segla in i zonen.|ko OB n
+2 En kapten tar medvetet en genväg genom säkerhetszonen vid en anläggning för mineralutvinning på kontinentalsockeln. Ingen skadas. Ägaren har inte gett lov.|Ingen skada krävs.|n lf ez
 3 Ett dykfartyg får vara i säkerhetszonen, men föreskriften säger att det måste hålla sig på södra sidan av plattformen. Kaptenen vet det men går till norra sidan.|Även föreskrifter som skyddar zonen måste följas.|n ko lf
-3 En fiskare stänger av sin sändare och går in i säkerhetszonen vid en borrplattform på kontinentalsockeln eftersom fisket är bättre där.|Inträdet i zonen är straffbart, och fiskaren gör det med avsikt.|fi ko n
+3 En fiskare stänger av sin sändare och går in i säkerhetszonen vid en borrplattform på kontinentalsockeln eftersom fisket är bättre där. Ägaren har inte gett lov. Frågan gäller inträdet i zonen.|Inträdet i zonen är straffbart, och fiskaren gör det med avsikt.|fi ko n
 i2 En seglare passerar två kilometer från en borrplattform på kontinentalsockeln. Säkerhetszonen är 500 meter.|Seglaren är utanför zonen.|Zonen har inte överträtts.|ko ez
 ? 1 Vad ska zonen skydda?|+En anläggning på kontinentalsockeln|-En badstrand // Det är inte den zonen.|-Ett fiskevatten med fredad fisk // Det är inte den zonen.|-En militär hamn // Det är inte den zonen.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst sex månader // Det gäller otillåten utforskning och utvinning.|-Fängelse i högst två år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
@@ -183,7 +183,7 @@ i2 En seglare passerar två kilometer från en borrplattform på kontinentalsock
 2 Ett svenskt universitet mäter havsbottnen på kontinentalsockeln. Projektledaren vet att undersökningen ska anmälas men har låtit bli.|Undersökningen skulle ha anmälts.|ko ez n
 2 En svensk professor låter bli att anmäla en anmälningspliktig undersökning av kontinentalsockeln eftersom blanketten är krånglig.|Det är inget giltigt skäl.|fk ko n
 3 En svensk forskare har anmält tidigare undersökningar av kontinentalsockeln. Hen startar en ny anmälningspliktig undersökning och tror inte att den spelar någon roll för myndigheten. Hen anmäler den inte.|Varje anmälningspliktig undersökning ska anmälas.|n ko bo3
-i2 En svensk forskargrupp anmäler sin undersökning av kontinentalsockeln innan den börjar.|Anmälan är gjord.|Skyldigheten är uppfylld.|ko ez
+i2 En svensk forskargrupp anmäler sin undersökning av kontinentalsockeln till Sveriges geologiska undersökning tre veckor innan den börjar.|Anmälan är gjord.|Skyldigheten är uppfylld.|ko ez
 i2 En student läser gamla kartor över kontinentalsockeln på ett bibliotek. Hen hittar en plats där det kanske finns olja och skriver om den.|Studenten gör ingen undersökning av havsbottnen.|Ingen anmälan krävs för att läsa kartor.|ko ez
 ? 2 Vad är straffbart?|+Att inte anmäla en undersökning som ska anmälas|-Att anmäla för tidigt // Det är inte straffbart.|-Att avbryta en anmäld undersökning // Det är inte straffbart.|-Att utvinna sand utan tillstånd // Det är ett brott enligt lagen.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst sex månader // Det gäller brott mot själva lagen.|-Fängelse i högst ett år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
@@ -208,7 +208,7 @@ i2 En student läser gamla kartor över kontinentalsockeln på ett bibliotek. He
 ! Beslutet saknar vite och har inte följts.
 1 Arbetsmiljöverket har förbjudit en fabrik att använda en farlig press. Inget vite är utsatt. Chefen har läst beslutet men startar pressen igen.|Ett förbud utan vite överträds.|ap AM n
 2 En byggfirma har förelagts att sätta upp räcken på ett tak. Inget vite är utsatt. Firman glömmer det.|Oaktsamhet räcker.|n ap AM
-2 En skola får ett föreläggande om bättre ventilation. Inget vite är utsatt. Rektorn, som har skyddsansvaret, tycker att det är för dyrt och gör inget.|Kostnaden är ingen ursäkt.|TF n ap
+2 En skola får enligt arbetsmiljölagen ett föreläggande om bättre ventilation. Inget vite är utsatt. Rektorn, som har skyddsansvaret, tycker att det är för dyrt och har inget gjort när tiden går ut.|Kostnaden är ingen ursäkt.|TF n ap
 3 En uthyrare av grävmaskiner får ett förbud att hyra ut en farlig modell. Inget vite är utsatt. Uthyraren byter bara färg på maskinen och hyr ut den.|Även den som hyr ut maskiner kan få ett förbud, och det gäller samma maskin.|ap n BE
 i2 Arbetsmiljöverket har förbjudit en maskin och satt ut ett vite. Chefen använder den ändå. Ingen skadas.|När förbudet har förenats med vite gäller inte straffet.|Vitet används i stället.|ap OB
 ? 2 När gäller inte straffet?|+När beslutet har förenats med vite|-När chefen är ny // Det saknar betydelse.|-När arbetstagarna har gått med på det // Det saknar betydelse.|-När ingen har skadats // Skada krävs inte.
@@ -218,16 +218,16 @@ i2 Arbetsmiljöverket har förbjudit en maskin och satt ut ett vite. Chefen anv�
 1 En snickare tejpar med flit fast säkerhetsknappen på en maskin för att den inte ska stanna. Inget föreläggande finns.|En skyddsanordning sätts ur bruk utan giltigt skäl.|af SG n
 2 En byggfirma låter en 14-åring riva asbest på loven. Inget föreläggande finns. Chefen vet både åldern och att arbetet är förbjudet för barn.|Minderåriga får inte ha så farligt arbete.|af mn n
 2 En arbetare faller från ett tak och skadas allvarligt. Chefen vet att Arbetsmiljöverket genast ska underrättas men låter bli. Frågan gäller underrättelsen.|Allvarliga olyckor ska anmälas utan dröjsmål.|AM FF n
-3 En chef uppger till inspektören att all personal har utbildning i lyftkran. Chefen har inte kontrollerat, och hälften saknar den.|Oriktiga uppgifter till tillsynsmyndigheten är straffbara. Oaktsamhet räcker.|n ta OF
+3 Arbetsmiljöverket begär uppgifter om utbildningen på en byggplats. En chef uppger att all personal har utbildning i lyftkran. Chefen har inte kontrollerat, och hälften saknar den.|Oriktiga uppgifter till tillsynsmyndigheten är straffbara. Oaktsamhet räcker.|n ta OF
 i2 En tekniker tar bort ett skydd på en avstängd maskin för att laga den. Hen sätter tillbaka det innan maskinen startas.|Det finns ett giltigt skäl.|Skyddet är tillbaka när det behövs.|af SG
 ? 2 Vad kan brottet gälla?|+Farligt arbete för minderåriga|+Bortmonterade skydd|+Uteblivna anmälningar om olyckor|-För låg lön // Den regleras i kollektivavtal.|-Uteblivna raster // De regleras i arbetstidslagen.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst ett år // Det gäller beslut utan vite.|-Fängelse i högst två år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
 ## arbetstidslagen
 = tf|22 och 23 §§
 ! Beslutet gäller arbetstid och saknar vite.
-2 Arbetsmiljöverket har förbjudit ett lager att låta personalen arbeta mer än en viss tid. Inget vite är utsatt. Chefen vet om beslutet men lägger ändå in extra pass.|Förbudet enligt arbetstidslagen överträds.|ta af n
+2 Arbetsmiljöverket har med stöd av arbetstidslagen förbjudit ett lager att låta personalen arbeta mer än en viss tid. Inget vite är utsatt. Chefen vet om beslutet men låter ändå personalen arbeta extra pass.|Förbudet enligt arbetstidslagen överträds.|ta af n
 2 Ett bageri har förelagts att ge personalen veckovila. Inget vite är utsatt. Chefen läser inte brevet och ändrar inget.|Oaktsamhet räcker.|n ta OO
-3 En kommun har förelagts att minska nattarbetet på ett boende. Inget vite är utsatt. Den ansvariga chefen väntar på nästa års budget.|Även en offentlig arbetsgivare måste följa beslutet.|n TF af
+3 En kommun har förelagts enligt arbetstidslagen att minska nattarbetet på ett boende. Inget vite är utsatt. Den ansvariga chefen väntar på nästa års budget. Tiden i beslutet har gått ut.|Även en offentlig arbetsgivare måste följa beslutet.|n TF af
 3 Ett städbolag har förelagts att ge dygnsvila. Inget vite är utsatt. Ägaren flyttar passen till ett annat schema men vilan är lika kort.|Det avgörande är att beslutet inte följs.|n ta mn
 i2 En restaurang har ett föreläggande om raster. Den ändrar schemat i tid, och alla får sina raster.|Föreläggandet följs.|Arbetsgivaren har gjort det som krävs.|ta af
 ? 2 Vem kan begå brottet?|+Arbetsgivaren|-Arbetstagaren // Lagen skyddar arbetstagaren.|-Kunden // Brottet gäller arbetsgivaren.|-Facket // Brottet gäller arbetsgivaren.
@@ -235,7 +235,7 @@ i2 En restaurang har ett föreläggande om raster. Den ändrar schemat i tid, oc
 = ta|24 §
 ! Arbetsgivaren har brutit mot en regel om arbetstid.
 2 En butik låter kassörerna arbeta åtta timmar utan rast varje dag. Chefen känner till reglerna. Inget undantag, avtal eller föreläggande finns.|Arbetstagare ska ha rast.|tf ap n
-2 Ett flyttföretag saknar anteckningar om övertid. Ägaren visste inte att det behövdes. Inget föreläggande finns.|Arbetsgivaren ska föra anteckningar. Oaktsamhet räcker.|n tf BO
+2 Ett flyttföretag har låtit personalen arbeta mycket övertid men saknar anteckningar om den. Ägaren visste inte att det behövdes. Inget föreläggande finns.|Arbetsgivaren ska föra anteckningar. Oaktsamhet räcker.|n tf BO
 3 Ett hotell svarar Arbetsmiljöverket att ingen arbetar mer än 40 timmar. Chefen vet att många arbetar 65. Frågan gäller svaret.|Oriktiga uppgifter av vikt är straffbara.|vu tf n
 3 Ett konsultbolag låter personalen arbeta 60 timmar i veckan i ett halvår. Alla säger att de vill. Inget undantag, avtal eller föreläggande finns.|Gränsen gäller även när de anställda vill arbeta mer.|n mn tf
 i2 En ensam företagare arbetar 70 timmar i veckan i sin egen butik. Hen sover dåligt och skriver inte upp sina arbetstider.|Brottet gäller arbetsgivare som anlitar arbetstagare.|Företagaren är ingen arbetstagare hos sig själv.|tf ap
@@ -255,7 +255,7 @@ i2 En arbetsgivare uppger rätt antal i varslet. Senare får några behålla job
 = va2|12 och 20 §§
 ! Arbetsgivaren följer inte beslutet om vilka som får anställas.
 2 Arbetsförmedlingen har bestämt att ett företag bara får anställa personer som myndigheten har godtagit. Chefen känner till beslutet men anställer ändå sin kusin, som inte är godtagen.|Beslutet, som kallas förordnande, följs inte.|vu uu n
-2 Ett bolag med ett sådant förordnande från Arbetsförmedlingen anställer tre montörer via en annons. Chefen vet att ingen av dem är godtagen.|Arbetsgivaren får inte välja fritt när beslutet gäller.|fo3 vu n
+2 Ett bolag får enligt ett beslut bara anställa personer som Arbetsförmedlingen har anvisat eller godtagit. Det anställer ändå tre montörer via en annons. Chefen vet att ingen av dem är anvisad eller godtagen.|Arbetsgivaren får inte välja fritt när beslutet gäller.|fo3 vu n
 3 Ett bolag med ett sådant förordnande från Arbetsförmedlingen frågar först om en person men väntar inte på svaret. Det anställer personen samma dag.|Arbetsförmedlingen måste ha anvisat eller godtagit personen först.|n vu uu
 i2 En arbetsgivare utan något förordnande från Arbetsförmedlingen anställer den hen vill.|Det finns inget beslut att följa.|Arbetsgivaren får välja fritt.|vu fo3
 i2 Ett bolag med ett förordnande från Arbetsförmedlingen anställer en person som myndigheten har godtagit.|Beslutet följs.|Anställningen är tillåten.|vu uu
@@ -264,9 +264,9 @@ i2 Ett bolag med ett förordnande från Arbetsförmedlingen anställer en person
 ## lagen om utstationering av arbetstagare
 = ut|45 h §
 ! Deklarationen saknas, och beställaren visste det eller borde ha förstått.
-2 Ett svenskt grossistföretag beställer en transport i Sverige av ett polskt åkeri. Åkeriet skriver att det inte har lämnat någon utstationeringsdeklaration för föraren. Företaget beställer ändå.|Beställaren vet att deklarationen saknas.|oy3 uu n
-2 En logistikchef beställer billiga inrikes körningar från ett bulgariskt åkeri. Det vägrar att svara på om deklarationer finns. De saknas, och chefen går vidare ändå.|Det fanns skälig anledning att anta att de saknades.|n uu oy3
-3 En mäklare beställer inrikes transporter åt andra företag av ett rumänskt åkeri. Mäklaren vet att deklaration för utstationerad förare saknas men äger inte godset.|Ansvaret gäller även den som beställer för annans räkning.|n mn uu
+2 Ett svenskt grossistföretag beställer en transport i Sverige av ett polskt åkeri. Åkeriet skriver att det inte har lämnat någon utstationeringsdeklaration för föraren. Företaget beställer ändå, och körningen görs utan den.|Beställaren vet att deklarationen saknas.|oy3 uu n
+2 En logistikchef beställer billiga inrikes körningar från ett bulgariskt åkeri. Det vägrar att svara på om deklarationer finns. De saknas, och chefen går vidare ändå. Utstationerade förare gör körningarna.|Det fanns skälig anledning att anta att de saknades.|n uu oy3
+3 En mäklare beställer inrikes transporter åt andra företag av ett rumänskt åkeri. Mäklaren vet att deklaration för utstationerad förare saknas och att körningen sker ändå. Mäklaren äger inte godset.|Ansvaret gäller även den som beställer för annans räkning.|n mn uu
 i2 En beställare får en kopia av en korrekt deklaration för den utstationerade föraren före transporten.|Deklarationen är inlämnad.|Kravet är uppfyllt.|uu oy3
 i2 En privatperson beställer en flytt av möbler av en utländsk flyttfirma för eget bruk.|Ansvaret gäller den som beställer yrkesmässigt.|Beställningen är privat.|uu oy3
 ? 2 Vem kan begå brottet enligt paragrafen?|+Den som yrkesmässigt beställer transporten|-Föraren // Paragrafen gäller beställaren.|-Den som tar emot godset utan att ha beställt // Paragrafen gäller beställaren.|-Privatpersonen som beställer en flytt // Beställningen ska vara yrkesmässig.
@@ -274,7 +274,7 @@ i2 En privatperson beställer en flytt av möbler av en utländsk flyttfirma fö
 ## lagen om arbetstid m.m. i husligt arbete
 = hu|6, 17 och 19 §§
 ! Arbetet sker i arbetsgivarens hushåll.
-2 En kvinna har en anställd kock i sitt hem. Arbetsmiljöverket har förelagt henne att ge kocken fria helger. Inget vite är utsatt. Hon har läst beslutet men struntar i det.|Föreläggandet har inte följts.|tf af n
+2 En kvinna har en anställd kock i sitt hem. Arbetsmiljöverket har förelagt henne att ge kocken sammanhängande ledighet varje vecka. Inget vite är utsatt. Hon har läst beslutet men struntar i det.|Föreläggandet har inte följts.|tf af n
 2 En man har en anställd städare i sitt hem. Han skriver tio timmar övertid i anteckningarna fast det var fyrtio. Han vet att det är fel, och inget föreläggande finns.|En anteckning är med uppsåt oriktig.|ta OF n
 3 En familj har en anställd barnvakt. Föräldrarna skriver med flit övertiden på ett sätt som får läsaren att tro att timmarna var semester. Inget föreläggande finns.|Även en vilseledande uppgift omfattas om den lämnas med uppsåt.|n ta hu2
 i2 En familj råkar skriva fel antal övertidstimmar för sin städare och rättar det när städaren säger till. Inget föreläggande finns.|Den oriktiga uppgiften måste lämnas med uppsåt.|Felet var ett misstag.|ta tf
@@ -290,7 +290,7 @@ i2 En familj anlitar en städfirma. Städaren är anställd av firman och inte a
 3 En förmedlare säger att jobbet är gratis att få men kräver betalt för en obligatorisk registrering innan personen anvisas jobbet.|Avgiften är i verkligheten betalning för att få jobbet anvisat.|n BE mn
 i2 Ett rekryteringsbolag tar betalt av ett byggföretag för att hitta snickare. Bolaget får 45 000 kronor för varje person som får jobb.|Det är arbetsgivaren som betalar.|Arbetssökande betalar inget.|BE OK
 ? 2 Vem får en vanlig arbetsförmedling inte ta betalt av?|+Arbetssökande|-Arbetsgivare // De får betala för tjänsten.|-Kommuner // De får betala för tjänsten.|-Andra företag // De får betala för tjänsten.
-? 2 Vad är förbjudet?|+Att begära ersättning|+Att avtala om ersättning|+Att ta emot ersättning|-Att hjälpa någon gratis // Det är tillåtet.|-Att ta betalt av arbetsgivaren // Det är tillåtet.
+? 2 Vad är förbjudet när någon söker arbete?|+Att begära ersättning|+Att avtala om ersättning|+Att ta emot ersättning|-Att hjälpa någon gratis // Det är tillåtet.|-Att ta betalt av arbetsgivaren // Det är tillåtet.
 
 # lagen om förbud mot könsstympning av kvinnor och oskuldsingrepp på kvinnor
 ~ks2 v19-konsstympning|Brottet gäller ingrepp i de yttre könsorganen som ska stympa eller förändra dem för alltid, när brottet varken är mindre grovt eller grovt.
@@ -313,7 +313,7 @@ i2 En läkare opererar bort en tumör i de yttre könsorganen på en kvinna som 
 ! Gärningen är straffbar även när den är mindre grov.
 2 En släkting gör ett litet stick i en flickas yttre könsorgan för att lämna ett bestående märke av tradition. Skadan är mycket begränsad. Utgå från att omständigheterna gör brottet mindre grovt.|Ingreppet är förbjudet men straffet blir lägre.|ks2 MI n
 2 En vuxen kvinna vill själv ha ett mycket begränsat bestående ingrepp i de yttre könsorganen av tradition. En vän gör det. Utgå från att omständigheterna gör brottet mindre grovt.|Brottet kan vara mindre grovt men är fortfarande straffbart.|n ks2 oi
-3 En ung man hjälper sin mamma genom att boka en resa till ett ingrepp på lillasystern. Han vet vad som ska ske. Ingreppet blir begränsat. Utgå från att omständigheterna gör brottet mindre grovt.|Även den som medverkar kan dömas för brottet.|n ks2 kg
+3 En ung man hjälper sin mamma genom att boka en resa till ett traditionellt ingrepp i lillasysterns könsorgan. Han vet vad som ska ske. Ingreppet blir begränsat. Utgå från att omständigheterna gör brottet mindre grovt.|Även den som medverkar kan dömas för brottet.|n ks2 kg
 i2 En kvinna tar en piercing i örat. Hon är 16 år och har inte frågat sina föräldrar.|Ingreppet gäller inte de yttre könsorganen.|Örat omfattas inte av lagen.|ks2 MI
 i2 En barnmorska syr en bristning efter en förlossning så att den läker. Patienten har ont efteråt och är orolig för hur det ska läka.|Det är vård och inte ett ingrepp för att stympa.|Syftet är att läka en skada.|ks2 oi
 ? 1 Vilket straff har brottet när det är mindre grovt?|+Fängelse i högst fyra år|-Bara böter // Brottet ger fängelse.|-Fängelse i lägst två år och högst sex år // Det gäller normalfallet.|-Inget straff // Även mindre grova fall är straffbara.
@@ -321,9 +321,9 @@ i2 En barnmorska syr en bristning efter en förlossning så att den läker. Pati
 = kg|1 och 2 §§
 ! Omständigheterna är mycket allvarliga.
 2 En kvinna skär bort stora delar av en sexårings yttre könsorgan. Flickan får en svår infektion och är nära att dö.|Ingreppet är omfattande och leder till livsfara.|ks2 km n
-2 En man låter stympa sina tre döttrar vid samma tillfälle. De gråter, och han håller fast dem medan det pågår. En av dem förlorar så mycket blod att hon nästan dör.|Livsfara gör brottet grovt.|ks2 up n
-3 En person utför ett särskilt omfattande ingrepp på en flicka med smutsiga verktyg, trots att en annan flicka tidigare blev svårt sjuk. Även denna flicka får en allvarlig sjukdom.|Både omfattningen och sjukdomen talar för grovt brott.|ks2 gm2 n
-2 En man reser med två systrar, fem och sju år, till en kvinna som skär i deras könsorgan utan bedövning. Den yngsta får en livshotande infektion och men för livet.|Ingreppet orsakar livsfara, och skadan är mycket allvarlig.|ks2 km n
+2 En man låter stympa sina tre döttrars könsorgan vid samma tillfälle. De gråter, och han håller fast dem medan det pågår. En av dem förlorar så mycket blod att hon nästan dör.|Livsfara gör brottet grovt.|ks2 up n
+3 En person utför ett särskilt omfattande ingrepp i en flickas könsorgan av tradition, med smutsiga verktyg, trots att en annan flicka tidigare blev svårt sjuk. Även denna flicka får en allvarlig sjukdom.|Både omfattningen och sjukdomen talar för grovt brott.|ks2 gm2 n
+2 En man reser med två systrar, fem och sju år, till en kvinna som av tradition skär bort delar av deras könsorgan utan bedövning. Den yngsta får en livshotande infektion och men för livet.|Ingreppet orsakar livsfara, och skadan är mycket allvarlig.|ks2 km n
 i2 En läkare gör en stor och nödvändig canceroperation i de yttre könsorganen. Patienten får en farlig infektion efteråt.|Syftet är att bota patienten.|Operationen är medicinsk vård.|ks2 gm2
 ? 2 Vilka omständigheter talar för grovt brott?|+Livsfara|+Ett särskilt omfattande ingrepp|+Synnerlig hänsynslöshet|-Att familjen har rest långt // Det räknas inte upp.|-Att ingreppet har betalats // Det räknas inte upp.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst fem år och högst tio år|-Böter // Brottet ger långt fängelse.|-Fängelse i högst fyra år // Det gäller mindre grovt brott.|-Fängelse i lägst två år och högst sex år // Det gäller normalfallet.
@@ -331,7 +331,7 @@ i2 En läkare gör en stor och nödvändig canceroperation i de yttre könsorgan
 ! Ingreppet ska få det att se ut som att personen inte har haft samlag.
 2 En läkare syr en ung kvinna i slidan så att hon ska blöda på bröllopsnatten. Det finns inget medicinskt skäl.|Syftet är att det ska se ut som att hon inte har haft samlag.|ks2 MI n
 2 En klinik säljer operationer som ska ”återskapa oskulden”. Kunderna är vuxna och vill själva. En kirurg opererar en av dem.|Samtycke gör inte ingreppet tillåtet.|n ks2 BE
-3 En barnmorska gör ingreppet på en kvinna av medlidande, eftersom kvinnan är rädd för sin familj. Syftet är att det ska se ut som att hon aldrig har haft samlag.|Ett gott motiv gör inte ingreppet tillåtet.|n ks2 OT
+3 En barnmorska gör ett ingrepp i en kvinnas könsorgan av medlidande, eftersom kvinnan är rädd för sin familj. Syftet är att det ska se ut som att hon aldrig har haft samlag.|Ett gott motiv gör inte ingreppet tillåtet.|n ks2 OT
 i2 En läkare opererar en kvinna som har fått en skada i slidan av en olycka. Syftet är att läka skadan.|Ingreppet har ett medicinskt syfte.|Det ska inte dölja att hon har haft samlag.|ks2 km
 i2 En kvinna ljuger för sin familj och säger att hon aldrig har haft samlag. Inget ingrepp görs.|Brottet kräver ett ingrepp.|Det är bara en lögn.|ks2 BE
 ? 2 Vad skiljer brottet från könsstympning?|+Syftet med ingreppet|-Att samtycke räcker här // Samtycke saknar betydelse i båda fallen.|-Att det bara gäller barn // Det gäller även vuxna.|-Att det är tillåtet för läkare // Förbudet gäller även läkare.
@@ -344,7 +344,7 @@ i2 En kvinna ljuger för sin familj och säger att hon aldrig har haft samlag. I
 3 En man hade särskilt tillstånd att utföra omskärelser, men det gick ut förra året. Han vet det och fortsätter.|Ett gammalt tillstånd räcker inte.|n FS ks2
 i2 En legitimerad läkare omskär en pojke på ett sjukhus enligt lagens regler. Pojken är tre månader, och båda föräldrarna har sagt ja.|Läkaren är behörig.|Lagen tillåter det.|ks2 MI
 i2 En person med särskilt tillstånd omskär en pojke som är en månad gammal. Alla regler i lagen följs.|Den som har särskilt tillstånd får göra det på små pojkar.|Personen är behörig.|ks2 MI
-? 2 Vem får utföra omskärelse av pojkar?|+En legitimerad läkare|+Den som har särskilt tillstånd|-Varje förälder // Det krävs behörighet.|-Varje sjuksköterska // Det krävs läkarlegitimation eller särskilt tillstånd.
+? 2 Vem får utföra omskärelse av en pojke som är en månad gammal?|+En legitimerad läkare|+Den som har särskilt tillstånd|-Varje förälder // Det krävs behörighet.|-Varje sjuksköterska // Det krävs läkarlegitimation eller särskilt tillstånd.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Även fängelse ingår.|-Fängelse i lägst två år // Det gäller könsstympning.|-Inget straff // Brottet är straffbart.
 
 # socialtjänstlagen
@@ -363,8 +363,8 @@ i2 En person med särskilt tillstånd omskär en pojke som är en månad gammal.
 ! Personen har fått ett förbud.
 2 Socialnämnden har förbjudit en kvinna att ha andras barn i sitt hem. Hon har läst beslutet men passar ändå en grannes barn varje vecka.|Hon överträder förbudet.|sm OB n
 2 En man får enligt nämndens begränsning ha högst ett av andras barn i sitt hem. Han vet om det men tar emot tre.|Även en begränsning måste följas.|sm sv n
-3 En man med ett sådant förbud låter sin nya sambos systerson bo i hemmet i en månad. Barnets mamma har sagt ja. Inga särskilda skäl finns.|Förälderns samtycke upphäver inte förbudet.|n sm eb
-i2 En kvinna med ett sådant förbud tar in ett barn som står ensamt i snöstorm och ringer genast föräldrarna.|Förbudet omfattar inte fall där det uppenbart är befogat att barnet är i hemmet.|Situationen är en nödsituation.|sm eb
+3 Socialnämnden har bestämt att en man inte får ta emot andras barn. Hans nya sambos systerson flyttar in i en månad, eftersom barnets mamma har sagt ja. Inga särskilda skäl finns.|Förälderns samtycke upphäver inte förbudet.|n sm eb
+i2 En kvinna som av socialnämnden har förbjudits att ta emot andras barn tar in ett barn som står ensamt i snöstorm och ringer genast föräldrarna.|Förbudet omfattar inte fall där det uppenbart är befogat att barnet är i hemmet.|Situationen är en nödsituation.|sm eb
 i2 En kvinna med ett sådant förbud har sina egna barn hemma. Socialnämnden har förbjudit henne att ta emot andras barn.|Förbudet gäller andras barn.|De egna barnen omfattas inte.|sm eb
 ? 1 Vem beslutar om förbudet?|+Socialnämnden|-Skolan // Det är socialnämnden.|-Polisen // Det är socialnämnden.|-Försäkringskassan // Det är socialnämnden.
 ? 3 Vad krävs för allmänt åtal?|+Medgivande av Socialstyrelsen|-Medgivande av den misstänkta // Det krävs inte.|-Medgivande av skolan // Det krävs inte.|-Anmälan av barnet // Det krävs inte.
@@ -384,16 +384,16 @@ i2 Ett barn flyttar till sin pappa som har del i vårdnaden. Mamman är emot fly
 3 Ett par hade medgivande för ett barn, men det har gått ut. De vet det och tar emot ett barn från Indien för adoption. Frågan gäller medgivandet.|Ett medgivande som har gått ut räcker inte.|n af2 sm
 i2 Ett par har medgivande från socialnämnden. Barnet reser till Sverige genom en auktoriserad förmedling.|Medgivandet finns i tid.|Alla krav är uppfyllda.|sm af2
 i2 Ett par tar emot en utländsk utbytesstudent på 17 år under ett skolår. De ska inte adoptera.|Studenten tas inte emot för adoption.|Syftet är något annat.|af2 eb
-? 2 När ska medgivandet finnas?|+Innan barnet lämnar sitt hemland|-När barnet fyller 18 // Då är det för sent.|-Inom tre år efter resan // Då är det för sent.|-Det behövs inget medgivande // Medgivande krävs.
+? 2 När ska medgivandet finnas?|+Innan barnet lämnar det land där det bor|-När barnet fyller 18 // Då är det för sent.|-Inom tre år efter resan // Då är det för sent.|-Det behövs inget medgivande // Medgivande krävs.
 ? 1 Vad prövar socialnämnden?|+Om personen är lämplig att adoptera|-Om personen äger sin bostad // Det är inget krav.|-Om personen är gift // Det är inget krav i sig.|-Om personen talar barnets språk perfekt // Det är inget krav.
 = sy|25 kap. 4 och 5 §§
 ! Titeln får bara användas av den som har bevis.
 2 En vikarie i hemtjänsten har en namnskylt där det står ”undersköterska”. Hen har inget bevis och vet att det krävs.|Titeln är skyddad inom socialtjänsten.|ps FS n
-2 En man på ett äldreboende kallar sig ”undersköterskespecialist”. Han vet att han saknar det bevis som krävs för titeln undersköterska.|Även titlar som kan förväxlas är förbjudna.|n ps UR
+2 En man som arbetar på ett äldreboende kallar sig ”undersköterskespecialist”. Han vet att han saknar det bevis som krävs för titeln undersköterska.|Även titlar som kan förväxlas är förbjudna.|n ps UR
 3 En kvinna på ett äldreboende har gått utbildningen men inte fått något bevis. Hon kallar sig ändå undersköterska och vet att beviset krävs.|Det är beviset som ger rätt till titeln.|n OF ls
 i2 En anställd i hemtjänsten kallar sig vårdbiträde. Hen saknar bevis som undersköterska.|Titeln vårdbiträde kan inte förväxlas med den skyddade titeln.|Hen använder inte den skyddade titeln.|ps FS
 i2 En undersköterska med bevis skriver sin titel i journalen på ett äldreboende. En kollega utan bevis tycker att det är orättvist.|Hen har rätt till titeln.|Hon har det bevis som krävs.|ps ls
-? 2 Vad krävs för att få använda titeln?|+Ett bevis om rätt att använda den|-Tio års erfarenhet utan bevis // Det krävs ett bevis.|-Chefens tillåtelse // Den räcker inte.|-Medlemskap i ett fackförbund // Det ger ingen rätt.
+? 2 Vad krävs som huvudregel för att få använda titeln?|+Ett bevis om rätt att använda den|-Tio års erfarenhet utan bevis // Det krävs ett bevis.|-Chefens tillåtelse // Den räcker inte.|-Medlemskap i ett fackförbund // Det ger ingen rätt.
 ? 1 Var gäller denna bestämmelse?|+I verksamhet inom socialtjänsten|-På sjukhus // Där gäller patientsäkerhetslagen.|-Vid vård av djur // Där gäller en annan lag.|-I skolans undervisning // Den gäller i socialtjänsten.
 = sv|28 kap. 1, 11 och 14 §§
 ! Verksamheten kräver tillstånd.
@@ -402,7 +402,7 @@ i2 En undersköterska med bevis skriver sin titel i journalen på ett äldreboen
 3 Ett HVB-hem får förbud att fortsätta efter allvarliga missförhållanden. Ägaren har läst beslutet men byter namn på hemmet och fortsätter.|Den som fortsätter trots ett förbud kan dömas.|OB n sm
 i2 En man handlar mat åt sin gamla granne varje vecka utan betalt. Ibland hjälper han också till att städa. Han har inget tillstånd.|Han bedriver ingen yrkesmässig verksamhet.|Inget tillstånd krävs.|ls FS
 i2 Ett bolag med tillstånd från Inspektionen för vård och omsorg driver hemtjänst. Det hjälper 200 äldre, och några anhöriga klagar på maten.|Tillståndet finns.|Kravet är uppfyllt.|ls sm
-? 2 Vilka verksamheter kräver tillstånd?|+Hem för vård eller boende|+Hemtjänst|+Skyddat boende|-En ideell läxhjälp // Den är ingen sådan verksamhet.|-Ett städbolag som bara städar hos privatpersoner // Det är ingen sådan verksamhet.
+? 2 Vilka verksamheter kräver tillstånd när ett företag driver dem?|+Hem för vård eller boende|+Hemtjänst|+Skyddat boende|-En ideell läxhjälp // Den är ingen sådan verksamhet.|-Ett städbolag som bara städar hos privatpersoner // Det är ingen sådan verksamhet.
 ? 1 Vem ger tillståndet?|+Inspektionen för vård och omsorg|-Kommunen // Det är Inspektionen för vård och omsorg.|-Socialstyrelsen // Det är Inspektionen för vård och omsorg.|-Länsstyrelsen // Det är Inspektionen för vård och omsorg.
 ## lagen om omhändertagande för vård av barn och unga
 = lr|21 kap. 2 §
@@ -418,7 +418,7 @@ i2 En pappa tar med sin dotter från Malmö till Kiruna. Hon har utreseförbud m
 ! Barnet får inte tas från hemmet.
 2 En pojke bor i familjehem och har flyttningsförbud. Hans mamma vet det men hämtar honom på skolan och tar hem honom för att han ska bo hos henne. Frågan gäller förbudet.|Barnet får inte flyttas från familjehemmet.|lr sm n
 2 En pappa vet att ett tillfälligt flyttningsförbud gäller. Han behåller dottern efter en helg och vägrar att lämna tillbaka henne till familjehemmet. Frågan gäller förbudet.|Även ett tillfälligt förbud måste följas.|n lr sf
-3 En mormor tar ett barn med flyttningsförbud från familjehemmet till sin lägenhet. Hon tycker att barnet har det bättre där. Frågan gäller förbudet.|Hennes åsikt om vad som är bäst gör det inte tillåtet.|n sm lr
+3 En mormor är vårdnadshavare för ett barn som bor i familjehem. Hon har läst beslutet om flyttningsförbud men tar med barnet hem till sin lägenhet. Hon tycker att barnet har det bättre där. Frågan gäller förbudet.|Hennes åsikt om vad som är bäst gör det inte tillåtet.|n sm lr
 i2 En mamma träffar sin son i familjehemmet på en bestämd tid. Han har flyttningsförbud och stannar kvar.|Sonen tas inte från hemmet.|Ett besök är tillåtet.|eb lr
 i2 Ett flyttningsförbud har upphört. Pappan hämtar sin son från familjehemmet enligt planen.|Förbudet gäller inte längre.|Flytten är tillåten.|eb lr
 ? 1 Vilket straff har brottet?|+Böter|-Fängelse i högst två år // Det gäller utreseförbud.|-Fängelse i lägst ett år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
@@ -439,8 +439,8 @@ i2 Ett bolag med tillstånd ordnar ledsagning enligt LSS. En kund är missnöjd 
 2 En kvinna med kontakter i Ukraina hjälper fem svenska par att adoptera barn därifrån. Hon vet att det krävs auktorisation men har ingen. Frågan gäller henne.|Bara auktoriserade sammanslutningar får förmedla.|sa sm n
 2 Ett par låter föra ut ett barn från Peru för att adoptera det. De har inte använt en auktoriserad förmedling eller fått undantag prövat. Frågan gäller hur adoptionen har förmedlats.|Den som adopterar ska anlita en auktoriserad sammanslutning.|sm lr n
 3 En förening har varit auktoriserad men förlorat sin auktorisation. Den fortsätter att förmedla adoptioner från Vietnam.|Auktorisationen måste gälla.|n sa BE
-3 En advokat förmedlar utan auktorisation en enda adoption från utlandet och tar inget betalt.|Förbudet gäller även utan vinst.|n sa sm
-i2 En auktoriserad förening förmedlar en adoption från Kina enligt reglerna. Föreningen tar betalt för resor och översättningar.|Föreningen har rätt att förmedla.|Förmedlingen är tillåten.|sa sm
+3 En advokat har utan auktorisation som uppdrag att förmedla adoptioner från utlandet. Hittills har hen ordnat en enda och har inte tagit betalt.|Förbudet gäller även utan vinst.|n sa sm
+i2 En auktoriserad förening förmedlar en adoption från ett annat land enligt reglerna. Föreningen tar betalt för resor och översättningar.|Föreningen har rätt att förmedla.|Förmedlingen är tillåten.|sa sm
 ? 2 Vem får förmedla adoptioner från utlandet?|+Auktoriserade sammanslutningar|-Varje resebyrå // Det krävs auktorisation.|-Varje advokat // Det krävs auktorisation.|-Varje släkting // Det krävs auktorisation.
 ? 3 När kan man adoptera utan auktoriserad förmedling?|+När det gäller ett släktingbarn och förfarandet har godtagits|-När man har bråttom // Det är inget sådant skäl.|-När man betalar mer // Det är inget sådant skäl.|-När barnet är litet // Det är inget sådant skäl.
 `,'ovning-data-32-2h');

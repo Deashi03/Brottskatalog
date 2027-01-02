@@ -56,7 +56,7 @@ i2 En streamingtjänst sänder tusentals filmer till miljoner kunder. Den har av
 = ut|52 d–52 g §§ och 57 b §
 ! En spärr kringgås, ett hjälpmedel sprids eller rättighetsinformation tas bort.
 2 En man tillverkar med flit en dosa som bara är till för att bryta det digitala skyddet på filmer. Han säljer den på nätet. Ingen film kopieras av honom.|Hjälpmedel mot tekniska skydd får inte säljas.|up BE n
-2 En kvinna tar med flit bort den elektroniska informationen om fotografen ur 300 bilder och sprider dem, för att ingen ska veta vem som äger rättigheterna. Utgå från att det inte är upphovsrättsbrott.|Det är förbjudet att ta bort sådan information.|nb n DI
+2 En kvinna tar med flit bort den elektroniska informationen om fotografen ur 300 bilder och sprider dem, för att andra lättare ska kunna kopiera dem olovligt. Utgå från att det inte är upphovsrättsbrott.|Det är förbjudet att ta bort sådan information.|nb n DI
 3 En firma erbjuder en tjänst på nätet som låser upp skyddade e-böcker. Kunden skickar filen och får den tillbaka utan skydd. Utgå från att det inte är upphovsrättsbrott.|Även tjänster omfattas av förbudet.|up n uk
 i2 En kvinna lyssnar på musik i en app som hon betalar för. Hon ändrar inget. Hon delar inte kontot med någon.|Hon kringgår inget skydd.|Användningen är tillåten.|up ah
 i2 En man glömmer lösenordet till sin egen dator och återställer det. Han använder ett program som han har laddat ner från nätet.|Det är inget skydd för någon annans verk.|Det är hans egen dator.|DI uk
@@ -77,7 +77,7 @@ i2 En man har ett verktyg mot kopieringsskydd hemma för eget intresse och tänk
 1 En butik säljer tröjor med en känd logotyp. Ägaren vet att tröjorna är falska. Utgå från att brottet inte är grovt.|Logotypen är ett skyddat varumärke.|BE up n
 2 En man importerar 200 par falska skor med ett känt märke för att sälja dem. De stoppas innan han hinner sälja några. Utgå från att brottet inte är grovt.|Det kan räcka att importera dem för att sälja.|n HA mo
 2 En tillverkare av tvål sätter ett namn på sin flaska som är nästan samma som konkurrentens registrerade märke. Syftet är att kunderna ska ta fel. Utgå från att brottet inte är grovt.|Även ett förväxlingsbart märke kan vara ett intrång.|fn UR n
-3 En nätbutik köper billiga ”originalväskor” från en okänd säljare. Tre kunder varnar för att de är falska, men ägaren fortsätter utan att kontrollera. Utgå från att brottet inte är grovt.|Att strunta i varningarna är grovt oaktsamt.|n BE up
+3 En nätbutik köper billiga ”originalväskor” från en okänd säljare. Tre kunder varnar för att de är falska, och de har rätt. Ägaren fortsätter utan att kontrollera. Utgå från att brottet inte är grovt.|Att strunta i varningarna är grovt oaktsamt.|n BE up
 i2 En kvinna säljer sin egen äkta märkesväska begagnad. Hon lägger ut en annons med märkets namn och får 9 000 kronor.|Väskan är äkta och har sålts lagligt tidigare.|Försäljningen är tillåten.|vg BE
 i2 En man köper en falsk klocka på semestern för att bära den själv. Han vet att klockan är en kopia och betalar 300 kronor.|Han använder inte märket i näringsverksamhet.|Köpet är för eget bruk.|vg HA
 ? 2 Vad kan vara ett varumärke?|+Ett namn på en vara|+En logotyp|-En ny uppfinning // Den kan skyddas av patent.|-Texten i en roman // Den skyddas av upphovsrätt.
@@ -88,7 +88,7 @@ i2 En man köper en falsk klocka på semestern för att bära den själv. Han ve
 2 Ett bolag säljer falska batterier under ett känt märke. Chefen vet att de kan explodera. Tusentals är sålda. Frågan gäller märket.|Farliga varor och stor omfattning talar för grovt brott.|vm pg n
 3 En fabriksägare trycker kända märken på falska mediciner. Det sker efter en detaljerad plan och i flera länder. Frågan gäller märket.|Planeringen, omfattningen och faran talar för grovt brott.|vm up n
 2 Ett nätverk syr in kända märken i 200 000 tröjor och säljer dem i hela Norden. Det har falska fakturor och hemliga lager. Frågan gäller märket.|Det är planerat och i mycket stor skala.|vm SU n
-i2 En stor affärskedja säljer 90 000 äkta parfymer som den har köpt av tillverkaren.|Varorna är äkta.|Kedjan har rätt att sälja dem.|vm SU
+i2 En stor affärskedja säljer 90 000 äkta parfymer som tillverkaren själv har sålt i Sverige.|Varorna är äkta.|Kedjan har rätt att sälja dem.|vm SU
 ? 2 Vad kan göra brottet grovt?|+Organiserad form|+Större omfattning|+Att varorna är särskilt farliga|-Att märket är utländskt // Det saknar betydelse.|-Att kunden är ett företag // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst sex år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst två år // Det gäller normalfallet.|-Fängelse i lägst sex år // Sex år är det högsta straffet.
 ## patentlagen
@@ -96,7 +96,7 @@ i2 En stor affärskedja säljer 90 000 äkta parfymer som den har köpt av tillv
 ! Uppfinningen är skyddad av patent och utnyttjas olovligt.
 2 En uppfinnare har patent på en cykelbroms. En fabrik bygger samma broms utan lov. Chefen har läst patentet. Utgå från att brottet inte är grovt.|Bara den som har patentet eller har fått lov får tillverka den.|mo vm n
 2 Ett sjukhusföretag använder en patentskyddad mätmetod i sin verksamhet. Ägaren vet om patentet men vill inte betala. Utgå från att brottet inte är grovt.|Även användning av en patentskyddad metod kan vara ett intrång.|fs n up
-3 Ett företag får ett utlåtande om att dess nya pump nog omfattas av någon annans patent. Styrelsen läser det och börjar ändå sälja utan vidare kontroll. Utgå från att brottet inte är grovt.|Att strunta i utlåtandet är minst grovt oaktsamt.|n mo fb
+3 Ett företag får ett utlåtande om att dess nya pump nog omfattas av någon annans patent. Det stämmer. Styrelsen läser utlåtandet och börjar ändå sälja utan vidare kontroll. Utgå från att brottet inte är grovt.|Att strunta i utlåtandet är minst grovt oaktsamt.|n mo fb
 i2 En privatperson bygger en patentskyddad hylla hemma för eget bruk. Han har läst patentet och vet att firman som äger det säljer likadana.|Patentet hindrar normalt inte privat användning.|Det sker inte yrkesmässigt.|pg mo
 i2 Ett företag tillverkar en maskin vars patent gick ut för tre år sedan. Den säljer 400 stycken och har läst det gamla patentet noga.|Patentet gäller inte längre.|Uppfinningen är fri.|pg mo
 ? 2 Vad skyddar ett patent?|+En uppfinning|-Ett företagsnamn // Det skyddas på annat sätt.|-En sång // Den skyddas av upphovsrätt.|-En logotyp // Den skyddas som varumärke.
@@ -104,7 +104,7 @@ i2 Ett företag tillverkar en maskin vars patent gick ut för tre år sedan. Den
 = pg|15 kap. 1 § andra stycket
 ! Brottet mot patentet är grovt.
 2 En liga har en hemlig fabrik. Den gör varje dag 10 000 delar till mobiltelefoner som är skyddade av andras patent.|Brottet är organiserat och omfattande.|pb km n
-2 En koncernledning planerar i ett år hur den ska ta över marknaden från en uppfinnare. Den bygger fyra fabriker för uppfinnarens patentskyddade motor.|Brottet är planerat och av stor omfattning.|pb fy n
+2 En koncernledning planerar i ett år hur den ska ta över marknaden från en uppfinnare. Den bygger fyra fabriker och tillverkar sedan uppfinnarens patentskyddade motor utan lov.|Brottet är planerat och av stor omfattning.|pb fy n
 3 En grupp gör en patentskyddad ventil till andningsapparater av dåligt material. Den vet att patienter kan dö. Frågan gäller patentet.|Gärningen är av särskilt farlig art.|pb vg n
 2 Ett bolag får veta av sin jurist att en pump är skyddad av patent. Ledningen flyttar tillverkningen till en hemlig fabrik och säljer 80 000 pumpar med falska typskyltar.|Det är medvetet, dolt och i stor skala.|pb km n
 i2 En fabrik gör 10 000 patentskyddade delar om dagen med licens från den som har patentet.|Licensen ger rätt att tillverka.|Fabriken har lov.|pb mg
@@ -143,7 +143,7 @@ i2 En firma säljer en stol och säger inget om något mönsterskydd. En kund f�
 ! Mönstret i ett chip är skyddat.
 2 En ingenjör fotograferar mönstret i en annan firmas datorchip och låter tillverka likadana chip för försäljning. Hen vet att mönstret är skyddat. Utgå från att brottet inte är grovt.|Kretsens mönster är skyddat.|pb mo n
 2 En importör köper chip som en leverantör tydligt beskriver som kopior av ett skyddat kretsmönster. Importören säljer dem ändå. Utgå från att brottet inte är grovt.|Även import och spridning av kopior kan vara ett intrång.|HA n vm
-3 Ett bolag får tre varningar om att dess chip har kopierats från en annan firmas skyddade kretsmönster. Det fortsätter utan att undersöka saken. Utgå från att brottet inte är grovt.|Det är minst grovt oaktsamt att strunta i varningarna.|n pb fs
+3 Ett bolag får tre varningar om att dess chip har kopierats från en annan firmas skyddade kretsmönster. Det fortsätter att tillverka och sälja chippet utan att undersöka saken. Utgå från att brottet inte är grovt.|Det är minst grovt oaktsamt att strunta i varningarna.|n pb fs
 i2 En student undersöker ett chip i en skola för att lära sig hur det fungerar. Ingenting säljs.|Undersökning i undervisning är tillåten.|Ingen kopia sprids.|fs pb
 i2 Ett bolag ritar ett eget chip från grunden. En konkurrent har ett skyddat chip som gör samma sak, men bolaget har aldrig haft tillgång till det.|Bolaget kopierar inget.|Det egna mönstret är inget intrång.|pb mo
 ? 2 Vad är ett kretsmönster?|+Hur delarna är ordnade i en halvledarprodukt|-Programmet som körs i datorn // Det skyddas av upphovsrätt.|-Chipets namn // Det kan skyddas som varumärke.|-Hur mobiltelefonens utsida ser ut // Den kan skyddas med mönsterrätt.
@@ -152,7 +152,7 @@ i2 Ett bolag ritar ett eget chip från grunden. En konkurrent har ett skyddat ch
 ! Brottet mot kretsmönstret är grovt.
 2 En liga kopierar mönstret i ett bilchip. Den säljer två miljoner kretsar genom skalbolag i fem länder.|Brottet är organiserat och mycket omfattande.|km pg n
 2 En fabrik planerar i flera år hur den ska kopiera alla nya kretsmönster från en konkurrent. Varje kopia säljs i enorma mängder.|Brottet är planerat och av stor omfattning.|km fy n
-3 En grupp gör osäkra kopior av ett skyddat kretsmönster till bromsar i tåg. Den vet att fel kan kosta liv. Frågan gäller kretsmönstret.|Gärningen är av särskilt farlig art.|km SA n
+3 En grupp gör osäkra kopior av ett skyddat kretsmönster till bromsar i tåg. Den vet att mönstret tillhör en annan firma och att fel kan kosta liv. Frågan gäller kretsmönstret.|Gärningen är av särskilt farlig art.|km SA n
 2 En chef mutar en tekniker för att få filerna till ett skyddat kretsmönster. Sedan gör hens fabrik 900 000 kopior till billiga telefoner. Frågan gäller kretsmönstret.|Det är planerat och i mycket stor skala.|km pg n
 i2 En fabrik tillverkar två miljoner chip på beställning av den som har rätten till kretsmönstret.|Fabriken har lov.|Ingen rätt kränks.|km pg
 ? 2 Vad kan göra brottet grovt?|+Organiserad form|+Särskilt farlig art|-Att chipet är litet // Storleken saknar betydelse.|-Att chipet används i en telefon // Det saknar betydelse.
@@ -169,10 +169,10 @@ i2 En odlare säljer potatis av en gammal sort som inte längre är skyddad och 
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst två år|-Bara böter // Även fängelse ingår.|-Fängelse i lägst sex månader // Det gäller grovt brott.|-Inget straff // Brottet är straffbart.
 = vx|9 kap. 1 § andra stycket
 ! Brottet mot växtförädlarrätten är grovt.
-2 En grupp förökar skyddade tulpaner i växthus i tre länder. Den säljer fem miljoner lökar med falska papper.|Brottet är organiserat och mycket omfattande.|vf UR n
+2 En grupp förökar utan lov skyddade tulpaner i växthus i Sverige. Frågan gäller förökningen. Den säljer fem miljoner lökar under falska sortnamn.|Brottet är organiserat och mycket omfattande.|vf UR n
 2 En storodlare planerar noga hur han ska komma runt alla licenser för skyddat vete. Han säljer tusentals ton utsäde i sju år.|Brottet är planerat och omfattande.|vf vs n
 3 Ett nätverk av odlare delar hemligt upp arbetet: en förökar skyddade äppelträd, en märker om dem och en säljer. Det gäller 200 000 träd.|Brottet är organiserat och av stor omfattning.|vf BE n
-2 Ett företag köper tio skyddade rosenbuskar och förökar dem till 400 000. Det gömmer dem bakom falska sortnamn i tre år.|Det är medvetet, dolt och mycket omfattande.|vf UR n
+2 Ett företag köper tio skyddade rosenbuskar och förökar dem utan licens till 400 000. Det gömmer dem bakom falska sortnamn i tre år.|Det är medvetet, dolt och mycket omfattande.|vf UR n
 i2 En storodlare säljer tusentals ton utsäde av en skyddad sort med licens. Affärerna är värda 40 miljoner kronor.|Licensen ger rätt att sälja.|Odlaren har lov.|vf vs
 ? 2 Vad kan göra brottet grovt?|+Särskild planering|+Större omfattning|-Att sorten är ny // Det saknar betydelse.|-Att växterna odlas i växthus // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst sex år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst två år // Det gäller normalfallet.|-Fängelse i lägst sex år // Sex år är det högsta straffet.
@@ -189,7 +189,7 @@ i2 En granne kallar sin planta för ”Lillgumman” när hon pratar med sin vä
 = fn|5 kap. 1 §
 ! Någon annans företagsnamn används olovligt.
 1 En man öppnar en bilverkstad med samma namn som en känd verkstad i samma stad. Han vill att kunderna ska ta fel. Utgå från att brottet inte är grovt.|Namnet är skyddat för det andra företaget.|vm ID n
-2 En städfirma döper sig till ett namn som skiljer sig med en enda bokstav från konkurrentens företagsnamn. Ägaren har fått en varning från Bolagsverket men bryr sig inte. Utgå från att brottet inte är grovt.|Ett förväxlingsbart namn kan vara ett intrång, och ägaren är minst grovt oaktsam.|n vm FS
+2 En städfirma döper sig till ett namn som skiljer sig med en enda bokstav från konkurrentens skyddade företagsnamn. Kunderna blandar ihop firmorna. Ägaren har fått en varning från Bolagsverket men bryr sig inte. Utgå från att brottet inte är grovt.|Ett förväxlingsbart namn kan vara ett intrång, och ägaren är minst grovt oaktsam.|n vm FS
 3 En tidigare anställd startar eget och svarar i telefon med den gamla arbetsgivarens företagsnamn för att ta över kunderna. Utgå från att brottet inte är grovt.|Även muntlig användning i verksamheten kan vara ett intrång.|n ID fu
 i2 En kvinna startar en blomsteraffär med sitt eget påhittade och unika namn. Hon har sökt i Bolagsverkets register innan hon valde det.|Namnet liknar inget annat företagsnamn.|Ingen annans rätt kränks.|fg vm
 i2 En journalist skriver ett företags namn i en artikel om företaget. Företaget har inte gett lov och ogillar artikeln.|Journalisten använder det inte som namn på en egen verksamhet.|Det är tillåtet att skriva om företaget.|vm nb
@@ -212,12 +212,12 @@ i2 Ett stort elbolag ringer 100 000 kunder i sitt eget namn. Många kunder blir 
 3 En anställd utan behörighet använder chefens lösenord utan lov och läser hemliga prisplaner. Hen berättar inget för någon. Utgå från att brottet inte är grovt. Frågan gäller hemligheten.|Det räcker att skaffa sig tillgång till hemligheten.|n fu BT
 i2 En konkurrent köper en firmas produkt i butiken och plockar isär den. Firman har inte gett lov, och konkurrenten skriver en rapport om hur den är byggd.|Produkten är offentlig och köpt lagligt.|Ingen olovlig tillgång sker.|fu SP
 i2 En anställd läser hemliga ritningar som hen behöver i sitt arbete. Ritningarna är värda flera miljoner kronor för företaget.|Den anställda har lov att läsa dem.|Tillgången är inte olovlig.|fu BT
-? 2 Vad är en företagshemlighet?|+Information som företaget håller hemlig och som skulle skada konkurrensen om den kom ut|-Företagets adress // Den är offentlig.|-Företagets öppettider // De är offentliga.|-Företagets reklam // Den är offentlig.
+? 2 Vad är en företagshemlighet?|+Information om verksamheten som företaget håller hemlig och som skulle skada företagets konkurrenskraft om den kom ut|-Företagets adress // Den är offentlig.|-Företagets öppettider // De är offentliga.|-Företagets reklam // Den är offentlig.
 ? 2 Måste hemligheten ha använts?|+Nej|-Ja, i minst ett år // Det räcker att skaffa sig tillgång.|-Ja, i en fabrik // Det räcker att skaffa sig tillgång.|-Ja, den måste ha sålts // Det räcker att skaffa sig tillgång.
 = fy|26 §
 ! Hemligheten har stort värde eller gärningen är mycket allvarlig.
 2 En grupp hackare tar hela forskningen om en ny cancermedicin från ett företag. Den är värd tre miljarder kronor. Frågan gäller hemligheten.|Värdet är mycket stort.|fs SP n
-2 En man tar jobb på ett batteriföretag bara för att i smyg skaffa dess hemliga formler, som han inte har tillgång till i arbetet. Företaget går nästan i konkurs. Frågan gäller hur han skaffar hemligheten.|Skadan är mycket kännbar.|fs fv n
+2 En man tar jobb på ett batteriföretag bara för att i smyg skaffa dess hemliga formler. En natt bryter han sig in i labbets kassaskåp och fotar dem. En konkurrent använder dem. Företaget går nästan i konkurs. Frågan gäller hur han skaffar hemligheten.|Skadan är mycket kännbar.|fs fv n
 3 En konkurrent avlyssnar en flygplanstillverkares ledning i ett år och får alla hemliga planer. Hela företagets framtid är i fara. Frågan gäller hemligheterna.|Gärningen är av särskilt farlig art och värdet är stort.|fs fc OA
 2 En städare är i själva verket utskickad av en konkurrent. Hen fotar varje natt ritningar på en ny motor värd två miljarder kronor. Frågan gäller hemligheterna.|Det är planerat och gäller mycket stora värden.|fs SP n
 i2 Ett företag köper licens till en medicin som är värd tre miljarder kronor. Hela sammansättningen är hemlig, och bara fem personer får se den.|Företaget får informationen lagligt.|Tillgången är inte olovlig.|fs fc
@@ -248,7 +248,7 @@ i2 En utvecklare publicerar källkod som företaget har beslutat ska vara öppen
 3 Ett bolag får en hemlig teknisk ritning av en mellanhand. Bolaget vet att en anställd hos konkurrenten har avslöjat den genom brott. Utgå från att brottet inte är grovt.|Det räcker att någon i kedjan har begått brottet och att bolaget vet det.|fu n fs
 i2 Ett företag köper en marknadsrapport från en analysfirma. Inget tyder på att den bygger på brott.|Företaget vet inte om något brott.|Brottet kräver vetskap.|fs HA
 i2 En chef får ett mejl med en konkurrents hemliga planer som hen inte har bett om. Hen läser inte filen och raderar den.|Chefen skaffar sig inte hemligheten med uppsåt.|Mejlet kom utan att hen ville det.|fs fu
-? 2 Vad måste personen veta?|+Att hemligheten har kommit fram genom ett brott|-Hur gammalt företaget är // Det saknar betydelse.|-Namnet på den som begick det första brottet // Det krävs inte.|-Vilken dator som användes // Det saknar betydelse.
+? 2 Vad måste personen veta?|+Att hemligheten har kommit fram genom företagsspioneri eller ett liknande brott|-Hur gammalt företaget är // Det saknar betydelse.|-Namnet på den som begick det första brottet // Det krävs inte.|-Vilken dator som användes // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst två år|-Bara böter // Även fängelse ingår.|-Fängelse i högst fyra år // Det gäller grovt brott.|-Inget straff // Brottet är straffbart.
 = fc|27 §
 ! Köpet eller mottagandet av hemligheten är ett grovt brott.
@@ -265,7 +265,7 @@ i2 En koncern köper ett helt företag för 60 miljoner kronor, med alla dess he
 2 En man säljer boxar på nätet som öppnar betalkanaler. Han vet att tv-bolaget inte har godkänt det. Utgå från att inget strängare straffbud gäller.|Försäljning av sådan utrustning är förbjuden.|ap BE n
 2 En elektriker installerar mot betalning kort som ger kunderna betal-tv utan abonnemang. Hen vet vad korten är till för. Utgå från att inget strängare straffbud gäller.|Även installation är förbjuden.|ap BE n
 3 En kvinna har hundra programmerade kort i sitt förråd som hon ska sälja så att köparna kan se betal-tv gratis. Hon har inte sålt något ännu. Utgå från att inget strängare straffbud gäller.|Det räcker att ha dem i förvärvssyfte.|n ap uk
-3 En man byter gratis ut trasiga piratkort åt medlemmarna i sin förening, som tar betalt av dem för verksamheten. Utgå från att inget strängare straffbud gäller.|Att byta ut kort yrkesmässigt eller för förvärv är också förbjudet.|ap n up
+3 En anställd i en förening byter yrkesmässigt ut trasiga piratkort åt medlemmarna. Bytet är gratis, men de betalar en hög årsavgift. Utgå från att inget strängare straffbud gäller.|Att byta ut kort yrkesmässigt eller för förvärv är också förbjudet.|ap n up
 i2 En butik säljer vanliga digitalboxar som tv-bolagen har godkänt. Boxarna kan ta emot betalkanaler när kunden har ett abonnemang.|Utrustningen är godkänd.|Ingen får tillgång utan lov.|ap ut
 i2 En tekniker reparerar en kunds lagliga tv-box med giltigt abonnemang. Hen byter ett trasigt kort inne i boxen och får 400 kronor.|Boxen används med lov.|Ingen betaltjänst öppnas olovligen.|ap DI
 ? 2 Vad är förbjudet?|+Att sälja piratkort|+Att installera piratkort|-Att sälja en tv // Det är tillåtet.|-Att köpa ett abonnemang // Det är tillåtet.
@@ -277,7 +277,7 @@ i2 En tekniker reparerar en kunds lagliga tv-box med giltigt abonnemang. Hen byt
 3 En student skaffar en olaglig mottagare för att lyssna på en betald radiotjänst. Hen vet att mottagaren är till för att slippa betala.|Även andra betaltjänster än tv kan omfattas.|up n ah
 i2 En familj betalar för ett abonnemang och använder den box som tv-bolaget har skickat.|Familjen har lov.|Tjänsten är betald.|ah up
 i2 En man ser på gratiskanaler med en vanlig antenn. Betalkanalerna syns bara som en svart ruta, och han gör inget åt det.|Kanalerna är inte låsta.|Ingen betaltjänst öppnas olovligen.|ah up
-? 2 Hur skiljer sig brottet från försäljning av utrustningen?|+Här gäller det egen privat användning|-Här krävs det minst tio boxar // Det krävs inte.|-Här är straffet strängare // Här är straffet bara böter.|-Här gäller det bara företag // Det gäller privat bruk.
+? 2 Hur skiljer sig brottet från försäljning av utrustningen?|+Här gäller det utrustning för eget privat bruk|-Här krävs det minst tio boxar // Det krävs inte.|-Här är straffet strängare // Här är straffet bara böter.|-Här gäller det bara företag // Det gäller privat bruk.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst två år // Det gäller försäljning och annan handel.|-Fängelse i lägst sex månader // Skalan är bara böter.|-Inget straff // Brottet ger böter.
 ## lagen om auktorisation av patentombud
 = po|2 och 11 §§
@@ -294,7 +294,7 @@ i2 Ett auktoriserat patentombud använder sin titel i ett brev. Brevet går till
 ! Den officiella beteckningen används utan lov.
 2 Ett företag som säljer passfodral har statsvapnet i sin logotyp. Det har inget tillstånd, och ägaren vet att det krävs.|Statsvapnet får inte användas i näringsverksamhet utan tillstånd.|vm FS n
 2 En firma använder en kommuns registrerade vapen på sina lastbilar för att se officiell ut. Den har inte frågat.|Även registrerade kommunvapen är skyddade i varumärken och kännetecken.|FS n hk
-3 En förening trycker FN:s emblem på sina affischer. Den vet inte att det krävs medgivande och har inte undersökt det.|Emblemet är skyddat. Oaktsamhet räcker.|n hk vm
+3 En förening sätter upp affischer på stan med FN:s emblem, som om det var föreningens eget. Den vet inte att det krävs medgivande och har inte undersökt det.|Emblemet är skyddat. Oaktsamhet räcker.|n hk vm
 i2 En familj hissar svenska flaggan på sin flaggstång. Flaggan sitter uppe både vardag och helg och syns från vägen.|Det är ingen användning som varumärke i näringsverksamhet.|Flaggningen är tillåten.|hk FS
 i2 En tidning visar en bild på statsvapnet i en artikel om dess historia. Det används inte som märke.|Bilden är inget kännetecken för en vara eller tjänst.|Den informerar om ämnet.|vm hk
 ? 1 Vilka beteckningar är skyddade?|+Statsvapnet|+FN:s emblem|-En idrottsklubbs märke // Det kan skyddas som varumärke.|-En privat släkts vapensköld // Den är inte skyddad av denna lag.
@@ -350,7 +350,7 @@ i2 Ett spelbolag med svensk licens har ett lotteri enligt reglerna. Lotterna sä
 ! Spelet utan licens är ett grovt brott.
 2 En kriminell grupp driver sju kasinon i lägenheter varje natt i två år. Gruppen vet att licens saknas, och vakter står vid dörrarna.|Brottet är yrkesmässigt, systematiskt och omfattande.|sv sh n
 2 Ett bolag utan licens driver spelsajter på svenska med 60 000 kunder. Ledningen byter adress varje gång myndigheten stoppar en.|Omfattningen är stor och verksamheten systematisk.|sv sl n
-3 En man ställer ut 150 automater utan licens i små butiker. Han skickar vakter till den som vill lämna tillbaka en. Frågan gäller spelet.|Omfattningen och sättet talar för grovt brott.|sv UT n
+3 En man ställer ut 150 automater med penningvinster utan den licens som krävs i små butiker. Han skickar vakter till den som vill lämna tillbaka en. Frågan gäller spelet.|Omfattningen och sättet talar för grovt brott.|sv UT n
 2 Ett nätverk ordnar hemliga pokerturneringar i 14 städer utan licens. Insatserna är på 70 miljoner kronor, och spelare som inte kan betala får besök.|Verksamheten är stor, organiserad och hänsynslös.|sv sh n
 i2 Ett stort spelbolag med svensk licens har 600 000 kunder. Det tjänar 900 miljoner kronor om året på spelen.|Bolaget har licens.|Stor omfattning är inte olaglig när licens finns.|sv sh
 ? 2 Vad kan göra brottet grovt?|+Att det sker yrkesmässigt och systematiskt|+Större omfattning|-Att spelarna är vuxna // Det saknar betydelse.|-Att spelet sker på nätet // Det räcker inte ensamt.
@@ -358,7 +358,7 @@ i2 Ett stort spelbolag med svensk licens har 600 000 kunder. Det tjänar 900 mil
 = sf|19 kap. 2 §
 ! Personen hjälper andra att delta i olovligt spel.
 2 En bloggare får betalt för att länka till ett kasino på nätet. Kasinot saknar den licens som krävs, och bloggaren vet det. Utgå från att brottet varken är ringa eller grovt.|Reklamen främjar att människor deltar i olovligt spel.|sv BE n
-2 En man lånar ut sin lokal till ett pokerspel som han vet saknar licens. Han bjuder in spelare. Han ordnar inte själva spelet. Utgå från att brottet varken är ringa eller grovt.|Han hjälper spelare att delta.|sv n sk
+2 En man lånar ut sin lokal till ett pokerspel som han vet kräver licens men saknar det. Han bjuder in spelare. Han ordnar inte själva spelet. Utgå från att brottet varken är ringa eller grovt.|Han hjälper spelare att delta.|sv n sk
 3 En programmerare gör en app som visar vägen förbi spärren till spelsajter utan svensk licens som riktar sig till Sverige. Hen vet syftet. Utgå från att brottet varken är ringa eller grovt.|Appen hjälper människor att delta i olovligt spel.|n DI sv
 i2 En idrottsklubb gör reklam för ett spelbolag som har svensk licens. Klubben får två miljoner kronor och har bolagets namn på tröjorna.|Spelet är tillåtet.|Brottet gäller olovligt spel.|sv sk
 i2 En journalist varnar i en artikel för spelsajter utan licens. Hen skriver vad sajterna heter och hur mycket folk har förlorat på dem.|Artikeln hjälper inte människor att delta.|Den avråder från spelet.|sv FT
@@ -367,9 +367,9 @@ i2 En journalist varnar i en artikel för spelsajter utan licens. Hen skriver va
 = sh|19 kap. 2 och 3 §§
 ! Hjälpen till det olovliga spelet är ett grovt brott.
 2 En reklambyrå arbetar på heltid i tre år med att locka svenskar till tjugo kasinon som den vet saknar licens. Den tjänar 90 miljoner.|Hjälpen är yrkesmässig, systematisk och omfattande.|sf sg n
-2 En grupp influerare planerar tillsammans reklam för spel utan licens. De når två miljoner följare varje vecka i över ett år. De vet om att licens saknas.|Det är systematiskt och av stor omfattning.|sf sl n
+2 En grupp influerare planerar och publicerar tillsammans reklam för spel utan licens. De når två miljoner följare varje vecka i över ett år. De vet om att licens saknas.|Det är systematiskt och av stor omfattning.|sf sl n
 3 Ett betalföretag gömmer tusentals betalningar till olovliga spelsajter bakom falska butiksnamn. Det gör det med flit i flera år. Frågan gäller spelet.|Hjälpen är systematisk och omfattande.|sf PT n
-2 En man driver en byrå som köper reklamplats åt 35 spelsajter utan licens. Han riktar reklamen till spelberoende och tjänar 20 miljoner kronor.|Det är planerat, omfattande och riktar sig till utsatta.|sf sg n
+2 En man driver en byrå som köper reklamplats åt 35 spelsajter som han vet saknar den licens som krävs. Han riktar reklamen till spelberoende och tjänar 20 miljoner kronor.|Det är planerat, omfattande och riktar sig till utsatta.|sf sg n
 i2 Ett betalföretag sköter miljontals betalningar till spelbolag med svensk licens.|Spelen är tillåtna.|Brottet gäller olovligt spel.|sf sg
 ? 2 Vad kan göra brottet grovt?|+Att det sker yrkesmässigt och systematiskt|+Större omfattning|-Att reklamen finns på nätet // Det räcker inte ensamt.|-Att någon spelare vinner // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst sex år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst två år // Det gäller normalfallet.|-Fängelse i lägst sex år // Sex år är det högsta straffet.
@@ -384,7 +384,7 @@ i2 En tränare vilar sin bästa spelare för att hen är skadad. Laget förlorar
 ? 1 Vilket straff har brottet?|+Fängelse i högst två år|-Bara böter // Brottet ger fängelse.|-Fängelse i lägst sex månader // Det gäller grovt brott.|-Inget straff // Brottet är straffbart.
 = sl|19 kap. 5 §
 ! Fusket är systematiskt, omfattande eller särskilt farligt.
-2 En liga betalar spelare i nio lag för att förlora licenspliktiga matcher under två säsonger. Frågan gäller spelet.|Fusket är systematiskt och omfattande.|sk sg n
+2 En liga betalar spelare i nio lag för att förlora matcher under två säsonger. Man kan spela på matcherna hos spelbolag som måste ha licens. Frågan gäller spelet.|Fusket är systematiskt och omfattande.|sk sg n
 2 En domare styr fyrtio matcher på beställning av ett nätverk som satsar miljoner hos licensierade bolag. Frågan gäller spelet.|Det sker många gånger och i stor omfattning.|sk sh n
 3 En grupp skrämmer spelare med våld så att de ska förlora matcher som man kan spela på med licens. Det pågår i hela serien. Frågan gäller spelet.|Sättet är särskilt farligt, och fusket är systematiskt.|sk OT n
 2 Två tränare i handboll gör upp resultatet i 25 matcher som licensierade bolag tar emot spel på. De delar på nio miljoner kronor. Frågan gäller spelet.|Det är systematiskt och gäller stora belopp.|sk sg n
@@ -419,8 +419,8 @@ i2 En vän berättar för en annan att deras kompis ofta lånar pengar. Kompisen
 = ko|9 och 19 §§
 ! Personen har inget godtagbart skäl att få upplysningen.
 2 En man säger till ett kreditupplysningsföretag att hans granne vill hyra av honom. Det är påhittat. Han får en upplysning om grannens lön och skulder och sprider den i området.|En oriktig uppgift gör att upplysningen lämnas ut.|ku OF n
-2 En bankanställd tar fram en kreditupplysning om sin chef för att se om hen har skulder. Det sker varje månad i ett år.|Nyfikenhet är inget godtagbart skäl.|ku BT n
-3 En kvinna på ett mobilbolag tar en kreditupplysning om en kändis och visar den för sina vänner. Hon vet att kändisen inte är kund. Frågan gäller hur hon fick upplysningen.|Det finns inget avtal eller annat behov som ger rätt till upplysningen.|n FT ku
+2 En bankanställd använder bankens avtal med ett kreditupplysningsföretag för att ta fram en upplysning om sin chefs skulder. Banken behöver den inte. Det sker varje månad i ett år.|Nyfikenhet är inget godtagbart skäl.|ku BT n
+3 En kvinna på ett mobilbolag tar en kreditupplysning om en kändis och visar den för sina vänner. Hon ljuger om att kändisen vill köpa en telefon på kredit. Frågan gäller hur hon fick upplysningen.|Det finns inget verkligt avtal eller annat behov som ger rätt till upplysningen.|n FT ku
 i2 En hyresvärd tar en kreditupplysning om en person som vill hyra en lägenhet av hyresvärden.|Hyresvärden har ett godtagbart behov.|Upplysningen behövs för avtalet.|ku BT
 i2 En person beställer uppgifter om sin egen ekonomi. Hen får en utskrift med sina lån, inkomster och skulder.|Var och en får se sina egna uppgifter.|Det är tillåtet.|ku OF
 ? 2 Vem kan ha ett godtagbart behov?|+En bank som ska ge personen ett lån|-En nyfiken kollega // Nyfikenhet räcker inte.|-En svartsjuk tidigare partner // Det räcker inte.|-En skvallerblogg // Det räcker inte.
@@ -434,7 +434,7 @@ i2 En person beställer uppgifter om sin egen ekonomi. Hen får en utskrift med 
 i2 En snickare skickar en påminnelse till en egen kund som inte har betalat. Det är den tredje påminnelsen, och kunden känner sig pressad.|Snickaren driver in sin egen fordran.|Det kräver inget tillstånd enligt lagen.|UT OK
 i2 En advokat kräver in en skuld åt sin klient. Advokaten skickar ett kravbrev och får betalt för arbetet.|Advokater behöver inget sådant tillstånd.|Lagen har ett undantag.|UT OT
 ? 1 Vem ger tillståndet?|+Finansinspektionen|-Kommunen // Det är Finansinspektionen.|-Polisen // Det är Finansinspektionen.|-Gäldenären // Det är Finansinspektionen.
-? 2 När krävs tillstånd?|+När man driver in andras fordringar|+När man har tagit över fordringar för att driva in dem|-När man betalar sin egen skuld // Det är ingen inkassoverksamhet.|-När man skickar en faktura till sin egen kund // Det är ingen inkassoverksamhet för andra.
+? 2 När krävs som huvudregel tillstånd?|+När man driver in andras fordringar|+När man har tagit över fordringar för att driva in dem|-När man betalar sin egen skuld // Det är ingen inkassoverksamhet.|-När man skickar en faktura till sin egen kund // Det är ingen inkassoverksamhet för andra.
 ## fastighetsmäklarlagen
 = ma|2 kap. och 4 kap. 18 §
 ! Personen är inte registrerad hos Fastighetsmäklarinspektionen.
@@ -448,7 +448,7 @@ i2 En registrerad mäklare säljer en lägenhet åt en kund. Kunden betalar 70 0
 ## lagen om konsumentskydd vid avtal om tidsdelat boende eller långfristig semesterprodukt
 = ti|5 kap. 2 §
 ! Företaget kräver betalning för tidigt.
-2 En säljare säljer andelar i ett semesterhus i Spanien. Hen kräver 30 000 kronor direkt, fast konsumenten fortfarande kan ångra sig. Säljaren känner till reglerna.|Betalning får inte krävas under ångerfristen.|BE OK n
+2 En säljare säljer åt ett företag rätten till en semestervecka varje år i tio år i ett hus i Spanien. Hen kräver 30 000 kronor direkt, fast konsumenten fortfarande kan ångra sig. Säljaren känner till reglerna.|Betalning får inte krävas under ångerfristen.|BE OK n
 2 Ett företag ska hjälpa en konsument att sälja sin andel i ett tidsdelat boende. Det kräver betalt innan uppdraget är klart och vet att det är förbjudet.|Vid förmedling får betalning krävas först när uppdraget är klart.|BE ma n
 3 Ett företag säljer tidsdelat boende i ett hotell som inte är byggt. Det kräver betalning utan att ha ställt den säkerhet som krävs. Chefen vet om kravet.|Säkerheten ska finnas före betalningen.|n SV BE
 i2 En konsument betalar för tidsdelat boende när ångerfristen har gått ut. Allt annat är rätt.|Betalning får krävas då.|Ångerfristen har löpt ut.|BE OK
@@ -468,11 +468,11 @@ i2 En registrerad handlare skriver upp varje köp och visar polisen sina listor.
 = bm|7, 8 och 15 §§
 ! Varan togs emot från fel person eller lämnades ut för tidigt.
 2 En guldhandlare som är registrerad för handel med begagnade varor köper en guldkedja för 40 000 kronor av en man som vinglar och sluddrar. Hen märker att mannen är berusad. Utgå från att inget brott i brottsbalken är begånget.|Handlaren får inte ta emot varor av den som är märkbart påverkad.|HA OK n
-2 En handlare av begagnade datorer köper in en dator på måndagen och säljer den på onsdagen. Hen gör så med alla sina datorer och vet att det är för tidigt. Inget undantag finns.|Varan får säljas först efter en månad.|bh n HA
+2 En handlare av begagnade datorer köper in en dator på måndagen och säljer och lämnar ut den på onsdagen. Hen gör så med alla sina datorer och vet att det är för tidigt. Inget undantag finns.|Varan får säljas först efter en månad.|bh n HA
 3 En guldhandlare köper ringar för 60 000 kronor av en okänd kvinna som säger att hon har glömt sin legitimation. Utgå från att inget brott i brottsbalken är begånget.|Säljaren måste kunna visa vem hen är.|n bh HA
 i2 En handlare köper en klocka av en vuxen och nykter man som visar giltig legitimation. Handlaren väntar två månader med att sälja den.|Alla regler följs.|Mannen är känd och tiden har gått.|bh HA
 i2 En handlare köper en cykel av en 17-åring som visar ett kvitto och sina föräldrars skriftliga tillåtelse att sälja den.|Den unga visar att hen har rätt att sälja varan.|Köpet är tillåtet.|bh HA
-? 1 Hur länge måste handlaren normalt vänta innan varan säljs?|+Minst en månad|-En vecka // Tiden är minst en månad.|-Ett år // Tiden är minst en månad.|-Ingen tid alls // Tiden är minst en månad.
+? 1 Hur länge måste handlaren normalt vänta innan varan lämnas ut till en köpare?|+Minst en månad|-En vecka // Tiden är minst en månad.|-Ett år // Tiden är minst en månad.|-Ingen tid alls // Tiden är minst en månad.
 ? 2 Vem får handlaren inte ta emot varor av?|+En okänd person som inte kan visa vem hen är|+En person som är märkbart berusad|-En vuxen som visar giltig legitimation // Det är tillåtet.|-En känd och nykter kund // Det är tillåtet.
 ## förordningen om mästarbrev för hantverkare
 = mb|9 §
@@ -497,7 +497,7 @@ i2 En kund säljer sin begagnade CE-märkta hjälm vidare utan att ändra den. H
 ## lagen om viktmärkning av gods som ska lastas på fartyg
 = vi|1 och 3 §§
 ! Godset är tungt och ska lastas på fartyg.
-2 En fabrik skickar en låda på 1 800 kilo till hamnen. Den ska lastas på ett fartyg. Chefen vet att vikten ska stå på lådan men hoppar över det.|Gods på minst 1 000 kilo ska märkas med vikten.|cl2 AM n
+2 En fabrik lämnar en låda på 1 800 kilo till ett fartyg i egenskap av avlastare. Den lastas omärkt. Chefen vet att vikten ska stå på lådan men hoppar över det.|Gods på minst 1 000 kilo ska märkas med vikten.|cl2 AM n
 2 Ett företag skriver med flit 1 200 kilo på en maskin som ska lastas på ett fartyg. Den väger 4 000 kilo.|För låg vikt är lika farligt som ingen vikt alls och är straffbart.|OF cl2 n
 3 Ett sågverk lastar buntar med plank på ett fartyg. Varje bunt väger 1 500 kilo, men bara de enskilda plankorna har märkts. Chefen har läst regeln om buntar.|Även en bunt ska märkas med sin vikt.|n cl2 AM
 i2 En man skickar ett paket på 20 kilo med ett fartyg utan att skriva vikten. Han ringer inte heller rederiet för att berätta vad paketet väger.|Kravet gäller gods på minst 1 000 kilo.|Paketet är för lätt.|cl2 OF
@@ -541,8 +541,8 @@ i2 En husägare hyr ut trettio lägenheter via bostadskön utan extra betalning.
 = hf|65 a §
 ! Den bostadssökande fick inte krävas på betalning.
 2 En man har kontakter hos hyresvärdar. Han tar 25 000 kronor av en student för att hitta en hyreslägenhet åt henne. Han vet att det är förbjudet. Utgå från att brottet varken är ringa eller grovt.|En privatperson får inte ta betalt av en bostadssökande.|hs BE n
-2 En yrkesmässig bostadsförmedling känner till reglerna men tar 900 kronor av varje sökande bara för att de ska få stå på en lista. Inget hyresavtal blir av. Utgå från att brottet varken är ringa eller grovt.|En sådan förmedling får ta betalt bara om det leder till ett hyresavtal.|n BE hs
-3 En kvinna ordnar en hyresbostad åt ett par och vill ha en dyr klocka i utbyte. Paret lovar att ge den senare. Utgå från att brottet varken är ringa eller grovt.|Ersättningen behöver inte vara pengar, och avtalet räcker.|hs n GM
+2 En privat bostadsförmedling känner till reglerna men tar 900 kronor av en lägenhetssökande för att visa upp henne för tre hyresvärdar. Inget hyresavtal blir av. Utgå från att brottet varken är ringa eller grovt.|En sådan förmedling får ta betalt bara om det leder till ett hyresavtal.|n BE hs
+3 En kvinna förmedlar en hyresvärds lägenhet till ett par och vill ha en dyr klocka i utbyte. Paret lovar att ge den senare. Utgå från att brottet varken är ringa eller grovt.|Ersättningen behöver inte vara pengar, och avtalet räcker.|hs n GM
 i2 En kvinna tipsar sin vän om en ledig hyreslägenhet och får inget betalt. Vännen får kontraktet en vecka senare och bjuder henne på lunch.|Hon begär ingen ersättning.|Det är tillåtet att tipsa.|hs BE
 i2 En yrkesmässig bostadsförmedling tar en avgift under lagens gräns när ett hyresavtal har skrivits.|Avgiften är tillåten.|Förmedlingen ledde till ett avtal.|hs BE
 ? 2 När får en yrkesmässig bostadsförmedling ta betalt av den sökande?|+När förmedlingen leder till ett hyresavtal och avgiften är inom gränsen|-Innan någon bostad finns // Det är förbjudet.|-Varje gång någon ringer // Det är förbjudet.|-Aldrig // Det finns ett undantag.
@@ -558,7 +558,7 @@ i2 En kvinna hyr genom kommunens bostadskö och betalar den tillåtna köavgifte
 ? 1 Vilket straff har normalfallet?|+Böter eller fängelse i högst två år|-Bara böter // Även fängelse ingår.|-Fängelse i lägst sex månader // Det gäller grovt brott.|-Inget straff // Köpet är straffbart.
 = ha|65 c §
 ! Både lov och skälig hyra saknas.
-2 En hyresgäst betalar 7 000 kronor i hyra. Hen hyr ut hela lägenheten för 15 000 kronor utan att fråga hyresvärden. Det pågår i två år.|Uthyrningen saknar lov och hyran är inte skälig.|hs OK n
+2 En hyresgäst betalar 7 000 kronor i hyra. Hen hyr ut hela lägenheten för 15 000 kronor utan lov av hyresvärden eller hyresnämnden. Det pågår i två år.|Uthyrningen saknar lov och hyran är inte skälig.|hs OK n
 2 En man hyr ut sin hyreslägenhet till turister varje vecka för tre gånger den egna hyran. Hyresvärden har sagt nej. Hyresnämnden har inte heller gett tillstånd.|Turisterna använder lägenheten självständigt, och hyran är för hög.|hf n hs
 3 En kvinna flyttar till sin pojkvän och hyr ut sin hyreslägenhet utan lov i ett år. Hon betalar 6 000 kronor men tar 14 000. Hon säger att skillnaden beror på nya gardiner.|Gardinerna gör inte hyran skälig.|n hs BE
 i2 En hyresgäst hyr ut sin lägenhet utan lov men tar exakt samma hyra som hen själv betalar.|Hyran är skälig.|Båda villkoren måste vara uppfyllda.|hs hf
@@ -570,7 +570,7 @@ i2 En hyresgäst hyr ut ett rum till en student och bor själv kvar. Studenten b
 ! Föreningen har brutit mot bostadsrättslagen.
 2 Styrelsen i en bostadsrättsförening har ingen lista över medlemmarna. Den vet att listan krävs men struntar i det.|Medlemslistan är ett krav i bostadsrättslagen.|em2 bl n
 2 En bostadsrättsförening tar emot 300 000 kronor i förskott av en köpare som inte har skrivit något förhandsavtal. Styrelsen har inte tagit reda på vad lagen säger.|Förskott får bara tas emot av den som har tecknat ett sådant avtal.|BE hs n
-3 En bostadsrättsförening ger en köpare ett utdrag där det står att lägenheten inte är pantsatt. Sekreteraren har inte kontrollerat, och uppgiften är fel. Utgå från att inget brott i brottsbalken är begånget.|Oriktiga uppgifter i utdraget är straffbara. Oaktsamhet räcker.|n OI bl
+3 En bostadsrättsförening ger en medlem ett utdrag om hens lägenhet inför en försäljning. Där står det att den inte är pantsatt. Sekreteraren har inte kontrollerat, och uppgiften är fel. Utgå från att inget brott i brottsbalken är begånget.|Oriktiga uppgifter i utdraget är straffbara. Oaktsamhet räcker.|n OI bl
 i2 En bostadsrättsförening har en registrerad ekonomisk plan och alla tillstånd. Den upplåter sina lägenheter.|Kraven är uppfyllda.|Upplåtelsen är tillåten.|hs BE
 i2 En medlem säljer sin bostadsrätt genom en mäklare. Priset är två miljoner kronor mer än vad medlemmen betalade.|Det är tillåtet att sälja sin bostadsrätt.|Reglerna gäller föreningens upplåtelse.|hs ma2
 ? 1 Vad måste finnas innan lägenheterna upplåts med bostadsrätt?|+En registrerad ekonomisk plan|-En mäklare // Det krävs inte.|-Ett lån i banken // Det krävs inte.|-Ett beslut från hyresnämnden // Det krävs inte.
@@ -579,8 +579,8 @@ i2 En medlem säljer sin bostadsrätt genom en mäklare. Priset är två miljone
 = bl|3 och 5 §§
 ! Listan över lägenheterna saknas eller är inte rätt.
 2 Ett bostadsaktiebolag från 1920-talet har tjugo lägenheter. Styrelsen känner till kravet men för ingen lista över vem som har vilken lägenhet.|Styrelsen ska föra en lägenhetsförteckning.|ak2 br n
-2 En äldre bostadsförening, som inte är en bostadsrättsförening, har en lista över lägenheterna. Styrelsen har glömt att skriva in insatserna.|Listan ska visa vad varje ägare har betalat in.|br n BO
-3 Ett bostadsaktiebolag säljer en aktie som hör till en lägenhet. Styrelsen glömmer att lägga avtalet till lägenhetslistan.|Avtalet ska fogas till listan.|n ak2 br
+2 En äldre bostadsförening, som inte är en bostadsrättsförening, har en lista över lägenheterna. Styrelsen vet att insatserna ska stå där men låter bli att skriva in dem.|Listan ska visa vad varje ägare har betalat in.|br n BO
+3 Ett bostadsaktiebolag säljer en aktie som hör till en lägenhet. Styrelsen vet att avtalet ska läggas till lägenhetslistan men låter bli.|Avtalet ska fogas till listan.|n ak2 br
 i2 Ett bostadsaktiebolag har en komplett och aktuell lägenhetslista. Bolaget visar listan för en medlem som ber om ett utdrag.|Listan är rätt.|Styrelsen har gjort det som krävs.|ak2 br
 i2 En villaägare har ingen lista över sina rum. Hen hyr ut ett av rummen och har inte heller skrivit upp det.|Lagen gäller vissa bostadsföreningar och bostadsaktiebolag.|Villaägaren omfattas inte.|br BO
 ? 2 Vad ska listan visa?|+Lägenhetens beteckning|+Ägarens namn|+Insatsen|-Ägarens lön // Den hör inte dit.|-Vilka lån ägaren har hos sina släktingar // De hör inte dit.
@@ -599,7 +599,7 @@ i2 En man känner inte till förbudet, eftersom brevet kom till fel adress. Han 
 = fd|21 och 39 §§
 ! Dödsfallet skulle ha anmälts inom en månad.
 2 Innehavaren av ett fideikommiss dör. Hans dotter har hand om slottet. Hon vet att dödsfallet ska anmälas men väntar ett halvår med att kontakta fideikommissnämnden.|Anmälan ska göras inom en månad.|SB OF n
-2 En advokat sköter ett fideikommiss efter att innehavaren har dött. Advokaten glömmer att anmäla dödsfallet till fideikommissnämnden.|Den som har egendomen i sin vård ska anmäla.|TH n OF
+2 En advokat sköter ett fideikommiss efter att innehavaren har dött. Dödsfallet måste anmälas till fideikommissnämnden inom en månad. Advokaten glömmer det i ett halvår.|Den som har egendomen i sin vård ska anmäla.|TH n OF
 3 En son har hand om ett fideikommiss efter sin mors död. Han anmäler dödsfallet till Skatteverket men inte till fideikommissnämnden, trots att fristen har gått ut.|Anmälan måste göras till rätt myndighet.|n SB OF
 i2 En dotter som har hand om ett fideikommiss anmäler innehavarens dödsfall till fideikommissnämnden efter två veckor.|Anmälan görs i tid.|Hon har gjort det som krävs.|SB OF
 i2 En man ärver ett vanligt hus efter sin far. Han anmäler inget till fideikommissnämnden.|Huset är inget fideikommiss.|Skyldigheten gäller bara fideikommiss.|SB OF
@@ -610,8 +610,8 @@ i2 En man ärver ett vanligt hus efter sin far. Han anmäler inget till fideikom
 ! Djuren betar med uppsåt i strid med lagen.
 2 En bonde får bara släppa ut femton kor på gemensam betesmark. Hen släpper medvetet ut sextio. Gården kan inte föda så många på vintern.|Det finns en gräns för hur många djur man får släppa ut.|EF DJ n
 2 I ett område är det förbjudet att låta getter beta på ohägnad mark för att den nya skogen ska växa. En man släpper ut sina getter där med avsikt.|Betesförbudet har överträtts med uppsåt.|SG n DJ
-3 Efter en betesreglering måste marken vara inhägnad för att få användas till bete. En kvinna vet det men låter sina kor beta där utan stängsel.|Kravet på stängsel gäller även på den egna marken.|n EF AK
-i2 En bondes kor går sönder ett stängsel på natten och betar hos grannen. Stängslet var helt och kontrollerat samma dag. Bonden hämtar dem genast.|Bonden har varken haft uppsåt eller varit försumlig.|Bonden släppte inte ut dem med avsikt.|EF SG
+3 Efter en betesreglering måste marken vara inhägnad för att få användas till bete. En kvinna vet det men låter sina kor beta på sin egen mark där utan stängsel.|Kravet på stängsel gäller även på den egna marken.|n EF AK
+i2 En bondes kor går sönder ett stängsel på natten och betar hos grannen. Stängslet var välskött och kontrollerat samma dag, och ett fallande träd knäckte det. Bonden hämtar dem genast.|Bonden har varken haft uppsåt eller varit försumlig.|Bonden släppte inte ut dem med avsikt.|EF SG
 i2 En bonde låter sina kor beta på den egna inhägnade åkern. Grannen är arg över ljudet och har bett bonden att flytta djuren.|Betet är tillåtet.|Marken är inhägnad.|DJ EF
 ? 2 Vad handlar lagen om ägofred om?|+Betande djur och stängsel|-Jakt på vilda djur // Lagen gäller bete och stängsel.|-Köp av jordbruksmark // Lagen gäller bete och stängsel.|-Vård av sjuka djur // Lagen gäller bete och stängsel.
 ? 1 Vilken skuld krävs när någon med betande djur bryter mot den tillåtna betesmängden?|+Uppsåt|-Oaktsamhet // Den räcker inte för just det brottet.|-Grov oaktsamhet // Den räcker inte för just det brottet.|-Ingen, det räcker att regeln har brutits // Brottet kräver uppsåt.

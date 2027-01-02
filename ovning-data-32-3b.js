@@ -39,24 +39,24 @@ window.BK_FRAGOR32(String.raw`
 ! Informationen är hemlig och kan påverka priset, och den används för att handla eller ge råd.
 1 En jurist läser i ett hemligt avtal att ett börsbolag ska köpas upp. Hen köper aktier samma kväll och tjänar 90 000 kronor. Utgå från att brottet inte är grovt.|Juristen handlar med hjälp av insiderinformation.|io mm n
 2 En läkare på ett läkemedelsbolag vet att en ny medicin har misslyckats. Hen säljer alla sina aktier innan nyheten kommer ut. Utgå från att brottet inte är grovt.|Även den som undviker en förlust kan göra sig skyldig till brottet.|n ig mm
-2 En ekonomiassistent vet att börsbolaget har förlorat en stor kund. Hen säger till sin kusin: ”Sälj dina aktier i dag.” Utgå från att brottet inte är grovt. Frågan gäller uppmaningen.|Även den som uppmanar någon att sälja kan dömas.|n io mm
+2 En ekonomiassistent vet att börsbolaget har förlorat sin största kund. Det är hemligt och kommer att sänka priset tydligt. Hen säger till sin kusin: ”Sälj dina aktier i dag.” Utgå från att brottet inte är grovt. Frågan gäller uppmaningen.|Även den som uppmanar någon att sälja kan dömas.|n io mm
 3 En man får rådet att köpa aktier av en vän i ett börsbolags ledning. Han förstår att rådet bygger på en hemlig rapport och köper. Utgå från att brottet inte är grovt. Frågan gäller mannen.|Den som följer ett sådant råd kan också dömas.|n io HA
 i2 En kvinna läser i tidningen att ett börsbolag går bra. Hon köper aktier. Nästa dag stiger priset med 30 procent, och hon säljer med vinst.|Informationen är offentlig.|Det är ingen insiderinformation.|mm io
 i2 En anställd i ett börsbolag vet om hemliga dåliga nyheter. Hen köper ändå aktier, vilket hen förlorar på.|När priset sannolikt skulle sjunka av informationen är ett köp inte straffbart.|Köpet går åt motsatt håll mot informationen.|ig mm
-? 2 Vad är insiderinformation?|+Information som inte är offentlig|+Information som kan påverka priset märkbart|-Allt som står i tidningen // Det är offentligt.|-En gissning om framtida priser // Den bygger inte på hemliga uppgifter.
+? 2 Vad kännetecknar insiderinformation?|+Information som inte är offentlig|+Information som kan påverka priset märkbart|-Allt som står i tidningen // Det är offentligt.|-En gissning om framtida priser // Den bygger inte på hemliga uppgifter.
 ? 1 Vilket straff har brottet?|+Fängelse i högst två år|-Bara böter // Brottet ger fängelse.|-Fängelse i lägst ett år // Det gäller grovt brott.|-Inget straff // Brottet är straffbart.
 = ig|2 kap. 1 § tredje stycket
 ! Vinsten, ställningen eller andra omständigheter gör brottet grovt.
-2 En ekonomichef på ett stort börsbolag köper aktier i smyg före varje rapport i fem år. Hen tjänar 12 miljoner kronor.|Ställningen, tiden och vinsten talar för grovt brott.|ib mg n
+2 En ekonomichef på ett stort börsbolag köper i fem år aktier i smyg när hen vet att nästa rapport blir oväntat bra. Hen tjänar 12 miljoner kronor.|Ställningen, tiden och vinsten talar för grovt brott.|ib mg n
 2 En investmentbankir använder hemliga uppgifter om tio uppköp. Hen köper aktier genom konton i släktingars namn och tjänar 30 miljoner.|Brottet är planerat och vinsten är mycket stor.|ib io n
-3 En ledamot i fyra börsbolags styrelser byter hemliga tips med andra. Alla handlar och tjänar stora belopp i flera år. Frågan gäller ledamotens egna affärer.|En hög ställning utnyttjas systematiskt.|ib mg io
-2 En revisor läser hemliga bokslut från tolv börsbolag. Under fyra år handlar hen genom ett bolag i skatteparadis och tjänar 18 miljoner kronor.|Det är systematiskt och ger mycket stor vinst.|ib mg n
+3 En ledamot i fyra börsbolags styrelser byter hemliga uppgifter om kommande rapporter med andra. Uppgifterna påverkar priset tydligt. Alla handlar och tjänar stora belopp i flera år. Frågan gäller ledamotens egna affärer.|En hög ställning utnyttjas systematiskt.|ib mg io
+2 En revisor läser tolv börsbolags bokslut innan de blir offentliga. Under fyra år handlar hen med just de aktierna genom ett bolag i skatteparadis och tjänar 18 miljoner kronor.|Det är systematiskt och ger mycket stor vinst.|ib mg n
 i2 En VD köper aktier i sitt börsbolag för 20 miljoner kronor efter att all viktig information har blivit offentlig.|Köpet bygger inte på hemlig information.|Informationen är känd för alla.|ib mm
 ? 2 Vilka omständigheter talar för grovt brott?|+Gärningsmannens höga ställning|+Stor vinst|-Att affären görs i mobilen // Sättet att handla saknar betydelse.|-Att bolaget är utländskt // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst ett år och högst sex år|-Böter // Brottet ger fängelse.|-Fängelse i högst två år // Det gäller normalfallet.|-Fängelse i lägst sex år // Sex år är det högsta straffet.
 = io|2 kap. 3 §
 ! Informationen förs vidare utan att det hör till arbetet.
-1 En kommunikatör på ett börsbolag skriver till en vän att bolaget ska byta VD i morgon. Nyheten är hemlig och kan påverka priset. Vännen gör ingen affär.|Insiderinformation röjs utan att det hör till arbetet.|ib fh n
+1 En kommunikatör på ett börsbolag skriver till en vän att bolaget ska byta VD i morgon. Nyheten är hemlig och kommer att påverka priset tydligt. Vännen gör ingen affär.|Insiderinformation röjs utan att det hör till arbetet.|ib fh n
 2 En revisor berättar för sin fru att ett börsbolag snart går i konkurs. Ingen annan vet det, och revisorn ber henne att vara tyst.|Det räcker att informationen berättas för en enda person.|n ib mm
 2 En kvinna får en uppmaning att köpa aktier av en insider. Hon förstår att den bygger på hemlig information och skickar den vidare till tio vänner. Frågan gäller att hon skickar den vidare.|Även den som för en sådan uppmaning vidare kan dömas.|n mm ib
 3 En anställd på ett börsbolag skryter i en podd om en hemlig order. Podden har bara tolv lyssnare i en sluten grupp. Informationen kan påverka priset och blir inte allmänt känd.|Informationen har röjts utan att alla har fått den.|n mm ib
@@ -66,7 +66,7 @@ i2 Ett börsbolag skickar ut ett pressmeddelande så att alla får nyheten samti
 ? 1 När är det tillåtet att berätta?|+När det är ett normalt led i arbetet|-När mottagaren är en nära vän // Det räcker inte.|-När mottagaren lovar att vara tyst // Det räcker inte.|-När informationen snart ändå blir offentlig // Den är hemlig tills dess.
 = mm|2 kap. 4 §
 ! Marknaden får falska eller vilseledande signaler.
-1 En man äger aktier i ett litet börsbolag. Han skriver på nätet att bolaget har hittat guld, fast det är påhittat. Han vill höja priset, och det stiger. Utgå från att brottet inte är grovt. Frågan gäller påverkan på marknaden.|Falsk information ger vilseledande signaler.|ib SV n
+1 En man äger aktier i ett litet börsbolag. Han skriver på nätet att bolaget har hittat guld, fast det är påhittat. Han vill höja priset, och det stiger. Utgå från att brottet inte är grovt. Frågan gäller lagen om straff för marknadsmissbruk.|Falsk information ger vilseledande signaler.|ib SV n
 2 En daghandlare lägger stora köporder på en aktie som hen tänker ta bort efter några sekunder. Andra tror att många vill köpa. Utgå från att brottet inte är grovt.|Ordern ger en falsk bild av efterfrågan.|ib n io
 2 Två vänner säljer samma aktie fram och tillbaka till varandra för att handeln ska se livlig ut. Utgå från att brottet inte är grovt.|Affärerna ger falska signaler.|ib BE n
 3 En bankanställd lämnar fel siffror till ett referensvärde som styr räntor. Hen gör det för att banken ska tjäna pengar. Utgå från att brottet inte är grovt. Frågan gäller påverkan på referensvärdet.|Även manipulation av ett referensvärde omfattas.|TH io n
@@ -86,7 +86,7 @@ i2 En stor investerare säljer alla sina aktier på en gång eftersom hen behöv
 ## lagen med bestämmelser om ingripande mot marknadsmissbruk vid handel med grossistenergiprodukter
 = ei|3 §
 ! Det är insiderhandel på marknaden för el och gas.
-2 En ingenjör vet att en kabel till Finland ska stängas av och att det är hemligt. Hen köper elterminer i grossistledet för att tjäna pengar. Utgå från att brottet inte är grovt.|Hen handlar med uppsåt och hjälp av insiderinformation om el.|ib er n
+2 En ingenjör vet att en kabel till Finland ska stängas av och att det är hemligt. Hen köper el i grossistledet för leverans nästa dag för att tjäna pengar. Utgå från att brottet inte är grovt.|Hen handlar med uppsåt och hjälp av insiderinformation om el.|ib er n
 2 En chef på ett gasbolag får ett hemligt besked om ett stort läckage. Hen säljer gaskontrakt i grossistledet innan andra får veta det. Utgå från att brottet varken är ringa eller grovt.|Även gas omfattas.|ib ep n
 3 En handlare vet att ett kärnkraftverk startar tidigare än marknaden tror. Uppgiften är hemlig. Hen säljer elkontrakt i grossistledet för sin arbetsgivares räkning. Utgå från att brottet varken är ringa eller grovt.|Även handel för någon annan omfattas.|n er eo
 2 En turbintekniker får veta att ett stort vattenkraftverk stannar i morgon. Ingen annan vet det. Hen köper elkontrakt i grossistledet samma kväll. Utgå från att brottet inte är grovt.|Hen handlar på hemlig information.|ib er n
@@ -96,19 +96,19 @@ i2 En familj byter elavtal eftersom vintern blir kall. Det nya avtalet är billi
 ? 1 Vilket straff har normalfallet?|+Fängelse i högst två år|-Bara böter // Brottet ger fängelse.|-Fängelse i lägst sex månader // Det gäller grovt brott.|-Inget straff // Brottet är straffbart.
 = eg|3 §
 ! Insiderhandeln med energi är grov.
-2 En handelschef på ett elbolag använder hemliga uppgifter om avstängningar i fyra år. Hen köper elterminer i grossistledet och tjänar 40 miljoner.|Ställningen, tiden och vinsten talar för grovt brott.|ei ig n
+2 En handelschef på ett elbolag använder hemliga uppgifter om avstängningar i fyra år. Hen köper el i grossistledet för leverans nästa dag och tjänar 40 miljoner.|Ställningen, tiden och vinsten talar för grovt brott.|ei ig n
 2 En ledare för ett gasnät skapar tre bolag i smyg. De köper gaskontrakt i grossistledet varje gång hen får hemlig information. Vinsten är enorm.|Brottet är planerat och ger mycket stor vinst.|ei eq n
 3 En konsult får hemliga uppgifter från många kraftverk. Hen säljer elkontrakt i grossistledet i stor skala under en elkris och tjänar mångmiljonbelopp.|Både vinsten och omständigheterna är allvarliga.|ei er n
-2 En driftschef på ett vattenkraftbolag säljer hemliga uppgifter till en handlare. Handlaren köper elkontrakt i grossistledet före varje stopp och tjänar 50 miljoner kronor. Frågan gäller handlaren.|Det gäller systematisk handel och ett mycket stort belopp.|ei ig n
+2 En driftschef på ett vattenkraftbolag säljer hemliga uppgifter till en handlare. Handlaren köper el i grossistledet för leverans nästa dag före varje stopp och tjänar 50 miljoner kronor. Frågan gäller handlaren.|Det gäller systematisk handel och ett mycket stort belopp.|ei ig n
 i2 En elhandlare tjänar 50 miljoner på elterminer genom att studera offentliga väderprognoser.|Informationen är offentlig.|Stor vinst räcker inte när ingen insiderinformation finns.|ei eq
 ? 2 Vilka omständigheter kan göra brottet grovt?|+Gärningsmannens ställning|+Vinsten|-Att elen kommer från vindkraft // Det saknar betydelse.|-Att kontraktet är utländskt // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst sex år|-Böter // Brottet ger fängelse.|-Fängelse i högst två år // Det gäller normalfallet.|-Fängelse i lägst sex år // Sex år är det högsta straffet.
 = eo|4 §
 ! Handlaren borde ha förstått att informationen var hemlig.
 2 En nyanställd handlare får ett mejl om ett stopp i ett kraftverk. Hen läser inte att det är märkt ”internt” och köper elkontrakt i grossistledet för två miljoner kronor.|Handeln sker av oaktsamhet.|ei er n
-2 En handlare hör två chefer tala om ett gasläckage. Hen tror att det redan är offentligt men kontrollerar inte och säljer gaskontrakt i grossistledet för tre miljoner kronor.|Handlaren borde ha kontrollerat.|n ei es
-3 En handlare använder en intern prognos och köper elkontrakt i grossistledet för fem miljoner kronor. Den innehåller en hemlig uppgift, vilket framgår på sista sidan. Hen läser aldrig den sidan.|Den som arbetar med sådana uppgifter måste läsa noga.|n ei ep
-2 En elhandlare får ett dokument utskrivet av en vikarie. Det står ”ej offentligt” längst ner, men hen bläddrar inte så långt. Hen köper el i grossistledet för en miljon kronor samma timme.|Hen borde ha sett att uppgiften var hemlig.|ei er n
+2 En handlare hör två chefer tala om ett gasläckage. Läckaget är hemligt och kommer att höja priset. Hen tror att det redan är offentligt men kontrollerar inte och köper gas för leverans nästa dag i grossistledet för tre miljoner kronor.|Handlaren borde ha kontrollerat.|n ei es
+3 En handlare använder en intern prognos om ett kommande stopp och köper el i grossistledet för fem miljoner kronor. På sista sidan står det att uppgiften om stoppet är hemlig. Hen läser aldrig den sidan.|Den som arbetar med sådana uppgifter måste läsa noga.|n ei ep
+2 En elhandlare får ett dokument om att ett stort kraftverk ska stängas. Det står ”ej offentligt” längst ner, men hen bläddrar inte så långt. Hen köper el i grossistledet för en miljon kronor samma timme.|Hen borde ha sett att uppgiften var hemlig.|ei er n
 i2 En handlare kontrollerar på den officiella sidan att stoppet är offentligt och köper sedan elkontrakt.|Handlaren har kontrollerat informationen.|Den är offentlig.|ei es
 i2 En ny handlare köper el i grossistledet för 300 kronor. En intern uppgift låg gömd i en lång bilaga, och hen missade den. Hen säger till direkt när hen ser det.|Beloppet är mycket litet och misstaget lätt att förstå, så det oaktsamma fallet är ringa.|Det döms inte till ansvar i ringa fall.|ei es
 ? 2 Vad skiljer brottet från uppsåtlig insiderhandel?|+Här räcker oaktsamhet|-Här krävs det större vinst // Det krävs inte.|-Här gäller det aktier // Det gäller el och gas.|-Här är straffet strängare // Straffet är lägre.
@@ -155,9 +155,9 @@ i2 En elhandlare skriver fel siffra i ett litet bud i grossistledet. Hen upptäc
 = et|8 och 10 §§
 ! Rapporten har inte lämnats eller har avslöjats.
 2 En chef på en elbörs ser tydliga tecken på insiderhandel. Hen vet att den ska rapporteras men låter bli för att behålla kunden.|Den som yrkesmässigt ordnar handeln ska rapportera misstankar.|SY er n
-2 En elmäklare har rapporterat en kund till myndigheten. Hen skriver sedan till kundens konkurrent och berättar om rapporten.|Det är förbjudet att avslöja rapporten även för utomstående.|n bk er
-3 En gasbörs stänger av sitt system för att upptäcka misstänkta affärer. Ledningen har varnats flera gånger om att misstankar då inte rapporteras, men bryr sig inte.|Det är minst grovt oaktsamt att strunta i varningarna.|n eo vp
-2 En övervakare på en gasbörs ser samma misstänkta order varje morgon i en månad. Hen säger till kollegan att det är skönast att inte lägga sig i.|Misstänkta affärer ska rapporteras.|SY er n
+2 En elmäklare har rapporterat en kund till myndigheten för misstänkta affärer. Hen skriver sedan till kundens konkurrent och berättar om rapporten.|Det är förbjudet att avslöja rapporten även för utomstående.|n bk er
+3 En gasbörs stänger av sitt system för att upptäcka misstänkta affärer. Ledningen har varnats flera gånger om att misstankar då inte rapporteras, och tre tydliga fall har redan missats, men bryr sig inte.|Det är minst grovt oaktsamt att strunta i varningarna.|n eo vp
+2 En övervakare på en gasbörs ansvarar för att rapportera misstänkta affärer. Hen ser samma misstänkta order varje morgon i en månad. Hen rapporterar inget och säger till kollegan att det är skönast så.|Misstänkta affärer ska rapporteras.|SY er n
 i2 En elbörs rapporterar en misstänkt affär och säger inget till kunden. Kunden frågar vad som har hänt, men elbörsen svarar att den inte kan säga något.|Skyldigheten och förbudet följs.|Ingenting har avslöjats.|er vp
 i2 En elbörs granskar en affär noga och finner ingen misstanke. Den rapporterar inget.|Det finns ingen misstanke att rapportera.|Skyldigheten gäller misstänkta fall.|er ei
 ? 2 Vilken skuld krävs?|+Uppsåt eller grov oaktsamhet|-Vanlig oaktsamhet // Den måste vara grov.|-Ingen, det räcker att regeln har brutits // Uppsåt eller grov oaktsamhet krävs.|-Bara uppsåt // Även grov oaktsamhet räcker.
@@ -167,11 +167,11 @@ i2 En elbörs granskar en affär noga och finner ingen misstanke. Den rapportera
 = vp|1 kap. 12–14 §§
 ! Meddelandeförbudet enligt lagen om värdepappersmarknaden har brutits.
 2 Åklagaren har beslutat att ett värdepappersbolag inte får berätta om en utredning. En aktiemäklare på bolaget varnar kunden i ett sms.|Beslutet kallas meddelandeförbud och gäller de anställda.|bk BT n
-2 En styrelseledamot i en börs vet att åklagaren har beslutat om meddelandeförbud. Hen berättar ändå för en journalist om polisens frågor.|Förbudet gäller även styrelsen och utomstående mottagare.|vf n io
+2 En styrelseledamot i en börs vet att åklagaren har beslutat om meddelandeförbud. Hen berättar ändå för en journalist om polisens pågående utredning.|Förbudet gäller även styrelsen och utomstående mottagare.|vf n io
 3 En kund frågar sitt värdepappersbolag om polisen har hört av sig. Mäklaren vet om meddelandeförbudet men svarar: ”Jag får inte svara, men sälj snabbt.” Kunden förstår.|Även en tydlig antydan röjer uppgiften.|n ib bk
 i2 En mäklare på ett värdepappersbolag berättar för kunden om polisens frågor efter att meddelandeförbudet har upphört.|Förbudet gäller inte längre.|Mäklaren bryter inte mot något förbud.|bk vf
 i2 En mäklare på ett värdepappersbolag säger till kunden att hen inte kan diskutera utredningar. Hen avslöjar inget.|Ingenting har röjts.|Svaret är allmänt.|bk vf
-? 2 Vad är ett meddelandeförbud?|+Ett beslut att inte berätta om en utredning eller begärda uppgifter|-Ett förbud att lämna uppgifter till polisen // Uppgifterna ska lämnas.|-Ett beslut som fryser kundens pengar // Det gäller vad man berättar.|-Ett förbud för kunden att handla // Det gäller företaget och dess anställda.
+? 2 Vad är ett meddelandeförbud?|+Ett beslut att inte berätta om en utredning eller om att uppgifter har lämnats till den|-Ett förbud att lämna uppgifter till polisen // Uppgifterna ska lämnas.|-Ett beslut som fryser kundens pengar // Det gäller vad man berättar.|-Ett förbud för kunden att handla // Det gäller företaget och dess anställda.
 ? 1 Vem kan besluta om förbudet?|+En undersökningsledare eller åklagare|-Kunden // Hen kan inte besluta det.|-Mäklarens chef // Hen kan inte besluta det.|-Finansinspektionen // Den beslutar inte om detta förbud.
 ## lagen om värdepappersfonder
 = vf|2 kap. 20–20 b §§
@@ -186,7 +186,7 @@ i2 Ett fondbolag lämnar uppgifter till åklagaren som har begärt dem. Det gäl
 ## lagen om förvaltare av alternativa investeringsfonder
 = al|8 kap. 25–27 §§
 ! Meddelandeförbudet enligt lagen om förvaltare av alternativa investeringsfonder har brutits.
-2 En riskkapitalfond, som är en alternativ investeringsfond, utreds. Förvaltarens jurist vet om meddelandeförbudet men ringer den utredda investeraren.|Förbudet gäller förvaltarens anställda.|vf vp n
+2 En riskkapitalfond, som är en alternativ investeringsfond, utreds. Förvaltarens jurist vet om meddelandeförbudet men ringer och berättar om utredningen för investeraren.|Förbudet gäller förvaltarens anställda.|vf vp n
 2 En styrelseledamot hos en förvaltare av hedgefonder skriver om en pågående utredning i en chatt med vänner. Hen har fått meddelandeförbudet skriftligt.|Förbudet gäller även styrelsen.|n bk vf
 3 En assistent hos en förvaltare av alternativa fonder skickar beslutet om meddelandeförbud till kunden med kommentaren ”det här kom i dag”. Hen vet vad det är.|Kunden får veta att en utredning pågår.|n vp BT
 i2 En assistent hos en förvaltare av alternativa fonder skickar ett vanligt årsbesked till en kund.|Beskedet avslöjar ingen utredning.|Inget hemligt röjs.|vf bk
@@ -197,7 +197,7 @@ i2 En förvaltare av alternativa fonder har fått frågor från polisen, men ing
 = bk|1 kap. 11–13 §§
 ! Meddelandeförbudet för banken har brutits.
 1 En banktjänsteman vet att åklagaren har beslutat om meddelandeförbud. Hen säger till en kund: ”Polisen tittar på ditt konto.”|Bankens anställda får inte avslöja det.|vp BT n
-2 En bankchef struntar i att läsa ett beslut om meddelandeförbud trots tre påminnelser. Hen skickar kunden en kopia av polisens begäran.|Det är grovt oaktsamt att inte läsa beslutet.|n SY vf
+2 En bankchef struntar i att läsa ett beslut om meddelandeförbud trots tre påminnelser. Hen skickar kunden en kopia av brevet om den pågående förundersökningen.|Det är grovt oaktsamt att inte läsa beslutet.|n SY vf
 3 En banktjänsteman vet om meddelandeförbudet och berättar för kundens bror om utredningen. Brodern lovar att inte säga något.|Även brodern är utomstående.|n BT vp
 i2 En banktjänsteman hjälper en kund att byta kort. Hen nämner inte den pågående utredningen.|Ingenting har röjts.|Förbudet hindrar inte vanlig service.|vp vf
 i2 En banktjänsteman berättar för kunden om polisens begäran när tiden för meddelandeförbudet har gått ut.|Förbudet gäller inte längre.|Inget förbud överträds.|vp BT
@@ -208,7 +208,7 @@ i2 En banktjänsteman berättar för kunden om polisens begäran när tiden för
 ! Uppgiften fick inte lämnas till förmånstagaren.
 2 En son ringer till ett försäkringsbolag. Handläggaren läser i bolagets register och berättar att han kommer att få två miljoner när hans pappa dör. Pappan har inte gett sin tillåtelse.|Förmånstagaren får inte få uppgiften.|BT fm n
 2 Ett försäkringsbolag skickar av misstag ett brev till en kvinna om att hon står som förmånstagare i sin väns livförsäkring. Ingen kontrollerade adressen, och uppgiften finns i bolagets register.|Oaktsamhet räcker.|n fm BT
-3 En säljare på ett försäkringsbolag antyder för en man att han ”kan räkna med pengar den dagen hans syster går bort”. Hen har läst det i registret.|Även en tydlig antydan lämnar ut uppgiften.|n fm OT
+3 En säljare på ett försäkringsbolag antyder för en man att han ”får systerns försäkring den dagen hon går bort”. Hen har läst det i registret.|Även en tydlig antydan lämnar ut uppgiften.|n fm OT
 2 En dotter frågar sin mammas försäkringsbolag vem som får pengarna när mamman dör. Handläggaren tittar i registret och svarar: ”Det är du.” Mamman vet inget om samtalet.|Den som ska få pengarna får inte veta det av bolaget.|BT fm n
 i2 En man är död. Försäkringsbolaget meddelar hans dotter att hon ska få pengar från livförsäkringen.|Försäkringen ska betalas nu, inte i framtiden.|Förmånstagaren måste få veta det för att få pengarna.|BT fm
 i2 En försäkringstagare frågar sitt bolag vem som är förmånstagare i hens egen försäkring och får svar.|Uppgiften lämnas till försäkringstagaren själv.|Mottagaren är inte förmånstagaren.|fm BT
@@ -226,12 +226,12 @@ i2 Ett företag heter ”Trygga cyklar”. Det säljer cykellås. Bolaget sälje
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst ett år // Skalan är bara böter.|-Fängelse i högst två år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
 = fm|19 kap. 46–48 §§
 ! Meddelandeförbudet för försäkringsföretaget har brutits.
-2 Ett försäkringsbolag har lämnat uppgifter till polisen om en misstänkt bilbrand. En skadereglerare vet om meddelandeförbudet men varnar kunden.|Anställda i försäkringsföretag får inte avslöja det.|bk fd n
-2 Vid en grillfest avslöjar en försäkringssäljare att grannen utreds. Säljaren har läst meddelandeförbudet.|Gästerna på festen är utomstående.|n tm BT
-3 En chef på ett försäkringsbolag skriver om en hemlig utredning i ett brev till alla kunder. Hen har fått meddelandeförbudet men har med flit inte öppnat det.|Att medvetet undvika att läsa beslutet är minst grovt oaktsamt.|n kg fd
+2 Ett försäkringsbolag har i tillsynen över sin koncern fått uppgifter om en misstänkt kund och lämnat dem till polisen. En anställd vet om meddelandeförbudet men varnar kunden.|Anställda i försäkringsföretag får inte avslöja det.|bk fd n
+2 Vid en grillfest avslöjar en anställd på ett försäkringsbolag att grannen utreds. Det kom fram i tillsynen över bolagets koncern. Den anställda har läst meddelandeförbudet.|Gästerna på festen är utomstående.|n tm BT
+3 En chef på ett försäkringsbolag skriver om en pågående polisutredning av en kund, som kom fram i tillsynen över koncernen, i ett brev till alla kunder. Hen har fått meddelandeförbudet men har med flit inte öppnat det.|Att medvetet undvika att läsa beslutet är minst grovt oaktsamt.|n kg fd
 i2 Ett försäkringsbolag frågar kunden om mer information efter en brand. En utredning nämns inte.|Frågan är en vanlig del av ärendet.|Inget hemligt röjs.|bk fd
 i2 En anställd på ett försäkringsbolag diskuterar polisens begäran med bolagets jurist, som ska svara på den.|Juristen arbetar med ärendet i bolaget.|Uppgiften röjs inte för kunden eller en utomstående.|bk tm
-? 1 Vilka företag gäller denna bestämmelse?|+Försäkringsföretag|-Banker // De har en egen lag med samma slags förbud.|-Fondbolag // De har en egen lag med samma slags förbud.|-Inkassobolag // De omfattas inte av denna lag.
+? 1 Vilka företag gäller förbudet här?|+Försäkringsföretag|-Banker // De har en egen lag med samma slags förbud.|-Fondbolag // De har en egen lag med samma slags förbud.|-Inkassobolag // De omfattas inte av denna lag.
 ? 2 Hur länge gäller förbudet?|+Under den tid som har bestämts|-Alltid för evigt // Förbudet ska vara tidsbegränsat.|-Tills kunden frågar // En fråga från kunden ändrar inget.|-Alltid i exakt ett år // Tiden bestäms efter syftet.
 ## lagen om tjänstepensionsföretag
 = tn|10 kap. 65 och 66 §§
@@ -246,7 +246,7 @@ i2 En kvinna skriver en skoluppsats om vad en tjänstepensionsförening är. Hon
 ? 2 Vilken skuld krävs?|+Uppsåt eller oaktsamhet|-Bara uppsåt // Även oaktsamhet räcker.|-Bara grov oaktsamhet // Vanlig oaktsamhet räcker.|-Ingen, det räcker att regeln har brutits // Uppsåt eller oaktsamhet krävs.
 = tm|16 kap. 37–39 §§
 ! Meddelandeförbudet för tjänstepensionsföretaget har brutits.
-2 Polisen har begärt uppgifter av ett tjänstepensionsföretag. En kundtjänstmedarbetare vet om meddelandeförbudet men ringer den pensionssparare som utreds.|Anställda i tjänstepensionsföretag får inte avslöja det.|fm bk n
+2 Polisen har begärt uppgifter av ett tjänstepensionsföretag. En kundtjänstmedarbetare vet om meddelandeförbudet men berättar om utredningen för den pensionssparare som utreds.|Anställda i tjänstepensionsföretag får inte avslöja det.|fm bk n
 2 En ledamot i ett tjänstepensionsföretag berättar om en utredning för en affärsvän på golfbanan. Hen har läst meddelandeförbudet.|Förbudet gäller även styrelsen.|n vp fm
 3 En anställd på ett tjänstepensionsföretag vet om meddelandeförbudet. Hen lägger med flit polisens brev så att kunden kan läsa det under ett möte.|Uppgiften kan röjas utan att den anställda säger något.|n BT pp
 i2 Ett tjänstepensionsföretag skickar det vanliga pensionsbeskedet till kunden. Kunden är misstänkt i en utredning, men det står inget om den i brevet.|Beskedet avslöjar ingen utredning.|Inget hemligt röjs.|fm bk
@@ -279,7 +279,7 @@ i2 Ett meddelandeförbud enligt konglomeratlagen hävs av åklagaren. Dagen efte
 ! Meddelandeförbudet för den som arbetar med PEPP har brutits.
 2 En kund sparar i pensionsprodukten PEPP. Polisen utreder kunden. En rådgivare hos PEPP-distributören vet om meddelandeförbudet men skickar en varning.|Anställda hos en distributör av PEPP omfattas.|tm bk n
 2 En tekniker hos ett sparinstitut för PEPP läser om en utredning. Hen har fått meddelandeförbudet men pratar om den med en granne.|Förbudet gäller alla anställda, även tekniker.|n fm tm
-3 En chef hos ett förvaringsinstitut för PEPP svarar kundens fråga om polisen med ett tydligt ”ja, men det har jag inte sagt”. Chefen vet om meddelandeförbudet.|Svaret röjer uppgiften.|n BT vf
+3 En chef hos ett förvaringsinstitut för PEPP får kundens fråga: ”Har ni lämnat uppgifter om mig till polisen?” Chefen svarar: ”Ja, men det har jag inte sagt.” Chefen vet om meddelandeförbudet.|Svaret röjer uppgiften.|n BT vf
 i2 En rådgivare förklarar för en kund hur pensionsprodukten PEPP fungerar. Hen nämner varken myndigheter eller någon annan kund.|Förklaringen avslöjar ingen utredning.|Inget hemligt röjs.|tm bk
 i2 En distributör av PEPP har inte fått något meddelandeförbud. Kunden får en kopia av sina egna uppgifter.|Inget meddelandeförbud finns.|Brottet kräver ett sådant förbud.|tm vf
 ? 1 Vad är PEPP?|+En privat pensionsprodukt som kan användas i flera EU-länder|-Den svenska allmänna pensionen // PEPP är privat och frivilligt.|-En tjänstepension från arbetsgivaren // PEPP är ett eget sparande.|-En försäkring mot arbetslöshet // PEPP är en pensionsprodukt.
@@ -287,7 +287,7 @@ i2 En distributör av PEPP har inte fått något meddelandeförbud. Kunden får 
 ## lagen om clearing och avveckling av betalningar
 = cl|1 kap. 4–6 §§
 ! Meddelandeförbudet för clearingbolaget har brutits.
-2 Ett clearingbolag räknar samman betalningar mellan banker. Polisen utreder en kund. En analytiker på bolaget vet om meddelandeförbudet men berättar för kunden om polisens fråga.|Den som är knuten till clearingbolaget omfattas.|bk vp n
+2 Ett clearingbolag räknar samman betalningar mellan banker. Polisen utreder en kund. En analytiker på bolaget vet om meddelandeförbudet men berättar för kunden att uppgifter om hen har lämnats till polisen.|Den som är knuten till clearingbolaget omfattas.|bk vp n
 2 En tidigare anställd på ett clearingbolag vet att ett meddelandeförbud gäller. Hen berättar om utredningen på sitt nya jobb.|Förbudet gäller även den som har varit knuten till bolaget.|n vc BT
 3 En konsult hos ett clearingbolag har fått meddelandeförbudet. Hen skriver om utredningen i en offentlig blogg utan kundens namn, men alla i branschen förstår vem det är.|Uppgiften röjs för utomstående även utan namn.|n FT vc
 i2 En konsult skriver en artikel om hur ett clearingbolag arbetar i allmänhet. Hen har tidigare arbetat på ett sådant bolag men skriver inget om sina kunder.|Artikeln avslöjar ingen utredning.|Inget hemligt röjs.|bk vc
@@ -298,8 +298,8 @@ i2 Ett clearingbolag genomför dagens betalningar som vanligt, trots en pågåen
 = vc|8 kap. 2 b–5 §§
 ! Meddelandeförbudet för värdepapperscentralen eller institutet har brutits.
 2 En värdepapperscentral har lämnat ut uppgifter om en kunds aktiekonto till polisen. En utvecklare där vet om meddelandeförbudet men berättar för kunden.|Förbudet gäller anställda på värdepapperscentralen.|vp cl n
-2 En ledamot i ett kontoförande institut skickar polisens begäran vidare till en aktieklubb. Hen har läst meddelandeförbudet.|Även styrelseledamöter omfattas.|n bk vp
-3 En anställd på ett kontoförande institut får meddelandeförbudet av sin chef två gånger men lyssnar inte. Hen berättar sedan för kunden om polisens begäran.|Att inte bry sig om varningarna är grovt oaktsamt.|n BT vf
+2 En ledamot i ett kontoförande institut berättar för en aktieklubb att polisen utreder den. Hen har läst meddelandeförbudet.|Även styrelseledamöter omfattas.|n bk vp
+3 En anställd på ett kontoförande institut får meddelandeförbudet av sin chef två gånger men lyssnar inte. Hen berättar sedan för kunden att uppgifter har lämnats till polisen.|Att inte bry sig om varningarna är grovt oaktsamt.|n BT vf
 i2 En värdepapperscentral skickar ett besked om utdelning till alla aktieägare. En av ägarna är misstänkt i en utredning, men det nämns inte.|Beskedet rör ingen utredning.|Inget hemligt röjs.|vp cl
 i2 En anställd på en värdepapperscentral läser meddelandeförbudet och säger inget till någon.|Förbudet följs.|Ingenting har röjts.|vp BT
 ? 1 Vad gör en värdepapperscentral?|+Registrerar vem som äger till exempel aktier|-Trycker sedlar // Det sköter Riksbanken om.|-Ger råd om vilka aktier man ska köpa // Det gör till exempel ett värdepappersbolag.|-Bestämmer priset på aktier // Priset bestäms av handeln.
@@ -309,7 +309,7 @@ i2 En anställd på en värdepapperscentral läser meddelandeförbudet och säge
 ! Meddelandeförbudet för plattformen har brutits.
 2 En plattform för gräsrotsfinansiering har lämnat uppgifter till åklagaren. En säljare där vet om meddelandeförbudet men varnar den som samlar in pengar.|Plattformens anställda får inte avslöja det.|bk BT n
 2 En ägare som sitter i styrelsen för en plattform för gräsrotsfinansiering berättar om en utredning på scen. Hen känner till meddelandeförbudet.|Förbudet gäller även styrelsen.|n pp vp
-3 En moderator på en plattform för gräsrotsfinansiering stänger en insamling och skriver ”på grund av polisens begäran”. Hen vet om meddelandeförbudet.|Meddelandet röjer vad som har hänt.|n FT bk
+3 En moderator på en plattform för gräsrotsfinansiering stänger en insamling och skriver ”vi har lämnat uppgifter till polisen”. Hen vet om meddelandeförbudet.|Meddelandet röjer vad som har hänt.|n FT bk
 i2 En plattform för gräsrotsfinansiering stänger en insamling och skriver att den bryter mot plattformens vanliga regler. Ingen utredning nämns.|Ingen får veta om utredningen.|Inget hemligt röjs.|bk pp
 i2 En plattform för gräsrotsfinansiering berättar öppet hur den skyddar kunders uppgifter.|Det är allmän information.|Ingen utredning avslöjas.|bk BT
 ? 1 Vad är gräsrotsfinansiering?|+Att många personer satsar pengar i ett projekt via en plattform|-Att ett företag lånar av sin bank // Pengarna kommer från många personer.|-Att staten betalar allt // Det är många personer som satsar pengar.|-Att ägaren själv betalar allt // Det är många personer som satsar pengar.
@@ -319,7 +319,7 @@ i2 En plattform för gräsrotsfinansiering berättar öppet hur den skyddar kund
 ! Meddelandeförbudet för holdingföretaget har brutits.
 2 Ett finansiellt holdingföretag äger en bank. En controller i holdingföretaget vet om meddelandeförbudet men skickar en varning till den utredda kunden.|Förbudet gäller holdingföretagets anställda.|bk kg n
 2 En ledamot i ett finansiellt holdingföretag har fått meddelandeförbudet. Hen berättar om utredningen för sin son som är student.|Sonen är utomstående.|n BT kg
-3 En assistent i ett finansiellt holdingföretag har läst meddelandeförbudet. Hen skickar kunden en tom mapp med namnet ”Polisens begäran”.|Namnet på mappen avslöjar utredningen.|n vp bk
+3 En assistent i ett finansiellt holdingföretag har läst meddelandeförbudet. Hen skickar kunden en tom mapp med namnet ”Det vi har lämnat till polisen om dig”.|Namnet på mappen avslöjar utredningen.|n vp bk
 i2 En assistent i ett finansiellt holdingföretag skickar en inbjudan till årsstämman.|Inbjudan rör ingen utredning.|Inget hemligt röjs.|bk kg
 i2 Ett finansiellt holdingföretag ger åklagaren de uppgifter som den har begärt. Uppgifterna gäller en kund, och kunden får inte veta något.|Det är tillåtet.|Förbudet gäller kunden och utomstående.|bk BT
 ? 1 Vad är ett holdingföretag?|+Ett företag som äger andra företag|-Ett företag som håller i andras pengar // Det är inte det som menas.|-Ett företag utan ägare // Det äger andra företag.|-Ett företag som har gått i konkurs // Det äger andra företag.
@@ -328,9 +328,9 @@ i2 Ett finansiellt holdingföretag ger åklagaren de uppgifter som den har begä
 = va|2 kap. 8 §
 ! En valutareglering gäller och har brutits.
 2 I en svår kris har staten infört valutareglering. En man köper dollar för två miljoner fast det är förbjudet utan tillstånd. Utgå från att brottet varken är ringa eller grovt.|Han bryter med uppsåt mot regleringen.|SU PT n
-2 Valutareglering gäller. En kvinna söker tillstånd att skicka pengar utomlands. Hon ljuger med flit om att de ska betala en operation och får tillståndet. Utgå från att brottet varken är ringa eller grovt. Frågan gäller regleringen.|Tillståndet beviljas på grund av en oriktig uppgift.|kr OF n
+2 Valutareglering gäller. En kvinna söker tillstånd att skicka pengar utomlands. Hon ljuger med flit om att de ska betala en operation och får tillståndet, som hon annars inte hade fått. Utgå från att brottet varken är ringa eller grovt. Frågan gäller regleringen.|Tillståndet beviljas på grund av en oriktig uppgift.|kr OF n
 3 Valutareglering gäller. En företagare vet om förbudet att föra ut pengar. Hen låter sin anställda stå som avsändare för att komma runt det. Utgå från att brottet varken är ringa eller grovt. Frågan gäller företagaren.|Det är förbjudet att använda en bulvan för att kringgå förbudet.|n PT ID
-2 Valutareglering gäller. En man packar 400 000 kronor i sedlar i ett däck och kör över gränsen till Danmark. Han vet att utförseln kräver tillstånd. Utgå från att brottet inte är grovt.|Reglerna om utförsel följs inte.|SU PT n
+2 Valutareglering gäller. En man packar 400 000 kronor i sedlar i ett däck och stoppas vid gränsen på väg till Danmark. Han vet att utförseln kräver tillstånd, som han saknar. Utgå från att brottet inte är grovt.|Reglerna om utförsel följs inte.|SU PT n
 i2 Ingen valutareglering gäller. En man växlar 100 000 kronor till euro. Han tar med pengarna till Spanien och berättar inte för någon myndighet.|Brottet kräver att ett beslut om valutareglering gäller.|Det är fritt att växla pengar.|PT SU
 i2 Valutareglering gäller. En turist växlar ett litet belopp som reglerna tillåter.|Beloppet är tillåtet.|Ingen regel överträds.|kr SU
 ? 2 När kan brottet begås?|+Bara när ett beslut om valutareglering gäller|-Alltid när någon växlar pengar // Det krävs en reglering.|-Bara när pengarna kommer från brott // Det krävs inte.|-Bara när någon reser utomlands // Det krävs inte.
@@ -338,9 +338,9 @@ i2 Valutareglering gäller. En turist växlar ett litet belopp som reglerna till
 = vg|2 kap. 9 §
 ! Brottet mot valutaregleringen är grovt.
 2 Valutareglering gäller. En finansman flyttar 900 miljoner kronor till utlandet utan tillstånd genom falska fakturor. Frågan gäller regleringen.|Beloppet är mycket stort.|va PT n
-2 Valutareglering gäller. En grupp använder fyrtio bulvaner för att flytta ut en halv miljard under ett år.|Det är planerat och gäller mycket stora belopp.|va SU n
+2 Valutareglering gäller. En grupp använder fyrtio bulvaner för att under ett år flytta ut en halv miljard, trots att förbudet gäller för pengarna.|Det är planerat och gäller mycket stora belopp.|va SU n
 3 Valutareglering gäller. En bankchef hjälper medvetet hundratals rika kunder att kringgå förbudet så att regleringen nästan slutar att fungera. Frågan gäller bankchefens brott mot regleringen.|Gärningen är av mycket allvarlig art.|va TH n
-2 Valutareglering gäller. En guldhandlare ordnar 200 hemliga flygningar med guld och sedlar för 300 miljoner kronor ur landet.|Det gäller enorma belopp och ett avancerat upplägg.|va PT n
+2 Valutareglering gäller. En guldhandlare ordnar 200 hemliga flygningar med guld och sedlar för 300 miljoner kronor ur landet. Det är förbjudet utan tillstånd, och inget finns.|Det gäller enorma belopp och ett avancerat upplägg.|va PT n
 i2 Valutareglering gäller. Ett företag får tillstånd att betala 800 miljoner för medicin från utlandet.|Betalningen har tillstånd.|Ett stort belopp är inte i sig olagligt.|va kv
 ? 2 Vad kan göra brottet grovt?|+Mycket betydande belopp|+Att gärningen är synnerligen allvarlig|-Att pengarna är i dollar // Valutan saknar betydelse.|-Att mottagaren är en släkting // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i högst två år|-Böter // Grovt brott ger fängelse.|-Böter eller fängelse i högst ett år // Det gäller normalfallet.|-Fängelse i lägst två år // Två år är det högsta straffet.
@@ -349,7 +349,7 @@ i2 Valutareglering gäller. Ett företag får tillstånd att betala 800 miljoner
 2 Riksbanken förelägger ett finansbolag att uppge alla nya lån. VD låter med avsikt bli att svara. Utgå från att brottet varken är ringa eller grovt.|Uppgiften lämnas inte trots skyldigheten.|va OO n
 2 Ett kreditföretag ska enligt Riksbankens föreläggande uppge sina lån till husköp. Chefen ändrar siffran med avsikt. Utgå från att brottet varken är ringa eller grovt.|En oriktig uppgift lämnas med uppsåt.|va BO n
 3 En bank svarar på Riksbankens föreläggande men döljer med avsikt ett dotterbolags lån, som också skulle ha redovisats. Utgå från att brottet varken är ringa eller grovt.|En viktig del saknas, så svaret är oriktigt.|n va OF
-2 Riksbanken förelägger ett inkassobolag att redovisa sina krediter. Ekonomichefen skriver ”inga” fast det finns 3 000. Utgå från att brottet inte är grovt.|Uppgiften är medvetet falsk.|va OO n
+2 Riksbanken förelägger en bank att redovisa sina krediter. Ekonomichefen skriver ”inga” fast det finns 3 000. Utgå från att brottet inte är grovt.|Uppgiften är medvetet falsk.|va OO n
 i2 En bank lämnar alla uppgifter som Riksbanken har krävt. Det tar två veckor, och banken tycker att det är onödigt arbete.|Skyldigheten är uppfylld.|Uppgifterna är riktiga.|va OO
 i2 En privatperson svarar inte på en frivillig enkät om sin ekonomi från Riksbanken.|Brottet gäller finansiella företag som har fått ett föreläggande.|Enkäten är frivillig.|va OO
 ? 1 Vem har begärt uppgiften?|+Riksbanken|-Polisen // Det är Riksbanken.|-Kommunen // Det är Riksbanken.|-Kunden // Det är Riksbanken.

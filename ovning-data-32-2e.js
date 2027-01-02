@@ -37,23 +37,23 @@ i2 En pilot har tagit en medicin med ett narkotiskt ämne enligt läkarens ordin
 2 En flygledare med 0,6 promille ger två plan samma höjd. De är nära att krocka.|Uppgiften har utförts så att det uppstår påtaglig fara.|fy vf n
 3 En drönarpilot har tagit en stor mängd narkotika och ser syner. Hen styr en tung drönare över ett villaområde. Frågan gäller påverkan.|Hen är avsevärt påverkad av annat medel.|fy NA lt
 2 En kapten på ett passagerarplan dricker vin i pausrummet och flyger sedan med 1,5 promille. Andrepiloten märker det först efter landning.|Hen är mycket berusad och ansvarar för många liv.|fy lf n
-i2 En pilot har 0,0 promille men är mycket trött och landar snett. Ingen skadas. Hen hade sovit tre timmar och borde ha sagt ifrån.|Flygfylleri kräver påverkan av alkohol eller andra medel.|Piloten är inte påverkad av något medel.|fy ov
+i2 En pilot har 0,0 promille men är mycket trött och landar snett. Ingen skadas. Hen hade sovit tre timmar och borde ha sagt ifrån. Frågan gäller bara att flyga påverkad.|Flygfylleri kräver påverkan av alkohol eller andra medel.|Piloten är inte påverkad av något medel.|fy ov
 ? 2 Vad ska särskilt beaktas när det bedöms om brottet är grovt?|+Minst 1,0 promille i blodet|+Avsevärd påverkan|+Påtaglig fara för flygsäkerheten|-Att piloten saknar certifikat // Det är ett annat brott.|-Att planet var gammalt // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i högst två år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst sex månader // Det gäller när brottet inte är grovt.|-Fängelse i lägst två år // Två år är det högsta straffet.
 = vf|13 kap. 1 §
 ! Andra har utsatts för fara.
-1 En man låter sin drönare dyka mot badgäster på en strand för att skrämma dem. Den passerar en meter över deras huvuden. Utgå från att brottet inte är grovt.|Flygningen utsätter andras liv för fara.|lt MI n
+1 En man låter sin drönare dyka mot badgäster på en strand för att skrämma dem. Den är tung, och propellrarna är centimeter från att träffa en mans huvud. Utgå från att brottet inte är grovt.|Flygningen utsätter andras liv för fara.|lt MI n
 2 En pilot gör låga svängar över en by för att vinka till sin syster. Planet är nära att slå i en skorsten. Utgå från att brottet inte är grovt.|Både människor och egendom utsätts för fara.|eu gv n
 2 En person läser att drönaren inte klarar hård vind. Hen chansar ändå, flyger intill en motorväg och tappar kontrollen. Drönaren faller ner mellan bilarna. Ingen skadas. Utgå från att brottet inte är grovt.|Oaktsamhet räcker.|n VT lt
-3 En observatör ska varna när folk närmar sig drönaren. Hen spelar på mobilen. En löpare är nära att träffas. Frågan gäller observatören. Utgå från att brottet inte är grovt.|Även observatören kan dömas när uppgiften sköts så att fara uppstår.|n ov lt
+3 En observatör ska varna när folk närmar sig drönaren. Hen spelar på mobilen. En löpare är centimeter från att få den tunga drönaren i huvudet. Frågan gäller observatören. Utgå från att brottet inte är grovt.|Även observatören kan dömas när uppgiften sköts så att fara uppstår.|n ov lt
 2 En pilot glömmer att titta efter annan trafik före start och svänger ut framför ett landande plan. De missar varandra med några meter.|Hen är oaktsam på ett farligt sätt.|lt MI n
 i2 En person flyger en liten drönare över sin egen åker. Ingen annan är i närheten, och ingen egendom kan skadas. Alla regler följs.|Brottet kräver fara för andra.|Ingen annan utsätts för fara.|lt gv
-? 2 Vad måste utsättas för fara?|+Andras liv|+Andras egendom|-Bara förarens eget liv // Det är andras liv som skyddas.|-Bara den egna drönaren // Den tillhör föraren.
+? 2 Vad räcker det att utsätta för fara?|+Andras liv|+Andras egendom|-Bara förarens eget liv // Det är andras liv som skyddas.|-Bara den egna drönaren // Den tillhör föraren.
 ? 1 Måste någon ha skadats?|+Nej, det räcker med fara|-Ja, minst en person // Det räcker med fara.|-Ja, eller så måste planet ha störtat // Det räcker med fara.|-Ja, annars är det försök // Brottet är fullbordat när faran finns.
 = gv|13 kap. 1 §
 ! Risktagandet är allvarligt.
 2 En pilot tävlar med en vän om vem som kan flyga lägst över en full läktare. De vet att ett enda misstag kan döda många.|Det är ett medvetet och allvarligt risktagande.|vf gy n
-2 En man riktar sin tunga drönare mot fören på en ambulanshelikopter som ska landa. Han tycker att det är spännande att se om den viker undan.|Han visar uppenbar likgiltighet för andras liv.|vf SA n
+2 En man riktar sin tunga drönare mot fören på en ambulanshelikopter som ska landa. Den missar rotorn med några meter. Han tycker att det är spännande att se om den viker undan.|Han visar uppenbar likgiltighet för andras liv.|vf SA n
 3 En flyginstruktör stänger av båda motorerna på låg höjd över en stad för att skrämma sin elev. Hen vet att planet kan störta mot husen.|Risken är stor och medveten och gäller många människor.|vf lf n
 3 En drönarpilot får tre varningar om att brandflyget är på väg. Hen fortsätter att filma i röken på planens höjd. Ett plan med två piloter väjer i sista sekunden och måste avbryta vattenbombningen.|Att fortsätta trots varningarna visar likgiltighet för andras liv.|lt vf n
 2 En man flyger sin tunga drönare rakt in i landningsbanans ljus för att filma ett stort plan framifrån. Piloten får väja med 180 personer ombord.|Det är ett medvetet och mycket farligt risktagande.|vf gy n
@@ -75,19 +75,19 @@ i2 En passagerare frågar artigt varför planet är sent och sätter sig när he
 ! Den som tjänstgör ombord måste följa befälhavarens order.
 2 Befälhavaren beordrar en steward att stanna kvar vid nödutgången under landningen. Stewarden hör ordern men går och sätter sig längst bak för att vila.|Hen tjänstgör ombord och följer med uppsåt inte ordern.|lf fy n
 2 En styrman får order av befälhavaren att läsa checklistan högt. Hen säger att det är löjligt och låter bli.|Även en styrman ska följa befälhavarens order.|vf lf n
-3 En kabinanställd får order att sluta servera på grund av turbulens. Hen fortsätter för att sälja mer.|Att fortsätta med något förbjudet är också att inte följa ordern.|lf n vf
+3 En kabinanställd får befälhavarens order att sluta servera på grund av turbulens. Hen fortsätter för att sälja mer.|Att fortsätta med något förbjudet är också att inte följa ordern.|lf n vf
 3 En färdmekaniker vägrar att mäta bränslet fast befälhavaren kräver det. Hen säger att det redan är gjort, vilket inte är sant.|Hen vet om ordern och följer den inte.|BF lf n
-i2 En passagerare vägrar att fälla upp sitt bord när befälhavaren har bestämt det. Frågan gäller bara brottet om order i tjänst ombord. Passageraren hade inte uppfattat uppmaningen, eftersom ljudet var trasigt.|Passageraren tjänstgör inte ombord och hade inte hört uppmaningen.|Brottet gäller den som tjänstgör ombord.|lf vf
+i2 En passagerare fäller inte upp sitt bord när befälhavaren har bestämt det. Frågan gäller bara brottet om order i tjänst ombord. Passageraren hade inte uppfattat uppmaningen, eftersom ljudet var trasigt.|Passageraren tjänstgör inte ombord och hade inte hört uppmaningen.|Brottet gäller den som tjänstgör ombord.|lf vf
 i2 En steward missförstår befälhavarens order på grund av brus i hörluren och gör fel sak.|Brottet kräver uppsåt.|Stewarden försökte följa ordern.|lf fy
 ? 1 Vem kan begå brottet?|+Den som tjänstgör ombord|-Passageraren // För passagerare finns en annan regel.|-Flygledaren i tornet // Hen tjänstgör inte ombord.|-Mekanikern i hangaren // Hen tjänstgör inte ombord.
 ? 1 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Det krävs uppsåt.|-Grov oaktsamhet // Det krävs uppsåt.|-Ingen, det räcker att regeln har brutits // Det krävs uppsåt.
 = ul|13 kap. 5 §
 ! EU:s krav på licens eller tillstånd följs inte.
-2 Ett bolag säljer biljetter till flygningar mellan två öar. Det har inte den operativa licens som krävs. Chefen vet det.|Lufttransport mot betalning kräver operativ licens.|eu lf n
+2 En privatpilot skjutsar turister till en golfbana i sitt lilla plan för 3 000 kronor per person. Hen gör det varje helg och vet att det behövs en operativ licens för sådan trafik, men hen har ingen.|Lufttransport mot betalning kräver operativ licens.|eu lf n
 2 Ett flygbolag har förlorat sin operativa licens. Ledningen vet det men låter planen flyga med bokade gäster i en vecka till.|Licensen måste gälla när transporten utförs.|ob n bt
 2 Ett flygbolag börjar flyga på en linje med allmän trafikplikt. Ett annat bolag har ensamrätt på linjen. Chefen har inte kontrollerat det.|Oaktsamhet räcker.|n eu BE
 3 Ett flygbolag ska enligt EU-förordningens artikel 13 få godkännande innan det hyr in ett plan från ett annat bolag. Det hyr in planet först och söker efteråt.|Godkännandet ska finnas i förväg.|bt n re
-2 En man flyger turister till en glaciär mot 3 000 kronor per person. Han har bara ett privat certifikat och vet att en operativ licens krävs.|Lufttransport mot betalning kräver licens.|eu lf n
+2 En man flyger turister till en glaciär mot 3 000 kronor per person. Han har bara ett privat certifikat och vet att en operativ licens krävs. Frågan gäller licensen för transporterna.|Lufttransport mot betalning kräver licens.|eu lf n
 i2 En pilot tar med två vänner på en privat flygtur. Ingen betalar för transporten.|Det är ingen lufttransport som kräver operativ licens.|Turen är privat.|eu lf
 ? 2 Vad kan brottet gälla?|+Lufttransport utan operativ licens|+Trafik på en linje där någon annan har ensamrätt|-Flygning utan certifikat // Det är ett annat brott i lagen.|-Försenat bagage // Det är inte straffbart där.
 ? 1 Vilken skuld krävs?|+Uppsåt eller oaktsamhet|-Bara uppsåt // Även oaktsamhet räcker.|-Bara grov oaktsamhet // Vanlig oaktsamhet räcker.|-Ingen, det räcker att regeln har brutits // Uppsåt eller oaktsamhet krävs.
@@ -114,11 +114,11 @@ i2 En drönarpilot flyger på en tillåten plats med rätt avstånd och har komp
 ? 2 Vad kan brottet gälla?|+Restriktionsområden|+Zoner för drönare|+Flygvägar|-Flygning utan certifikat // Det är ett brott i luftfartslagen.|-Alkohol hos piloten // Det är flygfylleri enligt luftfartslagen.
 = fp|13 kap. 1 § 7–10
 ! Föreskriften om flygplatsen eller landningen gäller.
-1 En person läser skylten om att föreskrifterna förbjuder tillträde till flygplatsens område. Hen klättrar ändå över staketet för att fotografera plan.|Regler om tillträde till flygplatsen ska följas.|lt TV n
-2 En pilot landar med skidflygplan på en sjö i ett fjällområde där landning är förbjuden. Hen ska fiska och har inte kollat reglerna. Oaktsamheten är inte ringa.|Landningsförbudet gäller. Oaktsamhet räcker.|n lt tk
+1 En person läser skylten om att föreskrifterna förbjuder tillträde till flygplatsens område. Hen klättrar ändå över staketet för att fotografera plan. Utgå från att inget brott i brottsbalken är begånget.|Regler om tillträde till flygplatsen ska följas.|lt TV n
+2 En ägare av ett litet skidflygplan tar med sin familj till en fjällsjö för att fiska och ställer ned planet på isen. Transportstyrelsen har förbjudit landning där. Hen har inte kollat reglerna, och oaktsamheten är inte ringa.|Landningsförbudet gäller. Oaktsamhet räcker.|n lt tk
 2 En chef för en flygplats låter bli att röja snön som föreskrifterna kräver. Chefen vet om kravet.|Föreskrifter om drift av flygplatser ska följas.|lf n vf
-3 En resenär går in i en del av flygplatsen som bara personal får gå in i enligt föreskrifterna. Hen har läst skylten men vill ta en genväg.|Föreskrifterna om ordning och tillträde gäller.|EF n lf
-2 En man kör sin moped över en startbana för att slippa en omväg. Han har sett skylten om att föreskrifterna för flygplatsen förbjuder det.|Man får inte vara på startbanan utan tillstånd.|lt TV n
+3 En resenär går in i en del av flygplatsen som bara personal får gå in i enligt föreskrifterna. Hen har läst skylten men vill ta en genväg. Utgå från att inget brott i brottsbalken är begånget.|Föreskrifterna om ordning och tillträde gäller.|EF n lf
+2 En man kör sin moped över en startbana för att slippa en omväg. Han har sett skylten om att föreskrifterna för flygplatsen förbjuder det. Utgå från att inget brott i brottsbalken är begånget.|Man får inte vara på startbanan utan tillstånd.|lt TV n
 i2 En helikopterpilot landar i ett område med landningsförbud för att rädda en svårt skadad vandrare. Föreskriften tillåter landning vid räddning.|Undantaget för räddning gäller.|Landningen är tillåten.|lt vf
 ? 2 Vad kan brottet gälla?|+Landningsförbud|+Tillträde till flygplatser|+Drift och underhåll av flygplatser|-Flygbolagets licens // Den regleras i luftfartslagen.|-Pilotens arbetstid // Den regleras på annat håll.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst sex månader // Skalan är bara böter.|-Fängelse i högst ett år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
@@ -127,7 +127,7 @@ i2 En helikopterpilot landar i ett område med landningsförbud för att rädda 
 1 En pilot har lämnat sitt giltiga flygcertifikat hemma. Hen kommer på det före avgång men flyger ändå. Föreskrifterna kräver att det är med.|Besättningen ska ha med sig certifikatet.|lf ob n
 2 En fotograf anlitas för att ta bilder från luften. Hen hyr ut sitt plan i strid med Transportstyrelsens föreskrifter om uthyrning och känner till reglerna.|Föreskrifterna om in- och uthyrning ska följas.|ul eu n
 2 Ett flygbolag är med om en allvarlig händelse i luften. Chefen vet att den måste rapporteras men bestämmer att det inte ska göras.|Händelser som omfattas ska rapporteras.|lt n ob
-3 En pilot sover bara tre timmar mellan två pass. Transportstyrelsens föreskrifter om vilotid kräver mer. Hen har inte räknat efter, och oaktsamheten är inte ringa.|Föreskrifter om vilotid gäller den som har uppgifter ombord.|n fa fy
+3 En pilot har bara fem timmar ledigt mellan två pass och flyger sedan. Transportstyrelsens föreskrifter om vilotid kräver mer. Hen har inte räknat efter, och oaktsamheten är inte ringa.|Föreskrifter om vilotid gäller den som har uppgifter ombord.|n fa fy
 2 En instruktör leder flygträning i en simulator på marken. Hens behörighet gick ut förra månaden. Hen vet att föreskrifterna kräver en giltig behörighet.|Kravet på giltig behörighet följs inte.|lf ob n
 i2 En pilot rapporterar en händelse i rätt tid, men myndighetens system tappar bort rapporten.|Piloten har fullgjort sin skyldighet.|Rapporten lämnades i rätt tid.|ob lt
 ? 2 Vad kan brottet gälla?|+Flygcertifikat som inte medförs|+Rapportering av händelser|+Transport av visst gods|-Landning på förbjuden plats // Det är ett annat brott.|-Flygning inom en zon där drönare är förbjudna // Det är ett annat brott.
@@ -136,7 +136,7 @@ i2 En pilot rapporterar en händelse i rätt tid, men myndighetens system tappar
 ! Regeln i EU-förordningen gäller direkt.
 2 En pilot flyger rakt in i moln fast planet inte får flyga utan sikt. Hen vet det. Det strider mot EU:s trafikregler för luftfarten. Utgå från att det inte finns något strängare straffbud.|EU:s trafikregler gäller direkt.|vf ob n
 2 Chefen på ett företag låter drönare släppa varor över gator. Hen vet att det strider mot EU:s regler om vad som får släppas från luftfartyg. Utgå från att det inte finns något strängare straffbud.|EU-regeln förbjuder att släppa farliga föremål.|fp SG n
-2 En förare av en stor drönare har inte med sig den handling som EU-förordningen kräver. Hen har inte läst reglerna, och oaktsamheten är inte ringa.|Oaktsamhet räcker.|n re fp
+2 En förare av en stor drönare har inte med sig det kompetensbevis som EU-förordningen kräver. Hen har inte läst reglerna, och oaktsamheten är inte ringa.|Oaktsamhet räcker.|n re fp
 3 Ett flygbolag tar ombord gods som inte får flygas enligt en EU-förordning. Chefen känner till förbudet. Utgå från att det inte finns något strängare straffbud.|Förbud för visst gods finns också i EU-reglerna.|SU ul n
 2 En man flyger en drönare på 200 meters höjd fast EU-reglerna tillåter 120 meter. Att flyga högre kräver tillstånd enligt EU-reglerna. Han har sett det i appen men har inget tillstånd.|EU-regeln om högsta höjd överträds.|vf ob n
 i2 Ett bolag flyger drönare med det tillstånd och den utrustning som EU-reglerna kräver.|Reglerna följs.|Ingen EU-regel har brutits.|lt fp
@@ -157,7 +157,7 @@ i2 En ägare anmäler försäljningen av sitt plan med rätt uppgifter och i rä
 = fa|7 och 9 §§
 ! Ett beslut utan vite har inte följts.
 2 Transportstyrelsen förbjuder ett flygbolag att schemalägga kabinpersonal mer än ett visst antal timmar. Beslutet har inget vite. Chefen läser beslutet men ändrar inte schemat.|Chefen bryter mot förbudet.|bt AM n
-2 Ett taxiflygbolag föreläggs utan vite att ge personalen årlig ledighet enligt lagen. Chefen lägger brevet i fel hög.|Oaktsamhet räcker.|n bt vr2
+2 Ett taxiflygbolag föreläggs utan vite att ge personalen årlig ledighet enligt lagen. Chefen lägger brevet i fel hög. Personalen får därför ingen ledighet på hela året.|Oaktsamhet räcker.|n bt vr2
 3 Ett flygbolag följer ett föreläggande utan vite i Stockholm men inte för personalen i Göteborg. Beslutet gäller alla anställda.|Hela beslutet måste följas.|n AM bt
 3 En region har egna piloter och får ett föreläggande utan vite om deras arbetstid. Regionen låter bli att följa det. Frågan gäller den ansvariga chefen.|Ett beslut kan gälla även offentliga arbetsgivare.|TF n bt
 2 Ett flygbolag får ett förbud utan vite mot att ändra scheman samma dag. Chefen fortsätter att ringa in personal på morgonen som förut.|Förbudet följs inte.|bt AM n
@@ -196,10 +196,10 @@ i2 En skolklass släpper upp en ballong med en kamera till 30 kilometers höjd. 
 ~vr3 v21-vagarbetstid-arbetstid-raster|Brottet gäller vägtransportarbete.
 = jf|7 kap. 2 §
 ! Gränsen är passerad.
-1 En lokförare kör ett pendeltåg på stambanan. Ett blåsprov visar 0,3 promille. Resan går bra.|Gränsen är 0,2 promille för den som för tåg.|RA jg n
-2 En lokförare har kokain i blodet under ett pass på stambanan. Hen verkar helt normal. Ingen läkare har skrivit ut ämnet.|Det räcker att det finns narkotika i blodet.|NA jg n
+1 En lokförare kör ett pendeltåg på stambanan. Ett blodprov visar 0,3 promille. Resan går bra.|Gränsen är 0,2 promille för den som för tåg.|RA jg n
+2 En lokförare har kokain i blodet när hen kör ett godståg på stambanan. Hen verkar helt normal. Ingen läkare har skrivit ut ämnet.|Det räcker att det finns narkotika i blodet.|NA jg n
 2 En förare flyttar ett lok några hundra meter på stambanan. Hen har 0,5 promille och kör försiktigt.|Även en kort färd omfattas.|js RA n
-3 En lokförare på stambanan har tagit så många lugnande tabletter att hen har svårt att hålla ögonen öppna. Påverkan är inte avsevärd, och inget farligt händer. Tabletterna är inte narkotika.|Det räcker att föraren är så påverkad att körningen inte är säker.|js n jg
+3 En lokförare på stambanan har tagit så många lugnande tabletter att hen har svårt att hålla ögonen öppna när hen kör. Påverkan är inte avsevärd, och inget farligt händer. Tabletterna är inte narkotika.|Det räcker att föraren är så påverkad att körningen inte är säker.|js n jg
 2 En lokförare på stambanan dricker två starköl på lunchen och kör sedan ett tomt tåg till depån. Provet visar 0,4 promille.|Gränsen för den som kör tåg är 0,2 promille.|RA jg n
 i2 En lokförare dricker ett glas vin på kvällen. Nästa dag kör hen tåg med 0,0 promille och är pigg.|Föraren är inte påverkad när hen kör.|Gränsen är inte passerad.|js RA
 ? 1 Vilken är alkoholgränsen?|+0,2 promille|-0,5 promille // Gränsen är lägre.|-1,0 promille // Det talar för grovt brott.|-2,0 promille // Gränsen är mycket lägre.
@@ -207,9 +207,9 @@ i2 En lokförare dricker ett glas vin på kvällen. Nästa dag kör hen tåg med
 = jg|7 kap. 2 och 3 §§
 ! Fallet är allvarligt.
 1 En lokförare kör ett snabbtåg på stambanan med 1,6 promille. Inget händer.|En promille på minst 1,0 talar för grovt brott.|jf gr n
-2 En lokförare på stambanan är så påverkad av narkotika att hen inte kan svara när tågledningen ringer.|Föraren är avsevärt påverkad.|jf js n
+2 En lokförare på stambanan är så påverkad av narkotika att hen kör förbi en station och inte kan svara när tågledningen ringer.|Föraren är avsevärt påverkad.|jf js n
 2 En lokförare med 0,7 promille kör i 160 på stambanan där gränsen är 70. Tåget är nära att spåra ur.|Körningen innebär en påtaglig fara för trafiksäkerheten.|jf FF n
-3 På stambanan blåser en lokförare 0,9 promille. Strax före provet var hens godståg centimeter från att frontalkrocka med ett pendeltåg, eftersom hen hade missat två röda ljus.|Faran gör brottet grovt även under 1,0 promille.|jf AV n
+3 På stambanan har en lokförare 0,9 promille i blodet. Strax före provet var hens godståg centimeter från att frontalkrocka med ett pendeltåg, eftersom hen hade missat två röda ljus.|Faran gör brottet grovt även under 1,0 promille.|jf AV n
 2 En lokförare på stambanan har 1,2 promille och 400 resenärer bakom sig. Hen somnar två gånger men hinner vakna före stationen.|Hen har hög promille och ansvarar för många människor.|jf gr n
 i2 En nykter lokförare kör förbi en röd signal eftersom bromsarna slutar fungera. Tåget stannar 200 meter för sent, och passagerarna blir rädda.|Föraren är inte påverkad av något.|Det finns ingen alkohol eller något annat medel.|jf js
 ? 2 Vilka omständigheter talar för grovt brott?|+Minst 1,0 promille|+Avsevärd påverkan|+Påtaglig fara för trafiksäkerheten|-Tåget är försenat // Det saknar betydelse.|-Tåget kör utan resenärer // Det talar inte för grovt brott.
@@ -228,8 +228,8 @@ i2 En person i kiosken på stationen har druckit vin och säljer kaffe. Hen säl
 = nf|8 kap. 2 §
 ! Gränsen är passerad.
 2 En volontär kör ånglok på en museijärnväg som omfattas av lagen om nationella järnvägssystem. Hen har 0,4 promille. Inget händer.|Gränsen på 0,2 promille gäller även där.|jf tf n
-2 En förare på en lokal godsbana som omfattas av lagen om nationella järnvägssystem har cannabis i blodet. Hen känner sig nykter. Inget farligt händer.|Det räcker att det finns narkotika i blodet.|NA ng n
-3 En förare på en museijärnväg enligt lagen om nationella järnvägssystem tar starka värktabletter. De är inte narkotika men hen blir yr och kan inte köra säkert. Påverkan är inte avsevärd.|Det räcker att föraren är så påverkad att körningen inte är säker.|ns n jf
+2 En förare på en lokal godsbana som omfattas av lagen om nationella järnvägssystem kör lok med THC från cannabis i blodet. Hen känner sig nykter. Inget farligt händer.|Det räcker att det finns narkotika i blodet.|NA ng n
+3 En förare på en museijärnväg enligt lagen om nationella järnvägssystem tar starka värktabletter. De är inte narkotika men hen blir så yr att hen inte kan köra säkert. Hen kör ändå loket. Påverkan är inte avsevärd.|Det räcker att föraren är så påverkad att körningen inte är säker.|ns n jf
 2 En förare kör rälsbuss på en lokal bana som omfattas av lagen om nationella järnvägssystem. Hen har 0,5 promille efter en bröllopslunch.|Gränsen på 0,2 promille gäller även på små banor.|jf tf n
 i2 En förare på en museijärnväg har 0,1 promille efter en lättöl och är inte påverkad.|Gränsen är inte passerad.|Det krävs minst 0,2 promille eller tydlig påverkan.|ns tf
 i2 En passagerare på museijärnvägen dricker öl i restaurangvagnen. Hen har druckit fyra glas och pratar med föraren på en station.|Reglerna gäller den som för tåget.|Passageraren kör inte tåget.|ns jf
@@ -239,7 +239,7 @@ i2 En passagerare på museijärnvägen dricker öl i restaurangvagnen. Hen har d
 ! Fallet är allvarligt.
 2 En förare på en museijärnväg enligt lagen om nationella järnvägssystem kör barnfamiljer med 1,1 promille. Turen går bra.|En promille på minst 1,0 talar för grovt brott.|nf jg n
 2 En förare på en lokal järnväg enligt lagen om nationella järnvägssystem är så påverkad att hen somnar och kör genom en stängd grind.|Körningen innebär en påtaglig fara.|nf SG n
-3 Folk plockar blommor mellan rälsen på en museijärnväg som omfattas av lagen om nationella järnvägssystem. Lokföraren ser dem men lossar ändå bromsen i den branta backen. Provet visar 0,8 promille.|Den påtagliga faran gör brottet grovt.|nf jg VK
+3 Folk plockar blommor mellan rälsen på en museijärnväg som omfattas av lagen om nationella järnvägssystem. Lokföraren ser dem men lossar ändå bromsen i den branta backen. Provet visar 0,8 promille. Ingen skadas. Utgå från att inget brott i brottsbalken är begånget.|Den påtagliga faran gör brottet grovt.|nf jg VK
 2 En lokförare på en museijärnväg enligt lagen om nationella järnvägssystem har 1,4 promille vid en skolutflykt. Hen har druckit i hytten under körningen.|Hen är mycket berusad och ansvarar för många människor.|nf jg n
 i2 En nykter förare på en museijärnväg kör för fort av misstag. Ingen är påverkad. Tåget kör av spåret, och två passagerare får blåmärken.|Brottet kräver påverkan av alkohol eller andra medel.|Föraren är nykter.|nf ns
 ? 2 Vilka omständigheter talar för grovt brott?|+Minst 1,0 promille|+Avsevärd påverkan|+Påtaglig fara|-Kort färd // Det talar inte för grovt brott.|-Många vagnar // Det räcker inte ensamt.
@@ -248,7 +248,7 @@ i2 En nykter förare på en museijärnväg kör för fort av misstag. Ingen är 
 ! Uppgiften är viktig för säkerheten.
 2 En signalvakt på en museijärnväg enligt lagen om nationella järnvägssystem är så full att hen inte hittar rätt spak. Hen kör inget tåg.|Hen kan inte göra sin säkerhetskritiska uppgift.|nf js n
 2 En vakt som fäller bommarna på en lokal järnväg enligt lagen om nationella järnvägssystem är påverkad av narkotika och glömmer vad hen ska göra. Uppgiften är säkerhetskritisk.|Påverkan gör att uppgiften inte kan utföras säkert.|NA ts n
-3 En tågklarerare på en museijärnväg enligt lagen om nationella järnvägssystem har druckit hela natten. Hen säger att hen är van och kan jobba, men kollegorna ser att hen vinglar.|Det är den verkliga påverkan som avgör.|n nf FF
+3 En tågklarerare på en museijärnväg enligt lagen om nationella järnvägssystem har druckit hela natten. Hen leder ändå trafiken och säger att hen är van, men kollegorna ser att hen vinglar.|Det är den verkliga påverkan som avgör.|n nf FF
 2 En museijärnväg omfattas av lagen om nationella järnvägssystem. Den som ska ge klartecken till tåget är så full att hen vinkar med fel flagga.|Hen kan inte göra sin viktiga uppgift säkert.|nf js n
 i2 En guide på en museijärnväg berättar om loken och har druckit ett glas vin. Guiden har inga säkerhetskritiska uppgifter.|Brottet gäller säkerhetskritiska uppgifter.|Guidens arbete påverkar inte säkerheten.|nf js
 ? 2 Vem gäller brottet?|+Den som har säkerhetskritiska uppgifter utan att köra tåget|-Den som kör tåget // För föraren finns ett annat brott.|-Passagerarna // De har ingen sådan uppgift.|-Den som säljer biljetter // Hen har ingen sådan uppgift.
@@ -257,17 +257,17 @@ i2 En guide på en museijärnväg berättar om loken och har druckit ett glas vi
 = tf|30 §
 ! Gränsen är passerad.
 1 En förare kör tunnelbanan på morgonen efter en fest. Hen har 0,6 promille. Inget händer.|Gränsen är 0,2 promille för den som för tunnelbanetåg.|RA jf n
-2 En tunnelbaneförare har hasch i blodet efter helgen. Hen känner sig pigg och kör säkert.|Det räcker att det finns narkotika i blodet.|NA tg n
+2 En tunnelbaneförare kör tåg på måndagen och har THC i blodet efter att ha rökt hasch i helgen. Hen känner sig pigg och kör säkert.|Det räcker att det finns narkotika i blodet.|NA tg n
 2 En verkstadsanställd flyttar ett tomt tunnelbanetåg mellan två spår. Hen har 0,4 promille.|Även den som bara flyttar tåget för det.|ts AM n
 3 En tunnelbaneförare tar en stark hostmedicin fast hen har läst varningen om bilkörning. Hen blir så trög att hen inte kan bromsa i tid. Medicinen är inte narkotika. Påverkan är inte avsevärd, och ingen fara uppstår.|Det räcker att föraren är så påverkad att körningen inte är säker.|n ts tg
-2 En tunnelbaneförare tar ett glas punsch i omklädningsrummet två gånger under passet. Blåsprovet visar 0,3 promille.|Det är över gränsen på 0,2 promille.|RA jf n
+2 En tunnelbaneförare tar ett glas punsch i omklädningsrummet två gånger under passet och kör sedan vidare. Ett blodprov visar 0,3 promille.|Det är över gränsen på 0,2 promille.|RA jf n
 i2 En tunnelbaneförare använder en narkotikaklassad medicin enligt läkarens ordination. Hen är inte påverkad.|Regeln gäller inte ordinerad medicin när föraren inte är påverkad.|Medicinen är ordinerad och påverkar inte körningen.|ts NA
 ? 2 Gäller bestämmelsen om onykter förare även spårvagn på gatan?|+Nej, den gäller fordon på tunnelbana|-Ja, alla spårvagnar // För spårvagn gäller trafikbrottslagen.|-Ja, men bara på egen banvall // Den gäller tunnelbana.|-Ja, om vagnen har passagerare // Den gäller tunnelbana.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Även fängelse ingår.|-Fängelse i högst två år // Det gäller grovt brott.|-Inget straff // Brottet är straffbart.
 = tg|30 §
 ! Fallet är allvarligt.
 1 En tunnelbaneförare kör i rusningstid med 1,3 promille. Tåget kommer fram utan problem.|En promille på minst 1,0 talar för grovt brott.|tf gr n
-2 En tunnelbaneförare är så påverkad av droger att hen öppnar dörrarna under färd. En resenär är nära att falla ut.|Körningen innebär en påtaglig fara.|tf FF n
+2 En tunnelbaneförare är så påverkad av droger att hen öppnar dörrarna under färd. En resenär är nära att falla ut. Frågan gäller att hen kör påverkad.|Körningen innebär en påtaglig fara.|tf FF n
 3 En tunnelbaneförare med 0,8 promille glömmer att bromsa och kör in i stoppbocken i hög fart. Ingen skadas.|Faran gör brottet grovt även under 1,0 promille.|tf jg n
 3 En tunnelbaneförare har druckit. Hen ramlar två gånger på väg till hytten, svarar sluddrigt i radion och somnar vid en station men kör ändå vidare. Inget prov hinner tas.|Avsevärd påverkan kan visas på andra sätt än med ett prov.|n tf ts
 2 En tunnelbaneförare dricker sprit i hytten och har 1,7 promille. Hen hoppar över tre stationer med fullsatta vagnar.|Hen är mycket berusad med många resenärer ombord.|tf gr n
@@ -288,7 +288,7 @@ i2 En städare i tunnelbanan har druckit ett glas vin. Städningen har ingen bet
 1 Ett företag börjar köra spårvagnar i en stad. Ledningen vet att det krävs tillstånd men väntar inte på det.|Verksamheten är tillståndspliktig.|to oy2 n
 2 En tunnelbanechef låter en person utan utbildning sköta signalerna. Chefen vet att personen inte uppfyller säkerhetskraven.|Den som anlitas för säkerhetsuppgifter ska uppfylla kraven.|ts AM n
 2 Ett bolag har tillstånd med villkor om hastighet i en viss tunnel. En chef glömmer villkoret och låter tågen köra snabbare.|För brott mot villkoren räcker oaktsamhet.|n to VT
-3 Ett spårvägsbolag köper begagnade bromsar som inte har godkänts. Chefen har läst att de måste godkännas men sätter in dem ändå.|Materiel som inte är godkänd får inte användas.|n FF BE
+3 Chefen på ett spårvägsbolag köper tio gamla spårvagnar från Norge. Hen har läst att de måste godkännas men låter dem gå med passagerare redan samma vecka, utan något godkännande.|Materiel som inte är godkänd får inte användas.|n FF BE
 2 Ett bolag får sitt tillstånd för en spårväg indraget. Chefen låter vagnarna gå i fyra dagar till för att det är marknad i stan.|Trafiken får inte fortsätta utan tillstånd.|to oy2 n
 i2 Ett bolag bryter mot ett vitesförbud om en viss vagn. Frågan gäller samma gärning som vitesförbudet.|Den som har överträtt ett vitesförbud döms inte för samma gärning enligt lagen.|Vitet tillämpas i stället.|to AM
 ? 2 Vad kan brottet gälla?|+Verksamhet utan tillstånd|+Materiel som inte är godkänd|+Brott mot villkor|-Förare med alkohol i blodet // Det är ett annat brott i lagen.|-Försenade tåg // Det är inte straffbart där.
@@ -298,7 +298,7 @@ i2 Ett bolag bryter mot ett vitesförbud om en viss vagn. Frågan gäller samma 
 1 Ett tunnelbanetåg spårar ur. Sju personer blir allvarligt skadade. Chefen vet att olyckan ska rapporteras till tillsynsmyndigheten men låter bli.|Minst fem allvarligt skadade ska rapporteras.|tv AM n
 2 En spårvagn krockar med en buss och en person dör. Bolaget tycker att det räcker att polisen vet och rapporterar inget.|Ett dödsfall ska rapporteras till tillsynsmyndigheten.|n VD tv
 2 Ett bolag upptäcker att signalerna i tunnelbanan visar grönt när de ska visa rött. Inget har hänt än. Chefen lagar felet men låter bli att rapportera det till tillsynsmyndigheten.|Även ett väsentligt fel och allvarlig fara ska rapporteras.|n SY tv
-3 En chef får en rapport om en nästan-olycka mellan två tunnelbanetåg. Hen lägger den åt sidan eftersom den kan skada bolagets rykte.|Allvarlig fara för en sådan olycka ska rapporteras.|tv n FF
+3 En chef får en rapport om två fulla tunnelbanetåg som stannade tre meter från en krock. Hen lägger den åt sidan eftersom den kan skada bolagets rykte.|Allvarlig fara för en sådan olycka ska rapporteras.|tv n FF
 2 En vagn i tunnelbanan börjar brinna, och sju resenärer får svåra brännskador. Driftchefen skriver bara ett internt mejl.|Den allvarliga olyckan skulle ha rapporterats till myndigheten.|tv AM n
 i2 En resenär på spårvagnen snubblar och får ett blåmärke. Bolaget rapporterar det inte. Det finns inget fel på vagnen.|Skadan är för liten för rapporteringsplikten.|Händelsen måste inte rapporteras.|tv AM
 ? 2 Vad ska rapporteras?|+En olycka där någon dör|+En olycka där minst fem skadas allvarligt|+Ett väsentligt fel i säkerheten|-En sen avgång // Den behöver inte rapporteras.|-En trasig stol i en vagn // Den behöver inte rapporteras.
@@ -307,7 +307,7 @@ i2 En resenär på spårvagnen snubblar och får ett blåmärke. Bolaget rapport
 = lk|3 kap. 1 § och 6 kap. 1 §
 ! Föraren saknar den behörighet som krävs.
 1 En tågchef låter en person utan förarbevis köra godståg. Chefen vet att beviset saknas. Utgå från att ingen sanktionsavgift har beslutats.|Den som anlitas som förare ska ha giltigt förarbevis.|tv OC n
-2 Ett järnvägsföretag får flera varningar om att en förares kompletterande intyg har gått ut. Chefen läser dem men gör inget. Utgå från att ingen sanktionsavgift har beslutats.|Att strunta i varningarna är grovt oaktsamt.|n kf jf
+2 Ett järnvägsföretag får flera varningar om att en förares kompletterande intyg har gått ut. Chefen läser dem men låter föraren köra vidare i trafik som kräver intyget. Utgå från att ingen sanktionsavgift har beslutats.|Att strunta i varningarna är grovt oaktsamt.|n kf jf
 3 Ett bemanningsföretag hyr ut lokförare. Ett järnvägsbolag frågar aldrig efter förarbevis, trots att det har hänt förut att beviset saknats. En förare saknar det. Frågan gäller järnvägsbolagets chef. Utgå från att ingen sanktionsavgift har beslutats.|Att inte kontrollera trots tidigare problem är grovt oaktsamt.|n BE tv
 2 Chefen på ett godsbolag vet att en förares förarbevis har gått ut men låter hen köra i tre veckor. Hen hoppas att det nya hinner komma. Utgå från att inget strängare straffbud gäller.|Den som anlitas måste ha ett giltigt förarbevis.|tv OC n
 i2 Ett företag har kontrollerat en förares bevis. Dagen efter återkallas beviset. Föraren kör samma kväll innan företaget har fått veta det.|Brottet kräver uppsåt eller grov oaktsamhet.|Företaget hade gjort sin kontroll.|tv kf
@@ -319,8 +319,8 @@ i2 Ett företag låter en förare köra en enda dag efter att intyget gått ut. 
 ! Ett beslut utan vite har inte följts.
 2 Ett tågbolag kör till Danmark. Tillsynsmyndigheten förelägger bolaget, utan vite, att ge förarna mer vila. Chefen struntar i det.|Chefen bryter mot föreläggandet.|kr AM n
 2 Ett järnvägsbolag med trafik till Norge förbjuds utan vite att använda ett visst schema. Chefen läser inte beslutet och schemat används i en månad.|Oaktsamhet räcker.|n kr lk
-3 Ett bolag med trafik till Danmark följer ett förbud utan vite i två veckor. Sedan går det tillbaka till de gamla tiderna.|Förbudet gäller så länge det inte har ändrats.|n kr OB
-2 Ett järnvägsbolag med tåg till Tyskland via Danmark får ett föreläggande utan vite om att rätta sina vilotider. Ledningen säger att det får bli efter sommaren.|Föreläggandet skulle ha följts.|kr AM n
+3 Ett tågbolag med trafik till Danmark följer ett förbud utan vite i två veckor. Sedan går det tillbaka till de gamla tiderna.|Förbudet gäller så länge det inte har ändrats.|n kr OB
+2 Ett järnvägsbolag med tåg till Tyskland via Danmark får ett föreläggande utan vite om att rätta sina vilotider. Tiden går ut i maj. Ledningen säger att det får bli efter sommaren, och schemat är kvar.|Föreläggandet skulle ha följts.|kr AM n
 i2 Ett tågbolag med trafik till Norge bryter mot ett föreläggande med vite om förarnas vila.|Straff döms inte ut när beslutet har förenats med vite.|Vitet tillämpas i stället.|kr AM
 ? 2 Vilken trafik gäller lagen?|+Internationell järnvägstrafik|-Pendeltåg inom en svensk region // Lagen gäller järnväg mellan länder.|-Långtradare till Norge // Lagen gäller järnväg.|-Färjor till Finland // Lagen gäller järnväg.
 ? 1 Vilket är maxstraffet?|+Fängelse i ett år|-Böter // Maxstraffet är högre.|-Fängelse i två år // Maxstraffet är lägre.|-Fängelse i sex månader // Maxstraffet är högre.
@@ -329,7 +329,7 @@ i2 Ett tågbolag med trafik till Norge bryter mot ett föreläggande med vite om
 2 Ett tågbolag kör till Norge. Chefen vet hur lång rasten ska vara men lägger schemat så att en förare har tio timmars arbetstid och tjugo minuters rast.|Över åtta timmar krävs minst 45 minuters rast.|kf AM n
 2 En chef på ett bolag med trafik till Danmark får frågor från tillsynsmyndigheten om raster. Hen svarar att alla har tillräcklig rast, fast det inte stämmer.|Oriktiga uppgifter av vikt är straffbara när myndigheten har begärt dem.|BF kf n
 3 En chef glömmer att räkna med städtiden i schemat för tågvärdar i trafiken till Norge. De arbetar åtta timmar i sträck utan rast, dag efter dag.|Även övriga arbetstagare ska ha rast. Oaktsamhet räcker.|n kf vr3
-2 Ett tågbolag kör nattåg till Norge. Chefen stryker förarens enda rast när tåget är sent, och det händer varje vecka.|Rasten är ett krav.|kf AM n
+2 Ett tågbolag kör nattåg till Norge. Chefen lägger med flit ett schema på nio timmar utan en enda rast.|Rasten är ett krav.|kf AM n
 i2 Ett tåg till Danmark blir två timmar försenat. Rasten flyttas därför till senare på dagen.|Raster får anpassas vid tågförsening.|Ändringen är tillåten.|kf AM
 i2 En förare i trafiken till Norge arbetar fem timmar utan rast. Hen är trött och hade gärna tagit en paus tidigare.|Kravet på rast gäller först när arbetstiden är minst sex timmar.|Arbetstiden är för kort för kravet.|kf AM
 ? 2 Hur lång rast ska en förare ha om arbetstiden är över åtta timmar?|+Minst 45 minuter|-Minst 10 minuter // Det är för kort.|-Minst 30 minuter // Det gäller mellan sex och åtta timmar.|-Minst 2 timmar // Så lång rast krävs inte.

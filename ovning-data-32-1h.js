@@ -22,7 +22,7 @@ i2 En tekniker har fått tillstånd att reparera fläktar på ett skyddsobjekt. 
 ! Även ett ringa fall är brottsligt.
 1 En joggare tar en genväg på några meter över hörnet av ett skyddsobjekt. Skylten syns tydligt, men hen tittar i sin telefon och märker den inte. Hen vänder direkt när en vakt ropar.|Hen borde ha sett skylten, men överträdelsen är kort och ofarlig.|ob oi n
 2 Två tonåringar letar efter sin fotboll och går några steg innanför gränsen till ett skyddat förråd. De har läst skylten. De hämtar bollen och går genast ut.|De går in med uppsåt, men under mycket kort tid och utan risk för verksamheten.|ob va oi
-2 En besökare på ett skyddsobjekt stannar fem minuter efter utsatt tid för att avsluta ett samtal i entrén, trots att vakten har bett hen att gå.|Hen stannar kvar olovligen, men avvikelsen är liten.|ob os n
+2 En besökare på ett skyddsobjekt stannar fem minuter efter utsatt tid för att avsluta ett samtal i entrén, trots att vakten har bett hen att gå, och går sedan självmant.|Hen stannar kvar olovligen, men avvikelsen är liten.|ob os n
 3 En bärplockare följer en stig som korsar en skyddad yta i skogen. Hen passerar en tydlig skylt utan att tänka på den och är ute igen efter en halv minut.|Hen är oaktsam, men intrånget är litet.|ob sp av
 2 En hundägare följer efter sin lösa hund tio meter in på ett skyddsobjekt och vänder direkt. Hen såg skylten men tänkte bara på hunden.|Det var otillåtet men kortvarigt och utan fara.|ob oi n
 i2 En bilist får motorstopp på allmän väg precis utanför stängslet till ett skyddsobjekt. Hen går ur bilen och väntar där på bärgaren.|Platsen ligger utanför skyddsobjektet.|Bilisten har inte gått in på skyddsobjektet.|ob av
@@ -41,7 +41,7 @@ i2 En fotograf tar bilder av ett vattentorn som är skyddsobjekt. Beslutet förb
 = va|7 och 30 b §§
 ! Det särskilda förbudet på vattnet gäller alla obehöriga.
 1 En familj hoppar i från sin brygga i ett sund där skyltar förbjuder bad på grund av ett skyddsobjekt. De har sett skyltarna.|De badar trots förbudet.|ob av n
-1 Två sportdykare letar efter ett vrak intill en marin anläggning. De vet att dykning är förbjuden där.|De dyker trots det särskilda förbudet.|ob sp n
+1 Två sportdykare dyker efter ett vrak intill en marin anläggning. Den är skyddsobjekt med särskilt dykförbud, och det vet de.|De dyker trots det särskilda förbudet.|ob sp n
 2 En fiskare lägger ut nät i en vik vid ett skyddsobjekt. Hen har inte kontrollerat sjökortet eller skyltarna, som visar att det är förbjudet att fiska.|Oaktsamhet räcker, och fiske omfattas av förbudet.|n av os
 2 En seglare släpper ankaret över natten i ett område med ankringsförbud vid ett skyddsobjekt. Båten är utanför själva tillträdesförbudet.|Ankring trots förbud är straffbar även om personen inte går in på objektet.|ob av n
 2 Två ungdomar paddlar ut i en vik vid en militär hamn och metar från kanoten. En skylt säger att båtar får passera men att fiske är förbjudet på grund av skyddsobjektet. De har läst den.|De fiskar trots det särskilda förbudet.|ob av n
@@ -52,9 +52,9 @@ i2 En kanotist paddlar förbi ett skyddsobjekt i en vik. Beslutet förbjuder bar
 ! Den som vilseleder för att få tillträde kan dömas.
 1 En man säger till vakten att han ska leverera mat till personalen på ett skyddsobjekt. Det är påhittat. Han vill se sig om där inne. Vakten stoppar honom i grinden.|Uppgiften lämnas för att få tillträde. Han behöver inte ha kommit in.|ob oi n
 2 En kvinna skriver i en ansökan om besök på ett skyddsobjekt att hon är ensam om att delta. Hon utelämnar att hon tänker ta med en journalist som tidigare har nekats tillträde.|Uppgiften är vilseledande och lämnas för att få tillträde.|av ob n
-2 En student ringer till en skyddad dataanläggning och påstår att hen har bokat ett möte med chefen. Hen vill bara få se lokalerna.|Ett falskt skäl till besöket är en oriktig uppgift.|oi av sp
-3 En före detta anställd säger i porten att hen fortfarande arbetar kvar och har glömt sitt kort. Vakten ringer och får veta sanningen innan hen släpps in.|Uppgiften om anställningen är falsk, och syftet är att komma in.|ob n sp
-2 En man säger i telefon till ett skyddat vattenverk att han kommer från elbolaget. Han vill bara se hur det ser ut inuti.|Han lämnar en falsk uppgift för att få komma in.|ob oi n
+2 En student ringer till en skyddad dataanläggning och påstår att hen har bokat ett möte med chefen, vilket inte är sant. Anläggningen är ett skyddsobjekt. Hen vill bara få se lokalerna.|Ett falskt skäl till besöket är en oriktig uppgift.|oi av sp
+3 En före detta anställd säger i porten till ett skyddsobjekt att hen fortfarande arbetar kvar och har glömt sitt kort. Vakten ringer och får veta sanningen innan hen släpps in.|Uppgiften om anställningen är falsk, och syftet är att komma in.|ob n sp
+2 En man säger i telefon till ett vattenverk som är skyddsobjekt att han kommer från elbolaget. Det är påhittat. Han vill bara se hur det ser ut inuti.|Han lämnar en falsk uppgift för att få komma in.|ob oi n
 i2 En besökare på väg till ett skyddsobjekt säger till vakten att hen kom med buss. Egentligen tog hen bilen. Besöket är godkänt och uppgiften spelar ingen roll.|Uppgiften lämnas inte för att få tillträde.|Tillträdet är redan godkänt och påverkas inte.|ob av
 ? 2 Måste personen ha kommit in på skyddsobjektet?|+Nej, det räcker att uppgiften lämnas för att få tillträde|-Ja, annars är det bara ett försök // Brottet är att lämna uppgiften.|-Ja, i minst en timme // Någon sådan gräns finns inte.|-Nej, men vakten måste ha trott på uppgiften // Det krävs inte.
 ? 3 Vad gäller om gärningen också är straffbar enligt brottsbalken?|+Brottsbalken tillämpas i stället|-Båda straffen läggs ihop // Skyddslagen gäller bara om brottsbalken inte gör det.|-Skyddslagen går alltid före // Det är tvärtom.|-Ingen kan dömas // Personen döms enligt brottsbalken.
@@ -70,7 +70,7 @@ i2 En besökare på väg till ett skyddsobjekt säger till vakten att hen kom me
 ! Verksamheten kräver auktorisation.
 1 Ett bolag säljer nattlig rondering av lager till tio kunder. Bolaget har aldrig sökt auktorisation.|Bolaget bevakar yrkesmässigt fastigheter åt andra utan auktorisation.|la ov n
 1 En före detta soldat startar en firma som skyddar kända artister mot betalning. Hen har ingen auktorisation.|Även skydd av enskilda personer är bevakning enligt lagen.|ov fa n
-2 En åkare börjar köra dagskassor åt butiker till banken varje kväll. Det är en betald tjänst med egna vakter i bilen. Åkaren har inte tagit reda på vilka regler som gäller.|Bevakning av sedlar vid transport omfattas, och oaktsamhet räcker.|la bd n
+2 En åkare börjar köra dagskassor åt butiker till banken varje kväll. Det är en betald tjänst med egna vakter i bilen. Åkaren saknar auktorisation och har inte tagit reda på vilka regler som gäller.|Bevakning av sedlar vid transport omfattas, och oaktsamhet räcker.|la bd n
 3 Ett bolag driver ett år vidare sin bevakning av byggen efter att auktorisationen har återkallats. Chefen vet om beslutet.|Bolaget saknar auktorisation när bevakningen utförs.|ov bd la
 i2 En lagerägare går själv runt och kontrollerar sina egna byggnader varje natt. Han bär en svart jacka och har en stark ficklampa. Han har ingen auktorisation.|Lagen gäller den som yrkesmässigt bevakar åt någon annan.|Ägaren bevakar inte åt någon annan.|ov la
 i2 En kommunal myndighet låter sin egen personal bevaka ett stadsbibliotek. De går runt med ficklampor på natten och har ingen auktorisation.|Lagen gäller inte bevakning som utförs av stat eller kommun.|Bevakning av en kommunal myndighet är undantagen.|ov la
@@ -90,7 +90,7 @@ i2 En krögare har tillstånd för två ordningsvakter fram till klockan två. E
 ## larmlagen
 = la|2, 4 och 11 §§
 ! Den som driver verksamheten måste ha tillstånd.
-1 En elektriker startar en firma som monterar larm i villor. Hen söker aldrig tillstånd hos polisen.|Hen driver larminstallationsverksamhet utan tillstånd.|bf n dy
+1 En elektriker startar en firma som monterar larm i villor och kopplar dem till en larmcentral. Hen söker aldrig tillstånd hos polisen.|Hen driver larminstallationsverksamhet utan tillstånd.|bf n dy
 2 Ett bolag får sitt tillstånd återkallat av Polismyndigheten. Bolaget byter namn på hemsidan och fortsätter att installera larm i butiker.|Det saknas tillstånd när arbetet utförs.|bf bd n
 2 Ett auktoriserat bevakningsföretag har förbjudits att installera larm. Företaget fortsätter ändå att sätta upp larm hos sina kunder.|Bevakningsföretag behöver inget tillstånd, men får inte bryta mot ett förbud.|bf n ov
 3 Tre vänner säljer och monterar larm åt lantbrukare varje helg mot betalning. De har läst att det krävs tillstånd men tycker att det tar för lång tid.|De bedriver verksamheten utan det tillstånd som krävs.|n bf dy
@@ -105,7 +105,7 @@ i2 Ett auktoriserat bevakningsföretag installerar larm hos kunder. Polismyndigh
 2 Ett företag har tillstånd att sälja dyrkverktyg. Den godkända föreståndaren slutar, och försäljningen fortsätter i ett halvår utan någon ny.|Det måste finnas en godkänd föreståndare.|n la bd
 2 En person köper in dyrkset från utlandet och säljer dem med vinst i en webbutik. Hen har inte undersökt om det krävs tillstånd.|Försäljningen är yrkesmässig, och oaktsamhet räcker.|n bf la
 3 En handlare med tillstånd bryter flera gånger mot ett villkor i tillståndet om vem som får köpa dyrkverktyg.|Det är straffbart att bryta mot villkoren i tillståndet.|la bd n
-2 En man säljer elektriska dyrkpistoler på en mässa för hobbyfolk. Han har läst att det krävs tillstånd men hoppas att ingen frågar.|Försäljningen kräver tillstånd.|la bf n
+2 En man säljer elektriska dyrkpistoler i sin firma på en mässa för hobbyfolk. Han har läst att det krävs tillstånd men hoppas att ingen frågar.|Försäljningen kräver tillstånd.|la bf n
 i2 En person rensar garaget och säljer ett enda gammalt dyrkset till en granne som samlar på lås.|Lagen gäller yrkesmässig försäljning.|En enda försäljning mellan grannar är inte yrkesmässig.|la bf
 ? 2 Vad kan leda till ansvar?|+Försäljning utan tillstånd|+Försäljning utan godkänd föreståndare|+Brott mot villkor i tillståndet|-Försäljning av ett enda dyrkset mellan två privatpersoner // Försäljningen är inte yrkesmässig.|-Att sälja vanliga hänglås // Det är inga dyrkverktyg.
 ? 1 Vad händer i ringa fall?|+Det döms inte till straff|-Det döms alltid till böter // I ringa fall döms inte till straff.|-Det döms till fängelse // I ringa fall döms inte till straff.|-Fallet flyttas till brottsbalken // Ringa fall är fria från straff.
@@ -117,10 +117,10 @@ i2 En person rensar garaget och säljer ett enda gammalt dyrkset till en granne 
 ~mu v06-missbruk-av-urkund|Brottet gäller den som använder någon annans äkta handling som om den gällde för hen själv.
 = tk|12 §
 ! En oriktig uppgift för att få ett tjänstekort är straffbar.
-1 En anställd beställer ett tjänstekort och uppger sin kollegas namn för att få ett kort i kollegans namn.|Hen skaffar sig tjänstekort i någon annans namn. Utgångspunkten är att inget brott i brottsbalken är begånget.|ta uf mu
+1 En anställd beställer ett tjänstekort och uppger muntligen sin kollegas namn för att få ett kort i kollegans namn.|Hen skaffar sig tjänstekort i någon annans namn. Utgångspunkten är att inget brott i brottsbalken är begånget.|ta uf mu
 2 En tillfälligt anställd skriver i en beställning att hen är tillsvidareanställd. Hen vet att uppgiften är falsk och att den krävs för att få kortet.|En oriktig uppgift lämnas för att få ett tjänstekort.|ta mu n
 2 En person får frågan om hen redan har ett tjänstekort. Hen har det men svarar undvikande så att handläggaren tror motsatsen och ger ut ett nytt.|Även en vilseledande uppgift är straffbar.|ta uf n
-3 En handläggare beställer ett tjänstekort med en titel som ger fler befogenheter än hen har. Felet upptäcks innan kortet delas ut.|Uppgiften lämnas för att få kortet. Kortet behöver inte ha delats ut.|ta uf n
+3 En handläggare beställer med flit ett tjänstekort med en titel som ger fler befogenheter än hen har. Felet upptäcks innan kortet delas ut.|Uppgiften lämnas för att få kortet. Kortet behöver inte ha delats ut.|ta uf n
 2 En konsult får hjälp av en myndighet att beställa tjänstekort. Hen skriver att hen är anställd där fast hen bara har ett uppdrag i två veckor.|Uppgiften om anställningen är medvetet fel.|ta uf mu
 i2 En anställd fyller i sin nya titel i en beställning av tjänstekort. Titeln är rätt, men registret hos arbetsgivaren är inte uppdaterat.|Uppgiften är sann.|Det finns ingen oriktig eller vilseledande uppgift.|ta uf
 ? 1 Vilka sätt kan brottet begås på?|+Att skaffa kortet i någon annans namn|+Att lämna en oriktig uppgift för att få kortet|+Att lämna en vilseledande uppgift för att få kortet|-Att låta bli att anmäla att kortet är borta // Det är ett annat brott i förordningen.|-Att behålla kortet efter att tjänsten har upphört // Det är ett annat brott i förordningen.
@@ -144,10 +144,10 @@ i2 En anställd märker på morgonen att tjänstekortet är borta. Hen ringer ge
 ~vh v15-vardsloshet-hemlig-uppgift|Brottet gäller den som av grov oaktsamhet röjer en hemlig uppgift som rör rikets säkerhet.
 = ge|3, 6, 7, 9 och 12 §§
 ! Det saknas tillstånd, och fallet är inte ringa.
-1 Ett dykföretag mäter upp stora delar av havsbottnen utanför en stad med ekolod. Uppgifterna sparas i en databas. Företaget har inget tillstånd.|Sjömätning i sjöterritoriet kräver tillstånd.|av ob n
+1 Ett dykföretag mäter upp stora delar av havsbottnen strax utanför Göteborgs hamn med ekolod. Uppgifterna sparas i en databas. Företaget har inget tillstånd.|Sjömätning i sjöterritoriet kräver tillstånd.|av ob n
 2 Ett kartföretag publicerar en detaljerad sammanställning av djup och bottnar längs kusten. Företaget har inte tagit reda på om det krävs tillstånd, vilket det gör.|Oaktsamhet räcker när en sammanställning sprids utan tillstånd.|vh n av
 2 Det råder höjd beredskap. En flygfotograf tar bilder från sitt plan inom ett militärt restriktionsområde utan tillstånd.|Under höjd beredskap krävs tillstånd för fotografering från luftfartyg i sådana områden.|ob vh n
-3 Ett byggföretag har tillstånd till sjömätning i en liten vik. Det mäter i stället hela fjärden utanför för att kunna använda uppgifterna i nya projekt.|Mätningen går långt utanför tillståndet.|av n fu
+3 Ett byggföretag har tillstånd till sjömätning i en liten vik. Det mäter i stället hela kusten utanför för att kunna använda uppgifterna i nya projekt.|Mätningen går långt utanför tillståndet.|av n fu
 i2 En fritidsfiskare använder ett enkelt ekolod för att se djupet under båten. Inga data samlas in eller sprids.|Tillstånd krävs inte för ringa sjömätning.|Att läsa av djupet på detta sätt är en ringa sjömätning.|av ob
 i2 Ett universitet mäter botten i en insjö i Småland utan tillstånd. Resultatet visas på en karta som alla kan se på nätet.|Kravet på tillstånd gäller inte insjöar.|Insjöar är undantagna.|av ob
 ? 2 Vilken sjömätning kräver inte tillstånd?|+Mätning i en insjö|+Ringa sjömätning|+Mätning i en allmän hamn av den som ansvarar för hamnen|-Mätning av en hel skärgård för försäljning // Den kräver tillstånd.|-Mätning av en farled åt en utländsk kund // Den kräver tillstånd.
@@ -155,9 +155,9 @@ i2 Ett universitet mäter botten i en insjö i Småland utan tillstånd. Resulta
 ## lagen om försvarsuppfinningar
 = fu|10 och 21 §§
 ! Regeringens godkännande saknas.
-2 En ingenjör har uppfunnit en ny stridsspets. Uppfinningen ska hållas hemlig. Hen söker patent i USA för att få bättre betalt och frågar inte regeringen.|En hemlig försvarsuppfinning får inte patentsökas utomlands utan regeringens godkännande.|vh ge n
+2 En ingenjör på ett svenskt försvarsföretag har uppfunnit en ny stridsspets. Uppfinningen ska hållas hemlig. Hen söker patent i USA för att få bättre betalt och frågar inte regeringen.|En hemlig försvarsuppfinning får inte patentsökas utomlands utan regeringens godkännande.|vh ge n
 2 Ett företag har fått nej av regeringen till att söka mönsterskydd utomlands för en hemlig vapendel. Företaget skickar ändå in ansökan i Tyskland.|Regeln gäller även annan skyddsrätt än patent.|ge n av
-3 Ett bolag skickar en ansökan om patent till ett annat land samma dag som det ber om regeringens godkännande. Uppfinningen är hemlig, och något beslut finns inte än.|Godkännandet måste finnas när ansökan görs.|n vh ge
+3 Ett bolag skickar en ansökan om patent till ett annat land samma dag som det ber om regeringens godkännande. Det är en svensk försvarsuppfinning som är hemlig, och något beslut finns inte än.|Godkännandet måste finnas när ansökan görs.|n vh ge
 3 En forskare låter sin bror i Norge söka patent där på forskarens hemliga svenska försvarsuppfinning. De är överens om planen. Regeringen har inte godkänt det.|De söker tillsammans patent i en annan stat utan godkännande.|ge n av
 2 En ingenjör har gjort en hemlig svensk uppfinning för ubåtar. Hen frågar inte regeringen utan mejlar en patentbyrå i Japan. Byrån lämnar in ansökan där samma vecka på hens uppdrag.|Patent får inte sökas utomlands utan tillåtelse.|vh ge n
 i2 En uppfinnare söker patent i Japan på en ny cykelhjälm. Ingen myndighet har sagt att uppfinningen ska vara hemlig.|Kravet gäller försvarsuppfinningar som ska hållas hemliga.|Hjälmen är ingen hemlig försvarsuppfinning.|ge vh
@@ -179,8 +179,8 @@ i2 En uppfinnare söker patent i Japan på en ny cykelhjälm. Ingen myndighet ha
 ! Verksamheten kräver tillstånd.
 1 En restaurangkedja lagrar stora mängder gasolflaskor i en källare. Mängden kräver tillstånd. Chefen vet det men söker inget.|Gasol är en brandfarlig vara, och tillstånd saknas.|ex hk n
 2 En bilverkstad fyller en egen tank med flera tusen liter bensin. En så stor mängd kräver tillstånd, men verkstaden har inget. Ägaren har inte brytt sig om att undersöka reglerna.|Bensin är brandfarlig, och ägaren är åtminstone grovt oaktsam.|ex pr n
-2 Ett företag har tillstånd för 1 000 liter lösningsmedel men hanterar medvetet 10 000 liter.|Mängden ligger långt utanför tillståndet.|hk ak n
-3 En festivalarrangör låter handlare förvara gasol i ett gemensamt lager. Mängden kräver tillstånd. Kommunen påpekar det, men arrangören gör inget.|Arrangören vet att det saknas tillstånd.|ak ex eg
+2 Ett företag har tillstånd för 1 000 liter brandfarligt lösningsmedel men hanterar medvetet 10 000 liter.|Mängden ligger långt utanför tillståndet.|hk ak n
+3 En festivalarrangör driver ett gemensamt lager för gasol. Mängden kräver tillstånd. Kommunen påpekar det, men arrangören gör inget.|Arrangören vet att det saknas tillstånd.|ak ex eg
 2 En målerifirma har 3 000 liter thinner i ett garage. Mängden kräver tillstånd. Ägaren fick veta det av försäkringsbolaget men gör inget.|Firman hanterar varan utan det tillstånd som krävs.|ex hk n
 i2 En villaägare har en vanlig gasolflaska till grillen på altanen. Mängden är så liten att den inte kräver tillstånd.|Hanteringen är inte tillståndspliktig.|Det krävs inget tillstånd för den mängden.|ex hk
 ? 1 Vilka av dessa är brandfarliga varor?|+Gasol|+Bensin|-Dynamit // Det är en explosiv vara.|-En handgranat // Det är en explosiv vara.
@@ -188,9 +188,9 @@ i2 En villaägare har en vanlig gasolflaska till grillen på altanen. Mängden �
 = ex|16 och 29 §§
 ! Explosiva varor får bara hanteras med tillstånd.
 1 En man hittar några äldre dynamitgubbar i sin farfars lada. Han förstår vad det är, tar hem dem och behåller dem i en låda. Han har inget tillstånd. Utgå från att brottet inte är grovt.|Dynamit är en explosiv vara, och förvaringen kräver tillstånd.|br pr vl
-1 En person beställer kraftiga bangers från ett annat land. De kräver tillstånd som hen saknar. Paketet hämtas ut. Utgå från att brottet inte är grovt.|Att föra in och ha explosiva varor utan tillstånd är straffbart.|br ak n
+1 En person beställer kraftiga bangers från ett annat land. De kräver tillstånd som hen saknar. Paketet hämtas ut och förvaras hemma i ett år. Frågan gäller förvaringen. Utgå från att brottet inte är grovt.|Att föra in och ha explosiva varor utan tillstånd är straffbart.|br ak n
 2 En bergsprängare får sitt tillstånd återkallat. Hen behåller ändå några sprängkapslar i ett låst kassaskåp. Utgå från att brottet inte är grovt.|När tillståndet är borta får kapslarna inte hanteras.|hk n br
-2 En tonåring lovar en vän att gömma en smällare med sprängmedel i sitt rum. Hen förstår vad det är. Utgå från att brottet inte är grovt.|Även den som förvarar varan åt någon annan hanterar den.|pr vl n
+2 En tonåring tar emot en smällare med sprängmedel från en vän och gömmer den i sitt rum. Hen förstår vad det är och har inget tillstånd. Utgå från att brottet inte är grovt.|Även den som förvarar varan åt någon annan hanterar den.|pr vl n
 i2 En person köper fyrverkeripjäser som får säljas till konsumenter utan tillstånd. Hen sparar dem till nyår.|Produkterna kräver inget tillstånd i den hanteringen.|Hanteringen är tillåten utan tillstånd.|br ak
 i2 En man får ett oöppnat paket av en granne som säger att det är en mobilladdare. I paketet ligger en explosiv vara. Han hade ingen anledning att misstänka något.|Det krävs uppsåt eller oaktsamhet.|Mannen visste inte och hade ingen anledning att förstå vad det var.|vl pr
 ? 1 Vilka är explosiva varor?|+Handgranater|+Dynamit|+Sprängkapslar|-Bensin // Bensin är en brandfarlig vara.|-Gasol // Gasol är en brandfarlig vara.
@@ -217,7 +217,7 @@ i2 Ett sprängföretag med tillstånd har ett bergrum med flera ton sprängmedel
 ? 1 Vilket är minimistraffet?|+Fängelse i sex år|-Fängelse i fyra år // Det gäller grovt brott.|-Fängelse i ett år // Minimistraffet är högre.|-Böter // Brottet ger alltid fängelse.
 = ak|6 och 28 §§
 ! Försiktighetsmåtten är otillräckliga på ett straffbart sätt.
-1 En man skjuter nyårsraketer från handen rakt mot en grupp människor på en gata. Raketerna är tillåtna att använda utan tillstånd.|Han låter med uppsåt bli att vara försiktig.|ex af hk
+1 En man skjuter nyårsraketer från handen tvärs över en parkeringsplats full av bilar. Raketerna är tillåtna att använda utan tillstånd. Han vet att det är farligt men tycker att det är roligt. Utgå från att inget brott i brottsbalken är begånget.|Han låter med uppsåt bli att vara försiktig.|ex af hk
 2 En kock byter gasolflaska inne i ett fullt matställe medan ljusen brinner på borden. Hen har varnats flera gånger för att göra så.|Hen är grovt oaktsam med en brandfarlig vara.|br hk n
 2 En sprängare med tillstånd lämnar sprängmedel obevakat på en skolgård under lunchen. Hen vet att barn leker där.|Kravet gäller också att hindra att obehöriga kommer åt varorna.|ex n hk
 3 En camparägare häller bensin i en stormkökstank bredvid en lägereld. Hen vet att det är farligt men chansar. Inget händer.|Det krävs ingen olycka. Risken räcker.|af n br
@@ -242,7 +242,7 @@ i2 En verkstad får en fråga från tillsynsmyndigheten om sina brandfarliga var
 2 En person har tre liter mycket stark väteperoxid kvar från en tid då det var tillåtet. Hen har läst om förbudet men sparar dunkarna. Utgå från att brottet inte är grovt.|Även innehav är förbjudet utan tillstånd.|ex hk n
 2 En handlare säljer ett förbjudet ämne till en privatperson. Hen kontrollerar inte om kunden har tillstånd. Det har kunden inte.|Det är straffbart att tillhandahålla ämnet, och oaktsamhet räcker.|hk ex n
 3 En man använder en begränsad kemikalie för att rensa ogräs på gården. Han har inget tillstånd och vet att det krävs. Han har ingen plan på att spränga något.|Användningen är förbjuden. Syftet behöver inte vara farligt. Utgå från att brottet inte är grovt.|ex pg n
-2 En kvinna tar hem en flaska mycket stark syra från Kina för att göra rent sin pool. Hon har läst att privatpersoner måste ha tillstånd.|Ämnet får inte föras in utan tillstånd.|ex br n
+2 En kvinna tar hem en flaska mycket stark syra från Kina för att göra rent sin pool. Hon har läst att privatpersoner måste ha tillstånd. Hon har inget.|Ämnet får inte föras in utan tillstånd.|ex br n
 i2 En person köper vanlig väteperoxid på 3 procent på apoteket för att rengöra ett sår. Styrkan omfattas inte av begränsningen.|Ämnet omfattas inte i den styrkan.|Produkten ligger under gränsen.|ex br
 ? 2 Vilka handlingar omfattas av förbudet?|+Att tillhandahålla ämnet till en enskild|+Att förvärva det|+Att inneha det|+Att använda det|-Att köpa ämnet i en svag lösning under gränsen // Den styrkan omfattas inte.|-Att lämna in ämnet för destruktion // Det är tillåtet.
 ? 1 Vad är en sprängämnesprekursor?|+Ett ämne som kan användas för att tillverka sprängämnen|-En färdig bomb // Det är en explosiv vara.|-Ammunition till ett vapen // Den regleras i vapenlagen.|-En gasolflaska // Gasol är en brandfarlig vara.

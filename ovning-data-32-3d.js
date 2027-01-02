@@ -48,14 +48,14 @@ i2 En granne gissar högt vem som har tipsat tidningen. Grannen har aldrig arbet
 1 En tidning skriver om mögel i en kommunal skola. Rektorn frågar varje lärare: ”Var det du som pratade med tidningen?”|En myndighet får inte efterforska källan.|ye TF n
 2 En anställd på en myndighet berättar för en tidning om långa köer. Chefen säger upp den anställda på grund av artikeln.|Uppsägningen är ett straff för att den anställda har använt sin tryckfrihet.|ml TF n
 2 En kommunchef ber it-avdelningen att leta i mejlen efter den som har skickat ett dokument till lokaltidningen. Uppgifterna är inte hemliga.|Även tekniska sökningar är efterforskning.|DI n ye
-3 En polischef skriver ett insändarsvar och kräver i tidningen att den anonyma polisen som skrev en kritisk insändare ska ”kliva fram”.|En offentlig uppmaning kan också vara ett försök att ta reda på källan.|n FT ye
+3 En polischef beordrar i tjänsten sin personal att ta reda på vem den anonyma polisen bakom en kritisk insändare är. Hen kräver också i tidningen att skribenten ska ”kliva fram”.|En offentlig uppmaning kan också vara ett försök att ta reda på källan.|n FT ye
 i2 En kommunchef läser en artikel och rättar till felen i verksamheten. Hen frågar inte vem källan är.|Ingen efterforskning sker.|Ingen straffas.|ye TF
 i2 En myndighet säger upp en anställd som har stulit datorer. Den anställda har också pratat med en tidning, men det har ingen betydelse för beslutet.|Uppsägningen beror på datorerna.|Den är inget straff för att ha använt tryckfriheten.|ye TF
 ? 2 Vem får inte leta efter källan?|+En myndighet|+En kommun|-En nyfiken läsare // Förbudet gäller det allmänna.|-En annan tidning // Förbudet gäller det allmänna.
 ? 1 Vad kallas skyddet mot att myndigheter letar?|+Efterforskningsförbudet|-Meddelandeförbudet // Det gäller den som inte får berätta om en utredning.|-Censurförbudet // Det gäller granskning före tryckningen.|-Repressalieförbudet // Det gäller att straffa den som har berättat.
 = tu|4 kap. 2 och 5 §§
 ! Uppgifterna om tryckningen saknas.
-2 Ett tryckeri i Malmö trycker en bok som ska säljas i Sverige. Chefen glömmer att sätta ut vem som har tryckt den.|Skriften ska visa vem som har tryckt den, var och när.|yu tp n
+2 Ett tryckeri i Malmö trycker en bok som ska säljas i Sverige. Chefen vet om reglerna men låter bli att sätta ut vem som har tryckt den.|Skriften ska visa vem som har tryckt den, var och när.|yu tp n
 2 Ett tryckeri gör affischer till ett val. Det sätter ut sitt namn men utelämnar medvetet ort och år.|Alla uppgifterna måste finnas.|pl n yu
 3 En kund ber tryckeriet att inte sätta ut några uppgifter på en broschyr som ska spridas här. Tryckeriet gör som kunden vill.|Kundens önskan tar inte bort skyldigheten.|n tt tp
 i2 En familj skriver ut inbjudningar till en fest på sin egen skrivare. Där står inte vem som har tryckt dem eller var det gjordes.|Det är ingen sådan tryckt skrift som ska ges ut för allmänheten.|Kravet gäller inte privata inbjudningar.|yu tp
@@ -66,18 +66,18 @@ i2 Ett tryckeri trycker en bok med tydlig uppgift om namn, ort och år. Boken ä
 ! Regeln om bevis eller utgivare har inte följts.
 2 En man ger ut en motortidning tolv gånger om året. Han vet att den saknar utgivningsbevis. Inget är försvårande.|En periodisk skrift ska ha utgivningsbevis.|tq yg n
 2 Ägaren till en lokaltidning får veta att utgivaren har avgått. Ägaren väntar ett år med att utse en ny. Inget är försvårande.|En ny utgivare ska utses genast.|lp tq n
-2 En kvinna söker utgivningsbevis och uppger medvetet fel utgivare. Inget är försvårande.|Medvetet oriktiga uppgifter i ansökan är straffbara.|lu n tq
+2 En kvinna söker utgivningsbevis för en veckotidning på papper och uppger medvetet fel utgivare. Inget är försvårande.|Medvetet oriktiga uppgifter i ansökan är straffbara.|lu n tq
 3 En man låter en tidskrift skriva att han är utgivare. Han är inte behörig och vet om det. Inget är försvårande.|Den som inte är behörig får inte stå som utgivare.|n FS tt
 i2 En skolklass ger ut en enda tidning om sin resa. Den säljs för 20 kronor, och ingen utgivare är anmäld.|En skrift som bara ges ut en gång är inte periodisk.|Den behöver inget utgivningsbevis.|tu yg
 i2 En tidning med utgivningsbevis byter utgivare och anmäler det genast. Den nya utgivaren är bara 23 år och har aldrig gjort det förut.|Bytet har anmälts.|Reglerna följs.|lp yg
-? 1 Vad är en periodisk skrift?|+En tidning eller tidskrift som kommer ut flera gånger om året|-En dagbok // Den ges inte ut.|-En affisch // Den kommer inte ut regelbundet.|-En roman // Den ges inte ut regelbundet.
+? 1 Vad är en periodisk skrift?|+En tidning eller tidskrift som kommer ut med minst fyra nummer om året enligt en plan|-En dagbok // Den ges inte ut.|-En affisch // Den kommer inte ut regelbundet.|-En roman // Den ges inte ut regelbundet.
 ? 2 Vad har utgivaren för roll?|+Att ansvara för innehållet|-Att trycka tidningen // Det gör tryckeriet.|-Att dela ut tidningen // Det gör distributören.|-Att sälja annonser // Det är inte rollen.
 = tq|5 kap. 16 § andra stycket
 ! Omständigheterna är synnerligen försvårande.
-2 Ett magasin fälls i domstol för sitt brottsliga innehåll. Förläggaren har aldrig skaffat något utgivningsbevis och trycker tre nummer till.|När skriften har förklarats brottslig gäller den strängare skalan.|tp ts n
+2 Ett magasin fälls i domstol för sitt brottsliga innehåll. Ägaren har aldrig skaffat något utgivningsbevis och ger ut tre nummer till.|När skriften har förklarats brottslig gäller den strängare skalan.|tp ts n
 2 En grupp ger ut en tidning utan utgivningsbevis i fem år. Den lurar myndigheten med påhittade namn varje gång den blir upptäckt. Tidningen hänger ut vittnen med namn och adress.|Tiden och sättet gör brottet mycket allvarligare.|tp ID n
-3 En tidning har fått utgivningsförbud efter flera brottsliga artiklar. Ägaren byter bara en bokstav i namnet och fortsätter med samma brottsliga innehåll. Tidningen saknar utgivningsbevis och sprids i 50 000 exemplar.|Den nya tidningen är uppenbart en fortsättning.|tp n ts
-2 En förening trycker en tidning som redan har fällts för hets. Utgivningsbevis saknas. Ledaren säger i ett tal att nästa nummer ska bli värre, och det trycks.|Utgivningen fortsätter medvetet trots det allvarliga innehållet.|tp ts n
+3 Under ett krig har en tidning fått utgivningsförbud efter flera brottsliga artiklar. Ägaren byter bara en bokstav i namnet och fortsätter med samma brottsliga innehåll. Tidningen saknar utgivningsbevis och sprids i 50 000 exemplar.|Den nya tidningen är uppenbart en fortsättning.|tp n ts
+2 En förening äger och ger ut en tidning utan utgivningsbevis. En domstol förklarar att vårens nummer är brottsligt på grund av hets. Föreningen fortsätter ändå att sprida just det numret.|När skriften har förklarats brottslig gäller den strängare skalan.|tp ts n
 i2 En tidning skriver mycket hårt om regeringen. Den har utgivningsbevis och är inte förbjuden.|Kritik är tillåten.|Tidningen följer reglerna om utgivning.|tp ts
 ? 2 När gäller det strängare straffet?|+När skriften har förklarats brottslig|+När omständigheterna annars är synnerligen försvårande|-När tidningen har många sidor // Det saknar betydelse.|-När tidningen kritiserar regeringen // Kritik är tillåten.
 ? 1 Vilket straff har brottet?|+Fängelse i högst ett år|-Böter // Det gäller normalfallet.|-Fängelse i högst sex år // Maxstraffet är ett år.|-Inget straff // Brottet är straffbart.
@@ -92,9 +92,9 @@ i2 En forskare har ett exemplar av en konfiskerad bok hemma och visar den inte f
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst ett år|-Bara böter // Även fängelse ingår.|-Fängelse i lägst ett år // Ett år är det högsta straffet.|-Inget straff // Brottet är straffbart.
 = td|7 kap. 27 och 28 §§
 ! Domstolens beslut om att ta bort texten har inte följts.
-2 En domstol beslutar att en artikel i en dagstidnings nätarkiv ska tas bort inom en vecka. Utgivaren har läst beslutet men låter den ligga kvar i ett halvår.|Beslutet om att ta bort texten följs inte.|bt ts n
-2 En ansvarig utgivare får domstolens beslut att ta bort en text ur tidningens databas. Hen tar bara bort rubriken.|Hela det som beslutet gäller måste bort.|FT n bt
-3 En utgivare tar bort en text efter domstolens beslut om tidningens databas. Två dagar efter att tiden har gått ut lägger hen tillbaka den.|Texten får inte finnas kvar i databasen i strid med beslutet.|n ts OO
+2 En domstol beslutar att en artikel i nätupplagan, som är en bilaga till en tryckt dagstidning, ska tas bort inom en vecka. Utgivaren har läst beslutet men låter den ligga kvar i ett halvår.|Beslutet om att ta bort texten följs inte.|bt ts n
+2 En ansvarig utgivare får domstolens beslut att ta bort en text ur tidningens databas. Hen tar bara bort rubriken, och texten ligger kvar när tiden har gått ut.|Hela det som beslutet gäller måste bort.|FT n bt
+3 En utgivare får domstolens beslut att ta bort en text ur tidningens databas inom tio dagar. Hen tycker att beslutet är fel och låter texten ligga kvar i två veckor innan hen tar bort den.|Texten ska vara borta inom den tid som domstolen har bestämt.|n ts OO
 i2 En utgivare tar bort artikeln från nätet dagen efter domstolens beslut, inom den tid som har bestämts.|Beslutet följs.|Artikeln är borta i tid.|bt FT
 i2 En läsare kräver att en artikel ska tas bort ur tidningens arkiv. Utgivaren säger nej, och ingen domstol har beslutat något.|Brottet kräver ett beslut av domstol.|En läsares krav räcker inte.|bt FT
 ? 1 Vem beslutar att texten ska tas bort?|+Domstolen|-Läsaren // Det är domstolen.|-Annonsören // Det är domstolen.|-Journalistens chef // Det är domstolen.
@@ -105,7 +105,7 @@ i2 En läsare kräver att en artikel ska tas bort ur tidningens arkiv. Utgivaren
 2 En fotograf på ett tv-bolag berättar för sin bror vem den maskerade personen i ett program är. Fotografen vet att personen har krävt att få vara anonym.|Fotografen har tystnadsplikt.|BT tt n
 2 En radiojournalist glömmer att klippa bort namnet på en hemlig källa innan programmet lämnas till en annan firma. Firman får veta namnet.|Oaktsamhet räcker.|n ye BT
 3 Ett tv-program skriver i slutet att en känd regissör har gjort filmen. Regissören har inget med den att göra, och producenten har slarvat.|Felaktiga uppgifter om vem som har gjort programmet är också straffbara.|up2 n ID
-i2 En person som medverkar öppet i tv nämns med namn efter programmet. En tittare blir arg och söker upp personen.|Personen är inte anonym.|Ingen hemlig uppgift avslöjas.|BT tt
+i2 En person som själv har presenterat sig med namn i ett tv-program nämns med namn efteråt. En tittare blir arg och söker upp personen.|Personen är inte anonym.|Ingen hemlig uppgift avslöjas.|BT tt
 i2 En radiojournalist får frågan vem källan är och svarar att hen inte tänker berätta det.|Tystnadsplikten följs.|Inget har avslöjats.|BT ye
 ? 2 Vilka medier gäller bestämmelsen?|+Radio|+Tv|+Tekniska upptagningar|-Privata dagböcker // De är inte avsedda för offentliggörande.|-Samtal i hemmet // De är inget sådant medium.
 ? 1 Vilken skuld krävs?|+Uppsåt eller oaktsamhet|-Bara uppsåt // Även oaktsamhet räcker.|-Bara grov oaktsamhet // Vanlig oaktsamhet räcker.|-Ingen, det räcker att regeln har brutits // Uppsåt eller oaktsamhet krävs.
@@ -121,7 +121,7 @@ i2 En privat ägare av en biltvätt frågar sina anställda vem som har pratat m
 = yu|3 kap. 16 och 18 §§
 ! Skivan eller filmen saknar uppgift om ursprunget.
 2 Ett skivbolag gör tusen cd-skivor i Sverige för försäljning här. Bolaget vet att det ska stå vem som har låtit göra dem men hoppar över det.|Tekniska upptagningar ska ha sådana uppgifter.|tu yg n
-2 En politisk grupp låter göra usb-minnen med filmer för spridning i Sverige. Den glömmer att skriva när och var de är gjorda.|Oaktsamhet räcker.|n tu yd
+2 En politisk grupp gör usb-minnen med filmer för spridning i Sverige. Den glömmer att skriva när och var de är gjorda.|Oaktsamhet räcker.|n tu yd
 3 En firma i Sverige gör dvd-skivor åt en kund, och de ska säljas här. Den skriver en påhittad firma som beställare för att kunden vill vara hemlig.|Uppgifterna måste vara tydliga och riktiga.|ID n tu
 i2 En familj bränner en skiva med bilder från semestern till mormor. De skriver inget på skivan om vem som har gjort den eller var.|Skivan ska inte spridas till allmänheten.|Kravet gäller inte den privata skivan.|tu yg
 i2 Ett filmbolag gör skivor med tydlig uppgift om beställare, tid, plats och tillverkare.|Alla uppgifter finns.|Kravet är uppfyllt.|tu pl
@@ -130,8 +130,8 @@ i2 Ett filmbolag gör skivor med tydlig uppgift om beställare, tid, plats och t
 = ys|3 kap. 19 §
 ! Personen vet att upptagningen är beslagtagen eller konfiskerad.
 2 En domstol har konfiskerat en ljudskiva. En butik vet det men lägger ut den på rea.|Den som vet om konfiskeringen får inte sprida skivan.|ts yu n
-2 En man vet att en film på usb har tagits i beslag. Han ger bort tjugo kopior på en konsert.|Även gratis spridning är förbjuden.|HE ts n
-3 En kvinna läser i tidningen att en dvd är konfiskerad. Hon låter vänner låna den en efter en i sin stora filmklubb.|Hon sprider den med vetskap om konfiskeringen.|n up2 ts
+2 En man vet att en film på usb har tagits i beslag som yttrandefrihetsbrott. Han ger bort tjugo kopior på en konsert.|Även gratis spridning är förbjuden.|HE ts n
+3 En kvinna läser i tidningen att en dvd är konfiskerad. Hon låter vänner låna den en efter en i sin stora filmklubb, som vem som helst kan gå med i.|Hon sprider den med vetskap om konfiskeringen.|n up2 ts
 i2 En butik säljer en skiva och vet inte att den är tagen i beslag. En kund köper den en timme efter beslutet.|Det krävs vetskap om beslaget.|Butiken visste inte om det.|ts yu
 i2 En domstol häver beslaget av en film. Dagen efter säljer en butik den. Butiken vet att filmen var tagen i beslag men har läst domstolens beslut.|Beslaget gäller inte längre.|Filmen får spridas.|ts yu
 ? 2 Vad skiljer brottet från motsvarande brott i tryckfrihetsförordningen?|+Här gäller det en teknisk upptagning|-Här gäller det bara tidningar // De är tryckta skrifter.|-Här räcker oaktsamhet // Det krävs att personen vet om det.|-Här krävs det att någon betalar // Det krävs inte.
@@ -139,7 +139,7 @@ i2 En domstol häver beslaget av en film. Dagen efter säljer en butik den. Buti
 = yd|3 kap. 20 och 21 §§
 ! Kopian ur databasen saknar uppgift om ursprunget.
 2 En tidning skriver ut gamla artiklar ur sin databas åt kunder. Chefen vet att databasens namn ska synas på papperet, men det saknas.|Databasens namn ska framgå av utskriften.|tu yu n
-2 Ett företag skickar på beställning ut skivor med program ur sin databas. Det har glömt att ange när kopian gjordes.|Oaktsamhet räcker.|n yu lb
+2 Ett företag skickar på beställning ut skivor med program ur sin databas, som har utgivningsbevis. Det har glömt att ange när kopian gjordes.|Oaktsamhet räcker.|n yu lb
 3 Ett medieföretag låter kunden välja om uppgifterna om databasen ska stå på utskriften. Många kunder väljer bort dem, och företaget skriver ut ändå.|Kunden kan inte välja bort uppgifterna.|n tu yu
 i2 En kund skriver själv ut en artikel från en nyhetssida hemma. Hen sätter upp den på jobbet utan att skriva var den kommer ifrån.|Kravet gäller den som driver verksamheten och gör kopior på beställning.|Kunden gör en egen utskrift.|tu up2
 i2 En tidning skriver ut en artikel på beställning med databasens namn, tid, plats och sätt.|Alla uppgifter finns.|Kravet är uppfyllt.|tu yu
@@ -159,7 +159,7 @@ i2 En radiostation har en behörig utgivare för alla sina program. En lyssnare 
 2 Ett tv-bolag sänder brottsliga program i tre år. Det vägrar med flit att ha en utgivare för att ingen ska kunna dömas.|Det är planerat och hindrar ansvar.|yg tq n
 2 En radiokanal får sju varningar om att den saknar utgivare. Ledningen skrattar åt dem i sändning och fortsätter i fyra år att hänga ut personer med skyddad adress.|Brottet är medvetet, långvarigt och trotsigt.|yg OO n
 3 En organisation bygger upp tio kanaler utan utgivare för att sprida olagliga program till miljoner tittare.|Omfattningen och syftet är mycket allvarliga.|yg rs n
-2 Ett bolag byter namn på sin radiokanal fyra gånger för att slippa anmäla en utgivare. Programmen fortsätter att hänga ut vittnen som har skyddade adresser.|Bolaget undviker med flit ansvar för allvarligt innehåll.|yg tq n
+2 Ett bolag byter namn på sin radiokanal fyra gånger men utser aldrig någon ansvarig utgivare. Ledningen vet att det krävs. Programmen fortsätter att hänga ut vittnen som har skyddade adresser.|Bolaget undviker med flit ansvar för allvarligt innehåll.|yg tq n
 i2 En radiokanal sänder ett hårt kritiskt program om polisen. Kanalen har en utgivare.|Utgivaren finns.|Hård kritik är inte förbjuden.|yg rs
 ? 2 Vad kan vara försvårande?|+Att det pågår länge trots varningar|+Att syftet är att ingen ska kunna hållas ansvarig|-Att programmet är kritiskt mot politiker // Kritik är tillåten.|-Att kanalen är nystartad // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i högst ett år|-Böter // Det gäller normalfallet.|-Fängelse i högst sex år // Maxstraffet är ett år.|-Inget straff // Brottet är straffbart.
@@ -224,15 +224,15 @@ i2 En kvinna skickar ett vanligt mejl till en vän. Hon skriver inte vem som kan
 ! Ett uppenbart olagligt inlägg har fått ligga kvar.
 2 Ett forum har ett inlägg som uppenbart är en uppmaning till terrorism. Den som driver forumet ser det men gör inget. Utgå från att brottet varken är ringa eller grovt och att inget annat straffbud gäller.|Ett sådant inlägg måste tas bort.|bi UV n
 2 På en mans filmforum ligger en splitterny biofilm som en användare uppenbart har lagt upp utan lov. Mannen har läst sju anmälningar om den. Utgå från att brottet varken är ringa eller grovt och att inget annat straffbud gäller.|Även uppenbara upphovsrättsbrott ska tas bort.|n bi up2
-3 En kvinna driver ett forum med mycket hat. Hon slutar med flit att läsa anmälningarna för att slippa se dem. Uppenbar hets mot en folkgrupp ligger kvar. Utgå från att brottet varken är ringa eller grovt och att inget annat straffbud gäller.|Att medvetet blunda är minst grovt oaktsamt.|n bi FT
+3 På en kvinnas webbplats skriver besökarna mycket hat. Kvinnan slutar med flit att läsa anmälningarna för att slippa se dem. Hon har sett flera inlägg med uppenbar hets mot en folkgrupp men låter dem ligga kvar. Utgå från att brottet varken är ringa eller grovt och att inget annat straffbud gäller.|Att medvetet blunda är minst grovt oaktsamt.|n bi FT
 i2 En användare skriver på ett forum att kommunens chef är dålig på sitt jobb. Den som driver forumet låter inlägget ligga kvar.|Kritiken är inte uppenbart brottslig.|Inlägget hör inte till de brott som räknas upp.|bi FT
 i2 Ett olagligt inlägg läggs ut på natten. Den som driver forumet tar bort det så snart hen ser det på morgonen.|Inlägget tas bort utan grovt dröjsmål.|Ansvaret har tagits.|bg HE
-? 2 Vilka inlägg måste tas bort enligt lagen?|+Uppenbar hets mot folkgrupp|+Uppenbar uppvigling|-Hård kritik mot en politiker // Den är tillåten.|-Inlägg som ägaren inte håller med om // De är tillåtna.
+? 2 Vilka inlägg måste tas bort eller spärras enligt lagen?|+Uppenbar hets mot folkgrupp|+Uppenbar uppvigling|-Hård kritik mot en politiker // Den är tillåten.|-Inlägg som ägaren inte håller med om // De är tillåtna.
 ? 2 Vilken skuld krävs?|+Uppsåt eller grov oaktsamhet|-Vanlig oaktsamhet // Den måste vara grov.|-Ingen, det räcker att regeln har brutits // Uppsåt eller grov oaktsamhet krävs.|-Bara uppsåt // Även grov oaktsamhet räcker.
 = bg|7 §
 ! Det är ett grovt fall att låta inläggen ligga kvar.
 2 Ett forum med 200 000 användare har flera tusen inlägg som uppenbart uppmanar till våld mot en folkgrupp. Ägaren låter dem med flit ligga kvar i två år. Inget annat straffbud gäller.|Omfattningen och tiden talar för grovt brott.|bt UV n
-2 En man driver ett forum där det varje dag läggs ut uppenbart olagliga bilder på utsatta personer. Han tjänar pengar på besöken och stoppar alla försök att ta bort dem. Inget annat straffbud gäller.|Han gör det systematiskt och för vinst.|bt KF n
+2 En man driver ett forum där det varje dag läggs ut bilder på nakna personer som inte har gått med på det. Det är uppenbart olagligt att sprida bilderna. Han tjänar pengar på besöken och stoppar alla försök att ta bort dem. Inget annat straffbud gäller.|Han gör det systematiskt och för vinst.|bt KF n
 3 En ägare av ett stort forum anställer personal för att dölja klagomål om uppenbar uppvigling. Inläggen leder till flera attacker. Inget annat straffbud gäller.|Det är planerat och får allvarliga följder.|bt bi n
 2 På ett stort forum ligger en lista som uppenbart uppviglar till att bränna ner boenden. Ägaren får 90 anmälningar men låter den ligga för att få fler besök. Två hus brinner. Inget annat straffbud gäller.|Ägaren låter mycket farliga meddelanden vara kvar med flit.|bt UV n
 i2 Ett forum med 200 000 användare har hundratals moderatorer som snabbt tar bort olagliga inlägg.|Den som driver forumet tar sitt ansvar.|Inläggen ligger inte kvar.|bt bi
@@ -242,7 +242,7 @@ i2 Ett forum med 200 000 användare har hundratals moderatorer som snabbt tar bo
 = er|3 kap. 1 § och 13 kap. 1 §
 ! Radiosändaren används utan tillstånd eller i strid med villkor.
 2 En taxifirma använder radiosändare på en frekvens som kräver tillstånd. Ägaren vet det men har inget.|Användningen av sändaren kräver tillstånd.|rs et n
-2 En byggfirma har tillstånd för svaga radiosändare. Chefen skruvar med flit upp styrkan tre gånger så mycket som villkoret tillåter.|Även brott mot villkor omfattas.|SA rs n
+2 En byggfirma har tillstånd för svaga radiosändare. Chefen skruvar med flit upp styrkan tre gånger så mycket som villkoret tillåter och använder sändarna så varje dag.|Även brott mot villkor omfattas.|SA rs n
 3 En kvinna slår på en störsändare på tåget för att slippa andras mobilsamtal. Hon vet inte att den kräver tillstånd men har inte undersökt det.|Störsändaren är en radiosändare som kräver tillstånd. Oaktsamhet räcker.|n PO SA
 i2 En man använder en vanlig trådlös router hemma. Signalen når in till grannen, och han har inget eget tillstånd.|Sådan utrustning är undantagen från kravet på eget tillstånd.|Användningen är tillåten.|el rs
 i2 En kvinna lyssnar på radio i bilen. Kanalen hörs dåligt, så hon byter till en annan frekvens.|Hon använder en mottagare, inte en sändare.|Inget tillstånd krävs.|et rs
@@ -251,7 +251,7 @@ i2 En kvinna lyssnar på radio i bilen. Kanalen hörs dåligt, så hon byter til
 = et|9 kap. 34 § och 13 kap. 2 §
 ! Personen för vidare något som hen har hört i sin radiomottagare.
 2 En man hör ett privat samtal mellan två fiskare i sin radio. Den ena berättar om en svår sjukdom. Mannen sprider det med flit till hela byn.|Ett meddelande som inte är för honom eller allmänheten får inte föras vidare.|PO BT n
-2 En kvinna hör en ambulansradio och skriver patientens namn och adress i en chattgrupp med 300 personer. Hon vet att samtalet bara var för sjukvården.|Meddelandet var inte avsett för henne eller allmänheten.|BT er n
+2 En kvinna lyssnar på ambulansens samtal med sin egen radiomottagare och skriver patientens namn och adress i en chattgrupp med 300 personer. Hon vet att samtalet bara var för sjukvården.|Meddelandet var inte avsett för henne eller allmänheten.|BT er n
 3 En hobbylyssnare hör en firmas interna radiosamtal i flera veckor. Hen berättar med flit allt om planerna för en konkurrent.|Den som har hört samtalet får inte olovligen föra det vidare.|n fs2 OA
 i2 En man hör ett privat radiosamtal av misstag och säger inget till någon. Samtalet gäller en känd person, och han lyssnar i några sekunder.|Det är tillåtet att råka höra det.|Brottet gäller att föra det vidare.|PO OA
 i2 En kvinna berättar för en vän vad hon hörde i ett vanligt radioprogram. Programmet avslöjade något pinsamt om en känd politiker.|Programmet är avsett för allmänheten.|Det får spridas.|PO BT
@@ -291,7 +291,7 @@ i2 En friskola säger upp en lärare som har ljugit om sin utbildning. Lärarens
 ! Åldersgränsen eller kravet på godkännande har inte följts.
 1 En biograf släpper medvetet in ett ensamt barn på åtta år till en film som är tillåten från 15 år.|Barnet är för ungt för filmen.|tp VH n
 2 En ungdomsgård visar offentligt en skräckfilm för tolvåringar. Filmen är inte prövad av Mediemyndigheten. Ledaren visste inte att det behövdes.|Filmen måste vara godkänd för barn. Oaktsamhet räcker.|n yg up2
-3 En vaktmästare på en biograf säger att en 13-åring ”ser vuxen ut” och frågar inte om åldern. Filmen är tillåten från 15 år.|Vaktmästaren borde ha kontrollerat åldern.|n FF yg
+3 En vaktmästare på en biograf säger att en 13-åring ”ser vuxen ut” och släpper in hen ensam utan att fråga om åldern. Filmen är tillåten från 15 år.|Vaktmästaren borde ha kontrollerat åldern.|n FF yg
 i2 En pappa låter sin tolvåriga son se en skräckfilm hemma. Filmen har femtonårsgräns, och två av sonens vänner ser den också.|Lagen gäller offentliga visningar.|Hemmet är inte offentligt.|up2 FF
 i2 En biograf släpper in en 16-åring på en film som är tillåten från 15 år. Hen har inget vuxet sällskap och ser yngre ut.|Personen är tillräckligt gammal.|Åldersgränsen följs.|yg FF
 ? 2 Vem godkänner film för barn?|+Mediemyndigheten|-Biografens ägare // Det är Mediemyndigheten.|-Föräldraföreningen // Det är Mediemyndigheten.|-Filmens regissör // Det är Mediemyndigheten.
@@ -300,8 +300,8 @@ i2 En biograf släpper in en 16-åring på en film som är tillåten från 15 å
 = pl|31, 32 och 35 §§
 ! Förteckningen eller materialet till pliktexemplaret saknas.
 2 Ett bolag har beställt spel på skiva från en fabrik i Sverige. Fabriken ska lämna pliktexemplar och ber om den lösenkod som behövs för att använda skivan. Bolagets chef vet att koden ska lämnas men vägrar att ge den till fabriken.|Beställaren ska ge tillverkaren det som behövs för pliktexemplaret.|lb up2 n
-2 Ett filmbolag lämnar filmer till Kungliga biblioteket. Chefen glömmer att föra den lista med registernummer som lagen kräver av den som ger ut filmer på skiva.|Förteckningen är ett krav.|BO lb n
-3 Ett förlag låter en svensk fabrik trycka en skiva. Fabriken ska lämna pliktexemplar. Förlaget får en påminnelse om att skicka häftet som alltid säljs med skivan till fabriken men slarvar bort den.|Beställaren ska ge tillverkaren även de tillbehör som hör till. Oaktsamhet räcker.|n tu lb
+2 Ett filmbolag lämnar filmer till Kungliga biblioteket. Chefen vet att lagen kräver en lista med registernummer av den som ger ut filmer på skiva men struntar i att föra någon.|Förteckningen är ett krav.|BO lb n
+3 Ett förlag låter en svensk fabrik trycka en skiva. Fabriken ska lämna pliktexemplar. Förlaget vet att fabriken måste få häftet som alltid säljs med skivan men struntar i att skicka det.|Beställaren ska ge tillverkaren även de tillbehör som hör till.|n tu lb
 i2 Ett förlag lämnar pliktexemplar med alla tillbehör. Tillbehören är en karta och en skiva med ljudfiler.|Allt material är lämnat.|Skyldigheten är uppfylld.|lb tu
 i2 En privatperson ger sin dagbok till ett släktarkiv men inte till Kungliga biblioteket.|Dagboken är inte utgiven för allmänheten.|Inget pliktexemplar krävs.|lb tu
 ? 1 Vad är ett pliktexemplar?|+Ett exemplar som måste lämnas till bland annat Kungliga biblioteket|-En bok som måste läsas i skolan // Ordet betyder något annat.|-Ett exemplar som författaren får gratis // Ordet betyder något annat.|-En bok som bara får läsas på biblioteket // Ordet betyder något annat.

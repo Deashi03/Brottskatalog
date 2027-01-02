@@ -17,7 +17,7 @@ window.BK_FRAGOR32(String.raw`
 ! Verksamheten saknar tillstånd eller bryter mot kraven.
 2 En man köper små bitar uran av en samlare i utlandet och har dem i en byrålåda. Han vet att innehavet kräver tillstånd men har inget. Utgå från att brottet inte är grovt.|Även att inneha kärnämne kan vara kärnteknisk verksamhet.|st kg n
 2 Ett kraftbolag har ett villkor om att två pumpar alltid ska fungera. Driftchefen vet att en är trasig men kör vidare i tre veckor. Utgå från att brottet inte är grovt.|Villkoret för verksamheten bryts.|kt kf n
-3 En firma gräver ner använt kärnbränsle från Norge på sin tomt i väntan på en slutlig plats. Den vet inte att det krävs särskilt tillstånd. Utgå från att brottet inte är grovt.|Även mellanlagring av kärnavfall från andra länder kräver tillstånd. Oaktsamhet räcker.|n ss kg
+3 En firma gräver ner använt kärnbränsle från Norge på sin tomt i Småland i väntan på en slutlig plats. Den vet inte att det krävs särskilt tillstånd. Utgå från att brottet inte är grovt.|Även mellanlagring av kärnavfall från andra länder kräver tillstånd. Oaktsamhet räcker.|n ss kg
 2 Ett laboratorium köper in en liten mängd plutonium för mätningar. Chefen vet att det krävs tillstånd men väntar inte på det. Utgå från att brottet inte är grovt.|Innehavet kräver tillstånd.|st kg n
 i2 Ett kraftbolag driver sin reaktor med tillstånd och följer alla villkor. En grupp grannar är ändå oroliga och klagar hos myndigheten.|Tillståndet finns.|Driften är tillåten.|kt ss
 i2 En lärare visar en bild av ett kärnkraftverk på lektionen. Hen berättar också hur en reaktor fungerar och vad som kan gå fel.|Ingen kärnteknisk verksamhet bedrivs.|En bild kräver inget tillstånd.|st kt
@@ -25,7 +25,7 @@ i2 En lärare visar en bild av ett kärnkraftverk på lektionen. Hen berättar o
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst två år|-Bara böter // Även fängelse ingår.|-Fängelse i lägst sex månader // Det gäller grovt brott.|-Inget straff // Brottet är straffbart.
 = kg|25 a §
 ! Det är fråga om ett grovt och uppsåtligt brott.
-2 En man har plutonium gömt i en förort. Han vet vad det är och har inget tillstånd. Han letar efter en köpare.|Ämnet är av särskilt farligt slag.|ko st n
+2 En man har två kilo plutonium gömt i ett garage i en förort. Han vet vad det är och har inget tillstånd. Han letar efter en köpare.|Ämnet är av särskilt farligt slag.|ko st n
 2 En chef för en anläggning låter med flit arbetare förvara stora mängder höganrikat uran i en vanlig lagerlokal bredvid en skola. Hen vet att inget tillstånd finns.|Gärningen är särskilt allvarlig.|ko kf n
 3 En grupp bygger i hemlighet en liten anläggning för att anrika uran. Den saknar tillstånd och säger: ”Ingen får veta vad vi kan tillverka här.”|Verksamheten är av särskilt farligt slag och sker med uppsåt.|ko kt n
 2 En anställd tar med flit ut anrikat uran ur en anläggning i sin väska. Hen ska lämna det till en väpnad grupp. Frågan gäller lagen om kärnteknisk verksamhet.|Ämnet är mycket farligt och syftet är allvarligt.|ko st n
@@ -36,7 +36,7 @@ i2 Ett forskningscentrum har höganrikat uran med tillstånd och följer villkor
 ! Myndigheten hindras eller får fel uppgifter.
 2 Strålsäkerhetsmyndigheten begär att få se protokoll från ett kärnkraftverk. Ledningen läser breven men svarar med flit inte.|Bolaget ska lämna de handlingar som behövs för tillsynen.|ko ki n
 2 En chef på en kärnteknisk anläggning säger till Strålsäkerhetsmyndigheten att ett läckage är lagat. Hen vet att det fortfarande läcker.|Uppgiften är falsk.|kr OF n
-3 En lokal säkerhetsnämnd begär upplysningar om ett kärnkraftverk. Bolaget svarar snabbt med siffror som ingen har kontrollerat, trots att experter har varnat för att de är fel.|Det är grovt oaktsamt att lämna sådana uppgifter.|n kr kf
+3 En lokal säkerhetsnämnd begär upplysningar om ett kärnkraftverk. Bolaget svarar snabbt med siffror som är fel och som ingen har kontrollerat, trots att experter har varnat för att de är fel.|Det är grovt oaktsamt att lämna sådana uppgifter.|n kr kf
 2 Strålsäkerhetsmyndigheten vill besöka ett lager för kärnavfall. Chefen vill inte visa lagret och låser med flit grinden.|Myndigheten ska få tillträde.|ko ki n
 i2 Ett kraftbolag släpper in inspektörerna på kärnkraftverket och visar alla papper.|Bolaget gör det som begärs.|Tillsynen hindras inte.|ko kf
 i2 En vakt på ett kärnkraftverk släpper inte in en nyfiken granne. Grannen säger att hen har rätt att kontrollera säkerheten och blir arg.|Grannen är ingen tillsynsmyndighet.|Vakten gör rätt.|ko OT
@@ -45,8 +45,8 @@ i2 En vakt på ett kärnkraftverk släpper inte in en nyfiken granne. Grannen s�
 = ki|27 a §
 ! Kommissionen får ingen eller felaktig information om projektet.
 2 Ett bolag ska bygga en ny reaktor. Projektet måste meddelas Europeiska kommissionen. Ledningen vet det men låter bli.|Kommissionen ska underrättas om projektet.|ko kt n
-2 Ett bolag skriver till Europeiska kommissionen om en ny fabrik för kärnbränsle. Det anger med flit en fjärdedel av den verkliga storleken.|Även oriktiga uppgifter är straffbara.|kt OF n
-3 Ett bolags jurist varnar tre gånger för att ett stort kärnenergiprojekt måste meddelas Europeiska kommissionen. Chefen svarar att det är onödigt pappersarbete och kontrollerar inget.|Det är grovt oaktsamt att strunta i varningarna.|n kt kf
+2 Ett bolag skriver till Europeiska kommissionen om en ny fabrik för kärnbränsle, som måste anmälas dit. Det anger med flit en fjärdedel av den verkliga storleken.|Även oriktiga uppgifter är straffbara.|kt OF n
+3 Ett bolags jurist varnar tre gånger för att ett stort kärnenergiprojekt måste meddelas Europeiska kommissionen. Chefen svarar att det är onödigt pappersarbete och kontrollerar inget. Tiden går ut utan att något är anmält.|Det är grovt oaktsamt att strunta i varningarna.|n kt kf
 2 Ett bolag bygger ut en fabrik för kärnbränsle för flera miljarder. Det väljer att inte berätta för Europeiska kommissionen, fast det vet att projektet omfattas.|Projektet ska meddelas.|ko kt n
 i2 Ett bolag meddelar Europeiska kommissionen alla uppgifter om sitt projekt i tid.|Skyldigheten är uppfylld.|Uppgifterna är riktiga.|ko kt
 i2 Ett kraftbolag målar om sin matsal. Ombyggnaden kostar 400 000 kronor, och ingen myndighet får veta något.|Det är inget sådant investeringsprojekt som ska meddelas.|Ingen underrättelse krävs.|ko kt
@@ -56,7 +56,7 @@ i2 Ett kraftbolag målar om sin matsal. Ombyggnaden kostar 400 000 kronor, och i
 = kf|22 a §
 ! Strålsäkerhetsmyndighetens föreskrifter har inte följts.
 2 Ett bolag ska varje månad räkna sitt kärnämne enligt Strålsäkerhetsmyndighetens föreskrifter. Chefen vet det men låter räkna bara en gång om året. Frågan gäller föreskrifterna.|Föreskriften har åsidosatts.|ki kr n
-2 En anställd fyller inte i den lista över kärnämne som Strålsäkerhetsmyndighetens föreskrifter kräver. Hen glömde det. Frågan gäller föreskrifterna.|Oaktsamhet räcker.|n kr ki
+2 En anställd fyller inte i den lista över kärnämne som Strålsäkerhetsmyndighetens föreskrifter kräver. Listan är hens ansvar, men hen glömde den. Frågan gäller föreskrifterna.|Oaktsamhet räcker.|n kr ki
 3 Ett bolag följer sina egna gamla rutiner i stället för nya föreskrifter från Strålsäkerhetsmyndigheten om redovisning av kärnämne. Chefen har läst de nya men tycker att de gamla är bättre. Frågan gäller föreskrifterna.|De nya föreskrifterna måste följas.|n ki kr
 2 Ett kraftverk ska enligt Strålsäkerhetsmyndighetens föreskrifter rapportera varje flytt av kärnämne. Den ansvariga vet det men hoppar över två flyttar under julen. Frågan gäller föreskrifterna.|Alla flyttar skulle ha rapporterats.|ki kr n
 i2 Ett bolag följer föreskrifterna om redovisning av kärnämne. Redovisningen tar lång tid, och bolaget lämnar den på sista dagen.|Inget har åsidosatts.|Redovisningen är riktig.|kt kr
@@ -76,8 +76,8 @@ i2 En familj lagar mat i en hel och vanlig mikrovågsugn hemma. Den är tio år 
 ? 2 Vilken skuld krävs?|+Uppsåt eller grov oaktsamhet|-Vanlig oaktsamhet // Den räcker inte.|-Ingen, det räcker att regeln har brutits // Uppsåt eller grov oaktsamhet krävs.|-Bara uppsåt // Även grov oaktsamhet räcker.
 = st|3 kap. 1 och 2 §§, 4 kap. 1 §, 6 kap. 1 § och 9 kap. 2 §
 ! Ett tillstånd saknas eller ett förbud i strålskyddslagen bryts.
-2 En djurklinik börjar röntga hundar. Ägaren vet att det krävs tillstånd enligt strålskyddslagen men har inget.|Verksamhet med joniserande strålning kräver tillstånd.|ss sv n
-2 En chef vet att en praktikant är 16 år men låter hen stå bredvid en strålkälla. Hen får en stråldos över gränsen för allmänheten.|Den som är under 18 år får inte utsättas för det i arbetet.|sv AM n
+2 En djurklinik börjar undersöka hundar med datortomografi. Ägaren vet att det krävs tillstånd enligt strålskyddslagen men har inget.|Verksamhet med joniserande strålning kräver tillstånd.|ss sv n
+2 En chef vet att en praktikant är 16 år men låter hen för att spara tid vakta en strålkälla, vilket inte ingår i utbildningen. Hen får en stråldos över gränsen för allmänheten.|Den som är under 18 år får inte utsättas för det i arbetet.|sv AM n
 3 En butik säljer leksaker där tillverkaren med flit har lagt till ett radioaktivt ämne. Butiken har sett en varning om det men säljer dem ändå.|Förbudet gäller bland annat leksaker och smycken.|n lf ss
 2 Ett företag mäter svetsar med en radioaktiv källa. Det har köpt källan begagnad och har inte tagit reda på att det krävs tillstånd enligt strålskyddslagen.|Verksamheten kräver tillstånd.|ss sv n
 i2 En tandläkare röntgar patienter med rätt tillstånd och följer reglerna. Hen röntgar fyrtio personer i veckan, även barn.|Tillståndet finns.|Verksamheten är tillåten.|ss sv
@@ -96,7 +96,7 @@ i2 En 15-åring solar på stranden. Hen ligger där i fyra timmar, blir röd på
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Även fängelse ingår.|-Fängelse i högst sex år // Maxstraffet är sex månader.|-Inget straff // Brottet är straffbart.
 = sv|4 kap. 3 och 5 §§, 8 kap. och 9 kap. 4 §
 ! Läkarkontrollen, villkoret eller svaret till myndigheten saknas.
-2 En läkare har bedömt att en svetsare inte är lämplig för arbete med strålning. Chefen har läst beslutet men låter hen göra det ändå.|Den som har bedömts olämplig får inte ha sådana uppgifter.|ss AM n
+2 En läkare har bedömt att en svetsare inte är lämplig för arbete med röntgen av svetsfogar. Chefen har läst beslutet men låter hen göra det ändå.|Den som har bedömts olämplig får inte ha sådana uppgifter.|ss AM n
 2 En arbetstagare har fått en för hög stråldos på jobbet. Arbetsgivaren vet det men skickar hen inte till läkare.|En läkarundersökning ska ske snarast.|ss st n
 2 Strålsäkerhetsmyndigheten begär papper om en röntgenapparat för sin tillsyn enligt strålskyddslagen. Chefen läser brevet men svarar med flit inte.|Begärda handlingar ska lämnas.|kt OO n
 3 En klinik söker tillstånd enligt strålskyddslagen och skriver att alla är utbildade. Chefen har inte kontrollerat det, och det är viktigt och fel.|Oriktiga uppgifter av betydelse är straffbara. Oaktsamhet räcker.|n OF kt
@@ -108,8 +108,8 @@ i2 En receptionist på ett kontor utan strålning har inte gjort någon sådan l
 = rf|30, 31 och 57 §§
 ! Försäkringen eller säkerheten saknas eller är för låg.
 2 Ett bolag startar en kärnteknisk anläggning. Ledningen vet att det varken finns ansvarsförsäkring eller annan ekonomisk säkerhet.|Försäkringen eller säkerheten är ett krav.|kr ko n
-2 Ett bolag driver en kärnkraftsreaktor. Ledningen vet att försäkringen bara täcker 200 miljoner euro. Lagen kräver 1 200 miljoner.|Skyddet når inte upp till nivån i lagen.|kr kt n
-3 Ett bolag byter försäkring och missar att den nya börjar två veckor för sent. Anläggningen har ingen annan säkerhet under tiden.|Skyddet måste finnas vid varje tidpunkt. Oaktsamhet räcker.|n kr kt
+2 Ett bolag driver en kärnkraftsreaktor. Ledningen vet att försäkringen bara täcker 200 miljoner euro. Lagen kräver 1 200 miljoner. Det finns ingen annan säkerhet.|Skyddet når inte upp till nivån i lagen.|kr kt n
+3 Ett bolag som driver en svensk kärnkraftsreaktor byter försäkring och missar att den nya börjar två veckor för sent. Anläggningen har ingen annan säkerhet under tiden.|Skyddet måste finnas vid varje tidpunkt. Oaktsamhet räcker.|n kr kt
 2 Ett bolag säger upp försäkringen för sin kärntekniska anläggning för att spara pengar. Ledningen vet att det inte finns någon annan säkerhet.|Anläggningen måste vara försäkrad.|kr ko n
 i2 Ett bolag har ingen försäkring men en annan ekonomisk säkerhet som godtas och räcker enligt lagen.|Lagen godtar annan ekonomisk säkerhet.|Kravet är uppfyllt.|kr ko
 i2 En villaägare nära ett kärnkraftverk har ingen hemförsäkring. Hen vet om det men tycker att försäkringen är för dyr.|Skyldigheten gäller den som har anläggningen.|Villaägaren omfattas inte.|kr ko
@@ -119,8 +119,8 @@ i2 En villaägare nära ett kärnkraftverk har ingen hemförsäkring. Hen vet om
 = kr|21 och 26 §§
 ! Uppgiften om kostnader för restprodukterna är falsk.
 2 Ett kärnkraftsbolag vet att avfallet kommer att kosta 9 miljarder att ta hand om. Det anger 4 miljarder till myndigheten. Utgå från att inget brott i brottsbalken är begånget.|Kostnadsuppgiften är medvetet för låg.|kt rf n
-2 Ett kärnkraftsbolag lämnar uppgifter om framtida avfallskostnader. Det utgår med flit från en mängd bränsle som det vet är för liten. Utgå från att inget brott i brottsbalken är begånget.|En oriktig uppgift ger fel beräkning.|kf ki n
-3 En ekonom på ett kärnkraftsbolag kopierar förra periodens kostnader för avfallet. Revisorn har sagt att de var helt fel. Ekonomen skickar dem ändå utan kontroll. Utgå från att inget brott i brottsbalken är begånget.|Det är grovt oaktsamt efter en sådan varning.|n kt BO
+2 Ett kärnkraftsbolag lämnar uppgifter till tillsynsmyndigheten om framtida avfallskostnader. Det utgår med flit från en mängd bränsle som det vet är för liten. Utgå från att inget brott i brottsbalken är begånget.|En oriktig uppgift ger fel beräkning.|kf ki n
+3 En ekonom på ett kärnkraftsbolag kopierar förra periodens kostnader för avfallet. Revisorn har sagt att de var helt fel. Ekonomen skickar dem ändå till tillsynsmyndigheten utan kontroll. Utgå från att inget brott i brottsbalken är begånget.|Det är grovt oaktsamt efter en sådan varning.|n kt BO
 2 Ett kärnkraftsbolag vet att en rivning blir dubbelt så dyr som i den gamla planen. Det skickar ändå den gamla siffran till myndigheten. Utgå från att inget brott i brottsbalken är begånget.|Uppgiften är medvetet för låg.|kt rf n
 i2 Ett kärnkraftsbolag lämnar en noggrann beräkning. Senare blir kostnaden högre än väntat.|En ärlig beräkning är ingen falsk uppgift.|Bolaget hade inget uppsåt och var inte grovt oaktsamt.|kt rf
 i2 Ett kärnkraftsbolag ändrar sin beräkning i tid när det hittar ett fel. Felet var på tolv miljoner kronor, och myndigheten hade inte upptäckt det.|Rätt uppgift lämnas.|Myndigheten får riktiga siffror.|kt BO
@@ -147,17 +147,17 @@ i2 Ett kärnkraftsbolag ändrar sin beräkning i tid när det hittar ett fel. Fe
 1 En målare kopplar in en ny elcentral hos en kund. Hen vet att hen inte är elinstallatör och inte ingår i något elföretag.|Arbetet får bara göras av den som är behörig.|ek FF n
 2 En fabrik har starkström i en hall. Ägaren ser att kablarna gnistrar men kontrollerar dem aldrig.|Ägaren måste kontrollera säkerheten fortlöpande.|em AM n
 3 En händig man drar nya fasta eluttag i sin egen villa efter en film på nätet. Han tror att man får göra allt i sitt eget hus.|Kravet gäller även i det egna hemmet. Oaktsamhet räcker.|n ek en
-2 En vaktmästare byter alla eluttag i ett trapphus. Hen vet att hen inte är elinstallatör och inte arbetar för något elföretag.|Den som gör arbetet saknar rätt att göra det.|ek FF n
+2 En vaktmästare drar nya ledningar och sätter upp nya fasta eluttag i ett trapphus. Hen vet att hen inte är elinstallatör och inte arbetar för något elföretag.|Den som gör arbetet saknar rätt att göra det.|ek FF n
 i2 En auktoriserad elinstallatör drar nya ledningar i ett kök. Ägaren betalar 20 000 kronor för arbetet.|Installatören är behörig.|Arbetet är tillåtet.|ek en
 i2 En kvinna byter glödlampan i sin golvlampa. Hon stänger inte av strömmen först och har ingen utbildning.|Det är inget elinstallationsarbete som kräver behörighet.|Hon får göra det själv.|ek ec
 ? 2 Vem får göra elinstallationsarbete?|+En auktoriserad elinstallatör|+Den som ingår i elföretagets egenkontrollprogram|-Den som äger huset // Det räcker inte.|-Den som har gått en kurs på nätet // Det räcker inte.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst ett år|-Bara böter // Det gäller 49 §.|-Fängelse i högst sex år // Maxstraffet är ett år.|-Inget straff // Brottet är straffbart.
 = ek|16–18, 23–25 och 49 §§
 ! Elföretaget eller utrustningen uppfyller inte kraven.
-2 Ägaren till ett elföretag har fem anställda men vet att ingen av dem är auktoriserad elinstallatör. Frågan gäller företagets organisation.|Företaget måste ha minst en auktoriserad elinstallatör.|ei BO n
+2 Ägaren till ett elföretag vet att företaget inte har någon auktoriserad elinstallatör alls. Frågan gäller företagets organisation.|Företaget måste ha minst en auktoriserad elinstallatör.|ei BO n
 2 En butik säljer hårtorkar som ger stötar. Ägaren vet att de inte uppfyller säkerhetskraven.|Elektrisk utrustning som säljs måste vara säker.|ce FF n
 3 En frisör använder en trasig plattång med synliga trådar på kunder. Hen har inte tänkt på att den kan vara farlig.|Den som använder utrustningen måste försäkra sig om att den är säker. Oaktsamhet räcker.|n ei VK
-2 Ett nystartat elföretag tar sitt första jobb hos en kund på måndag. Ägaren vet att företaget ska anmälas men tänker göra det till Elsäkerhetsverket ”när det blir lugnare”.|Anmälan ska göras innan arbetet börjar.|ei BO n
+2 Ett nystartat elföretag drar el hos sin första kund. Ägaren vet att företaget ska anmälas men tänker göra det till Elsäkerhetsverket ”när det blir lugnare”.|Anmälan ska göras innan arbetet börjar.|ei BO n
 i2 Ett elföretag har gjort sin anmälan, har en auktoriserad installatör och ett program för egenkontroll.|Kraven är uppfyllda.|Företaget får arbeta.|ei en
 i2 En butik säljer testade lampor som uppfyller säkerhetskraven. Lamporna är billiga och kommer från ett annat EU-land.|Utrustningen är säker.|Försäljningen är tillåten.|ce ec
 ? 2 Vad måste ett elföretag göra innan det arbetar hos andra?|+Anmäla sig till tillsynsmyndigheten|-Söka nätkoncession // Den gäller större elledningar.|-Köpa ett elnät // Det är inget krav.|-Ha minst tio anställda // Det är inget krav.
@@ -168,7 +168,7 @@ i2 En butik säljer testade lampor som uppfyller säkerhetskraven. Lamporna är 
 2 Ett företag bygger en starkströmsledning mellan två orter. Chefen vet att den kräver nätkoncession men att företaget saknar det.|Ledningen får inte byggas utan nätkoncession.|er em n
 2 Ett nätbolag har en nätkoncession med villkoret att stolparna ska stå 100 meter från en skola. Chefen vet det men låter ställa dem på 30 meter.|Villkoren i koncessionen måste följas.|er em n
 3 Ett bolag väntar på nätkoncession. Chefen vet att den krävs men låter fälla träd och gräva för stolparna så att allt är klart i tid. Ingen ledning finns än.|Även att förbereda platsen räknas som byggande.|n sa er
-2 En bonde drar en egen starkströmsledning över en allmän väg till grannens gård och använder den. Hen har aldrig undersökt om det krävs någon nätkoncession, och ingen finns.|Ledningen får inte byggas eller användas så.|er em n
+2 En bonde drar en egen starkströmsledning över en allmän väg till grannens gård och använder den. Hen har aldrig undersökt om det krävs någon nätkoncession, och ingen finns. Inget undantag gäller.|Ledningen får inte byggas eller användas så.|er em n
 i2 Ett nätbolag bygger en ledning enligt sin nätkoncession. Ledningen går över en bondes åker, och bonden protesterar.|Koncessionen finns.|Bygget är tillåtet.|er em
 i2 Ett bolag mäter marken för att bestämma var en ledning ska byggas. Markägarna är oroliga, och bolaget har ännu inte fått någon koncession.|Sådana undersökningar räknas inte som byggande.|Ingen koncession krävs ännu.|er em
 ? 1 Vad är en nätkoncession?|+Ett tillstånd att bygga eller använda en elledning|-Ett avtal mellan elbolaget och kunden // Det är ett tillstånd.|-En auktorisation för elektriker // Den gäller en person och inte en ledning.|-En kontroll av att elen är säker // Det är ett tillstånd.
@@ -188,8 +188,8 @@ i2 Ett nätbolag har tillstånd att låta en ledning vara ur bruk i sex år. Den
 ! En föreskrift om driftsäkerhet i elsystemet har inte följts.
 2 En föreskrift om elsystemets driftsäkerhet kräver ett prov av reservkraften varje år. Chefen för ett kraftverk vet det men hoppar över provet två år i rad.|Föreskriften har inte följts.|en ei n
 2 Ett nätbolag ansluter en ny anordning till elsystemet. Den uppfyller inte kraven i föreskriften om driftsäkerhet. Ingen hade kontrollerat det, och den är i drift i åtta månader.|Oaktsamhet räcker.|n ek en
-3 Ett nätbolag får en varning om att ett skydd måste provas enligt föreskriften om elsystemets driftsäkerhet. Det väntar för att slippa ett strömavbrott. Inget fel uppstår.|Inget verkligt avbrott behövs för brottet.|n ei SA
-2 En föreskrift om elsystemets driftsäkerhet kräver utbildning för den som styr ett ställverk. Nätbolagets chef vet det men låter en outbildad person göra det i ett halvår.|Kravet i föreskriften följs inte.|en ei n
+3 Ett nätbolag får en varning om att ett skydd måste provas enligt föreskriften om elsystemets driftsäkerhet. Tiden för provet går ut, men bolaget väntar ett halvår till för att slippa ett strömavbrott. Inget fel uppstår.|Inget verkligt avbrott behövs för brottet.|n ei SA
+2 En föreskrift om elsystemets driftsäkerhet kräver att ett kraftverk hela tiden kan hjälpa till att hålla spänningen jämn. Chefen vet det men stänger av den funktionen i ett halvår för att spara pengar.|Kravet i föreskriften följs inte.|en ei n
 i2 Ett kraftverk gör alla prov som föreskrifterna om driftsäkerhet kräver. Ett prov visar ett fel, och kraftverket lagar det samma dag.|Föreskrifterna följs.|Driften är tillåten.|en ei
 i2 En familj har strömavbrott hemma för att en säkring har gått. De väntar två dagar med att byta den, och maten i frysen blir förstörd.|Familjen har ingen skyldighet enligt föreskrifterna om elsystemet.|Det är ett vanligt fel hemma.|ei SA
 ? 1 Vad ska föreskrifterna skydda?|+Att elsystemet i landet fungerar säkert|-Att elpriset är lågt // Det är inte syftet.|-Att elen kommer från förnybara källor // Det är inte syftet.|-Att kunderna kan byta elbolag // Det är inte syftet.
@@ -198,9 +198,9 @@ i2 En familj har strömavbrott hemma för att en säkring har gått. De väntar 
 = ec|1 och 9 §§
 ! Utrustningen stör eller saknar kontroll i strid med en föreskrift.
 2 En fabrik använder en maskin som stör flygradion. Regeringens föreskrifter om störningar tillåter inte det. Chefen har fått klagomål men gör inget.|Utrustningen stör annan utrustning i strid med föreskriften.|SA ek n
-2 En importör säljer trådlösa dörrklockor. Importören vet att de inte är kontrollerade mot elektromagnetiska störningar som regeringens föreskrifter kräver.|Kontrollen är ett krav.|ek ei n
-3 En nätbutik säljer billiga laddare för solceller. De saknar märkningen om elektromagnetiska störningar som regeringens föreskrifter kräver. Butiken visste inte om kravet.|Oaktsamhet räcker.|n ek cq
-2 Ett företag säljer stora lampor till växthus. De slår ut grannarnas trådlösa nät. Chefen vet att lamporna inte uppfyller regeringens föreskrifter om störningar.|Lamporna stör annan utrustning i strid med föreskrifterna.|SA ek n
+2 En importör säljer elektriska slipmaskiner. Importören vet att de inte är kontrollerade mot elektromagnetiska störningar som regeringens föreskrifter kräver. Utgå från att ingen sanktionsavgift kan tas ut.|Kontrollen är ett krav.|ek ei n
+3 En nätbutik säljer billiga laddare för solceller. De saknar märkningen om elektromagnetiska störningar som regeringens föreskrifter kräver. Butiken visste inte om kravet. Utgå från att ingen sanktionsavgift kan tas ut.|Oaktsamhet räcker.|n ek cq
+2 Ett företag säljer stora lampor till växthus. De slår ut grannarnas trådlösa nät. Chefen vet att lamporna inte uppfyller regeringens föreskrifter om störningar. Utgå från att ingen sanktionsavgift kan tas ut.|Lamporna stör annan utrustning i strid med föreskrifterna.|SA ek n
 i2 En butik säljer datorer som är kontrollerade och märkta enligt föreskrifterna. En kund tycker ändå att datorn stör radion hemma.|Kraven är uppfyllda.|Försäljningen är tillåten.|ek ce
 i2 En granne spelar hög musik på kvällen. Musiken stör flera andra i huset, och grannen sänker inte trots att de ber om det.|Högt ljud är ingen elektromagnetisk störning.|Andra regler kan gälla för buller.|SA ek
 ? 2 Vad betyder elektromagnetisk störning?|+Att en apparat stör hur en annan apparat fungerar|-Att någon får en stöt av en apparat // Det gäller elsäkerhet.|-Att en apparat låter mycket // Ljud är ingen sådan störning.|-Att strömmen går i hela området // Det är ett strömavbrott.
@@ -232,7 +232,7 @@ i2 En kommun lägger ett rör för dricksvatten. Röret går genom tre byar, och
 ! Anmälan om kvotplikt saknas eller uppgiften är falsk.
 2 Ett elbolag blir kvotpliktigt. Det vet att det måste anmäla det men låter bli. Utgå från att brottet varken är ringa eller grovt.|Kvotplikten ska anmälas till myndigheten.|cp em n
 2 En elleverantör skriver med flit i deklarationen för elcertifikat att den har sålt 80 enheter el. Den har sålt 100. Utgå från att brottet varken är ringa eller grovt.|Uppgiften om mängden är falsk.|cg cp n
-3 En stor elanvändare räknas som kvotpliktig. Chefen får veta det av en konsult men säger: ”Vi väntar och ser om någon märker det.” Ingen anmälan görs. Utgå från att brottet varken är ringa eller grovt.|Den som med uppsåt inte anmäler sig kan dömas.|n cp SB
+3 En stor elanvändare räknas som kvotpliktig. Chefen får veta det av en konsult men säger: ”Vi väntar och ser om någon märker det.” Ett halvår senare är inget anmält. Utgå från att brottet varken är ringa eller grovt.|Den som med uppsåt inte anmäler sig kan dömas.|n cp SB
 2 Ett elbolag vet att det måste anmäla sin kvotplikt inom två veckor. Det väntar med flit i ett halvår för att se om myndigheten frågar. Utgå från att brottet varken är ringa eller grovt.|Kvotplikten skulle ha anmälts.|cp em n
 i2 En elleverantör anmäler sin kvotplikt och lämnar rätt uppgifter. Avgiften blir mycket högre än vad företaget hade räknat med.|Skyldigheten är uppfylld.|Deklarationen är riktig.|cg cp
 i2 En elleverantör skriver av slarv fel mängd såld el i sin årliga deklaration. Hen trodde att siffran var rätt.|Brottet kräver uppsåt.|Slarv räcker inte.|cg cp
@@ -242,8 +242,8 @@ i2 En elleverantör skriver av slarv fel mängd såld el i sin årliga deklarati
 ! Brottet mot kvotplikten är grovt.
 2 En stor elleverantör har två bokföringar. I deklarationerna för elcertifikat döljer den hälften av elen i fem år och tjänar 60 miljoner kronor.|Det är planerat, pågår länge och gäller mycket pengar.|cq cp n
 2 Ett elbolag använder falska avtal för att dölja enorma mängder såld el i sina deklarationer för elcertifikat år efter år. Frågan gäller elcertifikaten.|Falska handlingar, omfattning och tid talar för grovt brott.|cq UR n
-3 En koncern flyttar med flit el mellan skalbolag för att ingen ska anmäla kvotplikt. Upplägget gäller mycket stora belopp och pågår i sex år.|Ett avancerat och omfattande upplägg talar för grovt brott.|cq cp n
-2 En ledningsgrupp i ett elbolag bestämmer att tusentals kunder ska utelämnas i deklarationerna för elcertifikat. Det pågår i fyra år.|Det är planerat och i stor omfattning.|cq cp n
+3 Ett stort elbolag vet att det är kvotpliktigt. Med flit flyttar ledningen el mellan skalbolag i sex år och anmäler ingenting, för att myndigheten inte ska se det. Det gäller mycket stora belopp.|Ett avancerat och omfattande upplägg talar för grovt brott.|cq cp n
+2 En ledningsgrupp i ett elbolag bestämmer att tusentals kunder och all deras el ska utelämnas i deklarationerna för elcertifikat. Det pågår i fyra år.|Det är planerat och i stor omfattning.|cq cp n
 i2 Ett stort elbolag säljer mycket el och deklarerar allt rätt för elcertifikaten. Det säljer el för två miljarder kronor om året.|Uppgifterna är riktiga.|Att bolaget är stort gör inget till brott.|cq cp
 ? 2 Vad kan tala för grovt brott?|+Stora belopp|+Att det är planerat och pågår länge|-Att elen kommer från vind // Det saknar betydelse.|-Att bolaget har många anställda // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i högst två år|-Böter // Grovt brott ger fängelse.|-Böter eller fängelse i högst sex månader // Det gäller normalfallet.|-Fängelse i lägst två år // Två år är det högsta straffet.
@@ -261,8 +261,8 @@ i2 En säljare skriver fel på en krona när elcertifikaten ska registreras. Hen
 = ol|3 och 7 §§
 ! Åtgärden med kraftverket saknar tillstånd.
 2 Ett bolag börjar bygga ett nytt kraftverk som ska drivas med olja. Ledningen vet att det kräver tillstånd enligt förordningen men att inget finns. Inget annat straffbud gäller.|Bygget får inte börja före tillståndet.|ng rl n
-2 Ett bolag bygger om ett kraftverk så att det kan köras med olja. Chefen har skickat ansökan om tillstånd men får inget svar och börjar ändå. Inget annat straffbud gäller.|En ansökan är inget tillstånd.|n en rl
-3 Ett bolag låter en entreprenör gjuta grunden till ett oljeeldat kraftverk. Chefen trodde att tillståndet bara behövdes före start av driften. Inget annat straffbud gäller.|Tillståndet måste finnas innan åtgärden börjar. Oaktsamhet räcker.|n ng em
+2 Ett bolag bygger om ett kraftverk så att det främst ska köras med olja, vilket kräver tillstånd. Chefen har skickat ansökan om tillstånd men får inget svar och börjar ändå. Inget annat straffbud gäller.|En ansökan är inget tillstånd.|n en rl
+3 Ett bolag låter en entreprenör gjuta grunden till ett stort oljeeldat kraftverk som kräver tillstånd. Chefen trodde att tillståndet bara behövdes före start av driften. Inget annat straffbud gäller.|Tillståndet måste finnas innan åtgärden börjar. Oaktsamhet räcker.|n ng em
 2 Ett gaseldat verk får en ny panna för olja. Ledningen vet att förordningen kräver tillstånd för ombyggnaden men söker inget. Inget annat straffbud gäller.|Ombyggnaden kräver tillstånd.|ng rl n
 i2 Ett bolag bygger ett oljeeldat kraftverk med det tillstånd som krävs. Det ska bara användas när elen inte räcker till.|Tillståndet finns.|Bygget är tillåtet.|rl ng
 i2 En familj har en gammal oljepanna i källaren. Den ger värme till hela huset, och familjen har inget tillstånd för den.|Pannan är inget kraftverk.|Förordningen gäller inte den.|rl ng
