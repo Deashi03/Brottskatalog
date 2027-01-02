@@ -354,7 +354,7 @@ i2 Ett spelbolag med svensk licens har ett lotteri enligt reglerna.|Licensen fin
 2 Ett nätverk ordnar hemliga pokerturneringar i 14 städer utan licens. Insatserna är på 70 miljoner kronor, och spelare som inte kan betala får besök.|Verksamheten är stor, organiserad och hänsynslös.|sv sh n
 i2 Ett stort spelbolag med svensk licens har 600 000 kunder.|Bolaget har licens.|Stor omfattning är inte olaglig när licens finns.|sv sh
 ? 2 Vad kan göra brottet grovt?|+Att det sker yrkesmässigt och systematiskt|+Större omfattning|-Att spelarna är trötta // Det saknar betydelse.|-Att lokalen är blå // Det saknar betydelse.
-? 2 Vilken skuld krävs för grovt brott?|+Uppsåt|-Vanlig oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte för grovt brott.|-Ingen skuld // Uppsåt krävs.
+? 2 Vilken skuld krävs för grovt brott?|+Uppsåt|-Vanlig oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte för grovt brott.|-Ingen skuld // Brottet kräver uppsåt.
 = sf|19 kap. 2 §
 ! Personen hjälper andra att delta i olovligt spel.
 2 En bloggare får betalt för att länka till ett kasino på nätet. Kasinot saknar den licens som krävs, och bloggaren vet det. Utgå från att brottet varken är ringa eller grovt.|Reklamen främjar att människor deltar i olovligt spel.|sv BE n
@@ -454,7 +454,7 @@ i2 En registrerad mäklare säljer en lägenhet åt en kund.|Mäklaren är regis
 i2 En konsument betalar för tidsdelat boende när ångerfristen har gått ut. Allt annat är rätt.|Betalning får krävas då.|Ångerfristen har löpt ut.|BE OK
 i2 Ett hotell tar betalt i förskott för en natt.|En vanlig hotellnatt är inget avtal om tidsdelat boende.|Lagen gäller inte en sådan bokning.|BE OK
 ? 2 Vad är tidsdelat boende?|+Rätt att använda ett boende under vissa tider i flera år|-Att arbeta deltid // Det är något annat.|-Att bo på jobbet // Det är något annat.|-Att dela rum med sitt syskon // Det är något annat.
-? 2 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Uppsåt krävs.
+? 2 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Brottet kräver uppsåt.
 ## lagen om handel med begagnade varor
 = bh|5 och 14 §§
 ! Handlaren är inte registrerad eller saknar anteckningar.
@@ -594,7 +594,7 @@ i2 En villaägare har ingen lista över sina rum.|Lagen gäller vissa bostadsfö
 i2 En markägare fäller träd på sin mark. Ingen fastighetsreglering pågår, och alla regler om skogsbruk följs.|Det finns inget förbud från Lantmäterimyndigheten.|Avverkningen är tillåten.|AK sk2
 i2 En man känner inte till förbudet, eftersom brevet kom till fel adress. Han fäller ett träd.|Det krävs uppsåt.|Han visste inte om förbudet.|OB AK
 ? 1 Vem fattar beslutet?|+Lantmäterimyndigheten|-Polisen // Det är Lantmäterimyndigheten.|-Grannen // Det är Lantmäterimyndigheten.|-Försäkringsbolaget // Det är Lantmäterimyndigheten.
-? 2 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Uppsåt krävs.
+? 2 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Brottet kräver uppsåt.
 ## lagen om avveckling av fideikommiss
 = fd|21 och 39 §§
 ! Dödsfallet skulle ha anmälts inom en månad.
@@ -614,5 +614,5 @@ i2 En man ärver ett vanligt hus efter sin far. Han anmäler inget till fideikom
 i2 En bondes kor går sönder ett stängsel på natten och betar hos grannen. Bonden hämtar dem genast.|Det krävs uppsåt.|Bonden släppte inte ut dem med avsikt.|EF SG
 i2 En bonde låter sina kor beta på den egna inhägnade åkern.|Betet är tillåtet.|Marken är inhägnad.|DJ EF
 ? 2 Vad handlar lagen om ägofred om?|+Betande djur och stängsel|-Krig mellan länder // Lagen gäller bete och stängsel.|-Aktier // Lagen gäller bete och stängsel.|-Tystnad på bibliotek // Lagen gäller bete och stängsel.
-? 1 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Uppsåt krävs.
+? 1 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Brottet kräver uppsåt.
 `,'ovning-data-32-3c');

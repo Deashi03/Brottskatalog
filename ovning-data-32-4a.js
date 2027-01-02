@@ -212,7 +212,7 @@ i2 Ett stort bolag säljer vetemjöl som bistånd till hungrande i ett land unde
 3 Två bröder turas om att sälja maskiner till samma förbjudna köpare. De vet om EU-förbudet och delar upp affärerna för att de ska se små ut. Totalt är det 80 miljoner kronor. Utgå från att inget av brotten för sig är grovt.|Uppdelningen hindrar inte att brotten bedöms tillsammans.|sb sf n
 i2 Ett företag säljer 30 bilar till ett land utan sanktioner.|Inget förbud gäller.|Många affärer är inte brott i sig.|sb sf
 i2 En organisation skickar 40 sändningar med mediciner som nödhjälp till ett land under sanktioner.|Humanitärt stöd är undantaget.|Inget av sändningarna är brott.|sb sg
-? 2 Vad krävs för brottet?|+Minst två uppsåtliga sanktionsbrott|+Ett samband mellan dem|-Att de sker samma dag // Det krävs inte.|-Minst hundra brott // Två kan räcka.
+? 2 Vad krävs för brottet?|+Minst två uppsåtliga sanktionsbrott|+Ett samband mellan dem|-Att de sker samma dag // Det krävs inte.|-Minst hundra brott // Redan två brott kan räcka.
 ? 1 Vilket straff har brottet?|+Fängelse i två till sex år|-Böter // Brottet ger fängelse.|-Fängelse i högst tre år // Det gäller ett vanligt sanktionsbrott.|-Fängelse i högst ett år // Det lägsta straffet är två år.
 ## lagen om frysning av tillgångar
 = fb|3–5 och 19 §§
@@ -231,7 +231,7 @@ i2 En man får tillbaka kontrollen över sina pengar när frysningsbeslutet har 
 3 En man vars tillgångar är frysta enligt frysningslagen betalar 200 000 kronor för sprängmedel till en terrorattack. Frågan gäller frysningsbeslutet.|Syftet gör gärningen särskilt allvarlig.|fb fr n
 3 En ekonom lurar banken med falska papper i två år så att en fryst förmögenhet på 30 miljoner kan användas. Hen vet om beslutet enligt frysningslagen. Frågan gäller beslutet.|Brottet är systematiskt och gäller mycket pengar.|fb sb n
 i2 En bank låser ett konto med 10 miljoner kronor enligt ett frysningsbeslut.|Banken följer beslutet.|Inga pengar lämnas ut.|fb sb
-? 2 Vilken skuld krävs för grovt brott?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker för normalfallet men inte för grovt brott.|-Ingen skuld // Uppsåt krävs.
+? 2 Vilken skuld krävs för grovt brott?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker för normalfallet men inte för grovt brott.|-Ingen skuld // Brottet kräver uppsåt.
 ? 1 Vilket straff har brottet?|+Fängelse i två till sex år|-Böter // Grovt brott ger fängelse.|-Fängelse i högst tre år // Det gäller normalfallet.|-Böter eller fängelse i högst sex månader // Det gäller ringa brott.
 = fr|19 § andra stycket
 ! Brottet mot frysningsbeslutet är ringa.
@@ -323,7 +323,7 @@ i2 En hobbybyggare limmar en modell av ett stridsflygplan i plast.|Modellen är 
 3 En konstruktör ger med flit en annan stat hela ritningen till ett hemligt robotvapen. Inget tillstånd finns. Det sker en enda gång mot hög betalning. Frågan gäller lagen om krigsmateriel.|Även en enda gång kan vara mycket allvarlig.|kt pt n
 3 En mäklare i Sverige ordnar med flit ett helt krigsfartyg till en stat i krig, utan tillstånd. Fartyget finns i ett annat land. Inga sanktioner gäller.|Även materiel som finns utomlands omfattas, och affären är mycket stor.|kt ko n
 i2 Ett stort bolag exporterar krigsmateriel för miljarder med alla tillstånd.|Tillstånden finns.|Stora belopp är inget brott i sig.|kt ku
-? 2 Vilken skuld krävs för grovt brott?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Uppsåt krävs.
+? 2 Vilken skuld krävs för grovt brott?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Brottet kräver uppsåt.
 ? 1 Vilket straff har brottet?|+Fängelse i sex månader till sex år|-Böter // Grovt brott ger fängelse.|-Böter eller fängelse i högst två år // Det gäller normalfallet.|-Böter eller fängelse i högst sex månader // Det gäller oaktsamhet.
 = ko|25 § andra stycket
 ! Det är oaktsamhet som gör att tillståndet saknas.
@@ -332,7 +332,7 @@ i2 Ett stort bolag exporterar krigsmateriel för miljarder med alla tillstånd.|
 3 En verkstad tror att tillståndet för krigsmateriel gäller till maj. Det gick ut i mars. Den tillverkar i april. Fallet är inte ringa.|Verkstaden borde ha kollat datumet.|n kt kk
 i2 En privatperson lånar ut ett vanligt tält till en vän utomlands.|Tältet är ingen krigsmateriel.|Inget tillstånd krävs.|kt pt
 i2 Ett företag har kontrollerat allt noga, och tillståndet för krigsmateriel gäller.|Företaget har inte varit oaktsamt.|Tillståndet finns.|kt ku
-? 2 Vad skiljer brottet från 25 § första stycket?|+Här saknas uppsåt|-Här måste vapnet vara trasigt // Det krävs inte.|-Här gäller det bara ammunition // Det stämmer inte.|-Här är straffet högre // Det är lägre.
+? 2 Vad skiljer brottet från 25 § första stycket?|+Här saknas uppsåt|-Här måste vapnet vara trasigt // Det krävs inte.|-Här gäller det bara ammunition // Det stämmer inte.|-Här är straffet högre // Straffet är lägre här.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Även fängelse ingår.|-Böter eller fängelse i högst två år // Det gäller uppsåtligt brott.|-Inget straff // Brottet är straffbart.
 = ku|21 och 27 §§
 ! Uppgiften, anmälan eller villkoret för tillståndet är det som är fel.

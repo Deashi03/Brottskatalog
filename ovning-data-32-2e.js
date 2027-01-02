@@ -131,7 +131,7 @@ i2 En helikopterpilot landar i ett område med landningsförbud för att rädda 
 2 En kabinchef arbetar trots att hens behörighet gick ut förra månaden. Hen vet att Transportstyrelsens föreskrifter kräver en ny.|Kravet på giltig behörighet följs inte.|lf ob n
 i2 En pilot rapporterar en händelse i rätt tid, men myndighetens system tappar bort rapporten.|Piloten har fullgjort sin skyldighet.|Rapporten lämnades i rätt tid.|ob lt
 ? 2 Vad kan brottet gälla?|+Flygcertifikat som inte medförs|+Rapportering av händelser|+Transport av visst gods|-Landning på förbjuden plats // Det är ett annat brott.|-Passagerares klädsel // Den regleras inte.
-? 3 Vilken skuld räcker inte för ansvar enligt förordningen?|+Ringa oaktsamhet|-Uppsåt // Uppsåt räcker.|-Grov oaktsamhet // Grov oaktsamhet räcker.|-Oaktsamhet som inte är ringa // Den räcker.
+? 3 Vilken skuld räcker inte för ansvar enligt förordningen?|+Ringa oaktsamhet|-Uppsåt // Den som har uppsåt kan dömas.|-Grov oaktsamhet // Grov oaktsamhet räcker.|-Oaktsamhet som inte är ringa // Sådan oaktsamhet räcker.
 = eu|13 kap. 1 a §
 ! Regeln i EU-förordningen gäller direkt.
 2 En pilot flyger i moln med ett plan och ett certifikat som inte är avsett för det. Det strider mot EU:s trafikregler för luftfarten. Utgå från att det inte finns något strängare straffbud.|EU:s trafikregler gäller direkt.|vf ob n

@@ -88,6 +88,8 @@ MJ v19-miljobrott|Brottet gäller den som till exempel släpper ut ett ämne som
 KN knivbrott|Brottet gäller kniv eller annat farligt föremål på allmän plats, i skola eller i ett fordon på allmän plats.`.trim().split('\n').map(r=>{const[k,w]=r.split('|'),[c,id]=k.split(' ');return [c,['@'+id,w]];}));
 const D=window.BK_OVNING_DATA26,fel=D.fel30;
 const fraga=q=>/\?$/.test(q)?q:q+' Vilket brott?';
+// Kortens straffskala hänvisar till ett annat brott och räcker inte som facit.
+D.skipAuto.push(...['osann-utsaga-infor-nordisk-domstol','ovarsam-utsaga-infor-nordisk-domstol','osann-utsaga-infor-en-internationell-domstol','ovarsam-utsaga-infor-en-internationell-domstol'].map(x=>'v15-family-'+x));
 window.BK_FRAGOR32=(text,namn)=>{
  let lag='',K={},id='',s='',inget='',nr=0;
  const fail=m=>fel.push((namn||'ovning-data-32')+' rad '+nr+' ('+id+'): '+m);
@@ -97,7 +99,7 @@ window.BK_FRAGOR32=(text,namn)=>{
   const c=l[0],d=l.slice(1).trim().split('|').map(x=>x.trim());
   if(c==='#'){if(d[0][0]==='#')lag=d[0].slice(1).trim();else{lag=d[0];K={};}id='';continue;}
   if(c==='~'){const[k,v]=d[0].split(/\s+/);K[k]=v==='-'?[d[1],d[2]]:['@'+v,d[1]];if(!K[k][1])fail('förklaring saknas för '+k);continue;}
-  if(c==='='){id=((K[d[0]]||GEMENSAMMA[d[0]])?.[0]||'').replace(/^@/,'');s=(lag+' '+(d[1]||'')).trim();inget='';if(!id)fail('okänd kod '+d[0]);else if(D.sets[id])fail('brottet har redan frågor');D.sets[id]??=[];continue;}
+  if(c==='='){id=((K[d[0]]||GEMENSAMMA[d[0]])?.[0]||'').replace(/^@/,'');s=(lag+' '+(d[1]||'')).trim();inget='';if(!id)fail('okänd kod '+d[0]);else if(D.sets[id])fail('brottet har redan frågor');D.sets[id]??=[];(window.BK_OVNING32_IDS||=[]).push(id);continue;}
   const qs=D.sets[id];if(!qs){fail('rad utan brott');continue;}
   if(c==='!'){inget=d.join('|');continue;}
   if(c==='?'){const m=d[0].match(/^([123])\s+(.+)$/);if(!m){fail('rekvisitfråga utan nivå');continue;}

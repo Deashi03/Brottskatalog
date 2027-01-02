@@ -236,7 +236,7 @@ i2 En kommun lägger ett rör för dricksvatten.|Vattnet är inget bränsle.|Lag
 2 Ett elbolag vet att det måste anmäla sin kvotplikt inom två veckor. Det väntar med flit i ett halvår för att se om myndigheten frågar. Fallet är varken ringa eller grovt.|Kvotplikten skulle ha anmälts.|cp em n
 i2 En elleverantör anmäler sin kvotplikt och lämnar rätt uppgifter.|Skyldigheten är uppfylld.|Deklarationen är riktig.|cg cp
 i2 En elleverantör lämnar fel siffra av slarv och trodde att den var rätt.|Brottet kräver uppsåt.|Slarv räcker inte.|cg cp
-? 2 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Uppsåt krävs.
+? 2 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Brottet kräver uppsåt.
 ? 1 Vilket straff har normalfallet?|+Böter eller fängelse i högst sex månader|-Bara böter // Även fängelse ingår.|-Fängelse i högst två år // Det gäller grovt brott.|-Inget straff // Brottet är straffbart.
 = cg|7 kap. 1 § andra stycket
 ! Brottet mot kvotplikten är grovt.

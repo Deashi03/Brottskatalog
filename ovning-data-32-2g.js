@@ -214,7 +214,7 @@ i2 En bilist stannar vid ett rött ljus i en minut med motorn i gång.|Att stå 
 2 En svensk redare vill bli av med en gammal färja. Hen säljer den till en skrot i Indien som inte finns på EU:s lista och skriver ”reparation” i papperen. Fartyget omfattas.|Skrotning får bara ske på godkända varv.|at mb n
 i2 En redare skrotar sitt fartyg på en anläggning som finns på EU:s lista.|Anläggningen är godkänd.|Redaren uppfyller sin skyldighet.|at mb
 i2 En redare säljer ett fungerande fartyg till ett annat rederi som ska använda det i många år.|Fartyget ska inte återvinnas.|Skyldigheten gäller fartyg som ska återvinnas.|at fk
-? 1 Vem har ansvaret?|+Fartygsägaren|-Kranföraren på varvet // Det är ägaren.|-Den sista passageraren // Det är ägaren.|-Hamnens kiosk // Det är ägaren.
+? 1 Vem har ansvaret?|+Fartygsägaren|-Kranföraren på varvet // Ansvaret ligger på ägaren.|-Den sista passageraren // Ansvaret ligger på ägaren.|-Hamnens kiosk // Ansvaret ligger på ägaren.
 ? 2 Varför finns regeln?|+För att skydda människor och miljö vid skrotning|-För att höja priset på fartyg // Det är inte syftet.|-För att gynna svenska rederier // Det är inte syftet.|-För att fartyg ska bli vackrare // Det är inte syftet.
 
 # lagen om införande av miljöbalken
@@ -290,7 +290,7 @@ i2 En villaägare eldar med ved i sin kamin.|En kamin kräver inget utsläppstil
 2 Ett värmeverk vill få ett utsläppstillstånd snabbt. Chefen stryker en hel oljepanna ur ansökan så att den ser enklare ut.|En viktig uppgift har utelämnats med flit.|vk fk n
 i2 Ett företag skriver fel förnamn på kontaktpersonen i ansökan om utsläppstillstånd.|Felet ger ingen risk för ett felaktigt tillstånd.|Uppgiften saknar betydelse för tillståndet.|vk fk
 ? 1 Var finns den oriktiga uppgiften?|+I en ansökan om utsläppstillstånd|-I den årliga utsläppsrapporten // Det är ett annat brott.|-I en rapport om verksamhetsnivå // Det är ett annat brott.|-I en bilannons // Den rör inte tillståndet.
-? 2 Måste tillståndet ha getts på fel grund?|+Nej, det räcker med en risk för det|-Ja, tillståndet måste ha börjat gälla // Risken räcker.|-Ja, och någon måste ha skadats // Det krävs ingen skada.|-Nej, och det krävs ingen risk heller // Det måste finnas en risk.
+? 2 Måste tillståndet ha getts på fel grund?|+Nej, det räcker med en risk för det|-Ja, tillståndet måste ha börjat gälla // Det räcker att det finns en risk.|-Ja, och någon måste ha skadats // Det krävs ingen skada.|-Nej, och det krävs ingen risk heller // Det måste finnas en risk.
 = vk|35 §
 ! Uppgiften i rapporten kan leda till att för få utsläppsrätter lämnas.
 2 Ett raffinaderi uppger 50 000 ton utsläpp i sin utsläppsrapport. Det rätta är 90 000 ton.|För få utsläppsrätter riskerar att överlämnas.|vr fk n

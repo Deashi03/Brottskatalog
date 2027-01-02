@@ -18,14 +18,20 @@ const title=id=>byId[id]?byId[id].title:id;
 const qTitle=q=>q.g||title(q.crime);
 const label=x=>x[0]==='@'?title(x.slice(1)):x;
 const fixed=c=>/^(Böter|Penningböter|Dagsböter|Fängelse)/.test(c.penalty||'')&&!/Villkorad|Beror|följer/.test(c.penalty);
+let fastaBrott=null;
+const fasta=()=>fastaBrott||=crimes.filter(x=>!x.stageType&&fixed(x)&&D.sets[x.id]);
 /** Två frågor om straffskalan, byggda ur korten. Andra brott i samma lag och kapitel används som felaktiga alternativ. */
 function autoQuestions(c){
  if(!fixed(c)||(D.skipAuto||[]).includes(c.id))return [];
  const L=G.lawKey(c),ch=G.chapterOf(c);
- const near=crimes.filter(x=>!x.stageType&&x.id!==c.id&&fixed(x)&&G.lawKey(x)===L)
+ let near=crimes.filter(x=>!x.stageType&&x.id!==c.id&&fixed(x)&&G.lawKey(x)===L)
   .sort((a,b)=>(G.chapterOf(b)===ch)-(G.chapterOf(a)===ch)||(!!D.sets[b.id])-(!!D.sets[a.id]));
- const others=[],seen=new Set([c.penalty]);
- for(const x of near){if(seen.has(x.penalty))continue;seen.add(x.penalty);others.push(x);if(others.length===3)break;}
+ const others=[],seen=new Set([c.penalty]),namn=new Set([c.title]);
+ const valj=l=>{for(const x of l){if(others.length===3)break;if(seen.has(x.penalty)||namn.has(x.title))continue;seen.add(x.penalty);namn.add(x.title);others.push(x);}};
+ valj(near);
+ // Små lagar har sällan fyra olika straffskalor. Då hämtas resten från andra lagar inom samma ämne. Brottets id avgör var urvalet börjar, så att alternativen varierar.
+ if(others.length<3){const andra=fasta().filter(x=>x.id!==c.id&&G.lawKey(x)!==L),n=parseInt(hash(c.id),36)%(andra.length||1),v=andra.slice(n).concat(andra.slice(0,n));
+  valj(v.filter(x=>x.category===c.category));valj(v);near=near.concat(others.filter(x=>!near.includes(x)));}
  if(others.length<3)return [];
  const same=p=>{const m=near.filter(x=>x.penalty===p),c=m.filter(x=>G.chapterOf(x)===ch);return (c.length?c:m).slice(0,3).map(x=>x.title.toLocaleLowerCase('sv'));};
  const list=a=>a.length>1?a.slice(0,-1).join(', ')+' och '+a.at(-1):a[0];
@@ -85,9 +91,10 @@ function lanade(id){
  if(!lan){lan={};for(const k of Object.keys(D.sets))for(const q of questionsFor(k))if(q.t==='typ'&&facit(q)==='eget')for(const a of q.a.slice(1))if(a[0][0]==='@'&&a[0].slice(1)!==k)(lan[a[0].slice(1)]=lan[a[0].slice(1)]||[]).push(q);}
  return lan[id]||[];
 }
-/** Lagar, kapitel och brott som har frågor, i samma ordning som fliken Lagar. */
+/** Lagar, kapitel och brott som har frågor: brottsbalken först, sedan i samma ordning som fliken Lagar. */
 function tree(){
- return G.get().list.map(l=>{
+ const list=G.get().list;
+ return list.filter(l=>l.k==='BrB').concat(list.filter(l=>l.k!=='BrB')).map(l=>{
   const cs=l.crimes.filter(c=>D.sets[c.id]);if(!cs.length)return null;
   const chapters=l.multi?l.nums.map(n=>({n,head:l.heads[n],crimes:l.chapters[n].filter(c=>D.sets[c.id])})).filter(x=>x.crimes.length):[];
   return {law:l,crimes:cs,chapters};

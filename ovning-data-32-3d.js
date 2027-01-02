@@ -117,7 +117,7 @@ i2 En radiojournalist får frågan vem källan är och svarar att hen inte tänk
 i2 En myndighetschef tittar på ett tv-program om myndigheten och skriver ett öppet svar. Chefen frågar inte om källan.|Ingen efterforskning sker.|Det är tillåtet att svara på kritik.|te TF
 i2 En privat ägare av en biltvätt frågar sina anställda vem som har pratat med tv. Företaget har inget uppdrag från det offentliga.|Paragrafen gäller myndigheter och andra allmänna organ.|Biltvätten är ett vanligt privat företag.|ml te
 ? 2 Vad är skillnaden mot motsvarande brott i tryckfrihetsförordningen?|+Här gäller det till exempel radio och tv|-Här är det bara tillåtet på natten // Det stämmer inte.|-Här gäller det bara barn // Det stämmer inte.|-Här krävs ingen myndighet // Det gäller det allmänna.
-? 1 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Uppsåt krävs.
+? 1 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Brottet kräver uppsåt.
 = yu|3 kap. 16 och 18 §§
 ! Skivan eller filmen saknar uppgift om ursprunget.
 2 Ett skivbolag gör tusen cd-skivor i Sverige för försäljning här. Det står inte vem som har låtit göra dem.|Tekniska upptagningar ska ha sådana uppgifter.|tu yg n
@@ -134,7 +134,7 @@ i2 Ett filmbolag gör skivor med tydlig uppgift om beställare, tid, plats och t
 3 En kvinna läser i tidningen att en dvd är konfiskerad. Hon låter vänner låna den en efter en i sin stora filmklubb.|Hon sprider den med vetskap om konfiskeringen.|n up2 ts
 i2 En butik säljer en skiva och vet inte att den är tagen i beslag.|Det krävs vetskap om beslaget.|Butiken visste inte om det.|ts yu
 i2 En domstol häver beslaget av en film. Dagen efter säljer en butik den.|Beslaget gäller inte längre.|Filmen får spridas.|ts yu
-? 2 Vad skiljer brottet från motsvarande brott i tryckfrihetsförordningen?|+Här gäller det en teknisk upptagning|-Här gäller det bara tidningar // De är tryckta skrifter.|-Här räcker oaktsamhet // Vetskap krävs.|-Här krävs det att någon betalar // Det krävs inte.
+? 2 Vad skiljer brottet från motsvarande brott i tryckfrihetsförordningen?|+Här gäller det en teknisk upptagning|-Här gäller det bara tidningar // De är tryckta skrifter.|-Här räcker oaktsamhet // Det krävs att personen vet om det.|-Här krävs det att någon betalar // Det krävs inte.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst ett år|-Bara böter // Även fängelse ingår.|-Fängelse i lägst ett år // Ett år är det högsta straffet.|-Inget straff // Brottet är straffbart.
 = yd|3 kap. 20 och 21 §§
 ! Kopian ur databasen saknar uppgift om ursprunget.
@@ -275,7 +275,7 @@ i2 En besökare läser tydlig information och klickar ja till kakor.|Besökaren 
 i2 VD för ett kommunalt bolag säger upp en anställd som aldrig kommer till jobbet. Medier har ingen betydelse för beslutet.|Uppsägningen har ett annat skäl.|Den är inget straff för att ha lämnat uppgifter.|ml te
 i2 Ett kommunalt bolag bjuder in journalister och svarar öppet på kritik. Ingen frågar efter källan.|Bolaget letar inte efter någon.|Det är tillåtet att svara.|te ye
 ? 2 Varför gäller reglerna ett kommunalt bolag?|+För att kommunen bestämmer över bolaget och anställda ska kunna berätta om brister|-För att alla bolag tillhör kommunen // Det stämmer inte.|-För att bolaget är en tidning // Det krävs inte.|-För att bolaget är utländskt // Det krävs inte.
-? 1 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Uppsåt krävs.
+? 1 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Brottet kräver uppsåt.
 ## lagen om meddelarskydd i vissa enskilda verksamheter
 = ml|2, 4 och 6 §§
 ! Den privata verksamheten är offentligt finansierad och letar efter eller straffar källan.
@@ -293,7 +293,7 @@ i2 En friskola säger upp en lärare som har ljugit om sin utbildning. Lärarens
 2 En ungdomsgård visar offentligt en skräckfilm för tolvåringar. Filmen är inte prövad av Mediemyndigheten. Ledaren visste inte att det behövdes.|Filmen måste vara godkänd för barn. Oaktsamhet räcker.|n yg up2
 3 En vaktmästare på en biograf säger att en 13-åring ”ser vuxen ut” och frågar inte om åldern. Filmen är tillåten från 15 år.|Vaktmästaren borde ha kontrollerat åldern.|n FF yg
 i2 En pappa låter sin tolvåriga son se en skräckfilm hemma.|Lagen gäller offentliga visningar.|Hemmet är inte offentligt.|up2 FF
-i2 En biograf släpper in en 16-åring på en film som är tillåten från 15 år.|Personen är tillräckligt gammal.|Gränsen följs.|yg FF
+i2 En biograf släpper in en 16-åring på en film som är tillåten från 15 år.|Personen är tillräckligt gammal.|Åldersgränsen följs.|yg FF
 ? 2 Vem godkänner film för barn?|+Mediemyndigheten|-Biografens kassör // Det är Mediemyndigheten.|-Föräldraföreningen // Det är Mediemyndigheten.|-Filmens regissör // Det är Mediemyndigheten.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Även fängelse ingår.|-Fängelse i högst två år // Maxstraffet är sex månader.|-Inget straff // Brottet är straffbart.
 ## lagen om pliktexemplar av dokument

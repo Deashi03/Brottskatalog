@@ -36,7 +36,7 @@ window.BK_FRAGOR32(String.raw`
 i2 En kvinna säljer sina aktier i ett privat aktiebolag till sin kollega efter ett samtal.|En enskild försäljning till en bekant är ingen annonsering eller spridning.|Aktierna sprids inte till allmänheten.|ak SV
 i2 Ett publikt aktiebolag annonserar om att köpa nya aktier.|Förbudet gäller privata aktiebolag.|Ett publikt bolag får vända sig till allmänheten.|SV fl
 ? 2 Vad får ett privat aktiebolag inte göra?|+Annonsera ut sina aktier|+Erbjuda aktier till fler än 200 personer hur som helst|-Ha flera aktieägare // Det är tillåtet.|-Sälja varor // Det är tillåtet.
-? 1 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Uppsåt krävs.
+? 1 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Brottet kräver uppsåt.
 = ak|5 kap. och 30 kap. 1 §
 ! Aktieboken saknas, är inte förd eller visas inte.
 1 Ett aktiebolag har bytt ägare fyra gånger. Styrelsen har inte skrivit in någon av dem i aktieboken.|Aktieboken ska föras.|BO lf n
@@ -167,7 +167,7 @@ i2 En borgenär i en konkurs får samma procent som alla andra enligt ackordet.|
 2 Under en företagsrekonstruktion kommer en aktieägare överens med företaget om att få en bil om hen röstar ja till planen.|Även aktieägare som berörs av planen omfattas.|n kr MU
 3 En bank ska rösta om en rekonstruktionsplan. Bankens chef får ett hemligt löfte av företaget om extra ränta bara till banken, i utbyte mot rösten.|Förmånen ligger utanför planen och gäller bara den som röstar.|kr n TH
 2 Ett bageri är under företagsrekonstruktion. En mjölleverantör får löfte om dubbelt pris i ett år om hen röstar för planen.|En röst får inte köpas med en särskild fördel.|kr UT n
-i2 En borgenär röstar nej till en rekonstruktionsplan eftersom den är dålig.|Borgenären har inte begärt någon förmån.|Rösten är fri.|kr UT
+i2 En borgenär röstar nej till en rekonstruktionsplan eftersom den är dålig.|Borgenären har inte begärt någon förmån.|Man får rösta som man vill.|kr UT
 i2 En borgenär får betalt enligt den rekonstruktionsplan som alla har röstat om.|Betalningen följer planen.|Det är ingen hemlig förmån.|kr OG
 ? 2 Vad skiljer brottet från motsvarande brott i konkurslagen?|+Här gäller rösten en rekonstruktionsplan|-Här måste förmånen vara pengar // Det krävs inte.|-Här är det tillåtet att sälja sin röst // Det är förbjudet.|-Här gäller det bara anställda // Det gäller berörda parter.
 ? 1 Vad är syftet med en företagsrekonstruktion?|+Att rädda ett företag med ekonomiska problem|-Att stänga alla företag // Det är inte syftet.|-Att höja skatten // Det är inte syftet.|-Att byta företagets logotyp // Det är inte syftet.
@@ -202,7 +202,7 @@ i2 En konsult får fråga om ett råd men säger nej och berättar om sitt rådg
 i2 En pappa köper en gård och ger den på riktigt till sin dotter. Inget hinder finns enligt jordförvärvslagen.|Dottern är den verkliga ägaren, och inget hinder kringgås.|Ägandet är inget sken.|am BE
 i2 En man står som ägare till en bil som hans bror använder.|Lagen gäller egendom som omfattas av jordförvärvslagen.|En bil omfattas inte.|am BE
 ? 1 Vad är en bulvan?|+Någon som utåt verkar vara ägare men har egendomen för någon annans räkning|-En ägare som bor långt bort // Det är ingen bulvan.|-En mäklare // Det är ingen bulvan.|-En djurart // Ordet betyder något annat här.
-? 2 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Uppsåt krävs.
+? 2 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Brottet kräver uppsåt.
 ## stiftelselagen
 = sm|2 kap. 10 § och 5 kap. 6 §
 ! Uppdraget i stiftelsen är ett sken.
@@ -221,7 +221,7 @@ i2 En ledamot i en stiftelse lämnar styrelsen efter ett år eftersom hen har f�
 2 En man från Kanada som bor där driver ett företag i Stockholm. Föreståndare krävs, men ingen är anmäld.|Den som bor utanför EES måste ha en anmäld föreståndare här.|n ho nf
 3 Ett bolag från Indien har en filial i Sverige. VD slutade för ett år sedan, och ingen ny har utsetts. En anställd förestår verksamheten ändå och vet om det.|Verksamheten drivs utan utsedd VD.|n st ho
 2 Ett företag från Schweiz öppnar en filial i Malmö. Ingen vd anmäls, eftersom ledningen vill sköta allt från Zürich.|Filialen måste ha en anmäld vd.|ho am n
-i2 Ett företag från Japan har en svensk filial med en registrerad VD.|Kraven är uppfyllda.|VD finns.|ho am
+i2 Ett företag från Japan har en svensk filial med en registrerad VD.|Kraven är uppfyllda.|Filialen har en anmäld VD.|ho am
 i2 En turist från Japan handlar kläder i Sverige.|Turisten driver ingen näringsverksamhet.|Inga sådana krav gäller för turisten.|ho kn
 ? 1 Vad är en filial?|+Ett utländskt företags avdelningskontor med egen förvaltning|-Ett barn till ägaren // Ordet betyder något annat här.|-En svensk myndighet // Det är ett avdelningskontor.|-En sorts skatt // Det är ett avdelningskontor.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst ett år // Skalan är bara böter.|-Fängelse i högst två år // Skalan är bara böter.|-Inget straff // Brottet ger böter.

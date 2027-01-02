@@ -87,9 +87,9 @@ i2 Ett gruvbolag anmäler genast till bergmästaren att arbetet har upphört.|An
 2 En kvinna har sin hund lös i närheten av renar på ett område där renskötsel är tillåten. Hunden rör inga renar.|Hunden ska vara kopplad eller instängd.|DJ OB n
 2 En markägare sätter upp ett stängsel tvärs över renarnas fastställda flyttningsväg.|Flyttningsvägen får inte stängas av.|OT EF n
 3 En renägare märker sina egna kalvar med ett märke som inte är registrerat för hen. Hen trodde att släktens gamla märke räckte.|Märket måste vara registrerat för ägaren. Oaktsamhet räcker.|n ST rs
-2 En skoterförare kör ifatt en ren för att klappa den. Renen blir rädd och springer bort från flocken. Renarna betar där det är tillåtet.|Renen skräms.|DJ OC n
+2 En skoterförare kör ifatt en ren för att klappa den. Renen blir rädd och springer bort från flocken. Renarna betar där det är tillåtet.|Renen blir skrämd utan skäl.|DJ OC n
 i2 En vandrare ser renar på avstånd och går tyst en omväg.|Renarna störs inte.|Vandraren visar hänsyn.|DJ TV
-i2 En kvinna har sin hund i koppel på en fjälled nära renar. Hunden är lugn.|Hunden hålls i band.|Regeln följs.|DJ OO
+i2 En kvinna har sin hund i koppel på en fjälled nära renar. Hunden är lugn.|Hunden hålls i band.|Hon följer reglerna.|DJ OO
 ? 2 Vad kan vara brott mot rennäringslagen?|+Att skrämma renar|+Att stänga deras flyttväg|-Att fotografera renar på långt håll // Det är tillåtet.|-Att läsa om renar // Det är tillåtet.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst ett år // Skalan är bara böter.|-Fängelse i högst två år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
 = rs|17–20 och 95 §§

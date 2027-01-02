@@ -251,7 +251,7 @@ i2 En kvinna skriver en skoluppsats om vad en tjänstepensionsförening är.|Hon
 3 En anställd på ett tjänstepensionsföretag vet om meddelandeförbudet. Hen lägger med flit polisens brev så att kunden kan läsa det under ett möte.|Uppgiften kan röjas utan att den anställda säger något.|n BT pp
 i2 Ett tjänstepensionsföretag skickar det vanliga pensionsbeskedet till kunden.|Beskedet avslöjar ingen utredning.|Inget hemligt röjs.|fm bk
 i2 Ett tjänstepensionsföretag svarar på åklagarens frågor inom rätt tid.|Förbudet hindrar inte svar till åklagaren.|Åklagaren har begärt uppgifterna.|fm BT
-? 2 Hur kan en uppgift röjas?|+I ett samtal|+I ett mejl|+Genom en tydlig antydan|-Genom att inte säga något // Då röjs inget.|-Genom att svara åklagaren // Det är tillåtet.
+? 2 Hur kan en uppgift röjas?|+I ett samtal|+I ett mejl|+Genom en tydlig antydan|-Genom att inte säga något // Den som tiger röjer ingenting.|-Genom att svara åklagaren // Det är tillåtet.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst sex månader // Skalan är bara böter.|-Fängelse i högst två år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
 ## lagen om utländska försäkringsgivares och tjänstepensionsinstituts verksamhet i Sverige
 = uf|10 kap. 6 §

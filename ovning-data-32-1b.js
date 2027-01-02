@@ -292,7 +292,7 @@ i2 Ett universitet har tillstånd att hantera ett ämne som är en hälsofarlig 
 2 En kioskägare säljer små flaskor som kunderna blir höga av. En kund säger att innehållet har blivit förbjudet. Ägaren skrattar och kollar aldrig. Ämnet är listat som hälsofarlig vara.|Ägaren borde ha kontrollerat varan.|nf lu do
 i2 En apoteksanställd säljer en laglig kräm. Tillverkaren har utan att någon vet om det blandat i ett ämne som är en hälsofarlig vara. Apoteket har gjort alla kontroller.|Den anställda har varken uppsåt eller varit grovt oaktsam.|Det krävs grov oaktsamhet, och den saknas.|hu nf
 ? 2 Vilken handling är bara straffbar när den är uppsåtlig?|+Innehav av varan|-Försäljning av varan // Den är straffbar även vid grov oaktsamhet.|-Framställning av varan // Den är straffbar även vid grov oaktsamhet.|-Transport av varan när den inte är för eget bruk // Den är straffbar även vid grov oaktsamhet.
-? 2 Vilka påståenden om brottet stämmer?|+Oaktsamheten måste vara grov|+Ringa fall är inte straffbara|-Straffet är högre än för det uppsåtliga brottet // Det är lägre.|-Köparen måste ha skadats // Det krävs inte.|-Det räcker att inneha varan av slarv // Innehav kräver uppsåt.
+? 2 Vilka påståenden om brottet stämmer?|+Oaktsamheten måste vara grov|+Ringa fall är inte straffbara|-Straffet är högre än för det uppsåtliga brottet // Straffet är lägre här.|-Köparen måste ha skadats // Det krävs inte.|-Det räcker att inneha varan av slarv // Innehav kräver uppsåt.
 
 # lustgaslagen
 ~lu v20-olovlig-hantering-av-lustgas|Brottet gäller försäljning och utlämnande av lustgas i strid med lustgaslagen.

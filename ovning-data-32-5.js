@@ -165,7 +165,7 @@ i2 En journalist skriver en artikel om en känd politiker och använder öppna k
 2 En kvinna skickar mycket kränkande brev direkt till kungen gång på gång. Gärningen är ett brott i 5 kap. brottsbalken. Frågan gäller den särskilda bestämmelsen.|Även brott i 5 kap. omfattas.|n am OT
 3 Kungen är utomlands, och en riksföreståndare fullgör hans uppgifter. En man knuffar omkull hen. Gärningen är ett brott i 3 kap. brottsbalken. Frågan gäller den särskilda bestämmelsen.|Även en riksföreståndare skyddas.|n am VM
 i2 En man skriver en artikel där han vill att Sverige ska bli republik.|Det är tillåten politisk kritik.|Han begår inget brott mot någon person.|up am
-i2 En kvinna demonstrerar fredligt utanför slottet.|Demonstrationen är tillåten.|Ingen angrips.|up am
+i2 En kvinna demonstrerar fredligt utanför slottet.|Demonstrationen är tillåten.|Ingen i kungahuset angrips.|up am
 ? 2 Vilka skyddas av bestämmelsen?|+Kungen|+Andra medlemmar av kungahuset|-Alla kommunpolitiker // De skyddas av andra regler.|-Utländska ambassadörer // De skyddas av 19 kap. 11 §.
 ? 2 Vad gör bestämmelsen?|+Den ger ett strängare högsta straff för vissa brott|-Den gör all kritik av kungen förbjuden // Kritik är tillåten.|-Den sänker straffet // Den höjer det högsta straffet.|-Den gäller bara på slottet // Platsen avgör inte.
 = am|3 och 4 kap. och 19 kap. 11 §
@@ -235,7 +235,7 @@ i2 En svensk läser en norsk dom på nätet och missförstår den.|Hen lämnar i
 3 En ekonom är sakkunnig i EU:s tribunal. Under ed lägger hen fram en rapport som hen vet bygger på påhittade tal.|Även tribunalen vid EU-domstolen omfattas.|og iv n
 i2 Ett vittne talar sant under ed i EU-domstolen.|Uppgiften är sann.|Vittnet ljuger inte.|iv no
 i2 En man ljuger i en intervju i tidningen om ett mål i EU-domstolen.|Han talar inte under ed i domstolen.|Brottet gäller uppgifter under ed där.|iv no
-? 1 Vilka domstolar gäller bestämmelsen?|+EU-domstolen|+Internationella brottmålsdomstolen|-Tingsrätten i Malmö // Den är svensk.|-En fotbollsdomare // Det är ingen domstol.
+? 1 Vilka domstolar gäller bestämmelsen?|+EU-domstolen|+Internationella brottmålsdomstolen|-Tingsrätten i Malmö // Det är en svensk domstol.|-En fotbollsdomare // Det är ingen domstol.
 ? 2 Vem kan begå brottet?|+Ett vittne eller en sakkunnig under ed|-En besökare på läktaren // Hen lämnar ingen uppgift under ed.|-En läsare av domen // Hen lämnar ingen uppgift under ed.|-En person som aldrig har hörts // Hen lämnar ingen uppgift under ed.
 = iv|15 kap. 4 b § andra stycket
 ! Uppgiften under ed är osann på grund av grov oaktsamhet.
@@ -244,7 +244,7 @@ i2 En man ljuger i en intervju i tidningen om ett mål i EU-domstolen.|Han talar
 3 En sakkunnig i EU:s tribunal får en varning om att databasen är skadad. Hen använder den ändå under ed och nämner inte varningen. Uppgiften är fel. Hen har inget uppsåt att ljuga.|Hen tar en stor och tydlig risk.|n io nv
 i2 Ett vittne i Internationella brottmålsdomstolen har av grov oaktsamhet fel om en tid men ljuger inte.|För just den domstolen gäller inte ansvaret för grov oaktsamhet.|Lagen har ett undantag.|io nv
 i2 Ett vittne i EU-domstolen säger fel ord, rättar sig genast och förklarar.|Vittnet är noggrant.|Det är ingen grov oaktsamhet.|io nv
-? 2 Vilken domstol är undantagen när det gäller grov oaktsamhet?|+Internationella brottmålsdomstolen|-EU-domstolen // Den omfattas.|-Efta-domstolen // Den omfattas.|-EU:s tribunal // Den omfattas.
+? 2 Vilken domstol är undantagen när det gäller grov oaktsamhet?|+Internationella brottmålsdomstolen|-EU-domstolen // Den domstolen omfattas också.|-Efta-domstolen // Den domstolen omfattas också.|-EU:s tribunal // Den domstolen omfattas också.
 ? 2 Vilken skuld gäller här?|+Grov oaktsamhet|-Uppsåt // Då är det osann utsaga.|-Ingen skuld // Grov oaktsamhet krävs.|-Bara trötthet // Det räcker inte i sig.
 = mm|15 kap. 1 § andra meningen
 ! Vittnet ljuger under ed, även om brottet är mindre allvarligt.
@@ -343,7 +343,7 @@ i2 En man har en falsk sedel i plånboken men vet inte om det.|Han tror att sede
 3 En kvinna hyr ut ett bankfack till en liga. Hon vet att där ligger falska eurosedlar för 5 miljoner kronor som ska spridas.|Även att förvara sedlarna räcker, och värdet är stort.|fn PT n
 3 En barägare låter sin personal ge falska sedlar som växel varje kväll i ett år. Hen köper nya högar varje vecka.|Brottet är systematiskt och drabbar många.|fn pg n
 i2 En polis transporterar en låda med beslagtagna falska sedlar till laboratoriet.|Sedlarna ska undersökas och inte användas.|Polisen gör sitt arbete.|fn pg
-? 2 Vad skiljer brottet från penningförfalskning?|+Här har personen inte nödvändigtvis gjort pengarna själv|-Här är pengarna äkta // De är falska.|-Här gäller det bara mynt // Även sedlar omfattas.|-Här är det tillåtet att sälja dem // Det är förbjudet.
+? 2 Vad skiljer brottet från penningförfalskning?|+Här har personen inte nödvändigtvis gjort pengarna själv|-Här är pengarna äkta // Pengarna är falska här också.|-Här gäller det bara mynt // Även sedlar omfattas.|-Här är det tillåtet att sälja dem // Det är förbjudet.
 ? 1 Vilket straff har brottet?|+Fängelse i sex månader till sex år|-Böter // Grovt brott ger fängelse.|-Fängelse i högst två år // Det gäller normalfallet.|-Böter eller fängelse i högst sex månader // Det gäller ringa brott.
 = mr|14 kap. 8 §
 ! Ett falskt värdemärke eller kontrollmärke används.
@@ -420,7 +420,7 @@ i2 En pappa tar en vanlig bild på sina barn när de badar vid stranden.|Bilden 
 2 Linas faster lär henne att köra på en landsväg. De har aldrig ansökt om att fastern ska få vara handledare.|Övningskörningen följer inte föreskrifterna.|n VT kg
 2 En förare måste enligt sitt körkort ha ett alkolås i bilen. Hen kör sin systers bil utan alkolås och är nykter.|Villkoret om alkolås har inte följts.|RA kg n
 3 En man har tappat bort sina linser men kör ändå till jobbet. Körkortet har ett villkor om glasögon eller linser. Han ser ”rätt bra” ändå.|Villkoret gäller även på korta och vana resor.|n VT kg
-i2 En kvinna kör med de glasögon som körkortet kräver.|Villkoret följs.|Hon får köra.|kg VT
+i2 En kvinna kör med de glasögon som körkortet kräver.|Villkoret följs.|Hon följer villkoret i körkortet.|kg VT
 i2 En man har ett körkort utan villkor. Han använder läsglasögon hemma men inte i bilen.|Körkortet kräver inga glasögon.|Ingen föreskrift överträds.|kg VT
 ? 2 Vad skiljer brottet från olovlig körning enligt första stycket?|+Här har föraren rätt att köra men följer inte en föreskrift|-Här har föraren aldrig haft körkort // Det gäller första stycket.|-Här måste det ha skett en olycka // Det krävs inte.|-Här gäller det bara cyklar // De är inga körkortspliktiga fordon.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst sex månader // Det gäller inte detta fall.|-Fängelse i högst två år // Det är för högt.|-Inget straff // Brottet ger böter.

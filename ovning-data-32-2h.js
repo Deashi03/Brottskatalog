@@ -76,7 +76,7 @@ i2 En kapten kan inte visa dagboken, eftersom den blev förstörd i en brand sam
 3 En redare vill förlänga ett certifikat och säger att fartyget är ombyggt enligt kraven. Ombyggnaden har inte börjat.|Även uppgifter för att förlänga tiden omfattas.|ld n OF
 2 En teknisk chef skriver till tillsynsmyndigheten att fartygets oljefilter är nytt för att få ett certifikat. Filtret är från 1998, och chefen vet det. Bara uppgiften ska bedömas.|Uppgiften är medvetet fel och lämnas för att få ett certifikat.|ld bd n
 i2 En redare skriver fel datum av misstag i en ansökan om certifikat och rättar det samma dag.|Den oriktiga uppgiften måste lämnas med uppsåt.|Felet var ett misstag.|ld bd
-? 2 Vilken skuld krävs för den oriktiga uppgiften?|+Uppsåt|-Oaktsamhet // Den räcker inte för uppgiften.|-Grov oaktsamhet // Den räcker inte för uppgiften.|-Ingen skuld // Uppsåt krävs.
+? 2 Vilken skuld krävs för den oriktiga uppgiften?|+Uppsåt|-Oaktsamhet // Den räcker inte för uppgiften.|-Grov oaktsamhet // Den räcker inte för uppgiften.|-Ingen skuld // Brottet kräver uppsåt.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst två år // Skalan är bara böter.|-Fängelse i högst ett år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
 ## barlastvattenlagen
 = bu|2 kap. 1 § och 8 kap. 1 §
@@ -116,7 +116,7 @@ i2 Ett fartyg får en varning men inget förbud. Det rättar felet samma dag.|In
 2 En styrman följer inte fartygets godkända plan när hen flyttar sediment mellan tankar. Hen har inte läst den. Inget vatten släpps ut.|Planen ska följas. Oaktsamhet räcker.|n bu bd
 3 En kapten säger till inspektören att barlastvattendagboken är försvunnen. Den ligger i kaptenens väska.|Dagboken ska hållas tillgänglig. Här sker det med uppsåt.|bd n ld
 2 En redare skickar ut ett fartyg utan den plan för barlastvatten som måste finnas ombord. Hen vet om det men säger att planen ligger på kontoret.|Planen måste finnas ombord.|ld bd n
-i2 Ett fartyg har en godkänd plan, giltigt certifikat och gjord besiktning. Besättningen följer planen.|Alla krav är uppfyllda.|Inget saknas.|bd bf
+i2 Ett fartyg har en godkänd plan, giltigt certifikat och gjord besiktning. Besättningen följer planen.|Alla krav är uppfyllda.|Allt som krävs finns ombord.|bd bf
 ? 2 Vad kan brottet gälla?|+Att hanteringsplanen saknas|+Att planen inte följs|+Att besiktningen inte är gjord|-Att fartyget är långsamt // Det rör inte barlastvattnet.|-Att biljetterna är dyra // Det rör inte barlastvattnet.
 ? 2 Vem kan begå brottet?|+Befälhavaren|+En ansvarig person hos redaren|-En passagerare som läser // Passageraren har inget sådant ansvar.|-En fågelskådare på land // Hen har inget sådant ansvar.
 = bd|8 kap. 5 §
@@ -289,7 +289,7 @@ i2 En familj anlitar en städfirma. Städaren är anställd av firman och inte a
 2 En byrå driver arbetsförmedling för sjömän. Den tar betalt av rederierna. Ägaren har inte läst reglerna.|För sjömän får förmedlingen inte ske mot ersättning alls. Oaktsamhet räcker.|n sj uu
 3 En förmedlare säger att jobbet är gratis att få men kräver betalt för en obligatorisk registrering innan personen anvisas jobbet.|Avgiften är i verkligheten betalning för att få jobbet anvisat.|n BE mn
 i2 Ett rekryteringsbolag tar betalt av ett byggföretag för att hitta snickare.|Det är arbetsgivaren som betalar.|Arbetssökande betalar inget.|BE OK
-? 2 Vem får en vanlig arbetsförmedling inte ta betalt av?|+Arbetssökande|-Arbetsgivare // De får betala.|-Kommuner // De får betala.|-Andra företag // De får betala.
+? 2 Vem får en vanlig arbetsförmedling inte ta betalt av?|+Arbetssökande|-Arbetsgivare // De får betala för tjänsten.|-Kommuner // De får betala för tjänsten.|-Andra företag // De får betala för tjänsten.
 ? 2 Vad är förbjudet?|+Att begära ersättning|+Att avtala om ersättning|+Att ta emot ersättning|-Att hjälpa någon gratis // Det är tillåtet.|-Att annonsera efter personal // Det är tillåtet.
 
 # lagen om förbud mot könsstympning av kvinnor och oskuldsingrepp på kvinnor
@@ -392,8 +392,8 @@ i2 Ett par tar emot en utländsk utbytesstudent på 17 år under ett skolår. De
 2 En man på ett äldreboende kallar sig ”undersköterskespecialist”. Han saknar bevis.|Även titlar som kan förväxlas är förbjudna.|n ps UR
 3 En kvinna på ett äldreboende har gått utbildningen men inte fått något bevis. Hon kallar sig ändå undersköterska och vet att beviset krävs.|Det är beviset som ger rätt till titeln.|n OF ls
 i2 En anställd i hemtjänsten kallar sig vårdbiträde. Hen saknar bevis som undersköterska.|Titeln vårdbiträde kan inte förväxlas med den skyddade titeln.|Hen använder inte den skyddade titeln.|ps FS
-i2 En undersköterska med bevis skriver sin titel i journalen på ett äldreboende.|Hen har rätt till titeln.|Beviset finns.|ps ls
-? 2 Vad krävs för att få använda titeln?|+Ett bevis om rätt att använda den|-Tio års erfarenhet utan bevis // Beviset krävs.|-Chefens tillåtelse // Den räcker inte.|-En blå skjorta // Den ger ingen rätt.
+i2 En undersköterska med bevis skriver sin titel i journalen på ett äldreboende.|Hen har rätt till titeln.|Hon har det bevis som krävs.|ps ls
+? 2 Vad krävs för att få använda titeln?|+Ett bevis om rätt att använda den|-Tio års erfarenhet utan bevis // Det krävs ett bevis.|-Chefens tillåtelse // Den räcker inte.|-En blå skjorta // Den ger ingen rätt.
 ? 1 Var gäller denna bestämmelse?|+I verksamhet inom socialtjänsten|-I filmer // Den gäller i socialtjänsten.|-På maskerader // Den gäller i socialtjänsten.|-I romaner // Den gäller i socialtjänsten.
 = sv|28 kap. 1, 11 och 14 §§
 ! Verksamheten kräver tillstånd.

@@ -62,7 +62,7 @@ i3 En beställare kontrollerar åkeriets tillstånd hos myndigheten samma dag so
 2 En medborgare i Serbien kör lastbil åt ett svenskt åkeri. Hen har kört i 20 år där hemma men har inget körkort som gäller för yrkestrafik här. Lastbilen är svenskregistrerad.|Körkortet räcker inte för yrkesmässig trafik.|tu oy n
 i2 En medborgare i Finland kör en svensk lastbil i yrkesmässig trafik. Hen har finskt körkort med behörigheten CE.|Begränsningen gäller inte EES-medborgare på det sättet.|Föraren har rätt att köra med sitt körkort.|oy tu
 ? 2 Vem kan dömas?|+Föraren, om hen har uppsåt|+Den som uppsåtligen eller av oaktsamhet låter föraren köra|-Den som äger godset men inte vet något // Hen har inte tillåtit körningen.|-Den som säljer bränslet // Hen har ingen del i körningen.
-? 2 Vilken behörighet krävs för att köra traktortåg i yrkesmässig godstrafik?|+C eller CE|-B // B räcker inte.|-AM // AM räcker inte.|-D // Det är behörighet för buss.
+? 2 Vilken behörighet krävs för att köra traktortåg i yrkesmässig godstrafik?|+C eller CE|-B // Det räcker inte med B-körkort.|-AM // AM räcker inte.|-D // Det är behörighet för buss.
 ## taxitrafiklagen
 = ox|5 kap. 1 §
 ! Taxitrafik kräver tillstånd.

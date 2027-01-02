@@ -30,7 +30,7 @@ window.BK_FRAGOR32(String.raw`
 3 En bagare glömmer att skriva på en kaka att den innehåller mandel. Ingen blir sjuk, men en allergiker hade kunnat bli det. Fallet är inte ringa.|Det räcker att maten kan bli farlig. Oaktsamhet räcker.|n le FF
 2 En fiskhandlare säljer gamla musslor som luktar illa. Hen har sett att temperaturen var för hög. Fallet är inte ringa.|Musslorna kan göra människor sjuka.|le FF n
 i2 En mamma bjuder sina gäster på en paj som är lite bränd.|Pajen är inte farlig, och ingen vilseleds.|Maten är bara misslyckad.|le FF
-i2 Ett bageri märker sina kakor med alla allergener och förvarar dem rätt.|Maten är säker och rätt märkt.|Kraven följs.|le BE
+i2 Ett bageri märker sina kakor med alla allergener och förvarar dem rätt.|Maten är säker och rätt märkt.|Företaget följer kraven.|le BE
 ? 2 Vad gör brottet allvarligare än andra brott mot livsmedelslagen?|+Att maten kan vara farlig|+Att köparen vilseleds|-Att maten är dyr // Priset avgör inte.|-Att maten är ny // Det avgör inte.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst två år|-Bara böter // Det gäller de lindrigare brotten i 29 §.|-Fängelse i högst sex år // Maxstraffet är två år.|-Inget straff // Brottet är straffbart.
 = le|10 och 29 §§
@@ -85,7 +85,7 @@ i2 Ett barn har en vanlig nyckelpiga i en burk.|Nyckelpigan är ingen karantäns
 2 En handlare vet att det finns en karantänskadegörare i hens lager med krukväxter. Hen kör ändå ut växterna till tre marknader. Fallet är inte ringa.|Skadegöraren kan spridas.|vk vf n
 i2 En plantskola upptäcker en karantänskadegörare, anmäler den och spärrar av partiet enligt reglerna.|Plantskolan gör det som krävs.|Spridningen hindras.|va vk
 i2 En kvinna ger en frisk krukväxt från Sverige till sin granne.|Det finns ingen risk för en karantänskadegörare.|Gåvan är tillåten.|vk vi
-? 2 Måste en skadegörare ha spridits?|+Nej, risken räcker|-Ja, till minst tio träd // Risken räcker.|-Ja, till ett annat land // Risken räcker.|-Ja, och skogen måste ha dött // Risken räcker.
+? 2 Måste en skadegörare ha spridits?|+Nej, risken räcker|-Ja, till minst tio träd // Det räcker att det finns en risk.|-Ja, till ett annat land // Det räcker att det finns en risk.|-Ja, och skogen måste ha dött // Det räcker att det finns en risk.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst två år|-Bara böter // Även fängelse ingår.|-Fängelse i lägst två år // Två år är det högsta straffet.|-Inget straff // Brottet är straffbart.
 = vi|37 §
 ! Växterna för plantering har en reglerad skadegörare av den lindrigare typen.

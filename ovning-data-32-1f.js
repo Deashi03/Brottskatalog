@@ -230,7 +230,7 @@ i2 En busschaufför kör 50 passagerare från Oslo till Karlstad. En av dem har 
 2 Enligt ett beslut i lagen om särskild kontroll ska en man bo på en viss adress. Han flyttar till en vän i en annan stad utan att säga något till polisen.|Beslutet om var han ska bo följs inte.|ua la lv
 i2 En man som omfattas av lagen om särskild kontroll får tillstånd av polisen att lämna sitt vistelseområde för en begravning. Han kommer tillbaka i tid.|Han har fått tillstånd och följer det.|Han har inte brutit mot beslutet.|ua la
 ? 2 Vilka beslut gäller brottet?|+Anmälningsskyldighet enligt lagen|+Förbud att lämna ett vistelseområde enligt lagen|-Ett kontaktförbud // Det regleras i en annan lag.|-Ett körkortsbeslut // Det har inget med lagen att göra.
-? 2 Hur skiljer sig straffet från samma brott i utlänningslagen?|+Högsta straffet är två år i stället för ett år|-Straffet är lägre // Det är högre.|-Det är bara böter // Fängelse ingår.|-Straffet är detsamma // Högsta straffet är två år här och ett år i utlänningslagen.
+? 2 Hur skiljer sig straffet från samma brott i utlänningslagen?|+Högsta straffet är två år i stället för ett år|-Straffet är lägre // Straffet är högre här.|-Det är bara böter // Fängelse ingår.|-Straffet är detsamma // Högsta straffet är två år här och ett år i utlänningslagen.
 = lv|8 kap. 4 §
 ! Det är straffbart att hindra eller försöka hindra utvisningen.
 2 Polisen ska hämta en man som utvisas enligt lagen om särskild kontroll. Hans syster blockerar dörren och släpper ut honom genom ett fönster. Frågan gäller systern.|Hon hindrar verkställigheten av utvisningen.|sb lh la

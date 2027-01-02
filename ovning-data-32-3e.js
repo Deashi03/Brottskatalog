@@ -76,7 +76,7 @@ i2 En läkare gör många aborter varje vecka på ett sjukhus och följer abortl
 i2 En läkare gör en akut abort i vecka 23 eftersom kvinnan annars kan dö. Det finns ingen tid att vänta på Socialstyrelsen.|Lagen tillåter det när kvinnans liv är i allvarlig fara och beslutet inte kan avvaktas.|Undantaget gäller.|ia ig
 i2 En läkare gör en abort i vecka 17 på kvinnans begäran och följer reglerna.|Inget tillstånd från Socialstyrelsen krävs före utgången av vecka 18.|Aborten är tillåten.|ia ig
 ? 2 När krävs normalt tillstånd från Socialstyrelsen?|+Efter vecka 18|-Efter vecka 2 // Gränsen går efter vecka 18.|-Alltid // Gränsen går efter vecka 18.|-Aldrig // Tillstånd krävs efter vecka 18.
-? 1 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Uppsåt krävs.
+? 1 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Brottet kräver uppsåt.
 ## lagen om etikprövning av forskning som avser människor
 = ef|6 och 38 §§
 ! Forskaren vet att godkännandet saknas eller bryter med uppsåt mot villkoren.
@@ -97,7 +97,7 @@ i2 En forskare med etikgodkännande tar blodprov på deltagare som har samtyckt.
 2 En nybliven forskningschef får en checklista där etikprövning står överst. Hen läser den inte och startar en studie med känsliga uppgifter. Hen har inget uppsåt, men fallet är inte ringa.|Det är grovt oaktsamt att inte läsa checklistan.|ef DI n
 i2 En forskare kontrollerar noga att godkännandet gäller. Myndigheten har gett fel besked.|Forskaren har varit noggrann.|Det finns ingen grov oaktsamhet.|ef DI
 i2 En forskare missar en liten detalj i ett villkor en enda gång och rättar det. Fallet är ringa.|I ringa fall döms det inte till ansvar.|Felet är litet.|ef bb
-? 2 Vad är grov oaktsamhet?|+Att tydligt och allvarligt strunta i vad man borde ha kontrollerat|-Varje litet misstag // Det räcker inte.|-Att planera brottet // Det är uppsåt.|-Att vara trött // Det räcker inte i sig.
+? 2 Vad är grov oaktsamhet?|+Att tydligt och allvarligt strunta i vad man borde ha kontrollerat|-Varje litet misstag // Det räcker inte.|-Att planera brottet // Det är uppsåt, inte oaktsamhet.|-Att vara trött // Det räcker inte i sig.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Även fängelse ingår.|-Böter eller fängelse i högst två år // Det gäller uppsåt.|-Inget straff // Brottet är straffbart.
 ## lagen med kompletterande bestämmelser till EU:s förordningar om medicintekniska produkter
 = mp|5 kap. 1 §
@@ -154,7 +154,7 @@ i2 En man sparar sina egna mjölktänder i en ask hemma.|Asken är ingen biobank
 i2 Ett regionsjukhus med tillstånd samlar in blod från givare.|Tillståndet finns.|Verksamheten är tillåten.|va hb
 i2 En skola undersöker en droppe blod i mikroskop på en lektion.|Det är ingen blodverksamhet enligt lagen.|Blodet ska inte användas till transfusion.|bb kv
 ? 1 Vad krävs för att driva blodverksamhet?|+Tillstånd|-En egen ambulans // Det krävs inte.|-Ett utgivningsbevis // Det krävs inte.|-Minst hundra anställda // Det krävs inte.
-? 2 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Uppsåt krävs.
+? 2 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Brottet kräver uppsåt.
 ## lagen om genetisk integritet
 = hb|8 kap. 6 §
 ! Det är handel för vinst med material från en människa.
@@ -176,7 +176,7 @@ i2 En bror ger sin njure till sin syster utan betalning, enligt reglerna.|Det fi
 i2 En läkare utför en klinisk obduktion på en kvinna som skriftligen har medgett det.|Den döda har gett sitt samtycke.|Obduktionen är tillåten.|tr gf
 i2 Personalen på ett bårhus tvättar och klär en död man inför begravningen.|Det är ingen obduktion eller dissektion.|Omhändertagandet är tillåtet.|gf tr
 ? 2 Vad krävs för dissektion i undervisning?|+Att den döda skriftligen har samtyckt|-Att studenterna röstar för det // Det räcker inte.|-Att kroppen är ung // Det saknar betydelse.|-Att läraren är van // Det räcker inte.
-? 1 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Uppsåt krävs.
+? 1 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Brottet kräver uppsåt.
 ## steriliseringslagen
 = st|2–8 §§
 ! Ingreppet följer inte steriliseringslagen.
