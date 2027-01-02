@@ -9,7 +9,8 @@
 - **Straffskalefrågor** hämtar felaktiga alternativ ur andra lagar när den egna lagen har för få straffskalor.
 - **Väljaren** visar brottsbalken först och sedan övriga lagar i bokstavsordning.
 - **Oberoende granskning, omgång ett.** Granskaren besvarade de första 338 frågorna blint. 329 svar stämde med facit och 9 avvek, men 126 frågor fick anmärkningar. Anmärkningarna är prövade mot lagtexten. Därefter är samtliga 5 681 frågor genomgångna efter samma måttstock: situationen anger vad personen vet, graden framgår av fakta i stället för av omdömen, och orimliga svarsalternativ är bytta mot sådana som går att ta fel på.
-- **Omgång två** av granskningen återstår före publicering. `scripts/granskning.mjs --lagvis` delar nu upp frågorna i flera filer så att alla blir granskade.
+- **Oberoende granskning, omgång två** pågår med två granskare. Den ena har besvarat F0001–F1356 (2 avvikelser, 34 anmärkningar) och den andra F0001–F0252 (2 avvikelser, 50 anmärkningar). De är prövade mot lagtexten och ungefär 75 frågor är ändrade. Straffskalorna på korten för 18 kap. 2 § och 19 kap. 11 § brottsbalken anger nu också den övre gränsen för grundbrottet.
+- `scripts/granskning.mjs --lagvis` kan dela upp frågorna i flera filer.
 
 ### Grunden för specialstraffrätten
 - **Kartläggning.** De 315 författningar utanför brottsbalken som saknade övningsfrågor, med 714 brott, är indelade i 43 rättsområden och fyra etapper. Se `docs/SPECIALSTRAFFRATT-PLAN.md`.

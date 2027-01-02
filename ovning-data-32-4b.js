@@ -199,7 +199,7 @@ i2 En villaägare har en källare som inte är ett skyddsrum och bygger en bastu
 = ar|2, 3 och 6 §§
 ! Ett förbud om arbetsförmedling bryts med uppsåt.
 2 Det är krig. Regeringen har förbjudit privat arbetsförmedling. Ett bemanningsbolag fortsätter med flit att förmedla jobb.|Förbudet gäller all annan arbetsförmedling än den offentliga.|tp fo n
-2 Det är krig, och bagerier får bara anställa dem som den offentliga arbetsförmedlingen har anvisat. En bagare anställer med flit sin svåger direkt.|Arbetsförmedlingstvånget måste följas.|tp AM n
+2 Det är krigsfara, och regeringen har beslutat att bagerier bara får anställa dem som den offentliga arbetsförmedlingen har anvisat. En bagare anställer med flit sin svåger direkt.|Arbetsförmedlingstvånget måste följas.|tp AM n
 3 Det är krig med arbetsförmedlingstvång för byggföretag. En chef kallar en ny snickare för ”praktikant” för att komma runt förbudet. I verkligheten är hen anställd.|Det är den verkliga anställningen som räknas.|n OI pl
 i2 Det är krig med arbetsförmedlingstvång. Ett företag anställer en person som den offentliga arbetsförmedlingen har anvisat.|Anvisningen finns.|Anställningen är tillåten.|tp fo
 i2 Det är fred. Ett företag anställer en person via en annons på nätet.|Inget arbetsförmedlingstvång gäller.|Företaget får välja själv.|tp AM
@@ -219,7 +219,7 @@ i2 Ett företag skriver fel postnummer i sitt svar till en totalförsvarsmyndigh
 = el|6 och 18 §§
 ! Anläggningen ändras utan anmälan eller innan myndigheten har beslutat.
 2 Ett bolag bygger ett nytt kraftverk som är mycket viktigt för elen i ett län. Ledningen vet att bygget ska anmälas till elberedskapsmyndigheten men låter bli.|Bygget ska anmälas före start.|en2 pl n
-2 Ett nätbolag anmäler att det ska ändra en viktig station. Chefen vet att elberedskapsmyndigheten först måste besluta men låter riva dagen efter. Frågan gäller skyldigheten att anmäla och vänta.|Arbetet får inte börja före beslutet.|n SA en2
+2 Ett nätbolag ska riva och bygga om en station som hela länets el går genom. Chefen vet att ombyggnaden först ska anmälas till elberedskapsmyndigheten. Hen låter riva på fredagen och tänker anmäla efteråt.|Anmälan ska göras innan arbetet börjar.|n SA en2
 3 Ett bolag byter styrsystemet i en vattenkraftstation som hela regionen behöver. Det anmäler inte ändringen, eftersom huset ser likadant ut.|Även andra ändringar än ombyggnad ska anmälas. Oaktsamhet räcker.|n SA pl
 i2 Ett nätbolag anmäler sin ombyggnad och väntar på elberedskapsmyndighetens beslut.|Anmälan är gjord.|Bolaget följer lagen.|en2 pl
 i2 En familj sätter två solpaneler på sitt garage.|Anläggningen är inte av väsentlig betydelse för elförsörjningen.|Ingen sådan anmälan krävs.|en2 pl

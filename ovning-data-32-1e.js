@@ -86,7 +86,7 @@ i1 En man har 40 flaskor vin i källaren. Han samlar på vin och dricker det med
 ! Den som skaffar eller bjuder på alkohol i strid med lagen kan dömas.
 1 En 25-åring handlar tio flak öl på Systembolaget åt sin 17-åriga systers fest. Hen får tillbaka sina utlägg men tjänar inget. Utgå från att brottet inte är grovt.|Hen skaffar som ombud alkohol till personer som inte har åldern inne.|ha fo ag
 2 En pappa ger sin 16-åriga son en flaska vodka att ta med till en fest. Han tänker att det är bättre än hembränt.|Alkohol får inte lämnas som gåva till den som är under 20 år.|ha uf sp
-2 En ledare för ett ungdomslag bjuder 15-åringarna på sprit i omklädningsrummet efter en vinst. Flera blir fulla.|En större mängd sprit till så unga personer är inte försvarligt.|ha uf ag
+2 En ledare för ett ungdomslag bjuder fyra 15-åringar på ett par glas sprit var i omklädningsrummet efter en vinst. Det sker bara den gången.|Att bjuda så unga personer på sprit är inte försvarligt. Det är ett enda tillfälle och en mindre mängd.|ha uf ag
 2 En kvinna köper vin till en 19-åring som står utanför Systembolaget. Hon frågar inte om åldern trots att 19-åringen ser ung ut.|Det räcker med oaktsamhet, och hon borde ha frågat.|ha in n
 2 En granne köper ut två flaskor vin till en 16-åring och behåller växeln som tack. Hen tänker att det ju är sommar.|Man får inte köpa ut alkohol till den som är under 20 år.|ha fo ag
 i2 En mamma låter sin 18-åriga dotter smaka ett halvt glas vin till en middag hemma. Dottern får inget mer.|Det är tillåtet att bjuda på en mindre mängd som dricks på plats under ordnade förhållanden, om det är försvarligt.|En mindre mängd under ordnade förhållanden är tillåten.|ha ag

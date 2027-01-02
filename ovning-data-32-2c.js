@@ -78,7 +78,7 @@ i2 Kaptenen blir plötsligt medvetslös till sjöss. Styrmannen, som saknar beh�
 ! Skyldigheten att registrera, visa eller lämna rätt uppgifter har inte följts.
 1 På resan kräver föreskrifterna att alla ombord registreras. Kaptenen vet det men registrerar ingen.|Ombordvarande ska registreras när föreskrifterna kräver det.|bl bs n
 2 En redare säger till inspektören att ett hål i skrovet är lagat. Redaren vet att det inte är sant. Uppgiften lämnas under tillsynen och inte för att få ett certifikat.|Oriktiga uppgifter till tillsynsmyndigheten är straffbara.|ce fo n
-2 En ägare har tappat bort ritningarna till sitt fartyg för att hen har förvarat dem slarvigt. Lagen kräver att de finns.|Skyldigheten att ha ordning på ritningarna har försummats. Oaktsamhet räcker.|n ce bl
+2 En beställare låter bygga om ett fartyg. Ritningarna ska enligt lagen först lämnas till Transportstyrelsen. Hen har inte tagit reda på vad som gäller och lämnar aldrig in dem.|Skyldigheten att lämna in ritningarna har försummats. Oaktsamhet räcker.|n ce bl
 2 Ett fartyg råkar ut för en olycka. Enligt en föreskrift med stöd av 7 kap. 2 § 5 ska den anmälas. Redaren låter bli.|Anmälningsskyldigheten har försummats.|lo n sv
 3 En redare svarar på myndighetens frågor utan att kontrollera svaren. Flera är fel. Frågorna gäller en åtgärd som myndigheten har beslutat.|Oaktsamhet räcker.|n ce lo
 i2 En fiskare bjuder två vänner på en tur i sin egen lilla båt. Föreskrifterna om registrering gäller inte för båten.|Registreringen krävs bara när en föreskrift säger det.|Båten omfattas inte av kravet.|bl ce

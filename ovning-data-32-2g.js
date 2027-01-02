@@ -352,8 +352,8 @@ i2 En anställd råkar sätta märket på fel motor en enda gång och rättar de
 = mm|15 §
 ! Ingreppet gör att motorn inte längre uppfyller kraven.
 1 En grävmaskinist tar bort partikelfiltret på sin typgodkända maskin för att få mer kraft. Hen vet att motorn då inte längre uppfyller kraven.|Ingreppet ändrar avgasreningen.|ag SG n
-2 Ett företag säljer och installerar ett program som stänger av avgasreningen på skogsmaskiner. Motorerna klarar inte längre kraven.|Ett ingrepp kan också göras i programvaran.|ms ag n
-3 En mekaniker byter en del i avgasreningen på en traktor med entreprenadredskap. Hen har fått veta att delen gör att motorn inte klarar kraven men struntar i det.|Mekanikern vet om följden.|n mf ms
+2 Ett företag installerar ett program som stänger av avgasreningen på skogsmaskiner med EU-typgodkända motorer. Ägaren vet att motorerna då inte längre klarar kraven.|Ett ingrepp kan också göras i programvaran.|ms ag n
+3 En mekaniker byter en del i avgasreningen på den EU-typgodkända motorn i en grävmaskin. Hen har fått veta att delen gör att motorn inte klarar kraven men struntar i det.|Mekanikern vet om följden.|n mf ms
 2 Ett uthyrningsföretag kopplar bort reningen på sina typgodkända hjullastare för att slippa service. Motorerna släpper ut mer än kraven tillåter.|Avgasreningen får inte manipuleras.|ag SG n
 i2 En mekaniker byter ett trasigt partikelfilter mot ett likadant godkänt filter i en hjullastare.|Motorn uppfyller fortfarande kraven.|Åtgärden försämrar inte avgasreningen.|ag ms
 ? 2 Vad krävs för brottet?|+Ett ingrepp i utrustning som reglerar avgaser|+Att motorn inte längre uppfyller kraven|-Att maskinen har sålts // Det krävs inte.|-Att ingreppet har gjorts av ägaren // Även andra kan dömas.
@@ -438,7 +438,7 @@ i2 En svensk forskare hamnar i en livshotande storm i Antarktis. Hen måste gör
 2 En svensk expedition i Antarktis bränner plast utomhus. Föreskrifterna om avfall förbjuder det, och ledaren vet om det. Det sker varje vecka i tre månader. Utgå från att 34 § inte är tillämplig.|Föreskrifter om avfall ska följas.|an ns n
 2 En svensk arrangör får flera påminnelser om att den måste ha en beredskapsplan för olyckor i Antarktis. Den skriver ingen. Utgå från att 34 § inte är tillämplig.|Att strunta i påminnelserna är minst grovt oaktsamt.|n an AM
 3 En svensk station i Antarktis sorterar inte sitt farliga avfall. Chefen har läst föreskrifterna som kräver det men säger att det är för kallt för att sortera. Utgå från att 34 § inte är tillämplig.|Kylan är ingen ursäkt när föreskriften är känd.|n an ng
-2 En svensk kock i Antarktis gräver ner matrester och batterier i snön. Hen vet att föreskrifterna kräver att avfallet fraktas hem med båt.|Avfallet måste tas med därifrån.|an ns n
+2 En svensk kock i Antarktis gräver ner matrester och batterier i snön. Hen vet att föreskrifterna kräver att avfallet fraktas hem med båt. Utgå från att 34 § inte är tillämplig.|Avfallet måste tas med därifrån.|an ns n
 i2 En svensk deltagare i Antarktis tappar en handske i en storm.|Det krävs uppsåt eller grov oaktsamhet, och fallet är ringa.|Deltagaren kunde inte hindra det.|an ns
 i2 En svensk expedition tar med allt sitt avfall hem från Antarktis enligt föreskrifterna.|Föreskrifterna följs.|Avfallet hanteras rätt.|an ng
 ? 2 Vilken skuld krävs?|+Uppsåt eller grov oaktsamhet|-Vanlig oaktsamhet // Den måste vara grov.|-Ingen, det räcker att regeln har brutits // Uppsåt eller grov oaktsamhet krävs.|-Bara uppsåt // Även grov oaktsamhet räcker.

@@ -278,7 +278,7 @@ i2 Ett åkeri tar ett mycket högt pris för en transport från Malmö till Kiru
 ! Den särskilda föreskriften måste följas.
 2 Sverige är i krigsfara. En föreskrift förbjuder utländska fartyg i en viss hamn. En utländsk kapten känner till förbudet men går in för att lossa.|Kaptenen bryter mot föreskriften om sjöfart i krigsfara.|SA ob2 n
 2 Under krig kräver en föreskrift att alla utländska fartyg ska ha tillstånd för en led. En redare skickar sitt fartyg dit utan tillstånd och vet om kravet.|Redaren bryter mot den särskilda föreskriften.|SP n ob2
-3 Sverige är i krigsfara. Kaptenen på ett utländskt fartyg får ny information om en stängd farled men kör den vanliga vägen för att hinna i tid.|Föreskriften gäller även om resan blir längre.|n VT SA
+3 Sverige är i krigsfara. Regeringen har därför meddelat en trafikregel som stänger en farled för alla fartyg. Kaptenen på ett svenskt fartyg har läst den men kör genom farleden för att hinna i tid.|Trafikregler för sjötrafiken i krigsfara gäller även svenska fartyg.|n VT SA
 3 Under krig har regeringen begränsat när utländska fartyg får gå in i svenska vatten. En befälhavare går in på natten, då det är förbjudet, och vet om det.|Även tidsbegränsningar ska följas.|ob2 n SP
 2 Det är krig. En föreskrift säger att utländska fartyg måste ha svensk lots i ett sund. En kapten på ett utländskt fartyg kör igenom utan lots för att hinna före kvällen.|Föreskriften följs inte.|SA ob2 n
 i2 Det är fred och ingen särskild föreskrift gäller. Ett utländskt lastfartyg går in i en svensk hamn enligt vanliga regler.|Det finns ingen föreskrift att bryta mot.|Resan är tillåten.|SA ob2

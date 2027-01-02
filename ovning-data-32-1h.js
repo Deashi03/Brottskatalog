@@ -178,7 +178,7 @@ i2 En uppfinnare söker patent i Japan på en ny cykelhjälm. Ingen myndighet ha
 = br|16 och 29 §§
 ! Verksamheten kräver tillstånd.
 1 En restaurangkedja lagrar stora mängder gasolflaskor i en källare. Mängden kräver tillstånd. Chefen vet det men söker inget.|Gasol är en brandfarlig vara, och tillstånd saknas.|ex hk n
-2 En bilverkstad bygger en egen tank för flera tusen liter bensin. Ägaren har inte brytt sig om att undersöka reglerna om tillstånd.|Bensin är brandfarlig, och ägaren är åtminstone grovt oaktsam.|ex pr n
+2 En bilverkstad fyller en egen tank med flera tusen liter bensin. En så stor mängd kräver tillstånd, men verkstaden har inget. Ägaren har inte brytt sig om att undersöka reglerna.|Bensin är brandfarlig, och ägaren är åtminstone grovt oaktsam.|ex pr n
 2 Ett företag har tillstånd för 1 000 liter lösningsmedel men hanterar medvetet 10 000 liter.|Mängden ligger långt utanför tillståndet.|hk ak n
 3 En festivalarrangör låter handlare förvara gasol i ett gemensamt lager. Mängden kräver tillstånd. Kommunen påpekar det, men arrangören gör inget.|Arrangören vet att det saknas tillstånd.|ak ex eg
 2 En målerifirma har 3 000 liter thinner i ett garage. Mängden kräver tillstånd. Ägaren fick veta det av försäkringsbolaget men gör inget.|Firman hanterar varan utan det tillstånd som krävs.|ex hk n
@@ -207,8 +207,8 @@ i2 En ammunitionsröjare i Försvarsmakten tar hand om tre granater i tjänsten 
 ? 2 Räcker oaktsamhet för grovt brott?|+Nej, det krävs uppsåt|-Ja, vanlig oaktsamhet räcker // Paragrafen gäller bara uppsåtliga brott.|-Ja, om mängden är stor // Det krävs uppsåt.|-Ja, grov oaktsamhet räcker // Det krävs uppsåt.
 = es|29 a §
 ! Innehavet är ett mycket allvarligt brott.
-2 I en lastbil finns fyrtio handgranater gömda under en last av frukt. Föraren vet om det och ska lämna dem till ett kriminellt nätverk. Frågan gäller innehavet i Sverige.|Det är ett stort antal varor som är särskilt farliga.|ex eg vl
-2 En man har gjort om ett magasin till lager för ett nätverk och vet vad som finns där. Där finns över hundra kilo sprängdeg och många sprängkapslar.|Mängden är särskilt stor.|ex eg br
+2 I en lastbil finns 300 handgranater gömda under en last av frukt. Föraren vet om det och ska lämna dem till ett kriminellt nätverk. Frågan gäller innehavet i Sverige.|Det är ett stort antal varor som är särskilt farliga.|ex eg vl
+2 En man har gjort om ett magasin till lager för ett nätverk och vet vad som finns där. Där finns 800 kilo sprängdeg och flera tusen sprängkapslar.|Mängden är särskilt stor.|ex eg br
 3 En kvinna sköter ett gömställe i skogen med tio färdiga bomber och trettio granater. Hon lämnar ut dem när nätverket ber om det.|Det är en stor mängd särskilt farliga varor för brottslig användning.|eg ex pg
 3 Två bröder för in ett parti om sextio handgranater till landet och förvarar det i en båt. De vet att köparna är i en väpnad konflikt. Frågan gäller innehavet.|Antalet och varornas farlighet gör brottet synnerligen grovt.|eg ex ak
 2 Polisen hittar 300 stycken sprängkapslar, 90 kilo dynamit och 45 handgranater i en båtverkstad. Ägaren sköter lagret åt tre gäng.|Mängden är mycket stor och ska användas av kriminella.|ex eg vl

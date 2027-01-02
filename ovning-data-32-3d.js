@@ -234,7 +234,7 @@ i2 Ett olagligt inlägg läggs ut på natten. Den som driver forumet tar bort de
 2 Ett forum med 200 000 användare har flera tusen inlägg som uppenbart uppmanar till våld mot en folkgrupp. Ägaren låter dem med flit ligga kvar i två år. Inget annat straffbud gäller.|Omfattningen och tiden talar för grovt brott.|bt UV n
 2 En man driver ett forum där det varje dag läggs ut uppenbart olagliga bilder på utsatta personer. Han tjänar pengar på besöken och stoppar alla försök att ta bort dem. Inget annat straffbud gäller.|Han gör det systematiskt och för vinst.|bt KF n
 3 En ägare av ett stort forum anställer personal för att dölja klagomål om uppenbar uppvigling. Inläggen leder till flera attacker. Inget annat straffbud gäller.|Det är planerat och får allvarliga följder.|bt bi n
-2 På ett stort forum ligger en lista som uppenbart uppviglar till att bränna ner boenden. Ägaren får 90 anmälningar men låter den ligga för att få fler besök. Två hus brinner.|Ägaren låter mycket farliga meddelanden vara kvar med flit.|bt UV n
+2 På ett stort forum ligger en lista som uppenbart uppviglar till att bränna ner boenden. Ägaren får 90 anmälningar men låter den ligga för att få fler besök. Två hus brinner. Inget annat straffbud gäller.|Ägaren låter mycket farliga meddelanden vara kvar med flit.|bt UV n
 i2 Ett forum med 200 000 användare har hundratals moderatorer som snabbt tar bort olagliga inlägg.|Den som driver forumet tar sitt ansvar.|Inläggen ligger inte kvar.|bt bi
 ? 2 Vad kan tala för grovt brott?|+Många allvarliga inlägg under lång tid|+Att det sker för vinst|-Att forumet är gratis // Det saknar betydelse.|-Att användarna är anonyma // Det räcker inte ensamt.
 ? 1 Vilket straff har brottet?|+Fängelse i högst två år|-Böter // Grovt brott ger fängelse.|-Böter eller fängelse i högst sex månader // Det gäller normalfallet.|-Fängelse i lägst två år // Två år är det högsta straffet.
@@ -243,7 +243,7 @@ i2 Ett forum med 200 000 användare har hundratals moderatorer som snabbt tar bo
 ! Radiosändaren används utan tillstånd eller i strid med villkor.
 2 En taxifirma använder radiosändare på en frekvens som kräver tillstånd. Ägaren vet det men har inget.|Användningen av sändaren kräver tillstånd.|rs et n
 2 En byggfirma har tillstånd för svaga radiosändare. Chefen skruvar med flit upp styrkan tre gånger så mycket som villkoret tillåter.|Även brott mot villkor omfattas.|SA rs n
-3 En kvinna köper en störsändare på nätet för att slippa andras mobilsamtal på tåget. Hon vet inte att den kräver tillstånd men har inte undersökt det.|Störsändaren är en radiosändare som kräver tillstånd. Oaktsamhet räcker.|n PO SA
+3 En kvinna slår på en störsändare på tåget för att slippa andras mobilsamtal. Hon vet inte att den kräver tillstånd men har inte undersökt det.|Störsändaren är en radiosändare som kräver tillstånd. Oaktsamhet räcker.|n PO SA
 i2 En man använder en vanlig trådlös router hemma.|Sådan utrustning är undantagen från kravet på eget tillstånd.|Användningen är tillåten.|el rs
 i2 En kvinna lyssnar på radio i bilen.|Hon använder en mottagare, inte en sändare.|Inget tillstånd krävs.|et rs
 ? 1 Vad krävs normalt för att använda en radiosändare?|+Tillstånd eller ett undantag|-Medlemskap i en radioförening // Det krävs inte.|-Ett utgivningsbevis // Det krävs inte.|-En anmälan till polisen // Det krävs inte.

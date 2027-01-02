@@ -467,7 +467,7 @@ i2 En registrerad handlare skriver upp varje köp och visar polisen sina listor.
 ? 1 Vem har rätt att se anteckningarna?|+Polismyndigheten|-Varje kund // Det är polisen som har rätt att begära dem.|-Säljarens grannar // De har ingen sådan rätt.|-Andra handlare // De har ingen sådan rätt.
 = bm|7, 8 och 15 §§
 ! Varan togs emot från fel person eller lämnades ut för tidigt.
-2 En pantbelånare i handeln med begagnat guld köper en guldkedja för 40 000 kronor av en man som vinglar och sluddrar. Hen märker att mannen är berusad. Utgå från att inget brott i brottsbalken är begånget.|Handlaren får inte ta emot varor av den som är märkbart påverkad.|HA OK n
+2 En guldhandlare som är registrerad för handel med begagnade varor köper en guldkedja för 40 000 kronor av en man som vinglar och sluddrar. Hen märker att mannen är berusad. Utgå från att inget brott i brottsbalken är begånget.|Handlaren får inte ta emot varor av den som är märkbart påverkad.|HA OK n
 2 En handlare av begagnade datorer köper in en dator på måndagen och säljer den på onsdagen. Hen gör så med alla sina datorer och vet att det är för tidigt. Inget undantag finns.|Varan får säljas först efter en månad.|bh n HA
 3 En guldhandlare köper ringar för 60 000 kronor av en okänd kvinna som säger att hon har glömt sin legitimation. Utgå från att inget brott i brottsbalken är begånget.|Säljaren måste kunna visa vem hen är.|n bh HA
 i2 En handlare köper en klocka av en vuxen och nykter man som visar giltig legitimation. Handlaren väntar två månader med att sälja den.|Alla regler följs.|Mannen är känd och tiden har gått.|bh HA

@@ -152,8 +152,8 @@ i2 En kvinna ger bort några egna bönor till sin vän för odling.|Det är inge
 = ef|12 §
 ! En handelsregel i EU:s jordbruksförordningar har inte följts.
 2 En grönsaksfirma säljer tomater som ”klass extra” till butiker. Den vet att de bara uppfyller en lägre klass enligt EU-reglerna. Utgå från att inget brott i brottsbalken är begånget.|Kvalitetsklassen måste stämma.|lf eo n
-2 En bonde har fått EU-stöd på villkor att marken inte plöjs i fem år. Hen plöjer den med flit år två. Utgå från att inget brott i brottsbalken är begånget.|Villkor i ett beslut enligt EU-reglerna överträds.|eo SB n
-3 Ett äggpackeri stämplar tusentals ägg som ekologiska eller från frigående höns utan att någonsin kontrollera det. Det är fel, och EU:s handelsnormer överträds. Utgå från att inget brott i brottsbalken är begånget.|Det är grovt oaktsamt att aldrig kontrollera.|n eo ku
+2 Ett fruktföretag får enligt ett beslut märka sina äpplen själv. Villkoret är att varje parti kontrolleras mot EU:s handelsnorm. Chefen känner till villkoret men låter med flit bli att kontrollera under hela hösten. Utgå från att inget brott i brottsbalken är begånget.|Villkor i ett beslut enligt EU-reglerna överträds.|eo SB n
+3 Ett äggpackeri stämplar tusentals ägg som ägg från frigående höns utan att någonsin kontrollera det. Det är fel, och EU:s handelsnormer överträds. Utgå från att inget brott i brottsbalken är begånget.|Det är grovt oaktsamt att aldrig kontrollera.|n eo ku
 2 En firma säljer bananer som är mindre än EU:s handelsnorm tillåter. Chefen vet om det men vill tömma lagret. Utgå från att inget brott i brottsbalken är begånget.|Handelsnormen följs inte.|lf eo n
 i2 En firma säljer päron med rätt klass och rätt ursprung.|Kvalitetsnormerna följs.|Märkningen är riktig.|lf eo
 i2 En pojke säljer några egna äpplen vid vägen och säger att de är ”jättegoda”.|Ordet är ingen kvalitetsklass enligt EU-reglerna.|Ingen handelsnorm överträds.|lf eo
