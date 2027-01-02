@@ -2,12 +2,19 @@
 
 ## 3.2 – 2027-01-01
 
-### Lär dig brotten: grunden för resten av specialstraffrätten
-- **Kartläggning.** De 315 författningar utanför brottsbalken som saknar övningsfrågor, med 714 brott, är indelade i 43 rättsområden och fyra etapper. Se `docs/SPECIALSTRAFFRATT-PLAN.md`.
-- **Texter om rättsområdet.** 42 nya texter på 512–664 ord, en per område. De är granskade av en oberoende granskare. Alla 150 anmärkningar är prövade mot lagtext och källor och har lett till rättelser, i några fall med annan lydelse än den föreslagna. Lagarna i samma område delar text. Skjutvapen hade redan en text. Texten visas i inlärningen först när någon av lagarna har frågor, och bara en gång även om man lär sig flera av områdets lagar.
+### Lär dig brotten: frågor till alla brottskort
+- **Alla 1 115 brottskort har övningsfrågor.** 751 brott som saknade frågor har fått dem: 714 i specialstraffrätten och 37 i brottsbalken och trafikbrottslagen. 5 681 frågor är nya eller ändrade. Varje brott har minst två rekvisitfrågor och 3–10 typexempel, i snitt 5,5.
+- **Källor.** De nya typexemplen följer av lagtexten och är inte hämtade ur avgöranden, om inget annat anges vid frågan.
+- **Flervalsfrågor** på de nya brotten har 4–8 alternativ i stället för 6–8, eftersom många bestämmelser har få rekvisit.
+- **Straffskalefrågor** hämtar felaktiga alternativ ur andra lagar när den egna lagen har för få straffskalor.
+- **Väljaren** visar brottsbalken först och sedan övriga lagar i bokstavsordning.
+- **Oberoende granskning** av de nya frågorna återstår före publicering. `scripts/granskning.mjs --lagvis` skapar filen.
+
+### Grunden för specialstraffrätten
+- **Kartläggning.** De 315 författningar utanför brottsbalken som saknade övningsfrågor, med 714 brott, är indelade i 43 rättsområden och fyra etapper. Se `docs/SPECIALSTRAFFRATT-PLAN.md`.
+- **Texter om rättsområdet.** 42 nya texter på 512–664 ord, en per område. De är granskade av en oberoende granskare. Alla 150 anmärkningar är prövade mot lagtext och källor och har lett till rättelser, i några fall med annan lydelse än den föreslagna. Lagarna i samma område delar text. Skjutvapen hade redan en text. Texten visas i inlärningen bara en gång även om man lär sig flera av områdets lagar.
 - **Källblad.** 582 avgöranden som lagen.nu knyter till områdenas straffbestämmelser är registrerade i `kallor/blad/omr-*.json`. Nästan alla är olästa och får inte åberopas förrän de är lästa.
 - **Lagtexten** på alla 767 kort utanför brottsbalken är jämförd med riksdagens text i den lydelse som gäller 2027-01-02. Inga sakliga avvikelser. Kontrollen går att köra om med `scripts/lagtext_kontroll.mjs`.
-- Inga nya frågor i den här versionen.
 
 ## 3.1 – 2027-01-01
 

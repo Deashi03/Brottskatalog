@@ -1,6 +1,6 @@
 # Plan: resten av specialstraffrätten i Lär dig brotten
 
-Grundarbetet är gjort i 3.2 (2027-01-01): 315 författningar med 714 brott som saknar övningsfrågor är kartlagda, indelade i 43 rättsområden och försedda med text och källblad. Kortens lagtext är jämförd med riksdagens.
+Grundarbetet är gjort i 3.2 (2027-01-01): 315 författningar med 714 brott som saknade övningsfrågor är kartlagda, indelade i 43 rättsområden och försedda med text och källblad. Kortens lagtext är jämförd med riksdagens. Frågorna till samtliga brott är skrivna i samma version. Källbladens avgöranden är ännu inte lästa.
 
 Förut klara med frågor: knivlagen, narkotikastrafflagen, sjölagen, trafikbrottslagen och vapenlagen.
 
