@@ -1,0 +1,171 @@
+{
+ "lag": "Fartyg, hamnar och besättning",
+ "omrade": "fartyg",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "FSL": {
+   "sfs": "2003:364",
+   "lydelse": "2024:843",
+   "brott": 7,
+   "avgoranden": 1
+  },
+  "FSF": {
+   "sfs": "2003:438",
+   "lydelse": "2026:2055",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Sjömanslagen": {
+   "sfs": "1973:282",
+   "lydelse": "2025:982",
+   "brott": 9,
+   "avgoranden": 0
+  },
+  "Mönstringslagen": {
+   "sfs": "1983:929",
+   "lydelse": "2025:984",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Sjöfartsskyddslagen": {
+   "sfs": "2004:487",
+   "lydelse": "2018:1089",
+   "brott": 3,
+   "avgoranden": 0
+  },
+  "Hamnskyddslagen": {
+   "sfs": "2006:1209",
+   "lydelse": "2025:545",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Bulkfartygslagen": {
+   "sfs": "2003:367",
+   "lydelse": "2015:440",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Lagen om bevakning ombord på svenskt fartyg": {
+   "sfs": "2013:283",
+   "lydelse": "2026:422",
+   "brott": 5,
+   "avgoranden": 0
+  },
+  "Lagen om anställningstillstånd på fartyg": {
+   "sfs": "1989:532",
+   "lydelse": "2010:1560",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Sjötrafikförordningen": {
+   "sfs": "1986:300",
+   "lydelse": "2022:513",
+   "brott": 1,
+   "avgoranden": 1
+  },
+  "Lotsförordningen": {
+   "sfs": "1982:569",
+   "lydelse": "2008:1128",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Vattenskoterlagen": {
+   "sfs": "2021:626",
+   "lydelse": "2022:288",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Kungörelsen om kompetenskrav för större fritidsbåtar": {
+   "sfs": "1970:344",
+   "lydelse": "2010:1581",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Förordningen om höghastighetsfartyg": {
+   "sfs": "1998:1355",
+   "lydelse": "2018:979",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Svävarfartsförordningen": {
+   "sfs": "1986:305",
+   "lydelse": "2026:2131",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Förordningen om fartygs identifiering": {
+   "sfs": "1975:929",
+   "lydelse": "2026:2046",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Fartygsregisterförordningen": {
+   "sfs": "1975:927",
+   "lydelse": "2026:2045",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Skeppsmätningsförordningen": {
+   "sfs": "1994:1162",
+   "lydelse": "2025:1532",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Containerlagen": {
+   "sfs": "1980:152",
+   "lydelse": "2010:1557",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Farledslagen": {
+   "sfs": "1983:293",
+   "lydelse": "2025:774",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Farledsavgiftsförordningen": {
+   "sfs": "1997:1121",
+   "lydelse": "2018:972",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om linjesjöfart på Gotland": {
+   "sfs": "1996:19",
+   "lydelse": "1996:19",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Förordningen om inrikes sjöfart med utländskt fartyg": {
+   "sfs": "1974:235",
+   "lydelse": "2014:1366",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om skydd för svensk sjöfart": {
+   "sfs": "1985:126",
+   "lydelse": "2000:853",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "nja/2009s534": {
+   "namn": "NJA 2009 s. 534",
+   "lagrum": [
+    "FSL K8P2",
+    "FSL K8P3"
+   ],
+   "rubrik": "Sjöfartsverkets föreskrifter om bemanning på vissa handelsfartyg har ansetts tillämpliga när ett segelmotorfartyg seglat med s.k. paying crew.",
+   "status": "olast"
+  },
+  "nja/1988s218": {
+   "namn": "NJA 1988 s. 218",
+   "lagrum": [
+    "Sjötrafikförordningen K5P1"
+   ],
+   "rubrik": "Resningsärende. Sjötrafikförordningen (1986:300) innehåller ett bemyndigande för länsstyrelserna att meddela föreskrifter om fartbegränsning och en bestämmelse om straff för brott mot föreskrift som meddelats med stöd av bemyndigandet. Fråga om det har innefattat en uppenbart lagstridig rättstillämpning att en person med stöd av denna straffbestämmelse har dömts till ansvar för överträdelse av en föreskrift om fartbegränsning som meddelats av en LSt med stöd av motsvarande bemyndigande i den tidigare gällande sjötrafikförordningen (1962:150).",
+   "status": "olast"
+  }
+ }
+}

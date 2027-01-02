@@ -1,0 +1,214 @@
+{
+ "lag": "Jakt och fiske",
+ "omrade": "jakt",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "JaktL": {
+   "sfs": "1987:259",
+   "lydelse": "2026:832",
+   "brott": 5,
+   "avgoranden": 16
+  },
+  "Fiskelagen": {
+   "sfs": "1993:787",
+   "lydelse": "2025:766",
+   "brott": 3,
+   "avgoranden": 5
+  },
+  "Lagen om EU:s fiskeripolitik": {
+   "sfs": "1994:1709",
+   "lydelse": "2017:246",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om handel med sälprodukter": {
+   "sfs": "2011:1070",
+   "lydelse": "2024:870",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "md/2009:40": {
+   "namn": "MD 2009:40",
+   "lagrum": [
+    "JaktL P43"
+   ],
+   "rubrik": "Ett bolag har marknadsfört vidsvinsfällor utan att dessa varit godkända i enlighet med gällande jaktlagstiftning. Marknadsföringen har ansetts otillbörlig i enlighet med lagstridighetsprincipen och förbud har meddelats med stöd av punkten 9 i bilaga 1 till direktiv 2005/29/EG, den s.k. svarta listan.",
+   "status": "olast"
+  },
+  "nja/2004s786": {
+   "namn": "Gräsövargen (NJA 2004 s. 786)",
+   "lagrum": [
+    "JaktL P43",
+    "JaktL P44"
+   ],
+   "rubrik": "En person har dödat en varg inför ett befarat angrepp på tamdjur. Fråga om förutsättningar för skyddsjakt enligt 28 § jaktförordningen (1987:905) förelegat. Tillika fråga om ansvarsfrihet på grund av nöd.",
+   "status": "olast"
+  },
+  "nja/2006s610": {
+   "namn": "NJA 2006 s. 610",
+   "lagrum": [
+    "JaktL P43",
+    "JaktL P44",
+    "JaktL P46"
+   ],
+   "rubrik": "Fråga om påföljd för jakthäleribrott.",
+   "status": "olast"
+  },
+  "nja/2008s1165": {
+   "namn": "NJA 2008 s. 1165",
+   "lagrum": [
+    "JaktL P43"
+   ],
+   "rubrik": "En viltvårdsområdesförening har inte ansetts vara målsägande beträffande åtal för jaktbrott mot en person vars fastighet ingått i viltvårdsområdet, när åtalet avsett att denne jagat inom viltvårdsområdet i strid med föreningens beslut om områdes- och gemensamhetsjakt.",
+   "status": "olast"
+  },
+  "nja/2008s376": {
+   "namn": "NJA 2008 s. 376",
+   "lagrum": [
+    "JaktL P43",
+    "JaktL P44",
+    "JaktL P45",
+    "JaktL P46"
+   ],
+   "rubrik": "Jaktbrott? Tillämpning av straffrättens legalitetsprincip.",
+   "status": "olast"
+  },
+  "nja/2008s705": {
+   "namn": "Älgjakten (NJA 2008 s. 705)",
+   "lagrum": [
+    "JaktL P45"
+   ],
+   "rubrik": "Verkställande direktören i ett skogsbolag inbjöd en landshövding att delta i älgjakt. Jakten pågick under en och en halv dag och bolaget bekostade övernattning i en jaktvilla, två middagar samt en lunch i fält. Fråga om ansvar för mutbrott och bestickning.",
+   "status": "olast"
+  },
+  "nja/2016s649": {
+   "namn": "NJA 2016 s. 649",
+   "lagrum": [
+    "JaktL P43"
+   ],
+   "rubrik": "Grunderna för 5 § andra stycket lagen (1964:163) om införande av brottsbalken har tillämpats när det straffbara området har inskränkts genom att domstol har upphävt ett myndighetsbeslut att återkalla typgodkännandet av ett fångstredskap.",
+   "status": "olast"
+  },
+  "nja/2016s702": {
+   "namn": "Vildsvinet (NJA 2016 s. 702)",
+   "lagrum": [
+    "JaktL P45"
+   ],
+   "rubrik": "När en straffbestämmelse föreskriver ansvar för den som underlåter att fullgöra något, t.ex. en anmälningsskyldighet, krävs subjektiv täckning i förhållande till att det förelåg en skyldighet att handla.",
+   "status": "ej",
+   "sedan": "brb-8.json"
+  },
+  "rh/1994:90": {
+   "namn": "RH 1994:90",
+   "lagrum": [
+    "JaktL P43",
+    "JaktL P44"
+   ],
+   "rubrik": "Fråga om en jägare då han sköt en älg gjort sig skyldig till jaktbrott bestående i otillåten användning av bil. Invändning bl.a. att älgen varit skadad, eventuellt genom tidigare skott från annan jägare i jaktlaget.",
+   "status": "olast"
+  },
+  "rh/1997:123": {
+   "namn": "RH 1997:123",
+   "lagrum": [
+    "JaktL P43"
+   ],
+   "rubrik": "Fråga om en jägare, som förväxlat och med hagelgevär skjutit en s.k. spetshjort i stället för ett rådjur, har varit grovt oaktsam. Hovrätten har funnit att så inte varit fallet och ogillat åtal för jaktbrott.",
+   "status": "olast"
+  },
+  "rh/2000:51": {
+   "namn": "RH 2000:51",
+   "lagrum": [
+    "JaktL P43",
+    "JaktL P45"
+   ],
+   "rubrik": "En jägare i ett jaktlag påsköt och dödade en vuxen älgko trots att jaktvårdsområdets licens inte medgav detta och trots att kvoten för vuxna djur därtill var fylld. Jägaren ansågs ha förfarit grovt oaktsamt och han dömdes för jaktbrott till dagsböter.",
+   "status": "olast"
+  },
+  "rh/2000:94": {
+   "namn": "RH 2000:94",
+   "lagrum": [
+    "JaktL P43",
+    "JaktL P44"
+   ],
+   "rubrik": "Grovt jaktbrott. En varg har förföljts och skjutits från skoter av en renägande same. Frågor om bevisvärdering, påföljd och skadestånd.",
+   "status": "olast"
+  },
+  "rh/2004:82": {
+   "namn": "RH 2004:82",
+   "lagrum": [
+    "JaktL P43"
+   ],
+   "rubrik": "Jägare, som jagat kronhjort under tid då sådan jakt inte varit tillåten, har ansetts oaktsamma och dömts för jaktbrott. Fråga bl.a. om betydelsen av ett besked från jakträttsinnehavaren om att det rådde allmän skyddsjakt på kronhjort.",
+   "status": "olast"
+  },
+  "rh/2007:65": {
+   "namn": "RH 2007:65",
+   "lagrum": [
+    "JaktL P45"
+   ],
+   "rubrik": "En jägare har skadeskjutit en älg inom eget jaktområde och därefter spårat älgen in på annans jaktområde och där avlivat den. Fråga om jägaren, trots vissa åtgärder, har gjort sig skyldig till brott mot jaktlagen genom att inte fullgöra den underrättelseskyldighet gentemot jakträttshavare eller andra som följer av 28 § andra stycket jaktlagen (1987:259). Frågan har besvarats jakande.",
+   "status": "olast"
+  },
+  "rh/2009:48": {
+   "namn": "RH 2009:48",
+   "lagrum": [
+    "JaktL P43",
+    "JaktL P44"
+   ],
+   "rubrik": "En jägare har i samband med älgjakt dödat en varg inför ett befarat angrepp på hans hund. Åtalet har ogillats då förutsättningarna för skyddsjakt enligt 28 § jaktförordningen (1987:905) har förelegat.",
+   "status": "olast"
+  },
+  "rh/2014:48": {
+   "namn": "RH 2014:48",
+   "lagrum": [
+    "JaktL P45"
+   ],
+   "rubrik": "En bilförare har sammanstött med ett vildsvin och har, efter att ha rådfrågat biluthyraren, kommit att anmäla händelsen till polisen först dagen efter. Detta har bedömts som förseelse mot jaktlagen. Fråga om påföljden för brottet kan stanna vid penningböter trots att dagsböter är normalpåföljden.",
+   "status": "olast"
+  },
+  "nja/2007s918": {
+   "namn": "NJA 2007 s. 918",
+   "lagrum": [
+    "Fiskelagen P40"
+   ],
+   "rubrik": "Fråga om förverkande kan ske på grund av brott mot ett blankettstraffstadgande, när den straffbelagda gärningen helt eller i det väsentliga anges genom myndighetsföreskrifter.",
+   "status": "olast"
+  },
+  "rh/2000:67": {
+   "namn": "RH 2000:67",
+   "lagrum": [
+    "Fiskelagen P37"
+   ],
+   "rubrik": "En person, A, ansågs företräda innehavaren av enskild fiskerätt och härigenom ha behörighet enligt 47 § fiskelagen (1993:787) att ta i beslag bl.a. fiskeredskap hos den som ertappades med att olovligen fiska i det aktuella vattnet. Eftersom A i ett visst fall inte hade för avsikt att följa regleringen i fiskelagen av beslag - i fråga om anmälningsskyldighet gentemot polis eller åklagare -ansågs A:s åtgärd i fallet att omhänderta fiskeredskap inte utgöra ett beslagstagande utan innefatta egenmäktigt förfarande.",
+   "status": "last",
+   "sedan": "brb-8.json"
+  },
+  "rh/2005:72": {
+   "namn": "RH 2005:72",
+   "lagrum": [
+    "Fiskelagen P40"
+   ],
+   "rubrik": "Straffmätning i mål om olaga trålfiske.",
+   "status": "olast"
+  },
+  "rh/2015:9": {
+   "namn": "RH 2015:9",
+   "lagrum": [
+    "Fiskelagen P37"
+   ],
+   "rubrik": "Överträdelse mot ett av enskild fiskerättsinnehavare bestämt förbud mot användningen av vissa fiskeredskap har inte ansetts utgöra brott enligt fiskelagen.",
+   "status": "olast"
+  },
+  "rh/2021:6": {
+   "namn": "RH 2021:6",
+   "lagrum": [
+    "Fiskelagen P37"
+   ],
+   "rubrik": "Olovligt fiske?",
+   "status": "olast"
+  }
+ }
+}

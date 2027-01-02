@@ -1,0 +1,33 @@
+{
+ "lag": "Terrorism",
+ "omrade": "terror",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "TerrL": {
+   "sfs": "2022:666",
+   "lydelse": "2024:896",
+   "brott": 15,
+   "avgoranden": 2
+  }
+ },
+ "fall": {
+  "nja/2022s1045": {
+   "namn": "Utlämning och dubbel straffbarhet I (NJA 2022 s. 1045)",
+   "lagrum": [
+    "TerrL P5"
+   ],
+   "rubrik": "Högsta domstolens prövning enligt 4 § utlämningslagen av om gärningen motsvarar brott enligt svensk lag ska utgå från lagens innehåll vid tidpunkten för prövningen.",
+   "status": "olast"
+  },
+  "nja/2023s675": {
+   "namn": "Utlämning och dubbel straffbarhet II (NJA 2023 s. 675)",
+   "lagrum": [
+    "TerrL P4",
+    "TerrL P4a"
+   ],
+   "rubrik": "Utlämning för straffverkställighet. Bedömningen av om en gärning motsvarar brott enligt svensk lag kan variera med hänsyn till det slag av brott som utlämningen avser. Kravet på dubbel straffbarhet ska i vissa situationer tillämpas särskilt strikt.",
+   "status": "olast"
+  }
+ }
+}

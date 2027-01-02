@@ -1,0 +1,50 @@
+{
+ "lag": "Fornlämningar, fynd och gravfrid",
+ "omrade": "kultur",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "KML": {
+   "sfs": "1988:950",
+   "lydelse": "2026:1942",
+   "brott": 3,
+   "avgoranden": 2
+  },
+  "Sjöfyndslagen": {
+   "sfs": "1918:163",
+   "lydelse": "2024:714",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Estonialagen": {
+   "sfs": "1995:732",
+   "lydelse": "2024:826",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Begravningslagen": {
+   "sfs": "1990:1144",
+   "lydelse": "2026:1988",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "nja/1993s753": {
+   "namn": "NJA 1993 s. 753",
+   "lagrum": [
+    "KML K2P21"
+   ],
+   "rubrik": "Vid ingrepp av fastighetsägare i fast fornlämning, som var skyddad enligt lagen (1988:950) om kulturminnen m m, har fastighetsägaren ansetts förorsaka en sakskada. - Tillika fråga om fastighetsägarens skadeståndsskyldighet skulle påverkas av den nytta Riksantikvarieämbetet och Statens historiska museer fått i form av ökade kunskaper genom den arkeologiska undersökning som föranletts av ingreppet (compensatio lucri cum damno).",
+   "status": "olast"
+  },
+  "rh/2004:13": {
+   "namn": "RH 2004:13",
+   "lagrum": [
+    "KML K2P21"
+   ],
+   "rubrik": "Virkestransporter har körts över en fast fornlämning och fornminnet har skadats. Fråga är om den drivningsledare som har bestämt transportvägen har vidtagit tillräckliga åtgärder för att efterforska förekomsten av fornlämningar längst transportvägen för att inte kunna anses genom vårdslöshet ha orsakat skadan.",
+   "status": "olast"
+  }
+ }
+}

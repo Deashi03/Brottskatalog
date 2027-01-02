@@ -1,0 +1,1067 @@
+{
+ "lag": "Smuggling, tull och punktskatt",
+ "omrade": "smuggling",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "SmuglL": {
+   "sfs": "2000:1225",
+   "lydelse": "2026:1321",
+   "brott": 20,
+   "avgoranden": 111
+  },
+  "LPK": {
+   "sfs": "1998:506",
+   "lydelse": "2026:562",
+   "brott": 5,
+   "avgoranden": 2
+  },
+  "Inregränslagen": {
+   "sfs": "1996:701",
+   "lydelse": "2026:415",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Tullagen": {
+   "sfs": "2016:253",
+   "lydelse": "2026:424",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Tullbefogenhetslagen": {
+   "sfs": "2024:710",
+   "lydelse": "2026:1547",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "LSE": {
+   "sfs": "1994:1776",
+   "lydelse": "2026:2173",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "LTS": {
+   "sfs": "2022:155",
+   "lydelse": "2026:151",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om oriktigt ursprungsintyg": {
+   "sfs": "1962:120",
+   "lydelse": "2024:716",
+   "brott": 3,
+   "avgoranden": 0
+  },
+  "Lagen om skydd mot extraterritoriell lagstiftning": {
+   "sfs": "1997:825",
+   "lydelse": "1997:825",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Kontrollstämpelförordningen": {
+   "sfs": "1975:49",
+   "lydelse": "2025:1185",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "hfd/2014/not/12": {
+   "namn": "HFD 2014 not 12",
+   "lagrum": [
+    "SmuglL P5"
+   ],
+   "rubrik": "Skattetillägg -ne bis in idem (skäl att bevilja resning förelåg inte när dom på grov smuggling och olovlig försäljning av alkoholvaror grundades på andra omständigheter än beslutet om skattetillägg) / EU-rätt- ne bis in idem (skäl att bevilja resning i mål om skattetillägg förelåg inte när dom på grov smuggling och olovlig försäljning av alkoholdrycker grundades på andra omständigheter än beslutet om skattetillägg) / Europakonventionen- ne bis in idem (skäl att bevilja resning i mål om skattetillägg förelåg inte när dom på grov smuggling och olovlig försäljning av alkoholdrycker grundades på andra omständigheter än beslutet om skattetillägg) / Resning- övriga frågor -ne bis in idem (skäl att bevilja resning i mål om skattetillägg förelåg inte när dom på grov smuggling och olovlig försäljning av alkoholdrycker grundades på andra omständigheter än beslutet om skattetillägg)",
+   "status": "olast"
+  },
+  "mig/2007:10": {
+   "namn": "MIG 2007:10",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P5"
+   ],
+   "rubrik": "Brottslighet i form av smuggling av alkohol, vilken medfört fängelsestraff om tre respektive sex månader, medför inte att uppehållstillstånd på grund av anknytning till maka bosatt här i landet skall nekas med hänvisning till att personen i fråga utgör ett hot mot allmän ordning och säkerhet.",
+   "status": "olast"
+  },
+  "nja/2001s464": {
+   "namn": "Smugglingen i Nynäshamn (NJA 2001 s. 464)",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P5"
+   ],
+   "rubrik": "Brott enligt lagen (2000:1225) om straff för smuggling har ansetts fullbordat i och med att gärningsmannen gått in i en fil för resande som inte har något att deklarera. Tillika frågor om konkurrens mellan smugglingsbrott och vapenbrott samt om utvisning.",
+   "status": "olast"
+  },
+  "nja/2003s268": {
+   "namn": "Den oanmälda införseln (NJA 2003 s. 268)",
+   "lagrum": [
+    "SmuglL P11",
+    "SmuglL P3",
+    "SmuglL P8"
+   ],
+   "rubrik": "Fråga om ansvar för varusmuggling alternativt grov oaktsamhet vid införsel av skattepliktigt gods. Tillika fråga, vid omröstning till dom i brottmål, vilken mening som skulle anses lindrigast.",
+   "status": "olast"
+  },
+  "nja/2003s339": {
+   "namn": "NJA 2003 s. 339",
+   "lagrum": [
+    "SmuglL P6"
+   ],
+   "rubrik": "Fråga om brottsrubricering i mål om narkotikasmuggling (Rohypnol).",
+   "status": "olast"
+  },
+  "nja/2004s414": {
+   "namn": "NJA 2004 s. 414",
+   "lagrum": [
+    "SmuglL P6"
+   ],
+   "rubrik": "Fråga om utlämning av svensk medborgare kan ske för stämplingsbrott som i sin helhet har begåtts i Sverige. 3 § lagen (1957: 668) om utlämning för brott i lydelse före den 1 januari 2004, jfr 2 § lagen (1959:254) om utlämning för brott till Danmark, Finland, Island och Norge.",
+   "status": "olast"
+  },
+  "nja/2005s523": {
+   "namn": "NJA 2005 s. 523",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P5",
+    "SmuglL P8"
+   ],
+   "rubrik": "Vissa föremål som införts till landet och saluhållits här har ansetts omfattade av införselförbudet i 1 § förordningen (1990:415) om tillstånd till införsel av vissa farliga föremål och saluhållandeförbudet i 2 § lagen (1988:254) om förbud beträffande knivar och andra farliga föremål (gatustridsvapen).",
+   "status": "olast"
+  },
+  "nja/2007s227": {
+   "namn": "NJA 2007 s. 227",
+   "lagrum": [
+    "SmuglL P10",
+    "SmuglL P8"
+   ],
+   "rubrik": "Bestämmelsen i 8 § smugglingslagen om \"tull, skatt eller annan avgift\" har befunnits tillämplig i fråga om en i EG-förordningen nr (EEG) 1470/2001 föreskriven antidumpningstull. Det har ansetts förenligt med regeringsformens bestämmelser om normgivning och med legalitetsprincipen att straffbestämmelsen såvitt gäller tullplikten fått sitt innehåll utfyllt av föreskrifter i en EG-förordning. Undandragande av pålagor som avses i den nämnda förordningen har bedömts rikta sig mot \"det allmänna\". Även fråga om EG-förordningen utgör en in casu-lagstiftning.",
+   "status": "olast"
+  },
+  "nja/2007s624": {
+   "namn": "NJA 2007 s. 624",
+   "lagrum": [
+    "SmuglL P11",
+    "SmuglL P12",
+    "SmuglL P3"
+   ],
+   "rubrik": "Val av påföljd för två ungdomar som vid 15 respektive 18 års ålder gjort sig skyldiga till mened.",
+   "status": "olast"
+  },
+  "nja/2007s941": {
+   "namn": "NJA 2007 s. 941",
+   "lagrum": [
+    "SmuglL P3"
+   ],
+   "rubrik": "I mål om förverkande av alkohol på grund av införsel i strid mot det s.k. privatimportförbudet i 4 kap. 2 § första stycket alkohollagen (1994:1738) har EG-domstolen i förhandsavgörande förklarat att importförbudet skall bedömas enligt artikel 28 i EG-fördraget och utgör en sådan kvantitativ importrestriktion som där är förbjuden samt att importförbudet inte är sådant att det ändå skall tillåtas med hänsyn till intresset att skydda människors hälsa och liv enligt artikel 30 i fördraget. Importförbudet har därför inte tillämpats i målet och förverkande har därmed inte lagligen kunnat ske. (Jfr NJA 2004 s. 137.)",
+   "status": "olast"
+  },
+  "nja/2010s592": {
+   "namn": "NJA 2010 s. 592",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Fängelsestraffet i ett fall av grov narkotikasmuggling har på grund av brottets mycket höga straffvärde bestämts till strafflatitudens maximum, oberoende av beaktansvärda billighetshänsyn bestående i att den tilltalade kunde komma att föras upp på spärrlistan i Schengens informationssystem.",
+   "status": "olast"
+  },
+  "nja/2011s357": {
+   "namn": "Mefedrondomen (NJA 2011 s. 357)",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i narkotikamål (mefedron).",
+   "status": "olast"
+  },
+  "nja/2011s675": {
+   "namn": "NJA 2011 s. 675",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Brottsrubricering och straffvärdebedömning i mål om narkotikabrott och narkotikasmuggling avseende syntetiska katinoner.",
+   "status": "olast"
+  },
+  "nja/2011s799": {
+   "namn": "NJA 2011 s. 799",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P5"
+   ],
+   "rubrik": "Straffvärdebedömning avseende organiserad narkotikahandel via internet (mefedron och MDPV).",
+   "status": "olast"
+  },
+  "nja/2012s1038": {
+   "namn": "De kompensatoriska rättsmedlen I (NJA 2012 s. 1038)",
+   "lagrum": [
+    "SmuglL P12",
+    "SmuglL P3",
+    "SmuglL P5"
+   ],
+   "rubrik": "Kompensatoriskt rättsmedel vid överträdelse av artikel 6.1 i Europakonventionen. I=B 1982-11. Påföljdslindring. II=T 5644-11. Skadestånd när kraven för att påföljdslindring ska godtas som tillräckligt kompensatoriskt rättsmedel inte är uppfyllda.",
+   "status": "olast"
+  },
+  "nja/2012s535": {
+   "namn": "Cannabissmugglingsdomen (NJA 2012 s. 535)",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Brottsrubricering och straffvärdebedömning avseende en narkotikatransport från Danmark till Sverige (drygt 67 kg cannabis).",
+   "status": "olast"
+  },
+  "nja/2012s650": {
+   "namn": "Andra mefedrondomen (NJA 2012 s. 650)",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Narkotikabrott (mefedron). Gränsdragningen mellan brott av normalgraden och brott som är att anse som ringa. Även fråga om påföljdsval.",
+   "status": "olast"
+  },
+  "nja/2013s321": {
+   "namn": "NJA 2013 s. 321",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "1. Om ett narkotiskt preparat har en halt verksam substans som tydligt skiljer sig från vad som är vanligt, ska hänsyn tas till denna omständighet vid straffvärdebedömningen. 2. Att den tilltalade har varit frihetsberövad som anhållen och häktad under en tid som är längre än det fängelsestraff som brottsligheten borde ha lett till, har beaktats som ett billighetsskäl enligt 29 kap. 5 § första stycket 8 brottsbalken. Den tilltalade har enligt paragrafens andra stycke dömts till ett lindrigare straff än som är föreskrivet för brottet. Straffet har bestämts till 30 dagsböter.",
+   "status": "olast"
+  },
+  "nja/2015s141": {
+   "namn": "Rättskraft och bevisverkan (NJA 2015 s. 141)",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Fråga om en brottmålsdoms betydelse i en senare brottmålsrättegång som rör delvis samma förhållanden som den tidigare brottmålsrättegången.",
+   "status": "olast"
+  },
+  "nja/2015s24": {
+   "namn": "NJA 2015 s. 24",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Narkotika har förts in till Sverige via post. Fullbordat smugglingsbrott har ansetts föreligga när narkotikan anlänt till tullen, eftersom någon anmälan om införseln inte hade gjorts.",
+   "status": "olast"
+  },
+  "nja/2016s1024": {
+   "namn": "NJA 2016 s. 1024",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "En unionsmedborgare som är medborgare och har hemvist i ett annat unionsland än Sverige dömdes här för narkotikasmuggling till fängelse i tre månader. Det bestämdes i domen att han på grund av flyktfara skulle stanna kvar i häkte. Häktningsbeslutet har ansetts inte strida mot den unionsrättsliga principen om likabehandling.",
+   "status": "olast"
+  },
+  "nja/2016s279": {
+   "namn": "NJA 2016 s. 279",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Narkotikasmuggling (svamp innehållande ämnet psilocin). Gränsdragningen mellan ringa brott och brott av normalgraden.",
+   "status": "olast"
+  },
+  "nja/2016s819": {
+   "namn": "NJA 2016 s. 819",
+   "lagrum": [
+    "SmuglL P3"
+   ],
+   "rubrik": "Två män har var för sig, men i en följd, genomfört samlag och jämförliga sexuella handlingar med en målsägande som har befunnit sig i en särskilt utsatt situation. Genom att fler än en person på detta sätt har förgripit sig på målsäganden och med hänsyn till omständigheterna i övrigt har våldtäkten bedömts som grov.",
+   "status": "ej",
+   "sedan": "brb-8.json"
+  },
+  "nja/2016s859": {
+   "namn": "Flyttkartongen (NJA 2016 s. 859)",
+   "lagrum": [
+    "SmuglL P3"
+   ],
+   "rubrik": "Grovt dopningsbrott. Rubricering, straffvärde och påföljd.",
+   "status": "olast"
+  },
+  "nja/2018s150": {
+   "namn": "Lönnfacken I (NJA 2018 s. 150)",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Synnerligen grov narkotikasmuggling. Rubricering och straffmätning i mål om smuggling av heroin, kokain och cannabisharts. Frihetsberövande som varit förenat med restriktioner under kortare tid än sex månader har inte beaktats vid straffmätningen.",
+   "status": "olast"
+  },
+  "nja/2018s456": {
+   "namn": "Hundsmugglingen (NJA 2018 s. 456)",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P5"
+   ],
+   "rubrik": "Tre fall av olovlig införsel av icke rabiesvaccinerade hundar från ett land där det finns en beaktansvärd risk för rabiessmitta har bedömts som tre grova smugglingsbrott. Påföljden har bestämts till fängelse med hänvisning till brottslighetens art.",
+   "status": "olast"
+  },
+  "nja/2018s491": {
+   "namn": "Smugglingen på M/S Wawel (NJA 2018 s. 491)",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P5"
+   ],
+   "rubrik": "EES-medborgare som gjort sig skyldiga till smuggling respektive grov smuggling och olovlig förflyttning av punktskattepliktiga varor har ansetts inte kunna utvisas enligt 8 a kap. 5 § utlänningslagen (2005:716).",
+   "status": "olast"
+  },
+  "nja/2018s677": {
+   "namn": "Lönnfacken II (NJA 2018 s. 677)",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Grov narkotikasmuggling. Rubricering och straffmätning i mål om smuggling av cirka 20 kg metamfetamin.",
+   "status": "olast"
+  },
+  "nja/2020s767": {
+   "namn": "De 13 armbandsuren (NJA 2020 s. 767)",
+   "lagrum": [
+    "SmuglL P11",
+    "SmuglL P8"
+   ],
+   "rubrik": "Fråga om förverkande enligt 16 § första stycket 1 smugglingslagen, avseende uppsåtlig smuggling av varor som inte omfattas av särskild införselreglering, ska anses \"uppenbart oskäligt\". Även fråga om förbudet mot reformatio in pejus.",
+   "status": "olast"
+  },
+  "nja/2021s759": {
+   "namn": "De insmugglade tårgaspistolerna (NJA 2021 s. 759)",
+   "lagrum": [
+    "SmuglL P6a"
+   ],
+   "rubrik": "Införsel av flera tårgasvapen har ansetts kunna utgöra en gärning av särskilt farlig art. Gärningen har, när det har funnits en uppenbar risk att vapnen skulle överlåtas till eller användas av kriminella grupperingar, bedömts som grov vapensmuggling.",
+   "status": "olast"
+  },
+  "rh/2002:33": {
+   "namn": "RH 2002:33",
+   "lagrum": [
+    "SmuglL P13",
+    "SmuglL P8"
+   ],
+   "rubrik": "Fråga dels om ett parti cigaretter, som förts in till Sverige, omfattades av bestämmelserna om transitgods, dels om vissa åtgärder kan anses utgöra befattning med smuggelgods. Tillika fråga om straffmätning.",
+   "status": "olast"
+  },
+  "rh/2003:33": {
+   "namn": "RH 2003:33",
+   "lagrum": [
+    "SmuglL P3"
+   ],
+   "rubrik": "Rättsvillfarelse vid smugglingsbrott.",
+   "status": "olast"
+  },
+  "rh/2006:74": {
+   "namn": "RH 2006:74",
+   "lagrum": [
+    "SmuglL P6"
+   ],
+   "rubrik": "Gränsen till grovt brott för smuggling av det narkotiska preparatet Subutex har - vid ett rent mängdresonemang - ansetts gå vid 3 600 tabletter á 8 mg. För den som planerat, finansierat och utfört smugglingen har straffet satts högre än vad som skulle ha blivit fallet om han handlat endast som kurir.",
+   "status": "olast"
+  },
+  "rh/2008:14": {
+   "namn": "RH 2008:14",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Fängelsestraffet för grov narkotikasmuggling har satts ner avsevärt med hänsyn till att narkotikans renhetsgrad varit påtagligt mycket lägre än normalt.",
+   "status": "olast"
+  },
+  "rh/2009:4": {
+   "namn": "RH 2009:4",
+   "lagrum": [
+    "SmuglL P6"
+   ],
+   "rubrik": "En person har underlåtit att till tullbehandling anmäla 395 ml opiumlösning (vägande 423 gram) som faller under lagstiftningens narkotikaklassifikation. Lösningen motsvarade ca 100 gram fast opium. Fråga om vilken mängd och koncentration som ska tillmätas betydelse för bedömning av brottets svårhetsgrad (enligt 6 § tredje stycket lagen om straff för smuggling).",
+   "status": "olast"
+  },
+  "rh/2010:3": {
+   "namn": "RH 2010:3",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Tilltalad, som transporterat narkotika i bil vid färd från Lettland till Sverige och som vid ankomsten till Sverige gripits vid tullstationen i Stockholms Frihamn, har åtalats för narkotikasmuggling och narkotikabrott men endast fällts till ansvar för narkotikasmuggling.",
+   "status": "olast"
+  },
+  "rh/2010:35": {
+   "namn": "RH 2010:35",
+   "lagrum": [
+    "SmuglL P3"
+   ],
+   "rubrik": "Fråga om straffvärde för underlåtenhet att till tullbehandling anmäla 43 liter GBL, som omfattas av förbud mot eller villkor för införsel.",
+   "status": "olast"
+  },
+  "rh/2010:54": {
+   "namn": "RH 2010:54",
+   "lagrum": [
+    "SmuglL P6"
+   ],
+   "rubrik": "En kort transport av narkotika i landet efter ett fullbordat smugglingsbrott har bedömts inte vara en så självständig hantering av narkotikan att den bör föranleda ansvar också för narkotikabrott.",
+   "status": "olast"
+  },
+  "rh/2010:8": {
+   "namn": "RH 2010:8",
+   "lagrum": [
+    "SmuglL P6"
+   ],
+   "rubrik": "Vid flerfaldig brottslighet avseende narkotikasmuggling bör enbart den omständigheten att den dömde har fört in narkotikan vid två olika resor inte medföra att brottslighetens straffvärde bedöms lägre än om narkotikan hade smugglats in vid ett och samma tillfälle.",
+   "status": "olast"
+  },
+  "rh/2011:59": {
+   "namn": "RH 2011:59",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P5"
+   ],
+   "rubrik": "Införsel av en Kalashnikov med 25 skarpa patroner har bedömts som grov smuggling med ett straffvärde motsvarande fängelse i ett år och sex månader.",
+   "status": "olast"
+  },
+  "rh/2011:8": {
+   "namn": "RH 2011:8",
+   "lagrum": [
+    "SmuglL P3"
+   ],
+   "rubrik": "När en person som varit frihetsberövad under beaktansvärd tid döms till samhällstjänst, bör alternativstraffet bestämmas enligt straffvärdet men antalet timmar samhällstjänst med beaktande av tiden för frihetsberövandet.",
+   "status": "olast"
+  },
+  "rh/2012:100": {
+   "namn": "RH 2012:100",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:101": {
+   "namn": "RH 2012:101",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:102": {
+   "namn": "RH 2012:102",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:103": {
+   "namn": "RH 2012:103",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:104": {
+   "namn": "RH 2012:104",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:105": {
+   "namn": "RH 2012:105",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:106": {
+   "namn": "RH 2012:106",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:107": {
+   "namn": "RH 2012:107",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:108": {
+   "namn": "RH 2012:108",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:109": {
+   "namn": "RH 2012:109",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:110": {
+   "namn": "RH 2012:110",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:111": {
+   "namn": "RH 2012:111",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:112": {
+   "namn": "RH 2012:112",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:113": {
+   "namn": "RH 2012:113",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:114": {
+   "namn": "RH 2012:114",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:115": {
+   "namn": "RH 2012:115",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:116": {
+   "namn": "RH 2012:116",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:117": {
+   "namn": "RH 2012:117",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:118": {
+   "namn": "RH 2012:118",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:119": {
+   "namn": "RH 2012:119",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:120": {
+   "namn": "RH 2012:120",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:121": {
+   "namn": "RH 2012:121",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:122": {
+   "namn": "RH 2012:122",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:123": {
+   "namn": "RH 2012:123",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:124": {
+   "namn": "RH 2012:124",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:125": {
+   "namn": "RH 2012:125",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:126": {
+   "namn": "RH 2012:126",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:127": {
+   "namn": "RH 2012:127",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:128": {
+   "namn": "RH 2012:128",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:129": {
+   "namn": "RH 2012:129",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:130": {
+   "namn": "RH 2012:130",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:131": {
+   "namn": "RH 2012:131",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:132": {
+   "namn": "RH 2012:132",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:133": {
+   "namn": "RH 2012:133",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:134": {
+   "namn": "RH 2012:134",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:135": {
+   "namn": "RH 2012:135",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:136": {
+   "namn": "RH 2012:136",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:137": {
+   "namn": "RH 2012:137",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:138": {
+   "namn": "RH 2012:138",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:139": {
+   "namn": "RH 2012:139",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:140": {
+   "namn": "RH 2012:140",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:141": {
+   "namn": "RH 2012:141",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:142": {
+   "namn": "RH 2012:142",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:143": {
+   "namn": "RH 2012:143",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:144": {
+   "namn": "RH 2012:144",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:145": {
+   "namn": "RH 2012:145",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:146": {
+   "namn": "RH 2012:146",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:34": {
+   "namn": "RH 2012:34",
+   "lagrum": [
+    "SmuglL P6"
+   ],
+   "rubrik": "Tilltalad som transporterat narkotika i bil vid färd från Nederländerna via Tyskland och Danmark till Sverige och som vid ankomsten till Sverige gripits vid tullvisitation i Helsingborgs hamn har åtalats för narkotikabrott, bestående i transporten av narkotikan från Nederländerna till Sverige, och för narkotikasmuggling, men endast fällts till ansvar för narkotikasmuggling.",
+   "status": "olast"
+  },
+  "rh/2012:87": {
+   "namn": "RH 2012:87",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:88": {
+   "namn": "RH 2012:88",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:89": {
+   "namn": "RH 2012:89",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:90": {
+   "namn": "RH 2012:90",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:91": {
+   "namn": "RH 2012:91",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:92": {
+   "namn": "RH 2012:92",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:93": {
+   "namn": "RH 2012:93",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:94": {
+   "namn": "RH 2012:94",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:95": {
+   "namn": "RH 2012:95",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:96": {
+   "namn": "RH 2012:96",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:97": {
+   "namn": "RH 2012:97",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:98": {
+   "namn": "RH 2012:98",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2012:99": {
+   "namn": "RH 2012:99",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdebedömning i mål om grov narkotikabrottslighet - summariska referat.",
+   "status": "olast"
+  },
+  "rh/2015:41": {
+   "namn": "RH 2015:41",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Vid narkotikasmuggling av tramadol har gränsen för grovt brott utifrån sort och mängd ansetts gå vid två kilo verksam substans.",
+   "status": "olast"
+  },
+  "rh/2016:24": {
+   "namn": "RH 2016:24",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Straffvärdet av Tramadol har ansetts böra beräknas med utgångspunkt i straffvärdet av cannabis.",
+   "status": "olast"
+  },
+  "rh/2017:37": {
+   "namn": "RH 2017:37",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P8",
+    "LPK K5P1"
+   ],
+   "rubrik": "Tingsrätten dömde för smuggling till tre månaders fängelse för en myndig person som hade infört cigaretter och tobak från tredje land till Sverige via annat EU-land utan att anmäla det till myndigheterna. Hovrätten, som fann att gärningen varken kunde bedömas som smuggling eller tullbrott, dömde i stället personen för olovlig förflyttning av punktskattepliktiga varor. Den ändrade rubriceringen i hovrätten föranledde ingen ändring av påföljden.",
+   "status": "olast"
+  },
+  "rh/2017:42": {
+   "namn": "RH 2017:42",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Narkotikasmuggling avseende diazepam och nitrazepam (s.k. bensodiazepiner). Frågor om rubricering, straffvärde och påföljd.",
+   "status": "olast"
+  },
+  "rh/2017:43": {
+   "namn": "RH 2017:43",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Vid ansvar för grov narkotikasmuggling har inte dömts särskilt till ansvar för försök till grovt narkotikabrott när försöksbrottet omfattat enbart transport efter att smugglingsbrottet fullbordats. Också fråga om straffmätning vid befattning med drygt 14 kg amfetamin.",
+   "status": "olast"
+  },
+  "rh/2019:32": {
+   "namn": "RH 2019:32",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Fråga om straffmätning för grov narkotikasmuggling bestående i befattning med 3 kg kokain.",
+   "status": "olast"
+  },
+  "rh/2020:37": {
+   "namn": "RH 2020:37",
+   "lagrum": [
+    "SmuglL P3"
+   ],
+   "rubrik": "Smuggling av en batong har bedömts som brott av normalgraden.",
+   "status": "olast"
+  },
+  "rh/2020:4": {
+   "namn": "RH 2020:4",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Grov narkotikasmuggling avseende kokain hade mängdmässigt ett straffvärde om två år och fyra månader. Fråga om renhetsgraden var så hög att den borde inverka i skärpande riktning vid straffvärdebedömningen. En aktiv substans om 90 procent ansågs skilja sig så tydligt från vad som är vanligt att den skulle få genomslag vid straffvärdebedömningen, varför straffvärdet bedömdes uppgå till två år och tio månader.",
+   "status": "olast"
+  },
+  "rh/2020:5": {
+   "namn": "RH 2020:5",
+   "lagrum": [
+    "SmuglL P3",
+    "SmuglL P6"
+   ],
+   "rubrik": "Vid ansvar för grov narkotikasmuggling har inte dömts särskilt till ansvar för grovt narkotikabrott i en situation där den befattning som utgör narkotikabrottet endast avser en kontinuerlig transport direkt efter införseln av narkotikan från utlandet.",
+   "status": "olast"
+  },
+  "nja/2013s1162": {
+   "namn": "NJA 2013 s. 1162",
+   "lagrum": [
+    "LPK K5P1"
+   ],
+   "rubrik": "Att en bestämmelse, som utgjorde resultatet av ett genomförande av ett EU-direktiv, genom en dom från EU-domstolen visat sig vara inte helt förenlig med direktivbestämmelsen har inte ansetts innebära att den svenska bestämmelsen - vid en straffrättslig bedömning - inte får tillämpas i de delar där den är förenlig med direktivet.",
+   "status": "olast"
+  }
+ }
+}

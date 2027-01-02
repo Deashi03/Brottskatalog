@@ -1,0 +1,57 @@
+{
+ "lag": "Kärnkraft och strålning",
+ "omrade": "karnkraft",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "Kärntekniklagen": {
+   "sfs": "1984:3",
+   "lydelse": "2026:1365",
+   "brott": 4,
+   "avgoranden": 0
+  },
+  "Kärnteknikförordningen": {
+   "sfs": "1984:14",
+   "lydelse": "2026:1782",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Strålskyddslagen": {
+   "sfs": "2018:396",
+   "lydelse": "2026:1590",
+   "brott": 4,
+   "avgoranden": 2
+  },
+  "LRO": {
+   "sfs": "2010:950",
+   "lydelse": "2026:1317",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Finansieringslagen": {
+   "sfs": "2006:647",
+   "lydelse": "2026:1316",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "nja/2019s577": {
+   "namn": "Laserpekaren III (NJA 2019 s. 577)",
+   "lagrum": [
+    "Strålskyddslagen K9P1",
+    "Strålskyddslagen K9P2"
+   ],
+   "rubrik": "I en författning hänvisades till en viss teknisk standard. Eftersom denna standard endast fanns tillgänglig på engelska har det ansetts stå i strid med den straffrättsliga legalitetsprincipen att döma för överträdelse av författningen (jfr \"Laserpekaren II\" NJA 2017 s. 157).",
+   "status": "olast"
+  },
+  "nja/2024s793": {
+   "namn": "Laserpekaren IV (NJA 2024 s. 793)",
+   "lagrum": [
+    "Strålskyddslagen K9P2"
+   ],
+   "rubrik": "Starka laserpekare omfattas inte av knivförbudslagen.",
+   "status": "olast"
+  }
+ }
+}

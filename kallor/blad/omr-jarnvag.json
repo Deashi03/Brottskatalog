@@ -1,0 +1,39 @@
+{
+ "lag": "Järnväg och tunnelbana",
+ "omrade": "jarnvag",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "JvSL": {
+   "sfs": "2022:367",
+   "lydelse": "2024:933",
+   "brott": 3,
+   "avgoranden": 0
+  },
+  "Lagen om nationella järnvägssystem": {
+   "sfs": "2022:368",
+   "lydelse": "2022:368",
+   "brott": 3,
+   "avgoranden": 0
+  },
+  "Tunnelbanelagen": {
+   "sfs": "1990:1157",
+   "lydelse": "2026:1286",
+   "brott": 5,
+   "avgoranden": 0
+  },
+  "Lokförarlagen": {
+   "sfs": "2011:725",
+   "lydelse": "2022:379",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om kör- och vilotid vid internationell järnvägstrafik": {
+   "sfs": "2008:475",
+   "lydelse": "2022:376",
+   "brott": 2,
+   "avgoranden": 0
+  }
+ },
+ "fall": {}
+}

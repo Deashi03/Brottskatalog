@@ -1,0 +1,104 @@
+{
+ "lag": "Medier, nät och sekretess",
+ "omrade": "medier",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "TF": {
+   "sfs": "1949:105",
+   "lydelse": "2026:1902",
+   "brott": 7,
+   "avgoranden": 2
+  },
+  "YGL": {
+   "sfs": "1991:1469",
+   "lydelse": "2026:1903",
+   "brott": 7,
+   "avgoranden": 2
+  },
+  "Tillämpningslagen": {
+   "sfs": "1991:1559",
+   "lydelse": "2025:988",
+   "brott": 3,
+   "avgoranden": 0
+  },
+  "RTVL": {
+   "sfs": "2010:696",
+   "lydelse": "2026:2245",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "BBS-lagen": {
+   "sfs": "1998:112",
+   "lydelse": "2024:956",
+   "brott": 3,
+   "avgoranden": 1
+  },
+  "LEK": {
+   "sfs": "2022:482",
+   "lydelse": "2026:2171",
+   "brott": 3,
+   "avgoranden": 0
+  },
+  "OSL": {
+   "sfs": "2009:400",
+   "lydelse": "2026:2213",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Meddelarskyddslagen": {
+   "sfs": "2017:151",
+   "lydelse": "2026:1649",
+   "brott": 1,
+   "avgoranden": 1
+  },
+  "Filmålderslagen": {
+   "sfs": "2010:1882",
+   "lydelse": "2023:842",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Pliktexemplarslagen": {
+   "sfs": "1993:1392",
+   "lydelse": "2018:1914",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "nja/2019s279": {
+   "namn": "Plakatet (NJA 2019 s. 279)",
+   "lagrum": [
+    "TF K6P6"
+   ],
+   "rubrik": "Omständigheten att en skrift framställts i tryckpress ska prövas som en processförutsättning vid talan enligt tryckfrihetsförordningen. Det är tillräckligt att det framstår som mer sannolikt att en skrift är framställd i tryckpress än att så inte är fallet.",
+   "status": "olast"
+  },
+  "nja/2024s741": {
+   "namn": "Vårdföretagets erinran (NJA 2024 s. 741)",
+   "lagrum": [
+    "TF K3P7",
+    "YGL K2P7",
+    "Meddelarskyddslagen P6"
+   ],
+   "rubrik": "Fråga om vad som krävs för att ett uppsåtligt ingripande som skett i strid med repressalieförbudet ska anses utgöra meddelande av disciplinpåföljd och därmed ett straffbart ingripande enligt 6 § lagen om meddelarskydd i vissa enskilda verksamheter.",
+   "status": "olast"
+  },
+  "nja/2004s574": {
+   "namn": "NJA 2004 s. 574",
+   "lagrum": [
+    "YGL K3P18"
+   ],
+   "rubrik": "Fråga om ansvar enligt yttrandefrihetsgrundlagen för innehållet på en webbplats.",
+   "status": "olast"
+  },
+  "nja/2007s805": {
+   "namn": "Den elektroniska anslagstavlan (NJA 2007 s. 805)",
+   "lagrum": [
+    "BBS-lagen P7"
+   ],
+   "rubrik": "Fråga om ansvar för hets mot folkgrupp; enligt brottsbalken beträffande den som underlåtit att ta bort meddelanden från en elektronisk anslagstavla (I=B 2673-06) och enligt yttrandefrihetsgrundlagen beträffande utgivaren av en webbplats (II=B 2115-06). Även fråga om underlåtenhet att ta bort meddelanden från en elektronisk anslagstavla kan utgöra medhjälp till hets mot folkgrupp eller brott mot lagen (1998:112) om ansvar för elektroniska anslagstavlor (I=B 2673-06).",
+   "status": "olast"
+  }
+ }
+}

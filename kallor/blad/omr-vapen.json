@@ -1,0 +1,15 @@
+{
+ "lag": "Skjutvapen och ammunition",
+ "omrade": "vapen",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "Vapenförordningen": {
+   "sfs": "2026:409",
+   "lydelse": "2026:2153",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {}
+}

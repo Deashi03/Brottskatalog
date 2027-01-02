@@ -1,0 +1,87 @@
+{
+ "lag": "Hälso- och sjukvård",
+ "omrade": "sjukvard",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "PSL": {
+   "sfs": "2010:659",
+   "lydelse": "2026:1551",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Abortlagen": {
+   "sfs": "1974:595",
+   "lydelse": "2026:1964",
+   "brott": 3,
+   "avgoranden": 0
+  },
+  "Etikprövningslagen": {
+   "sfs": "2003:460",
+   "lydelse": "2026:1229",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Lagen om medicintekniska produkter": {
+   "sfs": "2021:600",
+   "lydelse": "2026:499",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Estetiklagen": {
+   "sfs": "2021:363",
+   "lydelse": "2022:922",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Biobankslagen": {
+   "sfs": "2023:38",
+   "lydelse": "2023:285",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Blodsäkerhetslagen": {
+   "sfs": "2006:496",
+   "lydelse": "2024:850",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Genetisk integritet-lagen": {
+   "sfs": "2006:351",
+   "lydelse": "2024:849",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Obduktionslagen": {
+   "sfs": "1995:832",
+   "lydelse": "2014:760",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Steriliseringslagen": {
+   "sfs": "1975:580",
+   "lydelse": "2024:240",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Transplantationslagen": {
+   "sfs": "1995:831",
+   "lydelse": "2024:827",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Vävnadslagen": {
+   "sfs": "2008:286",
+   "lydelse": "2024:856",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om skydd mot internationella hot mot människors hälsa": {
+   "sfs": "2006:1570",
+   "lydelse": "2024:744",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {}
+}

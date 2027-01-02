@@ -1,0 +1,82 @@
+{
+ "lag": "Livsmedel, foder och växter",
+ "omrade": "livsmedel",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "Livsmedelslagen": {
+   "sfs": "2006:804",
+   "lydelse": "2026:1101",
+   "brott": 2,
+   "avgoranden": 2
+  },
+  "Foderlagen": {
+   "sfs": "2006:805",
+   "lydelse": "2026:1102",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Växtskyddslagen": {
+   "sfs": "2022:725",
+   "lydelse": "2026:1108",
+   "brott": 6,
+   "avgoranden": 0
+  },
+  "Utsädeslagen": {
+   "sfs": "1976:298",
+   "lydelse": "2024:803",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Lagen om EG:s jordbruksförordningar": {
+   "sfs": "1994:1710",
+   "lydelse": "2017:247",
+   "brott": 2,
+   "avgoranden": 1
+  },
+  "Köttklassificeringsförordningen": {
+   "sfs": "1956:413",
+   "lydelse": "2006:832",
+   "brott": 3,
+   "avgoranden": 0
+  },
+  "Trädgårdsväxtförordningen": {
+   "sfs": "1977:945",
+   "lydelse": "2025:1186",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Flyghavrelagen": {
+   "sfs": "1970:299",
+   "lydelse": "1991:384",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "nja/2014s139": {
+   "namn": "NJA 2014 s. 139",
+   "lagrum": [
+    "Livsmedelslagen P29"
+   ],
+   "rubrik": "Företagsbot (I-IV)",
+   "status": "olast"
+  },
+  "rh/2007:38": {
+   "namn": "RH 2007:38",
+   "lagrum": [
+    "Livsmedelslagen P29"
+   ],
+   "rubrik": "Hovrätt har ansett sig kunna meddela prövningstillstånd i brottmål i fråga om åläggande att betala avgift enligt lagen om brottsofferfond men vägra prövningstillstånd i själva saken (s.k. partiellt prövningstillstånd).",
+   "status": "olast"
+  },
+  "ra/1997:65": {
+   "namn": "RÅ 1997 ref. 65",
+   "lagrum": [
+    "Lagen om EG:s jordbruksförordningar P12"
+   ],
+   "rubrik": "Ett i regeringsförordning föreskrivet förbud mot överklagande av vissa av Jordbruksverket meddelade beslut har ansetts oförenligt med EG-rättens allmänna rättsprinciper. Föreskriften om fullföljdsförbud har därför inte tillämpats. Tillika fråga om vilken domstol som skall anses vara behörig att pröva överklagandet.",
+   "status": "olast"
+  }
+ }
+}

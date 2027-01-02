@@ -1,0 +1,47 @@
+{
+ "lag": "Könsstympning och omskärelse",
+ "omrade": "konsstympning",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "Könsstympningslagen": {
+   "sfs": "1982:316",
+   "lydelse": "2025:1010",
+   "brott": 4,
+   "avgoranden": 3
+  },
+  "Omskärelselagen": {
+   "sfs": "2001:499",
+   "lydelse": "2017:48",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "mig/2019:10": {
+   "namn": "MIG 2019:10",
+   "lagrum": [
+    "Könsstympningslagen P2"
+   ],
+   "rubrik": "En asylsökande har inte ansetts utesluten från att anses som flykting på grund av grovt icke-politiskt brott. Vid bedömningen har det ansetts väga tungt att brottet inte avses leda till lagföring i Sverige.",
+   "status": "olast"
+  },
+  "nja/2006s708": {
+   "namn": "NJA 2006 s. 708",
+   "lagrum": [
+    "Könsstympningslagen P2"
+   ],
+   "rubrik": "Uttrycket \"egenmäktigt bortför barnet\" i 7 kap. 4 § första stycket andra meningen brottsbalken omfattar inte att en vårdnadshavare mot den andra vårdnadshavarens vilja håller kvar barnet på en plats dit barnet ursprungligen förts i samförstånd mellan vårdnadshavarna.",
+   "status": "delvis",
+   "sedan": "brb-7.json"
+  },
+  "rh/2007:7": {
+   "namn": "RH 2007:7",
+   "lagrum": [
+    "Könsstympningslagen P2"
+   ],
+   "rubrik": "Straffmätning avseende brott mot lagen med förbud mot könsstympning av kvinnor samt bestämmande av skadeståndsersättning för kränkning och sveda och värk på grund av sådant brott.",
+   "status": "olast"
+  }
+ }
+}

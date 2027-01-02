@@ -7,7 +7,7 @@ const scripts=[...html.matchAll(/<script\s+src="([^"]+)"/g)].map(m=>m[1]);
 const inline=[...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].map(m=>m[1]);
 assert.ok(scripts.includes('./lul-24.js')&&sw.includes('./lul-24.js'));
 assert.ok(!scripts.includes('./lul-23.js')&&!sw.includes('./lul-23.js')&&!fs.existsSync(path.join(root,'lul-23.js')),'2.3-verktyget är borttaget');
-assert.ok(html.includes("window.BK_RELEASE = '3.1';")&&sw.includes("'brottskatalog-v3100-20270101'"));
+assert.ok(html.includes("window.BK_RELEASE = '3.2';")&&sw.includes("'brottskatalog-v3200-20270101'"));
 assert.ok(html.indexOf('id="sec-utland22"')<html.indexOf('id="sec-lul24"')&&html.indexOf('id="sec-lul24"')<html.indexOf("accordion('preskription'"),'ordning: utomlands, ung misstänkt, preskription');
 assert.ok(html.includes('id="sec-fu18"'),'menyn FU-ledning och åklagarkontakt ligger kvar');
 const ctx=vm.createContext({window:{},console:{log:()=>{},warn:()=>{},error:()=>{}}});

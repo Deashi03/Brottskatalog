@@ -1,0 +1,174 @@
+{
+ "lag": "Utlänningar och gränser",
+ "omrade": "utlanning",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "UtlL": {
+   "sfs": "2005:716",
+   "lydelse": "2026:1752",
+   "brott": 18,
+   "avgoranden": 18
+  },
+  "LSU": {
+   "sfs": "2022:700",
+   "lydelse": "2026:1432",
+   "brott": 4,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "hfd/2026:38": {
+   "namn": "HFD 2026 ref. 38",
+   "lagrum": [
+    "UtlL K20P1"
+   ],
+   "rubrik": "Fråga om hur intresseavvägningen ska göras när en brottsbekämpande myndighet begär ut kontaktuppgifter som behövs i den brottsbekämpande verksamheten.",
+   "status": "olast"
+  },
+  "mig/2014:10": {
+   "namn": "MIG 2014:10",
+   "lagrum": [
+    "UtlL K20P2"
+   ],
+   "rubrik": "En utlänning kan beviljas ett tidsbegränsat uppehållstillstånd på grund av anställning trots att han eller hon är utvisad med återreseförbud. Vad, om något, som ska ske med avlägsnandebeslutet och återreseförbudet är en fråga som får bedömas mot bakgrund av att uppehållstillstånd beviljats.",
+   "status": "olast"
+  },
+  "mig/2021:1": {
+   "namn": "MIG 2021:1",
+   "lagrum": [
+    "UtlL K20P1"
+   ],
+   "rubrik": "Det saknas rättsligt stöd för att anse att en ansökan om uppehållstillstånd för fortsatta studier enligt den tillfälliga lagen har kommit in för sent och därför ska avvisas när ansökan kommit in till Migrationsverket efter att giltighetstiden för det tidigare beviljade tidsbegränsade tillståndet har löpt ut.",
+   "status": "olast"
+  },
+  "mig/2024:9": {
+   "namn": "MIG 2024:9",
+   "lagrum": [
+    "UtlL K20P3"
+   ],
+   "rubrik": "En utlänning som har uppehållstillstånd i en annan EU-stat har bedömts utgöra ett hot mot allmän ordning eftersom han är misstänkt för att ha arbetat i Sverige utan arbetstillstånd. Han får därför avvisas utan en föregående uppmaning att självmant bege sig till den andra EU-staten.",
+   "status": "olast"
+  },
+  "nja/2007s400": {
+   "namn": "NJA 2007 s. 400",
+   "lagrum": [
+    "UtlL K20P2"
+   ],
+   "rubrik": "En person har trots ett enligt 1989 års utlänningslag i brottmålsdom meddelat förbud att återvända till riket återvänt hit vid två tillfällen. Vid det första tillfället gällde fortfarande 1989 års lag (I = B 2740-06). Vid det andra tillfället hade en ny utlänningslag (2005:716) trätt i kraft (II = B 5037-06). Åtal för brott mot utlänningslagen har ogillats i båda fallen.",
+   "status": "ej",
+   "sedan": "brb-8.json"
+  },
+  "nja/2009s424": {
+   "namn": "NJA 2009 s. 424",
+   "lagrum": [
+    "UtlL K20P1",
+    "UtlL K20P4",
+    "UtlL K20P8",
+    "UtlL K20P9"
+   ],
+   "rubrik": "Fråga om den som utan vinstsyfte har hjälpt nära släktingar att passera över s.k. inre gräns till Sverige kan dömas för människosmuggling.",
+   "status": "olast"
+  },
+  "nja/2010s237": {
+   "namn": "NJA 2010 s. 237",
+   "lagrum": [
+    "UtlL K20P8",
+    "UtlL K20P9"
+   ],
+   "rubrik": "En person har hjälpt två irakiska medborgare att med flyg resa från Bangkok till Arlanda flygplats, dvs. över en s.k. yttre gräns. De irakiska medborgarna, som saknat pass och de tillstånd som krävs för inresa i Sverige, har vid en av gränspolisen på flygplatsen anordnad gatekontroll ansökt om asyl. Den person som hjälpt de irakiska medborgarna har inte hjälpt dessa att komma in i landet på sätt som avses i 20 kap. 8 § utlänningslagen (2005:716) och har därmed inte gjort sig skyldig till människosmuggling.",
+   "status": "olast"
+  },
+  "nja/2015s885": {
+   "namn": "NJA 2015 s. 885",
+   "lagrum": [
+    "UtlL K20P5"
+   ],
+   "rubrik": "En enskild näringsidkare som har haft en utlänning utan arbetstillstånd anställd har fått betala en särskild avgift enligt 20 kap. 12 § utlänningslagen. Ett åläggande av även företagsbot har bedömts medföra att den samlade reaktionen skulle bli oproportionerligt sträng. Företagsbot har därför eftergetts.",
+   "status": "olast"
+  },
+  "nja/2016s994": {
+   "namn": "NJA 2016 s. 994",
+   "lagrum": [
+    "UtlL K20P5"
+   ],
+   "rubrik": "När det tas ut en särskild avgift enligt 20 kap. 12 § utlänningslagen av den som har haft en utlänning anställd trots att denne saknat arbetstillstånd, finns det i regel skäl att efterge företagsbot.",
+   "status": "olast"
+  },
+  "nja/2017s189": {
+   "namn": "Tillstånd på felaktiga grunder (NJA 2017 s. 189)",
+   "lagrum": [
+    "UtlL K20P1",
+    "UtlL K20P3",
+    "UtlL K20P6",
+    "UtlL K20P9"
+   ],
+   "rubrik": "Organiserande av människosmuggling enligt 20 kap. 9 § utlänningslagen. Fråga om betydelsen av att uppehålls- och arbetstillstånd erhållits på grundval av oriktiga uppgifter. Tillämpning av den straffrättsliga legalitetsprincipen.",
+   "status": "olast"
+  },
+  "nja/2017s806": {
+   "namn": "Lernacken I (NJA 2017 s. 806)",
+   "lagrum": [
+    "UtlL K20P8"
+   ],
+   "rubrik": "Människosmuggling bör som regel anses som ringa brott om annat inte är bevisat än att det rör sig om en engångsföreteelse, avser enstaka utlänningar och sker utan ersättning, och det inte finns några omständigheter som talar för en annan bedömning. (Samma dag avgjordes på motsvarande sätt mål B 4724-16)",
+   "status": "olast"
+  },
+  "nja/2018s1073": {
+   "namn": "Lernacken III (NJA 2018 s. 1073)",
+   "lagrum": [
+    "UtlL K20P8"
+   ],
+   "rubrik": "Människosmuggling har bedömts som brott av normalgraden eftersom den innefattade transport genom flera länder varunder viss planering av resan skedde.",
+   "status": "olast"
+  },
+  "nja/2018s229": {
+   "namn": "Lernacken II (NJA 2018 s. 229)",
+   "lagrum": [
+    "UtlL K20P8"
+   ],
+   "rubrik": "Människosmuggling. Som utgångspunkt finns det inte skäl att vid val av påföljd särbehandla människosmugglingsbrott av normalgraden med hänsyn till brottslighetens art (I och II).",
+   "status": "olast"
+  },
+  "rh/2013:7": {
+   "namn": "RH 2013:7",
+   "lagrum": [
+    "UtlL K20P5"
+   ],
+   "rubrik": "Fråga om företagsbot vid överträdelse av bestämmelserna i utlänningslagen (2005:716) om att ha utlänning i tjänst utan föreskrivet arbetstillstånd",
+   "status": "olast"
+  },
+  "rh/2016:47": {
+   "namn": "RH 2016:47",
+   "lagrum": [
+    "UtlL K20P2"
+   ],
+   "rubrik": "En person som tidigare utvisats med återreseförbud ankom med flyg till Skavsta flygplats från Italien. Fråga om personen uppehållit sig i Sverige i strid mot bestämmelsen i 20 kap. 2 § första stycket utlänningslagen.",
+   "status": "olast"
+  },
+  "rh/2018:43": {
+   "namn": "RH 2018:43",
+   "lagrum": [
+    "UtlL K20P8"
+   ],
+   "rubrik": "Två fall av människosmuggling som utförts mot kostnadsersättning har, med beaktande av samtliga omständigheter vid gärningarna, bedömts som brott av normalgraden och inte som grova brott.",
+   "status": "olast"
+  },
+  "rh/2020:8": {
+   "namn": "RH 2020:8",
+   "lagrum": [
+    "UtlL K20P5"
+   ],
+   "rubrik": "Vid brott mot 20 kap. 5 § första stycket 2 utlänningslagen ska brottsofferfondsavgift inte dömas ut, om det inte kommit fram att det funnits några försvårande omständigheter.",
+   "status": "olast"
+  },
+  "rh/2023:24": {
+   "namn": "RH 2023:24",
+   "lagrum": [
+    "UtlL K20P5"
+   ],
+   "rubrik": "Brott mot utlänningslagen. Sedan tingsrätten dömt en person för brott mot utlänningslagen och ålagt ett aktiebolag att betala särskild avgift enligt samma lag har fråga uppkommit om personen och bolaget, när de förlitade sig på det LMA-kort som utlänningen uppvisade samt i övrigt, har vidtagit de kontroller och åtgärder som krävts för att undgå ansvar och särskild avgift.",
+   "status": "olast"
+  }
+ }
+}

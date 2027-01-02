@@ -1,0 +1,122 @@
+{
+ "lag": "Körkort, fordon och vägregler",
+ "omrade": "vag",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "TrF": {
+   "sfs": "1998:1276",
+   "lydelse": "2026:1052",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "VMF": {
+   "sfs": "2007:90",
+   "lydelse": "2026:2156",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "KKL": {
+   "sfs": "1998:488",
+   "lydelse": "2026:469",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "FL": {
+   "sfs": "2002:574",
+   "lydelse": "2026:1275",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "FF": {
+   "sfs": "2009:211",
+   "lydelse": "2026:2014",
+   "brott": 3,
+   "avgoranden": 0
+  },
+  "FFRA": {
+   "sfs": "2019:383",
+   "lydelse": "2019:383",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "VtsL": {
+   "sfs": "2006:227",
+   "lydelse": "2025:1369",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Radarvarnarlagen": {
+   "sfs": "1988:15",
+   "lydelse": "2024:811",
+   "brott": 1,
+   "avgoranden": 1
+  },
+  "Trafikskolelagen": {
+   "sfs": "1998:493",
+   "lydelse": "2022:1207",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Mopedutbildningslagen": {
+   "sfs": "2009:121",
+   "lydelse": "2022:1209",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Väglagen": {
+   "sfs": "1971:948",
+   "lydelse": "2025:772",
+   "brott": 2,
+   "avgoranden": 1
+  },
+  "Terrängkörningslagen": {
+   "sfs": "1975:1313",
+   "lydelse": "2018:436",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Skolskjutsförordningen": {
+   "sfs": "1970:340",
+   "lydelse": "2018:933",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om motortävlingsförsäkring": {
+   "sfs": "1976:357",
+   "lydelse": "2023:667",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Förordningen om försöksverksamhet med automatiserade fordon": {
+   "sfs": "2017:309",
+   "lydelse": "2020:754",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om vägavgift för vissa tunga fordon": {
+   "sfs": "1997:1137",
+   "lydelse": "2026:767",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "rh/2000:13": {
+   "namn": "RH 2000:13",
+   "lagrum": [
+    "Radarvarnarlagen P3"
+   ],
+   "rubrik": "Straffmätning i mål om brott mot lagen (1988:15) om förbud mot vissa radar- och laserinstrument.",
+   "status": "olast"
+  },
+  "nja/2000s490": {
+   "namn": "NJA 2000 s. 490",
+   "lagrum": [
+    "Väglagen P71"
+   ],
+   "rubrik": "Tillämpning av den straffrättsliga legalitetsprincipen. (Jfr NJA 1994 s 480).",
+   "status": "olast"
+  }
+ }
+}

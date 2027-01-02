@@ -1,0 +1,42 @@
+{
+ "lag": "Socialtjänst och skydd av barn",
+ "omrade": "omsorg",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "SoL": {
+   "sfs": "2025:400",
+   "lydelse": "2026:1652",
+   "brott": 5,
+   "avgoranden": 0
+  },
+  "Lagen om omhändertagande för vård av barn och unga": {
+   "sfs": "2026:1600",
+   "lydelse": "2026:1600",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "LSS": {
+   "sfs": "1993:387",
+   "lydelse": "2026:676",
+   "brott": 1,
+   "avgoranden": 1
+  },
+  "Lagen om internationell adoptionsförmedling": {
+   "sfs": "1997:192",
+   "lydelse": "2025:419",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "hfd/2019/not/4": {
+   "namn": "HFD 2019 not 4",
+   "lagrum": [
+    "LSS P28"
+   ],
+   "rubrik": "Dom den 21 februari 2019 i mål 6518-17",
+   "status": "olast"
+  }
+ }
+}

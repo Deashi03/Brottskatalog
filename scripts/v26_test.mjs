@@ -4,14 +4,16 @@ import {createRequire} from 'node:module';
 // 2.6–2.7: Lär dig brotten. Frågornas form, facit mot brottskorten och urvalet till ett pass.
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const html=fs.readFileSync(path.join(root,'index.html'),'utf8'),sw=fs.readFileSync(path.join(root,'service-worker.js'),'utf8');
-for(const f of ['./ovning-data-26.js','./ovning-data-30.js','./fsrs-30.js','./ovning-26.js'])assert.ok(html.includes('src="'+f+'"')&&sw.includes('"'+f+'"'),f+' laddas och finns offline');
-assert.ok(html.includes("window.BK_RELEASE = '3.1'"));
+for(const f of ['./ovning-data-26.js','./ovning-data-30.js',...fs.readdirSync(root).filter(f=>/^ovning-data-32-.*\.js$/.test(f)).map(f=>'./'+f),'./fsrs-30.js','./ovning-26.js'])assert.ok(html.includes('src="'+f+'"')&&sw.includes('"'+f+'"'),f+' laddas och finns offline');
+assert.ok(html.includes("window.BK_RELEASE = '3.2'"));
 let chromium;try{({chromium}=await import('playwright'));}catch{({chromium}=createRequire('/')('playwright'));}
 const b=await chromium.launch({args:['--no-sandbox']}),p=await b.newPage(),errors=[];
 p.on('pageerror',e=>errors.push(e.message));
 await p.goto(pathToFileURL(path.join(root,'index.html')).href);await p.waitForFunction(()=>window.BK_BOOT17?.ready===true,null,{timeout:60000});
 const r=await p.evaluate(()=>{
  const O=window.BK_OVNING26,D=window.BK_OVNING_DATA26,by=Object.fromEntries(window.BK_APP17.crimes.map(c=>[c.id,c])),bad=[],seen=new Set();
+ // Brotten som fick frågor i 3.2. Många av de lagrummen har bara två eller tre led att fråga om.
+ const ny=new Set(window.BK_OVNING32_IDS||[]);
  let hand=0,auto=0,tv=0,kq=0;
  for(const id of Object.keys(D.sets)){
   if(!by[id]||by[id].stageType){bad.push(id+': finns inte som brottskort');continue;}
@@ -24,7 +26,7 @@ const r=await p.evaluate(()=>{
    if(!O.KIND[q.t])bad.push(where+': okänd typ');
    if(![1,2,3].includes(q.n))bad.push(where+': nivå');
    if(!q.s)bad.push(where+': källa saknas');
-   if(q.m){const ok=q.a.filter(a=>a[2]).length;if(q.a.length<6||q.a.length>8||ok<2||q.a.length-ok<2||q.a.some(a=>a.length!==3))bad.push(where+': en flervalsfråga ska ha sex till åtta alternativ, minst två rätta och minst två felaktiga');}
+   if(q.m){const ok=q.a.filter(a=>a[2]).length;if(q.a.length<(ny.has(id)?4:6)||q.a.length>8||ok<2||q.a.length-ok<2||q.a.some(a=>a.length!==3))bad.push(where+': en flervalsfråga ska ha sex till åtta alternativ (fyra till åtta i specialstraffrätten från 3.2, där lagrummen ofta har få led), minst två rätta och minst två felaktiga');}
    else if(q.a.length!==4)bad.push(where+': ska ha fyra svarsalternativ');
    const labels=q.a.map(a=>a[0][0]==='@'?(by[a[0].slice(1)]||{}).title:a[0]);
    if(labels.some(x=>!x))bad.push(where+': okänt brotts-id i svarsalternativ');
@@ -63,7 +65,7 @@ assert.ok(r.tvPass<=Math.round(N/4)&&r.tvKort===0,'få tvångsmedelsfrågor i et
 // 3.1: passet blandas, men de lättare frågorna kommer fortfarande i stort sett först.
 {const m=a=>a.reduce((x,y)=>x+y,0)/a.length,h=r.levels.length>>1;assert.ok(m(r.levels.slice(0,h))<m(r.levels.slice(h)),'lättare frågor i första halvan');}
 assert.ok(r.all-r.skAll>=r.hand+r.auto+r.tv-r.skTot,'allt: alla frågor utom de bortvalda om straffskalan och åtal');assert.equal(r.uniq,r.all);assert.ok(r.one);assert.ok(r.again,'missad fråga kommer tillbaka');
-assert.equal(r.tree[0][0],'BrB');assert.equal(r.tree[0][1],N-r.tree.slice(1).reduce((n,x)=>n+x[1],0));assert.ok(r.tree[0][2].startsWith('3:13,4:44,5:3,6:28,7:6,8:14,9:22,10:17'),r.tree[0][2]);assert.deepEqual(r.tree.find(x=>x[0]==='KnivL'),['KnivL',2,'']);console.log('Lagar: '+r.tree.map(x=>x[0]+' '+x[1]).join(', '));
+assert.equal(r.tree[0][0],'BrB');assert.equal(r.tree[0][1],N-r.tree.slice(1).reduce((n,x)=>n+x[1],0));assert.ok(r.tree[0][2].startsWith('3:14,4:44,5:3,6:28,7:6,8:14,9:22,10:17'),r.tree[0][2]);assert.deepEqual(r.tree.find(x=>x[0]==='KnivL'),['KnivL',2,'']);console.log('Lagar: '+r.tree.map(x=>x[0]+' '+x[1]).join(', '));
 assert.ok(r.button.includes('Lär dig brotten'));
 if(r.few.length)console.log('Obs: '+r.few.length+' brott har färre än sex typexempel: '+r.few.join(', '));
 console.log('PASS v26: '+r.hand+' handskrivna, '+r.auto+' skapade om straffskalan och '+r.tv+' polissituationer om tvångsmedel för '+r.sets+' brott');

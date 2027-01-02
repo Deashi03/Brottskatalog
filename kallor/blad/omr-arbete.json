@@ -1,0 +1,102 @@
+{
+ "lag": "Arbetsmiljö och arbetstid",
+ "omrade": "arbete",
+ "register": "lagen.nu, hämtat 2027-01-01",
+ "forklaring": "Alla avgöranden som lagen.nu knyter till områdets straffbestämmelser, sorterade efter lag. status: last = domstolens egna skäl (högsta instansens majoritet) och domslutet lästa; delvis = bara delar lästa: får inte bära en fråga; olast = inte läst. Bara avgöranden med status last får åberopas i frågorna.",
+ "forfattningar": {
+  "AML": {
+   "sfs": "1977:1160",
+   "lydelse": "2026:1001",
+   "brott": 2,
+   "avgoranden": 6
+  },
+  "ATL": {
+   "sfs": "1982:673",
+   "lydelse": "2022:450",
+   "brott": 2,
+   "avgoranden": 1
+  },
+  "Främjandelagen": {
+   "sfs": "1974:13",
+   "lydelse": "2017:361",
+   "brott": 2,
+   "avgoranden": 0
+  },
+  "Utstationeringslagen": {
+   "sfs": "1999:678",
+   "lydelse": "2022:1296",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om husligt arbete": {
+   "sfs": "1970:943",
+   "lydelse": "2022:449",
+   "brott": 1,
+   "avgoranden": 0
+  },
+  "Lagen om privat arbetsförmedling": {
+   "sfs": "1993:440",
+   "lydelse": "2012:856",
+   "brott": 1,
+   "avgoranden": 0
+  }
+ },
+ "fall": {
+  "nja/2005s596": {
+   "namn": "NJA 2005 s. 596",
+   "lagrum": [
+    "AML K8P2"
+   ],
+   "rubrik": "Fråga om överträdelse skett av föreskriften i 2 § första stycket arbetsmiljöförordningen (1977:1166) om anmälan till Yrkesinspektionen (numera Arbetsmiljöverket) av olycksfall och tillbud i arbete.",
+   "status": "olast"
+  },
+  "nja/2012s105": {
+   "namn": "Arbetarskyddsstyrelsens föreskrifter (NJA 2012 s. 105)",
+   "lagrum": [
+    "AML K8P2"
+   ],
+   "rubrik": "Fråga om tillämpning av straffrättens legalitetsprincip. Åklagaren yrkade företagsbot på grund av överträdelse av en bestämmelse i föreskrifter av Arbetarskyddsstyrelsen. Vid tidpunkten för brottet hänvisade straffbestämmelsen till en paragraf enligt vilken föreskrifter fick meddelas av regeringen eller, efter regeringens bestämmande, Arbetsmiljöverket. Kan företagsbot dömas ut?",
+   "status": "olast"
+  },
+  "nja/2014s139": {
+   "namn": "NJA 2014 s. 139",
+   "lagrum": [
+    "AML K8P2"
+   ],
+   "rubrik": "Företagsbot (I-IV)",
+   "status": "olast"
+  },
+  "rh/1999:140": {
+   "namn": "RH 1999:140",
+   "lagrum": [
+    "AML K8P2"
+   ],
+   "rubrik": "Fråga om vem som är skyldig att upprätta arbetsmiljöplan och om möjligheterna att delegera denna skyldighet till en konsult.",
+   "status": "olast"
+  },
+  "rh/2006:30": {
+   "namn": "RH 2006:30",
+   "lagrum": [
+    "AML K8P2"
+   ],
+   "rubrik": "Straffbestämmelsen i 8 kap. 2 § 4 arbetsmiljölagen för den som utan giltigt skäl tar bort en skyddsanordning eller sätter den ur bruk har ansetts inte kunna medföra ansvar för en verkställande direktör i ett verkstadsbolag i ett fall där enskilda arbetstagare vidtagit sådana åtgärder utan dennes kännedom.",
+   "status": "olast"
+  },
+  "rh/2007:20": {
+   "namn": "RH 2007:20",
+   "lagrum": [
+    "AML K8P2"
+   ],
+   "rubrik": "Arbetsmiljöansvarige på ett gruppboende har efter ett anmälningspliktigt tillbud dröjt tio dagar med anmälan till Arbetsmiljöverket. Hovrätten har ogillat åtal för arbetsmiljöbrott då den tilltalade inte ansetts vara i dröjsmål i arbetsmiljöförordningens mening, eftersom gruppboendet vidtagit en rad andra åtgärder och Arbetsmiljöverket vid inspektion endast funnit icke akuta brister av mindre allvarlig art.",
+   "status": "olast"
+  },
+  "ad/2016:35": {
+   "namn": "AD 2016 nr 35",
+   "lagrum": [
+    "ATL P24"
+   ],
+   "rubrik": "Kollektivavtalstolkning. Fråga om det strider mot kollektivavtal med allmänna bestämmelser på det kommunala området att utan stöd av lokalt kollektivavtal byta ut raster mot måltidsuppehåll annat än under nattarbete.",
+   "status": "olast"
+  }
+ }
+}

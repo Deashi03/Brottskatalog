@@ -1,5 +1,24 @@
 # Ändringslogg – Brottskatalog
 
+## 3.2 – 2027-01-01
+
+### Lär dig brotten: frågor till alla brottskort
+- **Alla 1 115 brottskort har övningsfrågor.** 751 brott som saknade frågor har fått dem: 714 i specialstraffrätten och 37 i brottsbalken och trafikbrottslagen. 5 681 frågor är nya eller ändrade. Varje brott har minst två rekvisitfrågor och 3–10 typexempel, i snitt 5,5.
+- **Källor.** De nya typexemplen följer av lagtexten och är inte hämtade ur avgöranden, om inget annat anges vid frågan.
+- **Flervalsfrågor** på de nya brotten har 4–8 alternativ i stället för 6–8, eftersom många bestämmelser har få rekvisit.
+- **Straffskalefrågor** hämtar felaktiga alternativ ur andra lagar när den egna lagen har för få straffskalor.
+- **Väljaren** visar brottsbalken först och sedan övriga lagar i bokstavsordning.
+- **Oberoende granskning, omgång ett.** Granskaren besvarade de första 338 frågorna blint. 329 svar stämde med facit och 9 avvek, men 126 frågor fick anmärkningar. Anmärkningarna är prövade mot lagtexten. Därefter är samtliga 5 681 frågor genomgångna efter samma måttstock: situationen anger vad personen vet, graden framgår av fakta i stället för av omdömen, och orimliga svarsalternativ är bytta mot sådana som går att ta fel på.
+- **Oberoende granskning, omgång två.** Två granskare har var för sig besvarat alla 5 681 frågor blint. Den ena avvek från facit i 12 svar. Den andra avvek i 86 svar och lämnade omkring 950 anmärkningar, de flesta om att en uppgift saknades i situationen. Avvikelserna och anmärkningarna är prövade mot lagtexten, och drygt 900 frågor är ändrade: tillstånd, vetskap, oaktsamhet, grad och förhållandet till andra brott står nu uttryckligen i situationen. Några svar är kvar trots avvikelse, eftersom de följer Högsta domstolen (NJA 2004 s. 510, NJA 2010 s. 306 och NJA 2022 s. 287) eller lagtexten, till exempel att oaktsamhet räcker i näringsverksamhet enligt 34, 35, 38 och 40 §§ växtskyddslagen. Straffskalorna på korten för 18 kap. 2 § och 19 kap. 11 § brottsbalken anger nu också den övre gränsen för grundbrottet.
+- **Korta situationer.** Frågor med svaret Inget brott var ofta mycket kortare än de andra och gick att gissa på längden. De 482 kortaste har fått fler uppgifter.
+- `scripts/granskning.mjs --lagvis` kan dela upp frågorna i flera filer.
+
+### Grunden för specialstraffrätten
+- **Kartläggning.** De 315 författningar utanför brottsbalken som saknade övningsfrågor, med 714 brott, är indelade i 43 rättsområden och fyra etapper. Se `docs/SPECIALSTRAFFRATT-PLAN.md`.
+- **Texter om rättsområdet.** 42 nya texter på 512–664 ord, en per område. De är granskade av en oberoende granskare. Alla 150 anmärkningar är prövade mot lagtext och källor och har lett till rättelser, i några fall med annan lydelse än den föreslagna. Lagarna i samma område delar text. Skjutvapen hade redan en text. Texten visas i inlärningen bara en gång även om man lär sig flera av områdets lagar.
+- **Källblad.** 582 avgöranden som lagen.nu knyter till områdenas straffbestämmelser är registrerade i `kallor/blad/omr-*.json`. Nästan alla är olästa och får inte åberopas förrän de är lästa.
+- **Lagtexten** på alla 767 kort utanför brottsbalken är jämförd med riksdagens text i den lydelse som gäller 2027-01-02. Inga sakliga avvikelser. Kontrollen går att köra om med `scripts/lagtext_kontroll.mjs`.
+
 ## 3.1 – 2027-01-01
 
 ### Lär dig brotten
