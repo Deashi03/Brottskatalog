@@ -43,6 +43,7 @@ i2 En person tappar en deciliter målarfärg på sin egen gårdsplan och torkar 
 2 Ett avfallsbolag bränner och gräver ner tusentals ton giftigt avfall vid en vattentäkt. Cheferna säger till personalen att hålla tyst.|Skadorna kan bli varaktiga och av stor omfattning.|mb fk n
 3 En ansvarig kemist struntar i ett larm från en tank med mycket giftig vätska. Arbetet kräver särskild skicklighet. Tanken brister och ett helt vattendrag dör.|När det krävs särskild uppmärksamhet väger en allvarlig försummelse tungt.|n mb AM
 3 En direktör får en rapport om att deponin kan förgifta grundvattnet i hundra år. Hen gömmer rapporten och fortsätter. Frågan gäller utsläppen.|Direktören tar en mycket allvarlig risk med öppna ögon.|mb fk n
+2 En verkstadschef låter personalen hälla kvicksilver i ett avlopp varje fredag i två år. Hen vet att fisken i fjärden blir giftig.|Det är långvarigt, medvetet och mycket skadligt.|mb mk n
 i2 En översvämning som ingen kunde förutse spolar ut kemikalier från ett företag. Företaget hade skyddat dem bättre än reglerna kräver.|Det finns varken uppsåt eller oaktsamhet.|Företaget hade gjort det som krävs.|mb mk
 ? 2 Vilka omständigheter talar för grovt brott?|+Varaktiga skador av stor omfattning|+Ett medvetet och allvarligt risktagande|+En allvarlig försummelse när det krävs särskild skicklighet|-Att företaget är nytt // Det saknar betydelse.|-Att det är kallt ute // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst sex år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst två år // Det gäller miljöbrott som inte är grovt.|-Fängelse i lägst sex år // Sex år är det högsta straffet.
@@ -52,6 +53,7 @@ i2 En översvämning som ingen kunde förutse spolar ut kemikalier från ett fö
 2 En kvinna fäller gamla ekar i ett naturreservat för att sälja virket. Hon har inget tillstånd.|Avverkningen skadar det som reservatet ska skydda.|fo ST n
 2 En ägare fyller igen en damm som är ett biotopskyddsområde. Hen visste inte att den var skyddad men hade fått ett brev från länsstyrelsen.|Oaktsamhet räcker. Ägaren hade kunnat läsa brevet.|n mb fo
 3 En familj sätter upp staket och möbler på den allmänna stranden i ett strandskyddat område. Folk tror att det är privat och vågar inte gå där.|Även åtgärder som hindrar allmänheten kan vara förbjudna.|ns TV n
+2 En man spränger bort en klippa i ett strandskyddat område för att få en båtplats. Han har läst att dispens krävs.|Arbetet är förbjudet utan dispens.|fo ov n
 i2 En ägare bygger en brygga i ett strandskyddat område enligt en dispens.|Dispensen gör åtgärden tillåten.|Åtgärden är inte olovlig.|fo ov
 ? 2 Hur skiljer sig brottet från förseelse mot områdesskydd?|+Brottet gäller skada, risk för skada eller vissa tydligt förbjudna åtgärder|-Förseelsen har strängare straff // Förseelsen ger bara böter.|-Brottet gäller bara nationalparker // Det gäller flera typer av områden.|-Förseelsen kräver att någon skadas // Det krävs inte.
 ? 2 Vad kan vara förbjudet i strandskyddat område?|+Nya byggnader|+Åtgärder som hindrar allmänheten|-Att bada // Det är tillåtet enligt huvudregeln.|-Att titta på solnedgången // Det är tillåtet.
@@ -61,6 +63,7 @@ i2 En ägare bygger en brygga i ett strandskyddat område enligt en dispens.|Dis
 2 En grupp gör upp eld i en nationalpark där det är förbjudet utanför eldplatserna. Marken skadas inte och ingen risk uppstår.|Ordningsregeln har inte följts.|os MO n
 2 En cyklist missar skylten och cyklar på en stig i ett reservat där cykling är förbjuden. Stigen skadas inte.|Oaktsamhet räcker.|n os TV
 3 En familj tältar fyra nätter i ett reservat där föreskrifterna tillåter en natt. De städar efter sig och ingen skada uppstår.|Regeln gäller även den som är försiktig.|n ns os
+2 En kvinna plockar en bukett blåsippor i ett reservat där det är förbjudet att plocka blommor. Det är gott om dem, och inget tar skada.|Föreskriften överträds, men ingen skada sker.|os ar n
 i2 En vandrare går på en markerad stig i ett naturreservat och plockar inget.|Ingen föreskrift har överträtts.|Vandringen är tillåten.|os ar
 ? 1 Vilket straff har förseelsen?|+Böter|-Böter eller fängelse i högst två år // Det gäller brott mot områdesskydd.|-Fängelse i lägst sex månader // Skalan är bara böter.|-Inget straff // Förseelsen ger böter.
 ? 3 När används inte bestämmelsen?|+När gärningen kan bestraffas som brott mot områdesskydd, miljöbrott eller artskyddsbrott|-När området är stort // Storleken saknar betydelse.|-När personen bor i närheten // Det saknar betydelse.|-När det är vinter // Årstiden saknar betydelse.
@@ -80,6 +83,7 @@ i2 En forskare fångar skyddade grodor med ett undantag från länsstyrelsen och
 2 En man har en hel lada med elfenben, sköldpaddsskal och skinn från nästan utdöda arter. Han säljer dem utan tillstånd till samlare i hela världen.|Det är stor omfattning och vinstsyfte.|ar jg n
 3 En markägare fäller alla träd runt det enda kända boet av en ytterst sällsynt fågel för att den ska flytta. Hen vet vad som bor där.|En enda gärning kan räcka när arten är särskilt sällsynt.|os ar n
 3 En växthandlare tar varje år upp alla exemplar av en mycket ovanlig orkidé på tio platser och säljer dem.|Det är systematiskt, för vinst och gäller en hotad art.|AK ar n
+2 En grupp fångar levande lappugglor och säljer dem för 50 000 kronor styck till privata samlare. De har tömt 20 bon.|Det är yrkesmässigt och gäller mycket skyddsvärda djur.|ar SU n
 i2 En djurpark har utrotningshotade djur med alla tillstånd som krävs och följer villkoren.|Hanteringen är tillåten.|Djurparken har de tillstånd som krävs.|ar jg
 ? 2 Vilka omständigheter talar för grovt brott?|+Arten är särskilt hotad|+Det sker systematiskt under lång tid|+Det sker för vinst|-Djuret är stort // Storleken räknas inte upp.|-Det sker på vintern // Årstiden räknas inte upp.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst fyra år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst två år // Det gäller när brottet inte är grovt.|-Fängelse i lägst fyra år // Fyra år är det högsta straffet.
@@ -89,6 +93,7 @@ i2 En djurpark har utrotningshotade djur med alla tillstånd som krävs och föl
 2 En kvinna säljer stora plantor av en förtecknad invasiv vattenväxt på nätet. Hon har läst att det är förbjudet.|Arten får inte släppas ut på marknaden.|BE m9 n
 2 En akvarieägare tröttnar och släpper ut förtecknade invasiva kräftor i en sjö. Hen har sett varningarna.|Arten får inte släppas ut i miljön.|ar fl n
 3 En trädgårdsmästare får flera brev om att en växt på tomten är en förtecknad invasiv art som måste bort. Hen läser dem inte. Växten sprider sig och skadar en våtmark.|Det är grovt oaktsamt, och hanteringen har orsakat skada på miljön.|n mb os
+2 En djuraffär säljer gulbukiga sköldpaddor, som är en förtecknad invasiv art. Biträdet har varnat ägaren två gånger.|Handel med sådana arter är förbjuden.|ar DJ n
 i2 En kvinna har tomater och potatis i sitt land. Ingen av dem finns på listan över invasiva främmande arter.|Förbudet gäller förtecknade arter.|Växterna omfattas inte.|ar m9
 ? 2 Vad är förbjudet med en förtecknad invasiv främmande art?|+Att sälja den|+Att föda upp den|+Att släppa ut den i naturen|-Att rapportera den till myndigheten // Det är tillåtet.|-Att läsa om den // Det är tillåtet.
 ? 3 Vad krävs extra vid grov oaktsamhet?|+Skada, olägenhet eller risk för det för hälsa eller miljö|-Att arten är ätlig // Det saknar betydelse.|-Att arten har köpts dyrt // Det saknar betydelse.|-Att det har skett flera gånger // Det krävs inte.
@@ -98,6 +103,7 @@ i2 En kvinna har tomater och potatis i sitt land. Ingen av dem finns på listan 
 2 En simhallschef blandar två kemikalier utan skyddsutrustning fast etiketten varnar tydligt. Giftig gas sprids och gäster måste fly.|Nödvändiga skyddsåtgärder har medvetet hoppats över.|AM mb n
 2 En privatperson rengör sin båt med ett mycket giftigt medel och låter det rinna ner på grannens lekplats. Hen har läst varningen men bryr sig inte.|Det finns risk för skada på människor.|ns mi n
 3 En städfirma lämnar öppna dunkar med frätande medel i en skolkorridor i flera dagar. Chefen har varnats två gånger. Ingen skadas.|Det räcker att skada riskeras, och chefen är grovt oaktsam.|n mi FF
+2 En målare häller thinner ur sina burkar i ett dagvattenhål bredvid en badplats varje kväll. Han har läst varningen på etiketten.|Kemikalien hanteras så att människor och miljö kan skadas.|ok GI n
 i2 En målare använder ett starkt lösningsmedel med mask, fläkt och avspärrning enligt instruktionen.|De skyddsåtgärder som behövs har vidtagits.|Hanteringen är försiktig.|ok AM
 ? 2 Vad krävs i huvudregeln?|+Att nödvändig försiktighet saknas|+Att skada uppstår eller riskeras|-Att kemikalien är dyr // Priset saknar betydelse.|-Att kemikalien är utländsk // Ursprunget saknar betydelse.
 ? 3 Vilken skuld krävs när någon inte vidtar nödvändiga skyddsåtgärder?|+Uppsåt eller grov oaktsamhet|-Vanlig oaktsamhet // Den räcker vid brott mot vissa förbud, men inte här.|-Ingen skuld // Det krävs uppsåt eller grov oaktsamhet.|-Bara uppsåt // Även grov oaktsamhet räcker.
@@ -107,6 +113,7 @@ i2 En målare använder ett starkt lösningsmedel med mask, fläkt och avspärrn
 2 En hobbyodlare använder ett bekämpningsmedel som bara utbildade får använda enligt en myndighets föreskrifter. Hen vet det. Inget strängare straffbud gäller.|Det är förbjudet för hen att använda medlet enligt föreskriften.|n mk mb
 3 En importör tar in leksaker med ett ämne som är förbjudet enligt Kemikalieinspektionens föreskrifter. Leksakerna ligger kvar i lagret. Inget strängare straffbud gäller.|Även varor som innehåller kemiska produkter omfattas, och hanteringen är förbjuden.|kr n mi
 3 En målarfirma använder upp den sista burken av en färg som en myndighets föreskrifter nyss har förbjudit. Chefen vet om det. Inget strängare straffbud gäller.|Förbudet gäller även gamla lager om inget annat sägs.|n mk ov
+2 En försäljare har kvar 50 burkar med ett råttgift som Kemikalieinspektionens föreskrifter bara tillåter för proffs. Hen säljer dem till villaägare.|Föreskriften om vem som får köpa följs inte.|mk mi n
 i2 En kvinna köper ättika och bikarbonat i affären för att städa.|Produkterna är inte förbjudna.|Inget förbud gäller för hanteringen.|mk mi
 ? 2 Hur skiljer man brottet från miljöfarlig kemikaliehantering?|+Här räcker det att ett förbud i en myndighets föreskrift överträds|-Här måste någon skadas // Det krävs ingen skada.|-Här är straffet strängare // Här är straffet bara böter.|-Här gäller det bara vatten // Det gäller kemiska produkter.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst två år // Det gäller miljöfarlig kemikaliehantering.|-Fängelse i lägst sex månader // Skalan är bara böter.|-Inget straff // Brottet ger böter.
@@ -116,6 +123,7 @@ i2 En kvinna köper ättika och bikarbonat i affären för att städa.|Produkter
 2 En importör av rengöringsmedel vet inte att ett ämne i blandningen måste registreras. Hen har inte undersökt saken. Mängden ligger över gränsen. Utgå från att brottet inte är grovt.|Oaktsamhet räcker.|n mi mk
 3 Ett företag uppger i sin registrering att ämnet är ofarligt fast egna försök visar motsatsen. Uppgiften är viktig. Utgå från att brottet inte är grovt.|Även oriktig information i registreringen är straffbar.|fk mi n
 3 Ett företag har registrerat ett ämne. Det uppdaterar inte uppgifterna när det får veta nya allvarliga risker. Utgå från att brottet inte är grovt.|Det finns en skyldighet att uppdatera information.|n fk ok
+2 En tillverkare av färg köper in åtta ton pigment från Indien varje år. Ämnet måste registreras, och chefen har skjutit upp det i tre år. Utgå från att brottet inte är grovt.|Ämnet får inte importeras utan registrering.|ok ov n
 i2 En person köper en burk målarfärg i Danmark och tar med den hem. Hen behöver inte registrera något.|Mängden och situationen omfattas inte av kravet.|Ingen registrering krävs.|ok mi
 ? 1 Hos vem ska ämnena registreras?|+Europeiska kemikaliemyndigheten|-Polismyndigheten // Det är EU:s kemikaliemyndighet.|-Kommunens bibliotek // Det är EU:s kemikaliemyndighet.|-Skatteverket // Det är EU:s kemikaliemyndighet.
 ? 2 Vad kan brottet gälla?|+Att inte registrera ett ämne|+Att lämna oriktig information i registreringen|-Att hälla ut ämnet i en sjö // Det kan vara miljöbrott.|-Att inte märka en flaska // Det rör miljöinformation.
@@ -134,6 +142,7 @@ i2 Ett företag tillverkar stora mängder av ett farligt ämne som är rätt reg
 2 En fabrik har tillstånd för 1 000 ton avfall. Den tar emot 4 000 ton.|Verksamheten bryter mot tillståndet.|at mb n
 2 En markägare bygger en damm i en å. Hen vet inte att det krävs tillstånd men har hört att grannen behövde det.|Vattenverksamhet kan kräva tillstånd. Oaktsamhet räcker.|n os m8
 3 En biltvätt ska anmälas till kommunen innan den startar. Ägaren anmäler den samma dag som den öppnar, fast det finns en väntetid.|Verksamheten startas innan den föreskrivna tiden har gått.|n fk m8
+2 En bonde bygger ett stall för 3 000 grisar. Hen vet att tillståndet inte är klart men flyttar in djuren till jul.|Verksamheten kräver tillstånd först.|mb os n
 i2 En familj tvättar sin egen bil på en biltvätt. Den har alla tillstånd.|Familjen bedriver ingen verksamhet.|Inget tillstånd krävs av familjen.|mb m8
 ? 2 Vad kan brottet gälla?|+Att starta utan tillstånd|+Att starta utan anmälan|+Att bryta mot villkor i tillståndet|-Att ansöka om tillstånd // Det är det rätta.|-Att överklaga ett beslut // Det är tillåtet.
 ? 1 Måste miljön ha skadats?|+Nej|-Ja, i minst ett år // Det krävs ingen skada.|-Ja, vattnet måste vara förorenat // Det krävs ingen skada.|-Ja, någon måste ha blivit sjuk // Det krävs ingen skada.
@@ -143,6 +152,7 @@ i2 En familj tvättar sin egen bil på en biltvätt. Den har alla tillstånd.|Fa
 2 En man fyller en container med trasiga tv-apparater och skickar den till Ghana som begagnade varor. Exporten är förbjuden.|Trasiga apparater är avfall som inte får exporteras dit.|SU mb n
 2 En återvinnare skickar avfall till Polen. Det krävs förhandsanmälan och godkännande, men hen har inte tagit reda på det.|Även transport inom EU kan kräva anmälan. Oaktsamhet räcker.|n ov SU
 3 En förmedlare hyr en lastbil och låter chauffören köra elavfall till hamnen för olaglig export. Förmedlaren rör aldrig avfallet.|Även den som anordnar transporten kan dömas.|SU n mb
+2 En man kör asbest från rivningar i sin privata släpvagn mot betalning. Han saknar tillstånd för farligt avfall.|Transporten kräver tillstånd.|oy ns n
 i2 En villaägare kör sina gamla möbler till återvinningscentralen på ett släp.|Det är ingen yrkesmässig transport som kräver tillstånd.|Transporten är tillåten.|ns ov
 ? 2 Vem kan dömas vid export av avfall till ett förbjudet land?|+Den som genomför transporten|+Den som anordnar transporten|-Den som bor i mottagarlandet och inte är inblandad // Hen har ingen del i transporten.|-Den som säljer containrar i allmänhet // Hen har ingen del i transporten.
 ? 2 Varför är en trasig dator ofta avfall?|+För att ägaren gör sig av med den|-För att den är gammal // Åldern avgör inte ensam.|-För att den är av plast // Materialet avgör inte.|-För att den är tung // Vikten avgör inte.
@@ -152,6 +162,7 @@ i2 En villaägare kör sina gamla möbler till återvinningscentralen på ett sl
 2 En reningsverkschef upptäcker ett stort läckage. Hen lagar det men berättar det inte för tillsynsmyndigheten fast det är en skyldighet.|Driftsstörningar som kan skada miljön ska anmälas.|n mb SY
 2 En markägare hittar tunnor med gift i marken. Föroreningen kan skada hälsan. Hen täcker över dem och säger inget till tillsynsmyndigheten.|Den som upptäcker en förorening på sin fastighet ska underrätta myndigheten.|mb n ns
 3 En konsult skriver i en ansökan att inga skyddade arter finns på platsen. Hen har aldrig varit där. Uppgiften är fel och viktig.|Oaktsamhet räcker.|n OI ar
+2 En gruvchef flyttar en mätsond till rent vatten en timme före varje provtagning. Rapporten till tillsynsmyndigheten ser därför bra ut.|Myndigheten får en falsk bild av utsläppen.|mb mi n
 i2 Ett företag skriver fel postnummer i en anmälan till kommunen.|Uppgiften saknar betydelse från miljö- eller hälsosynpunkt.|Felet påverkar inte prövningen.|mi OF
 ? 2 Vilka uppgifter gäller brottet?|+Oriktiga uppgifter som har betydelse för miljön|+Uteblivna underrättelser om föroreningar|-Oriktiga uppgifter om semester // De har ingen betydelse för miljön.|-Oriktiga uppgifter i en tävling // De lämnas inte till myndigheten.
 ? 1 Måste miljön ha skadats?|+Nej|-Ja, alltid // Brottet gäller uppgifterna.|-Ja, i vatten // Brottet gäller uppgifterna.|-Ja, varaktigt // Brottet gäller uppgifterna.
@@ -161,6 +172,7 @@ i2 Ett företag skriver fel postnummer i en anmälan till kommunen.|Uppgiften sa
 2 En importör översätter inte varningstexten på ett giftigt lim. Reglerna kräver svenska. Hen har inte läst dem.|Oaktsamhet räcker.|n ok mk
 2 En tillverkare klassar ett ämne som ofarligt fast reglerna säger att det är brandfarligt.|Klassificeringen är felaktig.|kr hk n
 3 En nätbutik skriver att ett starkt medel är helt säkert för barn. Burken är rätt märkt, men texten på sidan är fel.|Även annan produktinformation ska vara riktig.|n BE mk
+2 Ett företag häller över avloppsrent på nya flaskor och glömmer att sätta på faroetiketten. Flaskorna säljs i butik i två månader.|Farliga produkter måste vara rätt märkta.|mk BE n
 i2 En butik säljer diskmedel med rätt märkning och rätt information.|Kraven är uppfyllda.|Informationen är riktig.|ok mk
 ? 2 Vad kan brottet gälla?|+Fel klassificering|+Saknad varningsmärkning|+Oriktig produktinformation|-För högt pris // Priset är ingen sådan information.|-För liten flaska // Storleken är ingen sådan information.
 ? 1 Varför finns reglerna?|+För att skydda hälsa och miljö|-För att öka försäljningen // Det är inte syftet.|-För att göra flaskorna vackra // Det är inte syftet.|-För att skydda varumärken // Det är inte syftet.
@@ -170,6 +182,7 @@ i2 En butik säljer diskmedel med rätt märkning och rätt information.|Kraven 
 1 Efter en fest i en park lämnar en grupp kvar tält, flaskor och matrester på gräset.|Parken är öppen för allmänheten.|OO EF n
 2 Ett bygge saknar lock på sina containrar. Chefen har sett att vinden blåser ut plast i skogen varje dag men gör inget.|Oaktsamhet räcker.|n mb ov
 3 En lantbrukare samlar gamla bilar och rostiga maskiner på sin egen åker. Vägen går precis förbi.|Det räcker att allmänheten har insyn till platsen.|n bs2 mb
+2 En familj tömmer bilens askkopp, pizzakartonger och blöjor på en rastplats fast det finns en soptunna tio meter bort.|Man får inte skräpa ner där allmänheten rör sig.|mb at n
 i2 En man lägger löv och grenar i komposten bakom huset. Ingen utomstående ser den.|Det är ingen nedskräpning där allmänheten har insyn eller tillträde.|Platsen är varken öppen eller synlig.|mb at
 ? 2 Vilka platser omfattas?|+Platser som allmänheten har tillträde till|+Platser som allmänheten har insyn till|-Bara gator i städer // Även andra platser omfattas.|-Det egna vardagsrummet // Det är inte utomhus.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst ett år|-Bara böter // Även fängelse ingår.|-Fängelse i högst sex år // Maxstraffet är ett år.|-Fängelse i lägst sex månader // Det finns inget sådant minimum.
@@ -179,6 +192,7 @@ i2 En man lägger löv och grenar i komposten bakom huset. Ingen utomstående se
 2 Ägaren till en gammal damm lagar den inte på många år, fast lagen kräver underhåll. Gärningen ryms inte i miljöbrott.|Den som har en vattenanläggning ska underhålla den.|ov SG n
 2 En fabrik släpper ut avloppsvatten på en plats där regeringens föreskrifter förbjuder det. Chefen har inte läst dem. Gärningen ryms inte i miljöbrott.|Oaktsamhet räcker.|n ns ov
 3 En ägare gräver i ett miljöriskområde så att föroreningen blir svårare att ta bort. Gärningen ryms inte i miljöbrott.|I ett miljöriskområde får föroreningen inte förvärras.|ov n fk
+2 En ägare av ett vattenkraftverk stänger av vattnet till fisktrappan under lekperioden, trots ett villkor. Gärningen ryms inte i något annat miljöbrott.|Villkoret om vattnet följs inte.|ns fa n
 i2 Ett fartyg lämnar allt sitt avfall i hamnens mottagning.|Avfallet lämnas på rätt sätt.|Ingenting har dumpats.|ns fa
 ? 2 Vad kan brottet gälla?|+Dumpning av avfall i havet|+Underhåll av en vattenanläggning|+Försiktighetsmått vid miljöfarlig verksamhet|-Fel sorterade sopor hemma // Det finns inte i listan.|-Plockning av svamp // Det finns inte i listan.
 ? 3 När används inte bestämmelsen?|+När gärningen är miljöbrott|-När det sker till havs // Dumpning till havs omfattas.|-När ägaren är ett bolag // Det saknar betydelse.|-När det sker på natten // Det saknar betydelse.
@@ -188,6 +202,7 @@ i2 Ett fartyg lämnar allt sitt avfall i hamnens mottagning.|Avfallet lämnas p�
 2 En lantbrukare för inga anteckningar om gödsel som föreskrifterna kräver. Hen glömde det.|Föreskrifter om gödsel ska följas. Oaktsamhet räcker.|n fk mb
 2 Ett företag lämnar sitt avfall till en man med flakbil. Ägaren frågar inte om mannen har de tillstånd som krävs, och det har han inte. Frågan gäller företaget.|Avfall får bara lämnas till den som har de tillstånd som krävs.|at n ns
 3 En butik säljer hudkräm utan den märkning som EU:s regler om kosmetika kräver. Krämen är ofarlig.|Det är märkningen som saknas. Faran saknar betydelse.|mi n BE
+2 En man spelar trumpet på gågatan varje kväll. Kommunens föreskrifter enligt miljöbalken förbjuder gatumusik där efter klockan 19.|Kommunens föreskrift om gatumusik följs inte.|mb VT n
 i2 En bilist stannar vid ett rött ljus i en minut med motorn i gång.|Att stå stilla i trafiken är inte förbjuden tomgångskörning.|Föreskriften gäller inte stopp som trafiken kräver.|mb VT
 ? 2 Vad kan brottet gälla?|+Tomgångskörning|+Hantering av gödsel|+Märkning av kosmetika|-Stora giftutsläpp // Det är miljöbrott.|-Jakt på fredade djur // Det är jaktbrott.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst två år // Skalan är bara böter.|-Fängelse i högst ett år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
@@ -196,6 +211,7 @@ i2 En bilist stannar vid ett rött ljus i en minut med motorn i gång.|Att stå 
 2 En svensk redare låter skrota sitt gamla lastfartyg på ett varv i Turkiet som inte finns på EU:s lista. Hen vet om det.|Fartyget får bara återvinnas på en godkänd anläggning.|at mb n
 2 En redare säljer ett uttjänt fartyg till en mellanhand som ska skrota det på en strand. Redaren frågar inte vart det ska, fast priset är mycket högt. Frågan gäller redarens ansvar som ägare.|Ägaren ska se till att återvinningen sker rätt. Oaktsamhet räcker.|n fk SU
 3 En redare byter flagga på fartyget dagen före skrotningen för att slippa EU-reglerna. Fartyget omfattas ändå av dem enligt utredningen. Det huggs upp på en anläggning som inte är godkänd.|Det avgörande är att skyldigheten gällde för ägaren.|n na fk
+2 En svensk redare vill bli av med en gammal färja. Hen säljer den till en skrot i Indien som inte finns på EU:s lista och skriver ”reparation” i papperen. Fartyget omfattas.|Skrotning får bara ske på godkända varv.|at mb n
 i2 En redare skrotar sitt fartyg på en anläggning som finns på EU:s lista.|Anläggningen är godkänd.|Redaren uppfyller sin skyldighet.|at mb
 i2 En redare säljer ett fungerande fartyg till ett annat rederi som ska använda det i många år.|Fartyget ska inte återvinnas.|Skyldigheten gäller fartyg som ska återvinnas.|at fk
 ? 1 Vem har ansvaret?|+Fartygsägaren|-Kranföraren på varvet // Det är ägaren.|-Den sista passageraren // Det är ägaren.|-Hamnens kiosk // Det är ägaren.
@@ -241,6 +257,7 @@ i2 En redare säljer ett fungerande fartyg till ett annat rederi som ska använd
 2 Ett sågverk har en dispens från 1973. Ett villkor säger att det måste rena sitt vatten. Chefen stänger av reningen för att spara el. Utgå från att det inte är miljöbrott.|Villkoret i den gamla dispensen har överträtts med uppsåt.|ov il n
 2 Ett pappersbruk med dispens från 1970-talet har glömt ett villkor om buller på natten. Det kör högljudda maskiner varje natt. Utgå från att det inte är miljöbrott.|Oaktsamhet räcker.|n ov OB
 3 En ny ägare köper ett garveri med dispens från 1975. Hen anser att gamla villkor inte längre gäller och bryter mot dem. Utgå från att det inte är miljöbrott.|Villkoren följer med verksamheten även när ägaren byts.|n il ov
+2 Ett mejeri har en dispens från 1972 med villkor om hur varmt vatten får vara när det släpps ut. Driftchefen höjer temperaturen för att spara kylning.|Villkoret i den gamla dispensen gäller fortfarande.|ov il n
 i2 Ett företag med en gammal dispens följer alla villkor i den.|Inga villkor har överträtts.|Företaget gör det som krävs.|ov il
 i2 Ett nytt företag har ett tillstånd enligt miljöbalken från 2020. Det har ingen gammal dispens och följer sitt tillstånd.|Bestämmelsen gäller villkor i äldre dispenser.|Företaget har ingen sådan dispens.|il ov
 ? 2 Vad gäller brottet?|+Villkor i en äldre dispens från att söka tillstånd|-Villkor i ett hyresavtal // De gäller något annat.|-Villkor i ett körkort // De gäller något annat.|-Villkor i en försäkring // De gäller något annat.
@@ -250,6 +267,7 @@ i2 Ett nytt företag har ett tillstånd enligt miljöbalken från 2020. Det har 
 2 En domstol har förklarat en gammal kraftverksdamm laglig. Villkoret är att lite vatten alltid ska rinna förbi för fiskens skull. Ägaren stänger luckan helt. Utgå från att det inte är miljöbrott.|Ägaren bryter mot villkoret i lagligförklaringen.|ov id n
 2 Enligt en lagligförklaring ska en dammägare mäta vattennivån varje dag. Hen glömmer det i ett halvår. Fallet är inte ringa.|Oaktsamhet räcker.|n fk id
 3 En ägare bygger om en lagligförklarad kvarn så att dammen måste hållas högre än villkoret tillåter. Hen tycker att ombyggnaden är viktigare. Utgå från att det inte är miljöbrott.|Villkoret gäller även efter ombyggnaden.|n id SG
+2 En kvarnägare har en lagligförklaring med villkor om att luckan ska vara öppen i maj. Ägaren stänger den för att få mer el.|Villkoret i lagligförklaringen följs inte.|ov id n
 i2 En ägare till en lagligförklarad damm följer villkoren. En ovanlig storm höjer vattnet under några timmar.|Ägaren har varken uppsåt eller varit oaktsam.|Höjningen beror på stormen.|ov mb
 i2 En markägare har en liten prydnadsdamm som aldrig har prövats av domstol. Inga villkor finns.|Brottet gäller villkor i en lagligförklaring.|Det finns ingen lagligförklaring.|ov id
 ? 1 Vem beslutar om lagligförklaring?|+Mark- och miljödomstolen|-Polisen // Det är en domstol.|-Närmaste granne // Det är en domstol.|-Försäkringsbolaget // Det är en domstol.
@@ -306,7 +324,7 @@ i2 Ett företag uppger för låg produktion av misstag och får färre gratis ut
 2 En biltillverkare bygger in ett program som renar avgaserna bara under test. Frågan gäller tillverkaren vid typgodkännandet.|En manipulationsanordning används för att få godkännande.|ou BE n
 2 En åkare kör sin tunga lastbil utan urealösning. Hen har kopplat bort larmet för att spara pengar.|Fordonet får inte användas utan det medel som avgasreningen behöver.|mm fm n
 3 En tillverkare vägrar att lämna ut information om hur avgasreningen ska repareras till fria verkstäder. Chefen vet att EU-reglerna kräver det.|Informationen ska vara tillgänglig.|n ti pb
-2 En importör säljer bussar där avgasreningen stängs av när det är kallt. Hen har läst testet som visar det men säger inget vid typgodkännandet.|Viktig information om avgaserna hålls tillbaka.|ou BE n
+2 En tillverkare av bussar vet att avgasreningen stängs av när det är kallt. Företaget säger inget om det vid typgodkännandet.|Viktig information om avgaserna hålls tillbaka.|ou BE n
 i2 En bilägare byter avgasrör till ett nytt av rätt och godkänd typ.|Bytet är tillåtet.|Avgasreningen har inte manipulerats.|ou mm
 ? 2 Vad kan brottet gälla?|+Manipulation av avgasrening|+Förfalskade testresultat|+Körning med tung lastbil utan nödvändigt reagens|-För hög musik i bilen // Det rör inte avgasrening.|-Smutsiga rutor // De rör inte avgasrening.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst sex månader // Skalan är bara böter.|-Fängelse i högst två år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
@@ -316,6 +334,7 @@ i2 En bilägare byter avgasrör till ett nytt av rätt och godkänd typ.|Bytet �
 2 En firma säljer motorsågar som bullrar mer än föreskrifterna tillåter. Ägaren har läst testet.|Maskinerna säljs yrkesmässigt i strid med bullerreglerna.|BE mf n
 2 En handlare köper in billiga traktorgrävare. Hen kontrollerar inte om motorerna är typgodkända. Det är de inte, och inget undantag gäller.|Oaktsamhet räcker.|n mf mm
 3 En grossist säljer generatorer utan den försäkran om överensstämmelse som föreskrifterna kräver. Maskinerna är i övrigt bra.|Även formella krav för försäljningen ska följas.|n ti mf
+2 En nätbutik säljer gräsklippare med motorer som släpper ut mer avgaser än föreskrifterna tillåter. Chefen har fått mejl om det från tillverkaren.|Maskinerna får inte säljas.|BE mf n
 i2 En privatperson säljer sin gamla gräsklippare till grannen.|Brottet gäller yrkesmässig försäljning.|Försäljningen är privat.|mm BE
 i2 En handlare säljer en maskin vars motor är EU-typgodkänd i Tyskland.|Motorer som är typgodkända i en annan EU-stat är undantagna.|Motorn är godkänd.|mf mm
 ? 2 Vem kan begå brottet?|+Den som säljer yrkesmässigt|-Varje köpare // Brottet gäller säljaren.|-En granne som lånar maskinen // Brottet gäller säljaren.|-Den som hör bullret // Brottet gäller säljaren.
@@ -325,6 +344,7 @@ i2 En handlare säljer en maskin vars motor är EU-typgodkänd i Tyskland.|Motor
 2 En verkstad tillverkar skyltar som säger att motorer till hjullastare är EU-typgodkända. Den skruvar fast dem på motorer som inte är det.|Motorn förses med ett oriktigt märke.|UR ms n
 2 En importör får tre varningar om att motorerna till dumprar inte är godkända. Hen låter ändå sätta på märkena utan att kontrollera.|Att strunta i varningarna är grovt oaktsamt.|n ms mm
 3 En mekaniker flyttar ett äkta märke från en godkänd motor till en annan motor i en grävmaskin. Den andra är inte godkänd.|Även ett äkta märke blir oriktigt på fel motor.|n UR ou
+2 En handlare trycker egna klistermärken med typgodkännandenummer och sätter dem på begagnade grävmaskiner som ska säljas. Motorerna är inte godkända.|Märkningen är falsk.|UR ms n
 i2 En tillverkare sätter rätt märke på en motor som är typgodkänd.|Märket är riktigt.|Motorn är godkänd.|ms mm
 i2 En anställd råkar sätta märket på fel motor en enda gång och rättar det direkt.|Det krävs uppsåt eller grov oaktsamhet.|Felet är inte grovt.|ms UR
 ? 2 Vilken skuld krävs?|+Uppsåt eller grov oaktsamhet|-Vanlig oaktsamhet // Den måste vara grov.|-Ingen skuld // Uppsåt eller grov oaktsamhet krävs.|-Bara uppsåt // Även grov oaktsamhet räcker.
@@ -344,6 +364,7 @@ i2 En mekaniker byter ett trasigt partikelfilter mot ett likadant godkänt filte
 2 En mack säljer blyad bensin till ägare av veteranbilar. Den uppfyller inte lagens miljökrav, och ägaren vet det.|Bensin som inte uppfyller kraven får inte saluföras.|BE ok2 n
 2 En grossist får ett prov som visar att dieseln inte klarar kraven för miljöklass 3. Hen läser inte provet och säljer den.|Oaktsamhet räcker.|n BE SU
 3 En åkare köper in otillåten diesel utomlands och säljer överskottet till andra åkare. Hen vet att den inte uppfyller miljökraven. Frågan gäller försäljningen.|Även försäljning mellan företag är att saluföra.|n SU ag
+2 En bonde blandar spillolja i diesel och säljer den till sina grannar som ”miljödiesel”. Den klarar inte kraven i drivmedelslagen.|Drivmedel som inte klarar kraven får inte säljas.|BE ok2 n
 i2 En mack säljer bensin som uppfyller kraven för miljöklass 1.|Bensinen uppfyller kraven.|Försäljningen är tillåten.|BE ag
 i2 En bilist har en gammal dunk med bränsle hemma som inte längre får säljas. Hen säljer den inte.|Förbudet gäller att saluföra bränslet.|Bränslet säljs inte.|ok2 br2
 ? 2 Vilket bränsle får inte säljas?|+Bensin som inte uppfyller kraven för miljöklass 2|+Diesel som inte uppfyller kraven för miljöklass 3|-All diesel // Diesel som uppfyller kraven får säljas.|-All bensin // Bensin som uppfyller kraven får säljas.
@@ -355,6 +376,7 @@ i2 En bilist har en gammal dunk med bränsle hemma som inte längre får säljas
 2 En verkstad skriver på sin skylt att den är auktoriserad bilskrot. Det är inte sant. Utgå från att miljöbalkens straffbud inte är tillämpliga.|Ingen får obehörigen utge sig för att vara auktoriserad.|FS BE n
 2 En skrotfirma utfärdar skrotningsintyg trots att den inte är behörig. Ägaren trodde att den var det men hade inte kontrollerat. Utgå från att miljöbalkens straffbud inte är tillämpliga.|Oaktsamhet räcker.|n OI pb
 3 En auktoriserad skrot får in en bil men skriver skrotningsintyget innan bilen är skrotad på det sätt som reglerna kräver. Utgå från att miljöbalkens straffbud inte är tillämpliga.|Det finns regler för när intyget ska utfärdas.|OI n fr
+2 En man tar emot skrotbilar på sin gård, tömmer dem på olja och säljer plåten. Han har aldrig ansökt om att bli auktoriserad. Utgå från att miljöbalkens straff inte gäller.|Yrkesmässig bilskrotning kräver auktorisation.|HA ns n
 i2 En privatperson lämnar sin gamla bil till en auktoriserad skrot.|Privatpersonen skrotar inte själv.|Bilen lämnas på rätt plats.|ns pb
 ? 2 Vad kan brottet gälla?|+Skrotning utan auktorisation|+Att felaktigt kalla sig auktoriserad|+Intyg från en obehörig|-Att sälja en fungerande bil // Det är tillåtet.|-Att byta däck // Det är tillåtet.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst två år // Skalan är bara böter.|-Fängelse i högst ett år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
@@ -364,6 +386,7 @@ i2 En privatperson lämnar sin gamla bil till en auktoriserad skrot.|Privatperso
 2 En biltillverkare vägrar att berätta för skrotföretag var de giftiga delarna sitter i en ny modell. Utgå från att miljöbalkens straffbud inte är tillämpliga.|Producenten ska lämna upplysningar som behövs vid skrotning.|mi bs n
 2 En importör av elbilar har glömt att lämna demonteringsuppgifter för sina modeller. Det har gått ett år. Utgå från att miljöbalkens straffbud inte är tillämpliga.|Oaktsamhet räcker.|n pe ti
 3 En tillverkare lämnar uppgifterna bara till skrotfirmor som betalar en hög avgift. Andra får inget. Upplysningsskyldigheten är därmed inte uppfylld. Utgå från att miljöbalkens straffbud inte är tillämpliga.|Skyldigheten gäller alla som har rätt till upplysningarna.|n BE ag
+2 En bilimportör får en fråga från en skrot om var krockkuddarna sitter. Hen svarar att det är en företagshemlighet. Utgå från att miljöbalkens straff inte gäller.|Information om demontering måste lämnas.|mi bs n
 i2 En privatperson säljer sin bil och vet inte vilka material den innehåller.|Skyldigheten gäller producenten.|Säljaren är ingen producent.|bs BE
 i2 En producent har brutit mot ett vitesföreläggande om upplysningar. Vitet ska dömas ut för samma sak.|Den som omfattas av vitet döms inte för samma gärning.|Vitet tillämpas i stället.|mi bs
 ? 2 Varför ska upplysningarna lämnas?|+För att bilar ska kunna skrotas och återvinnas säkert|-För att bilar ska säljas dyrare // Det är inte syftet.|-För att polisen ska hitta bilar // Det är inte syftet.|-För att ägaren ska köra fortare // Det är inte syftet.
@@ -374,6 +397,7 @@ i2 En producent har brutit mot ett vitesföreläggande om upplysningar. Vitet sk
 2 En nätbutik importerar lampor och säljer dem utan symbolen med den överkorsade soptunnan, som krävs. Utgå från att miljöbalkens straffbud inte är tillämpliga.|Elutrustning ska vara märkt.|mi BE n
 2 Ett företag säljer egna högtalare men har inte anlitat någon producentansvarsorganisation. Chefen visste inte att det behövdes. Utgå från att miljöbalkens straffbud inte är tillämpliga.|Oaktsamhet räcker.|n pb BE
 3 En tillverkare av elcyklar lämnar inte den information om farliga delar som återvinnare har rätt till. Utgå från att miljöbalkens straffbud inte är tillämpliga.|Även information ingår i producentansvaret.|pb n mi
+2 En importör av hörlurar betalar inte för insamling av gamla produkter. Hen har fått två brev om det. Utgå från att miljöbalkens straff inte gäller.|Den som säljer elektronik måste ta ansvar för insamlingen.|mi BE n
 i2 En person säljer sin gamla tv på en loppmarknad.|Ansvaret gäller producenter.|Personen är ingen producent.|pb BE
 i2 En importör av datorer har märkt dem, anlitat en producentansvarsorganisation och lämnat all information.|Alla skyldigheter är uppfyllda.|Importören gör det som krävs.|pb mi
 ? 2 Vad ingår i producentansvaret?|+Att märka utrustningen|+Att anlita eller ha en producentansvarsorganisation|+Att lämna viss information|-Att laga alla kunders datorer // Det ingår inte.|-Att betala kundernas elräkning // Det ingår inte.
@@ -384,6 +408,7 @@ i2 En importör av datorer har märkt dem, anlitat en producentansvarsorganisati
 2 En firma borrar dricksvattenbrunnar åt sommarstugor. Den skickar ingen redogörelse till Sveriges geologiska undersökning.|Yrkesmässig brunnsborrning ska redovisas.|ov fk n
 2 En borrare redovisar fel djup på alla sina brunnar eftersom hen inte orkade mäta. Utgå från att inget brott i brottsbalken är begånget.|Oriktiga uppgifter är straffbara. Oaktsamhet räcker.|n fk OI
 3 En konsult undersöker grundvattnet åt en kommun och skriver en rapport. Hen skickar ingen kopia till Sveriges geologiska undersökning.|Även undersökningar som sammanställs åt en uppdragsgivare omfattas.|n BT fk
+2 En borrfirma gör 20 brunnar för bergvärme på en sommar. Ägaren skickar in uppgifter om fem och slänger resten.|Alla brunnar ska redovisas.|ov fk n
 i2 En villaägare gräver en brunn för hand på sin egen tomt.|Skyldigheten gäller den som arbetar yrkesmässigt.|Villaägaren gör det inte yrkesmässigt.|ov fk
 i2 En borrfirma redovisar varje brunn med rätt uppgifter.|Skyldigheten är uppfylld.|Uppgifterna är lämnade och riktiga.|ov fk
 ? 1 Till vem ska redogörelsen lämnas?|+Sveriges geologiska undersökning|-Polisen // Det är Sveriges geologiska undersökning.|-Kungliga biblioteket // Det är Sveriges geologiska undersökning.|-Skatteverket // Det är Sveriges geologiska undersökning.
@@ -395,6 +420,7 @@ i2 En borrfirma redovisar varje brunn med rätt uppgifter.|Skyldigheten är uppf
 2 En forskare i Antarktis har tillstånd att ta vattenprov. Hen borrar också i en skyddad mosse, vilket villkoren förbjuder. Utgå från att brottet inte är grovt.|Villkoren i tillståndet ska följas.|nb ov n
 3 En reseledare skickar en grupp till Antarktis. Hen frågar inte om det norska bolaget har de tillstånd som behövs, fast lagen kräver det. Bolaget saknar tillstånd. Utgå från att brottet inte är grovt.|Den som deltar måste kontrollera att huvudmannen har tillstånd. Oaktsamhet räcker.|n BE nb
 3 Ett fartyg under svensk ledning läcker bränsle i Antarktis. Ledaren låter bli att göra något för att stoppa det. Utgå från att brottet inte är grovt.|Den ansvarige måste begränsa skadan.|nb FF n
+2 En svensk äventyrare kör skoter genom en pingvinkoloni i Antarktis. Hen har tillstånd att åka skidor men inget annat.|Tillståndet omfattar inte skoter bland djuren.|nb ar n
 i2 En klass ser en film om Antarktis och ritar pingviner.|Ingen verksamhet sker i Antarktis.|Lagen gäller verksamhet i Antarktis.|nb ng
 ? 2 Vad kan brottet gälla?|+Verksamhet utan tillstånd|+Brott mot villkor|+Att inte begränsa en miljöfarlig olycka|-Att frysa // Det är inte straffbart.|-Att skriva en bok om resan // Det är inte straffbart.
 ? 1 Gäller lagen svenskars gärningar i Antarktis?|+Ja|-Nej, bara gärningar i Sverige // Lagen gäller verksamhet i Antarktis.|-Nej, bara gärningar till havs // Lagen gäller i Antarktis.|-Nej, där gäller inga lagar // Den svenska lagen gäller svenskars verksamhet där.
@@ -412,6 +438,7 @@ i2 En svensk forskare hamnar i en livshotande storm i Antarktis. Hen måste gör
 2 En svensk expedition i Antarktis bränner plast utomhus. Föreskrifterna om avfall förbjuder det, och ledaren vet om det. Fallet är inte ringa. Utgå från att 34 § inte är tillämplig.|Föreskrifter om avfall ska följas.|an ns n
 2 En svensk arrangör får flera påminnelser om att den måste ha en beredskapsplan för olyckor i Antarktis. Den skriver ingen. Utgå från att 34 § inte är tillämplig.|Att strunta i påminnelserna är minst grovt oaktsamt.|n an AM
 3 En svensk station i Antarktis sorterar inte sitt farliga avfall som föreskrifterna kräver. Chefen säger att det är för kallt för att sortera. Utgå från att 34 § inte är tillämplig.|Kylan är ingen ursäkt när föreskriften är känd.|n an ng
+2 En svensk kock i Antarktis gräver ner matrester och batterier i snön. Föreskrifterna säger att avfallet ska fraktas hem med båt.|Avfallet måste tas med därifrån.|an ns n
 i2 En svensk deltagare i Antarktis tappar en handske i en storm.|Det krävs uppsåt eller grov oaktsamhet, och fallet är ringa.|Deltagaren kunde inte hindra det.|an ns
 i2 En svensk expedition tar med allt sitt avfall hem från Antarktis enligt föreskrifterna.|Föreskrifterna följs.|Avfallet hanteras rätt.|an ng
 ? 2 Vilken skuld krävs?|+Uppsåt eller grov oaktsamhet|-Vanlig oaktsamhet // Den måste vara grov.|-Ingen skuld // Uppsåt eller grov oaktsamhet krävs.|-Bara uppsåt // Även grov oaktsamhet räcker.

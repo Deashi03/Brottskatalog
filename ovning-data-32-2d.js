@@ -22,6 +22,7 @@ window.BK_FRAGOR32(String.raw`
 2 Myndigheten förelägger en hamnanläggning att laga sina övervakningskameror inom en månad. Inget vite är utsatt. Chefen glömmer bort brevet.|Oaktsamhet räcker.|n sh hk
 2 Ett fartyg får ett beslut om att det inte får gå in i hamnen på grund av brister i skyddet mot angrepp. Inget vite är utsatt. Befälhavaren går in ändå. Beslutet har stöd i EU-förordningens regel 9.|Beslutet måste följas.|fo sc n
 3 En anläggning rättar nästan alla brister i ett föreläggande men hoppar över den dyraste. Inget vite är utsatt. Chefen gör det med avsikt.|Hela föreläggandet måste följas.|n sc sh
+2 En hamn har fått ett föreläggande utan vite att kontrollera passerkort. Vakterna vinkar ändå in alla de känner igen, och chefen vet det.|Föreläggandet följs inte.|sc hk n
 i2 En hamnanläggning bryter mot ett föreläggande om nya grindar. Beslutet har förenats med vite.|Den som bryter mot ett beslut med vite döms inte till ansvar.|Vitet tillämpas i stället.|sc hk
 ? 2 Vad kan leda till ett förbud för en hamnanläggning?|+Väsentliga brister i sjöfartsskyddet|-Att hamnen är gammal // Åldern är inte avgörande.|-Att kaffet är dåligt // Det saknar betydelse.|-Att hamnen går med förlust // Det saknar betydelse.
 ? 1 Vilket är maxstraffet?|+Fängelse i ett år|-Böter // Maxstraffet är högre.|-Fängelse i fyra år // Maxstraffet är ett år.|-Fängelse i sex månader // Det gäller brott om skyddsplan och certifikat.
@@ -41,6 +42,7 @@ i2 En kapten lämnar alla uppgifter före anlöp men råkar stava ett namn fel. 
 2 En redare låter fartygets hemliga skyddsplan ligga framme i ett rum som alla passagerare kan gå in i. Redaren vet om det.|Skyddsplanen ska förvaras så att obehöriga inte kommer åt den.|hk VH n
 2 Ett skyddscertifikat har förklarats ogiltigt. Kaptenen vet om det men vägrar att lämna ifrån sig det.|Ett ogiltigt certifikat ska genast överlämnas.|sf OB n
 3 En kapten ska enligt reglerna upprätta en sjöfartsskyddsdeklaration tillsammans med hamnen. Hen vet det men säger att pappersarbetet är onödigt.|Det är straffbart att med uppsåt inte upprätta deklarationen när den krävs.|sc n sf
+2 Ett rederi har ingen skyddschef på ett fartyg i internationell trafik. Den förra slutade i våras, och ägaren har inte tänkt utse någon ny.|Det måste finnas en skyddschef.|hk sc n
 i2 En kapten tror att alla skyddshandlingar är med ombord. En tekniker har utan att säga något tagit en av dem till kontoret.|Brottet kräver uppsåt.|Kaptenen visste inte att handlingen saknades.|sc sf
 ? 2 Vilken skuld krävs för brottet?|+Uppsåt|-Oaktsamhet // Det krävs uppsåt.|-Grov oaktsamhet // Det krävs uppsåt.|-Ingen skuld // Det krävs uppsåt.
 ? 2 Vad kan brottet gälla?|+Att inte utse skyddschef|+Att förvara skyddsplanen fel|+Att inte lämna tillbaka ett ogiltigt certifikat|-Att köra fartyget för fort // Det gäller andra regler.|-Att ha för få livbåtar // Det gäller andra regler.
@@ -51,6 +53,7 @@ i2 En kapten tror att alla skyddshandlingar är med ombord. En tekniker har utan
 2 Ett hamnbolag har skickat in sin plan och fått nej. Bolaget fortsätter som förut och låtsas som inget.|Planen är inte godkänd, och bolaget vet om det.|hk sc n
 2 En hamn gör om hela sitt område så att den gamla hamnskyddsplanen inte längre är godkänd. Chefen vet det och fortsätter driften.|Det krävs en plan som är godkänd.|sc hk n
 3 En hamnägare och ett hamnskyddsorgan är oense om vem som ska skriva planen. Ingen gör det. Båda vet att den saknas, och hamnen tar emot fartyg i ett år.|Både hamninnehavaren och hamnskyddsorganet kan dömas.|n sh TF
+2 En hamn för kryssningsfartyg flyttar till en ny kaj. Direktören säger att den godkända planen kan skrivas när säsongen är över.|Hamnen får inte användas utan godkänd hamnskyddsplan.|hk sf n
 i2 En liten gästhamn för fritidsbåtar har ingen hamnskyddsplan. Lagen om hamnskydd gäller inte för den.|Kravet gäller bara hamnar som omfattas av lagen.|Gästhamnen behöver ingen plan.|hk sc
 ? 2 Vem kan dömas?|+Hamninnehavaren|+Hamnskyddsorganet|-Fartygens passagerare // De har inget sådant ansvar.|-Den som köper fisk i hamnen // Hen har inget sådant ansvar.
 ? 2 Räcker det att en plan är skriven?|+Nej, den måste vara godkänd|-Ja, alltid // Planen ska också godkännas.|-Ja, om den är lång // Längden saknar betydelse.|-Ja, om hamnen är liten // Kravet på godkännande gäller ändå.
@@ -60,6 +63,7 @@ i2 En liten gästhamn för fritidsbåtar har ingen hamnskyddsplan. Lagen om hamn
 2 Ett hamnskyddsorgan lägger med avsikt ut hela hamnskyddsplanen på en öppen del av sin webbplats.|Planen ska förvaras så att obehöriga inte kommer åt den.|sh BT n
 2 Ett hamnskyddsorgan får ett föreläggande om att rätta brister i hamnskyddet. Inget vite är utsatt. Ansvarig chef läser inte beslutet och gör inget.|För brott mot föreläggandet räcker oaktsamhet.|n sf hp
 3 Ett hamnskyddsorgan gör kontroller men bara av dem som ser misstänkta ut. Planen kräver att alla kontrolleras. Chefen vet det.|Omfattningen ska följa planen.|n sc hp
+2 Planen säger att alla väskor ska undersökas när kryssningsfartyg ligger inne. Hamnskyddsorganets chef låter vakterna släppa förbi grupper för att kön ska gå fortare.|Undersökningarna måste göras så som planen säger.|hp sf n
 i2 En vakt missar en enda besökare när datorn slutar fungera. Hamnskyddsorganet har ordnat kontrollerna som planen säger.|Utebliven kontroll är straffbar bara vid uppsåt.|Missen beror på ett tekniskt fel.|hp sf
 ? 3 För vilket fall räcker oaktsamhet?|+När ett föreläggande inte följs|-När kontroller inte genomförs // Där krävs uppsåt.|-När hamnskyddsplanen förvaras fel // Där krävs uppsåt.|-När en kontroll tar för lång tid // Det är inte straffbart.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst sex månader // Det gäller drift utan godkänd hamnskyddsplan.|-Fängelse i högst ett år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
@@ -70,6 +74,7 @@ i2 En vakt missar en enda besökare när datorn slutar fungera. Hamnskyddsorgane
 2 En kapten ska informera terminalen i god tid före ankomst. Hen glömmer det, och lastningen måste göras om.|Befälhavaren ska lämna uppgifterna. Oaktsamhet räcker.|n sc ba
 2 En terminaloperatör låter kol lastas utan att kontrollera om bulkfartyget uppfyller kraven för säker lastning.|Operatören ska förvissa sig om att fartyget kan lastas säkert.|ce n VT
 3 En terminal har inget system för kvalitetssäkring. Operatören säger att de har arbetat så i trettio år utan problem.|Lagen kräver att ett sådant system finns.|n sh AM
+2 En kapten på ett bulkfartyg låter lastningen av spannmål börja utan att komma överens med terminalen om en lastningsplan.|En plan ska finnas innan arbetet börjar.|hk AM n
 i2 En terminal lastar pallar med möbler på ett vanligt lastfartyg. Inget bulkfartyg är inblandat.|Lagen gäller bulkfartyg och fasta bulklaster.|Fartyget omfattas inte.|ce ba
 ? 2 Vilka har skyldigheter enligt lagen?|+Terminaloperatören|+Befälhavaren|+Terminalrepresentanten|-Köparen av malmen // Köparen har ingen sådan skyldighet.|-Turisterna på kajen // De har ingen sådan skyldighet.
 ? 1 Vad är bulklast?|+Last i lös vikt, till exempel malm eller kol|-Paket med kläder // Det är inte last i lös vikt.|-Passagerare med bagage // Det är inte last.|-Brev // Det är inte last i lös vikt.
@@ -79,6 +84,7 @@ i2 En terminal lastar pallar med möbler på ett vanligt lastfartyg. Inget bulkf
 2 Ett avgångsförbud gäller för ett bulkfartyg efter en skada vid lastning. Inget vite är utsatt. Den nya kaptenen läser inte överlämningen och lägger ut.|Oaktsamhet räcker.|n bu ce
 2 En redare hör att kaptenen tänker strunta i ett avgångsförbud för ett skadat bulkfartyg. Redaren säger inget. Inget vite är utsatt. Frågan gäller redaren.|Redaren döms när hen inte gör det som rimligen krävs för att hindra det.|bu sf n
 3 Ett förbud gäller tills tre skador är lagade. Kaptenen på bulkfartyget går när två är klara. Inget vite är utsatt.|Alla åtgärder i beslutet ska vara gjorda.|n fo bu
+2 Ett bulkfartyg har fått en spricka när kol lastades, och ett avgångsförbud utan vite gäller. Befälhavaren går ut på natten för att hinna till nästa hamn.|Förbudet gäller tills det hävs.|fo bu n
 i2 Ett bulkfartyg får en repa i färgen. Terminalrepresentanten noterar den, men myndigheten förbjuder inte avgång. Fartyget går.|Det finns inget förbud.|Skadan påverkar inte sjövärdigheten, och inget beslut har fattats.|bu fo
 ? 2 När ska myndigheten förbjuda avgång?|+När fartyget måste repareras genast för att vara sjövärdigt|-När lasten är försenad // Det saknar betydelse.|-När priset på malm sjunker // Det saknar betydelse.|-När kaptenen är ny // Det saknar betydelse.
 ? 2 Vem mer än den som avgår kan dömas?|+Redaren eller ägaren som inte hindrar överträdelsen|-Alla på kajen // De har inget sådant ansvar.|-Köparen av lasten // Köparen har inget sådant ansvar.|-Lotsens familj // De har inget sådant ansvar.
@@ -89,6 +95,7 @@ i2 Ett bulkfartyg får en repa i färgen. Terminalrepresentanten noterar den, me
 2 En redare har tillstånd för en resa. Hen låter vakterna stanna kvar på en ny resa som tillståndet inte gäller. Fartyget är svenskt och befinner sig utanför EES. Frågan gäller redaren.|Tillståndet är begränsat till en viss resa eller tid.|n da bv
 2 En redare struntar i att kontrollera om tillståndet för de beväpnade vakterna har gått ut. Det har det. Fartyget är svenskt och ligger i Indiska oceanen. Frågan gäller redaren.|Redaren kan dömas även för oaktsamhet.|n va bv
 3 En redare skriver i ansökan om tillstånd att vakterna har utbildning. Hen vet att flera av dem saknar det.|Osann uppgift om bevakningen är straffbar.|OI va n
+2 Ett svenskt fartyg ska genom farligt vatten utanför EES. Redaren anlitar tre beväpnade vakter i sista stund och tänker söka tillstånd när fartyget är hemma igen.|Bevakningen kräver tillstånd i förväg.|bv va n
 i2 En redare tar ombord två obeväpnade väktare på ett svenskt fartyg utanför Afrika.|Lagen gäller beväpnad säkerhetspersonal.|Väktarna har inga vapen.|va vf
 ? 2 För vilka fartyg gäller lagen?|+Svenska fartyg som omfattas av EU:s regler om sjöfartsskydd och är utanför EES|-Alla fiskebåtar i Östersjön // Lagen gäller utanför EES.|-Alla utländska fartyg i svensk hamn // Lagen gäller svenska fartyg.|-Alla fritidsbåtar // Lagen gäller andra fartyg.
 ? 1 Vem ska ha tillståndet?|+Redaren|-Passagerarna // Det är redaren.|-Kocken // Det är redaren.|-Hamnen // Det är redaren.
@@ -98,6 +105,7 @@ i2 En redare tar ombord två obeväpnade väktare på ett svenskt fartyg utanfö
 2 En säkerhetsvakt på ett svenskt fartyg utanför EES har en låda ammunition av en typ som inte står i tillståndet. Hen vet om det. Utgå från att brottet inte är grovt.|Även ammunition kräver tillstånd.|da vf n
 2 En vakt stannar kvar ombord med sitt gevär efter att tillståndet har gått ut. Hen vet datumet. Fartyget är svenskt och ligger utanför EES. Utgå från att brottet inte är grovt.|Tillståndet måste gälla när vakten har vapnet.|n VB vf
 3 En vakt byter ut sitt godkända gevär mot en modell som skjuter snabbare. Redaren vet inget. Fartyget är svenskt och utanför EES. Utgå från att brottet inte är grovt.|Tillståndet anger vilka slag av vapen som får finnas.|ut n da
+2 En vakt på ett svenskt fartyg utanför EES tar med en ljuddämpare och ett extra gevär till en kollega. Tillståndet räknar bara upp tre gevär, och detta är det fjärde.|Innehavet går längre än tillståndet.|vf VB n
 i2 En vakt har bara det vapen och den ammunition som tillståndet räknar upp. Hen har vapnet under bevakningen.|Innehavet omfattas av tillståndet.|Vakten följer tillståndet.|vf VB
 ? 2 Vem kan begå brottet?|+Den som tillhör säkerhetspersonalen|-Vilken passagerare som helst // Bestämmelsen gäller säkerhetspersonalen.|-Redaren som sitter på kontoret // Redaren har ett eget straffansvar.|-Tulltjänstemannen // Bestämmelsen gäller säkerhetspersonalen.
 ? 1 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Det krävs uppsåt.|-Grov oaktsamhet // Det krävs uppsåt.|-Ingen skuld // Det krävs uppsåt.
@@ -116,6 +124,7 @@ i2 Ett fartyg i Försvarsmakten har tunga vapen ombord. Det är ingen privat bev
 2 Ett villkor säger att ammunition ska förvaras för sig. En vakt glömmer magasinen i vapenskåpet.|Oaktsamhet räcker.|n va da
 2 En vakt låter en kompis i besättningen ha nyckeln till vapenskåpet. Tillståndet säger att bara säkerhetspersonalen får ha den.|Villkoret om förvaring följs inte.|n ut va
 3 En vakt låser in vapnen i sin egen kappsäck i stället för i fartygets vapenskåp. Kappsäcken har ett bra lås. Villkoret kräver vapenskåpet.|Villkoret ska följas även om lösningen verkar säker.|n va VB
+2 En vakt på ett svenskt fartyg sover med det laddade geväret under kudden. Villkoret i tillståndet säger att det ska vara inlåst.|Villkoret om förvaring följs inte.|va da n
 i2 Vapnen förvaras i vapenskåpet enligt villkoren. En tjuv bryter upp skåpet med en skärbrännare.|Villkoren har följts.|Vakterna har varken uppsåt eller varit oaktsamma.|va da
 ? 2 Var står det hur vapnen ska förvaras?|+I villkoren i tillståndet|-I biljetten // Villkoren finns i tillståndet.|-I vaktens anställningsavtal // Villkoren finns i tillståndet.|-I skeppsdagboken // Villkoren finns i tillståndet.
 ? 1 Vilken skuld krävs?|+Uppsåt eller oaktsamhet|-Bara uppsåt // Även oaktsamhet räcker.|-Bara grov oaktsamhet // Vanlig oaktsamhet räcker.|-Ingen skuld // Uppsåt eller oaktsamhet krävs.
@@ -125,6 +134,7 @@ i2 Vapnen förvaras i vapenskåpet enligt villkoren. En tjuv bryter upp skåpet 
 2 En kapten skriver att vakterna har fyra gevär men glömmer numren på vapnen.|Uppgifter som kan identifiera vapnen ska finnas. Oaktsamhet räcker.|n va vf
 2 När vakterna går av fartyget noterar kaptenen inte hur mycket ammunition de tar med sig.|Ammunition som lämnar fartyget ska antecknas.|vf n ut
 3 En kapten låter vakternas chef fylla i skeppsdagboken. Kaptenen läser inte igenom den, och flera uppgifter är fel. Frågan gäller kaptenen.|Befälhavaren ska se till att uppgifterna är rätt.|n ut OI
+2 En säkerhetsvakt kommer ombord på ett svenskt fartyg med 200 patroner. Kaptenen skriver ”lite ammunition” i skeppsdagboken.|Den exakta mängden ska antecknas.|ut sh n
 i2 En kapten antecknar alla uppgifter om vakterna och vapnen men skriver med otydlig stil. Det går att läsa.|Uppgifterna är korrekta och fullständiga.|Kravet är uppfyllt.|vf ut
 ? 2 Vad ska antecknas?|+Vakternas identitet|+Vapnens typ och nummer|+Mängden ammunition|-Vakternas favoritmat // Det ska inte antecknas.|-Vakternas löner // De ska inte antecknas.
 ? 1 Vem har ansvaret?|+Befälhavaren|-Varje vakt // Det är befälhavaren.|-Kocken // Det är befälhavaren.|-Hamnen // Det är befälhavaren.
@@ -162,6 +172,7 @@ i2 En kapten antecknar alla uppgifter om vakterna och vapnen men skriver med oty
 2 Ett fartyg kör åt fel håll i ett område med trafikseparering. Styrmannen, som styr, tittar på mobilen. Frågan gäller styrmannen. Utgå från att sjölagen inte är tillämplig.|Den som ansvarar för framförandet kan dömas. Oaktsamhet räcker.|n al be
 2 Länsstyrelsen har förbjudit motorbåtar i en vik under häckningen. En fiskare kör in för att titta på fåglarna och har sett skylten.|Lokala föreskrifter för sjötrafiken ska följas.|fb sv n
 3 En båtägare kör sin snipa i dubbla den tillåtna farten i ett sund med fartbegränsning. Hen ser ingen annan båt. Frågan gäller fartöverträdelsen. Utgå från att sjölagen inte är tillämplig.|Begränsningen gäller även när det är tomt. För båtar blir det penningböter.|n hf SK
+2 Befälhavaren på ett lastfartyg struntar i att ge ljudsignal i tät dimma för att inte väcka besättningen. Det krävs enligt reglerna.|Signalreglerna till sjöss måste följas.|hf ce n
 i2 En skeppare håller farten, för rätt lanternor och håller till höger. En tät dimma gör att en roddbåt kör på fartyget.|Skepparen har följt reglerna.|Ingen regel har brutits.|vs be
 ? 2 Vad kan brottet gälla?|+Fel ljus eller signal|+Fel väg i en trafikseparering|+För hög fart i strid med en lokal föreskrift|-Fel färg på skrovet // Färgen regleras inte där.|-Dåligt väder // Det är ingen överträdelse.
 ? 2 Vad döms till när brottet begås med båt?|+Penningböter|-Fängelse i högst ett år // Det finns ingen sådan skala.|-Fängelse i högst sex månader // Det finns ingen sådan skala.|-Inget straff // Det blir penningböter.
@@ -172,6 +183,7 @@ i2 En skeppare håller farten, för rätt lanternor och håller till höger. En 
 2 Ett privat bolag säljer lotsning på svenskt sjöterritorium med egna skeppare. Ingen av dem får lotsa enligt reglerna. Frågan gäller skepparna som utför jobbet.|De utför lotsuppgifter utan att ha rätt till det.|lp FS n
 3 En hamnarbetare med båtvana går ombord på ett tankfartyg och styr upp det till kaj som lots. Hen trodde att det gick bra men hade inte tagit reda på reglerna.|Oaktsamhet räcker.|n be vs
 3 En skeppare lotsar gratis en väns lastfartyg in i hamnen. Vännen är befälhavare men hittar inte. Skepparen tar över lotsningen utan att ha rätt till det.|Det krävs ingen betalning för brottet.|n lp al
+2 En lots har slutat hos Sjöfartsverket men tar ett extrajobb på kvällen. Hen leder ett tankfartyg genom en trång farled mot 8 000 kronor.|Bara Sjöfartsverkets lotsar får lotsa.|be lp n
 i2 En befälhavare känner leden väl och för själv sitt fartyg genom den. Fartyget är inte lotspliktigt.|Den som för sitt eget fartyg lotsar inte i förordningens mening.|Ingen annan utför någon lotsuppgift.|lp vs
 ? 2 Hur skiljer sig brottet från att inte anlita lots?|+Här handlar det om den som utför lotsningen utan rätt|-Här handlar det om den som beställer mat // Det är inte lotsning.|-Det är samma brott // De två brotten gäller olika personer.|-Här krävs att fartyget går på grund // Det krävs ingen olycka.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst sex månader // Det gäller den som inte anlitar lots när hen måste.|-Fängelse i högst två år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
@@ -214,6 +226,7 @@ i2 En man kör en fritidsbåt som är 9 meter lång och 4,2 meter bred utan utbi
 2 En kapten på ett höghastighetsfartyg har inte med sig Transportstyrelsens beslut om fartyget. Hen glömde det på kontoret.|Beslutet ska finnas med ombord. Oaktsamhet räcker.|n na ce
 2 En särskild trafikregel säger att snabbfärjan ska sakta ner vid en badplats. Kaptenen håller farten för att hinna i tid. Utgå från att sjölagen inte är tillämplig.|De särskilda trafikreglerna för fartyget ska följas.|al sj n
 3 Ett rederi kör snabbfärjan en annan väg än den som beslutet anger. Kaptenen menar att den är säkrare. Utgå från att sjölagen inte är tillämplig.|En egen bedömning ersätter inte de särskilda reglerna.|n al sj
+2 Transportstyrelsens beslut säger att snabbfärjan inte får gå när vågorna är över två meter. Kaptenen går ut i tre meter höga vågor. Utgå från att inget annat är brutet.|Villkoret i beslutet följs inte.|ce sj n
 i2 En kapten på en vanlig långsam bilfärja har inget beslut om höghastighetsfartyg med sig.|Kraven gäller bara höghastighetsfartyg.|Bilfärjan omfattas inte.|ce sj
 ? 2 Vad kan leda till böter enligt förordningen?|+Att bryta mot de särskilda trafikreglerna|+Att inte ha beslutet ombord|-Att ha för låg fart i dimma // Det är inte förbjudet.|-Att sälja för få biljetter // Det saknar betydelse.
 ? 3 När tillämpas bestämmelsen inte?|+När gärningen är straffbar enligt sjölagen|-När fartyget är utländskt byggt // Det saknar betydelse.|-När resan är kort // Det saknar betydelse.|-När passagerarna är nöjda // Det saknar betydelse.
@@ -224,6 +237,7 @@ i2 En kapten på en vanlig långsam bilfärja har inget beslut om höghastighets
 2 En kvinna har tillstånd att använda sin svävare på en viss sjö. Hon kör den på en annan sjö för att visa den för en vän.|Hon bryter mot villkoret om plats.|n sj tk
 2 En ägare lånar ut sin svävare. Hen vet att den inte är godkänd men säger inget. Frågan gäller ägaren.|Ägaren har inte gjort det som krävs för att hindra användningen.|st n ce
 3 Ett turistföretag använder en svävare med ett tillstånd som säger dagtid. Föraren kör en tur klockan 23 för att gästerna ska se norrsken.|Tiden är ett villkor i tillståndet.|n hf sj
+2 En fågelskådare kör sin svävare över en vassvik. Hen har tillstånd bara för isen på en annan sjö.|Tillståndet gäller inte där.|tk sj n
 i2 En man har en svävare på ett släp i garaget. Den har inget tillstånd, och han har aldrig använt den.|Brottet gäller användning.|Svävaren har inte använts.|ce tk
 ? 2 Vem kan dömas?|+Den som använder svävaren|+Ägaren som inte hindrar otillåten användning|-Den som bor vid sjön // Hen använder inte svävaren.|-Den som säljer bränslet // Hen använder inte svävaren.
 ? 1 Vad är en svävare?|+En farkost som rör sig på en luftkudde|-Ett flygplan med två motorer // Det är ett luftfartyg.|-En segelbåt // Den rör sig i vattnet.|-En ubåt // Den rör sig under vattnet.
@@ -234,6 +248,7 @@ i2 En man har en svävare på ett släp i garaget. Den har inget tillstånd, och
 2 En redare köper ett registrerat fartyg. Det går i drift en hel sommar innan någon sätter dit märkningen.|Ett registrerat fartyg får inte vara i drift utan märkning.|na n ce
 2 En fiskare målar på en egen kod som liknar en registerbeteckning på sitt registrerade fartyg.|En beteckning som kan förväxlas med märkningen är förbjuden.|UR FS n
 3 Ett fartyg avregistreras. Ägaren låter den gamla registerbeteckningen sitta kvar trots att den är lätt att ta bort. Hen har inte tänkt på det.|Ägaren ska om möjligt ta bort märkningen. Oaktsamhet räcker.|n na sm
+2 En ägare målar om sitt registrerade fartyg och skriver aldrig dit namnet igen. Ett halvår senare är sidorna fortfarande blanka.|Märkningen måste finnas på fartyget.|na sj n
 i2 En ägare målar om sitt registrerade fartyg. Under arbetet på varvet är märkningen borta, men den är på plats innan fartyget går i drift.|Fartyget var inte i drift utan märkning.|Märkningen fanns när den behövdes.|na sm
 ? 2 Vilka regler gäller för märkningen på registrerade fartyg?|+Den får inte döljas|+Den får inte göras otydlig|+Den ska finnas när fartyget är i drift|-Den ska vara röd // Något sådant krav anges inte.|-Den ska bytas varje år // Något sådant krav finns inte.
 ? 1 Vilken skuld krävs?|+Uppsåt eller oaktsamhet|-Bara uppsåt // Även oaktsamhet räcker.|-Bara grov oaktsamhet // Vanlig oaktsamhet räcker.|-Ingen skuld // Uppsåt eller oaktsamhet krävs.
@@ -244,6 +259,7 @@ i2 En ägare målar om sitt registrerade fartyg. Under arbetet på varvet är m�
 2 En redare köper ett skepp från Grekland. Hen har bråttom och kör frakt i två månader innan hen söker någon svensk nationalitetshandling.|Handlingen måste finnas innan skeppet är i drift.|in n fm
 3 En kapten tror att den gamla ägarens nationalitetscertifikat gäller efter försäljningen. Hen frågar ingen. Det gäller inte.|Oaktsamhet räcker.|n ce UR
 3 En redare har sökt en ny handling men inte fått den. Skeppet hämtar last i tre hamnar under tiden.|En ansökan räcker inte.|n sm ce
+2 Ett skepp kör timmer till Danmark. Redaren har tappat bort nationalitetshandlingen och vet att den måste finnas men skickar iväg skeppet ändå.|Skeppet måste ha en giltig handling.|ce fm n
 i2 Ett skepp saknar gällande nationalitetshandling. Det ligger upplagt på varv och används inte.|Förbudet gäller skepp i drift.|Skeppet är inte i drift.|ce fm
 ? 2 Vilka kan dömas?|+Befälhavaren|+Redaren|-Lastens köpare // Köparen har inget sådant ansvar.|-Hamnens vakt // Vakten har inget sådant ansvar.
 ? 1 Vad visar en nationalitetshandling?|+Skeppets nationalitet|-Kaptenens betyg // Handlingen gäller skeppet.|-Lastens värde // Handlingen gäller skeppets nationalitet.|-Passagerarnas namn // Handlingen gäller skeppet.
@@ -254,6 +270,7 @@ i2 Ett skepp saknar gällande nationalitetshandling. Det ligger upplagt på varv
 2 Ett fartyg får ett extra lastrum som ändrar dräktigheten. Förordningen kräver anmälan, men ägaren låter bli.|En sådan ändring ska anmälas.|ce n fm
 3 En redare säger att varvet skulle anmäla ombyggnaden till mätning. Det var redarens egen skyldighet, och ingen anmälan har gjorts.|Den som har skyldigheten måste se till att anmälan görs.|n hu2 ce
 3 En ägare bygger om sitt fartyg i två steg och menar att varje steg är för litet för att anmälas. Tillsammans ändrar de dräktigheten på ett sätt som ska anmälas. Ingen anmälan görs.|Det avgörande är att ändringen ska anmälas.|n ce fd
+2 En ägare bygger in däcket på sin fiskebåt, som omfattas av mätningsreglerna. Hen hoppas att det inte märks att båten blev större.|Ombyggnaden skulle ha anmälts.|na ce n
 i2 En redare målar om bryggan och byter stolar i mässen. Dräktigheten påverkas inte. Ingen anmälan görs.|Ändringarna behöver inte anmälas till mätning.|Det finns ingen skyldighet att anmäla.|ce na
 ? 1 Vad mäts vid skeppsmätning?|+Bland annat fartygets dräktighet|-Kaptenens längd // Det är fartyget som mäts.|-Fartygets högsta pris // Priset mäts inte.|-Vattnets djup // Det är sjömätning.
 ? 1 Vilket straff har brottet?|+Böter|-Fängelse i högst ett år // Skalan är bara böter.|-Fängelse i högst sex månader // Skalan är bara böter.|-Inget straff // Brottet ger böter.
@@ -275,6 +292,7 @@ i2 En gammal och rostig container används. Ingen myndighet har förbjudit den.|
 2 En kapten ankrar mitt i en allmän farled där en föreskrift enligt farledslagen förbjuder det. Hen har inte läst föreskriften.|Oaktsamhet räcker.|n lo VT
 3 Ett stort fartyg använder en allmän farled trots en föreskrift enligt farledslagen om högsta djupgående. Redaren har räknat ut att det går. Fartyget klarar sig.|Det krävs inte att något händer.|n ce lo
 3 En föreskrift enligt farledslagen säger att en allmän farled bara får användas på dagen för att skydda miljön. En skeppare går där på natten och vet om regeln.|Föreskrifter kan också skydda hälsa och miljö.|MJ n hf
+2 En föreskrift enligt farledslagen stänger en allmän farled under ett brobygge. En kapten tränger sig förbi bojarna för att spara en timme.|Föreskriften för farleden följs inte.|lo hf n
 i2 En kapten väljer en längre väg än vanligt genom en allmän farled. Ingen föreskrift förbjuder det.|Ingen föreskrift har överträtts.|Vägen är tillåten.|lo VT
 ? 2 Vilka skäl kan ligga bakom föreskrifter för en allmän farled?|+Säkerheten|+Skydd för hälsa och miljö|-Kaptenens bekvämlighet // Det är inget sådant skäl.|-Redarens reklam // Det är inget sådant skäl.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst ett år|-Bara böter // Även fängelse ingår.|-Fängelse i högst fyra år // Maxstraffet är ett år.|-Fängelse i lägst sex månader // Det finns inget sådant minimum.
@@ -295,6 +313,7 @@ i3 En redare lämnar inte sin deklaration trots ett föreläggande med vite. Fr�
 2 En föreskrift säger att bara den som har tillstånd får köra regelbunden godstrafik till Visby. Ett rederi startar tre turer i veckan utan tillstånd.|Rederiet bryter mot föreskriften om regelbundna sjötransporter.|in hp2 n
 2 Ett bolag får inte köra en regelbunden linje mellan Gotland och Nynäshamn enligt en föreskrift. Det kallar sina turer för charter men kör samma tider varje dag.|Turerna är regelbundna oavsett vad de kallas.|in BE n
 3 Ett rederi fortsätter sin Gotlandslinje sedan rätten enligt föreskriften har upphört. Det finns många bokningar kvar.|Bokningarna ger ingen rätt att fortsätta.|n in hp2
+2 Enligt en föreskrift krävs tillstånd för regelbunden biltrafik till Gotland. Ett nytt bolag kör varje torsdag och kallar det ”provturer”.|Trafiken är regelbunden och kräver tillstånd.|in hp2 n
 i2 En familj seglar till Gotland varje sommar i sin egen båt.|Begränsningen gäller regelbundna sjötransporter.|Familjen driver ingen linjesjöfart.|in hp2
 i2 Ett rederi gör en enda transport med en stor kran till Gotland. Föreskriften gäller bara regelbundna transporter.|En enstaka resa är inte regelbunden trafik.|Transporten omfattas inte av föreskriften.|in hp2
 ? 2 Vad kan föreskrifterna begränsa?|+Regelbundna sjötransporter mellan Gotland och fastlandet|-Flyg till Gotland // Lagen gäller sjötransporter.|-Turism på Gotland // Lagen gäller sjötransporter.|-Fiske runt Gotland // Lagen gäller sjötransporter.
@@ -305,6 +324,7 @@ i2 Ett rederi gör en enda transport med en stor kran till Gotland. Föreskrifte
 2 Ett fartyg från Panama kör grus mot betalning från Gävle till Stockholm. Inget undantag eller medgivande finns. Frågan gäller redaren.|Inrikes trafik med ett fartyg från ett land utanför EES kräver rätt till det.|et2 na n
 2 En kapten på ett fartyg från Liberia tar med betalande passagerare mellan två svenska hamnar. Hen har inte kontrollerat reglerna. Inget undantag finns. Frågan gäller kaptenen.|Oaktsamhet räcker, och befälhavaren kan dömas.|n ce go
 3 En redare har haft ett undantag för ett utländskt fartyg i inrikes trafik. Det har gått ut, men fartyget gör fyra resor till mellan Luleå och Umeå.|Det krävs ett undantag som gäller.|n na ss
+2 Ett fartyg från Bahamas fraktar cement mellan Slite och Malmö en gång i veckan mot betalning. Redaren har inte frågat om det är tillåtet, och inget medgivande finns.|Inrikes frakt med sådant fartyg kräver medgivande.|et2 na n
 i2 Ett danskt fartyg kör gods mellan två svenska hamnar. Det omfattas av EU-förordningen om rätt till inrikes sjöfart.|EU-reglerna ger fartyget rätt till trafiken.|Trafiken är tillåten.|na go
 i2 Ett fartyg från Panama kommer från Brasilien och lossar allt i Göteborg.|Regeln gäller trafik mellan svenska hamnar.|Resan är internationell.|na go
 ? 2 Vilka kan dömas?|+Befälhavaren|+Redaren|-Kranföraren i hamnen // Hen har inget sådant ansvar.|-Passagerarna // De har inget sådant ansvar.
@@ -315,7 +335,7 @@ i2 Ett fartyg från Panama kommer från Brasilien och lossar allt i Göteborg.|R
 2 Regeringen förbjuder svenska hamnar att ta emot fartyg från en viss stat. Förbudet svarar på att staten har stängt ute svenska fartyg. En hamnchef släpper in ett sådant fartyg och vet om förbudet.|Hamnchefen bryter mot föreskriften.|in na n
 2 En föreskrift enligt lagen kräver tillstånd för att skicka svenska fartyg till en viss stat. En redare glömmer att söka och skickar två fartyg.|Oaktsamhet räcker.|n in na
 3 En exportör får enligt en föreskrift till skydd för svensk sjöfart inte hyra fartyg från en viss stat. Hen låter sitt norska dotterbolag skriva avtalet men bestämmer själv allt och står för kostnaden.|Det är exportören som i verkligheten ingår avtalet.|n BE in
-2 En föreskrift till skydd för svensk sjöfart säger att avtal med vissa utländska rederier måste anmälas. En mäklare skriver tre sådana avtal och hoppar över anmälan.|Föreskriften följs inte.|in na n
+2 En föreskrift till skydd för svensk sjöfart förbjuder företag att boka frakt med fartyg från ett visst land. En grossist bokar ändå tre resor eftersom priset är lågt.|Föreskriften följs inte.|in na n
 i2 En importör hyr ett fartyg från en stat som missgynnar svenska fartyg. Regeringen har inte meddelat någon föreskrift.|Brottet kräver att en föreskrift har meddelats.|Det finns ingen föreskrift att bryta mot.|in na
 ? 2 När får regeringen meddela sådana föreskrifter?|+När svenska fartyg diskrimineras av en annan stat|+När svensk sjöfart kan skadas av en annan stats åtgärder|-När en redare vill ha högre vinst // Det räcker inte.|-När vädret är dåligt // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Även fängelse ingår.|-Fängelse i högst fyra år // Maxstraffet är sex månader.|-Inget straff // Brottet är straffbart.

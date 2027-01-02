@@ -28,6 +28,7 @@ i2 En jägare går över gränsen till grannens mark när hen söker efter ett s
 2 Ett jaktlag skjuter varje höst många fler älgar än det får. Det har pågått i sex år.|Jakten är vanemässig och sker i större omfattning.|jb jg n
 2 En person jagar en lodjurshona med fyrhjuling tills hon inte orkar springa. Sedan skjuter hen henne. Något tillstånd finns inte.|Lodjuret är skyddsvärt, och jakten sker med otillåten motorhjälp.|jb jo n
 3 Två vänner skjuter en kungsörn för att den tar lamm. De har aldrig gjort något liknande förut och har inget tillstånd.|Örnen är särskilt skyddsvärd. En enda gärning kan räcka.|jb n jh
+2 En man sätter ut olagliga saxar i skogen för att ta lodjur. Djuren sitter fast i dagar innan de dör. Han säljer skinnen.|Metoden är plågsam, djuret är skyddat och han tjänar pengar.|jb DJ n
 i2 En man skjuter en varg som just går till attack mot hans hund i hagen. Jaktförordningens villkor för att skydda tamdjur är uppfyllda.|Åtgärden är tillåten enligt de reglerna.|Dödandet är inte olovligt.|jb jo
 ? 2 Vilka omständigheter talar för grovt brott?|+Viltet är hotat eller sällsynt|+Jakten sker vanemässigt|+Metoden är särskilt plågsam|-Jägaren är ensam // Det saknar betydelse.|-Det regnar // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst fyra år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst ett år // Det gäller jaktbrott som inte är grovt.|-Fängelse i lägst fyra år // Fyra år är det högsta straffet.
@@ -37,6 +38,7 @@ i2 En man skjuter en varg som just går till attack mot hans hund i hagen. Jaktf
 2 En kvinna låter en vän förvara två rådjur i sin frys. Vännen viskar att de sköts under förbjuden tid. Utgå från att brottet inte är grovt.|Även förvaring är att ta befattning med viltet.|jb n SY
 2 En handlare får köpa en hel älg för femhundra kronor i mörkret bakom en mack. Säljaren vill inte säga sitt namn. Älgen är skjuten olovligen. Utgå från att brottet inte är grovt.|Köparen har skälig anledning att anta att viltet kommer från jaktbrott.|n HA jb
 3 En son får kött av sin pappa. Sonen har sett pappan skjuta djuret på annans mark utan lov. Han tar emot köttet och äter det. Utgå från att brottet inte är grovt.|Det saknar betydelse att köttet är en gåva.|n jb ST
+2 En kvinna köper älgfärs av en bekant. Han skrattar och säger att älgen sköts från bilen mitt i natten. Hon fyller sin frys. Utgå från att brottet inte är grovt.|Hon vet att djuret är olagligt fällt.|jb HA n
 i2 En person köper rådjurskött av en granne som brukar jaga lagligt. Priset är normalt. Senare visar det sig att djuret sköts olovligen.|Köparen hade ingen skälig anledning att misstänka något.|Köparen visste inte och borde inte ha misstänkt något.|HA jb
 ? 2 Vad krävs för brottet?|+Viltet har åtkommits genom jaktbrott|+Mottagaren vet det eller har skälig anledning att anta det|-Mottagaren har själv skjutit viltet // Då är det jaktbrott.|-Viltet har sålts utomlands // Det krävs inte.
 ? 1 Hur skiljer man jakthäleri från vanligt häleri?|+Det gäller vilt från jaktbrott|-Det gäller bara vapen // Det gäller vilt.|-Det gäller bara tamdjur // Det gäller vilt.|-Det gäller fisk från affären // Det gäller vilt.
@@ -46,6 +48,7 @@ i2 En person köper rådjurskött av en granne som brukar jaga lagligt. Priset �
 2 En slakteriägare tar varje vecka emot älgar från ett jaktlag som hen vet jagar olovligen. Det pågår i tre år.|Befattningen sker vanemässigt och i stor omfattning.|jh gj n
 3 En konservator tar emot en varg som en kund har skjutit utan tillstånd. Hen vet om det och gör en matta av den. Utgå från att miljöbalken inte är tillämplig.|Vargen är skyddsvärd. En enda gång kan räcka.|jh n gj
 3 En händelsevis förbipasserande köpare hämtar tjugo hjortar i en kylbil utan papper. Priset är en tiondel av det vanliga. Hen förstår att de är skjutna olovligen.|Mängden gör brottet grovt.|jh HA n
+2 En grossist betalar två tjuvskyttar för 60 rådjur i månaden. Köttet säljs med falska etiketter till restauranger i tre år.|Det är yrkesmässigt, stort och systematiskt.|jh gj n
 i2 Ett museum tar emot en död björn från Polismyndigheten enligt reglerna. Djuret har dödats genom jaktbrott.|Museet har rätt att ta hand om djuret.|Befattningen är inte obehörig.|jh gj
 ? 2 Vilka omständigheter har särskild betydelse?|+Viltet är hotat eller sällsynt|+Det sker vanemässigt eller i större omfattning|-Köttet är gott // Det saknar betydelse.|-Köparen betalar kontant // Det räknas inte upp i lagen.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst fyra år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst ett år // Det gäller när brottet inte är grovt.|-Fängelse i högst sex månader // Maxstraffet är högre.
@@ -55,6 +58,7 @@ i2 Ett museum tar emot en död björn från Polismyndigheten enligt reglerna. Dj
 2 En jägare träffar en älg i benet. Älgen springer in på grannens jaktområde. Jägaren ringer ingen.|Den som har jakträtten eller marken ska underrättas.|jb DJ n
 2 En skidåkare jagar runt en grupp renkalvar av vilt slag med sin hund lös för att få en rolig film. Det är ingen jakt. Viltet springer tills det är utmattat.|Viltet får inte ofredas eller förföljas.|DJ jb n
 3 En jägare skjuter mot ett vildsvin fast en gård ligger i skottlinjen. Ingen skadas. Hen har rätt att jaga där.|Jakten ska ske så att människor och egendom inte utsätts för fara.|jb VB n
+2 En jägare skadar ett rådjur på kvällen och går hem för att sova. Hen säger till sin fru att det får vara till i morgon.|Skadat vilt måste spåras och avlivas snabbt.|jb n TV
 i2 En bonde skrämmer bort vildsvin från sin egen potatisåker. Skadorna kan inte hindras på något annat bra sätt.|Markinnehavaren får vidta lämpliga åtgärder mot skador.|Åtgärden är tillåten.|jb DJ
 ? 2 Vad ska en jägare göra när vilt har skadats?|+Snarast se till att djuret spåras och avlivas|-Vänta till nästa dag // Det ska ske snarast.|-Ringa försäkringsbolaget // Det är inte kravet.|-Ingenting, om djuret springer // Djuret ska eftersökas.
 ? 2 Vad kan brottet gälla?|+Att störa vilt i onödan|+Att inte ordna eftersök|+Att skrämma vilt från annans jaktområde|-Att jaga utan lov på annans mark // Det är jaktbrott.|-Att köpa olovligt skjutet vilt // Det är jakthäleri.
@@ -75,6 +79,7 @@ i2 Ett barn metar tio minuter i en privat damm utan lov och får inget. Saken ä
 2 En fiskare behåller små torskar som enligt EU-reglerna inte får säljas som människoföda och fiskas riktat. Hen har läst reglerna. Utgå från att brottet inte är grovt.|EU:s regler om fångst ombord har överträtts med uppsåt.|of hn n
 2 En yrkesfiskare ska rapportera sin fångst. Hen skriver medvetet 200 kilo i stället för 900. Utgå från att brottet inte är grovt.|Även uppgiftsskyldigheten i EU:s regler omfattas.|hn OF n
 3 En person har tagit upp nio kräftor som är under minimimåttet. Hen mäter dem aldrig trots att det finns en mätsticka i båten. Utgå från att brottet inte är grovt eller ringa.|Oaktsamhet räcker för brott mot fiskeföreskrifter.|n of gf
+2 En kvinna fiskar gös med tre spön i en sjö där föreskriften tillåter ett. Hon har läst skylten. Utgå från att brottet inte är grovt.|Hon använder fler redskap än reglerna tillåter.|of jb n
 i2 En fiskare får upp en fredad fisk av misstag. Hen släpper genast tillbaka den levande.|Fiskaren gör det som reglerna kräver.|Fångsten behålls inte.|of jb
 ? 2 Vilka regler kan brottet gälla?|+Fredningstider|+Minsta mått på fisk|+EU-regler om att rapportera fångst|-Regler om båtens färg // Den regleras inte där.|-Regler om priset på fiskekort // Det är ingen fiskeföreskrift.
 ? 3 Vilken skuld krävs vid brott mot EU:s fiskeregler?|+Uppsåt eller grov oaktsamhet|-Vanlig oaktsamhet // Den räcker för svenska föreskrifter men inte här.|-Ingen skuld // Det krävs uppsåt eller grov oaktsamhet.|-Bara uppsåt // Även grov oaktsamhet räcker.
@@ -84,6 +89,7 @@ i2 En fiskare får upp en fredad fisk av misstag. Hen släpper genast tillbaka d
 2 En yrkesfiskare har två loggböcker. I den ena står de verkliga fångsterna. Den andra är för myndigheten. Det gäller mycket stora värden.|Brottet är planerat och gäller stora värden.|ff BO n
 3 En man säljer hundratals humrar som han har fångat under förbjuden tid. Han har dolda redskap och tar betalt i kontanter.|Fisket är systematiskt och sker för vinst.|ff hn n
 3 En grupp tömmer ett skyddat vatten på utrotningsnära ålar för att sälja dem utomlands. Frågan gäller fisket.|Arten är skyddsvärd, och fisket är organiserat.|of SU n
+2 Ett rederi trålar varje natt med släckt sändare i ett stängt område för torsk. På fem månader säljs 80 ton svart.|Det är planerat och i mycket stor skala.|ff of n
 i2 En yrkesfiskare fångar stora mängder sill inom sin kvot och rapporterar allt.|Fisket är tillåtet.|Stora mängder är inte brottsligt när reglerna följs.|ff of
 ? 2 Vad kan tala för att brottet är grovt?|+Att det sker i stor omfattning|+Att det är planerat och ger vinst|-Att fisken är liten till växten // Det räcker inte ensamt.|-Att båten är gammal // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i högst två år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst ett år // Det gäller när brottet inte är grovt.|-Fängelse i högst sex år // Maxstraffet är lägre.
@@ -93,6 +99,7 @@ i2 En yrkesfiskare fångar stora mängder sill inom sin kvot och rapporterar all
 2 En fiskhandlare säljer räkor i den högsta kvalitetsklassen. Hen vet att de enligt EU:s normer hör till en lägre klass. Utgå från att ingen sanktionsavgift kan tas ut.|Handelsnormerna om kvalitet har överträtts med uppsåt.|ff BE n
 2 En grossist får flera varningar om att fiskpartierna är för små för att säljas som människoföda. Hen kontrollerar inget och säljer vidare. Utgå från att ingen sanktionsavgift kan tas ut.|Att strunta i varningarna är grovt oaktsamt.|n ff gf
 3 En importör byter ut etiketterna på lådor med sill så att de ser färskare ut än EU:s normer tillåter. Utgå från att ingen sanktionsavgift kan tas ut och att brottsbalken inte är tillämplig.|Normerna för handel med fisk ska följas.|ff SU n
+2 En fiskhandlare märker små havskräftor som ”extra stora” enligt EU:s normer. Hen har vägt dem och vet att det är fel. Utgå från att inget strängare straffbud gäller.|Storleksklassen stämmer inte med handelsnormen.|ff BE n
 i2 En kock köper fisk av fel storleksklass eftersom leverantören har skrivit fel. Kocken kontrollerar som vanligt och kan inte se felet.|Det krävs uppsåt eller grov oaktsamhet.|Kocken har inte varit grovt oaktsam.|ff BE
 i2 En fiskhandlare säljer fisk i fel klass. Myndigheten kan ta ut en sanktionsavgift för samma sak.|Straff döms inte ut när gärningen kan ge sanktionsavgift.|Överträdelsen hanteras med avgift.|ff BE
 ? 2 Vad gäller reglerna?|+Kvalitet och andra krav vid handel med fiskprodukter|-Vem som får fiska i en sjö // Det regleras i fiskelagen.|-Båtens hastighet // Den regleras på annat håll.|-Jakt på säl // Den regleras på annat håll.
@@ -103,6 +110,7 @@ i2 En fiskhandlare säljer fisk i fel klass. Myndigheten kan ta ut en sanktionsa
 1 En butik säljer väskor av sälskinn till turister. Ägaren vet att inget undantag i EU-förordningen gäller.|Sälprodukter får bara säljas när ett undantag gäller.|BE jh n
 2 En designer syr stövlar av säl och säljer dem på en marknad. Hen har fått en skriftlig varning men slänger den oläst. Inget undantag gäller.|Att strunta i varningen är grovt oaktsamt.|n jb pk
 3 En säljare skriver att skinnet kommer från undantagen jakt. Hen har hittat på det för att kunna sälja. Frågan gäller försäljningen av sälprodukterna.|Undantaget gäller inte när uppgiften är falsk.|BE n SU
+2 En souvenirbutik på en färja säljer nyckelringar av sälskinn. Personalen har fått veta att undantagen i EU-förordningen inte gäller.|Sådana produkter får inte säljas.|BE jh n
 i2 En kvinna säljer sälskinn som uppfyller EU-förordningens undantag och har rätt intyg.|Undantaget gäller.|Försäljningen är tillåten.|jh SU
 i2 En man ärver en gammal sälskinnspäls och ger den till sin syster.|Brottet gäller att saluföra produkter.|Pälsen säljs inte.|jh pk
 ? 2 Vad förbjuder bestämmelsen?|+Att saluföra sälprodukter i strid med EU-förordningen|-Att titta på sälar // Det är tillåtet.|-Att äga en gammal päls // Det är inte att saluföra.|-Att måla en säl // Det är tillåtet.
@@ -146,6 +154,7 @@ i2 En hundägare är en timme sen med kvällsmaten. Hunden mår bra.|En ringa g�
 2 En man har ett sexuellt umgänge med en häst i ett stall. Hästen får inga skador.|Det krävs ingen skada eller något lidande.|DJ ds n
 2 En person genomför en sexuell handling med sin egen hund. Hen säger att hunden inte protesterade.|Det saknar betydelse att djuret är personens eget.|n DJ EF
 3 En person betalar en annan för att utföra en sexuell handling med ett får. Frågan gäller den som utför handlingen.|Betalningen ändrar inte att handlingen är förbjuden.|DJ n ks
+2 En man filmar sig själv när han har sex med en get på en gård. Djuret verkar oskadat.|Sådana handlingar med djur är alltid förbjudna.|DJ ds n
 i2 En veterinär undersöker en ko invändigt inför kalvningen.|Undersökningen är medicinsk.|Det är ingen sexuell handling.|DJ ov
 i2 En uppfödare hjälper till när en hingst ska betäcka ett sto. Det sker enligt vanliga metoder för avel.|Åtgärden gäller avel.|Det är ingen sexuell handling i lagens mening.|DJ hu
 ? 2 Måste djuret ha lidit?|+Nej|-Ja, svårt // Något lidande krävs inte.|-Ja, minst en dag // Något lidande krävs inte.|-Ja, annars är det fritt fram // Handlingen är förbjuden ändå.
@@ -156,6 +165,7 @@ i2 En uppfödare hjälper till när en hingst ska betäcka ett sto. Det sker enl
 2 En slaktare kontrollerar inte att grisarna är bedövade innan hen börjar. Flera är vid medvetande. Utgå från att det inte är djurplågeri.|Djur ska vara bedövade enligt reglerna. Oaktsamhet räcker.|n fs ds
 2 En djurhållare på en omlastningsplats låter får stå utan skydd och vatten mellan två transporter. Det strider mot EU:s transportregler. Utgå från att det inte är djurplågeri.|Även den som håller djuren på platsen har ansvar.|ds fs n
 3 En chaufför kör kycklingar genom en natt med trasig fläkt. Hen såg varningslampan men tänkte att det nog gick bra. Temperaturen blir för hög enligt EU:s regler. Utgå från att det inte är djurplågeri.|Oaktsamhet räcker.|n zo DJ
+2 En chaufför kör hästar i 30 timmar utan stopp från Rumänien. EU-reglerna kräver vila och vatten. Utgå från att inget strängare straffbud gäller.|Reglerna om vila vid transport följs inte.|fs DJ n
 i2 En familj kör sin katt till veterinären i en bur i bilen.|EU:s transportregler gäller transporter i ekonomisk verksamhet.|Resan är privat.|fs ds
 ? 2 Vad gäller bestämmelsen?|+Transport av djur enligt EU:s regler|+Avlivning av djur enligt EU:s regler|-Hundars utbildning // Den regleras inte där.|-Försäljning av leksaker till djur // Den regleras inte där.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst två år|-Bara böter // Även fängelse ingår.|-Fängelse i högst fyra år // Maxstraffet är två år.|-Fängelse i lägst ett år // Det finns inget sådant minimum.
@@ -165,6 +175,7 @@ i2 En familj kör sin katt till veterinären i en bur i bilen.|EU:s transportreg
 2 En bonde släpper inte ut sina kor på bete så många dagar som föreskrifterna kräver. Hen räknade fel.|Oaktsamhet räcker.|n ds tr
 2 En zoobutik för inga anteckningar om sina djur, fast en föreskrift med stöd av djurskyddslagen kräver det.|Även sådana krav i föreskrifter är straffbelagda.|pr n ds
 3 En kycklinguppfödare har några fler djur per kvadratmeter än föreskrifterna tillåter. Hen tycker att gränsen är onödig. Avvikelsen är inte ringa.|Den egna åsikten om regeln saknar betydelse.|n ds ze
+2 En ägare av ett ridläger har boxar med lägre tak än föreskrifterna tillåter. Hästarna är pigga, och ägaren tycker att det räcker.|Måtten i föreskrifterna måste följas.|ds DJ n
 i2 En hundägare har en hundkoja som är större än föreskrifterna kräver.|Minimimåtten är uppfyllda.|Ingen föreskrift har överträtts.|ds DJ
 ? 2 Vad skiljer brottet från brott mot djurskyddslagens grundkrav?|+Det gäller mer detaljerade föreskrifter|-Det ger fängelse i minst ett år // Skalan är bara böter.|-Det gäller bara vilda djur // Det gäller djur som lagen omfattar.|-Det kräver att djuret dör // Det krävs inte.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst två år // Det gäller brott mot grundkraven.|-Fängelse i högst ett år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
@@ -175,6 +186,7 @@ i2 En hundägare har en hundkoja som är större än föreskrifterna kräver.|Mi
 2 En man med hundförbud passar sin dotters hund över en helg. Det är bara två dagar.|Förbudet gäller att ha hand om hund, även en kort tid.|n ds fl
 2 En man har hundförbud i tre år. Efter två år tror han att tiden har gått ut och skaffar en hund. Han har inte kontrollerat beslutet, som ligger framför honom i hallen. Han har misstänkt att det fortfarande gäller men bryr sig inte.|Han är likgiltig för att förbudet gäller. Det räcker för uppsåt.|n fl ds
 3 En kvinna med hundförbud skriver hunden på sin kusin. Det är hon själv som äter, sover och går ut med hunden varje dag.|Det är den som har hand om hunden som räknas, inte namnet i registret.|n fl OI
+2 En man med hundförbud hämtar en gatuhund från Spanien och säger att den ”bara bor här tills vidare”.|Han får inte ha hand om någon hund.|ds fl n
 i2 En man med hundförbud hälsar på en vän som har hund. Vännen har hela tiden hand om hunden.|Mannen har inte hand om hunden.|Att vara i närheten av en hund räcker inte.|fl ds
 ? 2 När kan hundförbud beslutas?|+När någon allvarligt brister i tillsynen över en hund|-När någon saknar trädgård // Det räcker inte.|-När hunden är stor // Det räcker inte.|-När grannen inte tycker om hundar // Det räcker inte.
 ? 1 Vilken myndighet beslutar om hundförbud?|+Länsstyrelsen|-Kommunens bibliotek // Det är länsstyrelsen.|-Skatteverket // Det är länsstyrelsen.|-Djuraffären // Det är länsstyrelsen.
@@ -183,6 +195,7 @@ i2 En man med hundförbud hälsar på en vän som har hund. Vännen har hela tid
 1 Länsstyrelsen har förelagt en man att alltid hålla sin hund kopplad. Inget vite är utsatt. Han släpper den lös i parken.|Han följer inte föreläggandet.|hf ds n
 2 En kvinna har förelagts att ha munkorg på hunden. Inget vite är utsatt. Hon glömmer den en dag när hunden leker med barn.|Oaktsamhet räcker.|n hf VK
 3 En hundägare följer ett föreläggande på dagen men inte på kvällen, eftersom hen tror att ingen ser. Inget vite är utsatt.|Föreläggandet gäller hela tiden.|hf n OO
+2 En ägare ska enligt ett föreläggande utan vite ha ett högre staket kring sina hundar. Hen bygger hälften och låter dem springa ut genom resten.|Föreläggandet måste följas helt.|hf ds n
 i2 En hundägare bryter mot ett föreläggande som är förenat med vite. Frågan gäller samma gärning.|Den som har överträtt ett vitesföreläggande döms inte för samma gärning.|Vitet tillämpas i stället.|hf ds
 i2 En hund skäller på en brevbärare. Ägaren har inte fått något föreläggande och håller hunden i koppel.|Det finns inget föreläggande att bryta mot.|Ägaren har kontroll över hunden.|hf ds
 ? 2 Hur skiljer sig ett föreläggande från ett hundförbud?|+Föreläggandet säger hur hunden ska skötas, förbudet hindrar personen från att ha hand om hund|-Det är samma sak // De är två olika beslut.|-Föreläggandet gäller bara katter // Det gäller hundar.|-Förbudet gäller bara på natten // Det gäller hela tiden.
@@ -194,6 +207,7 @@ i2 En hund skäller på en brevbärare. Ägaren har inte fått något förelägg
 2 En veterinär har begränsad behörighet och får bara arbeta på ett visst djursjukhus. Hen öppnar en egen klinik.|Hen bryter mot villkoren för sin behörighet.|ti n fb
 2 En tidigare veterinär skriver ut behandlingar åt hästägare och tar betalt med foder. Behörigheten har upphört.|Ersättningen behöver inte vara pengar.|n DJ fb
 3 En veterinär får sin legitimation återkallad. Hen låter kunderna betala till sin makes firma och fortsätter att arbeta som förut.|Betalningsvägen ändrar inte att hen arbetar mot ersättning.|BE n ti
+2 En veterinär från ett annat land fick arbeta här tillfälligt. Behörigheten har upphört, men hen fortsätter att kastrera katter för 500 kronor styck.|Hen utövar yrket mot betalning utan behörighet.|fb ti n
 i2 En tidigare veterinär utan legitimation lindar sin egen hunds tass.|Brottet kräver att yrket utövas mot ersättning.|Det är vård av det egna djuret utan betalning.|fb ti
 ? 2 Vem kan begå brottet?|+En veterinär vars behörighet har upphört|+En veterinär med begränsad behörighet som bryter mot villkoren|-En kattägare som aldrig varit veterinär // För andra finns andra regler.|-En djuraffär som säljer mat // Den utövar inte yrket.
 ? 1 Vad krävs utöver att behörigheten saknas?|+Att arbetet sker mot ersättning|-Att ett djur dör // Det krävs inte.|-Att det sker på natten // Det krävs inte.|-Att det sker utomlands // Det krävs inte.
@@ -203,6 +217,7 @@ i2 En tidigare veterinär utan legitimation lindar sin egen hunds tass.|Brottet 
 2 En kvinna kallar sig legitimerad hundterapeut på sin klinik. Hon har ingen legitimation.|Ordet legitimerad är skyddat i verksamheten.|fb ov n
 2 En anställd på en djurklinik kallar sig djursjukskötare. Hen har gått en kort kurs och saknar legitimation.|Djursjukskötare är en skyddad yrkestitel.|FS ov n
 3 En person skriver Vet.specialist på sin djurklinik. Hen saknar legitimation och vet att kunder blandar ihop titeln med veterinär.|Även en titel som kan förväxlas med en skyddad är förbjuden.|n BE fb
+2 En ekonom öppnar en klinik för hundar med ont i ryggen. På dörren står det ”leg. veterinär”.|Titeln är skyddad och kräver legitimation.|ov fb n
 i2 En legitimerad veterinär skriver sin titel på dörren till kliniken.|Hen har rätt till titeln.|Titeln används av rätt person.|ov fb
 ? 2 Vilka titlar är skyddade inom djursjukvården?|+Veterinär|+Djursjukskötare|-Hundägare // Det är ingen skyddad titel.|-Djurvän // Det är ingen skyddad titel.
 ? 2 Vad gäller för titlar som liknar de skyddade?|+De får inte användas om de kan förväxlas med en skyddad titel|-De är alltid tillåtna // Risken för förväxling räcker.|-De kräver bara lov av en kund // Kunden kan inte ge lov.|-De är tillåtna på nätet // Reglerna gäller även där.
@@ -212,6 +227,7 @@ i2 En legitimerad veterinär skriver sin titel på dörren till kliniken.|Hen ha
 2 En hästmassör ger sina kunders hästar sprutor mot smärta. Hen tillhör inte djurhälsopersonalen och vet inte att det är förbjudet.|Injektioner är förbjudna, och oaktsamhet räcker.|n ov ds
 2 En kvinna säljer örtkurer. Hon råder en kund att vänta med veterinär fast katten har hög feber. Katten blir svårt sjuk.|Dröjsmål med veterinärvård orsakar skada som inte är ringa.|BE ov n
 3 En hundfrisör utan annan utbildning drar ut en lös tand på en hund med en tång mot betalning. Det var inte bråttom. Hunden får mycket ont.|Behandlingen orsakar ett lidande som inte är obetydligt.|ds n ti
+2 En uppfödare utan vårdutbildning syr ihop sår på andras hundar för 300 kronor. Hen gör det ofta och vet att det är veterinärarbete.|Bara djurhälsopersonal får göra det yrkesmässigt.|ov DJ n
 i2 En hundtränare stoppar en kraftig blödning på en kunds hund med ett hårt förband i väntan på veterinär.|Brådskande åtgärder för att rädda djuret är tillåtna.|Åtgärden är akut hjälp.|ov ds
 ? 2 Vad är förbjudet för den som inte tillhör djurhälsopersonalen och arbetar yrkesmässigt?|+Operationer|+Injektioner|+Behandling under allmän bedövning|-Att borsta en hund // Det är tillåtet.|-Att sälja hundmat // Det är tillåtet.
 ? 3 Räcker det som ursäkt att personen saknade kunskap för att förstå faran?|+Nej|-Ja, alltid // Lagen säger att det inte befriar från ansvar.|-Ja, om hen är ung // Lagen gör inget sådant undantag.|-Ja, om kunden visste det // Lagen gör inget sådant undantag.
@@ -222,6 +238,7 @@ i2 En hundtränare stoppar en kraftig blödning på en kunds hund med ett hårt 
 2 En gård är spärrförklarad på grund av misstänkt mul- och klövsjuka. En släkting åker dit för att hämta en kalv och har läst skylten.|Det är förbjudet att besöka eller hämta djur från ett spärrat område.|OB in n
 2 En mjölkbil kör in i ett område med transportförbud på grund av en epizootisk sjukdom. Chauffören har fått information men läste den inte.|Oaktsamhet räcker.|n zo fg
 3 En grisbonde anmäler sin misstanke om svinpest men låter under tiden barn från en skola klappa grisarna.|Djurhållaren ska också begränsa smittan tills veterinären har gett besked.|n GI zo
+2 En fårbonde ser blåsor i munnen på sina djur och läser att det kan vara mul- och klövsjuka. Hen säljer ändå tio lamm samma dag och ringer ingen.|En misstanke måste anmälas genast.|zo ds n
 i2 En fårägare har ett får med en bruten fot. Hen ringer inte någon myndighet.|En bruten fot är ingen epizootisk sjukdom.|Det finns ingen misstanke om smitta.|zo ds
 ? 2 Vad ska den göra som misstänker en epizootisk sjukdom?|+Genast anmäla det till en veterinär|+Begränsa smittan så gott det går|-Sälja djuren snabbt // Det sprider smittan.|-Vänta till nästa årliga besök // Anmälan ska göras genast.
 ? 1 Vad innebär en spärrförklaring?|+Förbud mot att till exempel besöka området eller transportera djur|-Att alla djur får gå fritt // Det är tvärtom.|-Att gården ska säljas // Det är inte innebörden.|-Att priset på mjölk höjs // Det är inte innebörden.
@@ -232,6 +249,7 @@ i2 En fårägare har ett får med en bruten fot. Hen ringer inte någon myndighe
 2 En ägghandlare ska enligt svenska föreskrifter låta undersöka sina höns. Hen hoppar över undersökningen ett år och säger att hen glömde.|Oaktsamhet räcker.|n ze ep
 2 En kalvuppfödare ljuger för Jordbruksverket om var de salmonellasmittade kalvarna kommer ifrån. Lagen kräver riktiga uppgifter.|Även oriktiga uppgifter är straffbara.|BF pr n
 3 En gård är spärrad på grund av salmonella. Bonden säljer halm därifrån trots att beslutet också gäller material som kan sprida smitta.|Beslut kan gälla material och inte bara djur.|n ep MJ
+2 En bonde har fått ett beslut om att inte ta emot besök på grund av salmonella. Hen håller ändå öppen gård för barnfamiljer på söndagen.|Beslutet om smittan följs inte.|ep ds n
 i2 En hobbyodlare har tre friska höns. Inga föreskrifter eller beslut kräver någon undersökning av dem.|Det finns ingen skyldighet.|Ingen föreskrift eller inget beslut har överträtts.|ep ds
 ? 1 Vad är en zoonos?|+En sjukdom som kan smitta mellan djur och människor|-En sjukdom som bara drabbar växter // Den gäller djur och människor.|-Ett foder för höns // Det är en sjukdom.|-En typ av transport // Det är en sjukdom.
 ? 2 Vilket är ett exempel på en zoonos?|+Salmonella|-Brutet ben // Det är en skada.|-Solbränna // Det är ingen sjukdom som smittar.|-Tandsten // Det smittar inte mellan djur och människor.
@@ -241,6 +259,7 @@ i2 En hobbyodlare har tre friska höns. Inga föreskrifter eller beslut kräver 
 2 En äggproducent säljer ägg från en flock trots att en EU-förordning om salmonella förbjuder det. Producenten hade glömt att läsa provsvaret.|Oaktsamhet räcker.|n zo BE
 3 En kalkonuppfödare skickar prov till ett laboratorium som inte uppfyller EU-reglernas krav. Hen gör det för att det är billigare.|Även villkoren för proven ska följas.|zo pr n
 3 En grossist lämnar inte de uppgifter om flockar och prov som en EU-förordning om zoonoser kräver. Saken är inte ringa.|Uppgiftsskyldighet i EU-reglerna omfattas.|n zo ga
+2 En hönsgård hoppar över vartannat prov för salmonella, fast en EU-förordning anger hur ofta de ska tas. Chefen tycker att det är dyrt.|Proverna måste tas så ofta som EU-regeln säger.|zo ep n
 i2 Ett prov kommer bort hos posten. Uppfödaren tar ett nytt samma dag som hen får veta det.|Uppfödaren har gjort det som krävs.|Det finns varken uppsåt eller oaktsamhet.|zo ep
 ? 2 Vad skiljer brottet från det andra brottet i zoonoslagen?|+Regeln som bryts står i en EU-förordning|-Det gäller bara katter // Det gäller djur som EU-reglerna omfattar.|-Det ger aldrig fängelse // Fängelse i högst ett år är möjligt.|-Det kräver att någon blir sjuk // Det krävs inte.
 ? 2 Vad gäller i ringa fall?|+Det döms inte till ansvar|-Det blir alltid fängelse // Ringa fall är fria från ansvar.|-Det blir alltid böter // Ringa fall är fria från ansvar.|-Djuren tas alltid över av staten // Det är ingen följd enligt bestämmelsen.
@@ -251,6 +270,7 @@ i2 Ett prov kommer bort hos posten. Uppfödaren tar ett nytt samma dag som hen f
 2 En bonde ska låta ta blodprov på sina kor enligt ett beslut. Hen kör iväg djuren till en annan hage när provtagaren kommer.|Hen bryter med uppsåt mot beslutet om provtagning.|HF ep n
 3 En hästägare rapporterar inte att hästen har flyttats till ett nytt stall. Reglerna kräver det, och hen har fått tre brev om saken.|Att strunta i breven är grovt oaktsamt.|n in ds
 3 En uppfödare byter öronmärken mellan två kalvar för att den ena ska kunna säljas dyrare. Frågan gäller märkningen.|Märkningen strider medvetet mot reglerna.|BE hu n
+2 En grisbonde får besök för provtagning enligt ett beslut. Hen låser stallet och säger att nyckeln är borta.|Ägaren måste låta proverna tas.|ds hu n
 i2 En kalv tappar sitt öronmärke i ett staket. Bonden beställer genast ett nytt.|Det krävs uppsåt eller grov oaktsamhet.|Bonden rättar felet direkt.|ds hu
 ? 2 Vilken skuld krävs?|+Uppsåt eller grov oaktsamhet|-Vanlig oaktsamhet // Den måste vara grov.|-Ingen skuld // Uppsåt eller grov oaktsamhet krävs.|-Bara uppsåt // Även grov oaktsamhet räcker.
 ? 1 Varför märks och registreras djur?|+För att smitta ska kunna spåras|-För att djuren ska bli finare // Det är inte syftet.|-För att höja priset på foder // Det är inte syftet.|-För att djuren ska växa fortare // Det är inte syftet.
@@ -260,6 +280,7 @@ i2 En kalv tappar sitt öronmärke i ett staket. Bonden beställer genast ett ny
 2 En firma säljer hingstsperma till hästägare. Den följer inte Jordbruksverkets föreskrifter om seminverksamhet, och ägaren vet om det.|Föreskrifter om seminverksamhet ska följas.|ov pr n
 2 En seminör får flera skriftliga varningar om att hen inte dokumenterar insemineringarna som föreskrifterna kräver. Hen fortsätter på samma sätt.|Att strunta i varningarna är minst grovt oaktsamt.|n ga pr
 3 En uppfödare använder en tjur för avel trots att en föreskrift enligt husdjurskontrollagen förbjuder det. Tjuren har en känd ärftlig defekt.|Föreskrifter om avel ska följas.|ds DJ n
+2 Ett företag säljer sperma från tjurar utan de hälsoprov som Jordbruksverkets föreskrifter kräver. Chefen känner till kravet.|Föreskrifterna för seminverksamhet följs inte.|ov pr n
 i2 En kvinna låter sin katt få ungar. Ingen föreskrift enligt husdjurskontrollagen gäller för det.|Det finns ingen föreskrift att bryta mot.|Hon driver ingen verksamhet som omfattas.|ds pr
 i2 En seminör gör ett enda skrivfel i en journal. Felet är vanlig oaktsamhet och rättas.|Det krävs uppsåt eller grov oaktsamhet.|Felet är inte grovt.|pr ga
 ? 2 Vilken verksamhet kan omfattas?|+Seminverksamhet|+Avel med husdjur|-Jakt på vilt // Den regleras i jaktlagen.|-Fiske // Det regleras i fiskelagen.
@@ -271,6 +292,7 @@ i2 En seminör gör ett enda skrivfel i en journal. Felet är vanlig oaktsamhet 
 2 En tillsynsman beslutar att smittade kupor ska brännas. Biodlaren gömmer två av dem i skogen.|Beslutet om bekämpning ska följas.|OB ep n
 2 En biodlare säljer begagnade kupor från ett område där det är förbjudet att föra ut dem. Hen har inte läst beslutet.|Oaktsamhet räcker.|n zo MJ
 3 En markägare vägrar att släppa in tillsynsmannen som ska undersöka gamla kupor för smitta.|Den som har marken ska ge tillträde för undersökningen.|HF n ep
+2 En biodlare får besked om att inte flytta sina kupor på grund av kvalster. Hen kör dem till ett rapsfält i nästa kommun.|Beslutet mot smittan följs inte.|ep ds n
 i2 En biodlare förlorar ett bisamhälle i vinterkylan. Det finns inga tecken på sjukdom.|Det finns ingen anledning att misstänka en bisjukdom.|Det finns ingen skyldighet att anmäla.|ep ds
 ? 2 Vad ska en biodlare göra vid misstanke om en anmälningspliktig bisjukdom?|+Genast anmäla det|-Flytta bina långt bort // Det kan sprida smittan.|-Sälja honungen snabbt // Det kan sprida smittan.|-Vänta ett år // Anmälan ska göras genast.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst ett år // Skalan är bara böter.|-Fängelse i högst två år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
@@ -280,6 +302,7 @@ i2 En biodlare förlorar ett bisamhälle i vinterkylan. Det finns inga tecken p�
 2 En hundhandlare tar regelbundet in valpar från Ungern. Hen har inte registrerat sig, vilket Jordbruksverkets föreskrifter kräver. Ingen smugglingsbestämmelse gäller.|Skyldigheten att registrera sig har inte följts.|SU ut n
 2 En importör av får följer inte föreskriften om att hålla nya djur för sig själva i 30 dagar. Hen hade inte läst reglerna. Ingen smugglingsbestämmelse gäller.|Oaktsamhet räcker.|n ep pr
 3 En ridskola tar in hö från ett land där det krävs ett särskilt villkor enligt föreskrifterna. Ridskolan följer inte villkoret. Ingen smugglingsbestämmelse gäller.|Även hö och halm kan omfattas.|n SU ut
+2 En kvinna tar in sex katter från Ukraina till sin firma. Föreskrifterna kräver hälsointyg och anmälan, men hon gör varken det ena eller det andra.|Villkoren för införsel följs inte.|SU ut n
 i2 En familj tar med sin hund från Finland. Den har pass, vaccination och chip som reglerna kräver, och föreskrifterna är följda.|Alla krav är uppfyllda.|Ingen föreskrift har överträtts.|SU ut
 i2 En kvinna smugglar in en orm gömd i en kudde. Frågan gäller bara brottet mot införselförordningens föreskrifter. Gärningen är straffbar enligt smugglingslagen, och hon döms för det.|Förordningen tillämpas inte när smugglingslagen gäller.|Smugglingslagen går före.|ut pr
 ? 2 Vad kan föreskrifterna gälla?|+Införsel av djur|+Införsel av djurprodukter|+Införsel av hö och halm|-Införsel av mobiltelefoner // De har inget med djur att göra.|-Införsel av möbler // De har inget med djur att göra.
@@ -290,6 +313,7 @@ i2 En kvinna smugglar in en orm gömd i en kudde. Frågan gäller bara brottet m
 2 En bonde säljer kalvar till Polen. Hen har inte låtit någon officiell veterinär besikta dem, fast föreskrifterna kräver det. Ingen smugglingsbestämmelse gäller.|Besiktning är ett villkor för utförseln.|in ep n
 2 En exportör av hästar saknar de intyg om friskhet som föreskrifterna kräver. Hen trodde att köparen ordnade dem. Ingen smugglingsbestämmelse gäller.|Oaktsamhet räcker.|n SU in
 3 En djurhandlare köper grisar för export på fem gårdar samma dag. Hen byter inte stövlar mellan gårdarna som föreskrifterna kräver. Ingen gris är sjuk.|Smittskyddsåtgärderna gäller även när djuren verkar friska.|ep n zo
+2 En handlare kör får till Nederländerna. Enligt föreskrifterna ska de vila på en godkänd plats före resan. Hen hoppar över det.|Villkoren för utförsel följs inte.|in ep n
 i2 En familj tar med sin katt på semester till Danmark med rätt handlingar.|Kraven är uppfyllda.|Ingen föreskrift har överträtts.|in SU
 i2 En bonde säljer kor till en granne i samma kommun.|Djuren förs inte ut ur landet.|Föreskrifterna om utförsel gäller inte.|in ep
 ? 2 Vilka villkor kan föreskrifterna ställa?|+Intyg om sjukdomsfrihet|+Besiktning av veterinär|+Märkning av djuren|-Att djuren är vita // Färgen saknar betydelse.|-Att köparen är gift // Det saknar betydelse.
@@ -300,6 +324,7 @@ i2 En bonde säljer kor till en granne i samma kommun.|Djuren förs inte ut ur l
 1 En man säljer mattor av kattskinn på nätet. Han vet vad de är gjorda av.|Päls av katt får inte säljas på marknaden.|sa DJ n
 2 En klädbutik köper billiga mössor med pälsboll. Inköparen frågar inte vad pälsen är, fast etiketten är konstig. Det är hundpäls.|I näringsverksamhet räcker oaktsamhet.|n BE sa
 3 En importör vet att ett parti handskar innehåller hundpäls. Hen säljer det vidare till andra företag men inte till konsumenter.|Även försäljning mellan företag är att släppa ut på marknaden.|n SU sa
+2 En säljare på en marknad har halsdukar av mjuk päls. Hen har fått ett mejl om att det är katt men låter dem hänga kvar.|Päls av katt och hund får inte säljas.|sa DJ n
 i2 En privatperson säljer sin gamla jacka på nätet. Hen vet inte att kragen är av hundpäls.|En privatperson måste ha uppsåt.|Hen kände inte till vad kragen var gjord av.|BE sa
 i2 En butik säljer jackor med rävpäls.|Förbudet gäller päls av katt och hund.|Räv omfattas inte.|DJ sa
 ? 2 För vem räcker oaktsamhet?|+Den som säljer i näringsverksamhet|-Alla privatpersoner // För dem krävs uppsåt.|-Ingen // Det räcker för näringsidkare.|-Bara den som köper // Brottet gäller den som släpper ut varan.
@@ -310,6 +335,7 @@ i2 En butik säljer jackor med rävpäls.|Förbudet gäller päls av katt och hu
 2 En grisuppfödare har tio galtar men uppger med avsikt två till Statistiska centralbyrån i sin månadsuppgift. Utgå från att inget brott i brottsbalken är begånget.|Uppgiften till statistiken är medvetet oriktig.|pr OF n
 2 En galtägare fyller i siffror på måfå varje månad utan att titta i sin journal. De är helt fel. Utgå från att inget brott i brottsbalken är begånget.|Att gissa varje månad är grovt oaktsamt.|n hu BF
 3 En uppfödare låter sin son lämna uppgifter om galtarna. Uppfödaren säger åt honom att skriva för låga tal, och sonen gör det med vilja. Frågan gäller sonen. Utgå från att inget brott i brottsbalken är begånget.|Den som lämnar den oriktiga uppgiften kan dömas.|n pr OF
+2 En grisbonde får frågan om hur många galtar som har betäckt den månaden. Hen skriver noll för att slippa fler frågor, fast det var fyra.|Uppgiften till statistiken är medvetet fel.|pr OF n
 i2 En galtägare skriver 12 i stället för 13 betäckta suggor efter ett litet räknefel.|Det krävs uppsåt eller grov oaktsamhet.|Felet är varken medvetet eller grovt.|pr OF
 i2 En djurhållare med bara höns lämnar ingen uppgift om galtar.|Skyldigheten gäller den som har galt för betäckning.|Hen har inga galtar.|pr hu
 ? 2 Vem ska lämna uppgifter?|+Den som har en galt som används för betäckning|-Alla som äter fläsk // Skyldigheten gäller galtägaren.|-Alla hundägare // Skyldigheten gäller galtägaren.|-Slakteriets kunder // Skyldigheten gäller galtägaren.

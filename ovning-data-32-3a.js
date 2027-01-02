@@ -43,6 +43,7 @@ i2 Ett publikt aktiebolag annonserar om att köpa nya aktier.|Förbudet gäller 
 2 En journalist vill läsa aktieboken i ett aktiebolag. Styrelsen säger att den är privat, fast var och en har rätt att se den.|Aktieboken ska hållas tillgänglig.|BT em n
 2 En ensam ägare till ett aktiebolag har inte tänkt på att det behövs en aktiebok.|Kravet gäller även med en enda ägare. Oaktsamhet räcker.|n st BO
 3 Ett aktiebolag har sin aktiebok i en dator som gick sönder för två år sedan. Styrelsen har inte gjort någon ny och kan inte visa den.|Styrelsen måste se till att aktieboken finns och kan visas.|n lf BO
+2 Ett aktiebolag får en ny delägare i januari. Styrelsen säger att aktieboken bara uppdateras vid jul och låter den gamla ägaren stå kvar.|Aktieboken ska föras in utan dröjsmål.|BO lf n
 i2 Ett aktiebolag visar sin aktiebok för en granne som vill läsa den.|Aktieboken är tillgänglig.|Bolaget gör det som krävs.|BT em
 ? 1 Vad står i aktieboken?|+Vilka som äger aktierna|-Bolagets alla inköp // De finns i bokföringen.|-De anställdas löner // De finns inte där.|-Kundernas adresser // De finns inte där.
 ? 2 Vem får läsa den?|+Var och en som vill|-Bara polisen // Aktieboken är öppen.|-Bara aktieägarna // Aktieboken är öppen.|-Ingen utanför styrelsen // Aktieboken är öppen.
@@ -52,6 +53,7 @@ i2 Ett aktiebolag visar sin aktiebok för en granne som vill läsa den.|Aktiebok
 2 En ordförande i ett aktiebolag låter styrelsen besluta om att sälja en fabrik. Två ledamöter får med avsikt inget veta.|Alla ledamöter ska så långt det går få delta i ärendet.|TH am n
 2 En ledamot i ett aktiebolag är sjuk. Ordföranden glömmer att kalla suppleanten, och styrelsen beslutar ändå.|Suppleanten ska få chansen att delta. Oaktsamhet räcker.|n es am
 3 Styrelsen i ett aktiebolag fattar ett stort beslut. En ledamot får handlingarna fem minuter före mötet, på ett språk hen inte kan. Ordföranden vet det.|Alla ska ha ett tillfredsställande underlag för beslutet.|n TH lf
+2 En ordförande i ett aktiebolag är osams med en ledamot. Hen byter plats för mötet en kvart innan och säger inget till ledamoten.|Alla ledamöter måste få chans att delta.|es TH n
 i2 En ledamot i ett aktiebolag blir kallad till mötet och får alla papper men väljer att resa bort.|Ledamoten fick tillfälle att delta.|Ordföranden har följt reglerna.|es am
 ? 1 När måste styrelsen alltid kallas?|+När en styrelseledamot begär det|+När VD begär det|-När en kund begär det // Kunden har ingen sådan rätt.|-När en granne begär det // Grannen har ingen sådan rätt.
 ? 2 Vilken skuld krävs?|+Uppsåt eller oaktsamhet|-Bara uppsåt // Även oaktsamhet räcker.|-Bara grov oaktsamhet // Vanlig oaktsamhet räcker.|-Ingen skuld // Uppsåt eller oaktsamhet krävs.
@@ -111,6 +113,7 @@ i2 En vanlig medlem i en ekonomisk förening begär ett styrelsemöte. Ordföran
 2 En man tar emot pengar för att bli ordförande i en ekonomisk förening som han inte bryr sig om. Den som styr vill vara dold.|Mannen tar uppdraget utan att tänka delta, och det döljer vem som styr.|am ID n
 2 En kvinna styr en ekonomisk förening i det dolda. Hon låter stämman välja två personer som hon vet aldrig ska delta. Frågan gäller kvinnan.|Den som medverkar till valet kan dömas.|am n TH
 3 En person blir VD i en ekonomisk förening mot betalning. Hen skriver under papper utan att läsa och vet att någon annan vill dölja sitt styre.|Även den som är VD bara till namnet omfattas.|n am BO
+2 En student får 5 000 kronor för att stå som ledamot i en ekonomisk förening. Hen har aldrig träffat de andra och vet att en annan man styr allt.|Studenten är bara ledamot på papperet.|am ID n
 i2 En person väljs in i en ekonomisk förenings styrelse och deltar i varje möte.|Personen deltar i arbetet.|Uppdraget är verkligt.|am sm
 i2 En man får på grund av ett skrivfel sitt namn registrerat i en ekonomisk förenings styrelse. Han vet inget om det.|Mannen har inte tagit något uppdrag med uppsåt.|Han vet inte om det.|am ID
 ? 2 Vad krävs av den som tar uppdraget?|+Att hen inte tänker ta del i arbetet|+Att åtgärden kan dölja vem som styr|-Att hen är över 65 år // Åldern saknar betydelse.|-Att hen äger ett hus // Det saknar betydelse.
@@ -122,6 +125,7 @@ i2 En man får på grund av ett skrivfel sitt namn registrerat i en ekonomisk f�
 2 En kvinna med näringsförbud är VD för ett bygge i ett halvår. Hon säger att hon bara hjälper sin syster. Utgå från att brottet inte är ringa.|Den som har näringsförbud får inte vara VD.|n am kn
 2 En man med tillfälligt näringsförbud köper upp och säljer bilar varje vecka i eget namn. Domstolen har ännu inte beslutat slutligt. Utgå från att brottet inte är ringa.|Även ett tillfälligt förbud gäller.|n kn BE
 3 En man med näringsförbud arbetar i sin frus företag på heltid. Förbudet omfattar arbete i en närståendes företag. Han har ingen ägarandel. Utgå från att brottet inte är ringa.|Förbudet kan brytas även av den som inte äger något.|n bb am
+2 En man med näringsförbud öppnar en webbutik för skor. Kunderna tror att hans tonårsson driver den, men mannen sköter allt. Utgå från att brottet inte är ringa.|Han driver näringsverksamhet trots förbudet.|am kn n
 i2 En kvinna med näringsförbud arbetar som anställd undersköterska på ett sjukhus.|Näringsförbudet hindrar inte en vanlig anställning där.|Hon driver ingen näringsverksamhet.|kn nr
 ? 2 Vad får en person med näringsförbud normalt inte göra?|+Driva näringsverksamhet|+Vara VD i ett aktiebolag|-Ha en vanlig anställning hos ett främmande företag // Det är normalt tillåtet.|-Betala skatt // Det är en skyldighet.
 ? 1 Vilket straff har brottet när det inte är ringa?|+Fängelse i högst två år|-Bara böter // Brottet ger fängelse.|-Fängelse i lägst två år // Två år är det högsta straffet.|-Inget straff // Brottet är straffbart.
@@ -130,6 +134,7 @@ i2 En kvinna med näringsförbud arbetar som anställd undersköterska på ett s
 1 En man med näringsförbud säljer vid ett enda tillfälle några varor i sitt gamla företags namn för 900 kronor. Domstolen anser att fallet är ringa.|En enstaka och liten överträdelse kan vara ringa.|nf kn n
 2 En kvinna med näringsförbud är ensam ledamot i ett vilande aktiebolag i fyra dagar innan hon lämnar uppdraget. Domstolen anser att fallet är ringa.|Förbudet har brutits, men tiden är kort.|n nf am
 3 En man med näringsförbud glömmer ett villkor om att avveckla sin firma ett visst datum. Han avslutar den en vecka senare. Hans dröjsmål är straffbart men ringa enligt domstolen.|Även villkor i ett beslut omfattas.|n nf kn
+2 En kvinna med näringsförbud säljer egna bullar på en enda marknad för 600 kronor. Hon anmäler inget och gör det aldrig igen.|Det är en mycket liten överträdelse.|nf kn n
 i2 En man vars näringsförbud har upphört startar en firma.|Förbudet gäller inte längre.|Han får driva näringsverksamhet.|nf kn
 i2 En man utan näringsförbud hjälper sin vän att sälja varor en dag.|Mannen har inget förbud.|Brottet kräver ett näringsförbud.|nf am
 ? 2 Vad kan tala för att brottet är ringa?|+Att det är en enstaka gång|+Att det har pågått mycket kort tid|-Att verksamheten är stor // Det talar för normalfallet.|-Att det har pågått i flera år // Det talar för normalfallet.
@@ -150,6 +155,7 @@ i2 En mans aktiebolag har gått i konkurs men inte han själv. Han startar en ny
 2 En möbelfirma är i konkurs, och borgenärerna ska rösta om ackord. En av dem kräver 50 000 kronor extra av gäldenären för att rösta ja och får ett löfte.|En särskild förmån har begärts för rösten.|fr UT n
 2 Ett bolag är i konkurs. Inför mötet om ackord säger en borgenär till gäldenären: ”Ge mig din båt så röstar jag som du vill.” De kommer överens.|Förmånen behöver inte vara pengar.|GM fr n
 3 I en konkurs ska man rösta om ackord. En borgenär avtalar med gäldenären om att få ett bra jobb efteråt i utbyte mot sin röst. Jobbet blir aldrig av.|Det räcker att borgenären har betingat sig förmånen.|n fr MU
+2 Ett hotell är i konkurs och ackord ska avgöras genom röstning. En borgenär säger att hen röstar ja om hotellet i hemlighet ger hen gratis rum i fem år. Hotellet går med på det.|Det är förbjudet att ta en hemlig fördel för sin röst.|fr UT n
 i2 En borgenär röstar ja till ett ackord i en konkurs eftersom hen tror att det ger mest pengar för alla.|Borgenären får ingen särskild förmån.|Rösten är inte köpt.|fr MU
 i2 En borgenär i en konkurs får samma procent som alla andra enligt ackordet.|Det är ingen särskild förmån.|Alla behandlas lika.|fr OG
 ? 1 Vad är ett ackord?|+En överenskommelse om att skulder sätts ned|-En sång vid konkursen // Ordet betyder något annat här.|-En ny borgenär // Det är en överenskommelse om skulder.|-Ett förbud mot företag // Det är en överenskommelse om skulder.
@@ -160,6 +166,7 @@ i2 En borgenär i en konkurs får samma procent som alla andra enligt ackordet.|
 2 Ett företag är under rekonstruktion. En leverantör kräver en dyr resa av företaget för att rösta ja till planen. Företagets ägare går med på det.|En särskild förmån begärs för rösten.|kr UT n
 2 Under en företagsrekonstruktion kommer en aktieägare överens med företaget om att få en bil om hen röstar ja till planen.|Även aktieägare som berörs av planen omfattas.|n kr MU
 3 En bank ska rösta om en rekonstruktionsplan. Bankens chef får ett hemligt löfte av företaget om extra ränta bara till banken, i utbyte mot rösten.|Förmånen ligger utanför planen och gäller bara den som röstar.|kr n TH
+2 Ett bageri är under företagsrekonstruktion. En mjölleverantör får löfte om dubbelt pris i ett år om hen röstar för planen.|En röst får inte köpas med en särskild fördel.|kr UT n
 i2 En borgenär röstar nej till en rekonstruktionsplan eftersom den är dålig.|Borgenären har inte begärt någon förmån.|Rösten är fri.|kr UT
 i2 En borgenär får betalt enligt den rekonstruktionsplan som alla har röstat om.|Betalningen följer planen.|Det är ingen hemlig förmån.|kr OG
 ? 2 Vad skiljer brottet från motsvarande brott i konkurslagen?|+Här gäller rösten en rekonstruktionsplan|-Här måste förmånen vara pengar // Det krävs inte.|-Här är det tillåtet att sälja sin röst // Det är förbjudet.|-Här gäller det bara anställda // Det gäller berörda parter.
@@ -170,6 +177,7 @@ i2 En borgenär får betalt enligt den rekonstruktionsplan som alla har röstat 
 2 En ekonomisk rådgivare skriver falska låneavtal efter kundens önskemål. Hen struntar i tydliga tecken på att kunden döljer pengar för Skatteverket. Rådgivaren har inget uppsåt.|Rådgivaren främjar brottet av grov oaktsamhet.|SB rf n
 2 En jurist gör skuldebrev åt en klient som är på väg i konkurs. Allt tyder på att klienten ska gömma tillgångar, men juristen frågar inget. Juristen har inget uppsåt.|Att blunda för så tydliga varningar är grovt oaktsamt.|n OG rf
 3 En redovisningskonsult bokför samma påhittade fakturor varje månad. Hen har sett att företaget inte finns men säger inget. Domstolen anser att det är grov oaktsamhet men inte uppsåt.|Det är ekonomisk hjälp som främjar ett brott av grov oaktsamhet.|BO n rf
+2 En bokförare gör ett årsbokslut åt en byggfirma. Pärmarna är tomma, och siffrorna är skrivna på en servett. Hen ser att något är fel men gör klart arbetet, och borgenärerna luras.|Hen borde ha förstått och slutat hjälpa till.|SB rf n
 i2 En jurist ger råd om hur man skriver ett testamente. Klienten ljuger så skickligt att ingen kunde förstå att det var en del av ett brott.|Juristen har inte varit grovt oaktsam.|Lögnen gick inte att upptäcka.|rf OG
 i2 En granne lånar ut en penna till en man som senare skriver under ett falskt avtal.|Grannen ger ingen juridisk eller ekonomisk rådgivning.|Brottet gäller rådgivning.|rf UR
 ? 2 Vilken skuld krävs?|+Grov oaktsamhet|-Vanlig oaktsamhet // Den måste vara grov.|-Ingen skuld // Grov oaktsamhet krävs.|-Att rådgivaren tjänar pengar // Det är ingen form av skuld.
@@ -179,6 +187,7 @@ i2 En granne lånar ut en penna till en man som senare skriver under ett falskt 
 1 En jurist har fått förbud av domstol att ge juridisk rådgivning. Hen hjälper ändå kunder med avtal mot betalning. Utgå från att brottet inte är ringa.|Förbudet överträds.|nf vb n
 2 En konsult med rådgivningsförbud låter en kollega skriva under, men det är konsulten som ger alla råd om skatt. Utgå från att brottet inte är ringa.|Förbudet gäller även medverkan i någon annans rådgivning.|n am vb
 3 En man med rådgivningsförbud ger ekonomiska råd gratis till företagare varje vecka. Utgå från att brottet inte är ringa.|Förbudet kräver inte att han tar betalt.|n vb nf
+2 En kvinna har rådgivningsförbud men säljer färdiga upplägg för skatt på nätet under sin hunds namn. Utgå från att brottet inte är ringa.|Förbudet gäller även under ett annat namn.|nf vb n
 i2 En konsult med rådgivningsförbud arbetar som kock.|Arbetet är ingen juridisk eller ekonomisk rådgivning.|Förbudet hindrar inte arbete som kock.|nf vb
 i2 En konsult får fråga om ett råd men säger nej och berättar om sitt rådgivningsförbud.|Hen ger inget råd.|Förbudet följs.|nf vb
 ? 1 Vem beslutar om förbudet?|+Domstol|-Kunden // Det är domstolen.|-Banken // Det är domstolen.|-Rådgivaren själv // Det är domstolen.
@@ -189,6 +198,7 @@ i2 En konsult får fråga om ett råd men säger nej och berättar om sitt rådg
 2 Ett aktiebolag får inte köpa en jordbruksfastighet. Bolagets chef låter sin svåger stå som ägare. Bolaget betalar allt och bestämmer allt. Båda vet om hindret.|Svågern är bulvan för bolaget.|am BE n
 2 En kvinna står som ägare till skog i glesbygd för en mans räkning. Han får inget tillstånd att köpa den, och hon får betalt för att hjälpa honom. Frågan gäller kvinnan.|Även bulvanen kan dömas.|n ID am
 3 En advokat företräder en huvudman och ordnar att en annan person utåt blir ägare till en gård, för att komma runt hindret i jordförvärvslagen. Frågan gäller advokaten.|Den som är i huvudmannens ställe kan dömas.|n vb am
+2 En man får inte köpa skog utan tillstånd. Hans vän köper den på papperet, men mannen betalar allt och bestämmer om avverkningen.|Vännen är bara ägare utåt.|am BE n
 i2 En pappa köper en gård och ger den på riktigt till sin dotter. Inget hinder finns enligt jordförvärvslagen.|Dottern är den verkliga ägaren, och inget hinder kringgås.|Ägandet är inget sken.|am BE
 i2 En man står som ägare till en bil som hans bror använder.|Lagen gäller egendom som omfattas av jordförvärvslagen.|En bil omfattas inte.|am BE
 ? 1 Vad är en bulvan?|+Någon som utåt verkar vara ägare men har egendomen för någon annans räkning|-En ägare som bor långt bort // Det är ingen bulvan.|-En mäklare // Det är ingen bulvan.|-En djurart // Ordet betyder något annat här.
@@ -199,6 +209,7 @@ i2 En man står som ägare till en bil som hans bror använder.|Lagen gäller eg
 2 En man får betalt för att sitta i en stiftelses styrelse. Han ska aldrig komma på mötena. Den som verkligen styr vill inte synas.|Mannen tänker inte delta, och det döljer vem som styr.|am el n
 2 En affärskvinna styr en stiftelse i det dolda. Hon ser till att två vänner blir ledamöter bara på papperet. Frågan gäller kvinnan.|Den som medverkar till beslutet kan dömas.|am n TH
 3 En man blir suppleant i en stiftelse mot betalning. Han vet att han aldrig ska göra något och att en tidigare ledare vill dölja sin makt.|Även suppleanter omfattas.|n el ID
+2 En pensionär får 10 000 kronor för att vara ordförande i en stiftelse. Hen ska skriva sitt namn men aldrig ställa frågor, och hen går med på det.|Uppdraget är bara på papperet.|am el n
 i2 En ledamot i en stiftelse deltar i arbetet och beslutar om stipendier.|Ledamoten deltar på riktigt.|Uppdraget är inget sken.|am el
 i2 En ledamot i en stiftelse lämnar styrelsen efter ett år eftersom hen har fått ett nytt arbete.|Ledamoten deltog när hen hade uppdraget.|Det är tillåtet att sluta.|am TH
 ? 1 Vad är en stiftelse?|+En förmögenhet som är avskild för ett bestämt ändamål|-Ett aktiebolag med många ägare // En stiftelse har inga ägare.|-En klubb med medlemmar // En stiftelse har inga medlemmar.|-En myndighet // En stiftelse är ingen myndighet.
@@ -209,6 +220,7 @@ i2 En ledamot i en stiftelse lämnar styrelsen efter ett år eftersom hen har f�
 2 Ett företag från USA har ett avdelningskontor i Sverige. En svensk chef driver kontoret fast det inte finns någon VD för filialen.|Filialen måste ha en VD.|ho am n
 2 En man från Kanada som bor där driver ett företag i Stockholm. Föreståndare krävs, men ingen är anmäld.|Den som bor utanför EES måste ha en anmäld föreståndare här.|n ho nf
 3 Ett bolag från Indien har en filial i Sverige. VD slutade för ett år sedan, och ingen ny har utsetts. En anställd förestår verksamheten ändå och vet om det.|Verksamheten drivs utan utsedd VD.|n st ho
+2 Ett företag från Schweiz öppnar en filial i Malmö. Ingen vd anmäls, eftersom ledningen vill sköta allt från Zürich.|Filialen måste ha en anmäld vd.|ho am n
 i2 Ett företag från Japan har en svensk filial med en registrerad VD.|Kraven är uppfyllda.|VD finns.|ho am
 i2 En turist från Japan handlar kläder i Sverige.|Turisten driver ingen näringsverksamhet.|Inga sådana krav gäller för turisten.|ho kn
 ? 1 Vad är en filial?|+Ett utländskt företags avdelningskontor med egen förvaltning|-Ett barn till ägaren // Ordet betyder något annat här.|-En svensk myndighet // Det är ett avdelningskontor.|-En sorts skatt // Det är ett avdelningskontor.
@@ -219,6 +231,7 @@ i2 En turist från Japan handlar kläder i Sverige.|Turisten driver ingen närin
 2 En man anmäler ett handelsbolag till Bolagsverket. Han uppger med avsikt en adress där bolaget inte finns. Utgå från att inget brott i brottsbalken är begånget.|Uppgiften är oriktig och lämnas med uppsåt.|ID fv n
 2 En kvinna anmäler sitt kommanditbolag. Hon uppger att en känd investerare har satsat pengar, men det är påhittat. Utgå från att inget brott i brottsbalken är begånget.|Anmälan innehåller en oriktig uppgift.|SV BE n
 3 En konsult får veta att uppgifterna i en anmälan till handelsregistret är fel. Hen skickar in den ändå utan att kontrollera, för att spara tid. Utgå från att inget brott i brottsbalken är begånget.|Att strunta i varningen är grovt oaktsamt.|n ID OI
+2 En bolagsman anmäler till handelsregistret att hens kompanjon har lämnat bolaget. Kompanjonen är kvar och vet inget.|Uppgiften till registret är medvetet falsk.|ID fv n
 i2 En man råkar byta plats på två siffror i postnumret när han registrerar ett handelsbolag.|Ett litet skrivfel är inte grovt oaktsamt.|Det krävs uppsåt eller grov oaktsamhet.|OF ID
 i2 En kvinna anmäler rätt uppgifter om sitt handelsbolag till Bolagsverket.|Uppgifterna är riktiga.|Inget är fel i anmälan.|OF fv
 ? 2 Vilken skuld krävs?|+Uppsåt eller grov oaktsamhet|-Vanlig oaktsamhet // Den måste vara grov.|-Ingen skuld // Uppsåt eller grov oaktsamhet krävs.|-Bara uppsåt // Även grov oaktsamhet räcker.
@@ -229,6 +242,7 @@ i2 En kvinna anmäler rätt uppgifter om sitt handelsbolag till Bolagsverket.|Up
 1 En kvinna skriver ”auktoriserad revisor” på sitt visitkort. Hon har ingen auktorisation och vet det.|Titeln får bara användas av den som är auktoriserad.|FS BE n
 2 En man har förlorat sin auktorisation som revisor. Han fortsätter att presentera sig som auktoriserad revisor för nya kunder.|Auktorisationen måste gälla.|n FS nf
 3 En man på en byrå svarar ”ja” när en kund frågar om han är godkänd revisor. Det är han inte. Han har inte skrivit det någonstans.|Det räcker att han utger sig för det muntligt.|n OF vb
+2 En ekonomistudent säljer granskning av bokslut till föreningar. På hemsidan står det ”godkänd revisor”. Hen har bara läst en kurs.|Titeln är skyddad.|FS BE n
 i2 En auktoriserad revisor skriver sin titel på dörren.|Titeln är riktig.|Revisorn har rätt till titeln.|FS BE
 i2 En man arbetar som redovisningskonsult och kallar sig redovisningskonsult.|Det är ingen skyddad revisorstitel.|Han utger sig inte för att vara auktoriserad.|FS BE
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst sex månader // Skalan är bara böter.|-Fängelse i högst två år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
@@ -239,6 +253,7 @@ i2 En man arbetar som redovisningskonsult och kallar sig redovisningskonsult.|De
 2 Ett bolag ska visa vinst för sina ägare. VD sänker posten Avsatt till pensioner med fem miljoner, fast bolagets pensionsåtaganden inte har minskat. Inget annat täcker dem.|Posten får inte minskas under det belopp som behövs.|BO TH n
 2 En ekonomichef får ett brev från revisorn om att posten Avsatt till pensioner blir för låg. Chefen minskar den ändå utan att räkna. Den blir för låg och täcks inte av någon stiftelse.|Att strunta i varningen är grovt oaktsamt.|n lf BO
 3 Ett bolag för över pengar från posten Avsatt till pensioner till ett bygge ”tills vidare”. VD vet att den blir för låg och att ingen pensionsstiftelse täcker resten.|Även en tillfällig minskning kan vara förbjuden.|n TH fl
+2 En ägare tar ut tre miljoner ur bolaget. För att det ska gå ihop sänks posten Avsatt till pensioner, trots att bolaget då inte kan täcka sina löften.|Posten får inte minskas på det sättet.|BO TH n
 i2 Ett bolags pensionsåtaganden minskar på riktigt. Posten Avsatt till pensioner sänks lika mycket.|Posten täcker fortfarande det som behövs.|Minskningen följer lagen.|BO TH
 i2 Ett bolag ökar sin post Avsatt till pensioner.|Förbudet gäller minskningar.|Posten har inte minskat.|BO lf
 ? 2 Vem skyddar reglerna?|+De anställda som har lovats pension|-Bolagets konkurrenter // Det är inte syftet.|-Bolagets hyresvärd // Det är inte syftet.|-Turister // Det är inte syftet.
@@ -249,6 +264,7 @@ i2 Ett bolag ökar sin post Avsatt till pensioner.|Förbudet gäller minskningar
 2 En registrerad idéburen förening driver en skola. Den delar ut årets överskott till sina medlemmar. Inget annat straffbud gäller.|Värden får bara föras över till andra registrerade idéburna organisationer eller till forskning.|TH fl n
 2 En registrerad idéburen stiftelse säljer en byggnad till ordförandens son för en krona. Byggnaden är värd miljoner. Inget annat straffbud gäller.|Ett för lågt pris är en värdeöverföring.|n fl OG
 3 En organisation har avregistrerats som idéburen för två år sedan. Den skänker nu sina pengar till ett vanligt aktiebolag. Inget annat straffbud gäller.|Begränsningen gäller i fem år efter avregistreringen.|n TH am
+2 En registrerad idéburen förening driver ett äldreboende. Den hyr ut möbler av sin egen kassör för fem gånger det vanliga priset.|Pengar förs över till en enskild på ett otillåtet sätt.|TH fl n
 i2 En registrerad idéburen organisation skänker pengar till forskning om cancer.|Värden får föras över till forskning.|Mottagaren är tillåten.|TH fl
 i2 En registrerad idéburen förening betalar normal lön till en anställd lärare.|Lönen är betalning för arbete.|Det är ingen värdeöverföring av det förbjudna slaget.|TH fl
 ? 2 Vart får värden föras över?|+Till andra registrerade idéburna organisationer|+Till forskning|-Till ordförandens familj // Det är förbjudet.|-Till vilket aktiebolag som helst // Det är förbjudet.
@@ -259,6 +275,7 @@ i2 En registrerad idéburen förening betalar normal lön till en anställd lär
 1 En chef får beslut från Kronofogden om att dra 2 000 kronor från en anställds lön varje månad. Chefen betalar ut hela lönen till den anställda och struntar i beslutet.|Arbetsgivaren ska hålla inne beloppet och betala det till Kronofogden.|OL OO n
 2 Ett litet företag drar pengar för löneutmätning från en anställd men glömmer att betala in dem till Kronofogden i tre månader.|Oaktsamhet räcker.|n ta3 OB
 3 En arbetsgivare får beslut om löneutmätning men väntar med att betala till Kronofogden tills den egna ekonomin är bättre.|Arbetsgivarens ekonomi ger ingen rätt att vänta.|n OG OL
+2 En restaurangägare får beslut om löneutmätning för en servitris. Ägaren tycker synd om henne och betalar ut hela lönen.|Arbetsgivaren måste hålla inne pengarna.|OL OO n
 i2 En arbetsgivare betalar det utmätta beloppet till Kronofogden i rätt tid.|Arbetsgivaren gör det som krävs.|Betalningen kommer i tid.|OL OG
 i2 En anställd med löneutmätning har för låg lön den här månaden. Inget belopp ska hållas inne, och arbetsgivaren betalar inget till Kronofogden.|Det finns inget belopp som ska betalas in.|Lönen överstiger inte förbehållsbeloppet.|OL OO
 ? 1 Till vem ska arbetsgivaren betala?|+Kronofogdemyndigheten|-Arbetsförmedlingen // Det är Kronofogden.|-Den anställdas chef // Det är Kronofogden.|-Polisen // Det är Kronofogden.

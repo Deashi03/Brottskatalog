@@ -125,6 +125,7 @@ i2 En matros snubblar och får ett litet blåmärke. Kaptenen frågar om hen beh
 2 En mamma vet att hennes 14-åring arbetar på ett lastfartyg i strid med åldersreglerna. Hon är nöjd med lönen och säger inget. Frågan gäller mamman.|Vårdnadshavaren kan dömas om hen känner till förseelsen.|sl AM n
 2 En arbetsgivare struntar i att kontrollera åldern på dem som kaptenen tar in. Flera är 15 år. Frågan gäller arbetsgivaren.|Oaktsamhet räcker när arbetsgivaren borde ha hindrat det.|n sl at
 3 En matros är anställd av ett annat företag än rederiet. Hen får inget tjänstgöringsbesked. Redaren vet om det men säger att det är det andra företagets problem. Frågan gäller redaren.|Redaren ansvarar för att göra det som rimligen krävs även då.|sl n mo
+2 En redare får veta att kaptenen låter en 14-åring måla skrovet på ett lastfartyg i strid med åldersreglerna. Redaren svarar: ”Bra, då sparar vi en man.” Frågan gäller redaren.|Redaren vet om det men stoppar det inte.|sl FF n
 i2 En redare får veta att kaptenen vägrar en matros vård. Redaren beordrar kaptenen direkt att söka läkare och skickar en läkare till fartyget. Frågan gäller redaren.|Redaren har gjort det som rimligen kunde krävas.|Redaren har inte underlåtit något.|sl FF
 ? 2 Vilka kan dömas enligt bestämmelsen?|+Sjömannens arbetsgivare|+Redaren|+Vårdnadshavaren som känner till förseelsen|-Andra passagerare // De har inget sådant ansvar.|-Hamnens kranförare // Hen har inget sådant ansvar.
 ? 2 Vad skiljer brottet från befälhavarens eget brott?|+Det gäller den som inte hindrar förseelsen|-Det kräver att någon dör // Det krävs inte.|-Det gäller bara utländska fartyg // Det krävs inte.|-Det har högre straff // Båda ger böter.
@@ -134,6 +135,7 @@ i2 En redare får veta att kaptenen vägrar en matros vård. Redaren beordrar ka
 2 En ledamot läser inte utredningen och somnar under mötet där nämnden prövar en varning mot en kock.|Ledamoten brister i omsorg.|n TF sl
 3 En kapten är ordförande i fartygsnämnden. Hen lovar en maskinist ett bra resultat innan nämnden har träffats, eftersom de är släkt.|Även ordföranden är ledamot och ska vara opartisk.|MU n TF
 3 En ledamot blir ombedd av rederiet att rösta mot en sjöman som ofta klagar. Hen gör som rederiet vill fast hen tror att sjömannen är oskyldig.|Ledamoten låter andra hänsyn än saken styra.|TF BF n
+2 En ledamot i fartygsnämnden är bror till den som har anmält en matros. Hen säger inget om det och röstar för en varning.|Ledamoten är inte opartisk.|TF BF n
 i2 En ledamot röstar mot en matros efter att ha hört alla och läst allt. Matrosen blir arg och säger att nämnden är emot hen.|Ledamoten har gjort sitt uppdrag noga och opartiskt.|Att matrosen är missnöjd räcker inte.|TF BF
 ? 1 Vem kan begå brottet?|+En ledamot av fartygsnämnden|-Vilken passagerare som helst // Brottet gäller ledamöter.|-Den som vittnar i nämnden // Brottet gäller ledamöter.|-Redaren som inte sitter i nämnden // Brottet gäller ledamöter.
 ? 2 På vilka sätt kan brottet begås?|+Genom att vara partisk|+Genom att brista i omsorg|-Genom att rösta på ett annat sätt än de andra // Det är tillåtet.|-Genom att ställa många frågor // Det är tillåtet.
@@ -143,6 +145,7 @@ i2 En ledamot röstar mot en matros efter att ha hört alla och läst allt. Matr
 2 En matros tar med sin stora hund ombord utan lov. Hunden är aggressiv och biter efter folk i mässen.|Det som tas med skapar oordning och fara.|ov DJ n
 2 En kock tar med en låda med batterier. Hen har läst att de är skadade och kan brinna men bryr sig inte.|Oaktsamhet räcker när godset är farligt.|n FF ov
 3 En styrman tar med flera lådor hembränt för att sälja till besättningen. Det blir fylla och slagsmål. Frågan gäller att lådorna togs ombord.|Godset har skapat oordning ombord.|sl n my
+2 En motorman tar med fyra stora gasolflaskor till sin hytt för att kunna laga mat. Kaptenen vet inget.|Det är farligt för fartyget.|ov AF n
 i2 En matros tar med sin gitarr och några böcker ombord. Kaptenen tycker att de tar plats.|Sakerna är varken farliga eller störande.|Godset innebär ingen fara eller oordning.|ov sl
 ? 2 Vad kan göra godset otillåtet enligt straffbestämmelsen?|+Det kan skada fartyget|+Det kan skada lasten|+Det kan skapa oordning ombord|-Det är gammalt // Åldern saknar betydelse.|-Det är en gåva // Det saknar betydelse.
 ? 1 Vem gäller brottet?|+En sjöman|-En bilist på kajen // Brottet gäller sjömän.|-En tulltjänsteman // Brottet gäller sjömän.|-En besökare på museum // Brottet gäller sjömän.
@@ -152,6 +155,7 @@ i2 En matros tar med sin gitarr och några böcker ombord. Kaptenen tycker att d
 2 Två fulla sjömän skriker i mässen. Befälhavaren slår den ena med ett järnrör fast hen redan har gått därifrån och är lugn.|Våldet behövs inte för att hålla ordning. Frågan gäller missbruket av befälhavarens rätt att använda våld.|TF vf n
 3 En kapten tar en maskinist i förvar för att hen misstänks ha tagit en mobil. Brottet kan inte ge fängelse i minst ett år. Kaptenen har inte kontrollerat reglerna.|Oaktsamhet räcker. Rätten till förvar gäller bara brott som kan ge minst ett års fängelse.|n of sl
 3 En kapten har rätt att hålla en matros i förvar för ett grovt brott. När fartyget når svensk hamn låter kaptenen matrosen sitta kvar en vecka till för att ge en läxa.|Förvaret får inte pågå längre än det behövs.|TF n of
+2 En befälhavare blir irriterad på en kock och ger hen en örfil. Ingen ordning behövde återställas.|Våld får bara användas när det behövs för ordningen.|of TF n
 i2 En matros går till attack med kniv. Befälhavaren håller fast hen och låser in hen i en hytt tills polisen kommer.|Våldet och förvaret är försvarligt.|Befälhavaren använder sin rätt på rätt sätt.|of vf
 ? 2 När får befälhavaren använda våld?|+När det behövs för ordningen och är försvarligt|-Alltid när hen är arg // Våldet måste vara försvarligt.|-Aldrig // Lagen ger en begränsad rätt.|-Bara mot passagerare // Regeln gäller ordningen ombord.
 ? 2 Vilken skuld krävs?|+Uppsåt eller oaktsamhet|-Bara uppsåt // Även oaktsamhet räcker.|-Bara grov oaktsamhet // Vanlig oaktsamhet räcker.|-Ingen skuld // Uppsåt eller oaktsamhet krävs.
@@ -171,6 +175,7 @@ i2 Två matroser slåss i mässen. Ingen av dem är den andras förman.|Brottet 
 2 Halva besättningen bestämmer att de ska ta över bryggan med våld. De går dit i samlad grupp och kräver att kaptenen lämnar. Kaptenen går frivilligt. Frågan gäller den som ledde dem.|Det räcker att gruppen visar sitt uppsåt. Något våld behövs inte.|mf ov n
 3 En maskinist eggar upp andra sjömän att tillsammans och med våld ta makten från befälhavaren. De samlas och visar sina vapen men stoppas av styrmannen. Frågan gäller maskinisten.|Anstiftaren döms för myteri.|UV mf n
 3 En kock står med i en grupp som säger sig vara beredd att med gemensamt våld avsätta kaptenen. Kocken säger ingenting men håller i en yxa. Inget våld används. Frågan gäller kocken.|Även en annan deltagare än ledaren kan dömas.|ov n mf
+2 Sju sjömän samlas vid rodret med knutna nävar. De säger att de tillsammans ska slänga ut kaptenen från bryggan om hen inte vänder hemåt. Inget våld har använts.|De samlas för att med gemensamt våld tvinga befälhavaren.|mf vf n
 i2 Sex sjömän går tillsammans till kaptenen och kräver bättre mat. De är lugna och säger att de ska vända sig till facket.|Gemensamma krav utan våld är inte myteri.|Det finns inget uppsåt att använda våld.|ov vf
 ? 2 Vad krävs för myteri?|+Att flera handlar tillsammans|+Att de visar uppsåt att använda förenat våld|+Att det riktas mot befälhavaren|-Att fartyget sjunker // Det krävs inte.|-Att någon får betalt // Det krävs inte.
 ? 2 Vem får det strängaste straffet?|+Anstiftare och anförare|-Den yngsta deltagaren // Rollen är avgörande, inte åldern.|-Den som vittnar // Vittnen döms inte.|-Befälhavaren // Brottet riktas mot befälhavaren.
@@ -180,6 +185,7 @@ i2 Sex sjömän går tillsammans till kaptenen och kräver bättre mat. De är l
 2 En grupp i besättningen gör myteri och krossar gemensamt dörren till bryggan med yxor. Frågan gäller den som satte i gång det.|Förenat våld på egendom räcker.|my SG n
 3 Under ett myteri håller tre sjömän fast kaptenen medan ledaren tar nycklarna. Ledaren rör aldrig kaptenen själv. Frågan gäller ledaren.|Ledaren ansvarar som anförare när gruppen använder våld.|my ov n
 3 En grupp gör myteri. De binder styrmannen och slår sönder radion för att kaptenen inte ska kunna kalla på hjälp. Frågan gäller anföraren.|Våldet mot både person och egendom ingår i myteriet.|of my SA
+2 Sex sjömän gör myteri. De knuffar tillsammans ner kaptenen för en trappa och tar över bryggan. Frågan gäller den som ledde gruppen.|Gruppen har använt våld tillsammans.|my vf n
 i2 Besättningen övar på att försvara fartyget mot pirater. I övningen låtsas de binda kaptenen, som har bestämt allt.|Det är en övning som kaptenen leder.|Ingen sätter sig upp mot befälhavaren.|my of
 ? 2 Vad skiljer brottet från myteri utan våld?|+Deltagarna har gått till förenat våld på person eller egendom|-Deltagarna är fler än hundra // Antalet är inte avgörande.|-Fartyget är utomlands // Platsen är inte avgörande.|-Kaptenen har gjort fel // Det är inte avgörande.
 ? 2 Vilket är maxstraffet för en annan deltagare än ledare och anstiftare?|+Fängelse i två år|-Fängelse i sex år // Det gäller anstiftare och anförare.|-Böter // Maxstraffet är högre.|-Fängelse i tio år // Maxstraffet är lägre.
@@ -200,6 +206,7 @@ i2 En sjöman hör inte en order i den hårda vinden. När hen får höra den ig
 2 En kapten har en sjömansrulla där kopior av hälften av tjänstgöringsbeskeden saknas.|Rullan ska innehålla kopior för alla sjömän.|sl n OI
 2 En redare frågar inte om en ny styrman har giltigt läkarintyg. Styrmannen har inget.|Redaren och befälhavaren ska kontrollera kraven innan sjömannen börjar. Oaktsamhet räcker.|n sl at
 3 En maskinist slutar i juni. Rederiet rapporterar det i november, efter en påminnelse.|Rapporten ska lämnas omedelbart.|n sl FT
+2 Ett rederi skickar in fel datum och fel befattning för fem sjömän till registret. Ansvarig har inte läst listan.|Uppgifterna till sjömansregistret ska vara rätta.|sl at n
 i2 Ett rederi rapporterar en ny matros samma dag på ett sätt som myndigheten har godkänt. Någon kopia på papper skickas inte.|Rapporten får lämnas på ett annat godkänt sätt.|Skyldigheten är uppfylld.|sl at
 ? 2 Vad ska göras när en sjöman börjar?|+Kraven på sjömannen ska kontrolleras|+Det ska rapporteras till sjömansregistret|-Sjömannen ska köpa en båt // Något sådant krav finns inte.|-Resan ska ställas in // Något sådant krav finns inte.
 ? 1 Vad är en sjömansrulla?|+En samling med kopior av tjänstgöringsbeskeden ombord|-Ett rep för att förtöja // Det är något annat.|-En lista över passagerare // Den gäller sjömännen.|-En meny för besättningen // Den gäller bemanningen.

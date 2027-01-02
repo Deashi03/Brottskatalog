@@ -89,6 +89,7 @@ i2 En stor investerare säljer alla sina aktier på en gång eftersom hen behöv
 2 En ingenjör vet att en kabel till Finland ska stängas av och att det är hemligt. Hen köper elterminer i grossistledet för att tjäna pengar. Utgå från att brottet varken är ringa eller grovt.|Hen handlar med uppsåt och hjälp av insiderinformation om el.|ib er n
 2 En chef på ett gasbolag får ett hemligt besked om ett stort läckage. Hen säljer gaskontrakt i grossistledet innan andra får veta det. Utgå från att brottet varken är ringa eller grovt.|Även gas omfattas.|ib ep n
 3 En handlare vet att ett kärnkraftverk startar tidigare än marknaden tror. Uppgiften är hemlig. Hen säljer elkontrakt i grossistledet för sin arbetsgivares räkning. Utgå från att brottet varken är ringa eller grovt.|Även handel för någon annan omfattas.|n er eo
+2 En turbintekniker får veta att ett stort vattenkraftverk stannar i morgon. Ingen annan vet det. Hen köper elkontrakt i grossistledet samma kväll. Utgå från att brottet inte är grovt.|Hen handlar på hemlig information.|ib er n
 i2 En elhandlare köper elkontrakt efter att ett stopp har blivit offentligt för alla.|Informationen är offentlig.|Det är ingen insiderhandel.|er ep
 i2 En familj byter elavtal eftersom vintern blir kall.|Familjen har ingen insiderinformation och handlar inte på grossistmarknaden.|Det är ett vanligt elavtal.|ep ib
 ? 2 Vad är skillnaden mot vanligt insiderbrott?|+Här gäller handeln el, gas och liknande i grossistledet|-Här krävs det ingen hemlig information // Det krävs insiderinformation.|-Här gäller det bara aktier // Aktier hör till det andra brottet.|-Här är det bara böter // Normalstraffet är fängelse.
@@ -107,6 +108,7 @@ i2 En elhandlare tjänar 50 miljoner på elterminer genom att studera offentliga
 2 En nyanställd handlare får ett mejl om ett stopp i ett kraftverk. Hen läser inte att det är märkt ”internt” och köper elkontrakt i grossistledet. Domstolen anser att hen var oaktsam, och fallet är inte ringa.|Handeln sker av oaktsamhet.|ei er n
 2 En handlare hör två chefer tala om ett gasläckage. Hen tror att det redan är offentligt men kontrollerar inte och säljer gaskontrakt i grossistledet. Hen var oaktsam, och fallet är inte ringa.|Handlaren borde ha kontrollerat.|n ei es
 3 En handlare använder en intern prognos för elkontrakt i grossistledet. Den innehåller en hemlig uppgift, vilket framgår på sista sidan. Hen läser aldrig den sidan. Hen var oaktsam, och fallet är inte ringa.|Den som arbetar med sådana uppgifter måste läsa noga.|n ei ep
+2 En elhandlare får ett dokument utskrivet av en vikarie. Det står ”ej offentligt” längst ner, men hen bläddrar inte så långt. Hen köper el i grossistledet samma timme.|Hen borde ha sett att uppgiften var hemlig.|ei er n
 i2 En handlare kontrollerar på den officiella sidan att stoppet är offentligt och köper sedan elkontrakt.|Handlaren har kontrollerat informationen.|Den är offentlig.|ei es
 i2 En handlare gör en mycket liten affär av ett ursäktligt misstag. Domstolen anser att det oaktsamma fallet är ringa.|I ringa fall döms det inte till ansvar.|Fallet är för litet.|ei es
 ? 2 Vad skiljer brottet från uppsåtlig insiderhandel?|+Här räcker oaktsamhet|-Här krävs det större vinst // Det krävs inte.|-Här gäller det aktier // Det gäller el och gas.|-Här är straffet strängare // Straffet är lägre.
@@ -116,6 +118,7 @@ i2 En handlare gör en mycket liten affär av ett ursäktligt misstag. Domstolen
 2 En tekniker på ett vattenkraftverk skriver till en elhandlare att turbinen är trasig. Det är hemligt och kan påverka elpriset i grossistledet. Uppgiften hör inte till arbetet.|Insiderinformation om el röjs.|io ei n
 2 En anställd på ett gasbolag berättar på en fest om ett hemligt avbrott som kan påverka priset i grossistledet. Ingen gör någon affär.|Det räcker att informationen röjs.|n ei io
 3 En chef skickar ett internt dokument om elavbrott till sin gamla kollega på ett annat elbolag ”bara som en vänlig gest”. Uppgiften är hemlig och kan påverka grossistpriset.|Det hör inte till chefens arbete att skicka det.|n fh ep
+2 En driftledare på ett gaslager berättar för sin svärfar, som handlar med gas i grossistledet, att lagret är nästan tomt. Det är hemligt och påverkar priset.|Hemlig information får inte lämnas ut så.|io ei n
 i2 Ett kraftbolag offentliggör ett stopp på den plats där alla handlare får informationen samtidigt.|Informationen blir allmänt känd när den lämnas.|Ingen får ett försprång.|ei io
 i2 En driftchef berättar om ett hemligt stopp för den kollega som ska laga kraftverket.|Kollegan behöver uppgiften i arbetet.|Det är en normal del av arbetet.|ei io
 ? 2 Vad gäller brottet?|+Att insiderinformation om energi röjs|-Att någon betalar för mycket för el // Det är inte brottet.|-Att elen försvinner // Det är inte brottet.|-Att en elmätare är trasig // Det är inte brottet.
@@ -125,6 +128,7 @@ i2 En driftchef berättar om ett hemligt stopp för den kollega som ska laga kra
 2 Ett kraftbolag meddelar att ett kraftverk är trasigt, fast det är helt. Priset på el i grossistledet stiger. Utgå från att brottet varken är ringa eller grovt.|Den falska uppgiften påverkar marknaden.|mm ei n
 2 En gashandlare lägger stora köporder i grossistledet som hen aldrig tänker genomföra, för att höja priset. Utgå från att brottet varken är ringa eller grovt.|Orderna ger falska signaler om efterfrågan.|es mm n
 3 En elhandlare försöker sprida ett falskt rykte om brist på el till grossistmarknaden. En kollega stoppar det innan priset påverkas. Utgå från att brottet varken är ringa eller grovt.|Redan försöket att påverka marknaden är förbjudet.|n es ei
+2 Två elhandlare säljer samma elkontrakt fram och tillbaka till varandra i grossistledet för att det ska se ut som stor efterfrågan. Utgå från att brottet inte är grovt.|Marknaden får en falsk signal.|mm ei n
 i2 Ett kraftbolag stänger ett kraftverk för en verklig reparation och meddelar det öppet.|Uppgiften är sann.|Marknaden får en riktig signal.|ei es
 i2 En kvinna klagar på sociala medier över att elen är dyr.|Det är en åsikt och ger ingen falsk signal till grossistmarknaden.|Hon påverkar inte marknaden på ett otillåtet sätt.|es mm
 ? 2 Vad kan vara otillbörlig marknadspåverkan?|+Falska uppgifter om stopp|+Falska order|-En sann rapport om vädret // Den är inte falsk.|-En hög elräkning // Den är ingen sådan påverkan.
@@ -143,6 +147,7 @@ i2 Kyla och torka gör att elpriset fördubblas. Elbolagen ger rätt information
 2 En analytiker skriver till grossistmarknaden att tre kraftverk är stängda. Hen har läst fel datum och inte kontrollerat. Hen var oaktsam, och fallet är inte ringa.|Den felaktiga uppgiften sprids av oaktsamhet.|ep eo n
 2 En gashandlare skriver in en order i grossistledet med tre nollor för mycket och låter den ligga kvar trots en varning som hen inte läser. Hen var oaktsam, och fallet är inte ringa.|Handlaren borde ha läst varningen.|n ep eo
 3 Ett elbolags datorprogram skickar felaktiga bud till grossistmarknaden. Chefen har slarvat med testet. Hen var oaktsam, och fallet är inte ringa.|Även fel i ett program kan bero på oaktsamhet.|n ep et
+2 En pressansvarig på ett elbolag skickar ett gammalt utkast till grossistmarknaden. Där står det att en kabel är trasig, fast den är lagad. Hen hade inte läst det.|Hen borde ha kontrollerat uppgiften.|ep eo n
 i2 En analytiker sprider en uppgift från en normalt säker källa och har kontrollerat den. Den visar sig vara fel.|Analytikern har varit noggrann.|Det finns ingen oaktsamhet.|ep eo
 i2 Ett litet och ursäktligt misstag i ett bud rättas efter en minut. Domstolen anser att det oaktsamma fallet är ringa.|I ringa fall döms det inte till ansvar.|Fallet är för litet.|ep eo
 ? 2 Vad skiljer brottet från uppsåtlig påverkan?|+Här räcker oaktsamhet|-Här måste priset fördubblas // Det krävs inte.|-Här gäller det aktier // Det gäller el och gas.|-Här är straffet strängare // Straffet är lägre.
@@ -152,6 +157,7 @@ i2 Ett litet och ursäktligt misstag i ett bud rättas efter en minut. Domstolen
 2 En chef på en elbörs ser tydliga tecken på insiderhandel. Hen vet att den ska rapporteras men låter bli för att behålla kunden.|Den som yrkesmässigt ordnar handeln ska rapportera misstankar.|SY er n
 2 En elmäklare har rapporterat en kund till myndigheten. Hen skriver sedan till kundens konkurrent och berättar om rapporten.|Det är förbjudet att avslöja rapporten även för utomstående.|n bk er
 3 En gasbörs stänger av sitt system för att upptäcka misstänkta affärer. Ledningen har varnats flera gånger om att misstankar då inte rapporteras, men bryr sig inte.|Det är minst grovt oaktsamt att strunta i varningarna.|n eo vp
+2 En övervakare på en gasbörs ser samma misstänkta order varje morgon i en månad. Hen säger till kollegan att det är skönast att inte lägga sig i.|Misstänkta affärer ska rapporteras.|SY er n
 i2 En elbörs rapporterar en misstänkt affär och säger inget till kunden.|Skyldigheten och förbudet följs.|Ingenting har avslöjats.|er vp
 i2 En elbörs granskar en affär noga och finner ingen misstanke. Den rapporterar inget.|Det finns ingen misstanke att rapportera.|Skyldigheten gäller misstänkta fall.|er ei
 ? 2 Vilken skuld krävs?|+Uppsåt eller grov oaktsamhet|-Vanlig oaktsamhet // Den måste vara grov.|-Ingen skuld // Uppsåt eller grov oaktsamhet krävs.|-Bara uppsåt // Även grov oaktsamhet räcker.
@@ -203,6 +209,7 @@ i2 En banktjänsteman berättar för kunden om polisens begäran när tiden för
 2 En son ringer till ett försäkringsbolag. Handläggaren berättar att han kommer att få två miljoner när hans pappa dör. Pappan har inte gett sin tillåtelse, och uppgiften finns i bolagets register.|Förmånstagaren får inte få uppgiften.|BT fm n
 2 Ett försäkringsbolag skickar av misstag ett brev till en kvinna om att hon står som förmånstagare i sin väns livförsäkring. Ingen kontrollerade adressen, och uppgiften finns i bolagets register.|Oaktsamhet räcker.|n fm BT
 3 En säljare på ett försäkringsbolag antyder för en man att han ”kan räkna med pengar den dagen hans syster går bort”. Hen har läst det i registret.|Även en tydlig antydan lämnar ut uppgiften.|n fm OT
+2 En dotter frågar sin mammas försäkringsbolag vem som får pengarna när mamman dör. ”Det är du”, svarar handläggaren.|Den som ska få pengarna får inte veta det av bolaget.|BT fm n
 i2 En man är död. Försäkringsbolaget meddelar hans dotter att hon ska få pengar från livförsäkringen.|Försäkringen ska betalas nu, inte i framtiden.|Förmånstagaren måste få veta det för att få pengarna.|BT fm
 i2 En försäkringstagare frågar sitt bolag vem som är förmånstagare i hens egen försäkring och får svar.|Uppgiften lämnas till försäkringstagaren själv.|Mottagaren är inte förmånstagaren.|fm BT
 ? 1 Vem är förmånstagare?|+Den som ska få försäkringspengarna|-Den som betalar premien // Det är försäkringstagaren.|-Den som säljer försäkringen // Det är försäkringsbolaget.|-Den som lagar skadan // Det är något annat.
@@ -212,6 +219,7 @@ i2 En försäkringstagare frågar sitt bolag vem som är förmånstagare i hens 
 2 Ett företag som säljer cykelservice kallar sig ”Cykelns försäkringsförening”. Det är ingen försäkringsförening, och ägaren vet det.|Ordet är skyddat i företagsnamn.|tn BE n
 2 En ideell hundklubb driver verksamhet under företagsnamnet ”Hundarnas försäkringsförening”. Ordföranden har inte kontrollerat om det är tillåtet.|Oaktsamhet räcker.|n tn FS
 3 En ekonomisk förening tänker söka tillstånd som försäkringsförening nästa år. Den använder redan nu ordet i sitt företagsnamn.|Den måste först vara en försäkringsförening.|n tn SV
+2 En grupp grannar samlar pengar till trasiga cyklar och mobiler. De registrerar företagsnamnet ”Byns försäkringsförening” utan att vara en sådan.|Ordet får bara användas av riktiga försäkringsföreningar.|tn BE n
 i2 En riktig försäkringsförening har ordet försäkringsförening i sitt företagsnamn.|Den ska använda ordet.|Namnet är tillåtet.|tn FS
 i2 Ett företag heter ”Trygga cyklar”. Det säljer cykellås.|Ordet försäkringsförening finns inte i namnet.|Inget skyddat ord används.|tn BE
 ? 1 Varför är ordet skyddat?|+För att kunder inte ska bli vilseledda|-För att ordet är långt // Det är inte skälet.|-För att staten äger alla ord // Det är inte skälet.|-För att det är dyrt att trycka skyltar // Det är inte skälet.
@@ -231,6 +239,7 @@ i2 En anställd på ett försäkringsbolag diskuterar polisens begäran med bola
 2 En ekonomisk rådgivare kallar sitt bolag ”Min tjänstepensionsförening AB”. Det är ingen sådan förening, och rådgivaren vet det.|Ordet är skyddat i företagsnamn.|fn BE n
 2 Ett aktiebolag köper ett färdigt företagsnamn med ordet tjänstepensionsförening. Det kontrollerar inte reglerna och använder namnet.|Oaktsamhet räcker.|n fn SV
 3 En tjänstepensionsförening har lagts ner. Ägarna till ett nytt bolag fortsätter att använda det gamla företagsnamnet med ordet tjänstepensionsförening.|Det nya bolaget är ingen tjänstepensionsförening.|n fn FS
+2 En grupp konsulter startar ett rådgivningsbolag och döper det till ”Trygghetens tjänstepensionsförening”. Det är inte någon sådan förening.|Ordet får bara användas av riktiga tjänstepensionsföreningar.|fn BE n
 i2 En riktig tjänstepensionsförening använder ordet i sitt företagsnamn.|Den ska använda ordet.|Namnet är tillåtet.|fn FS
 i2 En kvinna skriver en skoluppsats om vad en tjänstepensionsförening är.|Hon använder inte ordet i ett företagsnamn.|Förbudet gäller företagsnamn.|fn FS
 ? 1 Vad gäller brottet?|+Ett ord i ett företagsnamn|-Ett ord i en roman // Förbudet gäller företagsnamn.|-Ett ord i en sång // Förbudet gäller företagsnamn.|-Ett ord i ett samtal // Förbudet gäller företagsnamn.
@@ -250,6 +259,7 @@ i2 Ett tjänstepensionsföretag svarar på åklagarens frågor inom rätt tid.|F
 2 Ett försäkringsbolag från Norge har verksamhet i Sverige. Chefen ska lämna uppgifter till Finansinspektionen och ljuger om hur många försäkringar det säljer här.|En oriktig uppgift lämnas om något som företaget måste redovisa.|OF BO n
 2 En agent för ett brittiskt försäkringsbolag kopierar förra årets siffror till den obligatoriska rapporten till Finansinspektionen. De stämmer inte längre.|Oaktsamhet räcker.|n OI fm
 3 Ett utländskt försäkringsbolag skriver i den obligatoriska rapporten till Finansinspektionen att ”problemen är lösta”. Det utelämnar att bara ett av tio är löst.|Även vilseledande uppgifter omfattas.|n OF SV
+2 Ett danskt försäkringsbolag ska rapportera sina svenska kunder till Finansinspektionen. Chefen halverar antalet för att slippa en granskning.|Den obligatoriska uppgiften är falsk.|OF BO n
 i2 Ett utländskt försäkringsbolag lämnar riktiga uppgifter till Finansinspektionen.|Uppgifterna är riktiga.|Företaget gör det som krävs.|OF fm
 i2 Ett utländskt försäkringsbolag skriver fel i ett reklamblad om hur gammalt företaget är. Uppgiften lämnas inte till Finansinspektionen.|Brottet gäller uppgifter till Finansinspektionen.|Mottagaren är en annan.|OF fn
 ? 1 Till vem lämnas uppgiften?|+Finansinspektionen|-Konsumenten // Det är Finansinspektionen.|-Kommunen // Det är Finansinspektionen.|-Tullverket // Det är Finansinspektionen.
@@ -320,6 +330,7 @@ i2 Ett finansiellt holdingföretag ger åklagaren de uppgifter som den har begä
 2 I en svår kris har staten infört valutareglering. En man köper dollar för två miljoner fast det är förbjudet utan tillstånd. Utgå från att brottet varken är ringa eller grovt.|Han bryter med uppsåt mot regleringen.|SU PT n
 2 Valutareglering gäller. En kvinna söker tillstånd att skicka pengar utomlands. Hon ljuger om att de ska betala en operation och får tillståndet. Utgå från att brottet varken är ringa eller grovt. Frågan gäller regleringen.|Tillståndet beviljas på grund av en oriktig uppgift.|kr OF n
 3 Valutareglering gäller. En företagare låter sin anställda stå som avsändare för att komma runt ett förbud att föra ut pengar. Utgå från att brottet varken är ringa eller grovt. Frågan gäller företagaren.|Det är förbjudet att använda en bulvan för att kringgå förbudet.|n PT ID
+2 Valutareglering gäller. En man packar 400 000 kronor i sedlar i ett däck och kör mot gränsen. Han vet att utförseln kräver tillstånd. Utgå från att brottet inte är grovt.|Reglerna om utförsel följs inte.|SU PT n
 i2 Ingen valutareglering gäller. En man växlar 100 000 kronor till euro.|Brottet kräver att ett beslut om valutareglering gäller.|Det är fritt att växla pengar.|PT SU
 i2 Valutareglering gäller. En turist växlar ett litet belopp som reglerna tillåter.|Beloppet är tillåtet.|Ingen regel överträds.|kr SU
 ? 2 När kan brottet begås?|+Bara när ett beslut om valutareglering gäller|-Alltid när någon växlar pengar // Det krävs en reglering.|-Bara på flygplatser // Platsen avgör inte.|-Bara i december // Tiden på året avgör inte.
@@ -338,6 +349,7 @@ i2 Valutareglering gäller. Ett företag får tillstånd att betala 800 miljoner
 2 Riksbanken förelägger ett finansbolag att uppge alla nya lån. VD låter med avsikt bli att svara. Utgå från att brottet varken är ringa eller grovt.|Uppgiften lämnas inte trots skyldigheten.|va OO n
 2 Ett kreditföretag ska enligt Riksbankens föreläggande uppge sina lån till husköp. Chefen ändrar siffran med avsikt. Utgå från att brottet varken är ringa eller grovt.|En oriktig uppgift lämnas med uppsåt.|va BO n
 3 En bank svarar på Riksbankens föreläggande men döljer med avsikt ett dotterbolags lån, som också skulle ha redovisats. Utgå från att brottet varken är ringa eller grovt.|En viktig del saknas, så svaret är oriktigt.|n va OF
+2 Riksbanken förelägger ett inkassobolag att redovisa sina krediter. Ekonomichefen skriver ”inga” fast det finns 3 000. Utgå från att brottet inte är grovt.|Uppgiften är medvetet falsk.|va OO n
 i2 En bank lämnar alla uppgifter som Riksbanken har krävt.|Skyldigheten är uppfylld.|Uppgifterna är riktiga.|va OO
 i2 En privatperson svarar inte på en frivillig enkät om sin ekonomi från Riksbanken.|Brottet gäller finansiella företag som har fått ett föreläggande.|Enkäten är frivillig.|va OO
 ? 1 Vem har begärt uppgiften?|+Riksbanken|-Polisen // Det är Riksbanken.|-Kommunen // Det är Riksbanken.|-Kunden // Det är Riksbanken.

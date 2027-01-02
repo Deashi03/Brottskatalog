@@ -34,6 +34,7 @@ window.BK_FRAGOR32(String.raw`
 2 En maskinist öppnar fel ventil fast den är tydligt märkt. Oljan rinner ut i hamnen. Utgå från att inget strängare straffbud gäller.|Oaktsamhet räcker.|n lt ld
 2 Ett utländskt tankfartyg spolar sina tankar i Sveriges ekonomiska zon. Kaptenen har gett order om det. Oljan hamnar i havet. Utgå från att inget strängare straffbud gäller.|Förbudet gäller även i den ekonomiska zonen.|ez n bu
 3 En styrman släpper ut rester av ett skadligt kemiskt ämne från lastrummet. Föreskrifterna förbjuder det, men styrmannen säger att bara olja är förbjuden. Utgå från att inget strängare straffbud gäller.|Förbudet omfattar även andra skadliga ämnen enligt föreskrifterna.|m8 n GI
+2 En fiskare pumpar ut oljigt slagvatten i Ålands hav på natten för att slippa kön i hamnen. Utgå från att inget strängare straffbud gäller.|Oljigt vatten får inte släppas ut.|lt m8 n
 i2 En maskinist pumpar över oljerester till mottagningen i hamnen.|Oljan släpps inte ut i vattnet.|Oljan lämnas på rätt plats.|lt ld
 ? 2 Var gäller oljeförbudet direkt enligt lagen?|+Sveriges sjöterritorium|+Sveriges ekonomiska zon|+Östersjöområdet|-Bara i hamnar // Det gäller mycket större områden.|-Bara i insjöar // Det gäller även havet.
 ? 1 Vilken skuld krävs?|+Uppsåt eller oaktsamhet|-Bara uppsåt // Även oaktsamhet räcker.|-Bara grov oaktsamhet // Vanlig oaktsamhet räcker.|-Ingen skuld // Uppsåt eller oaktsamhet krävs.
@@ -43,6 +44,7 @@ i2 En maskinist pumpar över oljerester till mottagningen i hamnen.|Oljan släpp
 2 Kaptenen har lämnat över ansvaret för oljan till den tekniska chefen. Chefen sover i stället för att övervaka en överföring, och olja rinner ut. Frågan gäller chefens tillsyn.|Ansvaret kan ligga på ett annat befäl.|n ld st2
 3 En ny kapten får inga rapporter om oljan på tre veckor och frågar aldrig. Besättningen har under tiden tömt olja i havet. Frågan gäller kaptenen.|Oaktsamhet räcker. Kaptenen borde ha kontrollerat.|n ld lo
 3 En kapten ger alla nyanställda en broschyr om olja men kontrollerar aldrig arbetet, trots flera klagomål om utsläpp. Nya utsläpp sker. Frågan gäller kaptenen.|Information räcker inte när det finns tecken på utsläpp.|n fk ld
+2 Befälhavaren hör en motorman säga att oljefiltret kopplas förbi varje natt. Hen svarar: ”Det vill jag inte veta något om.” Olja släpps ut. Frågan gäller befälhavaren.|Befälhavaren måste se till att olja inte släpps ut.|ld lo n
 i2 En kapten har tydliga rutiner och kontrollerar dem varje dag. En matros tömmer ändå olja i havet i smyg. Frågan gäller kaptenen.|Kaptenen har inte brustit i tillsynen.|Kaptenen gjorde det som behövdes.|lu ld
 ? 2 Vem kan begå brottet?|+Befälhavaren|+Ett befäl som har fått ansvaret|-En passagerare // Passageraren har ingen sådan tillsyn.|-Hamnens kiosk // Den har ingen sådan tillsyn.
 ? 2 Vad är skillnaden mot det förbjudna utsläppet?|+Här gäller ansvaret bristande tillsyn|-Här måste kaptenen själv tömma oljan // Då gäller utsläppsbrottet.|-Här krävs det att någon skadas // Det krävs inte.|-Här är straffet bara böter // Även fängelse ingår.
@@ -52,6 +54,7 @@ i2 En kapten har tydliga rutiner och kontrollerar dem varje dag. En matros tömm
 2 Två fartyg för över olja mellan sig till havs i ett område där läktring är förbjuden enligt föreskrifterna.|Läktring betyder att last förs över mellan fartyg. Den är förbjuden där.|lu ez n
 2 Ett fartyg har gått på grund. Kaptenen får ett föreläggande att inte pumpa om oljan, men läser det inte och pumpar ändå. Ingen olja kommer ut.|Oaktsamhet räcker, och ingen skada krävs.|n lu lt
 3 Ett fartyg får gå till ett varv endast via en viss färdväg enligt ett föreläggande. Kaptenen väljer en kortare väg genom en skyddad skärgård.|Även villkor om färdväg måste följas.|n fo2 ld
+2 Transportstyrelsen bestämmer att en läckande tanker ska ligga kvar vid kaj. Redaren beordrar fartyget att gå ut före gryningen.|Förbudet att avgå följs inte.|fs OB n
 i2 Ett fartyg väntar i hamnen tills förbudet mot avgång har hävts. Sedan seglar det.|Förbudet gäller inte längre.|Beslutet har följts.|ld fs
 ? 2 Vad kan ett förbud eller föreläggande gälla?|+Att fartyget inte får avgå|+Att en viss utrustning inte får användas|+Att en viss färdväg ska följas|-Vilken musik som spelas // Det rör inte förorening.|-Vad passagerarna äter // Det rör inte förorening.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst ett år|-Bara böter // Även fängelse ingår.|-Fängelse i högst sex år // Maxstraffet är ett år.|-Inget straff // Brottet är straffbart.
@@ -61,6 +64,7 @@ i2 Ett fartyg väntar i hamnen tills förbudet mot avgång har hävts. Sedan seg
 2 En kapten använder ett fartyg fast tillsynsmyndigheten har förbjudit det eftersom oljecertifikatet har gått ut.|Förbudet att använda fartyget överträds.|lo bp n
 2 En redare glömmer att låta besikta fartygets oljeutrustning. Datumet passerade för ett halvår sedan.|Redaren ska se till att besiktningen görs. Oaktsamhet räcker.|n lo bp
 3 En kapten gömmer oljedagboken när en inspektör kommer ombord. Alla anteckningar är riktiga.|Dagboken ska hållas tillgänglig. Det är straffbart att med uppsåt låta bli.|n UR bp
+2 En maskinchef skriver i efterhand in en månad av påhittade tömningar i oljedagboken inför en kontroll.|Dagboken ska vara rätt och föras löpande.|lu fk n
 i2 En kapten kan inte visa dagboken, eftersom den blev förstörd i en brand samma morgon.|Det krävs uppsåt för att inte hålla dagboken tillgänglig.|Kaptenen gömmer den inte.|lo bp
 ? 2 Vad kan brottet gälla?|+Dagböcker|+Rapporter om utsläpp|+Besiktning|-Passagerarlistor // De rör andra regler.|-Lönelistor // De rör andra regler.
 ? 2 Vilka kan begå brottet?|+Befälhavaren|+Redaren eller ägaren|-Bara passagerare // Det är de ansvariga för fartyget.|-Bara tulltjänstemän // Det är de ansvariga för fartyget.
@@ -70,6 +74,7 @@ i2 En kapten kan inte visa dagboken, eftersom den blev förstörd i en brand sam
 2 En oljehamn lastar ett fartyg som har vägrat att uppge vilka lösningsmedel som finns i spolvattnet. Lastningen är förbjuden enligt lagen, och chefen vet det.|Ett förbud mot lastning överträds.|lf ld n
 3 En kapten märker inte oljan i lasten så som föreskrifterna kräver. Hen trodde att hamnen skulle göra det men frågade inte.|Oaktsamhet räcker när det gäller märkningen.|n ld lf
 3 En redare vill förlänga ett certifikat och säger att fartyget är ombyggt enligt kraven. Ombyggnaden har inte börjat.|Även uppgifter för att förlänga tiden omfattas.|ld n OF
+2 En teknisk chef skriver till tillsynsmyndigheten att fartygets oljefilter är nytt för att få ett certifikat. Filtret är från 1998, och chefen vet det. Bara uppgiften ska bedömas.|Uppgiften är medvetet fel och lämnas för att få ett certifikat.|ld bd n
 i2 En redare skriver fel datum av misstag i en ansökan om certifikat och rättar det samma dag.|Den oriktiga uppgiften måste lämnas med uppsåt.|Felet var ett misstag.|ld bd
 ? 2 Vilken skuld krävs för den oriktiga uppgiften?|+Uppsåt|-Oaktsamhet // Den räcker inte för uppgiften.|-Grov oaktsamhet // Den räcker inte för uppgiften.|-Ingen skuld // Uppsåt krävs.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst två år // Skalan är bara böter.|-Fängelse i högst ett år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
@@ -80,6 +85,7 @@ i2 En redare skriver fel datum av misstag i en ansökan om certifikat och rätta
 2 En matros trycker på fel knapp utan att läsa på panelen. Obehandlat barlastvatten rinner ut. Utgå från att inget strängare straffbud gäller.|Oaktsamhet räcker.|n bt lu
 3 Ett fartyg släpper ut barlastvatten i ett område där regeringen har förbjudit det för den trafiken. Kaptenen har sett förbudet men har bråttom. Utgå från att inget strängare straffbud gäller.|Ett särskilt förbud för området gäller också.|lf ez n
 3 En kapten säger att vattnet är rent eftersom det ser klart ut. Det har inte behandlats, och små djur följer med ut. Utgå från att inget strängare straffbud gäller.|Kravet på hantering gäller även när vattnet ser rent ut.|n iv2 bt
+2 En befälhavare byter barlastvatten i Kalmarsund i stället för ute på öppet hav, fast fartyget saknar rening. Hen vill spara fyra timmar.|Obehandlat barlastvatten får inte släppas ut där.|lu bd n
 i2 Ett fartyg behandlar allt barlastvatten med sitt godkända system innan det släpps ut.|Vattnet har hanterats enligt lagen.|Utsläppet är tillåtet.|lu bt
 ? 2 Varför måste barlastvatten behandlas?|+För att främmande djur och växter inte ska spridas|-För att vattnet ska smaka bättre // Det är inte syftet.|-För att fartyget ska bli tyngre // Det är inte syftet.|-För att hamnen ska få betalt // Det är inte syftet.
 ? 2 Vilka sätt är tillåtna?|+Behandling med godkänt system|+Att lämna vattnet i en mottagningsanordning|-Att tömma det på natten // Det är ingen hantering.|-Att tömma det långsamt // Det är ingen hantering.
@@ -89,6 +95,7 @@ i2 Ett fartyg behandlar allt barlastvatten med sitt godkända system innan det s
 2 En kapten har aldrig lärt besättningen hur barlastsystemet fungerar. De släpper ut vatten utan rening. Frågan gäller kaptenens tillsyn.|Oaktsamhet räcker.|n lt bd
 3 En kapten får ett larm om utsläpp i ett område med förbud mot barlastvatten. Hen stänger av ljudet och går och lägger sig. Frågan gäller kaptenens tillsyn.|Tillsynen gäller även förbud i vissa områden.|n lt bf
 3 En kapten litar på en styrman som två gånger har släppt ut vatten fel. Kaptenen gör inga kontroller, och det händer igen. Frågan gäller kaptenens tillsyn.|När det har hänt förut behövs bättre kontroll.|n bd lt
+2 En befälhavare går och lägger sig när tankarna ska tömmas och säger att matrosen får ”göra som vanligt”. Matrosen har aldrig gjort det förut, och obehandlat vatten släpps ut. Frågan gäller befälhavaren.|Befälhavaren har brustit i sin tillsyn.|lt bp n
 i2 En kapten kontrollerar reningen varje dag. Ett plötsligt fel i systemet, som ingen kunde märka, släpper ut lite vatten.|Kaptenen har inte brustit i tillsynen.|Felet kunde inte upptäckas.|bu bp
 ? 1 Vem gäller brottet?|+Befälhavaren|-Alla passagerare // Det är befälhavaren.|-Lastens köpare // Det är befälhavaren.|-Hamnens vakter // Det är befälhavaren.
 ? 2 Vad gäller tillsynen?|+Att barlastvatten hanteras rätt|-Att maten är varm // Det är inte den tillsynen.|-Att lasten säljs // Det är inte den tillsynen.|-Att alla sover åtta timmar // Det är inte den tillsynen.
@@ -98,6 +105,7 @@ i2 En kapten kontrollerar reningen varje dag. Ett plötsligt fel i systemet, som
 2 Ett fartyg får inte använda sitt trasiga barlastsystem enligt ett beslut. Maskinisten hade inte läst beslutet, fast det låg på bordet. Hen använder systemet.|Oaktsamhet räcker.|n bp lf
 3 Ett fartyg har förbjudits att fortsätta sin resa eftersom besättningen inte kan hantera barlastvattnet. Redaren beordrar avresa efter en snabb genomgång, utan att fråga myndigheten.|Förbudet gäller tills myndigheten ändrar det.|n lf bt
 3 Ett fartyg får ett föreläggande enligt barlastvattenlagen om att åtgärda en brist. Kaptenen anser att beslutet är fel, struntar i det och släpper ut vatten.|Den som anser att beslutet är fel får överklaga. Beslutet måste ändå följas.|n lo lf
+2 Ett fartyg får besked om att barlasttankarna ska vara stängda tills ett prov är klart. Styrmannen öppnar dem samma kväll för att kunna lasta.|Förbudet gällde tills provet var klart.|lf OB n
 i2 Ett fartyg får en varning men inget förbud. Det rättar felet samma dag.|Inget förbud eller föreläggande har överträtts.|Felet är rättat.|bp lf
 ? 2 Vad kan ett förbud gälla?|+Fartygets avgång|+Utsläpp av barlastvatten|-Fartygets färg // Den rör inte barlastvattnet.|-Besättningens kläder // De rör inte barlastvattnet.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst ett år|-Bara böter // Även fängelse ingår.|-Fängelse i högst fyra år // Maxstraffet är ett år.|-Inget straff // Brottet är straffbart.
@@ -107,6 +115,7 @@ i2 Ett fartyg får en varning men inget förbud. Det rättar felet samma dag.|In
 2 En kapten framför ett fartyg som myndigheten har förbjudit eftersom det saknar giltigt barlastvattencertifikat.|Ett sådant användningsförbud överträds.|bf ld n
 2 En styrman följer inte fartygets godkända plan när hen flyttar sediment mellan tankar. Hen har inte läst den. Inget vatten släpps ut.|Planen ska följas. Oaktsamhet räcker.|n bu bd
 3 En kapten säger till inspektören att barlastvattendagboken är försvunnen. Den ligger i kaptenens väska.|Dagboken ska hållas tillgänglig. Här sker det med uppsåt.|bd n ld
+2 En redare skickar ut ett fartyg utan den plan för barlastvatten som måste finnas ombord. Hen vet om det men säger att planen ligger på kontoret.|Planen måste finnas ombord.|ld bd n
 i2 Ett fartyg har en godkänd plan, giltigt certifikat och gjord besiktning. Besättningen följer planen.|Alla krav är uppfyllda.|Inget saknas.|bd bf
 ? 2 Vad kan brottet gälla?|+Att hanteringsplanen saknas|+Att planen inte följs|+Att besiktningen inte är gjord|-Att fartyget är långsamt // Det rör inte barlastvattnet.|-Att biljetterna är dyra // Det rör inte barlastvattnet.
 ? 2 Vem kan begå brottet?|+Befälhavaren|+En ansvarig person hos redaren|-En passagerare som läser // Passageraren har inget sådant ansvar.|-En fågelskådare på land // Hen har inget sådant ansvar.
