@@ -79,6 +79,7 @@ i2 En man säljer sin bil. Det är fred, och inget beslut gäller.|Mannen får s
 2 Under krig gömmer en firma 200 lastbilar som staten har beslutat att ta enligt förfogandelagen. Den säljer dem utomlands för egen vinst. Utgå från att inget brott i brottsbalken är begånget.|Det gäller en betydande mängd och sker för vinst.|fo fa n
 2 Under krig har reservdelar till ett sjukhus belagts med förbud enligt förfogandelagen. En handlare säljer med flit de sista delarna till högstbjudande. Människor riskerar att dö. Utgå från att inget brott i brottsbalken är begånget.|Gärningen är särskilt farlig.|fo fa n
 3 Under krig lämnar en grossist med flit falska listor enligt förfogandelagen. Grossisten döljer 90 procent av all diesel i ett län för att sälja den dyrt. Utgå från att inget brott i brottsbalken är begånget.|Mängden är stor och syftet är vinst.|fo pl n
+2 En rederiägare får i krigstid ett beslut om att lämna sina färjor enligt förfogandelagen. Hen sänker tre av dem med flit, och en hel ö kan inte utrymmas.|Det sker med flit och får mycket allvarliga följder.|fo fa n
 i2 Under krig lämnar ett företag 300 fordon till staten enligt beslutet.|Beslutet följs.|Den stora mängden är inget brott.|fo fa
 ? 2 Vad kan göra brottet grovt?|+Vinningssyfte|+En betydande mängd egendom|-Att egendomen är gul // Det saknar betydelse.|-Att ägaren är gift // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i högst två år|-Böter // Grovt brott ger fängelse.|-Böter eller fängelse i högst sex månader // Det gäller normalfallet.|-Fängelse i lägst fyra år // Maxstraffet är två år.
@@ -106,6 +107,7 @@ i2 Det är fred. En man köper 30 paket kaffe på rea.|Ingen ransonering gäller
 2 Det är krig och bensin är ransonerad. En liga trycker tusentals falska ransoneringsbevis och säljer dem. Frågan gäller ransoneringslagen, och utgå från att inget brott i brottsbalken är begånget.|Omfattningen är stor och syftet är vinst.|rb UR n
 2 Det är krig och mjöl är ransonerat. En kvarn säljer med flit 80 ton utan bevis och tjänar flera miljoner kronor.|Mängden och vinsten är stor.|rb rr n
 3 Det är krig och ett livsviktigt läkemedel är ransonerat. En handlare säljer med flit hela lagret till en enda rik kund. Sjukhuset blir utan.|Gärningen är särskilt farlig även om det bara är en försäljning.|rb ra n
+2 Landet är i krig, och insulin är ransonerat. En grossist säljer 9 000 doser svart till högstbjudande medan sjuka blir utan.|Det är medvetet och hotar människors liv.|rb UR n
 i2 Det är krig och mjöl är ransonerat. En kvarn säljer 80 ton mot giltiga bevis.|Reglerna följs.|Den stora mängden är inget brott.|rb rr
 ? 2 Vad kan göra brottet grovt?|+Vinstsyfte|+Stor mängd|-Att kunden står i kö // Det saknar betydelse.|-Att varan är söt // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i högst två år|-Böter // Grovt brott ger fängelse.|-Böter eller fängelse i högst sex månader // Det gäller normalfallet.|-Fängelse i lägst fyra år // Maxstraffet är två år.
@@ -142,6 +144,7 @@ i2 Det är fred. En villaägare säger nej till en vän som vill bo i källaren.
 2 Det är krig. En grupp river avspärrningar och leder tusentals bilar ut på en väg i ett område som ingen får lämna. Armén kommer inte fram, och försvaret skadas kännbart.|Det sker under höjd beredskap och skadar totalförsvaret kännbart.|ui SA n
 2 Det är krig. En ägare till 40 hotell vägrar att följa förelägganden om att ta emot utrymda. Tusentals människor och flera förband stoppas i kylan, och försvaret skadas kännbart.|Vägran får mycket stora följder.|ui fg n
 3 Det är krig. En man flyttar in i ett område med inflyttningsförbud. Hans ljus avslöjar en hemlig ställning, och försvaret skadas kännbart. Han struntade i alla varningar.|Även en enda person kan orsaka kännbar skada.|ui SP n
+2 Under ett krig ska en stad utrymmas. En ägare av ett bussbolag hindrar med flit 60 bussar från att köra, trots ett föreläggande. Tusentals blir kvar i farozonen.|Följderna är mycket allvarliga.|ui SA n
 i2 Det är krig. En ägare till 40 hotell tar emot alla utrymda enligt föreläggandena.|Föreläggandena följs.|Ägaren hjälper totalförsvaret.|ui fg
 ? 2 Vad kan göra brottet grovt?|+Att totalförsvaret har skadats kännbart under höjd beredskap|-Att huset var litet // Det saknar betydelse.|-Att det var en söndag // Det saknar betydelse.|-Att ägaren var arg // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i sex månader till fyra år|-Böter // Grovt brott ger fängelse.|-Böter eller fängelse i högst ett år // Det gäller normalfallet.|-Fängelse på livstid // Det gäller inte detta brott.
@@ -160,6 +163,7 @@ i2 Det är fred. En fabriksägare vägrar att låna ut en maskin till ett museum
 2 Sverige är i krig. En hamnchef vägrar med flit att förstöra hamnens kranar trots ett föreläggande. Fienden använder dem för att lasta av stridsvagnar.|Egendomen hjälper angriparen väsentligt.|un SA n
 2 Sverige är i krig. En ägare av ett stort lager flygbränsle följer med flit inte beslutet om att flytta det. Det är livsviktigt för försvaret.|Egendomen har stor betydelse för totalförsvaret.|un fo n
 3 Sverige är i krig. En företagare säger till myndigheten att alla radiosändare är förstörda. Hen har med flit gömt dem för att sälja dem senare, och fienden hittar dem.|Sändarna är viktiga i krig, och brottet sker med uppsåt.|un fa n
+2 När kriget når länet ska ett datacenter tömmas enligt ett beslut om undanförsel. Direktören låter det stå orört med flit för att få betalt av fienden.|Fienden får stor nytta av det, och direktören gör det med flit.|un SA n
 i2 Sverige är i krig. En depåchef förstör bränslet enligt ett föreläggande.|Föreläggandet följs.|Förstörelsen är tillåten.|un SG
 ? 2 Vad ska domstolen särskilt beakta?|+Om Sverige är i krig|+Om egendomen har stor betydelse för totalförsvaret|-Om ägaren har hund // Det saknar betydelse.|-Om egendomen är ny // Det avgör inte.
 ? 1 Vilket straff har brottet?|+Fängelse i sex månader till fyra år|-Böter // Grovt brott ger fängelse.|-Böter eller fängelse i högst ett år // Det gäller normalfallet.|-Fängelse på livstid // Det gäller inte detta brott.
@@ -178,6 +182,7 @@ i2 Det är fred. En förening använder skyddsrummet som cykelrum på ett sätt 
 2 Det är krig. Ägaren till ett garage med skyddsrum för 900 personer låser dörrarna under ett bombanfall. Många skadas utanför.|Många människor förlorar sitt skydd.|sk VK n
 2 Det är krig. En fabrik släpper inte in personalen från elförsörjningen i skyddsrummet. Elen slås ut i länet och försvaret skadas kännbart.|Gärningen medför kännbar skada för totalförsvaret.|sk sf n
 3 Det är krig. En husägare kräver 5 000 kronor per person för plats i skyddsrummet medan bomberna faller. Hundratals människor som inte kan betala nekas.|Att ta betalt under livsfara för många är mycket allvarligt.|sk UT n
+2 Kriget pågår, och flyglarmet går. En restaurangägare har fyllt skyddsrummet för 400 personer med vin och vägrar att öppna. Grannarna får stanna på gatan.|Många människor utsätts för livsfara.|sk VK n
 i2 Det är krig. En ägare fyller hela sitt skyddsrum enligt reglerna. När det är fullt visas nästa grupp till ett annat.|Ägaren har berett plats.|Skyddsrummet är fullt.|sk sf
 ? 2 Vad kan göra brottet grovt?|+Att försvaret skadas kännbart|+Att många människor är i livsfara|-Att dörren är tung // Det saknar betydelse.|-Att rummet är kallt // Det avgör inte.
 ? 1 Vilket straff har brottet?|+Fängelse i sex månader till fyra år|-Böter // Grovt brott ger fängelse.|-Böter eller fängelse i högst ett år // Det gäller normalfallet.|-Fängelse på livstid // Det gäller inte detta brott.
@@ -264,6 +269,7 @@ i2 Inget hyresstopp gäller. En värd och en hyresgäst kommer överens om en ny
 2 Det är prisstopp på blöjor. En kedja med 60 butiker tar med flit tredubbelt pris i ett år och tjänar 25 miljoner kronor.|Vinsten är av betydande storlek.|po OK n
 2 Det är prisstopp på bränsle. En handlare har två bokföringar för att dölja att priserna med flit är för höga. Frågan gäller prisregleringen.|Vilseledande bokföring kan göra brottet grovt.|po BO n
 3 Det är hyresstopp. Ett bolag tar med flit ut olaglig hyra av 800 familjer och låter dem skriva på falska kvitton. Inget annat straffbud gäller.|Omfattningen och kvittona gör brottet grovt.|ph po n
+2 Regeringen har infört högstpris på mediciner. En grossist med kunder i hela landet tar med flit fyra gånger så mycket och pressar sjukhusen på 80 miljoner kronor. Frågan gäller prisregleringen.|Det gäller mycket stora belopp och livsviktiga varor.|po OK n
 i2 Det är prisstopp på blöjor. En stor kedja säljer miljoner blöjor till tillåtet pris.|Priset är tillåtet.|Den stora försäljningen är inget brott.|po pu
 ? 2 Vad ska domstolen särskilt beakta?|+Om personen ville få en mycket stor vinst|+Om bokföringen var vilseledande|-Om butiken låg i en stad // Det saknar betydelse.|-Om varan var populär // Det avgör inte.
 ? 1 Vilket straff har brottet?|+Fängelse i högst två år|-Böter // Grovt brott ger fängelse.|-Böter eller fängelse i högst sex månader // Det gäller normalfallet.|-Fängelse i lägst fyra år // Maxstraffet är två år.

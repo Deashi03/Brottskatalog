@@ -224,6 +224,7 @@ i2 En passagerare på museijärnvägen dricker öl i restaurangvagnen.|Reglerna 
 2 En förare på en museijärnväg enligt lagen om nationella järnvägssystem kör barnfamiljer med 1,1 promille. Turen går bra.|En promille på minst 1,0 talar för grovt brott.|nf jg n
 2 En förare på en lokal järnväg enligt lagen om nationella järnvägssystem är så påverkad att hen somnar och kör genom en stängd grind.|Körningen innebär en påtaglig fara.|nf SG n
 3 Folk plockar blommor mellan rälsen på en museijärnväg som omfattas av lagen om nationella järnvägssystem. Lokföraren ser dem men lossar ändå bromsen i den branta backen. Provet visar 0,8 promille.|Den påtagliga faran gör brottet grovt.|nf jg VK
+2 En lokförare på en museijärnväg enligt lagen om nationella järnvägssystem har 1,4 promille vid en skolutflykt. Hen har druckit i hytten under körningen.|Hen är mycket berusad och ansvarar för många människor.|nf jg n
 i2 En nykter förare på en museijärnväg kör för fort av misstag. Ingen är påverkad.|Brottet kräver påverkan av alkohol eller andra medel.|Föraren är nykter.|nf ns
 ? 2 Vilka omständigheter talar för grovt brott?|+Minst 1,0 promille|+Avsevärd påverkan|+Påtaglig fara|-Gammalt lok // Det saknar betydelse.|-Många vagnar // Det räcker inte ensamt.
 ? 1 Vilket straff har brottet?|+Fängelse i högst två år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst sex månader // Det gäller när brottet inte är grovt.|-Fängelse i högst fyra år // Maxstraffet är två år.
@@ -232,6 +233,7 @@ i2 En nykter förare på en museijärnväg kör för fort av misstag. Ingen är 
 2 En signalvakt på en museijärnväg enligt lagen om nationella järnvägssystem är så full att hen inte hittar rätt spak. Hen kör inget tåg.|Hen kan inte göra sin säkerhetskritiska uppgift.|nf js n
 2 En vakt som fäller bommarna på en lokal järnväg enligt lagen om nationella järnvägssystem är påverkad av narkotika och glömmer vad hen ska göra. Uppgiften är säkerhetskritisk.|Påverkan gör att uppgiften inte kan utföras säkert.|NA ts n
 3 En tågklarerare på en museijärnväg enligt lagen om nationella järnvägssystem har druckit hela natten. Hen säger att hen är van och kan jobba, men kollegorna ser att hen vinglar.|Det är den verkliga påverkan som avgör.|n nf FF
+2 En museijärnväg omfattas av lagen om nationella järnvägssystem. Den som ska ge klartecken till tåget är så full att hen vinkar med fel flagga.|Hen kan inte göra sin viktiga uppgift säkert.|nf js n
 i2 En guide på en museijärnväg berättar om loken och har druckit ett glas vin. Guiden har inga säkerhetskritiska uppgifter.|Brottet gäller säkerhetskritiska uppgifter.|Guidens arbete påverkar inte säkerheten.|nf js
 ? 2 Vem gäller brottet?|+Den som har säkerhetskritiska uppgifter utan att köra tåget|-Den som kör tåget // För föraren finns ett annat brott.|-Passagerarna // De har ingen sådan uppgift.|-Den som äger marken // Hen har ingen sådan uppgift.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst två år|-Bara böter // Även fängelse ingår.|-Böter eller fängelse i högst sex månader // Maxstraffet är två år.|-Fängelse i lägst två år // Två år är det högsta straffet.
@@ -259,6 +261,7 @@ i2 En nykter tunnelbaneförare bromsar hårt för att undvika en person på spå
 1 En tågklarerare i tunnelbanan är kraftigt berusad. Hen ställer fel växel. Hen kör inget tåg.|Uppgiften är viktig för säkerheten, och hen är för påverkad.|tf js n
 2 En tekniker kontrollerar tunnelbanetågens bromsar. Hen är påverkad av narkotika och hoppar över hälften av stegen. Uppgiften är viktig för säkerheten.|Hen kan inte utföra kontrollen säkert.|NA tv n
 3 En brandvakt i tunnelbanan har druckit och somnar. Uppgiften är att stoppa trafiken vid rök, vilket är viktigt för säkerheten.|Det krävs inte att någon brand har uppstått.|AV n tf
+2 En vakt ska se till att ingen är på spåret innan strömmen slås på i tunnelbanan. Hen har tagit narkotika och ser dubbelt.|Hen är påverkad i en uppgift som är viktig för säkerheten.|tf js n
 i2 En städare i tunnelbanan har druckit ett glas vin. Städningen har ingen betydelse för trafikens säkerhet.|Uppgiften är inte av väsentlig betydelse för säkerheten.|Städningen påverkar inte säkerheten.|tf js
 ? 2 Vad krävs för brottet?|+En uppgift av väsentlig betydelse för säkerheten|+Så stark påverkan att uppgiften inte kan utföras säkert|-Att personen kör tåget // För föraren finns en annan regel.|-Att en olycka har hänt // Det krävs inte.
 ? 1 Vilket är maxstraffet?|+Fängelse i två år|-Böter // Maxstraffet är högre.|-Fängelse i sex månader // Maxstraffet är högre.|-Fängelse i fyra år // Maxstraffet är lägre.
@@ -296,6 +299,7 @@ i2 Ett företag låter en förare köra en enda dag efter att intyget gått ut. 
 2 Ett tågbolag kör till Danmark. Tillsynsmyndigheten förelägger bolaget, utan vite, att ge förarna mer vila. Chefen struntar i det.|Chefen bryter mot föreläggandet.|kr AM n
 2 Ett järnvägsbolag med trafik till Norge förbjuds utan vite att använda ett visst schema. Chefen läser inte beslutet och schemat används i en månad.|Oaktsamhet räcker.|n kr lk
 3 Ett bolag med trafik till Danmark följer ett förbud utan vite i två veckor. Sedan går det tillbaka till de gamla tiderna.|Förbudet gäller så länge det inte har ändrats.|n kr OB
+2 Ett järnvägsbolag med tåg till Tyskland via Danmark får ett föreläggande utan vite om att rätta sina vilotider. Ledningen säger att det får bli efter sommaren.|Föreläggandet skulle ha följts.|kr AM n
 i2 Ett tågbolag med trafik till Norge bryter mot ett föreläggande med vite om förarnas vila.|Straff döms inte ut när beslutet har förenats med vite.|Vitet tillämpas i stället.|kr AM
 ? 2 Vilken trafik gäller lagen?|+Internationell järnvägstrafik|-Tunnelbana i Stockholm // Lagen gäller järnväg mellan länder.|-Långtradare till Norge // Lagen gäller järnväg.|-Färjor till Finland // Lagen gäller järnväg.
 ? 1 Vilket är maxstraffet?|+Fängelse i ett år|-Böter // Maxstraffet är högre.|-Fängelse i två år // Maxstraffet är lägre.|-Fängelse i sex månader // Maxstraffet är högre.

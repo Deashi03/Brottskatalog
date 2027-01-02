@@ -49,6 +49,7 @@ i2 En kör sjunger en folkvisa från 1700-talet på en konsert.|Skyddet för en 
 2 En grupp spelar in filmer på biografer i flera länder och säljer dem till 80 000 kunder. Den har tekniker, säljare och falska bolag.|Brottet är organiserat och mycket omfattande.|up PT n
 2 En man bygger en betald sajt med 50 000 olovliga böcker. Han har planerat den i två år och flyttar servrarna för att inte upptäckas.|Brottet är planerat och omfattande.|up ut n
 3 Ett företag säljer olovliga kopior av ett dyrt ritprogram till tusentals kunder i fem år. Chefen har instruktioner för hur kopiorna ska döljas.|Omfattningen och planeringen talar för grovt brott.|up uk n
+2 En man driver en betald tv-tjänst med 4 000 olovliga kanaler. Han har 30 återförsäljare och omsätter 60 miljoner kronor.|Verksamheten är yrkesmässig och mycket stor.|up PT n
 i2 En streamingtjänst sänder tusentals filmer till miljoner kunder. Den har avtal med alla filmbolag.|Tjänsten har lov att använda filmerna.|Stor omfattning är inte ett brott när avtal finns.|up ah
 ? 2 Vad kan göra brottet grovt?|+Särskild planering|+Organiserad form|+Större omfattning|-Att filmen är tråkig // Det saknar betydelse.|-Att kunden bor i Norge // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst sex år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst två år // Det gäller normalfallet.|-Fängelse i lägst sex år // Sex år är det högsta straffet.
@@ -86,6 +87,7 @@ i2 En man köper en falsk klocka på semestern för att bära den själv.|Han an
 2 En liga tar in 90 000 falska parfymer med kända märken i falska containrar. Den har lager i fyra städer.|Brottet är organiserat och omfattande.|vm SU n
 2 Ett bolag säljer falska batterier under ett känt märke. Chefen vet att de kan explodera. Tusentals är sålda. Frågan gäller märket.|Farliga varor och stor omfattning talar för grovt brott.|vm pg n
 3 En fabriksägare trycker kända märken på falska mediciner. Det sker efter en detaljerad plan och i flera länder. Frågan gäller märket.|Planeringen, omfattningen och faran talar för grovt brott.|vm up n
+2 Ett nätverk syr in kända märken i 200 000 tröjor och säljer dem i hela Norden. Det har falska fakturor och hemliga lager. Frågan gäller märket.|Det är planerat och i mycket stor skala.|vm SU n
 i2 En stor affärskedja säljer 90 000 äkta parfymer som den har köpt av tillverkaren.|Varorna är äkta.|Kedjan har rätt att sälja dem.|vm SU
 ? 2 Vad kan göra brottet grovt?|+Organiserad form|+Större omfattning|+Att varorna är särskilt farliga|-Att märket är rött // Färgen saknar betydelse.|-Att det är fredag // Dagen saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst sex år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst två år // Det gäller normalfallet.|-Fängelse i lägst sex år // Sex år är det högsta straffet.
@@ -104,6 +106,7 @@ i2 Ett företag tillverkar en maskin vars patent gick ut för tre år sedan.|Pat
 2 En liga har en hemlig fabrik. Den gör varje dag 10 000 delar till mobiltelefoner som är skyddade av andras patent.|Brottet är organiserat och omfattande.|pb km n
 2 En koncernledning planerar i ett år hur den ska ta över marknaden från en uppfinnare. Den bygger fyra fabriker för uppfinnarens patentskyddade motor.|Brottet är planerat och av stor omfattning.|pb fy n
 3 En grupp gör en patentskyddad ventil till andningsapparater av dåligt material. Den vet att patienter kan dö. Frågan gäller patentet.|Gärningen är av särskilt farlig art.|pb vg n
+2 Ett bolag får veta av sin jurist att en pump är skyddad av patent. Ledningen flyttar tillverkningen till en hemlig fabrik och säljer 80 000 pumpar med falska typskyltar.|Det är medvetet, dolt och i stor skala.|pb km n
 i2 En fabrik gör 10 000 patentskyddade delar om dagen med licens från den som har patentet.|Licensen ger rätt att tillverka.|Fabriken har lov.|pb mg
 ? 2 Vad kan göra brottet grovt?|+Särskild planering|+Större omfattning|-Att uppfinningen är liten // Storleken saknar betydelse.|-Att fabriken är ny // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst sex år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst två år // Det gäller normalfallet.|-Fängelse i lägst sex år // Sex år är det högsta straffet.
@@ -122,6 +125,7 @@ i2 En man bygger hemma en kopia av en designstol för att sitta på själv.|Mön
 2 En liga kopierar registrerade designlampor. Den säljer 70 000 exemplar genom falska nätbutiker i åtta länder.|Brottet är organiserat och omfattande.|mo vg n
 2 En importör planerar noga i ett år. Hen köper upp varje ny registrerad stol, låter kopiera den och säljer tiotusentals.|Brottet är planerat och av stor omfattning.|mo pg n
 3 En grupp kopierar den registrerade designen på en barnstol men använder svaga skruvar. Den vet att stolen kan rasa och säljer tusentals. Frågan gäller designen.|Gärningen är omfattande och farlig.|mo BE n
+2 Ett möbelbolag har en avdelning som bara kopierar registrerade designsoffor. Under fyra år säljs 50 000 soffor i eget namn.|Kopieringen är systematisk och mycket omfattande.|mo vg n
 i2 Ett varuhus säljer 70 000 designlampor som formgivaren själv har levererat.|Lamporna är äkta.|Försäljningen är tillåten.|mo vg
 ? 2 Vad kan göra brottet grovt?|+Organiserad form|+Större omfattning|-Att stolen är gul // Färgen saknar betydelse.|-Att butiken har kafé // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst sex år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst två år // Det gäller normalfallet.|-Fängelse i lägst sex år // Sex år är det högsta straffet.
@@ -149,6 +153,7 @@ i2 Ett bolag ritar ett eget chip från grunden.|Bolaget kopierar inget.|Det egna
 2 En liga kopierar mönstret i ett bilchip. Den säljer två miljoner kretsar genom skalbolag i fem länder.|Brottet är organiserat och mycket omfattande.|km pg n
 2 En fabrik planerar i flera år hur den ska kopiera alla nya kretsmönster från en konkurrent. Varje kopia säljs i enorma mängder.|Brottet är planerat och av stor omfattning.|km fy n
 3 En grupp gör osäkra kopior av ett skyddat kretsmönster till bromsar i tåg. Den vet att fel kan kosta liv. Frågan gäller kretsmönstret.|Gärningen är av särskilt farlig art.|km SA n
+2 En chef mutar en tekniker för att få filerna till ett skyddat kretsmönster. Sedan gör hens fabrik 900 000 kopior till billiga telefoner. Frågan gäller kretsmönstret.|Det är planerat och i mycket stor skala.|km pg n
 i2 En fabrik tillverkar två miljoner chip på beställning av den som har rätten till kretsmönstret.|Fabriken har lov.|Ingen rätt kränks.|km pg
 ? 2 Vad kan göra brottet grovt?|+Organiserad form|+Särskilt farlig art|-Att chipet är mycket litet // Storleken saknar betydelse.|-Att det är varmt i fabriken // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst sex år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst två år // Det gäller normalfallet.|-Fängelse i lägst sex år // Sex år är det högsta straffet.
@@ -167,6 +172,7 @@ i2 En odlare säljer potatis av en gammal sort som inte längre är skyddad och 
 2 En grupp förökar skyddade tulpaner i växthus i tre länder. Den säljer fem miljoner lökar med falska papper.|Brottet är organiserat och mycket omfattande.|vf UR n
 2 En storodlare planerar noga hur han ska komma runt alla licenser för skyddat vete. Han säljer tusentals ton utsäde i sju år.|Brottet är planerat och omfattande.|vf vs n
 3 Ett nätverk av odlare delar hemligt upp arbetet: en förökar skyddade äppelträd, en märker om dem och en säljer. Det gäller 200 000 träd.|Brottet är organiserat och av stor omfattning.|vf BE n
+2 Ett företag köper tio skyddade rosenbuskar och förökar dem till 400 000. Det gömmer dem bakom falska sortnamn i tre år.|Det är medvetet, dolt och mycket omfattande.|vf UR n
 i2 En storodlare säljer tusentals ton utsäde av en skyddad sort med licens.|Licensen ger rätt att sälja.|Odlaren har lov.|vf vs
 ? 2 Vad kan göra brottet grovt?|+Särskild planering|+Större omfattning|-Att blommorna luktar gott // Det saknar betydelse.|-Att det regnar // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst sex år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst två år // Det gäller normalfallet.|-Fängelse i lägst sex år // Sex år är det högsta straffet.
@@ -194,6 +200,7 @@ i2 En journalist skriver ett företags namn i en artikel om företaget.|Journali
 2 En liga skapar femtio falska kontor med ett stort elbolags företagsnamn. De ringer 100 000 kunder. Frågan gäller företagsnamnet.|Brottet är organiserat och omfattande.|fn ID n
 2 En man planerar i åtta månader hur han ska ta över ett hotells företagsnamn. Han säljer rum i hotellets namn till tusentals gäster. Frågan gäller företagsnamnet.|Brottet är planerat och omfattande.|fn vg n
 3 En grupp använder en känd apoteksfirmas företagsnamn för att sälja livsfarliga piller i stor skala. Frågan gäller företagsnamnet.|Gärningen är av särskilt farlig art.|fn vg OF
+2 Ett nätverk öppnar falska bilverkstäder i tolv städer under en känd kedjas företagsnamn. Tusentals kunder betalar för arbete som aldrig görs. Frågan gäller företagsnamnet.|Många luras, och det sker planerat.|fn ID n
 i2 Ett stort elbolag ringer 100 000 kunder i sitt eget namn.|Bolaget använder sitt eget företagsnamn.|Ingen annans rätt kränks.|fn vm
 ? 2 Vad kan göra brottet grovt?|+Organiserad form|+Större omfattning|-Att namnet är kort // Det saknar betydelse.|-Att kontoret ligger i en källare // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst sex år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst två år // Det gäller normalfallet.|-Fängelse i lägst sex år // Sex år är det högsta straffet.
@@ -212,6 +219,7 @@ i2 En anställd läser hemliga ritningar som hen behöver i sitt arbete.|Den ans
 2 En grupp hackare tar hela forskningen om en ny cancermedicin från ett företag. Den är värd tre miljarder kronor. Frågan gäller hemligheten.|Värdet är mycket stort.|fs SP n
 2 En man tar jobb på ett batteriföretag bara för att i smyg skaffa dess hemliga formler, som han inte har tillgång till i arbetet. Företaget går nästan i konkurs. Frågan gäller hur han skaffar hemligheten.|Skadan är mycket kännbar.|fs fv n
 3 En konkurrent avlyssnar en flygplanstillverkares ledning i ett år och får alla hemliga planer. Hela företagets framtid är i fara. Frågan gäller hemligheterna.|Gärningen är av särskilt farlig art och värdet är stort.|fs fc OA
+2 En städare är i själva verket utskickad av en konkurrent. Hen fotar varje natt ritningar på en ny motor värd två miljarder kronor. Frågan gäller hemligheterna.|Det är planerat och gäller mycket stora värden.|fs SP n
 i2 Ett företag köper licens till en medicin som är värd tre miljarder kronor.|Företaget får informationen lagligt.|Tillgången är inte olovlig.|fs fc
 ? 2 Vad kan göra brottet grovt?|+Betydande värde|+Synnerligen kännbar skada|-Att filen har ett långt namn // Det saknar betydelse.|-Att det sker på våren // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst sex år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst två år // Det gäller normalfallet.|-Fängelse i högst fyra år // Det gäller en annan paragraf.
@@ -229,6 +237,7 @@ i2 En anställd avslöjar en hemlig lista över företagets kunder men inget tek
 2 En utvecklare på ett spelbolag ger bort hela den hemliga källkoden till bolagets viktigaste spel. Bolaget förlorar 700 miljoner kronor.|Värdet och skadan är mycket stora.|fu fy n
 2 En anställd på ett vindkraftsföretag säljer dess hemliga tekniska lösningar till fem konkurrenter under tre år. Företaget måste stänga.|Skadan är synnerligen kännbar.|fu fc n
 3 En ingenjör använder sin arbetsgivares hemliga teknik för medicinska implantat i en egen osäker fabrik. Tekniken är värd mycket stora belopp, och patienter riskerar sina liv. Frågan gäller hemligheten.|Värdet och faran talar för grovt brott.|fu pg n
+2 En kemist på ett läkemedelsföretag lämnar alla hemliga recept till ett bolag som hen själv äger i smyg. Arbetsgivaren förlorar 400 miljoner kronor.|Skadan är mycket stor, och hen missbrukar sitt förtroende.|fu fy n
 i2 En utvecklare publicerar källkod som företaget har beslutat ska vara öppen för alla.|Koden är inte längre hemlig.|Företaget har gett sitt lov.|fu fy
 ? 2 Vad kan göra brottet grovt?|+Betydande värde|+Särskilt farlig art|-Att den anställda har gått en kurs // Det saknar betydelse.|-Att tekniken är från Sverige // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst sex år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst två år // Det gäller normalfallet.|-Fängelse i högst fyra år // Det gäller en annan paragraf.
@@ -246,6 +255,7 @@ i2 En chef får ett mejl med en konkurrents hemliga planer som hen inte har bett
 2 En koncern betalar 60 miljoner kronor till hackare för att få en konkurrents hela hemliga forskning. Koncernen beställde inte hackningen men vet hur det gick till.|Värdet är mycket stort och koncernen vet om brottet.|fb fy n
 2 Ett bolag köper varje månad nya hemliga filer från en person som det vet spionerar på åtta företag. Det pågår i fyra år och ger bolaget enorma vinster.|Det är omfattande, långvarigt och ger stora vinster.|fb HA n
 3 Ett bolag tar emot en hemlig metod för att göra chip och vet att den kommer från företagsspioneri. Konkurrenten måste lägga ner, och 900 personer förlorar jobbet.|Skadan är mycket stor.|fb fv n
+2 En direktör köper en konkurrents hemliga kundavtal och teknik av en person som tog sig in i deras datorer. Hen vet hur de har skaffats. Konkurrenten går i konkurs.|Hen vet var hemligheterna kommer från, och skadan är mycket stor.|fb fy n
 i2 En koncern köper ett helt företag för 60 miljoner kronor, med alla dess hemligheter.|Säljaren har rätt att sälja sina hemligheter.|Inget brott ligger bakom.|fb fy
 ? 2 Vad kan tala för grovt brott?|+Mycket stort värde|+Mycket stor skada|-Att mötet sker på ett hotell // Det saknar betydelse.|-Att filerna är många men värdelösa // Det är värdet och skadan som väger tungt.
 ? 1 Vilket straff har brottet?|+Fängelse i högst fyra år|-Böter // Brottet ger fängelse när det är grovt.|-Fängelse i lägst sex månader och högst sex år // Det gäller grovt företagsspioneri.|-Böter eller fängelse i högst två år // Det gäller normalfallet.
@@ -341,6 +351,7 @@ i2 Ett spelbolag med svensk licens har ett lotteri enligt reglerna.|Licensen fin
 2 En kriminell grupp driver sju kasinon i lägenheter varje natt i två år. Det finns ingen licens, och vakter står vid dörrarna.|Brottet är yrkesmässigt, systematiskt och omfattande.|sv sh n
 2 Ett bolag utan licens driver spelsajter på svenska med 60 000 kunder. Ledningen byter adress varje gång myndigheten stoppar en.|Omfattningen är stor och verksamheten systematisk.|sv sl n
 3 En man ställer ut 150 automater utan licens i små butiker. Han skickar vakter till den som vill lämna tillbaka en. Frågan gäller spelet.|Omfattningen och sättet talar för grovt brott.|sv UT n
+2 Ett nätverk ordnar hemliga pokerturneringar i 14 städer utan licens. Insatserna är på 70 miljoner kronor, och spelare som inte kan betala får besök.|Verksamheten är stor, organiserad och hänsynslös.|sv sh n
 i2 Ett stort spelbolag med svensk licens har 600 000 kunder.|Bolaget har licens.|Stor omfattning är inte olaglig när licens finns.|sv sh
 ? 2 Vad kan göra brottet grovt?|+Att det sker yrkesmässigt och systematiskt|+Större omfattning|-Att spelarna är trötta // Det saknar betydelse.|-Att lokalen är blå // Det saknar betydelse.
 ? 2 Vilken skuld krävs för grovt brott?|+Uppsåt|-Vanlig oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte för grovt brott.|-Ingen skuld // Uppsåt krävs.
@@ -358,6 +369,7 @@ i2 En journalist varnar i en artikel för spelsajter utan licens.|Artikeln hjäl
 2 En reklambyrå arbetar på heltid i tre år med att locka svenskar till tjugo kasinon utan licens. Den tjänar 90 miljoner.|Hjälpen är yrkesmässig, systematisk och omfattande.|sf sg n
 2 En grupp influerare planerar tillsammans reklam för spel utan licens. De når två miljoner följare varje vecka i över ett år. De vet om att licens saknas.|Det är systematiskt och av stor omfattning.|sf sl n
 3 Ett betalföretag gömmer tusentals betalningar till olovliga spelsajter bakom falska butiksnamn. Det gör det med flit i flera år. Frågan gäller spelet.|Hjälpen är systematisk och omfattande.|sf PT n
+2 En man driver en byrå som köper reklamplats åt 35 spelsajter utan licens. Han riktar reklamen till spelberoende och tjänar 20 miljoner kronor.|Det är planerat, omfattande och riktar sig till utsatta.|sf sg n
 i2 Ett betalföretag sköter miljontals betalningar till spelbolag med svensk licens.|Spelen är tillåtna.|Brottet gäller olovligt spel.|sf sg
 ? 2 Vad kan göra brottet grovt?|+Att det sker yrkesmässigt och systematiskt|+Större omfattning|-Att reklamen har musik // Det saknar betydelse.|-Att kunden vinner // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst sex år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst två år // Det gäller normalfallet.|-Fängelse i lägst sex år // Sex år är det högsta straffet.
@@ -375,6 +387,7 @@ i2 En tränare vilar sin bästa spelare för att hen är skadad.|Bytet är sakli
 2 En liga betalar spelare i nio lag för att förlora licenspliktiga matcher under två säsonger. Frågan gäller spelet.|Fusket är systematiskt och omfattande.|sk sg n
 2 En domare styr fyrtio matcher på beställning av ett nätverk som satsar miljoner hos licensierade bolag. Frågan gäller spelet.|Det sker många gånger och i stor omfattning.|sk sh n
 3 En grupp skrämmer spelare med våld så att de ska förlora matcher som man kan spela på med licens. Det pågår i hela serien. Frågan gäller spelet.|Sättet är särskilt farligt, och fusket är systematiskt.|sk OT n
+2 Två tränare i handboll gör upp resultatet i 25 matcher som licensierade bolag tar emot spel på. De delar på nio miljoner kronor. Frågan gäller spelet.|Det är systematiskt och gäller stora belopp.|sk sg n
 i2 Ett lag förlorar trettio matcher i rad eftersom det är dåligt. Alla spelar så bra de kan.|Ingen försöker styra resultatet.|Förlusterna är ärliga.|sk sg
 ? 2 Vad kan göra brottet grovt?|+Att fusket är systematiskt|+Större omfattning|-Att matchen visas på tv // Det räcker inte ensamt.|-Att det är snö // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst sex år|-Böter // Brottet ger fängelse.|-Fängelse i högst två år // Det gäller normalfallet.|-Fängelse i lägst sex år // Sex år är det högsta straffet.
@@ -521,6 +534,7 @@ i2 En man säljer sin bostadsrätt för tre miljoner kronor.|En bostadsrätt få
 2 En husägare kräver 400 000 kronor svart för varje ledig hyreslägenhet. Det gäller trettio lägenheter på två år.|Det gäller stora belopp och sker i större omfattning.|hs UT n
 2 En man säljer ett hyreskontrakt för 1,5 miljoner kronor. Han lurar hyresvärden med falska arbetsintyg för köparen. Frågan gäller försäljningen.|Beloppet är stort och falska handlingar används.|hs hk2 n
 3 En förvaltare bestämmer vem som får hyra i 500 lägenheter. Hen missbrukar sin ställning i åratal och kräver mutor för hyreskontrakt. Frågan gäller hyreslagen.|Hen missbrukar sin ställning i stor utsträckning.|hs hf n
+2 En vicevärd säljer 60 hyreskontrakt under bordet för 200 000 kronor styck. De som har väntat i bostadskön får falska besked.|Det är yrkesmässigt och gäller mycket stora belopp.|hs UT n
 i2 En husägare hyr ut trettio lägenheter via bostadskön utan extra betalning.|Ingen särskild ersättning tas emot.|Uthyrningen är tillåten.|hs hf
 ? 2 Vad kan göra brottet grovt?|+Betydande värde|+Att det sker yrkesmässigt|+Att falska handlingar används|-Att lägenheten ligger högt upp // Det saknar betydelse.|-Att köket är gammalt // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst fyra år|-Böter // Brottet ger fängelse.|-Fängelse i högst två år // Det gäller normalfallet.|-Fängelse i lägst fyra år // Fyra år är det högsta straffet.

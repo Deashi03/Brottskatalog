@@ -124,6 +124,7 @@ i2 En person köper en burk målarfärg i Danmark och tar med den hem. Hen behö
 2 Ett företag importerar hundratals ton av ett cancerframkallande ämne varje år och låter med avsikt bli att registrera det. Det ger stora vinster.|Mängden, faran och vinsten talar för grovt brott.|kr mk n
 2 En koncern delar upp sin import på tjugo skalbolag för att dölja att ett farligt ämne borde ha registrerats. Mängderna är mycket stora.|Brottet är planerat och av stor omfattning.|kr fk n
 3 En tillverkare ljuger i åtta år om ett ämnes giftighet i sin registrering. Arbetare i flera länder blir utsatta. Frågan gäller uppgifterna i registreringen.|Det har pågått länge och gäller allvarliga risker.|fk kr n
+2 Ett bolag säljer en giftig lösning till tusen verkstäder i sju år. Det vet att ämnet måste registreras men har hemliga anteckningar om hur det ska döljas.|Det är planerat, långvarigt och farligt för många.|kr mk n
 i2 Ett företag tillverkar stora mängder av ett farligt ämne som är rätt registrerat.|Registreringen är gjord.|Företaget uppfyller kravet på registrering.|kr mk
 ? 2 Vad kan tala för grovt brott?|+Mycket stora mängder|+Särskilt farliga ämnen|+Lång tid och stora vinster|-Att företaget har få anställda // Det saknar betydelse.|-Att ämnet är blått // Färgen saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst sex år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst två år // Det gäller när brottet inte är grovt.|-Fängelse i lägst sex år // Sex år är det högsta straffet.
@@ -259,6 +260,7 @@ i2 En markägare har en liten prydnadsdamm som aldrig har prövats av domstol. I
 2 Ett företag startar ett stort kraftverk som eldas med kol. Det krävs ett särskilt tillstånd för utsläpp av växthusgaser, men chefen söker inget.|Verksamheten drivs utan utsläppstillstånd.|mb va n
 2 Ett flygbolag ska ha en övervakningsplan för sina utsläpp. Det gör ingen och svarar inte på frågor om den.|Flygverksamhet omfattas av kravet på plan.|vk ry2 n
 3 Ett rederi tror att kravet på övervakningsplan bara gäller större fartyg än dess egna. Det kontrollerar inte saken, och kravet gäller.|Oaktsamhet räcker.|n va vk
+2 En papperskoncern köper en fabrik med en stor oljepanna. Ingen kontrollerar om det gamla utsläppstillståndet gäller. Det har gått ut, och fabriken körs hela vintern.|Anläggningen måste ha tillstånd.|mb va n
 i2 En villaägare eldar med ved i sin kamin.|En kamin kräver inget utsläppstillstånd.|Kravet gäller vissa större verksamheter.|mb va
 ? 2 Vilka verksamheter kan brottet gälla?|+Anläggningar med tillståndspliktiga utsläpp|+Flygverksamhet|+Sjötransportverksamhet|-Cykling // Den ger inga sådana utsläpp.|-Skolundervisning // Den omfattas inte.
 ? 2 Vilken skuld krävs?|+Uppsåt eller oaktsamhet|-Bara uppsåt // Även oaktsamhet räcker.|-Bara grov oaktsamhet // Vanlig oaktsamhet räcker.|-Ingen skuld // Uppsåt eller oaktsamhet krävs.
@@ -267,6 +269,7 @@ i2 En villaägare eldar med ved i sin kamin.|En kamin kräver inget utsläppstil
 2 Ett glasbruk skriver i sin ansökan om utsläppstillstånd att det bara använder el. I verkligheten används mycket gas.|Uppgiften är oriktig och kan ge tillstånd på felaktiga grunder.|vk fk n
 2 En konsult fyller i en ansökan om utsläppstillstånd med gamla uppgifter utan att kontrollera dem. De är fel på viktiga punkter.|Oaktsamhet räcker.|n vr vg
 3 Ett stålverk skriver sant om alla utsläpp men formulerar det så att läsaren tror att en del är borttagen. Uppgiften står i ansökan om utsläppstillstånd.|Även vilseledande uppgifter omfattas.|n vk va
+2 Ett värmeverk vill få ett utsläppstillstånd snabbt. Chefen stryker en hel oljepanna ur ansökan så att den ser enklare ut.|En viktig uppgift har utelämnats med flit.|vk fk n
 i2 Ett företag skriver fel förnamn på kontaktpersonen i ansökan om utsläppstillstånd.|Felet ger ingen risk för ett felaktigt tillstånd.|Uppgiften saknar betydelse för tillståndet.|vk fk
 ? 1 Var finns den oriktiga uppgiften?|+I en ansökan om utsläppstillstånd|-I den årliga utsläppsrapporten // Det är ett annat brott.|-I en rapport om verksamhetsnivå // Det är ett annat brott.|-I en bilannons // Den rör inte tillståndet.
 ? 2 Måste tillståndet ha getts på fel grund?|+Nej, det räcker med en risk för det|-Ja, tillståndet måste ha börjat gälla // Risken räcker.|-Ja, och någon måste ha skadats // Det krävs ingen skada.|-Nej, och det krävs ingen risk heller // Det måste finnas en risk.
@@ -275,6 +278,7 @@ i2 Ett företag skriver fel förnamn på kontaktpersonen i ansökan om utsläpps
 2 Ett raffinaderi uppger 50 000 ton utsläpp i sin utsläppsrapport. Det rätta är 90 000 ton.|För få utsläppsrätter riskerar att överlämnas.|vr fk n
 2 En anställd blandar ihop två mätare. Utsläppsrapporten visar för låga siffror. Hen märker att något är konstigt men kontrollerar inte.|Oaktsamhet räcker.|n vt va
 3 Ett flygbolag utelämnar alla flygningar i december i sin utsläppsrapport. Det skriver inget om att de saknas.|En utelämnad uppgift gör rapporten vilseledande.|vg n vt
+2 Ett pappersbruk låter en mätare stå trasig i fyra månader och hittar på siffror i utsläppsrapporten. De är för låga.|Rapporten är fel, och kontrollen blir svårare.|vr fk n
 i2 Ett företag uppger för höga utsläpp av misstag. Det leder till att det lämnar fler utsläppsrätter än det behöver.|Det finns ingen risk för att för få utsläppsrätter lämnas.|Felet är till företagets nackdel.|vt vr
 ? 2 Vilken risk ska uppgiften innebära?|+Att för få utsläppsrätter överlämnas|-Att någon blir arbetslös // Det är inte den risken.|-Att priset på el stiger // Det är inte den risken.|-Att rapporten blir för lång // Det är inte den risken.
 ? 1 Var lämnas uppgiften?|+I en utsläppsrapport|-I en ansökan om tilldelning // Det är ett annat brott.|-I en ansökan om tillstånd // Det är ett annat brott.|-I en deklaration till Skatteverket // Den gäller skatt.
@@ -283,6 +287,7 @@ i2 Ett företag uppger för höga utsläpp av misstag. Det leder till att det l�
 2 En cementfabrik byter till en ugn som släpper ut mer koldioxid. Föreskrifterna kräver anmälan, men chefen låter bli.|En sådan ändring ska anmälas.|vg fk n
 2 Ett värmeverk får en ny ägare. Ändringen ska anmälas enligt föreskrifterna. Den nya ägaren har inte läst på.|Oaktsamhet räcker.|n vt vk
 3 Ett bruk lägger ner en produktionsdel, vilket ska anmälas enligt föreskrifterna. Chefen väntar för att först få de utsläppsrätter som redan är planerade. Frågan gäller den uteblivna anmälan.|Även en minskad verksamhet kan behöva anmälas.|vr n vg
+2 Ett stålverk bygger till en ugn. Föreskrifterna säger att ändringen måste anmälas. Miljöchefen glömmer det i ett år, trots att det står i hens egen checklista.|Ändringen skulle ha anmälts.|vg fk n
 i2 Ett företag målar om sin skorsten. Ändringen behöver inte anmälas.|Det finns ingen anmälningsskyldighet för det.|Målningen påverkar inte utsläppen.|vg vk
 ? 2 Vad kan behöva anmälas?|+Ändringar i verksamheten som föreskrifterna pekar ut|-Personalens semester // Den påverkar inte utsläppen.|-Byte av kaffemaskin // Det påverkar inte utsläppen.|-Nya gardiner // De påverkar inte utsläppen.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst två år|-Bara böter // Även fängelse ingår.|-Fängelse i lägst två år // Två år är det högsta straffet.|-Inget straff // Brottet är straffbart.
@@ -291,6 +296,7 @@ i2 Ett företag målar om sin skorsten. Ändringen behöver inte anmälas.|Det f
 2 Ett kemiföretag ansöker om gratis utsläppsrätter. Det uppger produktion från en fabrik som har varit stängd i två år.|Uppgiften är oriktig och kan ge för många utsläppsrätter.|vk BI n
 2 Ett glasbruk lämnar en rapport om verksamhetsnivå med dubbelt så hög produktion. Chefen har inte läst igenom den fast siffran ser orimlig ut.|Oaktsamhet räcker.|n vk vt
 3 Ett företag uppger rätt total produktion i sin ansökan om tilldelning men flyttar en del till en grupp som ger fler utsläppsrätter.|Uppdelningen är oriktig och kan ge för många utsläppsrätter.|vt n va
+2 En tegelfabrik söker gratis utsläppsrätter. Ägaren räknar med ugnar som såldes året innan.|Uppgiften är fel och kan ge för många utsläppsrätter.|vk BI n
 i2 Ett företag uppger för låg produktion av misstag och får färre gratis utsläppsrätter.|Det finns ingen risk för att för många tilldelas.|Felet är till företagets nackdel.|vk vt
 ? 2 Vilken risk ska uppgiften innebära?|+Att för många utsläppsrätter tilldelas|-Att för få tilldelas // Den risken omfattas inte.|-Att luften blir kallare // Det är inte den risken.|-Att myndigheten blir försenad // Det är inte den risken.
 ? 1 Var kan uppgiften finnas?|+I en ansökan om tilldelning|+I en rapport om verksamhetsnivå|-I ett pressmeddelande // Det är ingen sådan handling.|-I en platsannons // Det är ingen sådan handling.
@@ -300,6 +306,7 @@ i2 Ett företag uppger för låg produktion av misstag och får färre gratis ut
 2 En biltillverkare bygger in ett program som renar avgaserna bara under test. Frågan gäller tillverkaren vid typgodkännandet.|En manipulationsanordning används för att få godkännande.|ou BE n
 2 En åkare kör sin tunga lastbil utan urealösning. Hen har kopplat bort larmet för att spara pengar.|Fordonet får inte användas utan det medel som avgasreningen behöver.|mm fm n
 3 En tillverkare vägrar att lämna ut information om hur avgasreningen ska repareras till fria verkstäder. Chefen vet att EU-reglerna kräver det.|Informationen ska vara tillgänglig.|n ti pb
+2 En importör säljer bussar där avgasreningen stängs av när det är kallt. Hen har läst testet som visar det men säger inget vid typgodkännandet.|Viktig information om avgaserna hålls tillbaka.|ou BE n
 i2 En bilägare byter avgasrör till ett nytt av rätt och godkänd typ.|Bytet är tillåtet.|Avgasreningen har inte manipulerats.|ou mm
 ? 2 Vad kan brottet gälla?|+Manipulation av avgasrening|+Förfalskade testresultat|+Körning med tung lastbil utan nödvändigt reagens|-För hög musik i bilen // Det rör inte avgasrening.|-Smutsiga rutor // De rör inte avgasrening.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst sex månader // Skalan är bara böter.|-Fängelse i högst två år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
@@ -327,6 +334,7 @@ i2 En anställd råkar sätta märket på fel motor en enda gång och rättar de
 1 En grävmaskinist tar bort partikelfiltret på sin typgodkända maskin för att få mer kraft. Motorn uppfyller inte längre kraven.|Ingreppet ändrar avgasreningen.|ag SG n
 2 Ett företag säljer och installerar ett program som stänger av avgasreningen på skogsmaskiner. Motorerna klarar inte längre kraven.|Ett ingrepp kan också göras i programvaran.|ms ag n
 3 En mekaniker byter en del i avgasreningen på en traktor med entreprenadredskap. Hen har fått veta att delen gör att motorn inte klarar kraven men struntar i det.|Mekanikern vet om följden.|n mf ms
+2 Ett uthyrningsföretag kopplar bort reningen på sina typgodkända hjullastare för att slippa service. Motorerna släpper ut mer än kraven tillåter.|Avgasreningen får inte manipuleras.|ag SG n
 i2 En mekaniker byter ett trasigt partikelfilter mot ett likadant godkänt filter i en hjullastare.|Motorn uppfyller fortfarande kraven.|Åtgärden försämrar inte avgasreningen.|ag ms
 ? 2 Vad krävs för brottet?|+Ett ingrepp i utrustning som reglerar avgaser|+Att motorn inte längre uppfyller kraven|-Att maskinen har sålts // Det krävs inte.|-Att någon har blivit sjuk // Det krävs inte.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Även fängelse ingår.|-Fängelse i högst två år // Maxstraffet är sex månader.|-Inget straff // Brottet är straffbart.
@@ -395,6 +403,7 @@ i2 En klass ser en film om Antarktis och ritar pingviner.|Ingen verksamhet sker 
 2 En svensk expeditionsledare gräver med avsikt ner hundratals tunnor giftigt avfall i Antarktis. Det kan skada området i hundra år.|Skadan kan bli varaktig och gärningen är medveten.|an nb n
 2 En svensk grupp spränger bort isen vid en stor fågelkoloni i Antarktis för att leta mineraler. Tusentals fåglar dör. Letandet är förbjudet.|Gärningen är av särskilt farlig art och ger stor skada.|an ga2 n
 3 En svensk rederichef beordrar att en läcka av tjockolja i Antarktis ska döljas. Hen vet att ett helt ekosystem kan dö och gör inget för att stoppa den.|Chefen tar en allvarlig risk med öppna ögon.|an nb n
+2 En svensk turistfirma bygger i hemlighet ett hotell i ett skyddat område i Antarktis. Pingvinerna överger platsen för alltid. Firman visste att det skulle hända.|Skadan är stor och bestående, och det sker med flit.|an nb n
 i2 En svensk forskare hamnar i en livshotande storm i Antarktis. Hen måste göra upp eld på en otillåten plats för att överleva och påverkar miljön så lite som möjligt.|I en nödsituation är åtgärden tillåten om miljön inte påverkas mer än nödvändigt.|Åtgärden var nödvändig.|an nb
 ? 2 Vad kan tala för att brottet är grovt?|+Varaktiga skador av stor omfattning|+Ett medvetet risktagande av allvarligt slag|-Att det är kallt // Det saknar betydelse.|-Att resan var dyr // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst sex år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst två år // Det gäller när brottet inte är grovt.|-Fängelse i lägst sex år // Sex år är det högsta straffet.

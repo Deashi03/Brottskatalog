@@ -314,6 +314,7 @@ i2 En barnmorska syr en bristning efter en förlossning så att den läker.|Det 
 2 En kvinna skär bort stora delar av en sexårings yttre könsorgan. Flickan får en svår infektion och är nära att dö.|Ingreppet är omfattande och leder till livsfara.|ks2 km n
 2 En man låter stympa sina tre döttrar vid samma tillfälle. De gråter, och han håller fast dem. Domstolen anser att han har visat synnerlig hänsynslöshet.|Synnerlig hänsynslöshet kan göra brottet grovt.|ks2 up n
 3 En person utför ett särskilt omfattande ingrepp på en flicka med smutsiga verktyg, trots att en annan flicka tidigare blev svårt sjuk. Även denna flicka får en allvarlig sjukdom.|Både omfattningen och sjukdomen talar för grovt brott.|ks2 gm2 n
+2 En man reser med två systrar, fem och sju år, till en kvinna som skär i deras könsorgan utan bedövning. Den yngsta får men för livet.|Barnen är små, och skadan är mycket allvarlig.|ks2 km n
 i2 En läkare gör en stor och nödvändig canceroperation i de yttre könsorganen. Patienten får en farlig infektion efteråt.|Syftet är att bota patienten.|Operationen är medicinsk vård.|ks2 gm2
 ? 2 Vilka omständigheter talar för grovt brott?|+Livsfara|+Ett särskilt omfattande ingrepp|+Synnerlig hänsynslöshet|-Att familjen har rest långt // Det räknas inte upp.|-Att ingreppet skett på dagen // Det räknas inte upp.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst fem år och högst tio år|-Böter // Brottet ger långt fängelse.|-Fängelse i högst fyra år // Det gäller mindre grovt brott.|-Fängelse i lägst två år och högst sex år // Det gäller normalfallet.

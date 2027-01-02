@@ -50,6 +50,7 @@ i2 En anställd i ett börsbolag vet om hemliga dåliga nyheter. Hen köper änd
 2 En ekonomichef på ett stort börsbolag köper aktier i smyg före varje rapport i fem år. Hen tjänar 12 miljoner kronor.|Ställningen, tiden och vinsten talar för grovt brott.|ib mg n
 2 En investmentbankir använder hemliga uppgifter om tio uppköp. Hen köper aktier genom konton i släktingars namn och tjänar 30 miljoner.|Brottet är planerat och vinsten är mycket stor.|ib io n
 3 En ledamot i fyra börsbolags styrelser byter hemliga tips med andra. Alla handlar och tjänar stora belopp i flera år. Frågan gäller ledamotens egna affärer.|En hög ställning utnyttjas systematiskt.|ib mg io
+2 En revisor läser hemliga bokslut från tolv börsbolag. Under fyra år handlar hen genom ett bolag i skatteparadis och tjänar 18 miljoner kronor.|Det är systematiskt och ger mycket stor vinst.|ib mg n
 i2 En VD köper aktier i sitt börsbolag för 20 miljoner kronor efter att all viktig information har blivit offentlig.|Köpet bygger inte på hemlig information.|Informationen är känd för alla.|ib mm
 ? 2 Vilka omständigheter talar för grovt brott?|+Gärningsmannens höga ställning|+Stor vinst|-Att affären sker på en måndag // Dagen saknar betydelse.|-Att aktien har ett kort namn // Namnet saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst ett år och högst sex år|-Böter // Brottet ger fängelse.|-Fängelse i högst två år // Det gäller normalfallet.|-Fängelse i lägst sex år // Sex år är det högsta straffet.
@@ -78,6 +79,7 @@ i2 En pensionsfond köper många aktier eftersom den verkligen vill äga dem. Pr
 2 En liga köper upp nästan alla aktier i tre små börsbolag. Den sprider falska nyheter i ett år och säljer till 4 000 lurade sparare. Frågan gäller påverkan på marknaden.|Omfattningen är stor och många drabbas.|mm ig n
 2 En VD för ett stort börsbolag ljuger om miljardvinster i sina rapporter för att hålla uppe priset. Frågan gäller påverkan på marknaden.|En hög ställning utnyttjas, och påverkan är stor.|mm ib n
 3 En handlare på en storbank styr priset på ett viktigt referensvärde varje dag i tre år. Många länder påverkas.|Manipulationen är omfattande och pågår länge.|mm io n
+2 Två män driver en kanal med 300 000 följare. De köper små aktier, ljuger om stora order och säljer samma dag. De gör det 70 gånger och tjänar 40 miljoner kronor.|Det är planerat, upprepat och i mycket stor skala.|mm ig n
 i2 En stor investerare säljer alla sina aktier på en gång eftersom hen behöver pengarna. Priset faller kraftigt.|Försäljningen är verklig och ger ingen falsk signal.|Ett prisfall är inte i sig manipulation.|mm ig
 ? 2 Vad kan tala för grovt brott?|+Stor omfattning|+Gärningsmannens ställning|-Att aktien är svensk // Det saknar betydelse.|-Att det sker via mobilen // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst ett år och högst sex år|-Böter // Brottet ger fängelse.|-Fängelse i högst två år // Det gäller normalfallet.|-Fängelse i lägst sex år // Sex år är det högsta straffet.
@@ -96,6 +98,7 @@ i2 En familj byter elavtal eftersom vintern blir kall.|Familjen har ingen inside
 2 En handelschef på ett elbolag använder hemliga uppgifter om avstängningar i fyra år. Hen köper elterminer i grossistledet och tjänar 40 miljoner.|Ställningen, tiden och vinsten talar för grovt brott.|ei ig n
 2 En ledare för ett gasnät skapar tre bolag i smyg. De köper gaskontrakt i grossistledet varje gång hen får hemlig information. Vinsten är enorm.|Brottet är planerat och ger mycket stor vinst.|ei eq n
 3 En konsult får hemliga uppgifter från många kraftverk. Hen säljer elkontrakt i grossistledet i stor skala under en elkris och tjänar mångmiljonbelopp.|Både vinsten och omständigheterna är allvarliga.|ei er n
+2 En driftschef på ett vattenkraftbolag säljer hemliga uppgifter till en handlare. Handlaren köper elkontrakt i grossistledet före varje stopp och tjänar 50 miljoner kronor. Frågan gäller handlaren.|Det gäller systematisk handel och ett mycket stort belopp.|ei ig n
 i2 En elhandlare tjänar 50 miljoner på elterminer genom att studera offentliga väderprognoser.|Informationen är offentlig.|Stor vinst räcker inte när ingen insiderinformation finns.|ei eq
 ? 2 Vilka omständigheter kan göra brottet grovt?|+Gärningsmannens ställning|+Vinsten|-Att elen är grön // Det saknar betydelse.|-Att det är sommar // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst sex år|-Böter // Brottet ger fängelse.|-Fängelse i högst två år // Det gäller normalfallet.|-Fängelse i lägst sex år // Sex år är det högsta straffet.
@@ -131,6 +134,7 @@ i2 En kvinna klagar på sociala medier över att elen är dyr.|Det är en åsikt
 2 Ett stort elbolags ledning ljuger om trasiga kraftverk i fem månader. Elpriset fördubblas i grossistledet i hela Norden. Frågan gäller ledningen.|Påverkan är mycket omfattande.|ep mg n
 2 Tre gasbolag kommer överens om att lägga falska bud i grossistledet varje dag i ett år. Hela marknaden får fel pris. Frågan gäller de ansvarigas falska bud.|Omfattningen talar för grovt brott.|ep eg n
 3 En chef för en elbörs använder sin ställning för att släppa igenom egna falska bud i grossistledet. Det påverkar flera länders priser.|En viktig ställning utnyttjas, och påverkan är stor.|ep es TH
+2 Ett handelshus lägger tusentals bud i grossistledet för el som det aldrig tänker stå för. Det pågår en hel vinter och kostar köparna två miljarder kronor.|Det är planerat och skadar hela marknaden.|ep mg n
 i2 Kyla och torka gör att elpriset fördubblas. Elbolagen ger rätt information hela tiden.|Priset stiger av naturliga skäl.|Ingen ger falska signaler.|ep eg
 ? 2 Vad kan göra brottet grovt?|+Marknadspåverkans omfattning|+Gärningsmannens ställning|-Att det regnar // Det saknar betydelse.|-Att kontoret är litet // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst sex år|-Böter // Brottet ger fängelse.|-Fängelse i högst två år // Det gäller normalfallet.|-Fängelse i lägst sex år // Sex år är det högsta straffet.
@@ -325,6 +329,7 @@ i2 Valutareglering gäller. En turist växlar ett litet belopp som reglerna till
 2 Valutareglering gäller. En finansman flyttar 900 miljoner kronor till utlandet utan tillstånd genom falska fakturor. Frågan gäller regleringen.|Beloppet är mycket stort.|va PT n
 2 Valutareglering gäller. En grupp använder fyrtio bulvaner för att flytta ut en halv miljard under ett år.|Det är planerat och gäller mycket stora belopp.|va SU n
 3 Valutareglering gäller. En bankchef hjälper medvetet hundratals rika kunder att kringgå förbudet så att regleringen nästan slutar att fungera. Frågan gäller bankchefens brott mot regleringen.|Gärningen är av mycket allvarlig art.|va TH n
+2 Valutareglering gäller. En guldhandlare ordnar 200 hemliga flygningar med guld och sedlar för 300 miljoner kronor ur landet.|Det gäller enorma belopp och ett avancerat upplägg.|va PT n
 i2 Valutareglering gäller. Ett företag får tillstånd att betala 800 miljoner för medicin från utlandet.|Betalningen har tillstånd.|Ett stort belopp är inte i sig olagligt.|va kv
 ? 2 Vad kan göra brottet grovt?|+Mycket betydande belopp|+Att gärningen är synnerligen allvarlig|-Att pengarna är gamla // Det saknar betydelse.|-Att det sker på natten // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i högst två år|-Böter // Grovt brott ger fängelse.|-Böter eller fängelse i högst ett år // Det gäller normalfallet.|-Fängelse i lägst två år // Två år är det högsta straffet.
@@ -342,6 +347,7 @@ i2 En privatperson svarar inte på en frivillig enkät om sin ekonomi från Riks
 2 En storbank får ett föreläggande av Riksbanken. Direktörerna stryker med flit 4 000 företagslån, värda 60 miljarder, ur svaret.|Det gäller mycket stora belopp.|kr vg n
 2 Ett kreditinstitut har två datasystem. Det falska systemet används för svaren på Riksbankens föreläggande i flera år. Lånen är på många miljarder.|Brottet är planerat, långvarigt och gäller stora belopp.|kr BO n
 3 Under en djup finanskris ljuger en bankledning för Riksbanken i svaret på ett föreläggande. Lögnen gör att landets åtgärder blir helt fel.|Gärningen är av mycket allvarlig art.|kr SV n
+2 Ett bolåneinstitut raderar riskfyllda lån för 15 miljarder kronor innan det svarar på Riksbankens föreläggande. Ledningen har övat in vad alla ska säga.|Uppgifterna är medvetet falska och mycket viktiga.|kr vg n
 i2 En storbank redovisar lån för 500 miljarder kronor till Riksbanken. Alla uppgifter är rätta.|Uppgifterna är riktiga.|Det stora beloppet gör det inte till ett brott.|kr vg
 ? 2 Vad kan göra brottet grovt?|+Mycket stora belopp eller krediter|-Att svaret är långt // Längden saknar betydelse.|-Att svaret skickas med post // Det saknar betydelse.|-Att banken är gammal // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i högst två år|-Böter // Grovt brott ger fängelse.|-Böter eller fängelse i högst ett år // Det gäller normalfallet.|-Fängelse i lägst två år // Två år är det högsta straffet.
