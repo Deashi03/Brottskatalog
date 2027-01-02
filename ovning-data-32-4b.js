@@ -319,7 +319,7 @@ i2 Det är fred, och regeringen har inte krävt tillstånd. Ett svenskt lastfart
 ! Fartyget går till en utlänning utan tillstånd när förbudet gäller.
 2 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. Ett rederi hyr ut ett svenskt tankfartyg till ett utländskt bolag i två år. Det har inget tillstånd.|Även uthyrning är förbjuden utan tillstånd.|fr fb n
 2 En man äger ett svenskt lastfartyg. Hälften av det säljer han till en vän som är utlänning. Det är krig, lagen om fartyg gäller, och han har inget tillstånd.|Förbudet gäller även en andel i fartyget.|fb OL n
-3 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. Ett rederi säljer ett fartyg till ett svenskt bolag. Nästan alla aktier i bolaget ägs av utlänningar. Tillstånd saknas.|Ett svenskt bolag räknas också när mer än en tredjedel är i utländsk ägo.|n ft fr
+3 Köparen av en tanker är ett svenskt bolag, men nästan alla dess aktier finns i Panama. Redaren bryr sig inte om att söka tillstånd. Det är krig, och lagen om fartyg gäller.|Ett svenskt bolag räknas också när mer än en tredjedel är i utländsk ägo.|n ft fr
 i2 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. Ett rederi säljer ett fartyg till en svensk medborgare i Kalmar.|Köparen är ingen utlänning.|Inget tillstånd krävs.|fr fb
 i2 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. Ett rederi säljer ett fartyg till ett utländskt bolag med regeringens tillstånd.|Tillståndet finns.|Försäljningen är tillåten.|fr fb
 ? 2 Vad kräver tillstånd när lagen gäller?|+Att sälja ett svenskt fartyg till en utlänning|+Att hyra ut ett svenskt fartyg till en utlänning|-Att måla fartyget // Det kräver inget sådant tillstånd.|-Att tanka fartyget // Det kräver inget sådant tillstånd.
