@@ -22,34 +22,34 @@ window.BK_FRAGOR32(String.raw`
 ~me v03-manniskoexploatering|Brottet gäller när någon utnyttjas genom olaga tvång, vilseledande eller liknande otillbörliga medel i de former som brottsbalken anger.
 = an|20 kap. 1 a §
 ! Den som bryter mot en beslutad anmälningsskyldighet eller områdesbegränsning kan dömas.
-2 En man har avslag på sin asylansökan. Migrationsverket har beslutat att han ska anmäla sig på polisstationen två gånger i veckan. Han åker i stället till en annan stad i en månad.|Han fullgör inte sin anmälningsskyldighet.|ol ou at
+2 En man har avslag på sin asylansökan. Migrationsverket har beslutat att han ska anmäla sig på polisstationen två gånger i veckan. Han har fått del av beslutet men åker i stället till en annan stad i en månad.|Han fullgör inte sin anmälningsskyldighet.|ol ou at
 2 En kvinna får enligt ett beslut inte lämna en kommun medan hennes ärende prövas. Hon reser till Göteborg över en helg för att träffa vänner och vet att hon inte får det.|Hon bryter mot en områdesbegränsning.|ol yg ou
 2 En man ska anmäla sig varje onsdag. Han går dit två veckor i rad men slutar sedan, eftersom han tycker att det är meningslöst. Han bor kvar på sin adress.|Skyldigheten gäller tills beslutet upphör, även om han bor kvar.|at ol n
 2 En kvinna med anmälningsskyldighet ber en vän att gå till polisen och säga att hon är sjuk. Hon är frisk och arbetar i en annan kommun. Frågan gäller skyldigheten att anmäla sig.|Hon bryter mot skyldigheten att anmäla sig själv.|ou aa ol
-2 En man ska enligt Migrationsverkets beslut anmäla sig hos polisen varje fredag. Han åker på en lång fisketur och hoppar över tre fredagar.|Han följer inte beslutet och har inget giltigt skäl.|ol ou at
+2 En man ska enligt Migrationsverkets beslut anmäla sig hos polisen varje fredag. Han vet det men åker på en lång fisketur och hoppar över tre fredagar.|Han följer inte beslutet och har inget giltigt skäl.|ol ou at
 i1 En man ska anmäla sig hos polisen på måndagen. Han blir akut inlagd på sjukhus, ringer samma dag och anmäler sig när han skrivs ut.|Han hindras av sjukdomen och gör vad han kan för att följa beslutet.|Han har inte med uppsåt brutit mot beslutet.|ol ou
-? 2 Vilka beslut kan personen bryta mot?|+Ett beslut om anmälningsskyldighet|+Ett beslut om områdesbegränsning|-En hyresvärds ordningsregler // De har inget med utlänningslagen att göra.|-En arbetsgivares schema // Det har inget med utlänningslagen att göra.
+? 2 Vilka beslut kan personen bryta mot?|+Ett beslut om anmälningsskyldighet|+Ett beslut om områdesbegränsning|-Ett beslut om kontaktförbud // Det regleras i en annan lag.|-Ett beslut om avslag på arbetstillstånd // Arbete utan tillstånd är ett annat brott.
 ? 1 Vilket straff har brottet?|+Fängelse i högst ett år, eller böter om det är ringa|-Bara böter // Utgångspunkten är fängelse i högst ett år.|-Fängelse i lägst sex månader och högst två år // Det gäller den som återvänder efter utvisning.|-Fängelse i högst sex månader // Högsta straffet är ett år.
 = at|20 kap. 2 §
 ! Återreseförbudet gäller fortfarande.
 1 En kvinna utvisades efter en dom för narkotikabrott. Hon fick inte återvända på femton år. Efter fyra år flyttar hon tillbaka till sin syster i Malmö.|Utvisningen är verkställd, och hon är här med avsikt trots förbudet att återvända.|ol an yg
 2 En man som har utvisats på grund av brott smyger tillbaka för att gå på sin brors bröllop. Han stannar i två veckor och vet att förbudet gäller i fem år till.|Även ett kortare besök är förbjudet så länge förbudet gäller.|ol an ou
 2 En man blev utvisad efter en dom för grova våldsbrott. Han kommer tillbaka med ett nytt pass i ett nytt namn och arbetar här i ett år. Frågan gäller att han är i Sverige.|Ett nytt namn ändrar inte att återreseförbudet gäller honom.|ou aa ol
-2 En kvinna har ett återreseförbud efter ett brott. Hon söker inte asyl utan åker hit för att hennes pojkvän bor här. Hon säger att hon ”bara ville testa om någon märker det”.|Hon vistas här med avsikt trots det verkställda beslutet.|an yg n
-2 En kvinna har utvisats på grund av brott med återreseförbud i tio år. Hon tar bussen från Oslo till Karlstad för att shoppa efter två år.|Förbudet gäller även korta besök.|ol an yg
+2 En kvinna har utvisats på grund av brott och vet att hon har återreseförbud i fem år. Efter ett år kommer hon tillbaka. Hon söker inte asyl utan gör det för att hennes pojkvän bor här. Hon säger att hon ”bara ville testa om någon märker det”.|Hon vistas här med avsikt trots det verkställda beslutet.|an yg n
+2 En kvinna har utvisats på grund av brott och vet att hon har återreseförbud i tio år. Efter två år tar hon bussen från Oslo till Karlstad för att shoppa.|Förbudet gäller även korta besök.|ol an yg
 i2 En man utvisades på grund av brott och fick ett återreseförbud på tio år. Tolv år senare kommer han hit med giltigt visum.|Återreseförbudet har upphört, och han har visum.|Han har rätt att återvända.|ol an
 ? 2 Vilka rekvisit har brottet?|+Det finns ett verkställt beslut om utvisning enligt 8 a kap.|+Personen har inte haft rätt att återvända|+Personen är här med uppsåt|-Personen måste ha begått ett nytt brott i Sverige // Det krävs inte.|-Personen måste ha sökt arbete // Det krävs inte.
 ? 2 När gäller straffbestämmelsen inte?|+När personen har flytt hit av vissa skäl i skyddsgrundsförordningen|-När personen har släkt i Sverige // Det är inget undantag.|-När personen stannar kortare tid än en vecka // Det är inget undantag.|-När personen har ett nytt pass // Förbudet gäller personen.
 = yg|20 kap. 4 §
 ! Den yttre gränsen måste passeras på ett tillåtet sätt.
-1 En man kommer med fraktfartyg från ett land utanför Schengen. Han hoppar i land på natten vid en annan kaj och går runt gränskontrollen.|Han passerar med avsikt en yttre gräns på ett otillåtet sätt.|ol ms ou
-2 En kvinna landar på Arlanda från ett land utanför Schengen. Hon gömmer sig i en personalkorridor och går ut utan att visa sitt pass. Frågan gäller passagen.|Hon undviker med avsikt gränskontrollen vid en yttre gräns.|at an ol
+1 En utländsk medborgare kommer med fraktfartyg från ett land utanför Schengen. Hen hoppar i land på natten vid en annan kaj och går runt gränskontrollen.|Han passerar med avsikt en yttre gräns på ett otillåtet sätt.|ol ms ou
+2 En utländsk kvinna landar på Arlanda från ett land utanför Schengen. Hon gömmer sig i en personalkorridor och går ut utan att visa sitt pass. Frågan gäller passagen.|Hon undviker med avsikt gränskontrollen vid en yttre gräns.|at an ol
 2 En seglare som är utländsk medborgare kommer från ett land utanför Schengen. Han vet att han måste anmäla sig vid en gränskontroll men lägger till vid en privat brygga i skärgården.|Gränsen får bara passeras på tillåtna platser och med kontroll.|mr ou ol
-2 En man visar sin brors pass vid gränskontrollen från ett land utanför Schengen. Han vet att han inte får komma in på det. Frågan gäller passagen av gränsen.|Att ta sig in med någon annans pass är ett otillåtet sätt att passera gränsen.|ms at n
-2 En kvinna kommer med en privat båt från ett land utanför Schengen. Hon går i land vid en badplats för att slippa passkontrollen.|Den yttre gränsen får bara passeras där det är tillåtet.|ol ms ou
+2 En utländsk man visar sin brors pass vid gränskontrollen från ett land utanför Schengen. Han vet att han inte får komma in på det. Frågan gäller passagen av gränsen.|Att ta sig in med någon annans pass är ett otillåtet sätt att passera gränsen.|ms at n
+2 En utländsk kvinna kommer med en privat båt från ett land utanför Schengen. Hon går i land vid en badplats för att slippa passkontrollen.|Den yttre gränsen får bara passeras där det är tillåtet.|ol ms ou
 i1 En utländsk turist flyger från USA till Landvetter. Hon visar pass och giltigt visum i kontrollen och släpps in.|Hon passerar den yttre gränsen på ett tillåtet sätt.|Passagen är tillåten.|ol ou
-? 2 Vilken gräns gäller brottet?|+En yttre gräns enligt Schengenreglerna|-Gränsen mellan två svenska kommuner // Det är ingen sådan gräns.|-Gränsen mellan Sverige och Norge // Det är en gräns inom Schengen.|-Gränsen runt en privat tomt // Det har inget med Schengen att göra.
-? 2 Vem kan dömas som gärningsperson enligt bestämmelsen?|+En utlänning som själv passerar gränsen|-En svensk medborgare som reser hem // Bestämmelsen gäller utlänningar.|-Den som säljer biljetten // Det gäller den som passerar gränsen.|-Den som vaktar gränsen // Det gäller den som passerar gränsen.
+? 2 Vilken gräns gäller brottet?|+En yttre gräns enligt Schengenreglerna|-Gränsen mellan Sverige och Danmark när det finns en tillfällig gränskontroll // Det är fortfarande en gräns inom Schengen.|-Gränsen mellan Sverige och Norge // Det är en gräns inom Schengen.|-Gränsen till ett svenskt skyddsobjekt // Den regleras i skyddslagen.
+? 2 Vem kan dömas som gärningsperson enligt bestämmelsen?|+En utlänning som själv passerar gränsen|-En svensk medborgare som reser hem // Bestämmelsen gäller utlänningar.|-Den som kör utlänningen över gränsen // Hen kan i stället dömas för människosmuggling.|-Flygbolaget som har sålt biljetten // Det gäller den som passerar gränsen.
 = as|20 kap. 5 §
 ! Arbetsgivaren kan dömas även för oaktsamhet.
 1 En restaurangägare låter en man från Turkiet diska varje kväll. Ägaren vet att mannen har fått avslag på sin ansökan och inte får vara här. Lönen är avtalsenlig.|Hen har med avsikt en utlänning anställd som saknar rätt att vistas i Sverige.|hv ex aa
@@ -59,7 +59,7 @@ i1 En utländsk turist flyger från USA till Landvetter. Hon visar pass och gilt
 2 En målerifirma tar in en man från Albanien för en vecka. Chefen hör att han bara är turist men säger att han ska hålla sig undan om någon frågar.|Chefen vet att arbetstillstånd saknas.|hv ex aa
 i1 En butik anställer en kvinna från Brasilien. Butiken kontrollerar hennes uppehålls- och arbetstillstånd och sparar kopior. Båda är giltiga.|Hon har rätt att både vistas och arbeta här.|De tillstånd som krävs finns.|aa ex
 ? 2 I vilka fall kan arbetsgivaren dömas?|+När den anställda inte har rätt att vistas i Sverige|+När den anställda saknar föreskrivet arbetstillstånd|-När den anställda är medborgare i ett annat EU-land // EU-medborgare behöver normalt inget arbetstillstånd.|-När den anställda arbetar deltid med giltigt tillstånd // Det är tillåtet enligt tillståndet.
-? 1 Vilken skuld krävs?|+Uppsåt eller oaktsamhet|-Bara uppsåt // Även oaktsamhet räcker.|-Bara grov oaktsamhet // Vanlig oaktsamhet räcker.|-Ingen skuld // Det krävs uppsåt eller oaktsamhet.
+? 1 Vilken skuld krävs?|+Uppsåt eller oaktsamhet|-Bara uppsåt // Även oaktsamhet räcker.|-Bara grov oaktsamhet // Vanlig oaktsamhet räcker.|-Ingen, det räcker att regeln har brutits // Det krävs uppsåt eller oaktsamhet.
 = ou|20 kap. 6 §
 ! Medvetet oriktiga uppgifter i ett ärende enligt utlänningslagen är straffbara.
 1 En man söker uppehållstillstånd som sambo. Han och kvinnan har aldrig bott ihop, och han vet att uppgiften är falsk.|Han lämnar medvetet en oriktig uppgift i ett ansökningsärende.|ol ha yg
@@ -68,7 +68,7 @@ i1 En butik anställer en kvinna från Brasilien. Butiken kontrollerar hennes up
 2 En man uppger i sin asylansökan att han är 17 år fast han vet att han är 24. Han använder inget förfalskat papper.|Åldern är ett förhållande av betydelse, och han vet att uppgiften är fel.|yg ol n
 2 En kvinna söker uppehållstillstånd för arbete. Hon skickar in ett cv med en anställning som hon aldrig har haft och vet att det kan avgöra saken.|Uppgiften är medvetet falsk.|ol ha yg
 i1 En kvinna skriver fel postnummer i sin ansökan om uppehållstillstånd. Hon har blandat ihop två siffror och rättar det när Migrationsverket frågar.|Uppgiften är inte medvetet oriktig.|Brottet kräver att hon medvetet lämnar oriktiga uppgifter.|ol an
-? 2 Vilka handlingar omfattas?|+Att medvetet lämna en oriktig uppgift i en ansökan|+Att medvetet låta bli att berätta något som har betydelse|+Att inte göra en anmälan som är föreskriven|-Att överklaga ett beslut // Det är en rättighet.|-Att lämna in en ansökan sent på kvällen // Tiden saknar betydelse.
+? 2 Vilka handlingar omfattas?|+Att medvetet lämna en oriktig uppgift i en ansökan|+Att medvetet låta bli att berätta något som har betydelse|+Att inte göra en anmälan som är föreskriven|-Att överklaga ett beslut // Det är en rättighet.|-Att ta tillbaka sin ansökan // Det är tillåtet.
 ? 1 Vilket straff gäller när omständigheterna inte är försvårande?|+Böter|-Fängelse i högst sex månader // Det gäller bara när omständigheterna är försvårande.|-Fängelse i högst två år // Skalan är lägre.|-Inget straff // Böter är utgångspunkten.
 = hv|20 kap. 7 §
 ! Den som i vinstsyfte hjälper någon att stanna olovligt kan dömas.
@@ -89,7 +89,7 @@ i2 En präst låter en familj som har fått avslag bo gratis i församlingshemme
 2 En kvinna gömmer sin väns syster i en husbil på färjan från Rostock. Hon vet att systern varken har pass eller visum.|Hon hjälper någon att resa in utan tillstånd.|hv om ol
 i1 En kvinna ger två liftare skjuts över Öresundsbron. De säger att de är studenter från Spanien, och inget tyder på något annat. Det visar sig att de saknar rätt att resa in.|Hon visste inte att de saknade rätt att resa in.|Brottet kräver uppsåt.|mr yg
 ? 2 Vilka rekvisit har människosmuggling?|+Någon hjälper en utlänning att komma in i eller passera ett land|+Inresan eller passagen är olovlig|+Hjälpen ges uppsåtligen|-Hjälparen får betalt // Ersättning är en omständighet som talar för grovt brott.|-Utlänningen blir utsatt för våld // Det krävs inte.
-? 2 I vilka länder kan den olovliga inresan ske?|+Sverige|+Ett annat EU-land|+Norge|-Bara Sverige // Även andra EU-länder och vissa andra länder omfattas.|-Australien // Landet räknas inte upp i bestämmelsen.
+? 2 I vilka länder kan den olovliga inresan ske?|+Sverige|+Ett annat EU-land|+Norge|-Bara Sverige // Även andra EU-länder och vissa andra länder omfattas.|-Turkiet // Landet räknas inte upp i bestämmelsen.
 = mr|20 kap. 8 § tredje stycket
 ! Även ett ringa fall är straffbart.
 2 En man kör sin gamla mamma från Köpenhamn till Malmö. Hon saknar visum. Han vill att hon ska få vara med när hans barn föds. Han får inget betalt.|Hjälpen gäller en nära anhörig, sker en gång och görs av medkänsla.|ms mg hv
@@ -106,7 +106,7 @@ i2 En kvinna hämtar sin make på Kastrup och kör honom till Lund. Han har uppe
 2 En kvinna kör en gummibåt med 14 personer över Östersjön i hård vind mot betalning. Ingen har flytväst, och båten tar in vatten. Frågan gäller båtresan.|Resan sker mot ersättning under former som innebär livsfara.|ms yg hv
 2 En man stuvar in åtta personer i bagageutrymmet på en skåpbil utan fönster och kör i 20 timmar. De har betalt 40 000 kronor var. Ingen har visum.|Resan är farlig, och han tjänar mycket pengar.|ms mr hv
 i2 En reseledare kör 50 turister från Kina till Stockholm i en buss. Alla har giltiga visum, och hen får lön för arbetet.|Inresan är tillåten. Betalning och många resenärer gör den inte brottslig.|Ingen reser in olovligt.|ms om
-? 2 Vad ska särskilt beaktas när man bedömer om människosmuggling är grov?|+Om den utförts mot ersättning|+Om den ingått i en verksamhet med ett stort antal personer|+Om den inneburit livsfara eller varit hänsynslös|-Om den skett på sommaren // Det nämns inte.|-Om personerna har bagage // Det nämns inte.
+? 2 Vad ska särskilt beaktas när man bedömer om människosmuggling är grov?|+Om den utförts mot ersättning|+Om den ingått i en verksamhet med ett stort antal personer|+Om den inneburit livsfara eller varit hänsynslös|-Om personerna är släkt med varandra // Det nämns inte.|-Om resan har gått genom flera länder // Det nämns inte.
 ? 1 Vilket straff har grov människosmuggling?|+Fängelse i lägst sex månader och högst sex år|-Fängelse i högst två år // Det är skalan för utgångspunkten.|-Fängelse i lägst två och högst åtta år // Den skalan gäller inte här.|-Böter eller fängelse i högst sex månader // Det är skalan för ringa brott.
 = om|20 kap. 9 § första stycket
 ! Det är straffbart att i vinstsyfte planlägga eller organisera sådan verksamhet.
@@ -121,7 +121,7 @@ i2 En resebyrå säljer flygresor till Sverige. Den upplyser alla kunder om vilk
 = or|20 kap. 9 § tredje stycket
 ! Även ett ringa fall är straffbart.
 2 En man tar 800 kronor för att boka tågbiljetter åt en bekant som ska resa till Sverige utan visum. Det händer en gång.|Han ordnar resan för en liten vinst, och det gäller en enda person.|om og hv
-2 En kvinna hjälper en granne att skriva en inbjudan med osanna uppgifter till grannens vän, som ska söka visum. Hon får en flaska parfym för hjälpen. Frågan gäller att ordna resan.|Det är en enstaka åtgärd för en person med mycket liten vinst.|om mg as
+2 En kvinna hjälper en granne att skriva en inbjudan med osanna uppgifter till grannens vän, som ska söka visum. Hon vet att uppgifterna är osanna och får en flaska parfym för hjälpen. Frågan gäller att ordna resan.|Det är en enstaka åtgärd för en person med mycket liten vinst.|om mg as
 2 En student planerar en resväg åt en bekant utan pass och får 500 kronor. Hen gör det vid ett enda tillfälle.|Det sker i vinstsyfte men är litet i alla delar.|og om n
 2 En man ger en bekant utan visum en lista på bussar till Sverige och får en middag som tack. Det sker en gång.|Planeringen är enkel och ersättningen obetydlig.|om og hv
 i2 En man ordnar biljetter åt sin syster, som ska resa till Sverige utan visum. Han betalar allt själv och tjänar inget. Frågan gäller bara organiserande av människosmuggling.|Organiserandet kräver vinstsyfte. Det saknas här.|Det finns inget vinstsyfte.|om og
@@ -134,12 +134,12 @@ i2 En man ordnar biljetter åt sin syster, som ska resa till Sverige utan visum.
 2 Två kvinnor ordnar resor över havet i trasiga båtar. De tar betalt i förskott och slänger flytvästarna för att få plats med fler. De åker inte med.|De organiserar verksamheten med stor hänsynslöshet och fara för livet.|mg om hv
 2 Ett nätverk med kontor i tre länder säljer ”paketresor” till Sverige utan visum. Familjer göms i containrar utan luftning. Priset är 90 000 kronor per person.|Det är organiserat, farligt och mycket dyrt.|om mg hv
 i2 En hjälporganisation ordnar säkra flyg till Sverige för 300 flyktingar som har fått uppehållstillstånd. Organisationen tar inget betalt.|Resorna är lagliga, och det finns inget vinstsyfte.|Resorna sker med tillstånd.|om mg
-? 2 Vad ska särskilt beaktas när man bedömer om organiserandet är grovt?|+Om utlänningarnas utsatta situation utnyttjas systematiskt|+Om det innebär livsfara eller annan hänsynslöshet|-Om resan går med tåg // Det nämns inte.|-Om biljetterna är billiga // Det nämns inte.
+? 2 Vad ska särskilt beaktas när man bedömer om organiserandet är grovt?|+Om utlänningarnas utsatta situation utnyttjas systematiskt|+Om det innebär livsfara eller annan hänsynslöshet|-Om resorna går genom flera länder // Det nämns inte.|-Om utlänningarna har släktingar i Sverige // Det nämns inte.
 ? 1 Vilket straff har det grova brottet?|+Fängelse i lägst sex månader och högst sex år|-Fängelse i högst två år // Det är skalan för utgångspunkten.|-Fängelse i lägst ett och högst sex år // Minimistraffet är sex månader.|-Böter // Böter finns inte i skalan för grovt brott.
 = ex|20 kap. 10 § första stycket
 ! Det är straffbart att exploatera en utlänning i arbete under uppenbart orimliga villkor.
 2 En restaurangägare har en kock från Bangladesh. Kocken arbetar 14 timmar om dagen sju dagar i veckan för 4 000 kronor i månaden. Inget tvång eller vilseledande kan visas.|Ägaren bestämmer över arbetet, och villkoren är uppenbart orimliga.|as me ha
-2 En odlare låter två säsongsarbetare från Vietnam plocka bär från gryning till mörker. De får 15 kronor i timmen och sover i ett växthus. De har giltiga tillstånd. Utgå från att brottet inte är grovt.|Lönen, arbetstiden och boendet är uppenbart orimliga. Att tillstånden är giltiga saknar betydelse.|as eg aa
+2 En odlare utnyttjar att två säsongsarbetare från Vietnam inte känner till reglerna och låter dem plocka bär från gryning till mörker. De får 15 kronor i timmen och sover i ett växthus. De har giltiga tillstånd. Utgå från att brottet inte är grovt.|Lönen, arbetstiden och boendet är uppenbart orimliga. Att tillstånden är giltiga saknar betydelse.|as eg aa
 2 En man driver en nagelsalong. En kvinna från Thailand får ingen lön på fyra månader och arbetar varje dag. Hon är tacksam för jobbet. Inget tvång eller vilseledande kan visas. Utgå från att brottet inte är grovt.|Villkoren är uppenbart orimliga, även om hon inte klagar.|ha me eg
 2 En byggledare leder ett lag från Uzbekistan som formellt är anställt av ett annat bolag. Han bestämmer arbetstiderna: 90 timmar i veckan utan skydd och för en mycket låg lön. Utgå från att brottet inte är grovt.|Det räcker att han har bestämmande inflytande över arbetsförhållandena.|as hv n
 2 En tvätteriägare låter en kvinna från Mongoliet arbeta elva timmar om dagen för 20 kronor i timmen. Hon vågar inte klaga eftersom hon är rädd att skickas hem.|Ägaren utnyttjar hennes svåra läge och ger uppenbart dåliga villkor.|as me ha
@@ -164,7 +164,7 @@ i2 Ett hotell har 80 anställda från länder utanför EU. Alla har kollektivavt
 2 En ägare av en bilverkstad vill ha 60 000 kronor för att skriva på ett anställningserbjudande till en man från Marocko.|Man får inte ta betalt för en anställning som ger arbetstillstånd.|as ex om
 i2 En advokat hjälper en man med en ansökan om arbetstillstånd. Det tar tio timmar, och advokaten tar betalt enligt sin normala timtaxa.|Ersättningen är rimlig för arbetet.|Det finns inget uppenbart missförhållande mellan ersättning och arbete.|ou as
 ? 2 Vilka handlingar omfattas?|+Att begära en oskälig ersättning av utlänningen|+Att ta emot en sådan ersättning|+Att avtala om en sådan ersättning|-Att betala skatt för den anställda // Det är inte en ersättning från utlänningen.|-Att ta ut en normal avgift för ett utfört arbete // Det finns inget uppenbart missförhållande.
-? 2 Vem ska betala ersättningen för att det ska vara handel med arbetstillstånd?|+Utlänningen|-Staten // Brottet gäller ersättning från utlänningen.|-Arbetsgivarens kunder // Brottet gäller ersättning från utlänningen.|-Ett försäkringsbolag // Brottet gäller ersättning från utlänningen.
+? 2 Vem ska betala ersättningen för att det ska vara handel med arbetstillstånd?|+Utlänningen|-Arbetsgivaren // Brottet gäller ersättning från utlänningen.|-En rekryteringsfirma som arbetar åt arbetsgivaren // Brottet gäller ersättning från utlänningen.|-Migrationsverket // Brottet gäller ersättning från utlänningen.
 = hg|20 kap. 10 a § tredje stycket
 ! Det är handel med arbetstillstånd, och den är grov.
 2 En man har startat sex bolag bara för att sälja anställningar. 70 personer har betalat 100 000 kronor var för att få arbetstillstånd.|Verksamheten är omfattande och ger betydande vinning.|ha om eg
@@ -172,18 +172,18 @@ i2 En advokat hjälper en man med en ansökan om arbetstillstånd. Det tar tio t
 2 En bemanningsfirma tar 80 000 kronor av var och en av 110 chaufförer från Kazakstan för att anställa dem. Det är firmans huvudsakliga inkomst.|Handeln bedrivs i större omfattning med betydande vinning.|ha as om
 2 En man har en prislista för falska anställningar i restauranger. 90 familjer har betalat 120 000 kronor var, och han har hotell och lyxbilar.|Handeln är yrkesmässig och ger mycket stor vinst.|ha om eg
 i2 Ett stort företag rekryterar 200 ingenjörer från Indien. Företaget betalar alla avgifter och resor själv.|Ingenjörerna betalar inget för jobben.|Ingen ersättning tas av utlänningarna.|ha eg
-? 2 Vad ska särskilt beaktas när man bedömer om handeln är grov?|+Om verksamheten har större omfattning|+Om den ger betydande vinning|+Om utnyttjandet är särskilt hänsynslöst|-Om jobbet är inom vården // Branschen nämns inte.|-Om betalningen är i euro // Det nämns inte.
+? 2 Vad ska särskilt beaktas när man bedömer om handeln är grov?|+Om verksamheten har större omfattning|+Om den ger betydande vinning|+Om utnyttjandet är särskilt hänsynslöst|-Om jobbet finns på riktigt // Det nämns inte särskilt.|-Om utlänningen redan är i Sverige // Det nämns inte.
 ? 1 Vilket straff har det grova brottet?|+Fängelse i lägst sex månader och högst fyra år|-Fängelse i högst två år // Det är skalan för utgångspunkten.|-Fängelse i lägst ett och högst sex år // Skalan är sex månader till fyra år.|-Böter eller fängelse i högst ett år // Den skalan gäller inte här.
 = ol|20 kap. 1 §
 ! Den som är här utan föreskrivet tillstånd och inte har sökt något kan dömas till böter.
 1 En turist från Argentina stannar hos en vän i Sverige i åtta månader. Hen vet att hen bara får vara här i 90 dagar och söker inget tillstånd.|Hen uppehåller sig här utan det tillstånd som krävs.|at yg aa
 2 En student från Ghana är klar med sina studier. Hens tillstånd har gått ut, men hen har inte tittat på datumet och bor kvar i ett halvår. Ingen ansökan har lämnats in.|Det räcker med oaktsamhet. Hen borde ha kontrollerat datumet.|ou an at
 2 En man från Serbien bor hos sin flickvän i Eskilstuna i ett år utan att söka uppehållstillstånd. Han har inte utvisats tidigare och arbetar inte.|Han vistas här utan tillstånd och har inte ansökt om något.|at aa hv
-2 En kvinna får sitt visum avslutat i förtid och får veta det skriftligen. Hon stannar ändå tre månader hos sin dotter utan att söka något nytt tillstånd.|När visumet inte längre gäller saknar hon rätt att vara här.|yg an n
+2 En kvinna får sitt visum upphävt i förtid och får veta det skriftligen. Hon stannar ändå tre månader hos sin dotter utan att söka något nytt tillstånd.|När visumet inte längre gäller saknar hon rätt att vara här.|yg an n
 2 En musiker från Brasilien får avslag på sin ansökan om förlängning. Hen vet att hen ska resa men spelar på klubbar i Malmö i ett halvår till.|Hen är kvar utan rätt och vet om det.|at yg aa
 i2 En man från Colombia ansöker om förlängt uppehållstillstånd innan det gamla går ut. Han bor kvar i Sverige medan han väntar på beslut.|Den som har ansökt om tillstånd omfattas inte av straffbestämmelsen.|Han har ansökt om tillstånd.|an at
 ? 2 Vilka rekvisit har olovlig vistelse?|+Personen är här utan föreskrivet tillstånd|+Personen har inte ansökt om ett sådant tillstånd|-Personen måste ha begått ett annat brott // Det krävs inte.|-Personen måste ha varit här i mer än ett år // Det krävs inte.
-? 1 Vilken skuld krävs?|+Uppsåt eller oaktsamhet|-Bara uppsåt // Även oaktsamhet räcker.|-Bara grov oaktsamhet // Vanlig oaktsamhet räcker.|-Ingen skuld // Det krävs uppsåt eller oaktsamhet.
+? 1 Vilken skuld krävs?|+Uppsåt eller oaktsamhet|-Bara uppsåt // Även oaktsamhet räcker.|-Bara grov oaktsamhet // Vanlig oaktsamhet räcker.|-Ingen, det räcker att regeln har brutits // Det krävs uppsåt eller oaktsamhet.
 = aa|20 kap. 3 §
 ! Den som arbetar utan det arbetstillstånd som krävs kan dömas.
 1 En kvinna från Peru är här på besök. Hon börjar arbeta i ett bageri varje morgon och vet att hon saknar arbetstillstånd. Frågan gäller kvinnan.|Hon har en anställning som kräver arbetstillstånd men har inget.|as ol ex
@@ -192,7 +192,7 @@ i2 En man från Colombia ansöker om förlängt uppehållstillstånd innan det g
 2 En man från Georgien har rätt att vara i Sverige i 90 dagar. Han bygger altaner mot betalning under besöket, trots att han vet att det kräver tillstånd.|Rätten att vara här ger inte automatiskt rätt att arbeta.|ol hv n
 2 En turist från Chile kör ut mat på cykel tre kvällar i veckan. Hen har läst att det krävs arbetstillstånd men behöver pengarna.|Även deltidsarbete kräver tillstånd.|as ol ex
 i1 En kvinna från Polen flyttar till Lund och börjar arbeta på ett café samma vecka.|En EU-medborgare behöver inget arbetstillstånd.|Arbetet kräver inget tillstånd för henne.|as ol
-? 2 Vem döms enligt bestämmelsen?|+Utlänningen som arbetar utan tillståndet|-Arbetsgivaren // Arbetsgivarens ansvar finns i 20 kap. 5 §.|-Kunden som köper varan // Kunden omfattas inte.|-Facket på arbetsplatsen // Facket omfattas inte.
+? 2 Vem döms enligt bestämmelsen?|+Utlänningen som arbetar utan tillståndet|-Arbetsgivaren // Arbetsgivarens ansvar finns i 20 kap. 5 §.|-Den som har förmedlat jobbet // Förmedlaren omfattas inte av den här bestämmelsen.|-Den som hyr ut bostad åt utlänningen // Hyresvärden omfattas inte.
 ? 1 Vilket straff har brottet?|+Böter|-Fängelse i högst två år // Det gäller till exempel arbetsgivaren.|-Böter eller fängelse i högst sex månader // Skalan är bara böter.|-Fängelse i högst ett år // Skalan är bara böter.
 
 # lagen om särskild kontroll av vissa utlänningar
@@ -206,10 +206,10 @@ i1 En kvinna från Polen flyttar till Lund och börjar arbeta på ett café samm
 ~sb v03-skyddande-av-brottsling|Det brottet gäller att dölja någon som har begått brott, inte att hindra en utvisning enligt lagen.
 = la|8 kap. 1 §
 ! Personen får inte återvända efter utvisningen.
-2 En kvinna har utvisats enligt lagen om särskild kontroll av vissa utlänningar eftersom hon ansågs vara ett säkerhetshot. Hon tar sig tillbaka och bor hos en vän i Örebro.|Utvisningen är verkställd, och hon hade inte rätt att återvända.|at ln lv
-2 En man utvisades enligt lagen om särskild kontroll på grund av terrorismkopplingar. Ett år senare kommer han med tåg till Stockholm för att träffa sina barn. Han söker inte skydd.|Lagen straffar den som uppehåller sig här trots det verkställda beslutet.|at lh ua
+2 En kvinna har utvisats enligt lagen om särskild kontroll av vissa utlänningar eftersom hon ansågs vara ett säkerhetshot. Hon vet att hon har återreseförbud men tar sig tillbaka och bor hos en vän i Örebro.|Utvisningen är verkställd, och hon hade inte rätt att återvända.|at ln lv
+2 En man utvisades enligt lagen om särskild kontroll på grund av terrorismkopplingar. Han vet att han inte får komma tillbaka. Ett år senare kommer han ändå med tåg till Stockholm för att träffa sina barn. Han söker inte skydd.|Lagen straffar den som uppehåller sig här trots det verkställda beslutet.|at lh ua
 2 Polisen kontrollerar en man i en bil. Han har utvisats enligt lagen om särskild kontroll och visar ett pass med ett nytt namn. Frågan gäller att han är i Sverige.|Förbudet gäller personen, även med ett nytt namn.|ln lv n
-2 En man har varit utvisad i fyra år enligt lagen om särskild kontroll av vissa utlänningar. Han smyger tillbaka över gränsen i en husvagn för att gå på sin sons bröllop.|Återreseförbudet gäller oavsett skälet.|at ln lv
+2 En man har varit utvisad i fyra år enligt lagen om särskild kontroll av vissa utlänningar. Förbudet att återvända gäller i sex år till. Han smyger tillbaka över gränsen i en husvagn för att gå på sin sons bröllop.|Återreseförbudet gäller oavsett skälet.|at ln lv
 i2 En man har utvisats enligt lagen om särskild kontroll. Han bor i Turkiet och videosamtalar med sin familj i Sverige varje dag.|Han uppehåller sig inte i Sverige.|Brottet gäller den som är i Sverige.|at ln
 ? 2 Vilka rekvisit har brottet?|+Ett beslut om utvisning enligt lagen har verkställts|+Personen uppehåller sig i Sverige utan rätt att återvända|-Personen har begått ett nytt brott här // Det krävs inte.|-Personen har falska papper // Det krävs inte.
 ? 1 Vilket straff har brottet?|+Fängelse i högst två år, eller böter om det är ringa|-Bara böter // Utgångspunkten är fängelse i högst två år.|-Fängelse i högst ett år // Det är skalan för den som hindrar utvisningen.|-Fängelse i lägst sex månader och högst två år // Det är skalan enligt utlänningslagen.

@@ -39,12 +39,12 @@ window.BK_FRAGOR32(String.raw`
 ~fs2 v21-fsl-befalhavarens-skyldigheter|Brottet gäller befälhavarens skyldigheter för fartygets säkerhet.
 = tp|10 kap. 2 §
 ! Den totalförsvarspliktige bryter med uppsåt mot sin plikt på ett sätt som kan skada tjänsten.
-2 En värnpliktig åker hem från regementet utan lov och är borta i tre veckor. Det kan skada utbildningen kännbart. Det är inte höjd beredskap.|Hen avviker olovligen.|to tg n
+2 En värnpliktig åker hem från regementet utan lov och är borta i tre veckor. Gruppen kan inte öva utan hen, och utbildningen skadas kännbart. Det är inte höjd beredskap.|Hen avviker olovligen.|to tg n
 2 En värnpliktig vägrar att delta i alla övningar med sin grupp. Hen säger nej till chefens order varje dag. Det kan skada utbildningen kännbart. Det är inte höjd beredskap.|Att vägra lyda order räknas.|to OB n
 3 En person ska göra civilplikt inom elförsörjningen. Hen stannar hemma med flit för att spela på dator, och kollegorna kan inte öva. Det är inte höjd beredskap.|Även civilplikt omfattas.|to n tg
 i2 En värnpliktig är hemma med hög feber och har anmält det enligt reglerna.|Frånvaron är inte olovlig.|Hen har ett giltigt skäl.|to tg
 i2 En värnpliktig kommer två minuter för sent till frukosten.|Det kan inte skada utbildningen kännbart.|En så liten sak räcker inte.|to tg
-? 2 Vilka slags plikt gäller det?|+Värnplikt|+Civilplikt|-Skolplikt // Den gäller skolan.|-Plikt att betala skatt // Den gäller skatt.
+? 2 Vilka slags plikt gäller det?|+Värnplikt|+Civilplikt|-Uppgiftsplikt för företag // Den regleras i andra lagar.|-Plikt att betala skatt // Den gäller skatt.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst ett år|-Bara böter // Det gäller oaktsam utevaro.|-Fängelse i sex månader till fyra år // Det gäller grovt brott.|-Inget straff // Brottet är straffbart.
 = tg|10 kap. 3 §
 ! Det är höjd beredskap och brottet är grovt.
@@ -53,7 +53,7 @@ i2 En värnpliktig kommer två minuter för sent till frukosten.|Det kan inte sk
 3 Under höjd beredskap vägrar en civilpliktig att köra ambulans. Flera transporter stoppas, och totalförsvaret skadas kännbart.|Även civilplikten är viktig för totalförsvaret.|tp OO n
 i2 Under höjd beredskap kommer en krigsplacerad person till sitt förband i tid.|Personen gör sin plikt.|Inget åsidosätts.|tp to
 i2 Under höjd beredskap blir en värnpliktig inlagd på sjukhus och kan inte komma.|Frånvaron har ett giltigt skäl.|Den är inte olovlig.|tp to
-? 2 Vad skiljer brottet från normalfallet?|+Att det sker under höjd beredskap|-Att personen är ung // Det avgör inte.|-Att det sker på sommaren // Det avgör inte.|-Att personen har familj // Det avgör inte.
+? 2 Vad skiljer brottet från normalfallet?|+Att det sker under höjd beredskap|-Att personen är ung // Det avgör inte.|-Att personen gör civilplikt // Det avgör inte.|-Att personen har vägrat två gånger // Det avgör inte ensamt.
 ? 1 Vilket straff har brottet?|+Fängelse i sex månader till fyra år|-Böter // Grovt brott ger fängelse.|-Böter eller fängelse i högst ett år // Det gäller normalfallet.|-Fängelse på livstid // Det gäller inte detta brott.
 = to|10 kap. 4 och 5 §§
 ! Det är slarv, eller en fel uppgift vid uppgiftsskyldighet.
@@ -67,12 +67,12 @@ i2 En 17-åring svarar ärligt att hen inte vet om hen har en allergi.|Svaret ä
 ## förfogandelagen
 = fo|5, 6, 45 och 52 §§
 ! Ägaren bryter med uppsåt mot ett beslut eller en skyldighet enligt förfogandelagen.
-2 Under krig beslutar staten att ta en bondes terrängbil enligt förfogandelagen. Bonden låser in den och säger att den är såld. Utgå från att brottet inte är grovt och att inget brott i brottsbalken är begånget.|Beslutet måste följas.|fg fa n
-2 Under krig måste ett företag enligt förfogandelagen uppge hur många generatorer det har. Det vägrar att svara. Utgå från att brottet inte är grovt.|Uppgiftsskyldigheten måste fullgöras.|pl fa n
+2 Under krig beslutar staten att ta en bondes terrängbil enligt förfogandelagen. Bonden har läst beslutet men låser in den och säger att den är såld. Utgå från att brottet inte är grovt och att inget brott i brottsbalken är begånget.|Beslutet måste följas.|fg fa n
+2 Under krig måste ett företag enligt förfogandelagen uppge hur många generatorer det har. Ägaren vet det men vägrar att svara. Utgå från att brottet inte är grovt.|Uppgiftsskyldigheten måste fullgöras.|pl fa n
 3 Under krig har en butik fått förbud enligt förfogandelagen att sälja sina filtar. Ägaren ger med flit bort tio till släkten. Utgå från att brottet inte är grovt och att inget brott i brottsbalken är begånget.|Även en gåva kan strida mot förbudet.|n rb fa
 i2 Under krig lämnar ett åkeri sin lastbil till staten enligt ett beslut.|Beslutet följs.|Åkeriet gör sin skyldighet.|fg fa
 i2 En man säljer sin bil. Det är fred, och inget beslut gäller.|Mannen får sälja sin egen bil.|Inget förbud finns.|fa OL
-? 2 Vad gäller förfogandelagen?|+Att staten kan ta egendom i anspråk under krig|-Att grannar får låna bilar av varandra // Det är inte vad lagen gäller.|-Att alla måste sälja sina hus // Det är inte vad lagen gäller.|-Att butiker får sätta egna priser // Det är inte vad lagen gäller.
+? 2 Vad gäller förfogandelagen?|+Att staten kan ta egendom i anspråk under krig|-Att en vara fördelas med bevis // Det gäller ransoneringslagen.|-Att alla måste sälja sina hus // Det är inte vad lagen gäller.|-Att staten bestämmer högsta pris // Det gäller prisregleringslagen.
 ? 1 Vilket straff har normalfallet?|+Böter eller fängelse i högst sex månader|-Bara böter // Det gäller oaktsamhet.|-Fängelse i högst två år // Det gäller grovt brott.|-Inget straff // Brottet är straffbart.
 = fg|52 § andra stycket
 ! Brottet mot förfogandelagen är grovt.
@@ -81,7 +81,7 @@ i2 En man säljer sin bil. Det är fred, och inget beslut gäller.|Mannen får s
 3 Under krig lämnar en grossist med flit falska listor enligt förfogandelagen. Grossisten döljer 90 procent av all diesel i ett län för att sälja den dyrt. Utgå från att inget brott i brottsbalken är begånget.|Mängden är stor och syftet är vinst.|fo pl n
 2 En rederiägare får i krigstid ett beslut om att lämna sina färjor enligt förfogandelagen. Hen sänker tre av dem med flit, och en hel ö kan inte utrymmas.|Det sker med flit och får mycket allvarliga följder.|fo fa n
 i2 Under krig lämnar ett företag 300 fordon till staten enligt beslutet.|Beslutet följs.|Den stora mängden är inget brott.|fo fa
-? 2 Vad kan göra brottet grovt?|+Vinningssyfte|+En betydande mängd egendom|-Att egendomen är gul // Det saknar betydelse.|-Att ägaren är gift // Det saknar betydelse.
+? 2 Vad kan göra brottet grovt?|+Vinningssyfte|+En betydande mängd egendom|-Att egendomen är gammal // Det saknar betydelse.|-Att ägaren är en privatperson // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i högst två år|-Böter // Grovt brott ger fängelse.|-Böter eller fängelse i högst sex månader // Det gäller normalfallet.|-Fängelse i lägst fyra år // Maxstraffet är två år.
 = fa|52 § tredje stycket
 ! Felet mot förfogandelagen beror på oaktsamhet.
@@ -95,12 +95,12 @@ i2 Under krig får en man aldrig något beslut om sin traktor enligt förfogande
 ## ransoneringslagen
 = rb|6, 25, 26 och 44 §§
 ! En regel om ransonering bryts med uppsåt.
-1 Det är krig och socker är ransonerat. En man köper tio falska ransoneringsbevis för att få mer socker. Utgå från att brottet inte är grovt och att inget brott i brottsbalken är begånget.|Det är förbjudet att skaffa falska bevis.|FU rg n
+1 Det är krig och socker är ransonerat. En man köper med flit tio falska ransoneringsbevis för att få mer socker. Utgå från att brottet inte är grovt och att inget brott i brottsbalken är begånget.|Det är förbjudet att skaffa falska bevis.|FU rg n
 2 Det är krig och diesel är ransonerad. En kvinna säger att hon har tre traktorer för att få fler bevis, men hon har ingen. Utgå från att brottet inte är grovt och att inget brott i brottsbalken är begånget.|Hon lämnar en oriktig uppgift för att få ransoneringsbevis.|OF ra n
 3 Det är krig och smör är ransonerat. En handlare säljer med flit smör utan bevis till sina bästa kunder ”för att vara snäll”. Utgå från att brottet inte är grovt.|Ett vänligt motiv gör inte försäljningen tillåten.|n rr ra
 i2 Det är krig och kaffe är ransonerat. En kvinna köper kaffe med sina egna giltiga bevis.|Hon följer reglerna.|Köpet är tillåtet.|ra rr
 i2 Det är fred. En man köper 30 paket kaffe på rea.|Ingen ransonering gäller.|Han får köpa så mycket han vill.|ra po
-? 1 Vad är ransonering?|+Att en vara fördelas så att var och en får köpa en viss mängd|-Att en vara är gratis // Det är inte betydelsen.|-Att en vara är förbjuden för alltid // Det är inte betydelsen.|-Att en vara bara säljs på natten // Det är inte betydelsen.
+? 1 Vad är ransonering?|+Att en vara fördelas så att var och en får köpa en viss mängd|-Att en vara är gratis // Det är inte betydelsen.|-Att en vara är förbjuden för alltid // Det är inte betydelsen.|-Att staten bestämmer högsta pris på en vara // Det är en prisreglering.
 ? 1 Vilket straff har normalfallet?|+Böter eller fängelse i högst sex månader|-Bara böter // Det gäller oaktsamhet.|-Fängelse i högst två år // Det gäller grovt brott.|-Inget straff // Brottet är straffbart.
 = rg|44 § andra stycket
 ! Brottet mot ransoneringen är grovt.
@@ -109,7 +109,7 @@ i2 Det är fred. En man köper 30 paket kaffe på rea.|Ingen ransonering gäller
 3 Det är krig och ett livsviktigt läkemedel är ransonerat. En handlare säljer med flit hela lagret till en enda rik kund. Sjukhuset blir utan.|Gärningen är särskilt farlig även om det bara är en försäljning.|rb ra n
 2 Landet är i krig, och insulin är ransonerat. En grossist säljer 9 000 doser svart till högstbjudande medan sjuka blir utan.|Det är medvetet och hotar människors liv.|rb UR n
 i2 Det är krig och mjöl är ransonerat. En kvarn säljer 80 ton mot giltiga bevis.|Reglerna följs.|Den stora mängden är inget brott.|rb rr
-? 2 Vad kan göra brottet grovt?|+Vinstsyfte|+Stor mängd|-Att kunden står i kö // Det saknar betydelse.|-Att varan är söt // Det saknar betydelse.
+? 2 Vad kan göra brottet grovt?|+Vinstsyfte|+Stor mängd|-Att kunden är ett företag // Det saknar betydelse.|-Att varan är importerad // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i högst två år|-Böter // Grovt brott ger fängelse.|-Böter eller fängelse i högst sex månader // Det gäller normalfallet.|-Fängelse i lägst fyra år // Maxstraffet är två år.
 = ra|44 § tredje stycket
 ! Ransoneringen bryts av oaktsamhet.
@@ -127,17 +127,17 @@ i2 Det är krig, men salt är inte ransonerat. En butik säljer salt utan bevis.
 3 Det är krig och tyg är ransonerat. En affär skriver upp försäljningen på lösa lappar som försvinner. Det går inte att se hur mycket tyg som finns kvar. Regler om anteckningar gäller.|Även anteckningar som krävs måste tas om hand.|n ra BO
 i2 Det är krig och ris är ransonerat. En butik har låst sitt förråd och kan redovisa varje kilo.|Butiken har varit omsorgsfull.|Redovisningen stämmer.|rb ra
 i2 Det är krig. En kund tappar sitt eget ransoneringsbevis på bussen.|Paragrafen gäller företag.|Kunden driver ingen rörelse.|rb ra
-? 1 Vem gäller bestämmelsen?|+Näringsidkare|-Alla barn // Den gäller företag.|-Varje kund // Den gäller företag.|-Bara soldater // Den gäller företag.
+? 1 Vem gäller bestämmelsen?|+Näringsidkare|-Kommunens tjänstemän // Den gäller företag.|-Varje kund // Den gäller företag.|-Bara soldater // Den gäller företag.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst sex månader // Det gäller andra brott i lagen.|-Fängelse i högst två år // Det gäller grovt brott.|-Inget straff // Brottet ger böter.
 ## lagen om utrymning och inkvartering m.m. under höjd beredskap
 = ui|5 kap. 1 §
 ! Ett föreläggande eller förbud om utrymning eller inkvartering har inte följts.
-2 Det är höjd beredskap. Myndigheten förbjuder alla att lämna en ort. En man kör därifrån på natten med sin bil. Utgå från att brottet inte är grovt.|Förbudet mot att lämna området bryts.|OO ug n
+2 Det är höjd beredskap. Myndigheten förbjuder alla att lämna en ort. En man vet det men kör därifrån på natten med sin bil. Utgå från att brottet inte är grovt.|Förbudet mot att lämna området bryts.|OO ug n
 2 Det är höjd beredskap. En kvinna måste enligt ett föreläggande ta emot två personer i sitt hus. Hon uppger till kommunen att huset saknar värme, men det är inte sant. Utgå från att brottet inte är grovt.|Hon lämnar oriktiga uppgifter när hon ska fullgöra sin skyldighet.|sk OF n
-3 Det är höjd beredskap. En hotellägare får ett föreläggande om att ge rum åt utrymda familjer. Hen har lagt brevet i en låda och glömt det. Oaktsamheten är inte ringa. Utgå från att brottet inte är grovt.|Även oaktsamhet som inte är ringa räcker.|n fo ug
+3 Det är höjd beredskap. En hotellägare får ett föreläggande om att ge rum åt utrymda familjer. Hen har lagt brevet i en låda och glömt det. Trettio personer får sova utomhus. Utgå från att brottet inte är grovt.|Även oaktsamhet som inte är ringa räcker.|n fo ug
 i2 Det är höjd beredskap. En villaägare tar emot en familj enligt kommunens föreläggande.|Föreläggandet följs.|Skyldigheten är uppfylld.|ug sk
 i2 Det är fred. En villaägare säger nej till en vän som vill bo i källaren.|Inget föreläggande finns.|Ägaren får bestämma själv.|ug OO
-? 2 Vad kan en kommun kräva av en husägare enligt lagen?|+Att ge plats åt människor som har utrymts|-Att huset målas om // Det gäller inte lagen.|-Att huset säljs billigt // Det gäller inte lagen.|-Att ägaren blir soldat // Det gäller inte lagen.
+? 2 Vad kan en kommun kräva av en husägare enligt lagen?|+Att ge plats åt människor som har utrymts|-Att huset byggs ut // Det gäller inte lagen.|-Att huset säljs billigt // Det gäller inte lagen.|-Att ägaren blir soldat // Det gäller inte lagen.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst ett år|-Bara böter // Även fängelse ingår.|-Fängelse i sex månader till fyra år // Det gäller grovt brott.|-Inget straff // Brottet är straffbart.
 = ug|5 kap. 1 § andra stycket
 ! Gärningen är grov.
@@ -146,7 +146,7 @@ i2 Det är fred. En villaägare säger nej till en vän som vill bo i källaren.
 3 Det är krig. En man flyttar in i ett område med inflyttningsförbud. Hans ljus avslöjar en hemlig ställning, och försvaret skadas kännbart. Han struntade i alla varningar.|Även en enda person kan orsaka kännbar skada.|ui SP n
 2 Under ett krig ska en stad utrymmas. En ägare av ett bussbolag hindrar med flit 60 bussar från att köra, trots ett föreläggande. Tusentals blir kvar i farozonen.|Följderna är mycket allvarliga.|ui SA n
 i2 Det är krig. En ägare till 40 hotell tar emot alla utrymda enligt föreläggandena.|Föreläggandena följs.|Ägaren hjälper totalförsvaret.|ui fg
-? 2 Vad kan göra brottet grovt?|+Att totalförsvaret har skadats kännbart under höjd beredskap|-Att huset var litet // Det saknar betydelse.|-Att det var en söndag // Det saknar betydelse.|-Att ägaren var arg // Det saknar betydelse.
+? 2 Vad kan göra brottet grovt?|+Att totalförsvaret har skadats kännbart under höjd beredskap|-Att huset var litet // Det saknar betydelse.|-Att ägaren bor utomlands // Det saknar betydelse.|-Att ägaren är ett företag // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i sex månader till fyra år|-Böter // Grovt brott ger fängelse.|-Böter eller fängelse i högst ett år // Det gäller normalfallet.|-Fängelse på livstid // Det gäller inte detta brott.
 ## lagen om undanförsel och förstöring
 = un|6, 8, 17 och 18 §§
@@ -156,7 +156,7 @@ i2 Det är krig. En ägare till 40 hotell tar emot alla utrymda enligt föreläg
 3 Det är krig. En fabrik ska förstöra en maskin enligt ett föreläggande. Ägaren tar bara bort en skruv och säger att det är klart. Utgå från att brottet inte är grovt.|Det räcker inte att låtsas förstöra maskinen.|n SG uf
 i2 Det är krig. En fabrik flyttar sina maskiner i tid enligt föreläggandet.|Skyldigheten är uppfylld.|Maskinerna är i säkerhet.|uf fo
 i2 Det är fred. En fabriksägare vägrar att låna ut en maskin till ett museum.|Inget föreläggande finns.|Ägaren bestämmer själv.|fo uf
-? 2 Varför ska egendom ibland flyttas eller förstöras?|+För att angriparen inte ska kunna använda den|-För att spara städning // Det är inte syftet.|-För att höja priset // Det är inte syftet.|-För att den är gammal // Det är inte syftet.
+? 2 Varför ska egendom ibland flyttas eller förstöras?|+För att angriparen inte ska kunna använda den|-För att staten ska kunna sälja den // Det är inte syftet.|-För att höja priset // Det är inte syftet.|-För att den är gammal // Det är inte syftet.
 ? 1 Vilket straff har brottet när det inte är grovt?|+Böter eller fängelse i högst ett år|-Bara böter // Även fängelse ingår.|-Fängelse i sex månader till fyra år // Det gäller grovt brott.|-Inget straff // Brottet är straffbart.
 = uf|17 §
 ! Brottet är uppsåtligt och grovt.
@@ -165,17 +165,17 @@ i2 Det är fred. En fabriksägare vägrar att låna ut en maskin till ett museum
 3 Sverige är i krig. En företagare säger till myndigheten att alla radiosändare är förstörda. Hen har med flit gömt dem för att sälja dem senare, och fienden hittar dem.|Sändarna är viktiga i krig, och brottet sker med uppsåt.|un fa n
 2 När kriget når länet ska ett datacenter tömmas enligt ett beslut om undanförsel. Direktören låter det stå orört med flit för att få betalt av fienden.|Fienden får stor nytta av det, och direktören gör det med flit.|un SA n
 i2 Sverige är i krig. En depåchef förstör bränslet enligt ett föreläggande.|Föreläggandet följs.|Förstörelsen är tillåten.|un SG
-? 2 Vad ska domstolen särskilt beakta?|+Om Sverige är i krig|+Om egendomen har stor betydelse för totalförsvaret|-Om ägaren har hund // Det saknar betydelse.|-Om egendomen är ny // Det avgör inte.
+? 2 Vad ska domstolen särskilt beakta?|+Om Sverige är i krig|+Om egendomen har stor betydelse för totalförsvaret|-Om ägaren är svensk medborgare // Det saknar betydelse.|-Om egendomen är ny // Det avgör inte.
 ? 1 Vilket straff har brottet?|+Fängelse i sex månader till fyra år|-Böter // Grovt brott ger fängelse.|-Böter eller fängelse i högst ett år // Det gäller normalfallet.|-Fängelse på livstid // Det gäller inte detta brott.
 ## lagen om skyddsrum och skyddade utrymmen
 = sk|4 kap. 5 § och 8 kap. 1 §
 ! Ägaren eller den som använder byggnaden bereder inte plats i skyddsrummet.
 2 Det är höjd beredskap. En förening har fyllt husets skyddsrum med möbler och hinner inte tömma det i tid. Några grannar får ingen plats. Utgå från att brottet inte är grovt.|Skyddsrummet måste ställas i ordning i tid. Oaktsamhet räcker.|sf sg n
-2 Det är höjd beredskap. En hyresvärd släpper bara in sina egna hyresgäster i skyddsrummet. En kvinna från gatan nekas trots att det finns plats. Utgå från att brottet inte är grovt.|Ägaren är skyldig att bereda plats.|sg OT n
+2 Det är höjd beredskap. En hyresvärd vet att alla har rätt till plats men släpper bara in sina egna hyresgäster i skyddsrummet. En kvinna från gatan nekas trots att det finns plats. Utgå från att brottet inte är grovt.|Ägaren är skyldig att bereda plats.|sg OT n
 3 Det är höjd beredskap. Ett företag hyr en byggnad med skyddsrum. Chefen säger att bara ägaren av huset har ansvar och gör inget. Utgå från att brottet inte är grovt.|Även den som har nyttjanderätt till byggnaden är skyldig.|n sf sg
 i2 Det är höjd beredskap. En förening öppnar skyddsrummet och hjälper folk in.|Föreningen ger plats i skyddsrummet.|Skyldigheten är uppfylld.|sg sf
 i2 Det är fred. En förening använder skyddsrummet som cykelrum på ett sätt som är tillåtet.|Skyldigheten att bereda plats gäller under höjd beredskap.|Ingen behöver skydd just då.|sg sf
-? 2 När gäller skyldigheten att bereda plats?|+Under höjd beredskap|-Varje helg // Den gäller under höjd beredskap.|-Bara när det regnar // Den gäller under höjd beredskap.|-När en granne har fest // Den gäller under höjd beredskap.
+? 2 När gäller skyldigheten att bereda plats?|+Under höjd beredskap|-Alltid, även i fred // Den gäller under höjd beredskap.|-Bara när bomber har fallit // Den gäller redan under höjd beredskap.|-Vid alla strömavbrott // Den gäller under höjd beredskap.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst ett år|-Bara böter // Det gäller föreskrifterna i 8 kap. 2 §.|-Fängelse i sex månader till fyra år // Det gäller grovt brott.|-Inget straff // Brottet är straffbart.
 = sg|8 kap. 1 § andra meningen
 ! Att inte bereda plats är grovt i det här fallet.
@@ -184,11 +184,11 @@ i2 Det är fred. En förening använder skyddsrummet som cykelrum på ett sätt 
 3 Det är krig. En husägare kräver 5 000 kronor per person för plats i skyddsrummet medan bomberna faller. Hundratals människor som inte kan betala nekas.|Att ta betalt under livsfara för många är mycket allvarligt.|sk UT n
 2 Kriget pågår, och flyglarmet går. En restaurangägare har fyllt skyddsrummet för 400 personer med vin och vägrar att öppna. Grannarna får stanna på gatan.|Många människor utsätts för livsfara.|sk VK n
 i2 Det är krig. En ägare fyller hela sitt skyddsrum enligt reglerna. När det är fullt visas nästa grupp till ett annat.|Ägaren har berett plats.|Skyddsrummet är fullt.|sk sf
-? 2 Vad kan göra brottet grovt?|+Att försvaret skadas kännbart|+Att många människor är i livsfara|-Att dörren är tung // Det saknar betydelse.|-Att rummet är kallt // Det avgör inte.
+? 2 Vad kan göra brottet grovt?|+Att försvaret skadas kännbart|+Att många människor är i livsfara|-Att ägaren är ett företag // Det saknar betydelse.|-Att rummet är kallt // Det avgör inte.
 ? 1 Vilket straff har brottet?|+Fängelse i sex månader till fyra år|-Böter // Grovt brott ger fängelse.|-Böter eller fängelse i högst ett år // Det gäller normalfallet.|-Fängelse på livstid // Det gäller inte detta brott.
 = sf|2 kap. 5 och 6 §§ och 8 kap. 2 §
 ! En föreskrift eller ett beslut om själva skyddsrummet har inte följts.
-2 Det är fred. Ett bolag bygger om källaren. Föreskrifterna för skyddsrum kräver en viss dörr, men bolaget sätter in en vanlig. Frågan gäller föreskrifterna.|Föreskrifterna om utrustning måste följas.|sk AM n
+2 Det är fred. Ett bolag bygger om källaren. Föreskrifterna för skyddsrum kräver en viss dörr, men chefen låter med flit sätta in en vanlig. Frågan gäller föreskrifterna.|Föreskrifterna om utrustning måste följas.|sk AM n
 2 Det är fred. En ägare får ett beslut om att skyddsrummet ska kunna ställas i ordning på två dagar. Hen glömmer att köpa den utrustning som beslutet kräver. Frågan gäller beslutet.|Oaktsamhet räcker.|n sk sg
 3 Det är fred. En ägare flyttar skyddsrummets ventilation för att få plats med ett gym. En ny lösning är ”snart klar”, men den strider mot föreskrifterna. Frågan gäller föreskrifterna.|Skyddsrummet ska uppfylla föreskrifterna.|n SG sk
 i2 Det är fred. En ägare har ett skyddsrum som uppfyller alla föreskrifter.|Kraven är uppfyllda.|Ingen föreskrift överträds.|sk sg
@@ -203,7 +203,7 @@ i2 En villaägare har en källare som inte är ett skyddsrum och bygger en bastu
 3 Det är krig med arbetsförmedlingstvång för byggföretag. En chef kallar en ny snickare för ”praktikant” för att komma runt förbudet. I verkligheten är hen anställd.|Det är den verkliga anställningen som räknas.|n OI pl
 i2 Det är krig med arbetsförmedlingstvång. Ett företag anställer en person som den offentliga arbetsförmedlingen har anvisat.|Anvisningen finns.|Anställningen är tillåten.|tp fo
 i2 Det är fred. Ett företag anställer en person via en annons på nätet.|Inget arbetsförmedlingstvång gäller.|Företaget får välja själv.|tp AM
-? 2 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Brottet kräver uppsåt.
+? 2 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen, det räcker att regeln har brutits // Brottet kräver uppsåt.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Även fängelse ingår.|-Fängelse i högst fyra år // Maxstraffet är sex månader.|-Inget straff // Brottet är straffbart.
 ## lagen om skyldighet för näringsidkare m.fl. att delta i totalförsvarsplaneringen
 = pl|2 och 6 §§
@@ -213,13 +213,13 @@ i2 Det är fred. Ett företag anställer en person via en annons på nätet.|Ing
 3 Det är fred. En fabrik får frågor om sina maskiner från en totalförsvarsmyndighet. Verkstadschefen säger att listan är tio år gammal. Direktören skickar den ändå, och den är helt fel.|Det är grovt oaktsamt att strunta i varningen.|n la fa
 i2 Ett företag lämnar rätt uppgifter om sina lager till en totalförsvarsmyndighet.|Uppgifterna är riktiga.|Skyldigheten är uppfylld.|fo OF
 i2 Ett företag skriver fel postnummer i sitt svar till en totalförsvarsmyndighet.|Uppgiften har ingen vikt för planeringen.|Brottet gäller förhållanden av vikt.|fo OF
-? 2 Varför behöver myndigheten uppgifterna?|+För att planera totalförsvaret|-För att sälja dem // Det är inte syftet.|-För att skriva en deckare // Det är inte syftet.|-För att välja årets företag // Det är inte syftet.
+? 2 Varför behöver myndigheten uppgifterna?|+För att planera totalförsvaret|-För att sälja dem // Det är inte syftet.|-För att räkna ut företagets skatt // Det är inte syftet.|-För att jämföra företagens priser // Det är inte syftet.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst ett år|-Bara böter // Även fängelse ingår.|-Fängelse i högst sex år // Maxstraffet är ett år.|-Inget straff // Brottet är straffbart.
 ## elberedskapslagen
 = el|6 och 18 §§
 ! Anläggningen ändras utan anmälan eller innan myndigheten har beslutat.
-2 Ett bolag bygger ett nytt kraftverk som är mycket viktigt för elen i ett län. Det anmäler inte bygget till elberedskapsmyndigheten.|Bygget ska anmälas före start.|en2 pl n
-2 Ett nätbolag anmäler att det ska ändra en viktig station. Det börjar riva dagen efter utan att vänta på elberedskapsmyndighetens beslut. Frågan gäller skyldigheten att anmäla och vänta.|Arbetet får inte börja före beslutet.|n SA en2
+2 Ett bolag bygger ett nytt kraftverk som är mycket viktigt för elen i ett län. Ledningen vet att bygget ska anmälas till elberedskapsmyndigheten men låter bli.|Bygget ska anmälas före start.|en2 pl n
+2 Ett nätbolag anmäler att det ska ändra en viktig station. Chefen vet att elberedskapsmyndigheten först måste besluta men låter riva dagen efter. Frågan gäller skyldigheten att anmäla och vänta.|Arbetet får inte börja före beslutet.|n SA en2
 3 Ett bolag byter styrsystemet i en vattenkraftstation som hela regionen behöver. Det anmäler inte ändringen, eftersom huset ser likadant ut.|Även andra ändringar än ombyggnad ska anmälas. Oaktsamhet räcker.|n SA pl
 i2 Ett nätbolag anmäler sin ombyggnad och väntar på elberedskapsmyndighetens beslut.|Anmälan är gjord.|Bolaget följer lagen.|en2 pl
 i2 En familj sätter två solpaneler på sitt garage.|Anläggningen är inte av väsentlig betydelse för elförsörjningen.|Ingen sådan anmälan krävs.|en2 pl
@@ -229,40 +229,40 @@ i2 En familj sätter två solpaneler på sitt garage.|Anläggningen är inte av 
 = la|8 §
 ! En föreskrift om lagring för försörjningsberedskap har inte följts.
 2 En föreskrift om försörjningsberedskap kräver att en grossist tar hand om statens lager av ris. Grossisten låter med flit riset stå i regnet.|Grossisten ska medverka enligt föreskriften.|fo SG n
-2 En föreskrift om försörjningsberedskap säger att ett företag ska byta ut gamla varor i beredskapslagret. Företaget glömmer det i fem år. Oaktsamheten är inte ringa.|Oaktsamhet som inte är ringa räcker.|n rr fa
+2 En föreskrift om försörjningsberedskap säger att ett företag ska byta ut gamla varor i beredskapslagret. Företaget glömmer det i fem år, trots två påminnelser.|Oaktsamhet som inte är ringa räcker.|n rr fa
 3 En kemifabrik måste enligt en föreskrift om försörjningsberedskap ge plats åt ett statligt lager. Chefen fyller lokalen med egna varor först och säger sedan att det är fullt.|Företaget gör det med flit omöjligt att följa föreskriften.|n fo pl
 i2 Ett företag lagrar beredskapsvaror precis som föreskriften säger.|Föreskriften följs.|Skyldigheten är uppfylld.|fo rr
 i2 En privatperson har slut på konserver hemma.|Lagen gäller näringsidkare.|Det finns ingen sådan skyldighet för hushåll.|rr fo
-? 1 Varför finns beredskapslager?|+För att varorna ska räcka vid en kris|-För att priserna ska bli högre // Det är inte syftet.|-För att butiker ska stänga // Det är inte syftet.|-För att mat ska bli gammal // Det är inte syftet.
+? 1 Varför finns beredskapslager?|+För att varorna ska räcka vid en kris|-För att priserna ska bli högre // Det är inte syftet.|-För att butiker ska stänga // Det är inte syftet.|-För att staten ska tjäna pengar // Det är inte syftet.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Även fängelse ingår.|-Fängelse i högst fyra år // Maxstraffet är sex månader.|-Inget straff // Brottet är straffbart.
 ## oljekrislagen
 = ol|3–5, 14 och 19 §§
 ! Ett beslut eller en skyldighet om olja under krisen har inte följts.
-2 Det är oljekris. Ett bolag får ett beslut enligt oljekrislagen om att leverera eldningsolja till sjukhus. Det levererar till sina egna kunder i stället.|Beslutet måste följas.|fo rb n
+2 Det är oljekris. Ett bolag får ett beslut enligt oljekrislagen om att leverera eldningsolja till sjukhus. Chefen vet det men levererar till sina egna kunder i stället.|Beslutet måste följas.|fo rb n
 2 Det är oljekris. Ett bolag ska enligt oljekrislagen uppge hur mycket olja det har. Det anger med flit en mindre mängd, vilket gör det svårt att bevisa den rätta. Utgå från att inget brott i brottsbalken är begånget.|En osann uppgift är straffbar när den innebär fara i bevishänseende.|pl la n
 3 Det är oljekris. En anställd säljer olja i strid med ett beslut enligt oljekrislagen. Ägaren ser det på kameran varje dag men säger inget. Frågan gäller ägaren.|Företagaren ansvarar när hen har haft vetskap.|n fa la
 i2 Det är oljekris. Ett bolag levererar olja enligt beslutet.|Beslutet följs.|Bolaget gör det som krävs.|fo la
 i2 Det finns ingen oljekris och inget beslut. Ett bolag säljer olja till Finland.|Ingen regel enligt oljekrislagen gäller.|Försäljningen är tillåten.|fo rb
-? 2 När kan företagaren ansvara för vad en anställd har gjort?|+När företagaren visste eller borde ha vetat om det|-Alltid, även för brott på semestern // Det gäller bara i rörelsen.|-Aldrig // Företagaren kan ansvara.|-Bara om den anställde är släkt // Det avgör inte.
+? 2 När kan företagaren ansvara för vad en anställd har gjort?|+När företagaren visste eller borde ha vetat om det|-Alltid, även för brott på fritiden // Det gäller bara i rörelsen.|-Aldrig // Företagaren kan ansvara.|-Bara om den anställde är släkt // Det avgör inte.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Även fängelse ingår.|-Fängelse i högst fyra år // Maxstraffet är sex månader.|-Inget straff // Brottet är straffbart.
 ## prisregleringslagen
 = po|13–17, 39 och 42 §§
 ! Ett pris över det tillåtna tas ut eller betalas i strid med prisregleringen.
 1 Regeringen har bestämt att mjölk får kosta högst 20 kronor litern. En butik tar 35 kronor med flit. Utgå från att brottet inte är grovt.|Priset är högre än det tillåtna.|OK pu n
-2 Det är prisstopp på mjöl. En kassör har glömt att ändra priset i kassan, och kunderna betalar för mycket hela dagen. Fallet är inte ringa.|Oaktsamhet räcker när fallet inte är ringa.|n pu BE
+2 Det är prisstopp på mjöl. En kassör har glömt att ändra priset i kassan, och 600 kunder betalar för mycket i en vecka.|Oaktsamhet räcker när fallet inte är ringa.|n pu BE
 3 Det är prisstopp på ved. En restaurang betalar med flit dubbelt pris till en vedhandlare för att få ved till sin verksamhet. Frågan gäller restaurangen. Utgå från att brottet inte är grovt.|Även den som betalar för mycket i sin verksamhet kan dömas.|n pf rb
 i2 Det är prisstopp på mjölk. En butik säljer mjölken till det högsta tillåtna priset.|Priset är tillåtet.|Gränsen överskrids inte.|pu pg
 i2 Ingen prisreglering gäller. En butik höjer priset på chips.|Butiken får sätta sitt pris.|Inget pristak finns.|pu OK
-? 2 Vem kan dömas för överpris?|+Säljaren som tar för mycket betalt|+Ett företag som betalar för mycket för varor till sin verksamhet|-Ett barn som tittar på // Barnet tar inget pris.|-En tidning som skriver om priset // Den tar inget pris.
+? 2 Vem kan dömas för överpris?|+Säljaren som tar för mycket betalt|+Ett företag som betalar för mycket för varor till sin verksamhet|-En privatperson som betalar vad butiken kräver // Kunden döms inte för det.|-En tidning som skriver om priset // Den tar inget pris.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Det gäller föreskrifter om prisuppgifter.|-Fängelse i högst två år // Det gäller grovt brott.|-Inget straff // Brottet är straffbart.
 = ph|34, 40 och 42 §§
 ! Hyran är högre än hyresstoppet tillåter.
 2 Regeringen har infört hyresstopp. En värd tar med flit 1 500 kronor mer än stopphyran för en lägenhet. Utgå från att brottet inte är grovt och att inget annat straffbud gäller.|Hyran är högre än den tillåtna.|po OK n
-2 Det är hyresstopp. En värd höjer hyran för en affärslokal enligt en gammal plan i datorn. Ingen kontrollerar den. Fallet är inte ringa, och inget annat straffbud gäller.|Oaktsamhet räcker.|n po pf
+2 Det är hyresstopp. En värd höjer hyran för en affärslokal enligt en gammal plan i datorn. Ingen kontrollerar den, och hyran blir 4 000 kronor för hög varje månad i ett år. Inget annat straffbud gäller.|Oaktsamhet räcker.|n po pf
 3 Det är hyresstopp. I ett hus måste alla plötsligt betala en ”avgift för trappan” på 900 kronor i månaden. Värden vet att summan då går över stopphyran. Utgå från att brottet inte är grovt och att inget annat straffbud gäller.|Avgiften är i verkligheten en del av hyran.|n BE po
 i2 Det är hyresstopp. En värd har tillstånd att höja hyran efter en renovering.|Tillståndet finns.|Höjningen är tillåten.|po pg
 i2 Inget hyresstopp gäller. En värd och en hyresgäst kommer överens om en ny hyra enligt de vanliga reglerna.|Inget stopp finns.|Hyran är laglig.|po pg
-? 1 Vad är en stopphyra?|+Den högsta hyra som får tas ut utan tillstånd|-En hyra för parkering // Det är inte betydelsen.|-En hyra som betalas när man flyttar // Det är inte betydelsen.|-En hyra för hållplatser // Det är inte betydelsen.
+? 1 Vad är en stopphyra?|+Den högsta hyra som får tas ut utan tillstånd|-En hyra för parkering // Det är inte betydelsen.|-En hyra som betalas när man flyttar // Det är inte betydelsen.|-Den lägsta hyra som värden får ta // Det är ett högsta belopp.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Även fängelse ingår.|-Fängelse i högst två år // Det gäller grovt brott.|-Inget straff // Brottet är straffbart.
 = pg|41 §
 ! Brottet mot prisregleringen är grovt.
@@ -289,55 +289,55 @@ i2 Ingen sådan föreskrift finns. En handlare på en loppmarknad säger prisern
 3 Det är prisstopp på ägg. En man säger till en torghandlare: ”Ingen får veta om du tar mer av mig.” Han tjatar tills handlaren går med på det. Äggen ska han äta själv. Frågan gäller mannen.|Hans tjat får handlaren att begå prisbrottet.|n po OT
 i2 Det är prisstopp på gas. En kund betalar det pris som handlaren kräver och vet inte att det är för högt.|Kunden har inte förlett handlaren.|Kunden saknar uppsåt.|po pg
 i2 Det är prisstopp på ägg. En kund frågar vad äggen kostar och går sedan därifrån.|Kunden förleder ingen.|En fråga är inget brott.|po pg
-? 2 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Brottet kräver uppsåt.
+? 2 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen, det räcker att regeln har brutits // Brottet kräver uppsåt.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Även fängelse ingår.|-Fängelse i högst två år // Det gäller grovt prisbrott.|-Inget straff // Brottet är straffbart.
 ## krigshandelslagen
 = ku|2–4 §§
 ! Löftet om varan bryts när krigshandelslagen gäller.
-2 Sverige är i krig. Ett företag har, med det tillstånd som krävs, lovat att en maskin ska stanna i landet. Det skickar den till Asien.|Företaget bryter mot sin utfästelse.|km SU n
-2 Sverige är i krig. En importör har tillåtet lovat att bara använda koppar i egen fabrik. Hen säljer hälften till en granne.|Löftet gällde hur varan får användas.|km OL n
+2 Sverige är i krig. Ett företag har, med det tillstånd som krävs, lovat att en maskin ska stanna i landet. Chefen vet det men skickar den till Asien.|Företaget bryter mot sin utfästelse.|km SU n
+2 Sverige är i krig. En importör har tillåtet lovat att bara använda koppar i egen fabrik. Hen säljer med flit hälften till en granne.|Löftet gällde hur varan får användas.|km OL n
 3 Sverige är i krig. En fraktfirma har tillåtet lovat att inte köra en last via ett visst land. Chauffören tar ändå den vägen på chefens order, eftersom den är kortare.|Även ett löfte om transportvägen måste hållas.|n km fr
 i2 Sverige är i krig. Ett företag håller sitt godkända löfte om att inte sälja varan vidare.|Företaget håller det som det har lovat.|Ingen utfästelse bryts.|km SU
 i2 Det är fred, och krigshandelslagen gäller inte. Ett företag levererar en vara en dag för sent.|Lagens regler gäller inte då.|Förseningen kan vara ett avtalsbrott men inte detta brott.|km fr
-? 1 Vad är en utfästelse?|+Ett bindande löfte|-En avgift // Det är ett löfte.|-En båt // Det är ett löfte.|-En krigsförklaring // Det är ett löfte.
+? 1 Vad är en utfästelse?|+Ett bindande löfte|-En avgift till staten // Det är ett löfte.|-Ett tillstånd från en myndighet // Det är ett löfte.|-En fråga om priset // Det är ett löfte.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Även fängelse ingår.|-Fängelse i högst fyra år // Maxstraffet är sex månader.|-Inget straff // Brottet är straffbart.
 = km|5 §
 ! Personen hjälper ett främmande land att övervaka handeln.
-2 Sverige är i krig. En hamnarbetare mejlar varje vecka listor över laster till en annan stats ambassad. Staten vill kontrollera Sveriges handel. Utgå från att det inte är spioneri.|Uppgifterna hjälper en främmande makt att övervaka handeln.|ku SP n
-2 Sverige är i krig. En konsult samlar in uppgifter från svenska företag om deras export åt en främmande makt. Utgå från att det inte är spioneri.|Även den som främjar insamlingen kan dömas.|ku n DI
+2 Sverige är i krig. En hamnarbetare mejlar varje vecka listor över laster till en annan stats ambassad. Hen vet att staten vill kontrollera Sveriges handel. Utgå från att det inte är spioneri.|Uppgifterna hjälper en främmande makt att övervaka handeln.|ku SP n
+2 Sverige är i krig. En konsult samlar med flit in uppgifter från svenska företag om deras export åt en främmande makt. Utgå från att det inte är spioneri.|Även den som främjar insamlingen kan dömas.|ku n DI
 3 Sverige är i krig. En revisor svarar på en enkät om svenska bolags import. Frågorna kommer från ett okänt ”institut” med adress hos en utländsk militär. Hen borde ha förstått vem som övervakar. Utgå från att det inte är spioneri.|Det räcker att hen borde ha insett det.|n ku SP
 i2 Sverige är i krig. En speditör lämnar uppgifter till svenska tullen enligt lag.|Uppgifterna lämnas med stöd av svensk lag.|Det är ingen främmande makt.|ku SP
 i2 Sverige är i krig. Ett företag lämnar en uppgift utomlands efter anvisning från en behörig svensk myndighet.|Lagen har undantag för sådana anvisningar.|Åtgärden är tillåten.|ku SP
-? 2 Vem tjänar övervakningen?|+En främmande makt|-Företagets egen kassör // Brottet gäller främmande makt.|-Svenska tullen // Den är ingen främmande makt.|-Den egna kommunen // Den är ingen främmande makt.
+? 2 Vem tjänar övervakningen?|+En främmande makt|-Företagets ägare // Brottet gäller främmande makt.|-Svenska tullen // Den är ingen främmande makt.|-Den egna kommunen // Den är ingen främmande makt.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst ett år|-Bara böter // Även fängelse ingår.|-Fängelse i högst sex år // Maxstraffet är ett år.|-Inget straff // Brottet är straffbart.
 ## lagen med vissa bestämmelser om fraktfart med svenska fartyg
 = fr|2 och 4 §§
 ! Resan med det svenska fartyget saknar det tillstånd som krävs.
-2 Det är krig. Regeringen kräver tillstånd för alla resor med svenska lastfartyg. En kapten seglar med malm till Tyskland utan att fråga.|Resan kräver tillstånd.|ku SM n
-2 Det är krig. Ett svenskt lastfartyg har tillstånd att resa till Island på villkor att det går i konvoj. Kaptenen seglar ensam för att spara tid.|Villkoren för tillståndet måste följas.|n fo fs2
+2 Det är krig. Regeringen kräver tillstånd för alla resor med svenska lastfartyg. En kapten vet det men seglar med malm till Tyskland utan tillstånd.|Resan kräver tillstånd.|ku SM n
+2 Det är krig. Ett svenskt lastfartyg har tillstånd att resa till Island på villkor att det går i konvoj. Kaptenen seglar med flit ensam för att spara tid.|Villkoren för tillståndet måste följas.|n fo fs2
 3 Det är krig. En kapten har tillstånd för en resa till Norge med ett svenskt lastfartyg. På vägen ändrar hen kursen och lastar i Skottland, som tillståndet inte gäller.|Tillståndet gäller bara den godkända resan.|n ku SU
 i2 Det är krig. En kapten reser med ett svenskt lastfartyg enligt regeringens tillstånd och villkor.|Tillståndet finns.|Resan är tillåten.|fo fs2
 i2 Det är fred, och regeringen har inte krävt tillstånd. Ett svenskt lastfartyg reser till Spanien.|Kravet på tillstånd gäller inte.|Resan kräver inget tillstånd i fred.|fs2 SU
-? 2 Vem bestämmer om resor ska kräva tillstånd?|+Regeringen|-Kaptenens släkt // Det är regeringen.|-Hamnens restaurang // Det är regeringen.|-Köparen av lasten // Det är regeringen.
+? 2 Vem bestämmer om resor ska kräva tillstånd?|+Regeringen|-Kaptenen // Det är regeringen.|-Hamnens ledning // Det är regeringen.|-Köparen av lasten // Det är regeringen.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst ett år|-Bara böter // Även fängelse ingår.|-Fängelse i högst sex år // Maxstraffet är ett år.|-Inget straff // Brottet är straffbart.
 ## lagen om förbud i vissa fall mot överlåtelse eller upplåtelse av fartyg m.m.
 = fo2|2 och 5 §§
 ! Fartyget går till en utlänning utan tillstånd när förbudet gäller.
-2 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. Ett rederi hyr ut ett svenskt tankfartyg till ett utländskt bolag i två år. Det har inget tillstånd.|Även uthyrning är förbjuden utan tillstånd.|fr fb n
-2 En man äger ett svenskt lastfartyg. Hälften av det säljer han till en vän som är utlänning. Det är krig, lagen om fartyg gäller, och han har inget tillstånd.|Förbudet gäller även en andel i fartyget.|fb OL n
+2 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. Ett rederi hyr ut ett svenskt tankfartyg till ett utländskt bolag i två år. Ledningen vet att det krävs tillstånd men har inget.|Även uthyrning är förbjuden utan tillstånd.|fr fb n
+2 En man äger ett svenskt lastfartyg. Hälften av det säljer han till en vän som är utlänning. Det är krig, lagen om fartyg gäller, och han har inte tagit reda på att det krävs tillstånd.|Förbudet gäller även en andel i fartyget.|fb OL n
 3 Köparen av en tanker är ett svenskt bolag, men nästan alla dess aktier finns i Panama. Redaren bryr sig inte om att söka tillstånd. Det är krig, och lagen om fartyg gäller.|Ett svenskt bolag räknas också när mer än en tredjedel är i utländsk ägo.|n ft fr
 i2 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. Ett rederi säljer ett fartyg till en svensk medborgare i Kalmar.|Köparen är ingen utlänning.|Inget tillstånd krävs.|fr fb
 i2 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. Ett rederi säljer ett fartyg till ett utländskt bolag med regeringens tillstånd.|Tillståndet finns.|Försäljningen är tillåten.|fr fb
-? 2 Vad kräver tillstånd när lagen gäller?|+Att sälja ett svenskt fartyg till en utlänning|+Att hyra ut ett svenskt fartyg till en utlänning|-Att måla fartyget // Det kräver inget sådant tillstånd.|-Att tanka fartyget // Det kräver inget sådant tillstånd.
+? 2 Vad kräver tillstånd när lagen gäller?|+Att sälja ett svenskt fartyg till en utlänning|+Att hyra ut ett svenskt fartyg till en utlänning|-Att sälja det till en svensk medborgare // Det kräver inget sådant tillstånd.|-Att reparera fartyget utomlands // Det kräver inget sådant tillstånd.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst ett år|-Bara böter // Det gäller teckningslistan.|-Fängelse i högst sex år // Maxstraffet är ett år.|-Inget straff // Brottet är straffbart.
 = fb|2 och 6 §§
 ! Det gäller aktiebrevet och styrelseledamoten.
-2 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. En ledamot i ett rederis styrelse säger ja till att ge ett aktiebrev till en utländsk bank. Banken har tecknat aktien utan tillstånd. Frågan gäller ledamoten.|Ledamoten medger att brevet lämnas ut.|fo2 ft n
+2 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. En ledamot i ett rederis styrelse säger ja till att ge ett aktiebrev till en utländsk bank. Hen vet att banken har tecknat aktien utan tillstånd. Frågan gäller ledamoten.|Ledamoten medger att brevet lämnas ut.|fo2 ft n
 2 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. En ledamot i ett rederi godkänner en hög aktiebrev utan att läsa namnen. Ett går till en utlänning som har tecknat aktien utan tillstånd. Frågan gäller ledamoten.|Oaktsamhet räcker.|n fo2 ft
 3 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. En ledamot i ett rederi låter ett svenskt bolag få aktiebrev. Bolaget ägs till hälften av utlänningar och saknar tillstånd att teckna aktien. Frågan gäller ledamoten.|Sådana bolag behandlas som utlänningar i lagen.|n ft fo2
 i2 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. En ledamot i ett rederi godkänner aktiebrev till en svensk medborgare.|Aktieägaren är svensk.|Utlämnandet är tillåtet.|fo2 ft
 i2 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. En ledamot röstar nej till att lämna ut ett aktiebrev till en utlänning utan tillstånd.|Ledamoten har inte medgett det.|Ansvaret gäller den som har sagt ja.|fo2 ft
-? 2 Vem kan begå brottet?|+Den styrelseledamot som har medgett att brevet lämnas ut|-Alla som arbetar på fartyget // Det gäller styrelseledamoten.|-Varje aktieägare i världen // Det gäller styrelseledamoten.|-Fartygets passagerare // Det gäller styrelseledamoten.
+? 2 Vem kan begå brottet?|+Den styrelseledamot som har medgett att brevet lämnas ut|-Alla som arbetar på fartyget // Det gäller styrelseledamoten.|-Varje aktieägare i världen // Det gäller styrelseledamoten.|-Banken som får brevet // Det gäller styrelseledamoten.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst ett år|-Bara böter // Det gäller teckningslistan.|-Fängelse i högst fyra år // Maxstraffet är ett år.|-Inget straff // Brottet är straffbart.
 = ft|3 och 6 §§
 ! Teckningslistan saknar den erinran som lagen kräver.
@@ -346,6 +346,6 @@ i2 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. En led
 3 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. En stiftare av ett rederi talar om förbudet på ett möte men har inte skrivit det i teckningslistan.|Det räcker inte att säga det muntligt.|n fb fo2
 i2 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. En stiftare av ett rederi skriver tydligt i teckningslistan att utlänningar behöver tillstånd.|Erinran finns på listan.|Kravet är uppfyllt.|fb fo2
 i2 Ett bageri bildas. Teckningslistan nämner inget om utlänningar.|Kravet gäller bolag med fartyg.|Bageriet omfattas inte.|fb SV
-? 1 Vad är en teckningslista här?|+En lista där man anmäler att man vill köpa aktier i ett nytt bolag|-En lista över målningar // Det är inte betydelsen.|-En lista över besättningen // Det är inte betydelsen.|-En lista över hamnar // Det är inte betydelsen.
+? 1 Vad är en teckningslista här?|+En lista där man anmäler att man vill köpa aktier i ett nytt bolag|-En lista över dem som redan äger aktier // Det är aktieboken.|-En lista över fartygets besättning // Det är inte betydelsen.|-En lista över fartygets skulder // Det är inte betydelsen.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst ett år // Det gäller överlåtelse och aktiebrev.|-Fängelse i högst två år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
 `,'ovning-data-32-4b');

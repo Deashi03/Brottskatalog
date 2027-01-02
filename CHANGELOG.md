@@ -8,7 +8,8 @@
 - **Flervalsfrågor** på de nya brotten har 4–8 alternativ i stället för 6–8, eftersom många bestämmelser har få rekvisit.
 - **Straffskalefrågor** hämtar felaktiga alternativ ur andra lagar när den egna lagen har för få straffskalor.
 - **Väljaren** visar brottsbalken först och sedan övriga lagar i bokstavsordning.
-- **Oberoende granskning** av de nya frågorna återstår före publicering. `scripts/granskning.mjs --lagvis` skapar filen.
+- **Oberoende granskning, omgång ett.** Granskaren besvarade de första 338 frågorna blint. 329 svar stämde med facit och 9 avvek, men 126 frågor fick anmärkningar. Anmärkningarna är prövade mot lagtexten. Därefter är samtliga 5 681 frågor genomgångna efter samma måttstock: situationen anger vad personen vet, graden framgår av fakta i stället för av omdömen, och orimliga svarsalternativ är bytta mot sådana som går att ta fel på.
+- **Omgång två** av granskningen återstår före publicering. `scripts/granskning.mjs --lagvis` delar nu upp frågorna i flera filer så att alla blir granskade.
 
 ### Grunden för specialstraffrätten
 - **Kartläggning.** De 315 författningar utanför brottsbalken som saknade övningsfrågor, med 714 brott, är indelade i 43 rättsområden och fyra etapper. Se `docs/SPECIALSTRAFFRATT-PLAN.md`.

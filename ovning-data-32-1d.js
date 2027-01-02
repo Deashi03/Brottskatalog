@@ -19,13 +19,13 @@ window.BK_FRAGOR32(String.raw`
 2 En festfixare kör 500 liter öl från Tyskland i en skåpbil till ett bröllop som gästerna ska betala för. Hen vet att varorna måste anmälas före resan.|Flytten görs utan den anmälan som krävs.|fg sm bo
 i2 Ett transportföretag kör vin från Italien med alla dokument, men en siffra i följedokumentet är skriven fel. Tullverket kan ändå se exakt vad lasten är.|Smärre brister i dokumenten räknas inte som brott mot reglerna.|Det är bara en smärre brist i ett dokument.|be sm
 ? 2 Vilka varor är punktskattepliktiga i den här lagens mening?|+Alkohol|+Tobak|+Energiprodukter, till exempel olja|-Kläder // De har moms men ingen sådan punktskatt.|-Böcker // De har moms men ingen sådan punktskatt.
-? 2 Vilken följd måste förflyttningen skapa fara för?|+Att myndighetens kontroll av förflyttningen allvarligt försvåras|-Att varorna förstörs // Det är inget rekvisit.|-Att köparen blir lurad // Det är inget rekvisit.|-Att priset i butikerna stiger // Det är inget rekvisit.
+? 2 Vilken följd måste förflyttningen skapa fara för?|+Att myndighetens kontroll av förflyttningen allvarligt försvåras|-Att skatten slutligt går förlorad // Det är inget rekvisit.|-Att varorna säljs till minderåriga // Det är inget rekvisit.|-Att köparen blir lurad // Det är inget rekvisit.
 = fg|5 kap. 1 §
 ! Förflyttningen är olovlig och dessutom grov.
 2 En liga kör två långtradare med obeskattad sprit från Lettland varje vecka i två år. Förarna har falska dokument, och allt är planerat i detalj.|Det är systematiskt och i mycket stor omfattning.|fl bg sm
 2 Ett bolag skickar 15 miljoner cigaretter mellan påhittade skattelager i fyra EU-länder för att myndigheterna ska tappa bort dem. Allt säljs sedan i Sverige.|Upplägget är avancerat, och mängden är mycket stor.|fl be tu
 2 En kvinna leder ett nät av 20 chaufförer som tar in öl för tiotals miljoner kronor utan anmälan. Hon byter bilar och bolag varje månad.|Det är en organiserad verksamhet i stor omfattning.|fl bo sm
-2 Ett åkeri kör snus och cigaretter genom Sverige till Norge varje natt utan de anmälningar som krävs. Under ett år undandras 22 miljoner kronor i punktskatt.|Det är yrkesmässigt och gäller mycket stora skattebelopp.|fl bg sm
+2 Ett åkeri kör cigaretter från Danmark till Sverige varje natt. Ledningen vet att transporterna ska anmälas men låter bli för att slippa kontroll. Under ett år undandras 22 miljoner kronor i punktskatt.|Det är yrkesmässigt och gäller mycket stora skattebelopp.|fl bg sm
 i2 En stor grossist tar in tio miljoner liter vin om året. Varje transport är anmäld och har rätt dokument och säkerhet.|Alla krav är uppfyllda. Mängden gör inte förflyttningen olovlig.|Grundbrottet är inte uppfyllt.|fl bg
 ? 1 Vilket straff har det grova brottet?|+Fängelse i lägst sex månader och högst fyra år|-Fängelse i högst två år // Det är skalan för brottet av normalgraden.|-Böter // Det gäller ringa brott.|-Fängelse i lägst ett och högst sex år // Den skalan gäller inte det här brottet.
 ? 2 Vilka grundrekvisit gäller även för det grova brottet?|+Punktskattepliktiga varor flyttas i strid med kraven|+Det uppstår fara för att kontrollen allvarligt försvåras|-Någon måste ha köpt varorna // Det krävs inte.|-Varorna måste komma från ett land utanför EU // Brottet gäller förflyttningar i Sverige och inom EU:s punktskatteområde.|-Varorna måste vara skadliga // Det krävs inte.
@@ -47,15 +47,15 @@ i1 En kvinna köper en låda öl i en vanlig butik till normalt pris. Bryggeriet
 2 En krögare får erbjudande om ”skattefri vodka” av en gäst. Hen frågar inte vad det betyder och köper tolv kartonger till baren. Varorna är tillverkade i Sverige, och skatten är inte betald.|Erbjudandet borde ha fått krögaren att förstå.|be bg bs
 i1 En krögare köper vin av en etablerad grossist. Priset är normalt, fakturan är korrekt och leverantören är godkänd. Senare avslöjas grossisten för skattefusk.|Inget i affären gav skäl att misstänka skattebrott.|Hen hade ingen skälig anledning att misstänka något.|be ha
 ? 1 Vilket straff har brottet när personen bara hade skälig anledning att misstänka skattebrottet?|+Böter|-Böter eller fängelse i högst två år // Det gäller den som handlar med uppsåt.|-Fängelse i lägst sex månader // Det gäller grovt brott.|-Inget straff // Lagen har ett särskilt bötesansvar.
-? 2 Vilka omständigheter kan ge skälig anledning att misstänka att skatten inte är betald?|+Priset är orimligt lågt|+Säljaren vägrar att lämna kvitto|-Varan har ett känt märke // Det säger inget om skatten.|-Butiken har öppet på söndagar // Det säger inget om skatten.|-Varan är slut i andra butiker // Det säger inget om skatten.
+? 2 Vilka omständigheter kan ge skälig anledning att misstänka att skatten inte är betald?|+Priset är orimligt lågt|+Säljaren vägrar att lämna kvitto|-Varan har ett känt märke // Det säger inget om skatten.|-Varan säljs på nätet // Det säger inget i sig om skatten.|-Varan är slut i andra butiker // Det säger inget om skatten.
 = bg|5 kap. 3 §
 ! Det är befattning med obeskattade varor och dessutom grovt.
 2 Ett par driver ett hemligt tappningslager. De fyller 200 000 flaskor obeskattad sprit från en svensk tillverkare och säljer dem i hela landet. De vet att skatten aldrig har redovisats.|Verksamheten är systematisk och i större omfattning.|be fl bo
-2 En man sköter utdelningen av obeskattade svenska cigaretter åt ett nätverk. Under ett år handlar det om 35 miljoner kronor i utebliven tobaksskatt.|Det gäller varor där skatt till mycket betydande belopp har undandragits.|be fg bo
+2 En man sköter utdelningen av svenska cigaretter åt ett nätverk och vet att skatten aldrig har redovisats. Under ett år handlar det om 35 miljoner kronor i utebliven tobaksskatt.|Det gäller varor där skatt till mycket betydande belopp har undandragits.|be fg bo
 2 En kvinna köper obeskattat bränsle av en depå och säljer det vidare till 40 mackar. Hon vet att energiskatten har undandragits med 20 miljoner kronor.|Mycket betydande skattebelopp och stor omfattning gör brottet grovt.|be ha fg
-2 Ett syskonpar sköter tre garage fulla av obeskattade svenska cigaretter. De packar, märker om och kör ut dem till kiosker varje dag och har tjänat sex miljoner kronor.|Hanteringen är yrkesmässig och i stor skala.|be fl bo
+2 Ett syskonpar sköter tre garage fulla av obeskattade svenska cigaretter. De vet att skatten har undandragits. De packar, märker om och kör ut dem till kiosker varje dag och har tjänat sex miljoner kronor.|Hanteringen är yrkesmässig och i stor skala.|be fl bo
 i2 Ett lager hanterar en miljon liter vin. Ägaren till vinet får anstånd med att betala alkoholskatten enligt reglerna om skattelager.|Skatten är korrekt redovisad. Då har varorna inte varit föremål för skattebrott.|Inget skattebrott har begåtts med varorna.|be bo
-? 2 Vad ska särskilt beaktas när man bedömer om befattningen är grov?|+Om den ingått i en systematisk eller omfattande brottslighet|+Om skatt till mycket betydande belopp har undandragits|-Om varorna är tunga // Det nämns inte.|-Om varorna är tillverkade i Sverige // Det nämns inte.
+? 2 Vad ska särskilt beaktas när man bedömer om befattningen är grov?|+Om den ingått i en systematisk eller omfattande brottslighet|+Om skatt till mycket betydande belopp har undandragits|-Om varorna har köpts kontant // Det nämns inte.|-Om varorna är tillverkade i Sverige // Det nämns inte.
 ? 2 Vilken sorts skuld krävs för det grova brottet?|+Uppsåt|-Grov oaktsamhet räcker // Det grova brottet bygger på det uppsåtliga brottet.|-Skälig anledning att anta räcker // Det ger bara böter.|-Ingen skuld krävs // Det krävs uppsåt.
 
 # inregränslagen
@@ -90,7 +90,7 @@ i1 En kvinna åker från Finland till Sverige med 3 000 euro i plånboken. Hon s
 2 Ett företag har ett tullager. Tullverket har beslutat att alla uttag ska antecknas samma dag. Företagets chef glömmer det gång på gång i två månader. Alla avgifter är betalda.|Chefen bryter av oaktsamhet mot ett beslut om att föra anteckningar.|vt tb sm
 2 En speditör har fått ett beslut om att lämna in kompletterande handlingar till Tullverket. Hen gör det inte och svarar inte på påminnelser. Ingen tull har undandragits.|Hen bryter mot ett beslut om att lämna handlingar till Tullverket.|tb tu vt
 2 En man kommer från Turkiet med 60 000 euro i en resväska. När tullen frågar säger han att han har 8 000 euro. Pengarna är från försäljningen av hans hus.|Uppgiften är oriktig, och anmälningsskyldigheten är inte fullgjord.|ir pt n
-2 Ett åkeri får ett beslut av Tullverket om att en vara ska stå kvar på lagret i tio dagar. Chefen skickar den till kunden redan dag två. Utgå från att inget strängare straffbud gäller.|Beslutet från Tullverket följs inte.|ir pt tu
+2 Ett åkeri får ett beslut av Tullverket om att en vara ska stå kvar på lagret i tio dagar. Chefen har läst beslutet men skickar varan till kunden redan dag två. Utgå från att inget strängare straffbud gäller.|Beslutet från Tullverket följs inte.|ir pt tu
 i1 En man flyger till Norge med 2 000 euro i kontanter för att köpa en begagnad moped. Han säger inget i tullen.|Beloppet är under 10 000 euro och behöver inte anmälas.|Ingen anmälningsskyldighet har överträtts.|ir pt
 ? 2 Vilka handlingar kan vara tullförseelse?|+Att bryta mot en föreskrift i tullagstiftningen|+Att inte anmäla minst 10 000 euro i kontanter vid resa ut ur EU|+Att bryta mot Tullverkets beslut om att föra anteckningar|-Att undandra tull med uppsåt // Då gäller tullbrott.|-Att föra in narkotika // Då gäller smugglingslagen.
 ? 2 När ska det inte dömas till ansvar för tullförseelse?|+När gärningen är straffbar enligt smugglingslagen|+När fallet är ringa|-När personen har varit oaktsam // Oaktsamhet räcker för ansvar.|-När företaget är litet // Storleken saknar betydelse.
@@ -111,7 +111,7 @@ i1 En man flyger till Norge med 2 000 euro i kontanter för att köpa en begagna
 2 En resenär går ombord på ett avspärrat fartyg för att hämta sin jacka. En tulltjänsteman har just sagt att ingen får gå ombord.|Tulltjänstemannen får förbjuda någon att beträda ett transportmedel under kontrollen.|fo ta n
 2 En buss från Tyskland står i tullkontrollen. Tulltjänstemannen säger att ingen får lämna bussen. En kvinna kliver ändå av för att röka. Fallet är inte ringa, och inget annat brott är aktuellt.|Tulltjänstemannens förbud måste följas.|tf sm vm
 i1 En chaufför stoppas av tullen och ska visa fraktsedlarna. Hen letar i två minuter i hytten, hittar dem och lämnar över dem.|Hen gör det som krävs. Att det tar en stund är inget brott.|Hen har lämnat handlingarna.|tf vm
-? 2 Vilka handlingar är straffbara?|+Att lämna ett fartyg trots en tulltjänstemans förbud|+Att inte visa upp handlingar som behövs för kontrollen|-Att fråga varför kontrollen görs // Det är tillåtet.|-Att klaga på kontrollen efteråt // Det är tillåtet.|-Att ha glömt sitt resebyråkvitto hemma // Det är inte en handling som behövs för kontrollen.
+? 2 Vilka handlingar är straffbara?|+Att lämna ett fartyg trots en tulltjänstemans förbud|+Att inte visa upp handlingar som behövs för kontrollen|-Att fråga varför kontrollen görs // Det är tillåtet.|-Att klaga på kontrollen efteråt // Det är tillåtet.|-Att filma kontrollen utan att störa den // Det är tillåtet.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst sex månader // Skalan är bara böter.|-Fängelse i högst ett år // Skalan är bara böter.|-Ingen påföljd // Den som bryter mot reglerna döms till böter.
 
 # lagen om skatt på energi
@@ -125,20 +125,20 @@ i1 En chaufför stoppas av tullen och ska visa fraktsedlarna. Hen letar i två m
 ! Det är straffbart att ta befattning med märkt olja för att den ska användas där den inte får användas.
 2 En lantbrukare häller kemikalier i en tunna färgad olja så att färgen försvinner. Hen tänker köra sin personbil på den.|Hen tar bort märkämnet för att oljan ska användas i ett fordon, där den är förbjuden.|mg sb mf
 2 En man säljer 300 liter rödfärgad villaolja till en granne. Båda vet att grannen ska tanka sin lastbil med den. Energiskatten för drivmedel är inte betald. Frågan gäller säljaren.|Han tar befattning med oljan i syfte att den ska användas i strid med reglerna.|mg bd be
-2 En båtägare köper märkt olja och häller den i dunkar för att fylla tanken i sin fritidsbåt. Ingen skatt har betalats för den användningen. Båten används bara för nöje.|Märkt olja får inte finnas i bränsletanken på en vanlig fritidsbåt.|sb mg n
+2 En båtägare köper märkt olja och häller den i dunkar för att fylla tanken i sin fritidsbåt. Hen vet att sådan olja är förbjuden i fritidsbåtar. Båten används bara för nöje.|Märkt olja får inte finnas i bränsletanken på en vanlig fritidsbåt.|sb mg n
 2 En mekaniker byggde en egen filteranläggning för att göra färgad olja klar igen. Hen säljer 2 000 liter till tre vänner som kör dieselbilar. Utgå från att brottet inte är grovt.|Hen tar bort märkämnet för att oljan ska användas i fordon.|mg mf be
 2 En snöröjare tankar sin privata dieselbil ur gårdens tank med färgad olja varje vecka. Hen vet att den bara får användas i vissa maskiner.|Märkt olja får inte användas i en vanlig bil.|mg sb mf
 i1 En kvinna köper färgad eldningsolja till sin villa. Hon häller den i tanken till värmepannan.|Märkt olja får användas till uppvärmning.|Oljan används på det sätt som är tillåtet.|mg sb
-? 2 Vilka rekvisit har brottet?|+Personen tar bort märkämnet eller tar annan befattning med oljan|+Syftet är att oljan ska användas i strid med reglerna|-Oljan måste vara stulen // Det krävs inte.|-Ett fordon måste ha skadats // Det krävs inte.|-Oljan måste komma från ett annat land // Det krävs inte.
+? 2 Vilka rekvisit har brottet?|+Personen tar bort märkämnet eller tar annan befattning med oljan|+Syftet är att oljan ska användas i strid med reglerna|-Oljan måste vara stulen // Det krävs inte.|-Ett fordon måste ha skadats // Det krävs inte.|-Oljan måste redan ha använts // Det räcker att syftet finns.
 ? 2 Var får märkt olja normalt inte finnas?|+I bränsletanken på ett motordrivet fordon|+I bränsletanken på en fritidsbåt|-I en villas oljetank // Där är den tillåten.|-I en panna i en fabrik // Där är den tillåten.
 = mg|10 kap. 1 § andra stycket
 ! Gärningen är brott mot energiskattereglerna och dessutom grov.
 2 Fyra personer driver en raffineringsanläggning i en lada. De tar bort färgen ur 900 000 liter olja och säljer den som diesel för tolv miljoner kronor.|Brottet rör betydande värden.|mo bd be
-2 En grossist säljer under tre år färgad olja till 50 åkerier som kör sina lastbilar på den. Affärerna är värda 25 miljoner kronor.|Omfattningen och värdet gör brottet grovt.|mo sb mf
-2 En kvinna leder en grupp som tar bort märkämne i mobila containrar som flyttas varje vecka. Gruppen har sålt olja för nio miljoner kronor.|Det är planerat och gäller betydande värden.|mo be sb
+2 En grossist säljer under tre år färgad olja till 50 åkerier. Hen vet att de kör sina lastbilar på den. Affärerna är värda 25 miljoner kronor.|Omfattningen och värdet gör brottet grovt.|mo sb mf
+2 En kvinna leder en grupp som tar bort märkämne i mobila containrar som flyttas varje vecka. Gruppen har sålt olja för nio miljoner kronor till åkerier som drivmedel.|Det är planerat och gäller betydande värden.|mo be sb
 2 Ett bolag köper märkt eldningsolja, filtrerar den i en hyrd fabrik och säljer den som vanlig diesel till 25 mackar. Staten går miste om 12 miljoner kronor.|Det är systematiskt och mycket lönsamt.|mo bd be
 i2 Ett värmeverk köper tre miljoner liter färgad olja. All olja används till fjärrvärme.|Oljan används till uppvärmning, som är tillåten. Mängden saknar betydelse.|Syftet är inte att oljan ska användas i strid med reglerna.|mo sb
-? 2 När kan brottet vara grovt?|+När det har rört betydande värden|-När oljan är röd och inte grön // Färgen saknar betydelse.|-När personen har körkort // Det saknar betydelse.|-När det sker på vintern // Årstiden saknar betydelse.
+? 2 När kan brottet vara grovt?|+När det har rört betydande värden|-När oljan används i personens egen bil // Det talar inte för grovt brott.|-När märkämnet har tagits bort helt // Det räcker för brottet men gör det inte grovt.|-När oljan kommer från ett annat land // Ursprunget avgör inte.
 ? 2 Vilket straff har det grova brottet?|+Fängelse i högst två år|-Böter eller fängelse i högst sex månader // Det är skalan för utgångspunkten.|-Fängelse i lägst ett och högst sex år // Högsta straffet är två år.|-Böter // Böter finns inte i skalan för grovt brott.
 
 # lagen om tobaksskatt
@@ -156,7 +156,7 @@ i2 Ett värmeverk köper tre miljoner liter färgad olja. All olja används till
 2 En man säljer cigaretter i hemgjorda påsar på en marknad. Påsarna har texten ”20 st”. Han har köpt cigaretterna lagligt i en butik.|Påsarna är inte originalförpackningar, och prismärkningen saknas.|mk sg be
 2 En kioskägare bryter upp ett paket och säljer tre cigaretter i en liten påse till en kund som inte har råd med ett helt.|Cigaretter får bara säljas i hela paket med pris.|be sg bd
 i1 En kvinna bjuder en kollega på en cigarett ur sitt paket på rasten. Hon tar inget betalt.|Förbudet gäller den som erbjuder cigaretter till försäljning.|Hon säljer inget.|be bd
-? 2 Vad krävs när cigaretter säljs?|+Att de ligger i originalförpackning|+Att förpackningen är märkt med detaljhandelspriset|-Att paketet är öppnat // Det ska tvärtom vara originalförpackningen.|-Att köparen har tändare // Det saknar betydelse.
+? 2 Vad krävs när cigaretter säljs?|+Att de ligger i originalförpackning|+Att förpackningen är märkt med detaljhandelspriset|-Att paketet är öppnat // Det ska tvärtom vara originalförpackningen.|-Att säljaren har köpt dem i en butik // Det räcker inte.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Även fängelse ingår i skalan.|-Fängelse i högst två år // Högsta straffet är sex månader.|-Fängelse i lägst sex månader // Sex månader är det högsta straffet.
 
 # lagen om straff för oriktigt ursprungsintyg
@@ -175,17 +175,17 @@ i1 En kvinna bjuder en kollega på en cigarett ur sitt paket på rasten. Hon tar
 2 En exportör av kugghjul skriver på fakturan att varorna har ursprung i EU för att köparen ska få lägre tull i Sydkorea. Hen vet att de är gjorda i Taiwan. Utgå från att brottet inte är grovt.|Uppgiften kan finnas i en annan handling än ett ursprungsintyg, om den åberopas för en tullförmån.|ug uo tf
 2 En honungsförsäljare intygar för en kund i Japan att honungen är svensk. Hen vet att hälften kommer från Ukraina.|Intyget om ursprung är medvetet fel.|uo oi uf
 i2 Ett företag intygar att dess ostar är tillverkade i Sverige. Det är sant. Köparen får därför lägre tull.|Uppgiften är riktig.|Ingen oriktig uppgift har lämnats.|uo oi
-? 2 Vad ska den oriktiga uppgiften kunna leda till?|+En förmånsbehandling enligt ett handelsavtal eller EU-regler|-Att varan blir förbjuden // Det är inte vad lagen gäller.|-Att varan blir farligare // Det är inte vad lagen gäller.|-Att säljaren får längre garanti // Det är inte vad lagen gäller.
+? 2 Vad ska den oriktiga uppgiften kunna leda till?|+En förmånsbehandling enligt ett handelsavtal eller EU-regler|-Ett högre pris från konsumenterna // Det är inte vad lagen gäller.|-Ett tillstånd att importera varan // Det är inte vad lagen gäller.|-Att varan kan märkas som miljövänlig // Det är inte vad lagen gäller.
 ? 2 Vilka kan dömas enligt första stycket?|+Den som uppsåtligen lämnar den oriktiga uppgiften i intyget|+Den som lämnar den i samband med ansökan om intyg|+Den som tillhandahåller handlingen och vet att uppgiften är fel|-Den som köper varan utan att känna till felet // Hen har ingen vetskap om felet.|-Den som kör lasten utan att känna till felet // Hen har ingen vetskap om felet.
 = ug|1 § första stycket
 ! Gärningen är straffbar och dessutom grov.
-2 En vd låter skriva 800 falska uppgifter om svenskt ursprung på fem år. Varorna är elektronik från Asien för 400 miljoner kronor. Kunderna slipper tull i flera länder.|Det är många oriktiga intyg, lång tid och mycket stora värden.|ur uo oi
+2 En vd låter under fem år skriva 800 intyg om svenskt ursprung. Hen vet att varorna är elektronik från Asien för 400 miljoner kronor. Kunderna slipper tull i flera länder.|Det är många oriktiga intyg, lång tid och mycket stora värden.|ur uo oi
 2 Ett handelshus har som affärsidé att köpa billiga kläder utanför EU och sälja dem med intyg om EU-ursprung. Tullen som kunderna slipper är 60 miljoner kronor.|Upplägget är planerat och omfattande.|ur tu uo
 2 En exportchef driver ett system där cyklar från ett tredje land får svenska papper. 90 000 cyklar säljs på det sättet.|Det är systematiskt och i mycket stor omfattning.|ur uf uo
-2 En handlare stämplar in ”Made in Sweden” på 300 000 verktyg från Asien och skickar med falska intyg till kunder i hela världen. Det pågår i fyra år.|Det gäller mycket stora mängder under lång tid.|ur uo oi
+2 En handlare skickar 300 000 verktyg från Asien till kunder i hela världen. Hen skriver själv intyg om att de är svenska för att kunderna ska slippa tull. Det pågår i fyra år.|Det gäller mycket stora mängder under lång tid.|ur uo oi
 i2 Ett stort företag skickar 5 000 ursprungsintyg om året. Det har noggranna rutiner, och alla intyg är riktiga.|Inga oriktiga uppgifter har lämnats.|Många intyg är inte i sig något brott.|ur uo
 ? 1 Vilket straff har det grova brottet?|+Fängelse i högst två år|-Böter eller fängelse i högst ett år // Det är skalan för utgångspunkten.|-Böter // Det gäller brott av grov oaktsamhet.|-Fängelse i lägst ett och högst sex år // Högsta straffet är två år.
-? 2 Vilka grundrekvisit gäller även för det grova brottet?|+Uppgiften är oriktig|+Den kan leda till förmånsbehandling|+Den har lämnats med uppsåt|-Köparen måste ha betalat för lite // Det räcker att uppgiften är ägnad att leda till förmånen.|-Varan måste vara farlig // Det saknar betydelse.
+? 2 Vilka grundrekvisit gäller även för det grova brottet?|+Uppgiften är oriktig|+Den kan leda till förmånsbehandling|+Den har lämnats med uppsåt|-Köparen måste ha betalat för lite // Det räcker att uppgiften är ägnad att leda till förmånen.|-Intyget måste ha visats för en tullmyndighet // Det räcker att uppgiften är ägnad att leda till förmånen.
 = uo|1 § andra stycket
 ! Grov oaktsamhet räcker för ansvar.
 2 En exportör får ett mejl från sin fabrik om att produktionen har flyttats till Vietnam. Hen läser det inte, trots att ämnesraden är ”Ny tillverkningsort”. Hen intygar svenskt ursprung i fyra månader till.|Hen struntar i en tydlig varning. Det är grovt oaktsamt.|ur ug oi
@@ -212,7 +212,7 @@ i2 En exportör kontrollerar leverantörens intyg, ringer fabriken och får skri
 2 En svensk bank stänger ett konto som används för laglig handel med Kuba. Bankchefen vet att det enda skälet är en lag i USA som EU har förbjudit företag att följa.|Man får inte följa den utpekade lagen.|sa tr sv
 i2 Ett svenskt företag avslutar handeln med ett företag på Kuba eftersom varorna håller för låg kvalitet. Den utländska lagen har ingen betydelse för beslutet.|Företaget får välja sina affärspartner av affärsmässiga skäl.|Beslutet beror inte på den utländska lagen.|sa tr
 ? 2 Vad kräver EU-förordningen av företag som omfattas?|+Att de inte följer de utpekade utländska lagarna|+Att de informerar kommissionen när lagarna påverkar deras ekonomi|-Att de slutar handla med alla länder utanför EU // Det kräver inte förordningen.|-Att de betalar en särskild avgift // Det kräver inte förordningen.
-? 2 Vilken skuld krävs för att den som följer en utpekad utländsk lag ska dömas?|+Uppsåt|-Vanlig oaktsamhet // Den delen av brottet kräver uppsåt.|-Ingen skuld // Det krävs uppsåt.|-Grov oaktsamhet // Den räcker bara när det gäller att lämna information.
+? 2 Vilken skuld krävs för att den som följer en utpekad utländsk lag ska dömas?|+Uppsåt|-Vanlig oaktsamhet // Den delen av brottet kräver uppsåt.|-Ingen, det räcker att regeln har brutits // Det krävs uppsåt.|-Grov oaktsamhet // Den räcker bara när det gäller att lämna information.
 
 # förordningen om gemensam kontrollstämpel för arbeten av guld, silver eller platina
 ~ks v21-kontrollstampel-adelmetall|Brottet gäller den som ändrar eller tar bort vissa stämplar efter kontrollstämplingen.
@@ -230,5 +230,5 @@ i2 Ett svenskt företag avslutar handeln med ett företag på Kuba eftersom varo
 2 En smyckesmakare sågar en kontrollstämplad ring och filar ner siffrorna så att de inte går att läsa. Hen vill slippa frågor från kunden.|Stämpeln får inte ändras eller tas bort.|mf sk ha
 i1 En silversmed sätter sin egen tillverkarstämpel på en sked som hen just har gjort. Skeden skickas sedan till kontrollstämpling.|Förbudet gäller först efter kontrollstämplingen.|Stämpeln sattes på före kontrollstämplingen.|mf be
 ? 2 Vilka stämplar får inte ändras eller tas bort efter kontrollstämplingen?|+Tillverkarstämpeln|+Finhaltsstämpeln|-En prislapp av papper // Den är ingen stämpel enligt bestämmelsen.|-Butikens klistermärke // Det är ingen stämpel enligt bestämmelsen.
-? 2 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Brottet kräver uppsåt.|-Grov oaktsamhet // Brottet kräver uppsåt.|-Ingen skuld // Brottet kräver uppsåt.
+? 2 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Brottet kräver uppsåt.|-Grov oaktsamhet // Brottet kräver uppsåt.|-Ingen, det räcker att regeln har brutits // Brottet kräver uppsåt.
 `,'ovning-data-32-1d');

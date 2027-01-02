@@ -22,7 +22,7 @@ Filen är indelad i {{AVSNITT}} avsnitt, ett per lag (brottsbalken ett per kapit
 - Läs och bedöm frågorna själv. Använd kod bara för att läsa filen i delar, spara svaren och kontrollera antalet. Låt aldrig ett skript, nyckelord eller mönster välja svar.
 - Var sträng, men anmärk bara på sådant som bör ändras. Gissa inte vad frågeskrivaren "nog menar".
 - Att ett alternativ är ett brott i en annan lag är avsiktligt. Lagtexten till sådana brott finns i det brottets eget avsnitt eller i avsnittet *Övrig lagtext* sist i filen.
-- Filen är stor. Arbeta avsnitt för avsnitt, högst 100 frågor åt gången, och spara svaren i svarsfilen efter varje omgång. Korta inte ner granskningen mot slutet. Måste du göra uppehåll, spara det du har och säg vilken fråga du har kommit till. När jag skriver "fortsätt" går du vidare därifrån i samma svarsfil.
+- Granskningen är klar först när alla {{ANTAL}} frågor har fått ett svar, från {{FORSTA}} till {{SISTA}}. Arbeta avsnitt för avsnitt, högst 50 frågor åt gången, och spara svaren i svarsfilen efter varje omgång. Korta inte ner granskningen mot slutet. Måste du göra uppehåll, spara det du har och säg vilken fråga du har kommit till. När jag skriver "fortsätt" går du vidare därifrån i samma svarsfil.
 
 ## Svarsfil
 
@@ -34,11 +34,10 @@ Skapa en nedladdningsbar fil med namnet `{{NAMN}}-svar.json`. Formatet är exakt
  "granskare": "modellens namn och version",
  "allmant": "Kort om mönster du har sett. Tom sträng om inget.",
  "svar": {
-  "F0001": "B",
-  "F0002": "ACD"
+  "{{FORSTA}}": "B"
  },
  "anmarkningar": [
-  {"id": "F0002", "typ": "otydlig", "andra_svar": "E", "kommentar": "Skälet i en eller två meningar, med lagrum.", "forslag": "Ny lydelse eller det som bör läggas till."}
+  {"id": "{{FORSTA}}", "typ": "otydlig", "andra_svar": "E", "kommentar": "Skälet i en eller två meningar, med lagrum.", "forslag": "Ny lydelse eller det som bör läggas till."}
  ],
  "monster": [
   {"brott": "Förtal", "omstandighet": "Uppgiften är osann i alla exempel", "fragor": ["F0012", "F0340"], "forslag": "Låt minst ett exempel handla om en sann uppgift."}
@@ -46,7 +45,7 @@ Skapa en nedladdningsbar fil med namnet `{{NAMN}}-svar.json`. Formatet är exakt
 }
 ```
 
-- `svar` ska innehålla exakt {{ANTAL}} poster, F0001 till {{SISTA}}. En bokstav, eller alla rätta bokstäver i en följd när frågan är märkt `[FLERA RÄTT]`.
+- `svar` ska innehålla exakt {{ANTAL}} poster, {{FORSTA}} till {{SISTA}}. En bokstav, eller alla rätta bokstäver i en följd när frågan är märkt `[FLERA RÄTT]`.
 - `anmarkningar` innehåller bara frågor med en anmärkning. `typ` är något av `flera`, `inget`, `otydlig`, `grazon`, `sakfel`, `avslojar` och `osaker`. `andra_svar` är andra försvarbara bokstäver, annars tom sträng.
 - Raderna i mallen är bara exempel. Kontrollera innan du lämnar filen att den är giltig JSON och att varje id finns med en gång.
 

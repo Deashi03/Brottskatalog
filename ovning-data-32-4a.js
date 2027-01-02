@@ -50,7 +50,7 @@ i2 En man läser på nätet om en terroristorganisation eftersom han är nyfiken
 3 En kvinna säger att hon bara är ”sekreterare” i en terroristorganisation. I verkligheten fördelar hon pengar, vapen och uppdrag till alla celler.|Hennes verkliga roll är central.|td tf n
 3 En grundare styr en terroristorganisation från ett annat land via krypterade samtal. Alla lyder hen.|Den som leder organisationen får det strängaste ansvaret.|td tr n
 i2 En säkerhetspolis låtsas vara medlem i en terroristorganisation som en del av sitt lagliga uppdrag.|Uppdraget är lagligt och ska stoppa organisationen.|Gärningen är försvarlig.|td ts
-? 2 Vad kan göra brottet grovt?|+En central roll|+Att förmågan att begå terroristbrott ökar tydligt|-Att personen är gammal // Det saknar betydelse.|-Att organisationen har en hemsida // Det räcker inte.
+? 2 Vad kan göra brottet grovt?|+En central roll|+Att förmågan att begå terroristbrott ökar tydligt|-Att personen har varit med länge // Det räcker inte.|-Att organisationen har en hemsida // Det räcker inte.
 ? 2 Vilket straff kan den få som har lett organisationen?|+Fängelse i två till arton år eller på livstid|-Böter // Brottet ger fängelse.|-Fängelse i högst fyra år // Det gäller brott som inte är grovt.|-Fängelse i högst ett år // Det lägsta straffet är två år.
 = ts|3 och 5 §§
 ! Personen stöder organisationen utifrån utan att delta.
@@ -59,7 +59,7 @@ i2 En säkerhetspolis låtsas vara medlem i en terroristorganisation som en del 
 3 En kvinna ordnar falska papper och säkra telefoner åt en terroristorganisation. Hon säger att hon bara hjälper en kusin. Hon vet vad kusinen är med i. Utgå från att brottet varken är grovt eller ringa.|Annat liknande stöd kan också räcka.|n td tt
 i2 En hotellägare hyr ut rum till en grupp. Hen vet inte och kan inte ana att gästerna är med i en terroristorganisation.|Hen saknar uppsåt.|Brottet kräver att hen vet om det.|td tt
 i2 En läkare vårdar en skadad man på sjukhuset som visar sig vara med i en terroristorganisation.|Sjukvården är försvarlig.|Läkaren vill inte stödja organisationen.|td tt
-? 2 Vad skiljer brottet från deltagande?|+Personen stöder organisationen men deltar inte i den|-Personen måste vara ledare // Det gäller inte här.|-Stödet måste vara pengar // Pengar gäller normalt finansiering.|-Brottet gäller bara utlänningar // Det stämmer inte.
+? 2 Vad skiljer brottet från deltagande?|+Personen stöder organisationen men deltar inte i den|-Personen måste vara ledare // Det gäller inte här.|-Stödet måste vara pengar // Pengar gäller normalt finansiering.|-Brottet gäller bara stöd i utlandet // Platsen avgör inte.
 ? 1 Vilket straff har brottet?|+Fängelse i högst fyra år|-Böter // Brottet ger fängelse.|-Fängelse i ett och ett halvt till sju år // Det gäller grovt brott.|-Fängelse på livstid // Det gäller inte detta brott.
 = tt|5 § tredje stycket
 ! Stödet till organisationen är grovt.
@@ -68,7 +68,7 @@ i2 En läkare vårdar en skadad man på sjukhuset som visar sig vara med i en te
 3 En åkare som inte är medlem flyttar sprängmedel åt en terroristorganisation bara en gång. Lasten räcker till flera stora attacker, och åkaren vet det.|Även en enda gång kan vara särskilt farlig.|ts td n
 3 Ett nätverk utanför en terroristorganisation driver åt den ett helt system med bilar, förråd och gömställen i fyra länder.|Verksamheten har stor omfattning.|ts tg n
 i2 En man säljer en karta till en turist som i hemlighet hör till en terroristorganisation. Mannen vet inget om det.|Mannen saknar uppsåt.|En vanlig försäljning är inget grovt stöd.|ts td
-? 2 Vad kan göra brottet grovt?|+Att stödet har stor omfattning|+Att stödet är särskilt farligt|-Att lokalen är blå // Det saknar betydelse.|-Att hjälparen har körkort // Det saknar betydelse.
+? 2 Vad kan göra brottet grovt?|+Att stödet har stor omfattning|+Att stödet är särskilt farligt|-Att hjälparen inte är medlem // Det gäller alltid vid samröre.|-Att hjälparen får betalt // Det räcker inte ensamt.
 ? 1 Vilket straff har brottet?|+Fängelse i ett och ett halvt till sju år|-Böter // Brottet ger fängelse.|-Fängelse i högst fyra år // Det gäller brott som inte är grovt.|-Fängelse i högst ett år // Det lägsta straffet är ett och ett halvt år.
 = tf|6 §
 ! Pengarna eller egendomen ska gå till terrorism.
@@ -86,7 +86,7 @@ i2 En man skickar pengar till sin mamma utomlands till mat och hyra. Hon har ing
 3 En man betalar 30 000 kronor för de bomber som ska användas mot en full arena. Han vet målet.|Brottet gäller fara för många liv, även om beloppet är mindre.|tf tl n
 3 En växlingsfirma skickar varje vecka pengar till en terroristorganisation och döljer det med påhittade kunder. Ägaren vet vart pengarna går.|Det är systematiskt och i stor omfattning.|tf PT n
 i2 En bank stoppar en stor betalning till en terroristorganisation och anmäler den.|Banken hindrar finansieringen.|Banken tillhandahåller inga pengar.|tf PT
-? 2 Vad kan göra brottet grovt?|+Ett betydande värde|+Fara för flera människors liv|-Att pengarna är sedlar // Det saknar betydelse.|-Att givaren är gift // Det saknar betydelse.
+? 2 Vad kan göra brottet grovt?|+Ett betydande värde|+Fara för flera människors liv|-Att pengarna är i sedlar // Det saknar betydelse.|-Att givaren bor i Sverige // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i ett till sex år|-Böter // Brottet ger fängelse.|-Fängelse i högst tre år // Det gäller brott som inte är grovt.|-Fängelse på livstid // Det gäller inte detta brott.
 = tu|7 §
 ! Uppmaningen riktas till allmänheten.
@@ -95,16 +95,16 @@ i2 En bank stoppar en stor betalning till en terroristorganisation och anmäler 
 3 En man lägger ut en sång för alla på nätet. Texten hyllar en attack och säger: ”Nu är det din tur.” Utgå från att brottet varken är ringa eller grovt.|Även ett indirekt försök att förleda räknas.|n tr tv
 i2 En forskare förklarar i en öppen podd varför terroristgrupper lockar unga. Hen varnar för dem.|Forskaren uppmanar inte till brott.|Att förklara är inte att uppmana.|tr tv
 i2 En kvinna skriver i ett öppet forum att regeringen är dålig och borde bytas ut i valet.|Det är tillåten politisk kritik.|Hon uppmanar inte till brott.|tr tv
-? 2 Vad skiljer brottet från rekrytering?|+Här riktas meddelandet till allmänheten|-Här måste någon lyda // Det krävs inte.|-Här gäller det bara telefonsamtal // Det stämmer inte.|-Här måste budskapet vara tryckt // Det krävs inte.
+? 2 Vad skiljer brottet från rekrytering?|+Här riktas meddelandet till allmänheten|-Här måste någon lyda // Det krävs inte.|-Här gäller det enskilda samtal // Det är snarare rekrytering.|-Här måste budskapet vara tryckt // Det krävs inte.
 ? 1 Vilket straff har brottet?|+Fängelse i högst tre år|-Böter // Brottet ger fängelse.|-Fängelse i ett till sex år // Det gäller grovt brott.|-Fängelse i lägst fyra år // Det gäller terroristbrott.
 = tv|7 § andra stycket
 ! Uppmaningen är grov.
-2 En man har en egen tv-kanal på nätet. Varje dag uppmanar han 300 000 tittare att attackera skolor för att sprida skräck.|Många nås, och uppmaningen gäller fara för många liv.|tu tr n
+2 En man har en egen tv-kanal på nätet. Varje dag uppmanar han 300 000 tittare att attackera skolor för att sprida skräck i hela landet.|Många nås, och uppmaningen gäller fara för många liv.|tu tr n
 2 Ett mediebolag för en terroristorganisation gör filmer på åtta språk. Alla filmer uppmanar allmänheten till attacker.|Verksamheten har stor omfattning.|tu td n
 3 En kvinna skriver bara ett inlägg. Det uppmanar alla läsare att förgifta vattnet i en storstad för att skapa skräck och säger vilken dag.|Brottet som hon uppmanar till är livsfarligt för många.|tu GI n
 3 En man skickar automatiskt ut uppmaningar till attacker i tusentals öppna grupper under ett år.|Spridningen är mycket omfattande.|tu tq n
 i2 En tv-kanal med miljoner tittare visar en nyhet om en terrorattack och fördömer den.|Kanalen uppmanar inte till brott.|Ett nyhetsinslag är något annat.|tu tr
-? 2 Vad kan göra brottet grovt?|+Fara för flera människoliv|+Att det ingår i en större verksamhet|-Att texten är kort // Det saknar betydelse.|-Att talaren viskar // Det saknar betydelse.
+? 2 Vad kan göra brottet grovt?|+Fara för flera människoliv|+Att det ingår i en större verksamhet|-Att texten är kort // Det saknar betydelse.|-Att den är skriven på ett främmande språk // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i ett till sex år|-Böter // Brottet ger fängelse.|-Fängelse i högst tre år // Det gäller brott som inte är grovt.|-Fängelse i lägst fyra år // Det gäller terroristbrott.
 = tr|8 §
 ! Någon försöker få en annan person att delta i terrorism.
@@ -122,7 +122,7 @@ i2 En man försöker få sin vän att gå med i ett vanligt politiskt parti.|Par
 3 En grupp väljer ut sårbara barn på flera asylboenden. Den pratar med dem privat tills de går med på att göra livsfarliga terroristattacker.|Rekryteringen är systematisk och särskilt farlig.|tr tu n
 3 En man har ett hemligt nätverk som i fyra länder letar efter folk till en terroristorganisation och talar enskilt med var och en.|Verksamheten är stor och organiserad.|tr tv n
 i2 Försvarsmakten lockar tusentals ungdomar att göra värnplikt.|Försvarsmakten är ingen terroristorganisation.|Rekryteringen är laglig.|tr tu
-? 2 Vad kan göra brottet grovt?|+Stor omfattning|+Fara för flera människoliv|-Att samtalet var kort // Det saknar betydelse.|-Att de fikade // Det saknar betydelse.
+? 2 Vad kan göra brottet grovt?|+Stor omfattning|+Fara för flera människoliv|-Att den andra sade nej // Det saknar betydelse.|-Att samtalet var kort // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i ett till sex år|-Böter // Brottet ger fängelse.|-Fängelse i högst tre år // Det gäller brott som inte är grovt.|-Fängelse i högst ett år // Det lägsta straffet är ett år.
 = tl|9 §
 ! Någon lär ut eller lär sig metoder för terrorism.
@@ -140,7 +140,7 @@ i2 En författare läser om bomber för att skriva en deckare.|Författaren ska 
 3 En man ger privatlektioner via video till en enda person. Personen ska spränga en fullsatt arena i terroristsyfte, och mannen vet det.|Även en enda elev kan räcka när faran gäller många.|tl tv n
 3 En kvinna driver en betald nätskola där hon lär ut bombtillverkning till medlemmar i flera terroristorganisationer.|Verksamheten är stor och särskilt farlig.|tl ts n
 i2 Polisen utbildar hundra poliser i hur bomber kan hittas och göras ofarliga.|Syftet är att skydda människor.|Utbildningen är laglig.|tl ts
-? 2 Vad kan göra brottet grovt?|+Stor omfattning|+Fara för flera människors liv|-Att kursen var på en måndag // Det saknar betydelse.|-Att läraren hade slips // Det saknar betydelse.
+? 2 Vad kan göra brottet grovt?|+Stor omfattning|+Fara för flera människors liv|-Att kursen hölls på nätet // Det saknar betydelse.|-Att läraren fick betalt // Det räcker inte ensamt.
 ? 1 Vilket straff har brottet?|+Fängelse i ett till sex år|-Böter // Brottet ger fängelse.|-Fängelse i högst tre år // Det gäller brott som inte är grovt.|-Fängelse på livstid // Det gäller inte detta brott.
 = te|10 §
 ! Personen är på väg till ett annat land för terrorism.
@@ -185,7 +185,7 @@ i2 En kvinna drömmer om att resa till en terroristorganisation men har varken k
 3 Ett rederi får fyra mejl från tullen om ett EU-förbud mot att köra olja från ett visst land. Chefen läser dem inte och fortsätter. Utgå från att brottet varken är ringa eller grovt.|Även grov oaktsamhet är straffbar.|n sf su
 i2 En hjälporganisation skickar medicin och mat till nödställda i ett land under sanktioner.|Humanitärt bistånd är undantaget.|Lagen säger att det inte är brott.|sf sg
 i2 Ett företag säljer stolar till ett land. Ingen sanktion gäller för landet eller köparen.|Handeln är fri.|Inget förbud överträds.|sf pt
-? 2 Vilken skuld krävs?|+Uppsåt eller grov oaktsamhet|-Vanlig oaktsamhet // Den räcker inte.|-Ingen skuld // Uppsåt eller grov oaktsamhet krävs.|-Bara uppsåt // Även grov oaktsamhet räcker.
+? 2 Vilken skuld krävs?|+Uppsåt eller grov oaktsamhet|-Vanlig oaktsamhet // Den räcker inte.|-Ingen, det räcker att regeln har brutits // Uppsåt eller grov oaktsamhet krävs.|-Bara uppsåt // Även grov oaktsamhet räcker.
 ? 1 Vilket straff har brottet?|+Fängelse i högst tre år|-Böter // Det gäller sanktionsförseelse.|-Fängelse i två till sex år // Det gäller grovt brott.|-Inget straff // Brottet är straffbart.
 = sf|7 §
 ! Sanktionsbrottet är ringa.
@@ -194,7 +194,7 @@ i2 Ett företag säljer stolar till ett land. Ingen sanktion gäller för landet
 3 En man låter en person på EU:s sanktionslista få 300 kronor till en taxi. Han vet om listan. Det är inget nödläge.|Även ett litet belopp är förbjudet, men brottet är ringa.|n sb fb
 i2 En kvinna skickar ett vykort till sin kusin i ett land under sanktioner. Inget förbud gäller för vykort.|Vykortet omfattas inte av något förbud.|Ingen sanktion bryts.|sb SU
 i2 En volontär delar ut mat till nödställda i ett land under sanktioner.|Stöd till människors grundläggande behov är undantaget.|Det är inget brott.|sb sg
-? 2 Vad avgör att brottet är ringa?|+Egendomens värde och övriga omständigheter|-Bara personens ålder // Värdet och omständigheterna avgör.|-Att landet är litet // Det avgör inte.|-Att varan är grön // Det avgör inte.
+? 2 Vad avgör att brottet är ringa?|+Egendomens värde och övriga omständigheter|-Bara personens ålder // Värdet och omständigheterna avgör.|-Att landet är litet // Det avgör inte.|-Att köparen är en privatperson // Det avgör inte.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Även fängelse ingår.|-Fängelse i högst tre år // Det gäller sanktionsbrott.|-Inget straff // Brottet är straffbart.
 = sg|8 §
 ! Brottet sker med uppsåt och är grovt.
@@ -203,7 +203,7 @@ i2 En volontär delar ut mat till nödställda i ett land under sanktioner.|Stö
 3 En ingenjör säljer med flit ett enda mätinstrument till ett lands robotprogram trots EU-förbud. Priset är lågt, men instrumentet har både civil och militär användning och gör robotarna mer träffsäkra.|Varans art kan göra brottet grovt även när priset är lågt.|sf sb n
 3 En liga döper om lastfartyg och köper vapen åt ett land under EU-sanktioner. Alla vet att det är förbjudet.|Det gäller krigsmateriel.|su sb n
 i2 Ett stort bolag säljer vetemjöl som bistånd till hungrande i ett land under sanktioner.|Det är humanitärt stöd.|Undantaget gäller även för stora mängder.|sb su
-? 2 Vad kan göra brottet grovt?|+Mycket betydande värde|+Produkter som kan användas militärt|-Att varan skickas med post // Det saknar betydelse.|-Att köparen är artig // Det saknar betydelse.
+? 2 Vad kan göra brottet grovt?|+Mycket betydande värde|+Produkter som kan användas militärt|-Att varan skickas med post // Det saknar betydelse.|-Att köparen betalar i förskott // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i två till sex år|-Böter // Grovt brott ger fängelse.|-Fängelse i högst tre år // Det gäller sanktionsbrott.|-Böter eller fängelse i högst sex månader // Det gäller sanktionsförseelse.
 = su|9 §
 ! Flera uppsåtliga sanktionsbrott hör ihop och har tillsammans mycket stort värde.
@@ -222,7 +222,7 @@ i2 En organisation skickar 40 sändningar med mediciner som nödhjälp till ett 
 3 En svåger får ett brev om att en mans tillgångar är frysta enligt frysningslagen. Svågern lägger brevet olästt och ger mannen en bil. Utgå från att brottet varken är ringa eller grovt.|Att strunta i brevet är grovt oaktsamt.|n sb tf
 i2 En organisation ger mat till en familj vars tillgångar är frysta enligt frysningslagen.|Stöd till grundläggande behov är undantaget.|Det är inget brott.|fr sb
 i2 En man får tillbaka kontrollen över sina pengar när frysningsbeslutet har upphävts.|Beslutet gäller inte längre.|Han får använda pengarna.|fr sb
-? 2 Vem får beslutet gälla?|+Den som misstänks eller har dömts för terroristbrott|-Alla med skulder // Det gäller misstanke eller dom för terroristbrott.|-Alla utländska medborgare // Det gäller misstanke eller dom för terroristbrott.|-Den som har kört för fort // Det gäller misstanke eller dom för terroristbrott.
+? 2 Vem får beslutet gälla?|+Den som misstänks eller har dömts för terroristbrott|-Alla med skulder // Det gäller misstanke eller dom för terroristbrott.|-Alla utländska medborgare // Det gäller misstanke eller dom för terroristbrott.|-Den som har dömts för bedrägeri // Det gäller misstanke eller dom för terroristbrott.
 ? 1 Vilket straff har brottet?|+Fängelse i högst tre år|-Böter // Det gäller ringa brott.|-Fängelse i två till sex år // Det gäller grovt brott.|-Inget straff // Brottet är straffbart.
 = fg|19 § första stycket
 ! Brottet mot frysningsbeslutet är uppsåtligt och grovt.
@@ -231,7 +231,7 @@ i2 En man får tillbaka kontrollen över sina pengar när frysningsbeslutet har 
 3 En man vars tillgångar är frysta enligt frysningslagen betalar 200 000 kronor för sprängmedel till en terrorattack. Frågan gäller frysningsbeslutet.|Syftet gör gärningen särskilt allvarlig.|fb fr n
 3 En ekonom lurar banken med falska papper i två år så att en fryst förmögenhet på 30 miljoner kan användas. Hen vet om beslutet enligt frysningslagen. Frågan gäller beslutet.|Brottet är systematiskt och gäller mycket pengar.|fb sb n
 i2 En bank låser ett konto med 10 miljoner kronor enligt ett frysningsbeslut.|Banken följer beslutet.|Inga pengar lämnas ut.|fb sb
-? 2 Vilken skuld krävs för grovt brott?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker för normalfallet men inte för grovt brott.|-Ingen skuld // Brottet kräver uppsåt.
+? 2 Vilken skuld krävs för grovt brott?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker för normalfallet men inte för grovt brott.|-Ingen, det räcker att regeln har brutits // Brottet kräver uppsåt.
 ? 1 Vilket straff har brottet?|+Fängelse i två till sex år|-Böter // Grovt brott ger fängelse.|-Fängelse i högst tre år // Det gäller normalfallet.|-Böter eller fängelse i högst sex månader // Det gäller ringa brott.
 = fr|19 § andra stycket
 ! Brottet mot frysningsbeslutet är ringa.
@@ -245,12 +245,12 @@ i2 En kvinna ger en present till en vän. Vännen har inget frysningsbeslut.|Ing
 ## lagen om kontroll av produkter med dubbla användningsområden
 = pt|18 §
 ! Produkten exporteras med uppsåt utan tillstånd.
-2 Ett företag säljer värmekameror till ett land utanför EU. De är produkter med dubbla användningsområden och kräver exporttillstånd. Chefen vet det men söker inget. Inga sanktioner gäller. Utgå från att brottet inte är grovt.|Exporten sker med uppsåt utan tillstånd.|sb px n
-2 En konsult i Sverige hjälper två utländska firmor att göra affär med kontrollerade centrifuger. Hen vet att det krävs tillstånd för förmedling men har inget. Inga sanktioner gäller. Utgå från att brottet inte är grovt.|Även förmedling kan kräva tillstånd.|kt sb n
-3 Ett företag mejlar en fil till en kund utanför EU. Filen är kontrollerad programvara med dubbla användningsområden. Chefen vet att det kräver tillstånd. Inga sanktioner gäller. Utgå från att brottet inte är grovt.|Också programvara och teknik kan vara en sådan produkt.|n ku sb
+2 Ett företag säljer värmekameror till ett land utanför EU. De är produkter med dubbla användningsområden och kräver exporttillstånd. Chefen vet det men säljer utan tillstånd. Inga sanktioner gäller. Utgå från att brottet inte är grovt.|Exporten sker med uppsåt utan tillstånd.|sb px n
+2 En konsult i Sverige hjälper två utländska firmor att göra affär med kontrollerade centrifuger. Hen förmedlar affären fast hen vet att det krävs tillstånd och att det saknas. Inga sanktioner gäller. Utgå från att brottet inte är grovt.|Även förmedling kan kräva tillstånd.|kt sb n
+3 Ett företag mejlar en fil till en kund utanför EU. Filen är kontrollerad programvara med dubbla användningsområden. Chefen vet att det kräver tillstånd men har inget. Inga sanktioner gäller. Utgå från att brottet inte är grovt.|Också programvara och teknik kan vara en sådan produkt.|n ku sb
 i2 Ett företag exporterar en kontrollerad maskin med rätt tillstånd.|Tillståndet finns.|Exporten är tillåten.|px sb
 i2 Ett företag säljer vanliga gafflar till USA.|Gafflarna är ingen kontrollerad produkt.|Inget sådant tillstånd krävs.|px sb
-? 2 Vad är en produkt med dubbla användningsområden?|+En produkt som kan användas både civilt och militärt|-En säng för två // Det är inte betydelsen.|-En produkt med två priser // Det är inte betydelsen.|-En produkt med två färger // Det är inte betydelsen.
+? 2 Vad är en produkt med dubbla användningsområden?|+En produkt som kan användas både civilt och militärt|-Ett vapen som bara kan användas av militär // Det är krigsmateriel.|-En vara som säljs både i Sverige och utomlands // Det är inte betydelsen.|-En maskin med två funktioner hemma // Det är inte betydelsen.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst två år|-Bara böter // Även fängelse ingår.|-Fängelse i sex månader till sex år // Det gäller grovt brott.|-Inget straff // Brottet är straffbart.
 = pg|18 § andra stycket
 ! Den uppsåtliga exporten är grov.
@@ -259,7 +259,7 @@ i2 Ett företag säljer vanliga gafflar till USA.|Gafflarna är ingen kontroller
 3 En direktör skickar med flit kontrollerade lasrar utan exporttillstånd i små paket med 200 olika avsändare. Köparen är ett vapenprogram. Inga sanktioner gäller.|Många små paket kan vara en stor och systematisk verksamhet.|pt po n
 3 Ett bolag exporterar med flit en enda kontrollerad anläggning som kan göra nervgas. Tillstånd saknas. Inga sanktioner gäller.|Även en enda affär kan vara mycket allvarlig.|pt px n
 i2 Ett stort bolag exporterar tusentals kontrollerade kameror med alla tillstånd.|Tillstånden finns.|Omfattningen gör inget till brott.|pt px
-? 2 Vad kan göra brottet grovt?|+Att det är systematiskt|+Att viktiga samhällsintressen kränks allvarligt|-Att paketen är tunga // Det saknar betydelse.|-Att bolaget är nytt // Det saknar betydelse.
+? 2 Vad kan göra brottet grovt?|+Att det är systematiskt|+Att viktiga samhällsintressen kränks allvarligt|-Att köparen betalar i förskott // Det saknar betydelse.|-Att bolaget är nytt // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i sex månader till sex år|-Böter // Grovt brott ger fängelse.|-Böter eller fängelse i högst två år // Det gäller normalfallet.|-Fängelse på livstid // Det gäller inte detta brott.
 = px|18 a §
 ! Produkterna passerar genom landet trots förbud eller utan tillstånd.
@@ -268,7 +268,7 @@ i2 Ett stort bolag exporterar tusentals kontrollerade kameror med alla tillstån
 3 En hamnfirma byter med flit fartyg för en förbjuden last med dubbla användningsområden. Den säger att lasten aldrig har varit ”i Sverige på riktigt”. Utgå från att brottet inte är grovt.|Förbudet gäller just varor som bara passerar.|n pt SU
 i2 En last med kläder passerar genom Trelleborg på väg till Norge.|Kläderna är ingen kontrollerad produkt.|Inget förbud gäller.|pt SU
 i2 En speditör stoppar en last när myndigheten förbjuder transiteringen.|Förbudet följs.|Lasten skickas inte vidare.|pt pu
-? 1 Vad betyder transitering?|+Att varor passerar genom ett land på väg till ett annat|-Att varor tillverkas // Det är inte betydelsen.|-Att varor slängs // Det är inte betydelsen.|-Att varor lånas ut // Det är inte betydelsen.
+? 1 Vad betyder transitering?|+Att varor passerar genom ett land på väg till ett annat|-Att varor tillverkas // Det är inte betydelsen.|-Att varor säljs inom landet // Det är inte betydelsen.|-Att varor förs in för att stanna i landet // Det är import, inte transitering.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst två år|-Bara böter // Även fängelse ingår.|-Fängelse i sex månader till sex år // Det gäller grovt brott.|-Inget straff // Brottet är straffbart.
 = py|18 a § tredje stycket
 ! Den förbjudna transiteringen är grov.
@@ -277,34 +277,34 @@ i2 En speditör stoppar en last när myndigheten förbjuder transiteringen.|För
 3 En grupp byter etiketter på förbjudna laster med dubbla användningsområden i en svensk hamn. Den har kontor i tre länder och vet om förbuden mot transitering.|Verksamheten är organiserad och omfattande.|px pu n
 i2 Ett rederi låter tusentals tillåtna containrar passera Sverige varje år.|Inget förbud gäller för lasten.|Stor trafik är inget brott.|px pt
 i2 En speditör har tillstånd för transitering av kontrollerade produkter och följer det.|Tillståndet finns.|Transiteringen är tillåten.|px pt
-? 2 Vad ska domstolen särskilt beakta?|+Om brottet har varit systematiskt|+Om det har haft större omfattning|-Om fartyget var vackert // Det saknar betydelse.|-Om det regnade // Det saknar betydelse.
+? 2 Vad ska domstolen särskilt beakta?|+Om brottet har varit systematiskt|+Om det har haft större omfattning|-Om fartyget var svenskt // Det saknar betydelse.|-Om lasten var försäkrad // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i sex månader till sex år|-Böter // Grovt brott ger fängelse.|-Böter eller fängelse i högst två år // Det gäller normalfallet.|-Fängelse på livstid // Det gäller inte detta brott.
 = po|19 §
 ! Exporten sker av grov oaktsamhet.
-2 Ett företag säljer en avancerad pump utanför EU. Tullen har varnat för att den kan vara en kontrollerad produkt med dubbla användningsområden. Ingen undersöker saken, och tillstånd saknas. Inga sanktioner gäller. Hen har inget uppsåt.|Att strunta i varningen är grovt oaktsamt.|pt pk n
-2 En erfaren exportör har kurser om exportkontroll men kontrollerar aldrig sina egna varor. Hen exporterar kontrollerade kretsar utan tillstånd. Inga sanktioner gäller. Hen har inget uppsåt.|En erfaren exportör måste kontrollera.|pt pu n
-3 En chef får frågan av en anställd: ”Behöver den här krypteringen inte exporttillstånd?” Chefen svarar: ”Ingen aning, skicka.” Tillstånd krävdes. Inga sanktioner gäller. Chefen har inget uppsåt.|Chefen tar en stor risk utan kontroll.|n pt pk
+2 Ett företag säljer en avancerad pump utanför EU. Tullen har varnat för att den kan vara en kontrollerad produkt med dubbla användningsområden. Ingen undersöker saken, och tillstånd saknas. Inga sanktioner gäller. Chefen tror att det går bra.|Att strunta i varningen är grovt oaktsamt.|pt pk n
+2 En erfaren exportör har kurser om exportkontroll men kontrollerar aldrig sina egna varor. Hen exporterar kontrollerade kretsar utan tillstånd och tror att de är vanliga varor. Inga sanktioner gäller.|En erfaren exportör måste kontrollera.|pt pu n
+3 En chef får frågan av en anställd: ”Behöver den här krypteringen inte exporttillstånd?” Chefen svarar: ”Ingen aning, skicka.” Tillstånd krävdes. Inga sanktioner gäller.|Chefen tar en stor risk utan kontroll.|n pt pk
 i2 Ett företag frågar myndigheten, får fel besked om att inget tillstånd krävs och exporterar.|Företaget har varit noggrant.|Det är inte grovt oaktsamt.|pt pu
 i2 Ett företag kontrollerar sin vara noga. Den är inte kontrollerad, och den exporteras.|Inget tillstånd krävs.|Exporten är tillåten.|pt px
-? 2 Vad skiljer brottet från 18 §?|+Här räcker grov oaktsamhet|-Här krävs att köparen är en armé // Det krävs inte.|-Här måste varan vara tung // Det krävs inte.|-Här är straffet livstid // Det stämmer inte.
+? 2 Vad skiljer brottet från 18 §?|+Här räcker grov oaktsamhet|-Här krävs att köparen är en armé // Det krävs inte.|-Här gäller det bara import // Det gäller export.|-Här räcker det med ett litet misstag // Oaktsamheten måste vara grov.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst två år|-Bara böter // Även fängelse ingår.|-Fängelse i sex månader till sex år // Det gäller grova uppsåtliga brott.|-Inget straff // Brottet är straffbart.
 = pu|17 och 22 §§
 ! Uppgiften, villkoret eller pappren är det som är fel.
-2 Ett företag söker tillstånd att exportera kontrollerade kameror med dubbla användningsområden. Det skriver att de ska till en skola, fast köparen är en armé. Utgå från att fallet inte är ringa.|Uppgiften i ansökan är falsk.|OF pt n
-2 Ett företag har exporttillstånd för en kontrollerad produkt med dubbla användningsområden. Ett villkor är en rapport varje kvartal. Den glöms bort. Utgå från att fallet inte är ringa.|Villkoren måste följas. Oaktsamhet räcker.|pk po n
-3 Ett företag slänger alla papper om export av kontrollerade produkter med dubbla användningsområden efter ett år för att få plats i skåpet. Utgå från att fallet inte är ringa.|Handlingarna ska sparas i minst fem år.|n BO pk
+2 Ett företag söker tillstånd att exportera kontrollerade kameror med dubbla användningsområden. Chefen skriver att de ska till en skola, fast hen vet att köparen är en armé.|Uppgiften i ansökan är falsk.|OF pt n
+2 Ett företag har exporttillstånd för en kontrollerad produkt med dubbla användningsområden. Ett villkor är en rapport varje kvartal. Den glöms bort i två år.|Villkoren måste följas. Oaktsamhet räcker.|pk po n
+3 Ett företag slänger alla papper om export av kontrollerade produkter med dubbla användningsområden efter ett år för att få plats i skåpet. Chefen känner till kravet på att spara dem.|Handlingarna ska sparas i minst fem år.|n BO pk
 i2 Ett företag lämnar rätt uppgifter i sin ansökan om exporttillstånd.|Uppgifterna är riktiga.|Ansökan är korrekt.|OF pt
 i2 Ett företag sparar handlingar om export av kontrollerade produkter i sex år och visar dem på begäran.|Handlingarna har sparats längre än fem år.|Kravet är uppfyllt.|BO pk
 ? 2 Hur länge ska handlingarna normalt sparas?|+I minst fem år|-I en vecka // Det är för kort.|-I ett år // Det är för kort.|-För evigt // Normalt räcker fem år.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Även fängelse ingår.|-Fängelse i högst fyra år // Maxstraffet är sex månader.|-Inget straff // Brottet är straffbart.
 = pk|22 a §
 ! En kontroll- eller ordningsföreskrift har inte följts.
-2 En kontrollföreskrift enligt lagen om produkter med dubbla användningsområden säger att företaget ska ha en ansvarig person. Företaget har ingen. Exporten har tillstånd. Fallet är inte ringa.|Kontrollföreskriften har inte följts.|pt pu n
-2 En ordningsföreskrift om produkter med dubbla användningsområden kräver en viss märkning av lådorna. Lagret glömmer den. Exporten har tillstånd. Fallet är inte ringa.|Oaktsamhet räcker.|n po pu
-3 En kontrollföreskrift om produkter med dubbla användningsområden kräver ett register på en viss blankett. Företaget har ett eget system som det tycker är bättre. Exporten har tillstånd. Fallet är inte ringa.|Föreskriften måste följas som den är.|n pt BO
+2 En kontrollföreskrift enligt lagen om produkter med dubbla användningsområden säger att företaget ska ha en ansvarig person. Chefen vet det men har inte utsett någon på ett år. Exporten har tillstånd.|Kontrollföreskriften har inte följts.|pt pu n
+2 En ordningsföreskrift om produkter med dubbla användningsområden kräver en viss märkning av lådorna. Lagret glömmer den på 70 lådor. Exporten har tillstånd.|Oaktsamhet räcker.|n po pu
+3 En kontrollföreskrift om produkter med dubbla användningsområden kräver ett register på en viss blankett. Chefen vet det men använder i flera år ett eget system som hen tycker är bättre. Exporten har tillstånd.|Föreskriften måste följas som den är.|n pt BO
 i2 Ett företag följer alla kontroll- och ordningsföreskrifter för sin export.|Ingen föreskrift överträds.|Verksamheten är tillåten.|pt pu
-i2 Ett företag följer inte sina egna interna regler om kaffepauser.|Reglerna är inga myndighetsföreskrifter.|Exportkontrollen berörs inte.|pu po
-? 2 När används den här paragrafen?|+När en kontroll- eller ordningsföreskrift har brutits|-När varan exporteras utan tillstånd med uppsåt // Det gäller 18 §.|-När uppgiften i ansökan är falsk // Det gäller 22 §.|-När någon sover på jobbet // Det är ingen sådan föreskrift.
+i2 Ett företag följer inte sina egna interna regler om raster.|Reglerna är inga myndighetsföreskrifter.|Exportkontrollen berörs inte.|pu po
+? 2 När används den här paragrafen?|+När en kontroll- eller ordningsföreskrift har brutits|-När varan exporteras utan tillstånd med uppsåt // Det gäller 18 §.|-När uppgiften i ansökan är falsk // Det gäller 22 §.|-När varan är krigsmateriel // Då gäller en annan lag.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst sex månader // Det gäller 22 §.|-Fängelse i högst två år // Det gäller allvarligare brott i lagen.|-Inget straff // Brottet ger böter.
 ## lagen om krigsmateriel
 = kt|3–6 och 25 §§
@@ -314,43 +314,43 @@ i2 Ett företag följer inte sina egna interna regler om kaffepauser.|Reglerna �
 3 En konsult i Sverige lär en utländsk armé via video hur den ska laga sina stridsvagnar. Hen vet att det är tekniskt bistånd som kräver tillstånd men har inget. Utgå från att brottet varken är ringa eller grovt.|Även tekniskt bistånd kan kräva tillstånd.|n kk ku
 i2 Ett företag säljer krigsmateriel till ett annat land med rätt tillstånd och följer villkoren.|Tillståndet finns.|Försäljningen är tillåten.|pt ku
 i2 En hobbybyggare limmar en modell av ett stridsflygplan i plast.|Modellen är ingen krigsmateriel.|Inget tillstånd krävs.|VB pt
-? 2 Vad kan kräva tillstånd?|+Att tillverka krigsmateriel|+Att föra ut krigsmateriel|-Att läsa om ett krig // Det kräver inget tillstånd.|-Att samla på militära frimärken // Det kräver inget tillstånd.
+? 2 Vad kan kräva tillstånd?|+Att tillverka krigsmateriel|+Att föra ut krigsmateriel|-Att bygga en plastmodell av ett stridsflygplan // Det kräver inget tillstånd.|-Att skriva en bok om ett krig // Det kräver inget tillstånd.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst två år|-Bara böter // Även fängelse ingår.|-Fängelse i sex månader till sex år // Det gäller grovt brott.|-Inget straff // Brottet är straffbart.
 = kg|26 §
 ! Det uppsåtliga brottet med krigsmateriel är grovt.
 2 En direktör säljer med flit 3 000 raketgevär till en diktators armé. Hen har inget tillstånd och tjänar 50 miljoner kronor. Inga sanktioner gäller.|Mängden, farligheten och vinsten gör brottet grovt.|kt ku n
 2 En fabrik gör med flit tusentals granater utan tillstånd i fyra år och har falska bokföringar.|Verksamheten är stor och systematisk.|kt BO n
-3 En konstruktör ger med flit en annan stat hela ritningen till ett hemligt robotvapen. Inget tillstånd finns. Det sker en enda gång mot hög betalning. Frågan gäller lagen om krigsmateriel.|Även en enda gång kan vara mycket allvarlig.|kt pt n
+3 En konstruktör ger med flit en annan stat hela ritningen till ett hemligt robotvapen. Hen vet att tillstånd krävs men har inget. Det sker en enda gång mot hög betalning. Frågan gäller lagen om krigsmateriel.|Även en enda gång kan vara mycket allvarlig.|kt pt n
 3 En mäklare i Sverige ordnar med flit ett helt krigsfartyg till en stat i krig, utan tillstånd. Fartyget finns i ett annat land. Inga sanktioner gäller.|Även materiel som finns utomlands omfattas, och affären är mycket stor.|kt ko n
 i2 Ett stort bolag exporterar krigsmateriel för miljarder med alla tillstånd.|Tillstånden finns.|Stora belopp är inget brott i sig.|kt ku
-? 2 Vilken skuld krävs för grovt brott?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen skuld // Brottet kräver uppsåt.
+? 2 Vilken skuld krävs för grovt brott?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen, det räcker att regeln har brutits // Brottet kräver uppsåt.
 ? 1 Vilket straff har brottet?|+Fängelse i sex månader till sex år|-Böter // Grovt brott ger fängelse.|-Böter eller fängelse i högst två år // Det gäller normalfallet.|-Böter eller fängelse i högst sex månader // Det gäller oaktsamhet.
 = ko|25 § andra stycket
 ! Det är oaktsamhet som gör att tillståndet saknas.
-2 Ett företag säljer reservdelar utomlands. De är krigsmateriel, men ingen har tagit reda på det. Tillstånd saknas. Hen har inget uppsåt. Inga sanktioner gäller. Fallet är inte ringa.|Företaget borde ha kontrollerat.|kt kk n
-2 En forskare skickar en rapport om ett militärt sikte till en vän utomlands. Hen tänker inte på att det kan vara tekniskt bistånd som kräver tillstånd. Det gör det. Fallet är inte ringa.|Forskaren borde ha förstått att reglerna kunde gälla.|n kt ku
-3 En verkstad tror att tillståndet för krigsmateriel gäller till maj. Det gick ut i mars. Den tillverkar i april. Fallet är inte ringa.|Verkstaden borde ha kollat datumet.|n kt kk
+2 Ett företag säljer reservdelar utomlands. De är krigsmateriel, men ingen har tagit reda på det. Tillstånd saknas för alla 300 delarna. Inga sanktioner gäller.|Företaget borde ha kontrollerat.|kt kk n
+2 En forskare skickar en rapport om hur ett nytt militärt sikte byggs till en vän utomlands. Hen tänker inte på att det kan vara tekniskt bistånd som kräver tillstånd. Det gör det.|Forskaren borde ha förstått att reglerna kunde gälla.|n kt ku
+3 En verkstad tror att tillståndet för krigsmateriel gäller till maj. Det gick ut i mars. Den tillverkar 200 vapendelar i april.|Verkstaden borde ha kollat datumet.|n kt kk
 i2 En privatperson lånar ut ett vanligt tält till en vän utomlands.|Tältet är ingen krigsmateriel.|Inget tillstånd krävs.|kt pt
 i2 Ett företag har kontrollerat allt noga, och tillståndet för krigsmateriel gäller.|Företaget har inte varit oaktsamt.|Tillståndet finns.|kt ku
-? 2 Vad skiljer brottet från 25 § första stycket?|+Här saknas uppsåt|-Här måste vapnet vara trasigt // Det krävs inte.|-Här gäller det bara ammunition // Det stämmer inte.|-Här är straffet högre // Straffet är lägre här.
+? 2 Vad skiljer brottet från 25 § första stycket?|+Här saknas uppsåt|-Här måste någon ha skadats // Det krävs inte.|-Här gäller det bara ammunition // Det gäller all krigsmateriel.|-Här är straffet högre // Straffet är lägre här.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Även fängelse ingår.|-Böter eller fängelse i högst två år // Det gäller uppsåtligt brott.|-Inget straff // Brottet är straffbart.
 = ku|21 och 27 §§
 ! Uppgiften, anmälan eller villkoret för tillståndet är det som är fel.
 2 Ett företag söker tillstånd för krigsmateriel. Det skriver att köparen är Norge fast det vet att Norge ska sälja vidare. Något tillstånd har inte getts ännu. Utgå från att inget brott i brottsbalken är begånget.|Uppgiften i ansökan är oriktig.|kt pu n
 2 Ett företag med tillstånd för krigsmateriel byter ägare. Ändringen ska anmälas, men chefen glömmer det.|Ändrade förhållanden ska anmälas. Oaktsamhet räcker.|kk ko n
-3 Ett företag har tillstånd att tillverka krigsmateriel på villkor att varje vapen numreras. Det hoppar över numren på en serie.|Villkoret har inte följts.|n kt VB
+3 Ett företag har tillstånd att tillverka krigsmateriel på villkor att varje vapen numreras. Chefen hoppar med flit över numren på en serie.|Villkoret har inte följts.|n kt VB
 i2 Ett företag anmäler genast ändringar och följer villkoren i sitt tillstånd för krigsmateriel.|Skyldigheterna är uppfyllda.|Verksamheten är tillåten.|kt kk
 i2 Ett företag byter tapeter på kontoret och anmäler inte det till myndigheten.|Det är ingen ändring som har betydelse för tillståndet.|Ingen anmälan krävs.|kk kt
-? 2 Vad kan vara straffbart här?|+Oriktiga uppgifter i en ansökan|+Att inte anmäla ändringar|-Att tacka nej till en order // Det är tillåtet.|-Att ha få anställda // Det är tillåtet.
+? 2 Vad kan vara straffbart här?|+Oriktiga uppgifter i en ansökan|+Att inte anmäla ändringar|-Att tacka nej till en order // Det är tillåtet.|-Att sälja med giltigt tillstånd // Det är tillåtet.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Det gäller 27 a §.|-Fängelse i högst sex år // Det gäller grovt brott i 26 §.|-Inget straff // Brottet är straffbart.
 = kk|27 a §
 ! En kontroll- eller ordningsbestämmelse har inte följts.
-2 En ordningsbestämmelse enligt krigsmateriellagen kräver att besökare skrivs in i en lista. Företaget har tillstånd men för ingen lista. Fallet är inte ringa.|Bestämmelsen har inte följts.|ku kt n
-2 En kontrollbestämmelse enligt krigsmateriellagen säger att lagret ska räknas varje månad. Företaget har tillstånd men glömmer två månader. Fallet är inte ringa.|Oaktsamhet räcker.|n ku ko
-3 En anställd på ett företag med tillstånd hoppar över en föreskriven kontroll enligt krigsmateriellagen eftersom allt brukar stämma. Det stämmer även den gången. Fallet är inte ringa.|Brottet kräver inte att något saknas.|n ko ku
+2 En ordningsbestämmelse enligt krigsmateriellagen kräver att besökare skrivs in i en lista. Företaget har tillstånd. Chefen känner till regeln men för ingen lista på ett år.|Bestämmelsen har inte följts.|ku kt n
+2 En kontrollbestämmelse enligt krigsmateriellagen säger att lagret ska räknas varje månad. Företaget har tillstånd men glömmer att räkna fem månader i rad.|Oaktsamhet räcker.|n ku ko
+3 En anställd på ett företag med tillstånd hoppar varje vecka över en föreskriven kontroll enligt krigsmateriellagen eftersom allt brukar stämma. Det stämmer även nu.|Brottet kräver inte att något saknas.|n ko ku
 i2 Ett företag följer alla kontrollbestämmelser enligt krigsmateriellagen.|Ingen bestämmelse överträds.|Kontrollen är gjord.|ku kt
 i2 Ett företag är sent med en deklaration som i stället kan ge en sanktionsavgift.|Lagen har en egen avgift för det.|Paragrafen gäller andra bestämmelser.|ku kt
-? 2 Vad gäller för vissa sena deklarationer i lagen?|+De kan ge en sanktionsavgift|-De ger alltid fängelse // Det stämmer inte.|-De ger livstid // Det stämmer inte.|-De gör att landet förlorar sitt försvar // Det stämmer inte.
+? 2 Vad gäller för vissa sena deklarationer i lagen?|+De kan ge en sanktionsavgift|-De ger alltid fängelse // Det stämmer inte.|-De får aldrig några följder // En avgift kan tas ut.|-De gör att tillståndet alltid dras in // Det stämmer inte.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst sex månader // Det gäller 27 §.|-Fängelse i högst två år // Det gäller brott mot tillståndsplikten.|-Inget straff // Brottet ger böter.
 ## lagen om handel med vissa varor som kan användas till dödsstraff eller tortyr
 = dt|3 §
@@ -360,7 +360,7 @@ i2 Ett företag är sent med en deklaration som i stället kan ge en sanktionsav
 3 Ett företag i Sverige tar emot teknisk hjälp från ett annat land för att montera en giljotin. Det vet att det är förbjudet. Utgå från att brottet inte är grovt.|Även den som tar emot hjälpen kan dömas.|n pu kt
 i2 En tekniker lagar en vanlig hiss i ett fängelse i Norge.|Hissen är ingen sådan vara.|Hjälpen är tillåten.|kt pt
 i2 Ett museum får hjälp att ställa ut en gammal giljotin och har det tillstånd som krävs.|Tillståndet finns.|Hjälpen är tillåten.|kt pt
-? 2 Vad kan tekniskt bistånd vara?|+Reparation|+Utbildning|-Att titta på en film // Det är inget bistånd.|-Att skriva en protest // Det är inget bistånd.
+? 2 Vad kan tekniskt bistånd vara?|+Reparation|+Utbildning|-Att skriva en artikel mot dödsstraff // Det är inget bistånd.|-Att vårda en fånge // Det är ingen hjälp med varorna.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst två år|-Bara böter // Även fängelse ingår.|-Fängelse i sex månader till sex år // Det gäller grovt brott.|-Inget straff // Brottet är straffbart.
 = dg|3 § andra stycket
 ! Biståndet är systematiskt eller på annat sätt grovt.
@@ -369,16 +369,16 @@ i2 Ett museum får hjälp att ställa ut en gammal giljotin och har det tillstå
 3 En kvinna tar med flit emot förbjuden teknisk hjälp om avrättningsutrustning i ett helt nätverk av bolag år efter år. Inga tillstånd finns.|Även den som tar emot hjälpen systematiskt kan dömas för grovt brott.|dt do n
 i2 En organisation utbildar läkare i sex länder i att vårda personer som har torterats.|Syftet är vård.|Det gäller ingen teknisk hjälp med sådana varor.|dt do
 i2 Ett företag har tillstånd för sitt tekniska bistånd till ett museum och hjälper det varje år.|Tillståndet finns.|Att det upprepas är inget brott i sig.|dt do
-? 2 Vad ska domstolen särskilt beakta?|+Om brottet har varit systematiskt|+Om det har haft större omfattning|-Om kunden var nöjd // Det saknar betydelse.|-Om teknikern var ung // Det saknar betydelse.
+? 2 Vad ska domstolen särskilt beakta?|+Om brottet har varit systematiskt|+Om det har haft större omfattning|-Om kunden var nöjd // Det saknar betydelse.|-Om hjälpen gavs på plats eller på nätet // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i sex månader till sex år|-Böter // Grovt brott ger fängelse.|-Böter eller fängelse i högst två år // Det gäller normalfallet.|-Fängelse på livstid // Det gäller inte detta brott.
 = do|4 §
 ! Biståndet lämnas av grov oaktsamhet.
-2 En firma lagar bojor med elchock åt ett fängelse utanför EU. Flera kollegor har varnat för att det kräver tillstånd. Chefen struntar i att kontrollera. Hen har inget uppsåt. Fallet är inte ringa.|Att strunta i varningarna är grovt oaktsamt.|dt kt n
-2 En konsult ger råd om en maskin till ett fängelse utanför EU. På alla bilder ser man en galge. Hen frågar aldrig vad maskinen är och har inget tillstånd. Hen har inget uppsåt. Fallet är inte ringa.|Tecknen var mycket tydliga.|n dt ko
-3 En ingenjör skriver en manual till en utländsk polis om en stol med spännband och elsladdar. Hen tycker att den är konstig men frågar inte. Tillstånd krävdes. Hen har inget uppsåt. Fallet är inte ringa.|Den som misstänker något måste ta reda på mer.|n dt dg
+2 En firma lagar bojor med elchock åt ett fängelse utanför EU. Flera kollegor har varnat för att det kräver tillstånd. Chefen tror att de har fel men kontrollerar det inte.|Att strunta i varningarna är grovt oaktsamt.|dt kt n
+2 En konsult ger råd om en maskin till ett fängelse utanför EU. På alla bilder ser man en galge. Hen tänker inte mer på det, frågar inget och har inget tillstånd.|Tecknen var mycket tydliga.|n dt ko
+3 En ingenjör skriver en manual till en utländsk polis om en stol med spännband och elsladdar. Hen tycker att den är konstig men antar att det är en vårdstol och frågar inte. Tillstånd krävdes.|Den som misstänker något måste ta reda på mer.|n dt dg
 i2 En tekniker lagar en generator. Inget tyder på att den används till tortyr, och hen har frågat.|Hen har varit noggrann.|Det är inte grovt oaktsamt.|dt dg
 i2 En firma lagar sängar på ett sjukhus i Kenya.|Sängarna är inga sådana varor.|Inget tillstånd krävs.|dt pt
-? 2 Vad gäller om gärningen är ringa?|+Den ger inget ansvar|-Den ger livstid // Det stämmer inte.|-Den ger dubbla böter // Det stämmer inte.|-Den blir alltid grov // Det stämmer inte.
+? 2 Vad gäller om gärningen är ringa?|+Den ger inget ansvar|-Den ger alltid fängelse // I ringa fall döms det inte till ansvar.|-Den ger samma straff som annars // I ringa fall döms det inte till ansvar.|-Den prövas som en försökshandling // I ringa fall döms det inte till ansvar.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst två år|-Bara böter // Även fängelse ingår.|-Fängelse i sex månader till sex år // Det gäller grovt uppsåtligt brott.|-Inget straff // Brottet är straffbart.
 
 # lagen om straff för vissa internationella brott
@@ -401,8 +401,8 @@ i2 En firma lagar sängar på ett sjukhus i Kenya.|Sängarna är inga sådana va
 3 En läkare steriliserar med tvång kvinnor ur en viss folkgrupp. Ingen dödas, men planen är att gruppen ska försvinna. Frågan gäller syftet.|Även åtgärder som ska hindra födslar omfattas.|so bm n
 i2 En stat ger en minoritet egna skolor på dess eget språk.|Staten stöder gruppen.|Ingen vill förinta den.|bm HE
 i2 En familj från en minoritet flyttar frivilligt till ett annat land för att få arbete.|Flytten är frivillig.|Ingen försöker förinta gruppen.|bm OT
-? 2 Vilket syfte krävs?|+Att helt eller delvis förinta en folkgrupp|-Att vinna ett val // Det är inte det syfte som krävs.|-Att få mer mark åt en bonde // Det är inte det syfte som krävs.|-Att få betalt // Det är inte det syfte som krävs.
-? 2 Vilka grupper skyddas?|+Etniska grupper|+Religiösa grupper|-Aktieägare // De är ingen folkgrupp.|-Fotbollslag // De är ingen folkgrupp.
+? 2 Vilket syfte krävs?|+Att helt eller delvis förinta en folkgrupp|-Att vinna ett val // Det är inte det syfte som krävs.|-Att ta över ett område // Det är inte det syfte som krävs.|-Att skrämma en motståndare // Det är inte det syfte som krävs.
+? 2 Vilka grupper skyddas?|+Etniska grupper|+Religiösa grupper|-Politiska partier // De räknas inte upp i lagen.|-Personer med samma yrke // De räknas inte upp i lagen.
 = bm|2 §
 ! Gärningen ingår i ett stort eller systematiskt angrepp mot civila.
 2 En regim fängslar tusentals civila kritiker utan dom. En vaktchef plågar fångar svårt varje natt som en del av kampanjen. Det är inte krig. Ingen folkgrupp ska förintas.|Plågandet ingår i ett systematiskt angrepp mot civila.|kf fm n
@@ -410,7 +410,7 @@ i2 En familj från en minoritet flyttar frivilligt till ett annat land för att 
 3 En polis griper en enda student på order av en regim som får civila kritiker att försvinna i hela landet. Familjen får aldrig veta var studenten finns. Det är inte krig. Ingen folkgrupp ska förintas.|En enda gärning räcker om den är ett led i det stora angreppet.|n kf fm
 i2 En polis griper en misstänkt tjuv enligt lagen, och domstolen prövar fallet.|Gripandet är lagligt.|Det finns inget angrepp mot civila.|kf fm
 i2 Ett företag säger upp tusen personer på grund av dålig ekonomi.|Uppsägningar är inget sådant angrepp.|Ingen utsätts för de gärningar som lagen räknar upp.|mx OT
-? 2 Vad krävs utöver själva gärningen?|+Att den är ett led i ett omfattande eller systematiskt angrepp mot civila|-Att det är krig // Det krävs inte.|-Att minst en miljon har dött // Det krävs inte.|-Att det sker på havet // Det krävs inte.
+? 2 Vad krävs utöver själva gärningen?|+Att den är ett led i ett omfattande eller systematiskt angrepp mot civila|-Att det är krig // Det krävs inte.|-Att minst en miljon har dött // Det krävs inte.|-Att gärningspersonen är soldat // Det krävs inte.
 ? 1 Vilket straff har brottet?|+Fängelse i fyra till arton år eller på livstid|-Böter // Brottet ger fängelse.|-Fängelse i högst sex år // Det gäller krigsförbrytelse som inte är grov.|-Fängelse i högst fyra år // Det gäller andra brott i lagen.
 = kf|3–10 §§
 ! Gärningen har samband med en väpnad konflikt.
@@ -428,7 +428,7 @@ i2 Två turister slåss på en bar i ett land utan krig.|Det finns ingen väpnad
 3 En vakt torterar en enda krigsfånge så att hen får livslånga skador. Det sker under ett krig.|Även en enda persons svåra lidande kan göra brottet grovt.|kf MI n
 3 En armé förgiftar en stor flod under ett krig för att skada civila. Naturen förstörs för lång tid. Ingen folkgrupp ska förintas.|Mycket allvarliga skador på miljön räknas också.|MJ kf n
 i2 En general i krig avbryter en attack eftersom civila finns i huset.|Generalen skyddar civila.|Inget brott begås.|kf uk
-? 2 Vad kan göra brottet grovt?|+Att det ingår i en plan|+Att det har orsakat död|-Att soldaten hade ren uniform // Det saknar betydelse.|-Att det var morgon // Det saknar betydelse.
+? 2 Vad kan göra brottet grovt?|+Att det ingår i en plan|+Att det har orsakat död|-Att soldaten hade låg grad // Det saknar betydelse.|-Att konflikten var kort // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i fyra till arton år eller på livstid|-Böter // Brottet ger fängelse.|-Fängelse i högst sex år // Det gäller krigsförbrytelse som inte är grov.|-Fängelse i högst två år // Det lägsta straffet är fyra år.
 = ab|11 a §
 ! En person som styr staten inleder ett angrepp mot en annan stat.
@@ -437,11 +437,11 @@ i2 En general i krig avbryter en attack eftersom civila finns i huset.|Generalen
 3 En premiärminister låter sin flotta blockera alla hamnar i ett annat land med våld i ett år. Det strider uppenbart mot FN-stadgan. Inga soldater går i land.|Även en sådan användning av väpnat våld kan räknas.|n SA kf
 i2 En menig soldat följer med i ett anfall som landets president har beslutat.|Soldaten kan inte styra statens handlande.|Brottet gäller dem som har kontroll.|gk kf
 i2 Ett land försvarar sig när en annan armé går in över gränsen.|Självförsvar är tillåtet enligt FN-stadgan.|Försvaret är inget angrepp.|gk kf
-? 2 Vem kan begå brottet?|+Den som kan styra statens politiska eller militära handlande|-Varje menig soldat // Den kan inte styra staten.|-En turist i landet // Den kan inte styra staten.|-En journalist // Den kan inte styra staten.
+? 2 Vem kan begå brottet?|+Den som kan styra statens politiska eller militära handlande|-Varje menig soldat // Den kan inte styra staten.|-En tjänsteman utan inflytande // Den kan inte styra staten.|-En journalist // Den kan inte styra staten.
 ? 1 Vilket straff har brottet?|+Fängelse i fyra till arton år eller på livstid|-Böter // Brottet ger fängelse.|-Fängelse i högst fyra år // Det gäller andra brott i lagen.|-Fängelse i högst ett år // Det lägsta straffet är fyra år.
 = uk|14 §
 ! Chefen borde ha förutsett och kunde ha hindrat brottet.
-2 En kapten får rapporter om att en grupp soldater planerar att döda civila. Hen går och lägger sig. Soldaterna dödar civila på natten.|Kaptenen borde ha förutsett det och hade kunnat stoppa dem.|ua TF n
+2 En kapten får rapporter om att en grupp soldater planerar att döda civila. Hen tror att det är prat och gör inget. Soldaterna dödar civila på natten.|Kaptenen borde ha förutsett det och hade kunnat stoppa dem.|ua TF n
 2 En civil fängelsechef i ett krig hör skrik från cellerna varje natt men frågar inget. Vakterna torterar krigsfångar.|Chefen är grovt oaktsam och kunde ha stoppat vakterna.|n ua kf
 3 En överste har gett ett farligt förband till en löjtnant ”för att slippa veta”. Förbandet har begått övergrepp förut, och nu begår det en krigsförbrytelse. Översten har fortfarande kontrollen.|Ansvaret försvinner inte för att översten vänder bort blicken.|n ua kf
 i2 En kapten övervakar sina soldater noga. En soldat begår ändå en krigsförbrytelse som ingen kunde förutse.|Kaptenen har gjort det som krävs.|Brottet gick inte att förutse.|ua TF
@@ -454,15 +454,15 @@ i2 En menig soldat hindrar inte sin egen chef från att begå ett brott.|Paragra
 2 En civil chef för ett läger i ett krig får veta att en vakt har dödat en fånge. Chefen flyttar bara vakten till en annan plats. Frågan gäller att inte anmäla.|Att flytta vakten ersätter inte anmälan.|n uk SY
 3 En kapten hör av tre vittnen att hens soldater har plundrat hus i krig. Hen säger till soldaterna: ”Gör inte om det.” Ingen annan får veta något. Frågan gäller att inte anmäla.|En tillsägelse räcker inte vid skälig misstanke.|n uk TF
 i2 En major anmäler genast att hens soldater misstänks för en krigsförbrytelse.|Anmälan är gjord.|Skyldigheten är uppfylld.|uk SY
-i2 En kapten hör att en soldat har glömt att borsta sina stövlar.|Det är ingen misstanke om ett internationellt brott.|Ingen sådan anmälan krävs.|uk TF
-? 2 När slipper chefen anmäla?|+När anmälan skulle avslöja chefens egen brottslighet|-När chefen har semester // Det är inget undantag.|-När soldaten är chefens vän // Det är inget undantag.|-När brottet skedde på natten // Det är inget undantag.
+i2 En kapten hör att en soldat har kommit för sent till ett pass.|Det är ingen misstanke om ett internationellt brott.|Ingen sådan anmälan krävs.|uk TF
+? 2 När slipper chefen anmäla?|+När anmälan skulle avslöja chefens egen brottslighet|-När chefen har semester // Det är inget undantag.|-När soldaten är chefens vän // Det är inget undantag.|-När soldaten redan har ångrat sig // Det är inget undantag.
 ? 1 Vilket straff har brottet?|+Fängelse i högst fyra år|-Böter // Brottet ger fängelse.|-Fängelse i högst ett år // Maxstraffet är fyra år.|-Fängelse på livstid // Det gäller inte detta brott.
 ## lagen om straff för olovlig befattning med klusterammunition
 = ka|1 §
 ! Det gäller klusterammunition som är förbjuden enligt konventionen.
 2 Ett företag tillverkar fem klusterbomber som prov. Det finns ingen krigsförbrytelse. Utgå från att brottet inte är grovt.|Tillverkning är förbjuden.|kv kb n
 2 En man köper en klusterbomb av en soldat och tar med den till Sverige. Det finns ingen krigsförbrytelse. Utgå från att brottet inte är grovt.|Det är förbjudet att skaffa och föra in den.|VB kb n
-3 En ingenjör utvecklar en ny sorts klusterbomb på papper och testar delar. Ingen färdig bomb finns. Det finns ingen krigsförbrytelse. Utgå från att brottet inte är grovt.|Även att utveckla sådan ammunition är förbjudet.|n kb kv
+3 En ingenjör utvecklar med flit en ny sorts klusterbomb på papper och testar delar. Ingen färdig bomb finns. Det finns ingen krigsförbrytelse. Utgå från att brottet inte är grovt.|Även att utveckla sådan ammunition är förbjudet.|n kb kv
 i2 En expert förstör gammal klusterammunition på ett sätt som konventionen tillåter.|Sådan hantering är tillåten.|Syftet är att vapnet ska försvinna.|VB kb
 i2 Ett museum visar en tavla av ett bombplan.|Tavlan är ingen ammunition.|Inget förbjudet innehas.|VB kv
 ? 2 Vad är förbjudet med klusterammunition?|+Att tillverka den|+Att lagra den|-Att skriva om förbudet // Det är tillåtet.|-Att demonstrera mot den // Det är tillåtet.
@@ -474,6 +474,6 @@ i2 Ett museum visar en tavla av ett bombplan.|Tavlan är ingen ammunition.|Inget
 3 En mellanhand ser aldrig bomberna. Hen ordnar pengar, fartyg och papper så att en armé får sitt stora lager av klusterbomber och kan använda dem. Utgå från att det inte är en krigsförbrytelse.|Hens bidrag är avgörande även på avstånd.|ka kv n
 i2 En grupp experter tar bort tusentals klusterbomber från åkrar så att barn kan leka där.|Röjningen är tillåten.|Den skyddar människor.|ka VB
 i2 Ett stort bolag säljer skyddshjälmar till dem som röjer klusterbomber.|Hjälmarna är ingen ammunition.|Bolaget hanterar inga bomber.|ka kv
-? 2 Vad kan göra brottet grovt?|+Att det väsentligt har bidragit till att klusterammunition används|-Att lådan är tung // Det saknar betydelse.|-Att det finns en manual // Det saknar betydelse.|-Att säljaren har kostym // Det saknar betydelse.
+? 2 Vad kan göra brottet grovt?|+Att det väsentligt har bidragit till att klusterammunition används|-Att ammunitionen är gammal // Det saknar betydelse.|-Att den har köpts utomlands // Det räcker inte ensamt.|-Att köparen betalade i förskott // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i högst arton år eller på livstid|-Böter // Brottet ger fängelse.|-Fängelse i högst fyra år // Det gäller normalfallet.|-Fängelse i högst två år // Det är för lågt.
 `,'ovning-data-32-4a');

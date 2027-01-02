@@ -1,6 +1,6 @@
 // Blind granskning av frågorna i Lär dig brotten med en oberoende granskare (en annan AI-modell).
 //   node scripts/granskning.mjs --skapa <namn> <utmapp> [lagtextfil] [brottsfilter] [tidigare-facit.json,…]   skriver <namn>-fragor.md (till granskaren) och <namn>-facit.json (stannar här)
-//   node scripts/granskning.mjs --lagvis <namn> <utmapp> <tidigare app-mapp>   en fil ordnad lag för lag med lagtexten från korten, bara frågor som är nya eller ändrade jämfört med den tidigare versionen
+//   node scripts/granskning.mjs --lagvis <namn> <utmapp> <tidigare app-mapp> [frågor per del]   en fil ordnad lag för lag med lagtexten från korten, bara frågor som är nya eller ändrade jämfört med den tidigare versionen
 //   node scripts/granskning.mjs --ratta <svar.json> <facit.json>   jämför granskarens svarsfil med facit
 // Med ett tidigare facit tas bara frågor med som är nya eller ändrade (frågetext eller svarsalternativ) sedan den granskningen.
 // Frågor om rekvisit, straff och liknande har brottets namn i fältet ”brott”, eftersom appen visar det ovanför frågan.
@@ -22,19 +22,25 @@ if(mode==='--lagvis'){
    return {sek,alla:window.BK_APP17.crimes.map(c=>({title:c.title,ref:c.shortRef,law:String(c.law||'').trim(),penalty:c.penalty}))};});
   await p.close();return r;};
  const ny=await las(root),sig=q=>q.q+'|'+q.a.map(x=>x[0]).sort().join('|'),gamla=new Set((await las(a3)).sek.flatMap(s=>s.brott.flatMap(c=>c.qs.map(q=>c.id+'|'+sig(q)))));await b.close();
- const r=rnd(20270102),L='ABCDEFGHIJ',facit=[],del=[],medText=new Set(),namnda=new Set();let n=0;
- const lagtext=cs=>{const m=new Map();for(const c of cs){medText.add(c.title);const k=c.law.replace(/\s+/g,' ');if(!m.has(k))m.set(k,{t:c.law,h:[]});m.get(k).h.push(c.title+(c.ref?' ('+c.ref+')':'')+(c.penalty?', straffskala på kortet: '+c.penalty:''));}
+ const r=rnd(20270102),L='ABCDEFGHIJ',facit=[],del=[];let n=0;
+ const lagtext=cs=>{const m=new Map();for(const c of cs){const k=c.law.replace(/\s+/g,' ');if(!m.has(k))m.set(k,{t:c.law,h:[]});m.get(k).h.push(c.title+(c.ref?' ('+c.ref+')':'')+(c.penalty?', straffskala på kortet: '+c.penalty:''));}
   return [...m.values()].map(({t,h})=>h.map(x=>'**'+x+'**').join('\n')+'\n'+t.replace(/\n{2,}/g,'\n')).join('\n\n');};
  for(const s of ny.sek){const qs=s.brott.flatMap(c=>c.qs.filter(q=>!gamla.has(c.id+'|'+sig(q))).map(q=>({...q,crime:c.id,brott:q.t==='typ'||q.t==='grans'?'':c.title})));if(!qs.length)continue;
-  const rader=shuffle(qs,r).map(q=>{const id='F'+String(++n).padStart(4,'0'),opts=shuffle(q.a.map((x,k)=>({text:x[0],ok:q.m?!!x[2]:k===0,why:x[1]})),r);if(!q.brott)opts.forEach(o=>namnda.add(o.text));
+  const ids=[],namnda=new Set(),rader=shuffle(qs,r).map(q=>{const id='F'+String(++n).padStart(4,'0');ids.push(id);const opts=shuffle(q.a.map((x,k)=>({text:x[0],ok:q.m?!!x[2]:k===0,why:x[1]})),r);if(!q.brott)opts.forEach(o=>namnda.add(o.text));
    facit.push({id,crime:q.crime,t:q.t,k:q.k,q:q.q,s:q.s,m:q.m,ratt:opts.map((o,k)=>o.ok?L[k]:'').join(''),alternativ:Object.fromEntries(opts.map((o,k)=>[L[k],o.text])),forklaring:Object.fromEntries(opts.map((o,k)=>[L[k],o.why]))});
    return id+(q.brott?' [Brott: '+q.brott+']':'')+(q.m?' [FLERA RÄTT]':'')+' '+q.q+'\n'+opts.map((o,k)=>L[k]+') '+o.text).join('\n');});
-  del.push({namn:s.namn,text:'### Lagtext\n\n'+lagtext(s.brott.filter(c=>qs.some(q=>q.crime===c.id||q.a.some(a=>a[0]===c.title))))+'\n\n### Frågor\n\n'+rader.join('\n\n')});}
- const ovrigt=ny.alla.filter(c=>namnda.has(c.title)&&!medText.has(c.title));
- const inneh=del.map((d,i)=>'## '+(i+1)+'. '+d.namn+'\n\n'+d.text).join('\n\n')+(ovrigt.length?'\n\n## Övrig lagtext\n\nBrott som förekommer som svarsalternativ men saknar eget avsnitt.\n\n'+lagtext(ovrigt):'')+'\n';
- const ut=fs.readFileSync(path.join(root,'kallor/granskning/instruktion-lagvis.md'),'utf8').replaceAll('{{NAMN}}',a1).replaceAll('{{ANTAL}}',String(n)).replaceAll('{{AVSNITT}}',String(del.length)).replaceAll('{{SISTA}}','F'+String(n).padStart(4,'0')).replace('{{INNEHALL}}',()=>inneh);
- fs.mkdirSync(a2,{recursive:true});fs.writeFileSync(path.join(a2,a1+'-fragor.md'),ut);fs.writeFileSync(path.join(a2,a1+'-facit.json'),JSON.stringify({namn:a1,skapad:new Date().toISOString().slice(0,10),facit},null,1));
- console.log('Skrev '+n+' frågor i '+del.length+' avsnitt ('+Math.round(ut.length/1024)+' kB), '+ovrigt.length+' brott i Övrig lagtext');
+  const egna=s.brott.filter(c=>qs.some(q=>q.crime===c.id||q.a.some(a=>a[0]===c.title)));
+  del.push({namn:s.namn,ids,namnda,egna:egna.map(c=>c.title),text:'### Lagtext\n\n'+lagtext(egna)+'\n\n### Frågor\n\n'+rader.join('\n\n')});}
+ // Med ett tal efter den tidigare app-mappen delas filen i delar på ungefär så många frågor. Ett avsnitt delas aldrig, och numreringen löper genom alla delar.
+ const mall=fs.readFileSync(path.join(root,'kallor/granskning/instruktion-lagvis.md'),'utf8'),tak=Number(a4)||Infinity,delar=[[]];
+ for(const d of del){const nu=delar.at(-1),sum=nu.reduce((x,y)=>x+y.ids.length,0);if(nu.length&&sum+d.ids.length/2>tak)delar.push([d]);else nu.push(d);}
+ fs.mkdirSync(a2,{recursive:true});
+ delar.forEach((D,i)=>{const namn=delar.length>1?a1+'-del-'+String(i+1).padStart(2,'0'):a1,ids=D.flatMap(d=>d.ids),egna=new Set(D.flatMap(d=>d.egna)),ovrigt=ny.alla.filter(c=>D.some(d=>d.namnda.has(c.title))&&!egna.has(c.title));
+  const inneh=D.map((d,k)=>'## '+(k+1)+'. '+d.namn+'\n\n'+d.text).join('\n\n')+(ovrigt.length?'\n\n## Övrig lagtext\n\nBrott som förekommer som svarsalternativ men saknar eget avsnitt i filen.\n\n'+lagtext(ovrigt):'')+'\n';
+  const ut=mall.replaceAll('{{NAMN}}',namn).replaceAll('{{ANTAL}}',String(ids.length)).replaceAll('{{AVSNITT}}',String(D.length)).replaceAll('{{FORSTA}}',ids[0]).replaceAll('{{SISTA}}',ids.at(-1)).replace('{{INNEHALL}}',()=>inneh);
+  fs.writeFileSync(path.join(a2,namn+'-fragor.md'),ut);console.log(namn+': '+ids.length+' frågor ('+ids[0]+'–'+ids.at(-1)+') i '+D.length+' avsnitt, '+Math.round(ut.length/1024)+' kB, '+ovrigt.length+' brott i Övrig lagtext');});
+ fs.writeFileSync(path.join(a2,a1+'-facit.json'),JSON.stringify({namn:a1,skapad:new Date().toISOString().slice(0,10),facit},null,1));
+ console.log('Totalt '+n+' frågor i '+del.length+' avsnitt');
 }else if(mode==='--skapa'){
  let chromium;try{({chromium}=await import('playwright'));}catch{({chromium}=createRequire('/')('playwright'));}
  const b=await chromium.launch({args:['--no-sandbox']}),p=await b.newPage();
