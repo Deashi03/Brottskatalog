@@ -142,7 +142,7 @@ i2 En chaufför berättar på fikarasten för en ny kollega hur man sparar brän
 2 En chef går in i datorn och tar bort flera veckors körtider som har hämtats från chaufförernas förarkort.|Det är förbjudet att radera uppgifter från förarkort.|DI kh n
 2 En chaufför häller kaffe på ett diagramblad så att det inte går att läsa. Hen gör det för att dölja för lång körtid.|Att göra uppgifterna oläsliga är manipulation.|UR n kh
 2 En förare kör en lastbil som har en inbyggd sändare. Sändaren kan stoppa signalerna till färdskrivaren. Föraren vet om den men har inte tryckt på knappen.|Det är förbjudet att använda ett fordon med sådan utrustning.|fp n hk2
-3 En förare använder en kollegas förarkort när hens egen körtid är slut. Uppgifterna på kollegans kort blir falska.|Uppgifterna som lagras på förarkortet förfalskas.|MB n vr
+3 En förare skriver ut sina tider från färdskrivaren före en kontroll. Hen suddar ut två timmar på utskriften och skriver dit andra siffror. Frågan gäller färdskrivarlagen.|Även uppgifter på en utskrift skyddas.|DI n vr
 i2 En färdskrivare slutar fungera på grund av ett elfel. Föraren skriver upp tiderna för hand enligt reglerna och kör till verkstaden.|Ingen har manipulerat färdskrivaren.|Felet är tekniskt.|kh vr
 ? 2 Vad är färdskrivarmanipulation?|+Att förfalska uppgifter|+Att blockera uppgifter|+Att radera uppgifter|-Att läsa av uppgifter vid en kontroll // Det är tillåtet.|-Att låta en godkänd verkstad kalibrera färdskrivaren // Det är tillåtet.
 ? 2 Måste utrustningen ha använts för att ändra uppgifter?|+Nej, det räcker att använda fordonet med sådan utrustning|-Ja, minst tre gånger // Något sådant krav finns inte.|-Ja, under en kontroll // Något sådant krav finns inte.|-Ja, så att körtiden blev för lång // Något sådant krav finns inte.
@@ -214,7 +214,7 @@ i2 En speditör kontrollerar gemenskapstillståndet och cabotagevillkoren samma 
 ! Ett beslut utan vite har överträtts.
 2 Transportstyrelsen förelägger ett åkeri att ge förarna raster. Beslutet har inget vite. Chefen ändrar ingenting.|Chefen bryter mot föreläggandet.|vr AM n
 2 En åkare med egen firma får ett förbud mot att arbeta mer än tillåtet. Inget vite är utsatt. Hen läser inte brevet noga och fortsätter som förut.|Även en egenföretagare kan dömas, och oaktsamhet räcker.|n vr OB
-2 Ett bussbolag ska enligt ett beslut utan vite börja föra register över arbetstiden före en viss dag. Chefen struntar i beslutet.|Det är ett brott att inte följa föreläggandet.|n BO vr
+2 Ett bussbolag ska enligt ett beslut utan vite börja föra register över arbetstiden före en viss dag. Chefen struntar i beslutet. Frågan gäller bara att beslutet inte följs.|Det är ett brott att inte följa föreläggandet.|n BO vr
 3 Ett åkeri har överklagat ett förbud utan vite. Förbudet gäller ändå under tiden. Chefen låter scheman som bryter mot det fortsätta.|Ett beslut som gäller måste följas.|n vr TF
 2 Ett budföretag får ett föreläggande utan vite att sänka nattarbetet. Chefen hänger upp det i fikarummet men ändrar inte ett enda schema.|Beslutet måste följas.|vr AM n
 i2 Ett åkeri bryter mot ett föreläggande som har förenats med vite. Myndigheten begär att vitet ska betalas.|Straff döms inte ut när beslutet har förenats med vite.|Överträdelsen kan i stället leda till vite.|vr AM

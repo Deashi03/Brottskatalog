@@ -61,7 +61,7 @@ i2 En ägare bygger en brygga i ett strandskyddat område enligt en dispens. Bry
 ! Regeln för området har inte följts.
 1 En person läser skylten om att hundar ska vara kopplade i naturreservatet. Hen släpper ändå sin hund lös en kort stund. Ingenting skadas och det finns ingen risk för skada.|En föreskrift för reservatet har överträtts.|os ar n
 2 En grupp gör upp en liten eld på sten i en nationalpark. De vet att det är förbjudet utanför eldplatserna. Marken skadas inte och ingen risk uppstår.|Ordningsregeln har inte följts.|os MO n
-2 En cyklist missar skylten och cyklar på en stig i ett reservat där cykling är förbjuden. Stigen skadas inte.|Oaktsamhet räcker.|n os TV
+2 En cyklist har bråttom och cyklar förbi en stor skylt utan att läsa den. Hen cyklar på en stig i ett reservat där cykling är förbjuden. Stigen skadas inte.|Oaktsamhet räcker.|n os TV
 3 En familj har läst att man får tälta en natt i reservatet men stannar fyra nätter. De städar efter sig och ingen skada uppstår.|Regeln gäller även den som är försiktig.|n ns os
 2 En kvinna ser skylten om att det är förbjudet att plocka blommor i reservatet. Hon plockar ändå en bukett vitsippor. Det är gott om dem, och inget tar skada.|Föreskriften överträds, men ingen skada sker.|os ar n
 i2 En vandrare går på en markerad stig i ett naturreservat och plockar inget. Hen går också utanför stigen på ett ställe där det är tillåtet.|Ingen föreskrift har överträtts.|Vandringen är tillåten.|os ar
@@ -100,10 +100,10 @@ i2 En kvinna har tomater och potatis i sitt land. Ingen av dem finns på listan 
 = mk|29 kap. 3 §
 ! Kemikalien hanterades utan den försiktighet som krävs.
 1 En bonde sprutar ogräsmedel på en skolas gräsmatta medan barnen leker intill. Hen vet att det är förbjudet där. Ett förbud enligt miljöbalken att sprida medlet gäller.|Bekämpningsmedlet sprids i strid med ett förbud.|ok GI n
-2 En simhallschef blandar två kemikalier utan skyddsutrustning fast etiketten varnar tydligt. Giftig gas sprids och gäster måste fly.|Nödvändiga skyddsåtgärder har medvetet hoppats över.|AM mb n
+2 En simhallschef blandar två kemikalier utan skyddsutrustning fast etiketten varnar tydligt. Giftig gas bildas inne i teknikrummet, och en anställd får svårt att andas.|Nödvändiga skyddsåtgärder har medvetet hoppats över.|AM ok n
 2 En privatperson rengör sin båt med ett mycket giftigt medel och låter det rinna ner på grannens lekplats. Hen har läst varningen men bryr sig inte.|Det finns risk för skada på människor.|ns mi n
 3 En städfirma lämnar öppna dunkar med frätande medel i en skolkorridor i flera dagar. Chefen har varnats två gånger. Ingen skadas.|Det räcker att skada riskeras, och chefen är grovt oaktsam.|n mi FF
-2 En målare häller thinner ur sina burkar i ett dagvattenhål bredvid en badplats varje kväll. Han har läst varningen på etiketten.|Kemikalien hanteras så att människor och miljö kan skadas.|ok GI n
+2 En målare häller thinner ur sina burkar i ett dagvattenhål bredvid en badplats varje kväll. Han har läst varningen på etiketten. Utgå från att gärningen inte är miljöbrott.|Kemikalien hanteras så att människor och miljö kan skadas.|ok GI n
 i2 En målare använder ett starkt lösningsmedel med mask, fläkt och avspärrning enligt instruktionen.|De skyddsåtgärder som behövs har vidtagits.|Hanteringen är försiktig.|ok AM
 ? 2 Vad krävs i huvudregeln?|+Att nödvändig försiktighet saknas|+Att skada uppstår eller riskeras|-Att kemikalien saknar registrering // Det är ett annat brott.|-Att kemikalien är utländsk // Ursprunget saknar betydelse.
 ? 3 Vilken skuld krävs när någon inte vidtar nödvändiga skyddsåtgärder?|+Uppsåt eller grov oaktsamhet|-Vanlig oaktsamhet // Den räcker vid brott mot vissa förbud, men inte här.|-Ingen, det räcker att regeln har brutits // Det krävs uppsåt eller grov oaktsamhet.|-Bara uppsåt // Även grov oaktsamhet räcker.
@@ -134,7 +134,7 @@ i2 En person köper en burk målarfärg i Danmark och tar med den hem. Hen behö
 3 En tillverkare ljuger i åtta år om ett ämnes giftighet i sin registrering. Arbetare i flera länder blir utsatta. Frågan gäller uppgifterna i registreringen.|Det har pågått länge och gäller allvarliga risker.|fk kr n
 2 Ett bolag säljer en giftig lösning till tusen verkstäder i sju år. Det vet att ämnet måste registreras men har hemliga anteckningar om hur det ska döljas.|Det är planerat, långvarigt och farligt för många.|kr mk n
 i2 Ett företag tillverkar stora mängder av ett farligt ämne som är rätt registrerat.|Registreringen är gjord.|Företaget uppfyller kravet på registrering.|kr mk
-? 2 Vad kan tala för grovt brott?|+Mycket stora mängder|+Särskilt farliga ämnen|+Lång tid och stora vinster|-Att företaget har få anställda // Det saknar betydelse.|-Att ämnet tillverkas i Sverige // Platsen saknar betydelse.
+? 2 Vad kan tala för grovt brott?|+Mycket stora mängder|+Risk för skador av allvarlig art|+Att brottet har pågått under lång tid|-Att företaget har få anställda // Det saknar betydelse.|-Att ämnet tillverkas i Sverige // Platsen saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i lägst sex månader och högst sex år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst två år // Det gäller när brottet inte är grovt.|-Fängelse i lägst sex år // Sex år är det högsta straffet.
 = ov|9, 11 och 29 kap. 4 §
 ! Tillstånd eller anmälan krävs, och villkoren ska följas.
@@ -192,7 +192,7 @@ i2 En man lägger löv och grenar i komposten bakom huset. Ingen utomstående se
 2 Ägaren till en gammal damm lagar den inte på många år. Hen vet att lagen kräver underhåll. Gärningen ryms inte i miljöbrott.|Den som har en vattenanläggning ska underhålla den.|ov SG n
 2 En fabrik släpper ut avloppsvatten på en plats där regeringens föreskrifter förbjuder det. Chefen har inte läst dem. Gärningen ryms inte i miljöbrott.|Oaktsamhet räcker.|n ns ov
 3 En ägare gräver i ett miljöriskområde så att föroreningen blir svårare att ta bort. Gärningen ryms inte i miljöbrott.|I ett miljöriskområde får föroreningen inte förvärras.|ov n fk
-2 En ägare av ett vattenkraftverk stänger av vattnet till fisktrappan under lekperioden, trots ett villkor. Gärningen ryms inte i något annat miljöbrott.|Villkoret om vattnet följs inte.|ns fa n
+2 Ett vattenkraftverk har en lucka som har rostat sönder. Ägaren har varnats i två år för att vattnet kan översvämma åkrarna nedanför men gör inget. Gärningen ryms inte i miljöbrott.|Den som äger en vattenanläggning måste underhålla den.|ns fa n
 i2 Ett fartyg lämnar allt sitt avfall i hamnens mottagning. Det är fyra ton, och avgiften är högre än kaptenen hade väntat sig.|Avfallet lämnas på rätt sätt.|Ingenting har dumpats.|ns fa
 ? 2 Vad kan brottet gälla?|+Dumpning av avfall i havet|+Underhåll av en vattenanläggning|+Försiktighetsmått vid miljöfarlig verksamhet|-Fel sorterade sopor hemma // Det finns inte i listan.|-Elektronik utan rätt märkning // Det finns i en annan förordning.
 ? 3 När används inte bestämmelsen?|+När gärningen är miljöbrott|-När det sker till havs // Dumpning till havs omfattas.|-När ägaren är ett bolag // Det saknar betydelse.|-När ägaren har bett om ursäkt // Det saknar betydelse.

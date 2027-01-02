@@ -194,7 +194,7 @@ i2 En befälhavare känner leden väl och för själv sitt fartyg genom den. Far
 1 Ett barn på 14 år smyger ut i gryningen, startar föräldrarnas vattenskoter och drar i väg mot ön. Hen har läst i instruktionsboken att det krävs bevis och att hen är för ung. Frågan gäller körningen.|Hen har varken förarbevis eller rätt ålder.|st OC n
 2 En man har läst teorin men inte fått sitt förarbevis. Han vet det men kör vattenskoter hela semestern.|Förarbeviset måste finnas.|n fb st
 2 En person har körkort för bil och motorcykel. Hen kör vattenskoter trots att hen har fått veta att körkort inte räcker.|Körkort ersätter inte förarbevis för vattenskoter.|OC n sj
-i2 En kvinna har ett giltigt förarbevis för vattenskoter men har glömt det hemma. Polisen stoppar henne, och hon kan bara visa sitt körkort för bil.|Hon är berättigad att köra.|Hon har rätt att föra vattenskotern.|st sj
+i2 Polisen stoppar en kvinna på en vattenskoter. Hon har inget kort med sig men visar ett giltigt elektroniskt förarbevis och en giltig identitetshandling i sin telefon.|Hon är berättigad att köra.|Hon har rätt att föra vattenskotern.|st sj
 i2 En tonåring åker med som passagerare på en vattenskoter. Föraren har förarbevis.|Passageraren framför inte vattenskotern.|Kravet gäller föraren.|st sj
 ? 1 Vilken skuld krävs av föraren?|+Uppsåt|-Oaktsamhet // För föraren krävs uppsåt.|-Grov oaktsamhet // För föraren krävs uppsåt.|-Ingen, det räcker att regeln har brutits // För föraren krävs uppsåt.
 ? 2 Räcker körkort för bil?|+Nej, det krävs rätt att köra vattenskoter|-Ja, alltid // Körkort räcker inte.|-Ja, på insjöar // Kravet gäller även där.|-Ja, för den som är över 40 år // Någon sådan regel finns inte.
@@ -313,7 +313,7 @@ i3 En redare lämnar inte sin deklaration trots ett föreläggande med vite. Fr�
 2 En föreskrift säger att bara den som har tillstånd får köra regelbunden godstrafik till Visby. Ett rederi känner till föreskriften men startar tre turer i veckan utan tillstånd.|Rederiet bryter mot föreskriften om regelbundna sjötransporter.|in hp2 n
 2 Ett bolag får inte köra en regelbunden linje mellan Gotland och Nynäshamn enligt en föreskrift. Ledningen vet det, kallar turerna för charter och kör samma tider varje dag.|Turerna är regelbundna oavsett vad de kallas.|in BE n
 3 Ett rederi fortsätter sin Gotlandslinje sedan rätten enligt föreskriften har upphört. Det finns många bokningar kvar.|Bokningarna ger ingen rätt att fortsätta.|n in hp2
-2 Enligt en föreskrift krävs tillstånd för regelbunden biltrafik till Gotland. Ett nytt bolag kör varje torsdag och kallar det ”provturer”.|Trafiken är regelbunden och kräver tillstånd.|in hp2 n
+2 Enligt en föreskrift krävs tillstånd för regelbunden färjetrafik med bilar till Gotland. Ett nytt bolag kör varje torsdag och kallar det ”provturer”.|Trafiken är regelbunden och kräver tillstånd.|in hp2 n
 i2 En familj seglar till Gotland varje sommar i sin egen båt. De tar med sig två vänner som betalar för maten.|Begränsningen gäller regelbundna sjötransporter.|Familjen driver ingen linjesjöfart.|in hp2
 i2 Ett rederi gör en enda transport med en stor kran till Gotland. Föreskriften gäller bara regelbundna transporter.|En enstaka resa är inte regelbunden trafik.|Transporten omfattas inte av föreskriften.|in hp2
 ? 2 Vad kan föreskrifterna begränsa?|+Regelbundna sjötransporter mellan Gotland och fastlandet|-Flyg till Gotland // Lagen gäller sjötransporter.|-Turism på Gotland // Lagen gäller sjötransporter.|-Fiske runt Gotland // Lagen gäller sjötransporter.

@@ -196,7 +196,7 @@ i1 En 17-åring ger en nikotinpåse till en jämnårig kompis på skolgården. H
 2 En nätbutik säljer nikotinpåsar där innehållsdeklarationen saknas helt. Ägaren har fått veta det av leverantören men fortsätter.|Kravet på innehållsdeklaration är straffsanktionerat vid uppsåt.|fu to fb
 2 En kiosk packar om nikotinpåsar i egna burkar med en rolig etikett. Ägaren vet att varningen och innehållet inte syns längre.|De nya burkarna saknar den märkning som krävs.|ec hv ta
 2 En försäljare på en mässa säljer prover av nikotinpåsar utan text på förpackningen. Hen vet vilka regler som gäller men har bråttom.|Även små förpackningar som säljs till konsumenter måste uppfylla kraven.|fb fu n
-2 En grossist säljer nikotinpåsar med all text på kinesiska. Hen vet att den svenska hälsovarningen saknas men vill tömma lagret.|Förpackningen uppfyller inte kraven.|fu fb ta
+2 En butik säljer nikotinpåsar med all text på kinesiska till sina kunder. Ägaren vet att den svenska hälsovarningen saknas men vill tömma lagret.|Förpackningen uppfyller inte kraven.|fu fb ta
 i1 En butik säljer nikotinpåsar med hälsovarning och fullständig innehållsdeklaration till vuxna kunder.|Produkterna uppfyller kraven.|Märkningen är korrekt.|fu fb
 ? 2 Vilka uppgifter handlar brottet om?|+Hälsovarning|+Innehållsdeklaration|-Priset per dosa // Det är inte vad brottet gäller.|-Uppgift om åldersgräns // Ålderskontroll vid försäljning regleras för sig.
 ? 2 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Brottet kräver uppsåt.|-Grov oaktsamhet // Brottet kräver uppsåt.|-Ingen, det räcker att regeln har brutits // Brottet kräver uppsåt.

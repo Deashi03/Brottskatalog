@@ -20,7 +20,7 @@ i2 En tekniker har fått tillstånd att reparera fläktar på ett skyddsobjekt. 
 ? 2 Vilket tillträde kan vara förbjudet?|+Att gå in till fots|+Att flyga in en drönare|-Att stå utanför och titta på // Det är inte tillträde.|-Att fotografera från utsidan // Det kräver ett särskilt förbud mot avbildning.
 = or|30 §
 ! Även ett ringa fall är brottsligt.
-1 En joggare tar en genväg på några meter över hörnet av ett skyddsobjekt. Hen såg inte skylten, som var delvis dold, men vänder direkt när en vakt ropar.|Hen borde ha sett skylten, men överträdelsen är kort och ofarlig.|ob oi n
+1 En joggare tar en genväg på några meter över hörnet av ett skyddsobjekt. Skylten syns tydligt, men hen tittar i sin telefon och märker den inte. Hen vänder direkt när en vakt ropar.|Hen borde ha sett skylten, men överträdelsen är kort och ofarlig.|ob oi n
 2 Två tonåringar letar efter sin fotboll och går några steg innanför gränsen till ett skyddat förråd. De har läst skylten. De hämtar bollen och går genast ut.|De går in med uppsåt, men under mycket kort tid och utan risk för verksamheten.|ob va oi
 2 En besökare på ett skyddsobjekt stannar fem minuter efter utsatt tid för att avsluta ett samtal i entrén, trots att vakten har bett hen att gå.|Hen stannar kvar olovligen, men avvikelsen är liten.|ob os n
 3 En bärplockare följer en stig som korsar en skyddad yta i skogen. Hen passerar en tydlig skylt utan att tänka på den och är ute igen efter en halv minut.|Hen är oaktsam, men intrånget är litet.|ob sp av
@@ -44,7 +44,7 @@ i2 En fotograf tar bilder av ett vattentorn som är skyddsobjekt. Beslutet förb
 1 Två sportdykare letar efter ett vrak intill en marin anläggning. De vet att dykning är förbjuden där.|De dyker trots det särskilda förbudet.|ob sp n
 2 En fiskare lägger ut nät i en vik vid ett skyddsobjekt. Hen har inte kontrollerat sjökortet eller skyltarna, som visar att det är förbjudet att fiska.|Oaktsamhet räcker, och fiske omfattas av förbudet.|n av os
 2 En seglare släpper ankaret över natten i ett område med ankringsförbud vid ett skyddsobjekt. Båten är utanför själva tillträdesförbudet.|Ankring trots förbud är straffbar även om personen inte går in på objektet.|ob av n
-2 Två ungdomar paddlar fram till kajen vid en militär hamn för att ta en paus. En skylt säger att vattenområdet är stängt på grund av skyddsobjektet.|De är på vattnet där det är förbjudet.|ob av n
+2 Två ungdomar paddlar ut i en vik vid en militär hamn och metar från kanoten. En skylt säger att båtar får passera men att fiske är förbjudet på grund av skyddsobjektet. De har läst den.|De fiskar trots det särskilda förbudet.|ob av n
 i2 En kanotist paddlar förbi ett skyddsobjekt i en vik. Beslutet förbjuder bara ankring och dykning, och hen stannar aldrig.|Att paddla omfattas inte av det beslutade förbudet.|Kanotisten varken ankrar eller dyker.|ob av
 ? 1 Vilka aktiviteter kan förbudet omfatta?|+Bad|+Dykning|+Ankring|+Fiske|-Solbad på stranden // Det räknas inte upp.|-Båtfärd förbi platsen // Det räknas inte upp.
 ? 2 Hur förhåller sig vattenförbudet till tillträdesförbudet?|+Det kan ersätta tillträdesförbudet om det räcker för skyddet|-Det gäller alltid samtidigt // Det är ett alternativ till tillträdesförbudet.|-Det gäller bara militära fartyg // Det gäller alla obehöriga.|-Det gäller bara i insjöar // Någon sådan gräns finns inte.
@@ -159,7 +159,7 @@ i2 Ett universitet mäter botten i en insjö i Småland utan tillstånd. Resulta
 2 Ett företag har fått nej av regeringen till att söka mönsterskydd utomlands för en hemlig vapendel. Företaget skickar ändå in ansökan i Tyskland.|Regeln gäller även annan skyddsrätt än patent.|ge n av
 3 Ett bolag skickar en ansökan om patent till ett annat land samma dag som det ber om regeringens godkännande. Uppfinningen är hemlig, och något beslut finns inte än.|Godkännandet måste finnas när ansökan görs.|n vh ge
 3 En forskare låter sin bror i Norge söka patent där på forskarens hemliga svenska försvarsuppfinning. De är överens om planen. Regeringen har inte godkänt det.|De söker tillsammans patent i en annan stat utan godkännande.|ge n av
-2 En ingenjör har gjort en hemlig svensk uppfinning för ubåtar. Hen mejlar en patentbyrå i Japan och ber den lämna in ansökan där direkt.|Patent får inte sökas utomlands utan tillåtelse.|vh ge n
+2 En ingenjör har gjort en hemlig svensk uppfinning för ubåtar. Hen frågar inte regeringen utan mejlar en patentbyrå i Japan. Byrån lämnar in ansökan där samma vecka på hens uppdrag.|Patent får inte sökas utomlands utan tillåtelse.|vh ge n
 i2 En uppfinnare söker patent i Japan på en ny cykelhjälm. Ingen myndighet har sagt att uppfinningen ska vara hemlig.|Kravet gäller försvarsuppfinningar som ska hållas hemliga.|Hjälmen är ingen hemlig försvarsuppfinning.|ge vh
 ? 2 Vad krävs för brottet?|+Uppfinningen är en svensk försvarsuppfinning|+Den ska hållas hemlig|+Ansökan gäller en annan stat|+Regeringen har inte godkänt ansökan|-Uppfinningen har redan sålts // Det krävs inte.|-Patentet har beviljats // Det räcker med ansökan.
 ? 3 Vad krävs för att regeringen ska få godkänna ansökan?|+Att uppfinningen hålls hemlig även i den andra staten|-Att uppfinnaren betalar en avgift till försvaret // Något sådant villkor finns inte.|-Att uppfinningen först har sålts till Försvarsmakten // Något sådant villkor finns inte.|-Att den andra staten är med i EU // Något sådant villkor finns inte.

@@ -59,7 +59,7 @@ i2 En man får en väska av en bekant som han ska lämna till en släkting i Sve
 ! Det är straffbart att föra in narkotika, och syftet att sälja höjer straffet.
 2 En man för in 90 gram amfetamin från Polen. I bilen finns en våg, hundra små påsar och en lista med kunder. Utgå från att brottet inte är grovt.|Föremålen visar att narkotikan är avsedd att säljas.|na rn gn
 2 En kvinna tar hem 300 gram cannabis från Danmark. I hennes telefon har hon redan lovat bort allt till åtta köpare med priser.|Hon har bestämt att sälja narkotikan innan den förs in.|na gn sm
-2 Två vänner reser till Tyskland och köper 60 gram ecstasy för en festival. De tänker sälja tabletterna där för att betala resan. Utgå från att brottet inte är grovt.|Syftet är försäljning. Det spelar ingen roll att de bara vill täcka sina kostnader.|na rn bg
+2 Två vänner köper 60 gram ecstasy i Tyskland och tar med sig tabletterna hem till Sverige. De tänker sälja dem på en festival för att betala resan. Utgå från att brottet inte är grovt.|Syftet är försäljning. Det spelar ingen roll att de bara vill täcka sina kostnader.|na rn bg
 2 En man för in 250 gram cannabis åt en vän som ska sälja den i sin butik. Mannen vet om planen men ska inte sälja något själv. Utgå från att brottet inte är grovt.|Det avgörande är att narkotikan är avsedd att säljas, även om någon annan ska göra det.|na rn n
 2 En kvinna tar med 80 gram amfetamin från Riga. På köksbordet hemma ligger redan tomma påsar och en lista på fem personer som har beställt.|Narkotikan ska säljas vidare.|na rn gn
 i2 En forskare vid ett sjukhus för in ett narkotiskt ämne. Hen har tillstånd för införseln och anmäler varan i tullen.|Införseln är tillåten och anmäld.|Det finns tillstånd, och inget ska säljas.|na sm
@@ -126,7 +126,7 @@ i2 En samlare tar in sju pistoler från en auktion i Österrike. Samlaren har li
 = yv|6 a § fjärde stycket
 ! Gärningen är vapensmuggling av allra allvarligaste slag.
 2 Tullen hittar 40 pistoler i en lastbil från Turkiet. De är inslagna var för sig och märkta med namn på olika gäng i Sverige. Frågan gäller föraren, som vet vad lasten är.|Det är ett stort antal vapen.|gv va vb
-2 Fyra personer tar in tolv automatkarbiner från västra Balkan i en husbil. De vet att vapnen ska användas i gängkonflikter.|Det är flera vapen av särskilt farlig beskaffenhet.|gv va ye
+2 Fyra personer tar in åttio automatkarbiner från västra Balkan i en husbil. De vet att vapnen ska användas i gängkonflikter.|Det är ett mycket stort antal vapen av särskilt farlig beskaffenhet.|gv va ye
 2 En kvinna har byggt upp en kedja som tar in omgjorda startvapen. Under ett och samma uppdrag förs 150 skjutklara vapen in i landet.|Antalet vapen är mycket stort.|gv rv gs
 2 En man kör in 25 kulsprutepistoler och ljuddämpare i en hästtransport. Han har fått en lista på tre kriminella grupper som ska ha dem.|Det är många mycket farliga vapen till kriminella.|gv va vb
 i2 Försvarsmakten köper 500 automatkarbiner av en fabrik i Tyskland. Leveransen är anmäld, och alla tillstånd finns.|Införseln är tillåten och sker i laglig ordning.|Det finns tillstånd för införseln.|gv va

@@ -44,10 +44,10 @@ i2 En person köper rådjurskött av en granne som brukar jaga lagligt. Priset �
 ? 1 Hur skiljer man jakthäleri från vanligt häleri?|+Det gäller vilt från jaktbrott|-Det gäller bara vapen // Det gäller vilt.|-Det gäller bara tamdjur // Det gäller vilt.|-Det gäller bara levande djur // Även kött och skinn från viltet omfattas.
 = jg|44 och 46 §§
 ! Befattningen med viltet är allvarlig.
-2 En man köper fyra uppstoppade örnar. Säljaren berättar att han har skjutit dem olovligen. Mannen vill sälja dem till samlare. Utgå från att miljöbalken inte är tillämplig.|Örnar är särskilt skyddsvärda.|jh gj n
+2 En man köper under två år trettio uppstoppade örnar. Säljaren berättar att han har skjutit dem olovligen. Mannen säljer dem vidare till samlare. Utgå från att miljöbalken inte är tillämplig.|Örnar är särskilt skyddsvärda, och köpen sker i stor omfattning.|jh gj n
 2 En slakteriägare tar varje vecka emot älgar från ett jaktlag som hen vet jagar olovligen. Det pågår i tre år.|Befattningen sker vanemässigt och i stor omfattning.|jh gj n
-3 En konservator tar emot en varg som en kund har skjutit utan tillstånd. Hen vet om det och gör en matta av den. Utgå från att miljöbalken inte är tillämplig.|Vargen är skyddsvärd. En enda gång kan räcka.|jh n gj
-3 En köpare på genomresa hämtar tjugo hjortar i en kylbil utan papper. Priset är en tiondel av det vanliga. Hen förstår att de är skjutna olovligen.|Mängden gör brottet grovt.|jh HA n
+3 En konservator tar emot sex vargar från en flock som en kund har skjutit utan tillstånd. Hen vet om det och gör mattor av dem. Utgå från att miljöbalken inte är tillämplig.|Vargar är särskilt skyddsvärda, och det gäller flera djur.|jh n gj
+3 En köpare på genomresa hämtar varje vecka under en höst tjugo hjortar i en kylbil utan papper. Priset är en tiondel av det vanliga. Hen förstår att de är skjutna olovligen.|Mängden och upprepningen gör brottet grovt.|jh HA n
 2 En grossist betalar två tjuvskyttar för 60 rådjur i månaden. Köttet säljs med falska etiketter till restauranger i tre år.|Det är yrkesmässigt, stort och systematiskt.|jh gj n
 i2 Ett museum tar emot en död björn från Polismyndigheten enligt reglerna. Djuret har dödats genom jaktbrott.|Museet har rätt att ta hand om djuret.|Befattningen är inte obehörig.|jh gj
 ? 2 Vilka omständigheter har särskild betydelse?|+Viltet är hotat eller sällsynt|+Det sker vanemässigt eller i större omfattning|-Viltet har frysts in // Det saknar betydelse.|-Köparen betalar kontant // Det räknas inte upp i lagen.
@@ -56,7 +56,7 @@ i2 Ett museum tar emot en död björn från Polismyndigheten enligt reglerna. Dj
 ! Jaktlagens krav på hänsyn har inte följts.
 1 En man vet att han inte får göra det men skrämmer bort älgar från grannens mark med en visselpipa så att de ska gå in på hans egen.|Det är förbjudet att utan lov driva vilt från annans jaktområde.|jb n TV
 2 En jägare träffar en älg i benet. Älgen springer in på grannens jaktområde. Jägaren ringer ingen.|Den som har jakträtten eller marken ska underrättas.|jb DJ n
-2 En skidåkare jagar runt en grupp renkalvar av vilt slag med sin hund lös för att få en rolig film. Det är ingen jakt. Viltet springer tills det är utmattat.|Viltet får inte ofredas eller förföljas.|DJ jb n
+2 En skidåkare jagar runt en grupp rådjurskid med sin hund lös för att få en rolig film. Det är ingen jakt. Viltet springer tills det är utmattat.|Viltet får inte ofredas eller förföljas.|DJ jb n
 3 En jägare ser att en gård ligger i skottlinjen men skjuter ändå mot ett vildsvin. Ingen skadas. Hen har rätt att jaga där.|Jakten ska ske så att människor och egendom inte utsätts för fara.|jb VB n
 2 En jägare skadar ett rådjur på kvällen och går hem för att sova. Hen säger till sin fru att det får vara till i morgon.|Skadat vilt måste spåras och avlivas snabbt.|jb n TV
 i2 En bonde skrämmer bort vildsvin från sin egen potatisåker. Skadorna kan inte hindras på något annat bra sätt.|Markinnehavaren får vidta lämpliga åtgärder mot skador.|Åtgärden är tillåten.|jb DJ
@@ -70,15 +70,15 @@ i2 En bonde skrämmer bort vildsvin från sin egen potatisåker. Skadorna kan in
 2 En turist antar att allt fiske är fritt. Hen fiskar i en älv där någon annan har fiskerätten. Hen går förbi två skyltar utan att läsa dem.|Oaktsamhet räcker.|n ff jo
 3 En man har köpt fiskekort för spöfiske. Han lägger i stället ut långa nät i sjön. Kortet ger ingen rätt till det.|Nätfisket sker utan lov.|n BE ff
 i2 En kvinna fiskar med spö från stranden vid en stor öppen kust där handredskapsfiske är fritt.|Det behövs inget lov där.|Ingen annans rätt kränks.|ff jo
-i2 En 15-åring metar tio minuter i en privat damm utan lov och får ingen fisk. Ägaren blir arg och ringer polisen.|I ringa fall döms inte till ansvar.|Fallet är ringa.|ff ST
+i2 En 15-åring metar tio minuter i en privat damm utan lov och får ingen fisk. Ägaren blir arg och ringer polisen. Utgå från att fallet är ringa.|I ringa fall döms inte till ansvar.|Fallet är ringa.|ff ST
 ? 1 Vilket lov behövs oftast i en privat sjö?|+Lov från den som har fiskerätten, till exempel ett fiskekort|-Lov från länsstyrelsen // Det är fiskerättsägaren som ger lov.|-Lov från den som bor närmast // Det är fiskerättsägaren som ger lov.|-Inget lov // Enskild fiskerätt kräver lov.
 ? 2 Vilken skuld krävs?|+Uppsåt eller oaktsamhet|-Bara uppsåt // Även oaktsamhet räcker.|-Bara grov oaktsamhet // Vanlig oaktsamhet räcker.|-Ingen, det räcker att regeln har brutits // Uppsåt eller oaktsamhet krävs.
 = ff|40 §
 ! En fiskeregel har överträtts.
 1 En man har fiskerätt i en å. Han vet att laxen är fredad just nu men fiskar lax ändå. Utgå från att brottet inte är grovt.|Fredningstiden följer av fiskeföreskrifter.|of jb n
-2 En fiskare behåller små torskar som enligt EU-reglerna inte får säljas som människoföda och fiskas riktat. Hen har läst reglerna. Utgå från att brottet inte är grovt.|EU:s regler om fångst ombord har överträtts med uppsåt.|of hn n
+2 En yrkesfiskare behåller torsk ombord trots att EU:s regler förbjuder det. Hen har läst reglerna. Utgå från att brottet inte är grovt.|EU:s regler om fångst ombord har överträtts med uppsåt.|of hn n
 2 En yrkesfiskare ska rapportera sin fångst. Hen skriver medvetet 200 kilo i stället för 900. Utgå från att brottet inte är grovt.|Även uppgiftsskyldigheten i EU:s regler omfattas.|hn OF n
-3 En person har tagit upp nio kräftor som är under minimimåttet. Hen mäter dem aldrig trots att det finns en mätsticka i båten. Kräftorna väger tillsammans ett halvt kilo.|Oaktsamhet räcker för brott mot fiskeföreskrifter.|n of gf
+3 En person har tagit upp sextio kräftor som är under minimimåttet. Hen mäter dem aldrig trots att det finns en mätsticka i båten. Kräftorna väger tillsammans drygt två kilo.|Oaktsamhet räcker för brott mot fiskeföreskrifter.|n of gf
 2 En kvinna fiskar gös med tre spön i en sjö där föreskriften tillåter ett. Hon har läst skylten. Utgå från att brottet inte är grovt.|Hon använder fler redskap än reglerna tillåter.|of jb n
 i2 En fiskare får upp en fredad fisk av misstag. Hen släpper genast tillbaka den levande.|Fiskaren gör det som reglerna kräver.|Fångsten behålls inte.|of jb
 ? 2 Vilka regler kan brottet gälla?|+Fredningstider|+Minsta mått på fisk|+EU-regler om att rapportera fångst|-Kravet på lov från fiskerättsägaren // Det är olovligt fiske.|-Regler om priset på fiskekort // Det är ingen fiskeföreskrift.
@@ -87,11 +87,11 @@ i2 En fiskare får upp en fredad fisk av misstag. Hen släpper genast tillbaka d
 ! Fisket är förbjudet och allvarligt.
 2 Ett fiskelag vet att området är stängt men tar upp tio ton fisk i ett område där allt fiske är förbjudet. Det gör så varje månad i ett år.|Omfattningen och upprepningen talar för grovt brott.|ff of n
 2 En yrkesfiskare har två loggböcker. I den ena står de verkliga fångsterna. Den andra är för myndigheten. Det gäller mycket stora värden.|Brottet är planerat och gäller stora värden.|ff BO n
-3 En man säljer hundratals humrar som han har fångat under förbjuden tid. Han har dolda redskap och tar betalt i kontanter.|Fisket är systematiskt och sker för vinst.|ff hn n
+3 En man säljer 900 humrar för 400 000 kronor. Han har fångat dem under förbjuden tid två år i rad. Han har dolda redskap och tar betalt i kontanter.|Fisket är systematiskt och sker för vinst.|ff hn n
 3 En grupp tömmer ett skyddat vatten på utrotningsnära ålar för att sälja dem utomlands. Frågan gäller fisket.|Arten är skyddsvärd, och fisket är organiserat.|of SU n
 2 Ett rederi trålar varje natt med släckt sändare i ett stängt område för torsk. På fem månader säljs 80 ton svart.|Det är planerat och i mycket stor skala.|ff of n
 i2 En yrkesfiskare fångar stora mängder sill inom sin kvot och rapporterar allt. Det är 300 ton på en vecka, och han tjänar mycket pengar.|Fisket är tillåtet.|Stora mängder är inte brottsligt när reglerna följs.|ff of
-? 2 Vad kan tala för att brottet är grovt?|+Att det sker i stor omfattning|+Att det är planerat och ger vinst|-Att fisken är liten till växten // Det räcker inte ensamt.|-Att fisket sker med spö // Det talar inte för grovt brott.
+? 2 Vad kan tala för att brottet är grovt?|+Att det sker i stor omfattning|+Att det gäller särskilt skyddsvärda bestånd|-Att fisken är liten till växten // Det räcker inte ensamt.|-Att fisket sker med spö // Det talar inte för grovt brott.
 ? 1 Vilket straff har brottet?|+Fängelse i högst två år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst ett år // Det gäller när brottet inte är grovt.|-Fängelse i högst sex år // Maxstraffet är lägre.
 ## lagen om EU:s förordningar om den gemensamma fiskeripolitiken
 = hn|11 och 12 §§

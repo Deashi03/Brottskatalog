@@ -543,7 +543,7 @@ i2 En tågpassagerare ser en liten försening och rapporterar inget. Hen blir ar
 ! Förbudet mot eldning eller en annan skyldighet i lagen har inte följts.
 1 Kommunen har förbjudit eldning utomhus. En man vet det men bränner ett stort berg av löv i sin trädgård, trots torka och blåst. Ingen brand sprider sig.|Eldningsförbudet överträds.|AV MO n
 2 Kommunen har infört eldningsförbud. En familj tänder en stor lägereld i en torr skog och säger att den inte visste om förbudet, fast det stod på skyltar. Ingen brand sprider sig.|Oaktsamhet räcker.|n AV OO
-3 Ett hotell får frågor om brandskyddet från räddningstjänsten. Chefen svarar att larmet fungerar, fast hen vet att det är trasigt. Utgå från att inget brott i brottsbalken är begånget.|Oriktiga uppgifter i tillsynen är straffbara i samma paragraf.|OF FF n
+3 Ett hotell får frågor om brandskyddet från räddningstjänsten. Chefen svarar att larmet fungerar, fast hen vet att det är trasigt. Lagen om skydd mot olyckor kräver att svaren är riktiga. Utgå från att inget brott i brottsbalken är begånget.|Oriktiga uppgifter i tillsynen är straffbara i samma paragraf.|OF FF n
 2 Länsstyrelsen har förbjudit eldning i skogen. Två kompisar vet det men grillar korv över öppen eld bland torrt gräs. Ingen brand sprider sig.|Förbudet gäller även små eldar.|AV MO n
 i2 En familj grillar på en fast grillplats där kommunens eldningsförbud har ett tydligt undantag.|Platsen är undantagen.|Förbudet överträds inte.|AV MO
 i2 En kvinna tänder en brasa i sin kamin under ett eldningsförbud för eldning utomhus.|Förbudet gäller utomhus.|Kaminen är inomhus.|AV MO

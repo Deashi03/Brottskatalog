@@ -94,7 +94,7 @@ i2 En kvinna har sin hund i koppel på en fjälled nära renar. Hunden är lugn.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst ett år // Skalan är bara böter.|-Fängelse i högst två år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
 = rs|17–20 och 95 §§
 ! En medlem i en sameby bryter mot reglerna om virke eller renräkning.
-2 En medlem i en sameby hugger växande tallar till sitt förråd på betesområdet. Hen vet att samebyn ska anvisa vilka träd som får tas men har inte frågat. Utgå från att inget brott i brottsbalken är begånget.|Växande barrträd får bara tas efter anvisning.|AK sa n
+2 En medlem i en sameby hugger växande tallar till sitt förråd på betesområdet. Hen vet att markägaren ska anvisa vilka träd som får tas men har inte frågat. Utgå från att inget brott i brottsbalken är begånget.|Växande barrträd får bara tas efter anvisning.|AK sa n
 2 Vid renräkningen säger en medlem i en sameby att hen har 180 renar. Hen vet att det är 320. Utgå från att inget brott i brottsbalken är begånget.|Uppgiften är falsk.|ro OF n
 3 Renlängden ska skrivas. En renägare i samebyn orkar inte leta upp flocken utan höftar till med en siffra som visar sig vara fel. Utgå från att inget brott i brottsbalken är begånget.|Oaktsamhet räcker.|n ro OI
 2 En medlem i en sameby hugger virke till försäljning, fast hen vet att rätten bara gäller eget behov. Utgå från att inget brott i brottsbalken är begånget.|Virket får bara tas för de ändamål som lagen anger.|AK sa n

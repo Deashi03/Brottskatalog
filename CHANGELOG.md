@@ -9,7 +9,7 @@
 - **Straffskalefrågor** hämtar felaktiga alternativ ur andra lagar när den egna lagen har för få straffskalor.
 - **Väljaren** visar brottsbalken först och sedan övriga lagar i bokstavsordning.
 - **Oberoende granskning, omgång ett.** Granskaren besvarade de första 338 frågorna blint. 329 svar stämde med facit och 9 avvek, men 126 frågor fick anmärkningar. Anmärkningarna är prövade mot lagtexten. Därefter är samtliga 5 681 frågor genomgångna efter samma måttstock: situationen anger vad personen vet, graden framgår av fakta i stället för av omdömen, och orimliga svarsalternativ är bytta mot sådana som går att ta fel på.
-- **Oberoende granskning, omgång två** pågår med två granskare. Den ena har besvarat F0001–F1356 (2 avvikelser, 34 anmärkningar) och den andra F0001–F0252 (2 avvikelser, 50 anmärkningar). De är prövade mot lagtexten och ungefär 75 frågor är ändrade. Straffskalorna på korten för 18 kap. 2 § och 19 kap. 11 § brottsbalken anger nu också den övre gränsen för grundbrottet.
+- **Oberoende granskning, omgång två** pågår med två granskare. Den ena har besvarat alla 5 681 frågor: 2 avvikelser i F0001–F1356 och 10 i F1357–F5681. Den andra har hittills besvarat F0001–F0252 (2 avvikelser, 50 anmärkningar). Svaren är prövade mot lagtexten, och ungefär 155 frågor är ändrade. Två svar är kvar trots avvikelse, eftersom de följer Högsta domstolen (NJA 2004 s. 510 och NJA 2022 s. 287). Straffskalorna på korten för 18 kap. 2 § och 19 kap. 11 § brottsbalken anger nu också den övre gränsen för grundbrottet.
 - **Korta situationer.** Frågor med svaret Inget brott var ofta mycket kortare än de andra och gick att gissa på längden. De 482 kortaste har fått fler uppgifter.
 - `scripts/granskning.mjs --lagvis` kan dela upp frågorna i flera filer.
 

@@ -108,7 +108,7 @@ i2 En anställd provkör firmans bil med saluvagnsskylten på firmans uppdrag. D
 ? 2 Vilken skuld krävs?|+Uppsåt eller oaktsamhet|-Bara uppsåt // Även oaktsamhet räcker.|-Bara grov oaktsamhet // Vanlig oaktsamhet räcker.|-Ingen, det räcker att regeln har brutits // Uppsåt eller oaktsamhet krävs.
 = fr|12 kap. 4 §
 ! En oriktig uppgift har lämnats i en ansökan eller anmälan.
-1 En man anmäler att hans bil är avställd sedan en månad för att slippa skatt. Han kör den varje dag. Utgå från att brottsbalken inte är tillämplig.|Anmälan innehåller en oriktig uppgift.|sk ou n
+1 En man skriver till registret att hans bil har förts ut ur landet för gott. Han vet att den står i hans garage. Utgå från att brottsbalken inte är tillämplig.|Anmälan innehåller en oriktig uppgift.|sk ou n
 2 En kvinna anmäler ett ägarbyte och skriver fel datum för att slippa en parkeringsbot. Utgå från att brottsbalken inte är tillämplig.|Datumet är en oriktig uppgift i en anmälan.|ou sa n
 2 En person anmäler sin avlidna farmor som ny ägare till en bil. Hen har inte tänkt på att dödsboet måste kontaktas men vet att farmodern är död. Utgå från att brottsbalken inte är tillämplig.|Uppgiften om den nya ägaren är oriktig.|ou ID n
 2 En bilfirma ansöker om registreringsbevis och anger fel chassinummer eftersom ingen kontrollerar papperen. Utgå från att brottsbalken inte är tillämplig.|Oaktsamhet räcker.|n ou UR

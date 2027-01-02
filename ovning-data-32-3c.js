@@ -611,8 +611,8 @@ i2 En man ärver ett vanligt hus efter sin far. Han anmäler inget till fideikom
 2 En bonde får bara släppa ut femton kor på gemensam betesmark. Hen släpper medvetet ut sextio. Gården kan inte föda så många på vintern.|Det finns en gräns för hur många djur man får släppa ut.|EF DJ n
 2 I ett område är det förbjudet att låta getter beta på ohägnad mark för att den nya skogen ska växa. En man släpper ut sina getter där med avsikt.|Betesförbudet har överträtts med uppsåt.|SG n DJ
 3 Efter en betesreglering måste marken vara inhägnad för att få användas till bete. En kvinna vet det men låter sina kor beta där utan stängsel.|Kravet på stängsel gäller även på den egna marken.|n EF AK
-i2 En bondes kor går sönder ett stängsel på natten och betar hos grannen. Bonden hämtar dem genast.|Det krävs uppsåt.|Bonden släppte inte ut dem med avsikt.|EF SG
+i2 En bondes kor går sönder ett stängsel på natten och betar hos grannen. Stängslet var helt och kontrollerat samma dag. Bonden hämtar dem genast.|Bonden har varken haft uppsåt eller varit försumlig.|Bonden släppte inte ut dem med avsikt.|EF SG
 i2 En bonde låter sina kor beta på den egna inhägnade åkern. Grannen är arg över ljudet och har bett bonden att flytta djuren.|Betet är tillåtet.|Marken är inhägnad.|DJ EF
 ? 2 Vad handlar lagen om ägofred om?|+Betande djur och stängsel|-Jakt på vilda djur // Lagen gäller bete och stängsel.|-Köp av jordbruksmark // Lagen gäller bete och stängsel.|-Vård av sjuka djur // Lagen gäller bete och stängsel.
-? 1 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen, det räcker att regeln har brutits // Brottet kräver uppsåt.
+? 1 Vilken skuld krävs när någon med betande djur bryter mot den tillåtna betesmängden?|+Uppsåt|-Oaktsamhet // Den räcker inte för just det brottet.|-Grov oaktsamhet // Den räcker inte för just det brottet.|-Ingen, det räcker att regeln har brutits // Brottet kräver uppsåt.
 `,'ovning-data-32-3c');

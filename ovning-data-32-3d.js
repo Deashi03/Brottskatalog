@@ -271,7 +271,7 @@ i2 En besökare läser tydlig information och klickar ja till kakor. Sajten spar
 ! Det kommunala bolaget letar efter eller straffar en källa.
 2 Ett kommunalt bussbolag läser i tidningen om trasiga bussar. VD frågar alla chaufförer vem som har pratat med journalisten.|Även kommunala bolag är förbjudna att leta efter källan.|te ml n
 2 En anställd på ett kommunalt vattenbolag berättar i tv om gamla rör. Bolaget ger hen sparken för det.|Den anställda straffas för att ha lämnat uppgifter.|ye ml n
-3 VD för ett kommunalt bolag ber en journalist att i förtroende säga vem källan är. Journalisten vägrar.|Redan försöket att få veta namnet är efterforskning.|n ml te
+3 En tidning skriver om fusk i ett kommunalt bolag. Uppgifterna kommer från en anställd i bolaget. VD:n ber journalisten att i förtroende säga vem av de anställda det är. Journalisten vägrar.|Redan försöket att få veta namnet är efterforskning.|n ml te
 i2 VD för ett kommunalt bolag säger upp en anställd som aldrig kommer till jobbet. Medier har ingen betydelse för beslutet.|Uppsägningen har ett annat skäl.|Den är inget straff för att ha lämnat uppgifter.|ml te
 i2 Ett kommunalt bolag bjuder in journalister och svarar öppet på kritik. Ingen frågar efter källan.|Bolaget letar inte efter någon.|Det är tillåtet att svara.|te ye
 ? 2 Varför gäller reglerna ett kommunalt bolag?|+För att kommunen bestämmer över bolaget och anställda ska kunna berätta om brister|-För att alla bolag tillhör kommunen // Det stämmer inte.|-För att bolaget är en tidning // Det krävs inte.|-För att bolaget är börsnoterat // Det krävs inte.
@@ -299,9 +299,9 @@ i2 En biograf släpper in en 16-åring på en film som är tillåten från 15 å
 ## lagen om pliktexemplar av dokument
 = pl|31, 32 och 35 §§
 ! Förteckningen eller materialet till pliktexemplaret saknas.
-2 Ett bolag ger ut spel på skiva och lämnar pliktexemplar till Kungliga biblioteket. Chefen struntar med flit i att skicka med den lösenkod som behövs för att använda skivan, trots att den ska lämnas.|Även sådant som behövs för att använda materialet ska lämnas.|lb up2 n
+2 Ett bolag har beställt spel på skiva från en fabrik i Sverige. Fabriken ska lämna pliktexemplar och ber om den lösenkod som behövs för att använda skivan. Bolagets chef vet att koden ska lämnas men vägrar att ge den till fabriken.|Beställaren ska ge tillverkaren det som behövs för pliktexemplaret.|lb up2 n
 2 Ett filmbolag lämnar filmer till Kungliga biblioteket. Chefen glömmer att föra den lista med registernummer som lagen kräver av den som ger ut filmer på skiva.|Förteckningen är ett krav.|BO lb n
-3 Ett förlag lämnar en skiva som pliktexemplar. Häftet som alltid säljs med skivan glöms bort.|Mindre tillbehör som följer med ska också lämnas.|n tu lb
+3 Ett förlag låter en svensk fabrik trycka en skiva. Fabriken ska lämna pliktexemplar. Förlaget får en påminnelse om att skicka häftet som alltid säljs med skivan till fabriken men slarvar bort den.|Beställaren ska ge tillverkaren även de tillbehör som hör till. Oaktsamhet räcker.|n tu lb
 i2 Ett förlag lämnar pliktexemplar med alla tillbehör. Tillbehören är en karta och en skiva med ljudfiler.|Allt material är lämnat.|Skyldigheten är uppfylld.|lb tu
 i2 En privatperson ger sin dagbok till ett släktarkiv men inte till Kungliga biblioteket.|Dagboken är inte utgiven för allmänheten.|Inget pliktexemplar krävs.|lb tu
 ? 1 Vad är ett pliktexemplar?|+Ett exemplar som måste lämnas till bland annat Kungliga biblioteket|-En bok som måste läsas i skolan // Ordet betyder något annat.|-Ett exemplar som författaren får gratis // Ordet betyder något annat.|-En bok som bara får läsas på biblioteket // Ordet betyder något annat.

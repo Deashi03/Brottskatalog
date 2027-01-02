@@ -25,8 +25,8 @@ window.BK_FRAGOR32(String.raw`
 = lf|28 a §
 ! Maten kan vara farlig, vilseleder köparen eller går inte att spåra.
 1 En korvfabrik vet att kylen har varit trasig i fyra dagar. Den säljer ändå korven. Köparna kan bli allvarligt sjuka.|Maten kan vara farlig för hälsan.|le FF n
-2 En butik säljer hästkött som ”oxfilé” för att få ut ett högre pris. Ägaren vet vad köttet är. Köttet är inte farligt. Frågan gäller livsmedelslagen.|Märkningen vilseleder köparen. Ingen fara behövs då.|BE le n
-2 En grossist har köpt ägg av okända säljare. Grossisten vet att papperen ska sparas men slänger dem, så ingen kan se var äggen kommer ifrån.|Mat ska kunna spåras.|BO le n
+2 En butikskedja säljer under ett år tolv ton hästkött som ”oxfilé” för att få ut ett högre pris. Ägaren vet vad köttet är. Köttet är inte farligt. Frågan gäller livsmedelslagen.|Märkningen vilseleder köparen. Ingen fara behövs då.|BE le n
+2 En grossist köper två miljoner ägg under ett år. Grossisten vet att papperen ska sparas men slänger alla, så ingen kan se var äggen kommer ifrån.|Mat ska kunna spåras.|BO le n
 3 En bagare glömmer att skriva på en kaka att den innehåller mandel. Ingen blir sjuk, men en allergiker hade kunnat bli det.|Det räcker att maten kan bli farlig. Oaktsamhet räcker.|n le FF
 2 En fiskhandlare säljer gamla musslor som luktar illa. Hen har sett att temperaturen var för hög.|Musslorna kan göra människor sjuka.|le FF n
 i2 En mamma bjuder sina gäster på en paj som är lite bränd. Hon säger att det är ett nytt recept. Ingen blir sjuk.|Pajen är inte farlig, och ingen vilseleds.|Maten är bara misslyckad.|le FF
@@ -82,7 +82,7 @@ i2 Ett barn har en vanlig nyckelpiga i en burk. Det fångade den på skolgården
 2 En firma tar in träpallar från ett drabbat land. Den vet att träet inte är behandlat mot en karantänskadegörare som finns där. Ingen insekt har hittats än, men risken är stor.|Det räcker att sättet kan innebära en risk för spridning.|vk vf n
 2 En gårdsägare vet att en karantänskadegörare finns i hens potatis. Hen gör ingenting för att stoppa den. Myndigheten är redan informerad.|Nödvändiga åtgärder måste göras.|va vk n
 3 En trädgårdsfirma kör jord från en drabbad plats till andra kunder. Den har inte frågat varför platsen är avspärrad. En karantänskadegörare på platsen kan följa med jorden.|I näringsverksamhet räcker vanlig oaktsamhet.|n vi va
-2 En handlare vet att det finns en karantänskadegörare i hens lager med krukväxter. Hen kör ändå ut växterna till tre marknader.|Skadegöraren kan spridas.|vk vf n
+2 En handlare får veta att en leverantör har haft en karantänskadegörare i sitt växthus. Hen undersöker inte krukväxterna därifrån utan kör ut dem till tre marknader.|Skadegöraren kan spridas.|vk vf n
 i2 En plantskola upptäcker en karantänskadegörare, anmäler den och spärrar av partiet enligt reglerna.|Plantskolan gör det som krävs.|Spridningen hindras.|va vk
 i2 En kvinna ger en frisk krukväxt från Sverige till sin granne. Hon har dragit upp växten själv och har inget intyg för den.|Det finns ingen risk för en karantänskadegörare.|Gåvan är tillåten.|vk vi
 ? 2 Måste en skadegörare ha spridits?|+Nej, risken räcker|-Ja, till minst tio träd // Det räcker att det finns en risk.|-Ja, till ett annat land // Det räcker att det finns en risk.|-Ja, och skogen måste ha dött // Det räcker att det finns en risk.
@@ -192,7 +192,7 @@ i2 En kock säger att köttet i restaurangen är ”bra”. En gäst håller int
 ? 2 Vad händer om felet beror på grov vårdslöshet?|+Straffet är böter|-Det är alltid fritt fram // Även grov vårdslöshet ger böter.|-Straffet är minst ett år // Straffet är böter.|-Slakteriet döms i stället // Det är klassificeraren som gör fel.
 = kj|9 och 13 §§
 ! Journalen eller redogörelsen saknas eller är fel.
-2 En klassificerare ska skicka en redogörelse till Jordbruksverket varje månad enligt föreskrifterna. Hen vet det men skickar ingen på ett halvår.|Skyldigheten att lämna uppgifter har inte följts.|kk ku n
+2 Ett kontrollslakteri ska enligt föreskrifterna regelbundet skicka en redogörelse till Jordbruksverket. Chefen vet det men skickar ingen på ett halvår.|Skyldigheten att lämna uppgifter har inte följts.|kk ku n
 2 En klassificerare skriver med flit 300 djur i journalen i stället för 420. Det gör det svårare att bevisa vad som har hänt. Utgå från att inget brott i brottsbalken är begånget.|Anteckningen är falsk och innebär fara i bevishänseende.|OI kk n
 3 En klassificerare fyller i hela veckans journal ur minnet på fredagen, utan papper. Hen vet att siffrorna ofta blir fel. De blir fel och kan vilseleda. Utgå från att inget brott i brottsbalken är begånget.|Även grov oaktsamhet är straffbar och ger böter.|n kk BO
 2 En klassificerare har tappat bort journalen för i vår och bryr sig inte om att föra en ny, trots att det krävs.|Journalen är obligatorisk.|kk ku n

@@ -217,7 +217,7 @@ i2 En organisation skickar 40 sändningar med mediciner som nödhjälp till ett 
 ## lagen om frysning av tillgångar
 = fb|3–5 och 19 §§
 ! Ett svenskt frysningsbeslut bryts.
-2 En svensk domstol har fryst en mans tillgångar efter en dom för terroristbrott. Han säljer sin båt för 90 000 kronor ändå. Utgå från att brottet varken är ringa eller grovt.|Han får inte förfoga över det som är fryst.|sb tf n
+2 En åklagare har beslutat att frysa tillgångarna för en man som är dömd för terroristbrott. Han säljer sin båt för 90 000 kronor ändå. Utgå från att brottet varken är ringa eller grovt.|Han får inte förfoga över det som är fryst.|sb tf n
 2 En arbetsgivare vet att en anställds tillgångar är frysta enligt frysningslagen. Hen betalar ändå 50 000 kronor svart till den anställde. Utgå från att brottet varken är ringa eller grovt.|Ingen får ge tillgångar till den som beslutet gäller.|sb SB n
 3 En svåger får ett brev om att en mans tillgångar är frysta enligt frysningslagen. Svågern lägger brevet olästt och ger mannen en bil. Utgå från att brottet varken är ringa eller grovt.|Att strunta i brevet är grovt oaktsamt.|n sb tf
 i2 En organisation ger mat till en familj vars tillgångar är frysta enligt frysningslagen.|Stöd till grundläggande behov är undantaget.|Det är inget brott.|fr sb
@@ -228,7 +228,7 @@ i2 En man får tillbaka kontrollen över sina pengar när frysningsbeslutet har 
 ! Brottet mot frysningsbeslutet är uppsåtligt och grovt.
 2 En man vet att hans pengar är frysta enligt frysningslagen. Han flyttar 12 miljoner kronor till ett hemligt konto utomlands.|Värdet är mycket stort och han handlar med uppsåt.|fb sg n
 2 En kvinna skapar fem skenbolag för att ge stora summor till en person vars tillgångar är frysta enligt frysningslagen.|Planeringen och summorna gör brottet grovt.|fb PT n
-3 En man vars tillgångar är frysta enligt frysningslagen betalar 200 000 kronor för sprängmedel till en terrorattack. Frågan gäller frysningsbeslutet.|Syftet gör gärningen särskilt allvarlig.|fb fr n
+3 En man vars tillgångar är frysta enligt frysningslagen betalar 3 miljoner kronor för sprängmedel till en terrorattack. Frågan gäller frysningsbeslutet.|Syftet och beloppet gör gärningen särskilt allvarlig.|fb fr n
 3 En ekonom lurar banken med falska papper i två år så att en fryst förmögenhet på 30 miljoner kan användas. Hen vet om beslutet enligt frysningslagen. Frågan gäller beslutet.|Brottet är systematiskt och gäller mycket pengar.|fb sb n
 i2 En bank låser ett konto med 10 miljoner kronor enligt ett frysningsbeslut. Kunden är rasande och hotar att stämma banken.|Banken följer beslutet.|Inga pengar lämnas ut.|fb sb
 ? 2 Vilken skuld krävs för grovt brott?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker för normalfallet men inte för grovt brott.|-Ingen, det räcker att regeln har brutits // Brottet kräver uppsåt.
@@ -310,7 +310,7 @@ i2 Ett företag följer inte sina egna interna regler om raster. Företaget expo
 = kt|3–6 och 25 §§
 ! Krigsmateriel tillverkas, säljs eller förs ut med uppsåt utan tillstånd.
 2 En ingenjör bygger små robotar med sprängladdning i en fabrikshall. De är krigsmateriel. Hen vet att det krävs tillstånd men har inget. Utgå från att brottet varken är ringa eller grovt.|Tillverkning av krigsmateriel kräver tillstånd.|VB ku n
-2 En firma skickar 50 skyddsmasker för militären till ett annat land. De är krigsmateriel. Ägaren vet att det krävs utförseltillstånd men har inget. Inga sanktioner gäller. Utgå från att brottet varken är ringa eller grovt.|Krigsmateriel får inte föras ut utan tillstånd.|pt SU n
+2 En firma i Sverige säljer 50 skyddsmasker för militären till ett svenskt vaktbolag. De är krigsmateriel. Ägaren vet att det krävs tillstånd för att tillhandahålla dem men har inget. Utgå från att brottet varken är ringa eller grovt.|Att sälja krigsmateriel kräver tillstånd, även inom Sverige.|pt ko n
 3 En konsult i Sverige lär en utländsk armé via video hur den ska laga sina stridsvagnar. Hen vet att det är tekniskt bistånd som kräver tillstånd men har inget. Utgå från att brottet varken är ringa eller grovt.|Även tekniskt bistånd kan kräva tillstånd.|n kk ku
 i2 Ett företag säljer krigsmateriel till ett annat land med rätt tillstånd och följer villkoren.|Tillståndet finns.|Försäljningen är tillåten.|pt ku
 i2 En hobbybyggare limmar en modell av ett stridsflygplan i plast. Hen säljer den sedan till en samlare i Norge.|Modellen är ingen krigsmateriel.|Inget tillstånd krävs.|VB pt
@@ -320,7 +320,7 @@ i2 En hobbybyggare limmar en modell av ett stridsflygplan i plast. Hen säljer d
 ! Det uppsåtliga brottet med krigsmateriel är grovt.
 2 En direktör säljer med flit 3 000 raketgevär till en diktators armé. Hen har inget tillstånd och tjänar 50 miljoner kronor. Inga sanktioner gäller.|Mängden, farligheten och vinsten gör brottet grovt.|kt ku n
 2 En fabrik gör med flit tusentals granater utan tillstånd i fyra år och har falska bokföringar.|Verksamheten är stor och systematisk.|kt BO n
-3 En konstruktör ger med flit en annan stat hela ritningen till ett hemligt robotvapen. Hen vet att tillstånd krävs men har inget. Det sker en enda gång mot hög betalning. Frågan gäller lagen om krigsmateriel.|Även en enda gång kan vara mycket allvarlig.|kt pt n
+3 En konstruktör ger med flit en annan stat hela ritningen till ett hemligt robotvapen. Hen vet att tillstånd krävs men har inget. Hen får 40 miljoner kronor. Frågan gäller lagen om krigsmateriel.|Värdet är betydande, och materielen är mycket farlig.|kt pt n
 3 En mäklare i Sverige ordnar med flit ett helt krigsfartyg till en stat i krig, utan tillstånd. Fartyget finns i ett annat land. Inga sanktioner gäller.|Även materiel som finns utomlands omfattas, och affären är mycket stor.|kt ko n
 i2 Ett stort bolag exporterar krigsmateriel för miljarder med alla tillstånd. Köparna är flera länders försvar, och många protesterar.|Tillstånden finns.|Stora belopp är inget brott i sig.|kt ku
 ? 2 Vilken skuld krävs för grovt brott?|+Uppsåt|-Oaktsamhet // Den räcker inte.|-Grov oaktsamhet // Den räcker inte.|-Ingen, det räcker att regeln har brutits // Brottet kräver uppsåt.
@@ -425,7 +425,7 @@ i2 Två turister bråkar på en bar i ett land utan krig. De skriker åt varandr
 ! Krigsförbrytelsen är grov.
 2 En kapten låter under ett krig skjuta trettio krigsfångar mot en vägg. Frågan gäller fångarna och ingen folkgrupp ska förintas.|Många skyddade personer har dödats.|kf uk n
 2 En general har en plan att bomba sjukhus under ett krig. Två sjukhus förstörs och många patienter dör. Ingen folkgrupp ska förintas.|Det finns en plan, och följderna är mycket svåra.|kf ab n
-3 En vakt torterar en enda krigsfånge så att hen får livslånga skador. Det sker under ett krig.|Även en enda persons svåra lidande kan göra brottet grovt.|kf MI n
+3 Under ett krig torterar en vakt en krigsfånge varje dag i två månader. Det sker enligt en plan för hela lägret. Fången får livslånga skador.|Gärningen ingår i en plan. Även en enda persons svåra lidande har betydelse.|kf MI n
 3 En armé förgiftar en stor flod under ett krig för att skada civila. Naturen förstörs för lång tid. Ingen folkgrupp ska förintas.|Mycket allvarliga skador på miljön räknas också.|MJ kf n
 i2 En general i krig avbryter en attack eftersom civila finns i huset. Fiendens soldater i samma hus kommer därför undan.|Generalen skyddar civila.|Inget brott begås.|kf uk
 ? 2 Vad kan göra brottet grovt?|+Att det ingår i en plan|+Att det har orsakat död|-Att soldaten hade låg grad // Det saknar betydelse.|-Att konflikten var kort // Det saknar betydelse.

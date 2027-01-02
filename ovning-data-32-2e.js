@@ -55,7 +55,7 @@ i2 En person flyger en liten drönare över sin egen åker. Ingen annan är i n�
 2 En pilot tävlar med en vän om vem som kan flyga lägst över en full läktare. De vet att ett enda misstag kan döda många.|Det är ett medvetet och allvarligt risktagande.|vf gy n
 2 En man riktar sin tunga drönare mot fören på en ambulanshelikopter som ska landa. Han tycker att det är spännande att se om den viker undan.|Han visar uppenbar likgiltighet för andras liv.|vf SA n
 3 En flyginstruktör stänger av båda motorerna på låg höjd över en stad för att skrämma sin elev. Hen vet att planet kan störta mot husen.|Risken är stor och medveten och gäller många människor.|vf lf n
-3 En drönarpilot får tre varningar om att brandflyget är på väg. Hen fortsätter att filma i röken, och ett plan måste avbryta vattenbombningen.|Att fortsätta trots varningarna visar likgiltighet för andras liv.|lt vf n
+3 En drönarpilot får tre varningar om att brandflyget är på väg. Hen fortsätter att filma i röken på planens höjd. Ett plan med två piloter väjer i sista sekunden och måste avbryta vattenbombningen.|Att fortsätta trots varningarna visar likgiltighet för andras liv.|lt vf n
 2 En man flyger sin tunga drönare rakt in i landningsbanans ljus för att filma ett stort plan framifrån. Piloten får väja med 180 personer ombord.|Det är ett medvetet och mycket farligt risktagande.|vf gy n
 i2 En pilot får motorstopp utan egen skuld och nödlandar på en fotbollsplan. Spelarna hinner undan.|Piloten har varken uppsåt eller varit oaktsam.|Nödlandningen var nödvändig.|vf lf
 ? 2 Vad talar för att brottet är grovt?|+Ett medvetet och allvarligt risktagande|+Uppenbar likgiltighet för andras liv|-Att flygningen sker i mörker // Det räcker inte ensamt.|-Att piloten är ung // Åldern saknar betydelse.
@@ -128,7 +128,7 @@ i2 En helikopterpilot landar i ett område med landningsförbud för att rädda 
 2 En fotograf anlitas för att ta bilder från luften. Hen hyr ut sitt plan i strid med Transportstyrelsens föreskrifter om uthyrning och känner till reglerna.|Föreskrifterna om in- och uthyrning ska följas.|ul eu n
 2 Ett flygbolag är med om en allvarlig händelse i luften. Chefen vet att den måste rapporteras men bestämmer att det inte ska göras.|Händelser som omfattas ska rapporteras.|lt n ob
 3 En pilot sover bara tre timmar mellan två pass. Transportstyrelsens föreskrifter om vilotid kräver mer. Hen har inte räknat efter, och oaktsamheten är inte ringa.|Föreskrifter om vilotid gäller den som har uppgifter ombord.|n fa fy
-2 En kabinchef arbetar trots att hens behörighet gick ut förra månaden. Hen vet att Transportstyrelsens föreskrifter kräver en ny.|Kravet på giltig behörighet följs inte.|lf ob n
+2 En instruktör leder flygträning i en simulator på marken. Hens behörighet gick ut förra månaden. Hen vet att föreskrifterna kräver en giltig behörighet.|Kravet på giltig behörighet följs inte.|lf ob n
 i2 En pilot rapporterar en händelse i rätt tid, men myndighetens system tappar bort rapporten.|Piloten har fullgjort sin skyldighet.|Rapporten lämnades i rätt tid.|ob lt
 ? 2 Vad kan brottet gälla?|+Flygcertifikat som inte medförs|+Rapportering av händelser|+Transport av visst gods|-Landning på förbjuden plats // Det är ett annat brott.|-Flygning inom en zon där drönare är förbjudna // Det är ett annat brott.
 ? 3 Vilken skuld räcker inte för ansvar enligt förordningen?|+Ringa oaktsamhet|-Uppsåt // Den som har uppsåt kan dömas.|-Grov oaktsamhet // Grov oaktsamhet räcker.|-Oaktsamhet som inte är ringa // Sådan oaktsamhet räcker.
@@ -138,14 +138,14 @@ i2 En pilot rapporterar en händelse i rätt tid, men myndighetens system tappar
 2 Chefen på ett företag låter drönare släppa varor över gator. Hen vet att det strider mot EU:s regler om vad som får släppas från luftfartyg. Utgå från att det inte finns något strängare straffbud.|EU-regeln förbjuder att släppa farliga föremål.|fp SG n
 2 En förare av en stor drönare har inte med sig den handling som EU-förordningen kräver. Hen har inte läst reglerna, och oaktsamheten är inte ringa.|Oaktsamhet räcker.|n re fp
 3 Ett flygbolag tar ombord gods som inte får flygas enligt en EU-förordning. Chefen känner till förbudet. Utgå från att det inte finns något strängare straffbud.|Förbud för visst gods finns också i EU-reglerna.|SU ul n
-2 En man flyger en drönare på 200 meters höjd fast EU-reglerna tillåter 120 meter. Han har sett gränsen i appen.|EU-regeln om högsta höjd överträds.|vf ob n
+2 En man flyger en drönare på 200 meters höjd fast EU-reglerna tillåter 120 meter. Att flyga högre kräver tillstånd enligt EU-reglerna. Han har sett det i appen men har inget tillstånd.|EU-regeln om högsta höjd överträds.|vf ob n
 i2 Ett bolag flyger drönare med det tillstånd och den utrustning som EU-reglerna kräver.|Reglerna följs.|Ingen EU-regel har brutits.|lt fp
 ? 2 Hur skiljer sig brottet från de andra i luftfartsförordningen?|+Regeln som bryts finns i en EU-förordning|-Det gäller bara utlänningar // Det gäller alla.|-Det gäller bara stora flygplan // Även drönare omfattas.|-Det har fängelse i skalan // Skalan är bara böter.
 ? 2 När döms det inte till ansvar?|+När oaktsamheten är ringa|+När det finns straff i annan lag|-När flygningen är kort // Det saknar betydelse.|-När piloten har flugit utan olyckor tidigare // Det saknar betydelse.
 ## förordningen om luftfartygsregistret
 = re|39 §
 ! Registret ska ha rätt uppgifter.
-2 En man söker registrering för ett flygplan. Han skriver att han äger det fast det är hans chefs. Utgå från att inget strängare straffbud gäller.|Uppgiften är oriktig.|ob fr2 n
+2 En man flyttar ett registrerat flygplan till ett utländskt register. Han vet att det ska anmälas till det svenska registret men låter bli eftersom han tycker att det är krångligt.|Ändringen skulle ha anmälts.|ob fr2 n
 2 En ägare skrotar sitt registrerade flygplan. Hen vet att det måste anmälas till registret men låter bli.|Anmälningsskyldigheten har inte fullgjorts.|bt n lf
 2 En ägare får ett föreläggande enligt 24 § att komplettera uppgifter i luftfartygsregistret. Hen svarar inte.|Det är straffbart att inte följa föreläggandet.|OB fa n
 3 Två vänner äger ett registrerat plan. Den ena säljer sin del till den andra. Förordningen kräver att ändringen anmäls. De känner till det men bryr sig inte om att göra det.|Även ändringar mellan delägare kan behöva anmälas.|n BE ob
@@ -269,7 +269,7 @@ i2 En tunnelbaneförare använder en narkotikaklassad medicin enligt läkarens o
 1 En tunnelbaneförare kör i rusningstid med 1,3 promille. Tåget kommer fram utan problem.|En promille på minst 1,0 talar för grovt brott.|tf gr n
 2 En tunnelbaneförare är så påverkad av droger att hen öppnar dörrarna under färd. En resenär är nära att falla ut.|Körningen innebär en påtaglig fara.|tf FF n
 3 En tunnelbaneförare med 0,8 promille glömmer att bromsa och kör in i stoppbocken i hög fart. Ingen skadas.|Faran gör brottet grovt även under 1,0 promille.|tf jg n
-3 En tunnelbaneförare kan inte gå rakt och svarar sluddrigt i radion men kör ändå fem stationer. Inget prov hinner tas.|Avsevärd påverkan kan visas på andra sätt än med ett prov.|n tf ts
+3 En tunnelbaneförare har druckit. Hen ramlar två gånger på väg till hytten, svarar sluddrigt i radion och somnar vid en station men kör ändå vidare. Inget prov hinner tas.|Avsevärd påverkan kan visas på andra sätt än med ett prov.|n tf ts
 2 En tunnelbaneförare dricker sprit i hytten och har 1,7 promille. Hen hoppar över tre stationer med fullsatta vagnar.|Hen är mycket berusad med många resenärer ombord.|tf gr n
 i2 En nykter tunnelbaneförare bromsar hårt för att undvika en person på spåret. Flera resenärer faller.|Föraren är inte påverkad.|Det finns ingen alkohol eller något annat medel.|tf ts
 ? 2 Vilka omständigheter talar för grovt brott?|+Minst 1,0 promille|+Avsevärd påverkan|+Påtaglig fara|-Många resenärer på perrongen // Det räcker inte ensamt.|-Tåget är försenat // Det saknar betydelse.

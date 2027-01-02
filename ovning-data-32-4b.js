@@ -68,7 +68,7 @@ i2 En 17-åring svarar ärligt att hen inte vet om hen har en allergi. Handlägg
 = fo|5, 6, 45 och 52 §§
 ! Ägaren bryter med uppsåt mot ett beslut eller en skyldighet enligt förfogandelagen.
 2 Under krig beslutar staten att ta en bondes terrängbil enligt förfogandelagen. Bonden har läst beslutet men låser in den och säger att den är såld. Utgå från att brottet inte är grovt och att inget brott i brottsbalken är begånget.|Beslutet måste följas.|fg fa n
-2 Under krig måste ett företag enligt förfogandelagen uppge hur många generatorer det har. Ägaren vet det men vägrar att svara. Utgå från att brottet inte är grovt.|Uppgiftsskyldigheten måste fullgöras.|pl fa n
+2 Sverige är i krigsfara, och regeringen har beslutat att förfogandelagen ska tillämpas. Därför måste ett företag uppge hur många generatorer det har. Ägaren vet det men vägrar att svara. Utgå från att brottet inte är grovt.|Uppgiftsskyldigheten måste fullgöras.|pl fa n
 3 Under krig har en butik fått förbud enligt förfogandelagen att sälja sina filtar. Ägaren ger med flit bort tio till släkten. Utgå från att brottet inte är grovt och att inget brott i brottsbalken är begånget.|Även en gåva kan strida mot förbudet.|n rb fa
 i2 Under krig lämnar ett åkeri sin lastbil till staten enligt ett beslut. Åkeriet tycker att ersättningen är för låg och klagar skriftligt.|Beslutet följs.|Åkeriet gör sin skyldighet.|fg fa
 i2 En man säljer sin bil. Det är fred, och inget beslut gäller. En myndighet har sagt att den kanske vill använda sådana bilar om det blir krig.|Mannen får sälja sin egen bil.|Inget förbud finns.|fa OL
@@ -77,7 +77,7 @@ i2 En man säljer sin bil. Det är fred, och inget beslut gäller. En myndighet 
 = fg|52 § andra stycket
 ! Brottet mot förfogandelagen är grovt.
 2 Under krig gömmer en firma 200 lastbilar som staten har beslutat att ta enligt förfogandelagen. Den säljer dem utomlands för egen vinst. Utgå från att inget brott i brottsbalken är begånget.|Det gäller en betydande mängd och sker för vinst.|fo fa n
-2 Under krig har reservdelar till ett sjukhus belagts med förbud enligt förfogandelagen. En handlare säljer med flit de sista delarna till högstbjudande. Människor riskerar att dö. Utgå från att inget brott i brottsbalken är begånget.|Gärningen är särskilt farlig.|fo fa n
+2 Det är krigsfara, och regeringen har satt förfogandelagen i kraft. Reservdelar till ett sjukhus har belagts med förbud enligt förfogandelagen. En handlare säljer med flit de sista delarna till högstbjudande. Människor riskerar att dö. Utgå från att inget brott i brottsbalken är begånget.|Gärningen är särskilt farlig.|fo fa n
 3 Under krig lämnar en grossist med flit falska listor enligt förfogandelagen. Grossisten döljer 90 procent av all diesel i ett län för att sälja den dyrt. Utgå från att inget brott i brottsbalken är begånget.|Mängden är stor och syftet är vinst.|fo pl n
 2 En rederiägare får i krigstid ett beslut om att lämna sina färjor enligt förfogandelagen. Hen sänker tre av dem med flit, och en hel ö kan inte utrymmas.|Det sker med flit och får mycket allvarliga följder.|fo fa n
 i2 Under krig lämnar ett företag 300 fordon till staten enligt beslutet. Det förlorar flera kunder på grund av det och kräver ersättning.|Beslutet följs.|Den stora mängden är inget brott.|fo fa
@@ -86,7 +86,7 @@ i2 Under krig lämnar ett företag 300 fordon till staten enligt beslutet. Det f
 = fa|52 § tredje stycket
 ! Felet mot förfogandelagen beror på oaktsamhet.
 2 Under krig får ett företag ett brev om att det måste lämna uppgifter enligt förfogandelagen. Brevet hamnar i fel hög, och ingen svarar.|Företaget är oaktsamt.|fo fg n
-2 Under krig har en båt fått förbud enligt förfogandelagen att flyttas. Ägaren läser brevet slarvigt och flyttar båten till en annan hamn.|Ägaren borde ha läst noga.|fo fg n
+2 Det är krigsfara, och regeringen har satt förfogandelagen i kraft. Nu har en båt fått förbud enligt förfogandelagen att flyttas. Ägaren läser brevet slarvigt och flyttar båten till en annan hamn.|Ägaren borde ha läst noga.|fo fg n
 3 Under krig säljer en anställd en maskin som har fått förbud enligt förfogandelagen. Chefen hade glömt att berätta om förbudet för personalen. Frågan gäller chefen.|Chefen borde ha informerat de anställda.|n fo fg
 i2 Under krig följer ett företag noga ett beslut enligt förfogandelagen. En maskin förstörs ändå av en brand som ingen kunde hindra.|Företaget har inte varit oaktsamt.|Branden var inte dess fel.|fo fg
 i2 Under krig får en man aldrig något beslut om sin traktor enligt förfogandelagen. Han säljer den.|Inget beslut gäller för honom.|Han har inte varit oaktsam.|fo fg
@@ -96,7 +96,7 @@ i2 Under krig får en man aldrig något beslut om sin traktor enligt förfogande
 = rb|6, 25, 26 och 44 §§
 ! En regel om ransonering bryts med uppsåt.
 1 Det är krig och socker är ransonerat. En man köper med flit tio falska ransoneringsbevis för att få mer socker. Utgå från att brottet inte är grovt och att inget brott i brottsbalken är begånget.|Det är förbjudet att skaffa falska bevis.|FU rg n
-2 Det är krig och diesel är ransonerad. En kvinna säger att hon har tre traktorer för att få fler bevis, men hon har ingen. Utgå från att brottet inte är grovt och att inget brott i brottsbalken är begånget.|Hon lämnar en oriktig uppgift för att få ransoneringsbevis.|OF ra n
+2 Sverige har stor brist på diesel efter ett krig i ett annat land, och regeringen har ransonerat den. En kvinna säger att hon har tre traktorer för att få fler bevis, men hon har ingen. Utgå från att brottet inte är grovt och att inget brott i brottsbalken är begånget.|Hon lämnar en oriktig uppgift för att få ransoneringsbevis.|OF ra n
 3 Det är krig och smör är ransonerat. En handlare säljer med flit smör utan bevis till sina bästa kunder ”för att vara snäll”. Utgå från att brottet inte är grovt.|Ett vänligt motiv gör inte försäljningen tillåten.|n rr ra
 i2 Det är krig och kaffe är ransonerat. En kvinna köper kaffe med sina egna giltiga bevis.|Hon följer reglerna.|Köpet är tillåtet.|ra rr
 i2 Det är fred. En man köper 30 paket kaffe på rea. Hyllan blir tom, och andra kunder blir arga på honom.|Ingen ransonering gäller.|Han får köpa så mycket han vill.|ra po
@@ -106,7 +106,7 @@ i2 Det är fred. En man köper 30 paket kaffe på rea. Hyllan blir tom, och andr
 ! Brottet mot ransoneringen är grovt.
 2 Det är krig och bensin är ransonerad. En liga trycker tusentals falska ransoneringsbevis och säljer dem. Frågan gäller ransoneringslagen, och utgå från att inget brott i brottsbalken är begånget.|Omfattningen är stor och syftet är vinst.|rb UR n
 2 Det är krig och mjöl är ransonerat. En kvarn säljer med flit 80 ton utan bevis och tjänar flera miljoner kronor.|Mängden och vinsten är stor.|rb rr n
-3 Det är krig och ett livsviktigt läkemedel är ransonerat. En handlare säljer med flit hela lagret till en enda rik kund. Sjukhuset blir utan.|Gärningen är särskilt farlig även om det bara är en försäljning.|rb ra n
+3 Det är krigsfara, och regeringen har ransonerat ett livsviktigt läkemedel. En handlare säljer med flit hela lagret till en enda rik kund. Sjukhuset blir utan.|Gärningen är särskilt farlig även om det bara är en försäljning.|rb ra n
 2 Landet är i krig, och insulin är ransonerat. En grossist säljer 9 000 doser svart till högstbjudande medan sjuka blir utan.|Det är medvetet och hotar människors liv.|rb UR n
 i2 Det är krig och mjöl är ransonerat. En kvarn säljer 80 ton mot giltiga bevis. Köparna är sexton bagerier, och kvarnen sparar alla bevis.|Reglerna följs.|Den stora mängden är inget brott.|rb rr
 ? 2 Vad kan göra brottet grovt?|+Vinstsyfte|+Stor mängd|-Att kunden är ett företag // Det saknar betydelse.|-Att varan är importerad // Det saknar betydelse.
@@ -114,7 +114,7 @@ i2 Det är krig och mjöl är ransonerat. En kvarn säljer 80 ton mot giltiga be
 = ra|44 § tredje stycket
 ! Ransoneringen bryts av oaktsamhet.
 2 Det är krig och ägg är ransonerade. En kassör tittar inte på datumet och tar emot gamla ransoneringsbevis.|Kassören borde ha kontrollerat dem.|rb rr n
-2 Det är krig och olja är ransonerad. En bonde fyller i fel storlek på gården i sin ansökan om bevis, eftersom hen gissar.|Hen borde ha kollat storleken.|rb OF n
+2 Det är krigsfara, och regeringen har ransonerat olja. En bonde fyller i fel storlek på gården i sin ansökan om bevis, eftersom hen gissar.|Hen borde ha kollat storleken.|rb OF n
 3 Det är krig, och myndigheten har just ransonerat bröd. En bagare har inte läst de nya reglerna och säljer bröd utan bevis i två dagar.|En bagare måste hålla sig informerad om reglerna.|n rb rr
 i2 Det är krig och ägg är ransonerade. En kassör kontrollerar bevisen noga, men ett är mycket skickligt förfalskat.|Kassören har varit noggrann.|Felet gick inte att se.|rb rr
 i2 Det är krig, men salt är inte ransonerat. En butik säljer salt utan bevis. En kund köper tio kilo, och kassören frågar inte efter något bevis.|Ingen ransonering gäller för salt.|Försäljningen är tillåten.|rb po
@@ -123,7 +123,7 @@ i2 Det är krig, men salt är inte ransonerat. En butik säljer salt utan bevis.
 = rr|46 §
 ! Företaget har slarvat med förrådet eller bevisen och kan inte redovisa dem.
 2 Det är krig och ris är ransonerat. En butik har ris i ett förråd utan lås. Vid kontrollen saknas 300 kilo, och ägaren vet inte varför.|Ägaren har inte tagit hand om förrådet med omsorg.|rb ra n
-2 Det är krig. En bensinstation lägger mottagna ransoneringsbevis i en papperskorg av misstag. Den kan inte redovisa dem.|Bevisen måste tas om hand.|rb BO n
+2 Det är krigsfara, och bensin är ransonerad. En bensinstation lägger mottagna ransoneringsbevis i en papperskorg av misstag. Den kan inte redovisa dem.|Bevisen måste tas om hand.|rb BO n
 3 Det är krig och tyg är ransonerat. En affär skriver upp försäljningen på lösa lappar som försvinner. Det går inte att se hur mycket tyg som finns kvar. Regler om anteckningar gäller.|Även anteckningar som krävs måste tas om hand.|n ra BO
 i2 Det är krig och ris är ransonerat. En butik har låst sitt förråd och kan redovisa varje kilo.|Butiken har varit omsorgsfull.|Redovisningen stämmer.|rb ra
 i2 Det är krig. En kund tappar sitt eget ransoneringsbevis på bussen. Hen säger inget till butiken och kan inte förklara var det är.|Paragrafen gäller företag.|Kunden driver ingen rörelse.|rb ra
@@ -294,7 +294,7 @@ i2 Det är prisstopp på ägg. En kund frågar vad äggen kostar och går sedan 
 ## krigshandelslagen
 = ku|2–4 §§
 ! Löftet om varan bryts när krigshandelslagen gäller.
-2 Sverige är i krig. Ett företag har, med det tillstånd som krävs, lovat att en maskin ska stanna i landet. Chefen vet det men skickar den till Asien.|Företaget bryter mot sin utfästelse.|km SU n
+2 Det är krigsfara, och regeringen har beslutat att krigshandelslagen ska tillämpas. Ett företag har, med det tillstånd som krävs, lovat att en maskin ska stanna i landet. Chefen vet det men skickar den till Asien.|Företaget bryter mot sin utfästelse.|km SU n
 2 Sverige är i krig. En importör har tillåtet lovat att bara använda koppar i egen fabrik. Hen säljer med flit hälften till en granne.|Löftet gällde hur varan får användas.|km OL n
 3 Sverige är i krig. En fraktfirma har tillåtet lovat att inte köra en last via ett visst land. Chauffören tar ändå den vägen på chefens order, eftersom den är kortare.|Även ett löfte om transportvägen måste hållas.|n km fr
 i2 Sverige är i krig. Ett företag håller sitt godkända löfte om att inte sälja varan vidare.|Företaget håller det som det har lovat.|Ingen utfästelse bryts.|km SU
@@ -304,7 +304,7 @@ i2 Det är fred, och krigshandelslagen gäller inte. Ett företag levererar en v
 = km|5 §
 ! Personen hjälper ett främmande land att övervaka handeln.
 2 Sverige är i krig. En hamnarbetare mejlar varje vecka listor över laster till en annan stats ambassad. Hen vet att staten vill kontrollera Sveriges handel. Utgå från att det inte är spioneri.|Uppgifterna hjälper en främmande makt att övervaka handeln.|ku SP n
-2 Sverige är i krig. En konsult samlar med flit in uppgifter från svenska företag om deras export åt en främmande makt. Utgå från att det inte är spioneri.|Även den som främjar insamlingen kan dömas.|ku n DI
+2 Det är krigsfara, och regeringen har beslutat att krigshandelslagen ska tillämpas. En konsult samlar med flit in uppgifter från svenska företag om deras export åt en främmande makt. Utgå från att det inte är spioneri.|Även den som främjar insamlingen kan dömas.|ku n DI
 3 Sverige är i krig. En revisor svarar på en enkät om svenska bolags import. Frågorna kommer från ett okänt ”institut” med adress hos en utländsk militär. Hen borde ha förstått vem som övervakar. Utgå från att det inte är spioneri.|Det räcker att hen borde ha insett det.|n ku SP
 i2 Sverige är i krig. En speditör lämnar uppgifter till svenska tullen enligt lag. Några av uppgifterna gäller varor som ska till ett annat land.|Uppgifterna lämnas med stöd av svensk lag.|Det är ingen främmande makt.|ku SP
 i2 Sverige är i krig. Ett företag lämnar en uppgift utomlands efter anvisning från en behörig svensk myndighet.|Lagen har undantag för sådana anvisningar.|Åtgärden är tillåten.|ku SP
@@ -314,7 +314,7 @@ i2 Sverige är i krig. Ett företag lämnar en uppgift utomlands efter anvisning
 = fr|2 och 4 §§
 ! Resan med det svenska fartyget saknar det tillstånd som krävs.
 2 Det är krig. Regeringen kräver tillstånd för alla resor med svenska lastfartyg. En kapten vet det men seglar med malm till Tyskland utan tillstånd.|Resan kräver tillstånd.|ku SM n
-2 Det är krig. Ett svenskt lastfartyg har tillstånd att resa till Island på villkor att det går i konvoj. Kaptenen seglar med flit ensam för att spara tid.|Villkoren för tillståndet måste följas.|n fo fs2
+2 Det är krigsfara, och regeringen har infört krav på tillstånd för lastfartyg. Ett svenskt lastfartyg har tillstånd att resa till Island på villkor att det går i konvoj. Kaptenen seglar med flit ensam för att spara tid.|Villkoren för tillståndet måste följas.|n fo fs2
 3 Det är krig. En kapten har tillstånd för en resa till Norge med ett svenskt lastfartyg. På vägen ändrar hen kursen och lastar i Skottland, som tillståndet inte gäller.|Tillståndet gäller bara den godkända resan.|n ku SU
 i2 Det är krig. En kapten reser med ett svenskt lastfartyg enligt regeringens tillstånd och villkor.|Tillståndet finns.|Resan är tillåten.|fo fs2
 i2 Det är fred, och regeringen har inte krävt tillstånd. Ett svenskt lastfartyg reser till Spanien.|Kravet på tillstånd gäller inte.|Resan kräver inget tillstånd i fred.|fs2 SU
@@ -323,7 +323,7 @@ i2 Det är fred, och regeringen har inte krävt tillstånd. Ett svenskt lastfart
 ## lagen om förbud i vissa fall mot överlåtelse eller upplåtelse av fartyg m.m.
 = fo2|2 och 5 §§
 ! Fartyget går till en utlänning utan tillstånd när förbudet gäller.
-2 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. Ett rederi hyr ut ett svenskt tankfartyg till ett utländskt bolag i två år. Ledningen vet att det krävs tillstånd men har inget.|Även uthyrning är förbjuden utan tillstånd.|fr fb n
+2 Det är krigsfara, och regeringen har satt lagen om förbud mot överlåtelse av fartyg i kraft. Ett rederi hyr ut ett svenskt tankfartyg till ett utländskt bolag i två år. Ledningen vet att det krävs tillstånd men har inget.|Även uthyrning är förbjuden utan tillstånd.|fr fb n
 2 En man äger ett svenskt lastfartyg. Hälften av det säljer han till en vän som är utlänning. Det är krig, lagen om fartyg gäller, och han har inte tagit reda på att det krävs tillstånd.|Förbudet gäller även en andel i fartyget.|fb OL n
 3 Köparen av en tanker är ett svenskt bolag, men nästan alla dess aktier finns i Panama. Redaren bryr sig inte om att söka tillstånd. Det är krig, och lagen om fartyg gäller.|Ett svenskt bolag räknas också när mer än en tredjedel är i utländsk ägo.|n ft fr
 i2 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. Ett rederi säljer ett fartyg till en svensk medborgare i Kalmar.|Köparen är ingen utlänning.|Inget tillstånd krävs.|fr fb
@@ -332,7 +332,7 @@ i2 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. Ett re
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst ett år|-Bara böter // Det gäller teckningslistan.|-Fängelse i högst sex år // Maxstraffet är ett år.|-Inget straff // Brottet är straffbart.
 = fb|2 och 6 §§
 ! Det gäller aktiebrevet och styrelseledamoten.
-2 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. En ledamot i ett rederis styrelse säger ja till att ge ett aktiebrev till en utländsk bank. Hen vet att banken har tecknat aktien utan tillstånd. Frågan gäller ledamoten.|Ledamoten medger att brevet lämnas ut.|fo2 ft n
+2 Det är krigsfara, och regeringen har satt lagen om förbud mot överlåtelse av fartyg i kraft. En ledamot i ett rederis styrelse säger ja till att ge ett aktiebrev till en utländsk bank. Hen vet att banken har tecknat aktien utan tillstånd. Frågan gäller ledamoten.|Ledamoten medger att brevet lämnas ut.|fo2 ft n
 2 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. En ledamot i ett rederi godkänner en hög aktiebrev utan att läsa namnen. Ett går till en utlänning som har tecknat aktien utan tillstånd. Frågan gäller ledamoten.|Oaktsamhet räcker.|n fo2 ft
 3 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. En ledamot i ett rederi låter ett svenskt bolag få aktiebrev. Bolaget ägs till hälften av utlänningar och saknar tillstånd att teckna aktien. Frågan gäller ledamoten.|Sådana bolag behandlas som utlänningar i lagen.|n ft fo2
 i2 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. En ledamot i ett rederi godkänner aktiebrev till en svensk medborgare.|Aktieägaren är svensk.|Utlämnandet är tillåtet.|fo2 ft
@@ -342,7 +342,7 @@ i2 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. En led
 = ft|3 och 6 §§
 ! Teckningslistan saknar den erinran som lagen kräver.
 2 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. En man bildar ett rederi och trycker en teckningslista. Han glömmer att skriva att utlänningar behöver tillstånd. Ingen har tecknat sig än.|Erinran måste finnas. Oaktsamhet räcker.|fb fo2 n
-2 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. Ett rederi ökar sitt kapital och säljer nya aktier till allmänheten. Styrelsen vet att listan måste nämna förbudet men stryker texten.|Kravet gäller även när kapitalet ökas.|fb n SV
+2 Det är krigsfara, och regeringen har satt lagen om förbud mot överlåtelse av fartyg i kraft. Ett rederi ökar sitt kapital och säljer nya aktier till allmänheten. Styrelsen vet att listan måste nämna förbudet men stryker texten.|Kravet gäller även när kapitalet ökas.|fb n SV
 3 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. En stiftare av ett rederi talar om förbudet på ett möte men har inte skrivit det i teckningslistan.|Det räcker inte att säga det muntligt.|n fb fo2
 i2 Det är krig och lagen om förbud mot överlåtelse av fartyg gäller. En stiftare av ett rederi skriver tydligt i teckningslistan att utlänningar behöver tillstånd.|Erinran finns på listan.|Kravet är uppfyllt.|fb fo2
 i2 Ett bageri bildas. Teckningslistan nämner inget om utlänningar. Den säger bara hur många aktier var och en vill köpa.|Kravet gäller bolag med fartyg.|Bageriet omfattas inte.|fb SV
