@@ -72,8 +72,8 @@ i2 En besökare på väg till ett skyddsobjekt säger till vakten att hen kom me
 1 En före detta soldat startar en firma som skyddar kända artister mot betalning. Hen har ingen auktorisation.|Även skydd av enskilda personer är bevakning enligt lagen.|ov fa n
 2 En åkare börjar köra dagskassor åt butiker till banken varje kväll. Det är en betald tjänst med egna vakter i bilen. Åkaren har inte tagit reda på vilka regler som gäller.|Bevakning av sedlar vid transport omfattas, och oaktsamhet räcker.|la bd n
 3 Ett bolag driver ett år vidare sin bevakning av byggen efter att auktorisationen har återkallats. Chefen vet om beslutet.|Bolaget saknar auktorisation när bevakningen utförs.|ov bd la
-i2 En lagerägare går själv runt och kontrollerar sina egna byggnader varje natt.|Lagen gäller den som yrkesmässigt bevakar åt någon annan.|Ägaren bevakar inte åt någon annan.|ov la
-i2 En kommunal myndighet låter sin egen personal bevaka ett stadsbibliotek.|Lagen gäller inte bevakning som utförs av stat eller kommun.|Bevakning av en kommunal myndighet är undantagen.|ov la
+i2 En lagerägare går själv runt och kontrollerar sina egna byggnader varje natt. Han bär en svart jacka och har en stark ficklampa. Han har ingen auktorisation.|Lagen gäller den som yrkesmässigt bevakar åt någon annan.|Ägaren bevakar inte åt någon annan.|ov la
+i2 En kommunal myndighet låter sin egen personal bevaka ett stadsbibliotek. De går runt med ficklampor på natten och har ingen auktorisation.|Lagen gäller inte bevakning som utförs av stat eller kommun.|Bevakning av en kommunal myndighet är undantagen.|ov la
 ? 1 Vad räknas som bevakning enligt lagen?|+Att bevaka en fastighet|+Att skydda en enskild person|+Att bevaka värdetransporter|-Att städa en fastighet på natten // Det är ingen bevakning.|-Att sälja och montera larm // Det regleras i larmlagen.
 ? 2 Vilket krav gäller för att lagen ska tillämpas?|+Bevakningen sker yrkesmässigt för någon annan|-Bevakningen sker på natten // Det krävs inte.|-Bevakningen sker med vapen // Det krävs inte.|-Bevakningen pågår i minst ett år // Det finns ingen sådan gräns.
 ## lagen om ordningsvakter
@@ -149,7 +149,7 @@ i2 En anställd märker på morgonen att tjänstekortet är borta. Hen ringer ge
 2 Det råder höjd beredskap. En flygfotograf tar bilder från sitt plan inom ett militärt restriktionsområde utan tillstånd.|Under höjd beredskap krävs tillstånd för fotografering från luftfartyg i sådana områden.|ob vh n
 3 Ett byggföretag har tillstånd till sjömätning i en liten vik. Det mäter i stället hela fjärden utanför för att kunna använda uppgifterna i nya projekt.|Mätningen går långt utanför tillståndet.|av n fu
 i2 En fritidsfiskare använder ett enkelt ekolod för att se djupet under båten. Inga data samlas in eller sprids.|Tillstånd krävs inte för ringa sjömätning.|Att läsa av djupet på detta sätt är en ringa sjömätning.|av ob
-i2 Ett universitet mäter botten i en insjö i Småland utan tillstånd.|Kravet på tillstånd gäller inte insjöar.|Insjöar är undantagna.|av ob
+i2 Ett universitet mäter botten i en insjö i Småland utan tillstånd. Resultatet visas på en karta som alla kan se på nätet.|Kravet på tillstånd gäller inte insjöar.|Insjöar är undantagna.|av ob
 ? 2 Vilken sjömätning kräver inte tillstånd?|+Mätning i en insjö|+Ringa sjömätning|+Mätning i en allmän hamn av den som ansvarar för hamnen|-Mätning av en hel skärgård för försäljning // Den kräver tillstånd.|-Mätning av en farled åt en utländsk kund // Den kräver tillstånd.
 ? 3 När krävs tillstånd för att fotografera från luftfartyg enligt lagen?|+När det råder höjd beredskap och området är ett militärt restriktionsområde|-Alltid // Kravet gäller bara i vissa lägen.|-När flygplanet är utländskt // Någon sådan gräns finns inte i lagen.|-Bara när bilderna säljs // Det saknar betydelse.
 ## lagen om försvarsuppfinningar

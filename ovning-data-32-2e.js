@@ -26,7 +26,7 @@ window.BK_FRAGOR32(String.raw`
 2 En kvinna styr en drönare efter några öl. Hon har 0,5 promille. Flygningen går bra.|En drönare är ett luftfartyg som hon manövrerar.|lt gy n
 2 En flygtekniker har amfetamin i blodet när hen arbetar med ett flygplan. Hen tog det med flit kvällen innan men märker ingen effekt. Ingen läkare har skrivit ut det. Inget farligt inträffar.|Det räcker att det finns narkotika kvar i blodet.|gy NA n
 3 En person står som observatör när en vän flyger drönare nära en väg. Observatören är tydligt berusad av starka tabletter och kan inte göra uppgiften säkert. Inget farligt händer, och påverkan är inte avsevärd.|En observatör med en viktig säkerhetsuppgift omfattas.|gy vf n
-i2 En passagerare dricker tre glas vin under en flygresa och somnar.|Passageraren har ingen uppgift för flygsäkerheten.|Passageraren manövrerar inte flygplanet.|lf ov
+i2 En passagerare dricker tre glas vin under en flygresa och somnar. Hen sover när planet landar och måste väckas av personalen.|Passageraren har ingen uppgift för flygsäkerheten.|Passageraren manövrerar inte flygplanet.|lf ov
 i2 En pilot har tagit en medicin med ett narkotiskt ämne enligt läkarens ordination. Hen är inte påverkad och kan flyga säkert.|Gränsen för narkotika gäller inte ordinerad medicin när personen inte är påverkad.|Piloten är inte påverkad av medicinen.|gy lf
 ? 1 Vilken är alkoholgränsen?|+0,2 promille|-0,5 promille // Gränsen är lägre.|-1,0 promille // Det talar för grovt brott.|-0,0 promille // Gränsen är 0,2 promille.
 ? 2 Vilka kan dömas?|+Den som flyger|+Flygledaren|+Flygteknikern|-Passageraren som sover // Hen har ingen uppgift för säkerheten.|-Den som städar planet mellan resorna // Hen har normalt ingen uppgift för flygsäkerheten.
@@ -37,7 +37,7 @@ i2 En pilot har tagit en medicin med ett narkotiskt ämne enligt läkarens ordin
 2 En flygledare med 0,6 promille ger två plan samma höjd. De är nära att krocka.|Uppgiften har utförts så att det uppstår påtaglig fara.|fy vf n
 3 En drönarpilot har tagit en stor mängd narkotika och ser syner. Hen styr en tung drönare över ett villaområde. Frågan gäller påverkan.|Hen är avsevärt påverkad av annat medel.|fy NA lt
 2 En kapten på ett passagerarplan dricker vin i pausrummet och flyger sedan med 1,5 promille. Andrepiloten märker det först efter landning.|Hen är mycket berusad och ansvarar för många liv.|fy lf n
-i2 En pilot har 0,0 promille men är mycket trött och landar snett. Ingen skadas.|Flygfylleri kräver påverkan av alkohol eller andra medel.|Piloten är inte påverkad av något medel.|fy ov
+i2 En pilot har 0,0 promille men är mycket trött och landar snett. Ingen skadas. Hen hade sovit tre timmar och borde ha sagt ifrån.|Flygfylleri kräver påverkan av alkohol eller andra medel.|Piloten är inte påverkad av något medel.|fy ov
 ? 2 Vad ska särskilt beaktas när det bedöms om brottet är grovt?|+Minst 1,0 promille i blodet|+Avsevärd påverkan|+Påtaglig fara för flygsäkerheten|-Att piloten saknar certifikat // Det är ett annat brott.|-Att planet var gammalt // Det saknar betydelse.
 ? 1 Vilket straff har brottet?|+Fängelse i högst två år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst sex månader // Det gäller när brottet inte är grovt.|-Fängelse i lägst två år // Två år är det högsta straffet.
 = vf|13 kap. 1 §
@@ -150,7 +150,7 @@ i2 Ett bolag flyger drönare med det tillstånd och den utrustning som EU-regler
 2 En ägare får ett föreläggande enligt 24 § att komplettera uppgifter i luftfartygsregistret. Hen svarar inte.|Det är straffbart att inte följa föreläggandet.|OB fa n
 3 Två vänner äger ett registrerat plan. Den ena säljer sin del till den andra. Förordningen kräver att ändringen anmäls. De känner till det men bryr sig inte om att göra det.|Även ändringar mellan delägare kan behöva anmälas.|n BE ob
 2 En kvinna ärver ett registrerat flygplan. Hon får två brev om att den nya ägaren måste anmälas men kastar dem.|Ändringen av ägare skulle ha anmälts.|ob fr2 n
-i2 En ägare anmäler försäljningen av sitt plan med rätt uppgifter och i rätt tid.|Anmälan är riktig.|Skyldigheten är uppfylld.|ob lf
+i2 En ägare anmäler försäljningen av sitt plan med rätt uppgifter och i rätt tid. Hen får 900 000 kronor för planet av en köpare i Norge.|Anmälan är riktig.|Skyldigheten är uppfylld.|ob lf
 ? 2 Vad kan brottet gälla?|+Oriktiga uppgifter|+Utebliven anmälan|+Ett föreläggande som inte följs|-Brister i planets underhåll // Det rör inte registret.|-Flygning utan färdplan // Det rör inte registret.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst sex månader // Skalan är bara böter.|-Fängelse i högst ett år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
 ## lagen om arbetstid m.m. för flygpersonal inom civilflyget
@@ -161,7 +161,7 @@ i2 En ägare anmäler försäljningen av sitt plan med rätt uppgifter och i rä
 3 Ett flygbolag följer ett föreläggande utan vite i Stockholm men inte för personalen i Göteborg. Beslutet gäller alla anställda.|Hela beslutet måste följas.|n AM bt
 3 En region har egna piloter och får ett föreläggande utan vite om deras arbetstid. Regionen låter bli att följa det. Frågan gäller den ansvariga chefen.|Ett beslut kan gälla även offentliga arbetsgivare.|TF n bt
 2 Ett flygbolag får ett förbud utan vite mot att ändra scheman samma dag. Chefen fortsätter att ringa in personal på morgonen som förut.|Förbudet följs inte.|bt AM n
-i2 Ett flygbolag bryter mot ett föreläggande som är förenat med vite.|Straff döms inte ut när beslutet har förenats med vite.|Vitet tillämpas i stället.|bt AM
+i2 Ett flygbolag bryter mot ett föreläggande som är förenat med vite. Det gäller personalens vila, och bolaget måste betala vitet.|Straff döms inte ut när beslutet har förenats med vite.|Vitet tillämpas i stället.|bt AM
 ? 2 Vem kan dömas?|+Arbetsgivaren|-Passageraren // Regeln gäller arbetsgivaren.|-Den anställda piloten // Regeln gäller arbetsgivaren.|-Flygplatsens ägare // Regeln gäller arbetsgivaren.
 ? 1 Vilket är maxstraffet?|+Fängelse i ett år|-Böter // Maxstraffet är högre.|-Fängelse i två år // Maxstraffet är lägre.|-Fängelse i sex månader // Maxstraffet är högre.
 ## lagen om rymdverksamhet
@@ -211,7 +211,7 @@ i2 En lokförare dricker ett glas vin på kvällen. Nästa dag kör hen tåg med
 2 En lokförare med 0,7 promille kör i 160 på stambanan där gränsen är 70. Tåget är nära att spåra ur.|Körningen innebär en påtaglig fara för trafiksäkerheten.|jf FF n
 3 På stambanan blåser en lokförare 0,9 promille. Strax före provet var hens godståg centimeter från att frontalkrocka med ett pendeltåg, eftersom hen hade missat två röda ljus.|Faran gör brottet grovt även under 1,0 promille.|jf AV n
 2 En lokförare på stambanan har 1,2 promille och 400 resenärer bakom sig. Hen somnar två gånger men hinner vakna före stationen.|Hen har hög promille och ansvarar för många människor.|jf gr n
-i2 En nykter lokförare kör förbi en röd signal eftersom bromsarna slutar fungera.|Föraren är inte påverkad av något.|Det finns ingen alkohol eller något annat medel.|jf js
+i2 En nykter lokförare kör förbi en röd signal eftersom bromsarna slutar fungera. Tåget stannar 200 meter för sent, och passagerarna blir rädda.|Föraren är inte påverkad av något.|Det finns ingen alkohol eller något annat medel.|jf js
 ? 2 Vilka omständigheter talar för grovt brott?|+Minst 1,0 promille|+Avsevärd påverkan|+Påtaglig fara för trafiksäkerheten|-Tåget är försenat // Det saknar betydelse.|-Tåget kör utan resenärer // Det talar inte för grovt brott.
 ? 1 Vilket straff har brottet?|+Fängelse i högst två år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst sex månader // Det gäller när brottet inte är grovt.|-Fängelse i lägst två år // Två år är det högsta straffet.
 = js|7 kap. 4 §
@@ -221,7 +221,7 @@ i2 En nykter lokförare kör förbi en röd signal eftersom bromsarna slutar fun
 2 En tågvärd ska ge klartecken för avgång på stambanan. Hen är så berusad att hen inte ser om dörrarna är stängda. Uppgiften är säkerhetskritisk.|Hen kan inte göra uppgiften på ett säkert sätt.|jf ts n
 3 En banarbetare som ska varna sina kollegor för tåg på stambanan har med flit tagit starka sömntabletter före passet och är omtöcknad. Uppgiften är säkerhetskritisk.|Personen är så påverkad att uppgiften inte kan utföras säkert.|FF n jf
 2 En klarerare på stambanan har druckit en flaska vin och läser upp fel tågnummer i radion. En kollega tar över.|Hen kan inte sköta sin säkerhetstjänst på ett säkert sätt.|jf ns n
-i2 En person i kiosken på stationen har druckit vin och säljer kaffe.|Uppgiften är inte säkerhetskritisk.|Arbetet i kiosken påverkar inte tågens säkerhet.|jf ts
+i2 En person i kiosken på stationen har druckit vin och säljer kaffe. Hen säljer också tidningar och hjälper resenärer att hitta rätt spår.|Uppgiften är inte säkerhetskritisk.|Arbetet i kiosken påverkar inte tågens säkerhet.|jf ts
 ? 2 Finns det en fast promillegräns för brottet?|+Nej, det avgörande är om personen är för påverkad för att göra uppgiften säkert|-Ja, 0,2 promille // Den gränsen gäller förare.|-Ja, 1,0 promille // Den nivån gäller grovt brott för förare.|-Ja, 3,0 promille // Någon sådan gräns finns inte.
 ? 1 Vilket är maxstraffet?|+Fängelse i två år|-Böter // Maxstraffet är högre.|-Fängelse i sex månader // Maxstraffet är högre.|-Fängelse i sex år // Maxstraffet är lägre.
 ## lagen om nationella järnvägssystem
@@ -232,7 +232,7 @@ i2 En person i kiosken på stationen har druckit vin och säljer kaffe.|Uppgifte
 3 En förare på en museijärnväg enligt lagen om nationella järnvägssystem tar starka värktabletter. De är inte narkotika men hen blir yr och kan inte köra säkert. Påverkan är inte avsevärd.|Det räcker att föraren är så påverkad att körningen inte är säker.|ns n jf
 2 En förare kör rälsbuss på en lokal bana som omfattas av lagen om nationella järnvägssystem. Hen har 0,5 promille efter en bröllopslunch.|Gränsen på 0,2 promille gäller även på små banor.|jf tf n
 i2 En förare på en museijärnväg har 0,1 promille efter en lättöl och är inte påverkad.|Gränsen är inte passerad.|Det krävs minst 0,2 promille eller tydlig påverkan.|ns tf
-i2 En passagerare på museijärnvägen dricker öl i restaurangvagnen.|Reglerna gäller den som för tåget.|Passageraren kör inte tåget.|ns jf
+i2 En passagerare på museijärnvägen dricker öl i restaurangvagnen. Hen har druckit fyra glas och pratar med föraren på en station.|Reglerna gäller den som för tåget.|Passageraren kör inte tåget.|ns jf
 ? 2 Vad skiljer brottet från det i järnvägssäkerhetslagen?|+Det gäller ett nationellt järnvägssystem som omfattas av en egen lag|-Det har en annan promillegräns // Gränsen är densamma.|-Det gäller bara ånglok // Lagen gäller alla maskindrivna fordon där.|-Det gäller bara utländska förare // Det gäller alla förare.
 ? 1 Vilket straff har brottet?|+Böter eller fängelse i högst sex månader|-Bara böter // Även fängelse ingår.|-Fängelse i högst två år // Det gäller grovt brott.|-Fängelse i lägst sex månader // Det finns inget sådant minimum.
 = ng|8 kap. 2 och 3 §§
@@ -241,7 +241,7 @@ i2 En passagerare på museijärnvägen dricker öl i restaurangvagnen.|Reglerna 
 2 En förare på en lokal järnväg enligt lagen om nationella järnvägssystem är så påverkad att hen somnar och kör genom en stängd grind.|Körningen innebär en påtaglig fara.|nf SG n
 3 Folk plockar blommor mellan rälsen på en museijärnväg som omfattas av lagen om nationella järnvägssystem. Lokföraren ser dem men lossar ändå bromsen i den branta backen. Provet visar 0,8 promille.|Den påtagliga faran gör brottet grovt.|nf jg VK
 2 En lokförare på en museijärnväg enligt lagen om nationella järnvägssystem har 1,4 promille vid en skolutflykt. Hen har druckit i hytten under körningen.|Hen är mycket berusad och ansvarar för många människor.|nf jg n
-i2 En nykter förare på en museijärnväg kör för fort av misstag. Ingen är påverkad.|Brottet kräver påverkan av alkohol eller andra medel.|Föraren är nykter.|nf ns
+i2 En nykter förare på en museijärnväg kör för fort av misstag. Ingen är påverkad. Tåget kör av spåret, och två passagerare får blåmärken.|Brottet kräver påverkan av alkohol eller andra medel.|Föraren är nykter.|nf ns
 ? 2 Vilka omständigheter talar för grovt brott?|+Minst 1,0 promille|+Avsevärd påverkan|+Påtaglig fara|-Kort färd // Det talar inte för grovt brott.|-Många vagnar // Det räcker inte ensamt.
 ? 1 Vilket straff har brottet?|+Fängelse i högst två år|-Böter // Brottet ger fängelse.|-Böter eller fängelse i högst sex månader // Det gäller när brottet inte är grovt.|-Fängelse i högst fyra år // Maxstraffet är två år.
 = ns|8 kap. 4 §
@@ -331,7 +331,7 @@ i2 Ett tågbolag med trafik till Norge bryter mot ett föreläggande med vite om
 3 En chef glömmer att räkna med städtiden i schemat för tågvärdar i trafiken till Norge. De arbetar åtta timmar i sträck utan rast, dag efter dag.|Även övriga arbetstagare ska ha rast. Oaktsamhet räcker.|n kf vr3
 2 Ett tågbolag kör nattåg till Norge. Chefen stryker förarens enda rast när tåget är sent, och det händer varje vecka.|Rasten är ett krav.|kf AM n
 i2 Ett tåg till Danmark blir två timmar försenat. Rasten flyttas därför till senare på dagen.|Raster får anpassas vid tågförsening.|Ändringen är tillåten.|kf AM
-i2 En förare i trafiken till Norge arbetar fem timmar utan rast.|Kravet på rast gäller först när arbetstiden är minst sex timmar.|Arbetstiden är för kort för kravet.|kf AM
+i2 En förare i trafiken till Norge arbetar fem timmar utan rast. Hen är trött och hade gärna tagit en paus tidigare.|Kravet på rast gäller först när arbetstiden är minst sex timmar.|Arbetstiden är för kort för kravet.|kf AM
 ? 2 Hur lång rast ska en förare ha om arbetstiden är över åtta timmar?|+Minst 45 minuter|-Minst 10 minuter // Det är för kort.|-Minst 30 minuter // Det gäller mellan sex och åtta timmar.|-Minst 2 timmar // Så lång rast krävs inte.
 ? 1 Vilket straff har brottet?|+Böter|-Böter eller fängelse i högst ett år // Det gäller brott mot föreläggande eller förbud.|-Fängelse i högst två år // Skalan är bara böter.|-Inget straff // Brottet ger böter.
 `,'ovning-data-32-2e');

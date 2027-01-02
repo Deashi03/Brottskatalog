@@ -28,7 +28,7 @@ i1 Tolv vänner ses i en park och äter tårta för att fira en födelsedag. De 
 2 En åskådare drar upp en luva med hål för ögonen på läktaren under ett derby. Det är en varm kväll, och hen vill inte bli igenkänd.|Det är förbjudet att täcka ansiktet så att det blir svårt att identifiera personen.|ma oh fv
 2 En kvinna hoppar över räcket under pausen och springer runt på fotbollsplanen för att hennes vänner ska filma.|Det är förbjudet att obehörigen gå in på spelplanen under arrangemanget.|oi fv n
 2 En åskådare blir arg på ett domslut under en allsvensk match och kastar en halvfull ölburk in på planen. Den rullar fram till målvakten. Ingen är i fara.|Man får inte kasta in föremål på planen.|op fv ma
-i1 En åskådare på en skidtävling har en halsduk över näsan. Det är 18 minusgrader.|Det är tillåtet att täcka ansiktet när vädret gör det befogat.|Kylan gör det befogat att täcka ansiktet.|ma fv
+i1 En åskådare på en skidtävling har en halsduk över näsan. Det är 18 minusgrader. En vakt ber hen att ta bort den, men hen säger nej.|Det är tillåtet att täcka ansiktet när vädret gör det befogat.|Kylan gör det befogat att täcka ansiktet.|ma fv
 ? 2 Vilka handlingar är förbjudna på en idrottsanläggning under ett arrangemang?|+Att kasta in föremål på spelplanen|+Att obehörigen gå in på spelplanen|+Att inneha pyroteknik utan tillstånd|-Att sjunga ramsor // Det är tillåtet.|-Att täcka ansiktet av religiösa skäl // Det är ett undantag.
 ? 2 När är det tillåtet att täcka ansiktet?|+Av religiösa skäl|+När det är befogat med hänsyn till vädret|-När man vill slippa bli igenkänd av polisen // Det är just det som förbudet gäller.|-När klubben har delat ut maskerna // Det är inget undantag i lagen.
 = op|3 kap. 22 §

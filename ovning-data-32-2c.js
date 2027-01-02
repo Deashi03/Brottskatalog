@@ -166,7 +166,7 @@ i2 En matros går till attack med kniv. Befälhavaren håller fast hen och låse
 2 En maskinist sparkar sin chef ombord för att chefen förra veckan drog av lön. Sparken är hård.|Brottet omfattar också hämnd för en tjänsteåtgärd.|mf HT n
 3 En lättmatros håller fast styrmannen så att hen inte kan slå larm om att matrosen sovit på vakten.|Våldet används för att hindra en tjänsteåtgärd.|ov of n
 i2 En matros säger till kaptenen att hen är en dålig chef och vägrar att äta lunch med kaptenen.|Kritik är varken våld eller hot om våld.|Inget våld eller hot förekommer.|ov my
-i2 Två matroser slåss i mässen. Ingen av dem är den andras förman.|Brottet gäller våld mot en förman.|Ingen förman har angripits. Frågan gäller inte misshandel.|my ov
+i2 Två matroser skriker åt varandra i mässen. Ingen av dem är den andras förman, och ingen rör den andra.|Brottet gäller våld eller hot mot en förman.|Ingen förman har angripits eller hotats.|my ov
 ? 2 I vilka situationer är våld mot förmannen brottsligt enligt bestämmelsen?|+När förmannen utövar sin tjänst|+När sjömannen vill tvinga fram en åtgärd|+När sjömannen hämnas för en åtgärd|-När våldet beror på ett gräl om ett privat lån // Det rör inte tjänsten.|-När båda är på semester och grälar privat // Det rör inte tjänsten.
 ? 1 Vad gäller för ringa brott?|+Böter eller fängelse i högst sex månader|-Inget straff // Ringa brott är också straffbart.|-Fängelse i högst två år // Det gäller när brottet inte är ringa.|-Bara uppsägning // Det är inget straff.
 = my|68 § första stycket
@@ -195,7 +195,7 @@ i2 Besättningen övar på att försvara fartyget mot pirater. I övningen låts
 2 En maskinist får order att kontrollera läckaget i maskinrummet. Hen svarar att hen inte tänker göra det och sätter sig och spelar spel.|Hen följer med uppsåt inte en order om säkerheten.|sl my n
 2 En utkik ska enligt föreskrift stanna på sin plats i dimma. Hen går in för att värma sig och struntar i vad som kan hända.|Även föreskrifter som rör säkerheten omfattas.|fg n my
 3 En däcksman vägrar att spänna fast en kranlast som kan falla. Hen säger att det inte är en del av jobbet, fast hen vet att det är det.|Ordern rör säkerheten för lasten och de ombord.|n my fg
-i2 En matros vägrar att tvätta kaptenens privata kläder.|Ordern har ingen betydelse för säkerheten.|Kravet på betydelse för säkerheten är inte uppfyllt.|my vf
+i2 En matros vägrar att tvätta kaptenens privata kläder. Kaptenen blir arg och säger att det är en order.|Ordern har ingen betydelse för säkerheten.|Kravet på betydelse för säkerheten är inte uppfyllt.|my vf
 i2 En sjöman hör inte en order i den hårda vinden. När hen får höra den igen gör hen som förmannen säger.|Brottet kräver uppsåt.|Sjömannen hörde inte ordern.|vf my
 ? 2 Vems säkerhet kan ordern gälla?|+Fartygets|+De ombordvarandes|+Lastens|-Redarens ekonomi // Det är inte en fråga om säkerhet.|-Att tidtabellen hålls // Det är inte en fråga om säkerhet.
 ? 1 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Det krävs uppsåt.|-Grov oaktsamhet // Det krävs uppsåt.|-Ingen, det räcker att regeln har brutits // Det krävs uppsåt.

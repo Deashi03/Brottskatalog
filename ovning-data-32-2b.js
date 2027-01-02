@@ -71,7 +71,7 @@ i2 En medborgare i Finland kör en svensk lastbil i yrkesmässig trafik. Hen har
 2 En kvinna har en app där tio förare tar emot kunder. Det är hon som driver verksamheten och äger bilarna. Hon har inget tillstånd och vet att det krävs.|Hon bedriver taxitrafik i organiserad form.|tb oy n
 2 En grupp hyr bilar och kör gäster från krogen hela vintern mot kontanter. De vet att de behöver tillstånd. Utgå från att körningen är så omfattande att den är en verksamhet.|En varaktig verksamhet är taxitrafik och inte bara enstaka körningar.|ot n yk
 3 En åkare har tillstånd för godstrafik. Hen börjar köra turister mot betalning i en personbil och vet att det krävs ett annat tillstånd.|Tillstånd för gods ger inte rätt att köra taxi.|oy n tl
-i2 Fyra kollegor samåker till jobbet och delar lika på bränslet.|Samåkning med delade kostnader är inte taxitrafik.|Ingen bedriver någon taxitrafik.|ot oy
+i2 Fyra kollegor samåker till jobbet och delar lika på bränslet. De gör det varje dag, och en av dem kör alltid.|Samåkning med delade kostnader är inte taxitrafik.|Ingen bedriver någon taxitrafik.|ot oy
 ? 2 Vilken skillnad finns mot otillåten taxitrafik?|+Olaga taxitrafik kräver att taxitrafik bedrivs som en verksamhet|-Olaga taxitrafik gäller bara bussar // Den gäller taxi.|-Otillåten taxitrafik har högre straff // Det är tvärtom.|-Det finns ingen skillnad // Brotten har olika krav och straff.
 ? 3 Vad gäller för den som har tillstånd men bryter mot villkoren?|+Hen kan dömas till böter|-Hen kan dömas till fängelse i högst ett år // Det gäller den som saknar tillstånd.|-Hen kan aldrig dömas // Brott mot villkoren är straffbart.|-Hen döms alltid för bedrägeri // Det är ett annat brott.
 = tb|5 kap. 3 §
@@ -196,7 +196,7 @@ i2 En förare på en AETR-transport talar bara turkiska. Hen förstår inte vad 
 2 Ett utländskt bussbolag kör inrikes linjer i Sverige. Chefen vet att resorna inte uppfyller EU-reglerna om cabotage.|Cabotagetrafiken utförs i strid med EU-förordningen.|eb oy n
 3 En åkare har haft gemenskapstillstånd. Det har löpt ut, vilket hen vet. Hen kör ändå tio lass till Polen innan det nya kommer.|Trafiken drivs utan giltigt tillstånd.|n oy yk
 2 En åkare med svenskt tillstånd får ett jobb till Österrike på fredag. Hen vet att gemenskapstillstånd krävs men tänker att en enda resa inte märks.|Även en enda resa kräver tillståndet.|oy eb n
-i2 En familj kör sin egen bil på semester till Tyskland.|Kraven gäller vissa yrkesmässiga transporter.|Familjen driver ingen trafik.|oy eb
+i2 En familj kör sin egen bil på semester till Tyskland. De är borta i tre veckor och har inga särskilda tillstånd med sig.|Kraven gäller vissa yrkesmässiga transporter.|Familjen driver ingen trafik.|oy eb
 ? 2 Vilket kan vara ett brott mot bestämmelsen?|+Att köra internationell godstrafik utan gemenskapstillstånd|+Att köra cabotagetrafik med buss i strid med EU-reglerna|-Att köra privat till Norge // Det kräver inget sådant tillstånd.|-Att köra sina egna möbler till ett hus i Spanien // Det är ingen yrkesmässig trafik.
 ? 1 Vilken skuld krävs?|+Uppsåt|-Oaktsamhet // Det krävs uppsåt.|-Grov oaktsamhet // Det krävs uppsåt.|-Ingen, det räcker att regeln har brutits // Det krävs uppsåt.
 = eb|6 och 6 a §§
@@ -238,7 +238,7 @@ i2 En förare arbetar 52 timmar en enda vecka och 40 timmar de andra veckorna. S
 2 En verkstad börjar hyra ut tio lastbilar till byggfirmor. Ägaren har läst att det krävs tillstånd men hoppas att ingen märker något.|Verkstaden driver en egen uthyrningsrörelse.|oy n bl
 3 Tre syskon delar upp rörelsen så att varje syskon hyr ut fem bilar. De tror att myndigheten då inte upptäcker att de driver en gemensam rörelse utan tillstånd.|Uppdelningen ändrar inte att de driver en rörelse tillsammans.|n fr2 bl
 2 En campingägare börjar hyra ut sex husbilar varje sommar. Hen känner till kravet på tillstånd men vill först se om det går med vinst.|Uthyrningen kräver tillstånd från början.|bl ox n
-i2 En familj lånar ut sin bil till grannen en helg och får betalt för bensinen.|Det är ingen uthyrningsrörelse.|Utlåningen är privat och sker en enda gång.|bl ox
+i2 En familj lånar ut sin bil till grannen en helg och får betalt för bensinen. Grannen kör 30 mil och betalar 500 kronor för bensinen.|Det är ingen uthyrningsrörelse.|Utlåningen är privat och sker en enda gång.|bl ox
 ? 2 Vad kan hända den som har tillstånd men bryter mot villkoren?|+Hen kan dömas till böter|-Hen kan dömas till fängelse i högst ett år // Det gäller den som saknar tillstånd.|-Inget // Brott mot villkor är straffbart.|-Hen döms alltid för bedrägeri // Det är ett annat brott.
 ? 1 Vilken skuld krävs för att döma den som saknar tillstånd?|+Uppsåt|-Oaktsamhet // Det krävs uppsåt.|-Grov oaktsamhet // Det krävs uppsåt.|-Ingen, det räcker att regeln har brutits // Det krävs uppsåt.
 = bl|16–18 och 21 §§

@@ -50,7 +50,7 @@ i1 En kvinna har en tryckkokare i köket som hon lagar mat i. En granne tror att
 2 En krögare har serveringstillstånd. Hen köper vodka av en kamrat som har tagit den från Tyskland och serverar den i baren i stället för att köpa av en godkänd grossist.|Den som serverar alkohol som är anskaffad på fel sätt begår också brottet.|ha te sp
 2 Ägaren av ett kafé tror att tillståndet fortfarande gäller men har fått två brev om att det har dragits in. Hen öppnar dem inte och säljer vin i tre veckor.|Det räcker med oaktsamhet, och hen borde ha läst breven.|ha fg n
 2 En ägare av en biljardhall säljer burköl ur en kyl under disken. Hen har bara tillstånd att sälja läsk och godis.|Försäljning av alkohol kräver tillstånd.|ha an in
-i1 En kvinna bjuder sina vuxna gäster på vin under en middag. Ingen betalar något.|Hon säljer inget, och gästerna är gamla nog.|Ingen försäljning har skett.|an ha
+i1 En kvinna bjuder sina vuxna gäster på vin under en middag. Ingen betalar något. En av gästerna blir full och somnar i soffan.|Hon säljer inget, och gästerna är gamla nog.|Ingen försäljning har skett.|an ha
 ? 2 Vilka handlingar omfattas av olovlig försäljning av alkohol?|+Att sälja alkohol utan tillstånd|+Att på ett serveringsställe servera sprit som har anskaffats på fel sätt|-Att bjuda vuxna vänner på vin // Det är inte försäljning.|-Att köpa vin på Systembolaget // Det är tillåtet.|-Att servera öl till en vuxen med giltigt tillstånd // Det är tillåtet.
 ? 1 Vilken skuld krävs för brott av normalgraden?|+Uppsåt eller oaktsamhet|-Bara uppsåt // Även oaktsamhet räcker.|-Bara grov oaktsamhet // Vanlig oaktsamhet räcker.|-Ingen, det räcker att regeln har brutits // Det krävs uppsåt eller oaktsamhet.
 = fg|11 kap. 4 §
